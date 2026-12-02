@@ -379,6 +379,36 @@ class TestSimilar(unittest.TestCase):
             self.assertIn("câu 31 ↔ câu 31", rep)          # giống hệt: bị lọc
             self.assertNotIn("câu 32 ↔", rep)              # khác ý, đáp án ngắn khác nhau: không báo
 
+    def test_doan_van_chung_duoc_ghep_vao_noi_dung(self):
+        """Hai đề cùng câu lệnh nhưng đoạn văn chung khác nhau thì KHÔNG được báo trùng."""
+        tpl = """
+        ## Nhóm 49–50
+
+        **Câu lệnh:** 다음을 읽고 물음에 답하십시오.
+
+        **Đoạn văn (dùng chung câu 49–50; tùy bút ngắn):**
+
+        %s
+
+        ### câu 49 (2점; vừa; đáp án ①)
+
+        **Câu lệnh:** 윗글의 내용과 같은 것을 고르십시오.
+
+        ① 가나다라마바　② 사아자차카타　③ 파하갸냐댜랴　④ 먀뱌샤야쟈챠
+        """
+        a = tpl % "저는 주말마다 어머니와 같이 시장에 갑니다. 시장에는 과일이 많습니다."
+        b = (tpl % "우리 학교 앞에는 큰 도서관이 있습니다. 저는 매일 저녁에 책을 읽습니다.").replace(
+            "가나다라마바", "고노도로모보")
+        with tempfile.TemporaryDirectory() as root:
+            write(os.path.join(root, "PBT-T1-0001", "de-nhap.md"), a)
+            write(os.path.join(root, "PBT-T1-0002", "de-nhap.md"), b)
+            for m in ("PBT-T1-0001", "PBT-T1-0002"):
+                write_khung(os.path.join(root, m, "khung.tsv"),
+                            [dict(so_cau="49", nhom_dang="49-50", dap_an_dung="①")])
+            run_script("b5_check_similar.py", ["PBT-T1-0002", "--so-de", root])
+            rep = open(os.path.join(root, "PBT-T1-0002", "bao-cao-cung-y.md"), encoding="utf-8").read()
+            self.assertNotIn("câu 49 ↔ câu 49", rep)
+
     def test_chua_co_de_khac_thi_dat_mac_nhien(self):
         tmp = tempfile.TemporaryDirectory()
         with tmp:
@@ -1177,6 +1207,25 @@ class TestLessonTitle(unittest.TestCase):
             self.assertEqual(T.title_of("PBT-T1-0012", t), "[PBT-T1-0012] Đề tham khảo số 12 - Test Exam Title")
             with self.assertRaises(SystemExit):
                 T.title_of("ABC", t)
+
+
+class TestBuildDeck(unittest.TestCase):
+    def test_lines_of_gom_cau_lenh_boki_doan_van(self):
+        import b10_build_deck as D
+        g = dict(a=59, b=60, lenh="읽고 답하십시오.", boki=[], passage=["저는 ( ㉠ ) 갑니다."])
+        c = dict(n=59, lenh="<u>맞지 않는</u> 것", stem=["> 문장"], opts=[], imgs=[], voice=[])
+        q = D.lines_of(g, c)
+        self.assertIn("※ [59~60] 읽고 답하십시오.", q)
+        self.assertIn("저는 ( ㉠ ) 갑니다.", q)
+        self.assertIn("59. 맞지 않는 것", q)          # thẻ <u> bị bỏ
+        self.assertNotIn("<u>", q)
+
+    def test_tieu_de_bai_hoc_bat_buoc_dung_cau_truc(self):
+        import re
+        spec = open(os.path.join(ROOT, "skill", "miwiz", "automation", "tests", "lesson-pdf-create.spec.ts"), encoding="utf-8").read()
+        self.assertIn("TITLE_RE", spec)
+        self.assertIn("Đề tham khảo số", spec)
+        self.assertIn("DECK_JSON", spec)
 
 
 if __name__ == "__main__":

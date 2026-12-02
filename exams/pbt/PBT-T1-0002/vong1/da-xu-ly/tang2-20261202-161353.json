@@ -1,0 +1,497 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 2,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"어제 밤에 몇 시에 잤어요?\": chuẩn chính tả là từ ghép \"어젯밤\" (có 사이시옷), \"어제 밤\" là cách viết không chuẩn.",
+   "sua": "Đổi thành \"어젯밤에 몇 시에 잤어요?\" (sửa cả khối [VOICE] rồi chạy lại b4_gen_scripts.py)."
+  },
+  {
+   "ma_muc": "G9",
+   "cau": 3,
+   "muc": "GHI CHÚ",
+   "mo_ta": "④ \"아니요, 정말 좋아해요\" và ② \"아니요, 음식이 많아요\" tự mâu thuẫn hoặc lạc ngay trên đề in, thí sinh loại được mà không cần nghe; còn lại ① và ③.",
+   "sua": "Đổi ② thành phương án không tự lộ khi chưa nghe, ví dụ \"네, 한국에 살아요\" (A1, lặp 한국, sai nội dung)."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 7,
+   "muc": "GHI CHÚ",
+   "mo_ta": "④ 공항 ghi \"B3 (nơi gửi người, quá rộng)\"; 공항 không phải phạm trù rộng hơn hay hẹp hơn 우체국, mà là nơi khác cùng nhóm (B1).",
+   "sua": "Sửa nhãn ④ thành B1, hoặc thay ④ bằng nhiễu đúng B3/B2 (ví dụ 편의점 nếu muốn B1 khác, giữ ít nhất 2 chiến lược)."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 7,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Khung ghi \"khó\" nhưng địa điểm gợi bằng từ khóa trực tiếp \"편지를 ... 보내고 싶어요\" + \"주소\"; theo đòn bẩy nhóm 7–10 đây gần mức dễ.",
+   "sua": "Bỏ từ khóa thẳng 편지, dùng hai chi tiết kết hợp (ví dụ \"이 상자를 고향에 보내고 싶어요.\" / \"무게를 볼게요. 사천 원이에요.\")."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 8,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "③ 공원 ghi B4 \"nơi cùng nhóm đi chơi cuối tuần\"; B4 là phạm trù của chi tiết khác trong nội dung, hội thoại không có chi tiết nào về công viên. Thực chất ③ là B1, nên cả 3 nhiễu cùng B1 (vi phạm tối thiểu 2 chiến lược).",
+   "sua": "Sửa nhãn ③ thành B1 và đổi một nhiễu sang chiến lược khác, ví dụ ③ \"기차역\" (cũng mua vé \"두 장 주세요\", nhiễu gần theo từ khóa vé) hoặc ② \"극장\" nếu muốn B3; ghi nhãn đúng để đủ 2 chiến lược."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 9,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Khung \"khó\" nhưng \"통장을 만들고 싶어요\" là từ khóa trực tiếp của 은행; nhiễu 병원, 학교, 가게 khá xa.",
+   "sua": "Gợi qua hai chi tiết (ví dụ \"돈을 찾고 싶어요\" + \"번호표를 뽑고 기다리세요\" nếu trong trần) hoặc dùng nhiễu gần hơn như 우체국 (cũng gửi/rút tiền)."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 12,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Ba nhiễu ① 시간 ② 색깔 ④ 크기 đều ghi B1, chỉ một chiến lược (quy tắc tối thiểu 2 chiến lược khác nhau).",
+   "sua": "Thay một nhiễu bằng B2 hoặc B4, ví dụ ④ \"모자\" (B2, từ phụ trong nội dung) hoặc \"쇼핑\" (B3, quá rộng)."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 14,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Ba nhiễu ② 요일 ③ 시간 ④ 계절 đều ghi B1, chỉ một chiến lược.",
+   "sua": "Thay một nhiễu bằng B2/B4, ví dụ ③ \"내일\" (B2, từ phụ \"내일은 비가 올 거예요\") hoặc \"하늘\" (B2)."
+  },
+  {
+   "ma_muc": "H4",
+   "cau": 16,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Tranh ① và tranh ④ giống hệt nhau (khách cầm áo, nhân viên chỉ về phòng thử), chỉ khác MÀU áo (đỏ và xanh dương). Nếu đề in đen trắng, ảnh nén mất màu, hoặc thí sinh mù màu đỏ–xanh, ① và ④ không phân biệt được nên có hai tranh khớp (nguy cơ A2/H2).",
+   "sua": "Phân biệt bằng hình dạng thay vì màu: đổi lời đọc thành \"이 셔츠\" và ở tranh ① cho khách cầm QUẦN hoặc MŨ (J4 khác đồ vật rõ hình); hoặc nếu giữ màu, ghi rõ đề in màu và thêm khác biệt hình (áo kẻ sọc ở ①)."
+  },
+  {
+   "ma_muc": "H3",
+   "cau": 16,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Tranh ③ ghi \"Nhân vật: như tranh ① (chỉ có nhân viên nữ trong tranh, không có khách)\": tự mâu thuẫn trong cùng một trường, dễ làm mô hình vẽ thêm khách.",
+   "sua": "Ghi \"Nhân vật: chỉ nhân viên nữ như tranh ①; không có khách nam\"."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 20,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Khung \"khó\" nhưng đáp án ① \"남자는 열이 나고 머리가 아픕니다\" lặp gần nguyên văn lượt 1 \"머리가 아프고 열도 나요\"; không phải diễn đạt lại hay kết hợp hai lượt như đòn bẩy khó của nhóm 17–21, chỉ dựa vào độ dài.",
+   "sua": "Cho đáp án kết hợp hai lượt hoặc diễn đạt lại, ví dụ \"남자는 이틀 동안 회사에 가지 않습니다\" (kết hợp \"오늘과 내일은 회사에 가지 마세요\"), và đưa ① về nhiễu."
+  },
+  {
+   "ma_muc": "E1",
+   "cau": 21,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"저는 한국 친구에게 요리를 배우고 싶은데 같이 갈래요?\": \"같이 갈래요?\" thiếu điểm đến (đi đâu), câu sau mới nhắc \"친구 집\"; hơi gượng.",
+   "sua": "\"저는 한국 친구 집에 가서 요리를 배우는데 같이 갈래요?\" hoặc \"... 한국 친구 집에 요리를 배우러 가는데 같이 갈래요?\"."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 22,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Khung \"khó\" nhưng đáp án ④ \"물건은 오래 쓰는 것이 좋아요\" gần nguyên văn lượt cuối của nữ \"저는 좋은 물건을 오래 쓰는 게 좋아요\"; theo đòn bẩy nhóm 22–24 ý chính nói thẳng ở lượt cuối là mức dễ.",
+   "sua": "Bỏ câu nói thẳng ở lượt cuối, để nữ chỉ nêu lý do và quyết định (\"아직 잘 돼요... 돈이 많이 들어요. 그래서 안 바꿀 거예요\"), đáp án phải suy ra."
+  },
+  {
+   "ma_muc": "E1",
+   "cau": 23,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"아침을 먹으면 하루가 더 건강해요\": kết hợp \"하루가 건강하다\" không tự nhiên.",
+   "sua": "\"아침을 먹으면 더 건강해요\" hoặc \"하루를 건강하게 보낼 수 있어요\"."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 23,
+   "muc": "GHI CHÚ",
+   "mo_ta": "② \"점심을 많이 먹는 것이 좋아요\" ghi D1 (chi tiết đúng nhưng không phải ý chính), nhưng nội dung này trái với lời nữ (ăn trưa nhiều là hệ quả xấu), tức D3/D5.",
+   "sua": "Sửa nhãn ② thành D5 (dùng từ khóa 점심, suy ý sai)."
+  },
+  {
+   "ma_muc": "F4",
+   "cau": 24,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Cả ba câu 22–24 lặp một khuôn vai giới: nam muốn mua máy mới, bỏ bữa sáng, đi ăn tiệm; nữ tiết kiệm, ăn sáng, tự nấu cơm hộp (\"어젯밤에 반찬을 만들어서\"). Từng câu không sai nhưng cả nhóm gắn nữ với vai nội trợ, chăm lo, tiết kiệm.",
+   "sua": "Đổi chủ đề một câu (ví dụ câu 24) sang việc không mang tính nội trợ (đi xe đạp đi làm, học ngoại ngữ...), hoặc để nam là người mang cơm hộp và nữ nêu quan điểm khác."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 25,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhiễu ④ câu 25 \"대회에서 주는 음식을 소개하려고\" in trên đề cho biết cuộc thi có phát đồ ăn, gợi ý trực tiếp đáp án câu 26 ④ \"대회가 끝나면 물과 빵을 줍니다\".",
+   "sua": "Đổi ④ câu 25 thành E5 khác không chạm thông tin câu 26, ví dụ \"신청 장소를 알려 주려고\" hoặc \"공원 사무실을 소개하려고\"."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 25,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu trong thông báo \"이 대회는 가족이 함께 노래를 부릅니다\": chủ đề \"대회는\" không hợp với vị ngữ \"부릅니다\" (cuộc thi không hát); câu mẫu mực cần sửa.",
+   "sua": "\"이 대회에서는 가족이 함께 노래를 부릅니다.\" hoặc \"가족이 함께 노래를 부르는 대회입니다.\""
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 26,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "③ \"비가 오면 대회를 하지 않습니다\" có thể bảo vệ được: nếu mưa thì Chủ nhật này đúng là không tổ chức (dời sang tuần sau). Ý định nhiễu C7 'không hủy' nhưng câu chữ không nói 'hủy'.",
+   "sua": "Đổi ③ thành thông tin sai rõ, ví dụ \"비가 오면 대회는 토요일에 합니다\" hoặc \"비가 와도 대회를 합니다\"."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 26,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Khung \"khó\" nhưng đáp án ④ lặp gần nguyên văn \"대회가 끝나면 모든 분께 물과 빵을 드립니다\"; độ khó chỉ dựa vào độ dài.",
+   "sua": "Diễn đạt lại đáp án (ví dụ \"참가한 사람은 모두 먹을 것을 받습니다\")."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 29,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lượt cuối của nữ \"안경이 빨리 고쳐져서 정말 다행이에요\": kính chưa sửa xong nên sai thời (dùng -아서 nguyên nhân như việc đã xảy ra); thêm nữa bị động \"고쳐지다\" là ngữ pháp cấp 3 (B5).",
+   "sua": "\"빨리 고칠 수 있어서 정말 다행이에요.\""
+  },
+  {
+   "ma_muc": "B7",
+   "cau": 29,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"다리도 한쪽이 없어서\", \"안경 다리를 새로 바꿔야\": nghĩa \"càng kính\" của 다리 ít gặp ở cấp 1–2, khi nghe dễ hiểu là 'chân'. Không ảnh hưởng đáp án nhưng tăng tải không cần thiết.",
+   "sua": "Rút gọn thành \"안경이 깨졌어요. 고칠 수 있어요?\" / \"안경을 조금 바꿔야 해서 삼십 분쯤 걸려요\"."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 31,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Khung \"khó\" nhưng phạm trù 나이 lộ thẳng qua \"스무 살\", \"열여섯 살\" (từ khóa trực tiếp), theo đòn bẩy nhóm là dễ.",
+   "sua": "Chấp nhận hoặc đổi sang phạm trù phải khái quát (ví dụ 직업: \"저는 병원에서 일합니다. 형은 학생들을 가르칩니다.\")."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 32,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Ba nhiễu ① 요일 ② 날짜 ④ 계절 đều ghi B1, chỉ một chiến lược.",
+   "sua": "Thay một nhiễu bằng B2/B4, ví dụ ④ \"수업\" (B2, từ phụ trong nội dung)."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 33,
+   "muc": "GHI CHÚ",
+   "mo_ta": "④ 기분 ghi B4 (phạm trù của chi tiết khác), nhưng nội dung không có chi tiết nào về tâm trạng; thực chất là B1.",
+   "sua": "Sửa nhãn thành B1 và đổi một nhiễu khác sang B2/B4 để đủ 2 chiến lược (ví dụ ③ \"바람\" B2)."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 33,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Chủ đề thời tiết/mưa lặp ở câu 14 (đáp án 날씨, \"비가 올 거예요\"), 33 (đáp án 날씨, \"비가 옵니다\") và 38 (\"비가 올 겁니다\"); cùng từ khóa đáp án 날씨 ở 2 câu.",
+   "sua": "Đổi câu 33 sang phạm trù khác (ví dụ 음식, 가족) hoặc đổi bối cảnh câu 38 khỏi trời mưa."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 34,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Ba nhiễu ① 를 ③ 에 ④ 가 cùng F2 (một chiến lược); vốn khó tránh ở chỗ trống trợ từ.",
+   "sua": "Chấp nhận, hoặc thay ③ bằng \"하고\" (F1: đúng hình thức nối danh từ nhưng sai nghĩa) để có 2 chiến lược."
+  },
+  {
+   "ma_muc": "A9",
+   "cau": 35,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "\"어제 시험이 있었습니다. 그래서 밤에 공부를 ( ).\": thi hôm qua, 'vì vậy đêm học bài' khiến người đọc hiểu là học sau khi thi (đêm hôm qua), logic gượng; ghi chú soạn nói căn cứ \"어젯밤\" nhưng văn bản không có từ này.",
+   "sua": "\"오늘 아침에 시험이 있었습니다. 그래서 어젯밤에 공부를 ( ).\" (đáp án vẫn ③ 했습니다)."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 35,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhãn nhiễu sai định nghĩa: ① 합니다 ghi F5 \"sai thì\" (F5 là từ có trong đoạn nhưng sai vị trí), ② 할 겁니다 ghi F3 \"sai thì\" (F3 là sai quan hệ logic/liên từ). Cả hai thực chất là F2 (sai dạng chia).",
+   "sua": "Sửa nhãn ① và ② thành F2; ④ giữ F1."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 37,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 37 \"어제 시험을 봤습니다. 시험이 ( ) 어려웠습니다.\" cùng tình huống \"어제 시험\" với câu 35 trong cùng nhóm 34–39 (khung yêu cầu mỗi câu một tình huống khác nhau trong nhóm).",
+   "sua": "Đổi câu 37 sang tình huống khác, ví dụ \"이 식당은 음식이 ( ) 맛있습니다. 그래서 사람이 많습니다.\""
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 37,
+   "muc": "GHI CHÚ",
+   "mo_ta": "① 별로 ghi F3 \"cần phủ định đi kèm\": đây là sai hình thức kết hợp (F2), không phải sai quan hệ logic F3.",
+   "sua": "Sửa nhãn ① thành F2."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 36,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Ba nhiễu 은행, 학교, 병원 đều F1; 은행 và 병원 quá xa với \"배가 고픕니다... 밥을 먹습니다\" nên câu dễ hơn mức \"vừa\".",
+   "sua": "Thay một nhiễu bằng nơi gần hơn hoặc chiến lược khác, ví dụ \"시장\" (F4 gần nghĩa: có đồ ăn nhưng không phải nơi ngồi ăn)."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 39,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Ba nhiễu ① 가 ② 를 ③ 에 cùng F2 (một chiến lược).",
+   "sua": "Chấp nhận hoặc thay một nhiễu bằng \"도\" / \"의\"... vẫn F2; cách đa dạng: \"보다\" (F1 sai nghĩa)."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 40,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Bơi lội lặp ở câu 11 (\"수영을 자주 해요\"), 27–28 (học bơi, 수영장) và 40 (수영장 이용권).",
+   "sua": "Đổi vé câu 40 sang loại khác (vé xem phim, vé bảo tàng hư cấu...)."
+  },
+  {
+   "ma_muc": "A9",
+   "cau": 43,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"어제 오후에 친구 집에 갔습니다. 친구와 같이 점심을 만들어서 먹었습니다.\": đến buổi chiều rồi mới nấu bữa trưa hơi gượng.",
+   "sua": "Đổi \"오후\" thành \"오전\" (đáp án và nhiễu không đổi)."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 44,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Sinh nhật lặp ở câu 18 (quà sinh nhật bạn), 44 (sinh nhật em, mua quà) và 63–64 (thư mời sinh nhật); 18 và 44 cùng khuôn 'mua quà sinh nhật'.",
+   "sua": "Đổi câu 44 sang chủ đề khác (ví dụ đi bưu điện, dọn nhà)."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 47,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"지금은 노래를 칠 수 있어서 기쁩니다\": \"노래를 치다\" là cách nói khẩu ngữ, không chuẩn mực.",
+   "sua": "\"지금은 피아노로 노래를 칠 수 있어서 기쁩니다\" hoặc \"쉬운 노래를 칠 수 있어서\"."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 47,
+   "muc": "GHI CHÚ",
+   "mo_ta": "④ \"저는 피아노를 가르치는 사람이 되고 싶습니다\" ghi D4 (quá rộng), nhưng đây không rộng hơn ý chính mà là suy ý sai từ từ khóa (D5).",
+   "sua": "Sửa nhãn ④ thành D5, và đổi ③ (đang D5) sang D4 thật, ví dụ \"저는 음악을 좋아합니다\" (quá rộng)."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 48,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Khuôn 'lúc đầu khó, giờ vui/thích' lặp ở cả ba câu 46 (\"힘듭니다... 지금은... 재미있습니다\"), 47 (\"처음에는 힘들었지만 지금은... 기쁩니다\"), 48 (\"매일 힘듭니다. 하지만... 즐겁습니다\"), và còn ở 28, 53–54, 61–62, 69–70. Thí sinh đoán được 'đáp án = cảm xúc tích cực cuối đoạn' mà không cần hiểu, giảm phân loại.",
+   "sua": "Đổi ít nhất một câu trong 46–48 sang loại ý chính khác (mong muốn, quyết định, nhận xét không theo khuôn khó→vui), ví dụ câu 48 về quyết định chuyển nhà gần công ty."
+  },
+  {
+   "ma_muc": "F4",
+   "cau": 49,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đoạn 49–50: mẹ đi chợ cùng con và \"어머니가 맛있는 주스를 만들어 주셨습니다\"; một lần thì không sao, nhưng cùng chiều với khuôn vai nữ nội trợ ở 22–24.",
+   "sua": "Có thể đổi thành \"아버지가\" hoặc \"저와 어머니가 같이 주스를 만들었습니다\" (kiểm lại câu 50 ④)."
+  },
+  {
+   "ma_muc": "A9",
+   "cau": 51,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"하루에 물을 여덟 잔쯤 마시면 몸이 건강해집니다\": khẳng định sức khỏe tuyệt đối về con số 8 cốc là thông tin phổ biến nhưng không chắc chắn.",
+   "sua": "\"물을 자주 마시면 몸에 좋습니다\" hoặc thêm \"보통\" để giảm tính khẳng định."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 52,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Khung \"khó\" nhưng chỉ ① nhắc tới uống nước; ② 음식을 만드는 방법, ③ 건강에 좋은 운동, ④ 물을 사는 장소 đều xa nội dung, câu thành dễ. ③ ghi B3 nhưng 운동 không phải phạm trù rộng hơn mà là chủ đề khác (B1).",
+   "sua": "Dùng nhiễu gần hơn, ví dụ ② \"물이 많은 음식\" (B2/B4), ③ \"건강한 식사 방법\" (B3 gần), ④ \"물을 마시는 시간\" (B3 hẹp)."
+  },
+  {
+   "ma_muc": "E1",
+   "cau": 53,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đoạn 53–54 dùng \"노래의 말\" bốn lần (\"노래의 말을 잘 몰랐습니다\", \"노래의 말을 찾아서\"...) thay cho từ tự nhiên \"가사\"; cách nói này không tự nhiên, người học dễ bắt chước.",
+   "sua": "Dùng \"노래 가사\" (ghi vào từ ngoài trần nếu vượt, đoạn cho phép 2 từ) hoặc viết lại tránh khái niệm: \"노래에 모르는 말이 많았습니다... 인터넷에서 모르는 말을 찾았습니다\"."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 53,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Ba nhiễu liên từ đều F3 (một chiến lược); vốn khó tránh với chỗ trống liên từ.",
+   "sua": "Chấp nhận."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 55,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"물건을 집까지 가져다 줘서\": \"가져다주다\" là một từ trong từ điển chuẩn, viết liền.",
+   "sua": "\"가져다줘서\"."
+  },
+  {
+   "ma_muc": "A9",
+   "cau": 59,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đoạn 59–60: \"작은 학교에서 일합니다... 책을 정리합니다... 오후에는 학교에 오는 아이들에게 책을 읽어 줍니다\": công việc giống thư viện; ở trường thì trẻ đến trường là đương nhiên nên \"학교에 오는 아이들\" và \"오후에는\" gượng.",
+   "sua": "Đổi \"학교\" thành \"도서관\" trong đoạn và câu 60 (① \"저는 도서관에서 일합니다\"; ③ \"아이들은 아침에 도서관에 옵니다\")."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 60,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "③ \"아이들은 아침에 학교에 옵니다\" chỉ sai theo suy diễn; đoạn văn không nói trẻ không đến buổi sáng, và theo hiểu biết đời thường trẻ đến trường buổi sáng, nên ③ có thể bị cho là đúng.",
+   "sua": "Đổi bối cảnh sang 도서관 và ghi rõ \"오후 세 시에는 도서관에 오는 아이들에게...\", rồi ③ thành \"아이들은 아침에 도서관에 옵니다\"; hoặc thay ③ bằng thông tin sai rõ (\"저는 아이들과 같이 책을 정리합니다\")."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 60,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Khung \"khó\" nhưng đáp án ① \"저는 학교에서 일합니다\" lặp gần nguyên văn câu đầu đoạn \"집 근처 작은 학교에서 일합니다\"; theo đòn bẩy, lặp lại một câu là mức dễ.",
+   "sua": "Cho đáp án diễn đạt lại hoặc kết hợp hai câu, ví dụ \"저는 오전에 책을 정리하고 오후에 책을 읽어 줍니다\" (khi đó ② cần đổi)."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 60,
+   "muc": "GHI CHÚ",
+   "mo_ta": "② \"저는 오후에 책을 정리합니다\" ghi C2 \"đổi thời gian\"; đổi thời gian là C5.",
+   "sua": "Sửa nhãn ② thành C5 (kiểm lại tổ hợp để đủ 2 chiến lược: ② C5, ③ C5, ④ C3)."
+  },
+  {
+   "ma_muc": "A9",
+   "cau": 61,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"처음에는 손님이 말을 빨리 해서 잘 몰랐습니다. 그래서 ... 메뉴를 열심히 공부했습니다\": nguyên nhân (khách nói nhanh) và kết quả (học thực đơn) nối lỏng.",
+   "sua": "\"처음에는 메뉴 이름이 어려워서 잘 몰랐습니다. 그래서 ... 메뉴를 열심히 공부했습니다.\""
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 62,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Khung \"khó\" nhưng đáp án ① \"저는 방학에 커피숍에서 일합니다\" lặp gần nguyên văn câu đầu \"저는 방학에 커피숍에서 일을 합니다\".",
+   "sua": "Diễn đạt lại hoặc kết hợp hai câu, ví dụ \"저는 친구의 도움을 받아서 메뉴를 공부했습니다\" (khi đó kiểm ③ C1)."
+  },
+  {
+   "ma_muc": "A6",
+   "cau": 63,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Thư mời bạn bè dùng thân \"같이 저녁을 먹어요\" (해요체) nhưng ký \"수미 올림\" (khiêm nhường, dùng cho người trên) và câu \"제 생일입니다\" (합쇼체): mức lịch sự không nhất quán.",
+   "sua": "Ký \"수미가\" hoặc \"수미\"; giữ thân thư một mức (\"이번 주 금요일은 제 생일이에요. 같이 저녁을 먹어요.\")."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 64,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Ba nhiễu ① 일곱 시 ② 식당 ③ 토요일 đều C5, chỉ một chiến lược.",
+   "sua": "Đổi một nhiễu sang C4 hoặc C7, ví dụ ② \"파티에 선물을 꼭 가져가야 합니다\" (C4)."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 65,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu cuối đoạn \"음식에 따라 두는 곳이 다릅니다\": \"-에 따라\" là ngữ pháp cấp 3.",
+   "sua": "\"음식마다 두는 곳이 다릅니다.\""
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 65,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Ba nhiễu liên từ đều F3 (một chiến lược).",
+   "sua": "Chấp nhận."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 67,
+   "muc": "GHI CHÚ",
+   "mo_ta": "① \"값이 더 싼 신발을 살 수 있습니다\" ghi F5 (từ có trong đoạn), nhưng đoạn không có \"값/싼\"; đây là F1.",
+   "sua": "Sửa nhãn ① thành F1 (② cũng F1, ④ F7 vẫn đủ 2 chiến lược)."
+  },
+  {
+   "ma_muc": "E1",
+   "cau": 67,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"가게 안에서 몇 번 다녀 보는 것이 좋습니다\", \"오래 다녀도 힘들지 않습니다\": \"다니다\" trong cửa hàng không tự nhiên; \"불편한 곳이 없는지\" (-는지) ở ranh cấp 2–3.",
+   "sua": "\"가게 안에서 몇 번 걸어 보는 것이 좋습니다\", \"오래 걸어도 힘들지 않습니다\"; \"불편한 곳이 있으면 다른 신발을 신어 보세요\"."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 69,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "\"열심히 하면 할 수 있다는 것을 알았습니다\": \"-다는 것\" (dẫn gián tiếp rút gọn) là ngữ pháp cấp 3.",
+   "sua": "\"열심히 연습하면 저도 잘할 수 있습니다. 다음에는 더 잘하고 싶습니다.\""
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 70,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Ba nhiễu ① 일 등을 했습니다 ② 선생님은 연습을 도와주지 않았습니다 ④ 잠을 잘 잤습니다 đều C3 (trái nội dung), chỉ một chiến lược; câu 70 cần suy luận nhưng nhiễu đều phủ định đơn giản.",
+   "sua": "Đổi một nhiễu sang C7 hoặc C4, ví dụ ② \"저는 다음 대회에 나가지 않을 겁니다\" (C7 suy diễn sai)."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 59,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. ㉢ hợp nhất (sau câu đọc sách cho trẻ); ㉡ cũng gần được",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  }
+ ],
+ "quyet_dinh": []
+}

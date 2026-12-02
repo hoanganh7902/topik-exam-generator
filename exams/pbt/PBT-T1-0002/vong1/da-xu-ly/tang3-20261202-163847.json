@@ -1,0 +1,69 @@
+{
+ "da_kiem": [],
+ "loi": [
+  {
+   "ma_muc": "D3",
+   "cau": 7,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: '머리를 짧게 자르고 싶어요' một mình đã xác định 미용실, không cần ghép hai chi tiết; không đạt 'khó'.",
+   "sua": "Kịch bản: '여자 : 너무 길어서 좀 짧게 해 주세요. / 남자 : 네, 그럼 이쪽 거울 앞에 앉으세요.' Lượt 1 không nêu '머리', và '길다/짧게' cũng hợp với sửa quần áo (bẫy 옷 가게). Phải ghép thêm 'ngồi trước gương' mới ra 미용실. Giữ phương án ① 미용실 ② 옷 가게 ③ 병원 ④ 사진관."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 7,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Ba nhiễu cùng ghi B1, vi phạm yêu cầu ít nhất 2 chiến lược mỗi câu.",
+   "sua": "Sau khi sửa kịch bản như mục D3 câu 7, ghi lại nhãn: ② 옷 가게 'B2 (gắn với từ phụ 길다/짧게 trong hội thoại)'; ④ 사진관 'B2 (gắn với 거울 앞에 앉으세요)'; ③ 병원 'B1 (cũng là nơi phục vụ khách, có ghế ngồi)'. Đối chiếu mã họ B trong design-guide/pbt/chung.md khi ghi."
+  },
+  {
+   "ma_muc": "H3",
+   "cau": 16,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Tranh ③ bỏ mất khách nam nên bốn tranh không còn cùng nhân vật (trái mục 2.4 media-standard), và nhiễu đổi thành sai số người chứ không chỉ sai hành động J1.",
+   "sua": "Tranh ③ 'Nhân vật: như tranh ①'; 'Chi tiết cần đo: khách nam đứng ở giá treo áo, đang treo chiếc áo sơ mi xanh dương trở lại lên móc; nhân viên nữ đứng sau quầy tính tiền.' Nhãn giữ J1 (sai hành động: treo áo lại)."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 25,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: ② là mục đích cùng chủ đề khác nội dung (E1), không phải E4. ④ 'giờ tập hát' không có trong thông báo nên không phải E5. Nếu chỉ đổi nhãn thành E1 thì cả câu gần như chỉ có một chiến lược.",
+   "sua": "② đổi nhãn thành 'E1 (cùng chủ đề hát, khác nội dung)'. ④ đổi phương án thành '신청하는 곳을 알려 주려고' với nhãn 'E5 (chi tiết phụ có trong thông báo: 공원 사무실에서 신청)'. Dòng Nhiễu: ① E1; ② E1; ④ E5."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 29,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Trùng mục xet_lai A4 câu 29: 'đại hội' sót từ câu khác; '친구를 만나려고' là chi tiết phụ có trong hội thoại.",
+   "sua": "Dòng Nhiễu câu 29: '② E1; ③ E3 (hệ quả); ④ E5 (chi tiết phụ: hẹn bạn lúc 2 giờ)'. Câu 44 ①: 'C5 (đổi ngày: 내일 → 오늘)'."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 30,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đáp án '삼십 분쯤 걸립니다' lặp nguyên văn lời người nam, người nữ còn nhắc lại '삼십 분이요?'; không cần suy luận nên không đạt 'khó'.",
+   "sua": "Đáp án ② thành '안경은 삼십 분쯤 후에 찾을 수 있습니다.' Thí sinh phải ghép 'sửa mất 30 phút' với việc người nữ hỏi '그때까지 찾을 수 있어요?'. Cách này đồng thời xử lý D7 câu 30."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 30,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: ② '안경을 고치는 데…' và ③ '고치는 값은…' in sẵn chữ 'sửa', lộ đáp án câu 29 ① '안경을 고치려고' cho người chỉ đọc đề in.",
+   "sua": "① '여자는 어제 이 가게에 왔습니다.' (C5, đổi thời gian; bỏ '안경을 샀습니다' vì gợi ngược đáp án câu 29); ② '안경은 삼십 분쯤 후에 찾을 수 있습니다.'; ③ '돈은 카드로 낼 수 없습니다.' (C3); ④ giữ '여자는 오후 한 시에 친구를 만납니다.' (C5). Không còn chữ '고치다' trong các phương án câu 30."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 35,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Ba nhiễu đều ở thì quá khứ, chỉ đáp án không phải quá khứ; thấy '내일/지금부터' là loại được ngay. Một cơ chế, quá lộ cho câu 'khó'.",
+   "sua": "Phương án: ① '하지 않을 겁니다' (F3, phủ định mâu thuẫn '그래서'); ② '했습니다' (F2, sai thì với '지금부터'); ③ '할 겁니다' (đáp án, giữ vị trí ③); ④ '하고 싶지 않습니다' (F3, trái logic '시험이 있습니다. 그래서'). Hai nhiễu cùng thì tương lai/hiện tại buộc thí sinh xét logic '그래서'."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 62,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đáp án ① lặp gần nguyên văn câu 3 của đoạn; nhiễu ③ '손님이 메뉴를 공부했습니다' sai lộ. Thực chất là câu dễ, không đạt 'khó'.",
+   "sua": "① thành '친구가 제 메뉴 공부를 도와줬습니다.' (diễn đạt lại, đổi chủ ngữ); ③ thành '저는 혼자 메뉴를 공부했습니다.' (C3, trái chi tiết '친구에게 도움을 받아서', bẫy gần); giữ ② và ④."
+  }
+ ],
+ "quyet_dinh": []
+}

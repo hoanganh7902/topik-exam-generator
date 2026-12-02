@@ -16,7 +16,7 @@ Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). Căn cứ và ngu�
 | PDF | Đề, đáp án, script Nghe (`b8_build_pdf.py`) cho TOPIK I |
 | Evals vòng 2 | Phần máy đạt (`b9_check_media.py`); chưa nghe lại audio, chưa xem hết tranh, chưa kiểm phần Miwiz |
 | File cuối để xem | `ouput/<mã đề>/` (`b10_export_output.py`): `de-thi.pdf`, `dap-an.pdf`, `script-nghe.pdf`, `anh/`, `voice/` |
-| Miwiz | Bài học PDF đã thử thật: nội dung là đề thi, đáp án và script Nghe là tài liệu đính kèm, tiêu đề `[Mã đề] Đề tham khảo số N - <tiêu đề trong PDF>` (`skill/miwiz/`). **Chưa làm:** bộ thẻ cho đề và gắn vào bài học |
+| Miwiz | `PBT-T1-0001` đã số hóa (riêng tư, Kiến Thức › Inbox): bài học PDF (đề thi là nội dung; đáp án và script Nghe là tài liệu đính kèm) và bộ thẻ 70 thẻ cùng tên, có audio và hình, gắn vào bài (`skill/miwiz/`). Chưa nghe lại từng thẻ trên Miwiz |
 | IBT | Chưa hỗ trợ |
 
 Đề sau khi đạt evals vòng 1 đi thẳng sang tạo media; người dùng xem bản PDF cuối trong `ouput/` trước khi số hóa lên Miwiz.

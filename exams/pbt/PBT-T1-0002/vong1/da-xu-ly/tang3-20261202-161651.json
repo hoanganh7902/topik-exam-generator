@@ -1,0 +1,180 @@
+{
+ "da_kiem": [],
+ "loi": [
+  {
+   "ma_muc": "A4",
+   "cau": 8,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: ③ 공원 thực chất là B1 (cùng loại nơi vui chơi), không phải B4, nên cả ba nhiễu đều B1, vi phạm quy tắc ít nhất 2 chiến lược (chung.md mục ngưỡng, điểm 1).",
+   "sua": "Thay ③ 공원 bằng ③ 식당 và ghi nhãn B2 (từ '저녁' trong hội thoại gợi tới bữa tối). Phương án mới: ① 서점 ② 시장 ③ 식당 ④ 영화관. Ghi nhiễu: ① B1; ② B1; ③ B2."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 12,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Ba nhiễu đều B1, vi phạm ngưỡng ít nhất 2 chiến lược, trong khi các câu cùng dạng 31 và 33 của đề vẫn đạt được.",
+   "sua": "Thay ④ 크기 bằng ④ 옷 và ghi nhãn B4 (phạm trù của chi tiết khác: 모자 là đồ mặc, nhưng hội thoại hỏi về giá). Phương án: ① 시간 ② 색깔 ③ 값 ④ 옷. Khi giải độc lập ở bước evals cần kiểm tra lại rằng ④ không bảo vệ được."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 14,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Ba nhiễu đều B1, chỉ có một chiến lược.",
+   "sua": "Thay ② 요일 bằng ② 하늘 và ghi nhãn B2 (từ phụ '하늘이 맑고' có trong nội dung). Phương án: ① 날씨 ② 하늘 ③ 시간 ④ 계절. Ghi nhiễu: ② B2; ③ B1; ④ B1 (gần nhất)."
+  },
+  {
+   "ma_muc": "H4",
+   "cau": 16,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đề PBT in đen trắng, nên tranh ① và ④ chỉ khác màu áo (đỏ và xanh dương) sẽ không phân biệt được, dẫn tới hai tranh cùng khớp. Không thể dựa vào màu làm điểm phân biệt duy nhất.",
+   "sua": "Đổi chi tiết tranh ①: khách nam cầm một chiếc QUẦN dài (không phải áo sơ mi) trên tay, nhân viên nữ đứng cạnh giá đồ và chỉ về phía phòng thử. Nhãn: J4 (sai đồ vật: quần thay vì áo sơ mi ①). Tranh ②③④ giữ nguyên. Áo đúng ở ④ vẫn ghi xanh dương nhưng không dùng màu làm điểm phân biệt."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 20,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đáp án ① lặp gần nguyên văn lượt 1, nên câu chỉ khó nhờ độ dài, không đạt 'khó' theo đòn bẩy của nhóm 17–21 (diễn đạt lại hoặc kết hợp lượt).",
+   "sua": "Đổi đáp án ① thành '남자는 감기에 걸렸습니다.' Câu này phải nối triệu chứng của nam với chẩn đoán '감기예요' ở lượt của nữ, và từ 감기에 걸리다 ở cấp 1–2. Giữ ②③④."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 22,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đáp án ④ gần nguyên văn lượt cuối của nữ, đúng mức dễ theo đòn bẩy của nhóm 22–24, không hợp với khung 'khó'.",
+   "sua": "Đổi đáp án ④ thành '물건을 자주 바꾸지 않는 것이 좋아요.' Câu này diễn đạt lại và kết hợp '오래 쓰는 게 좋아요' với '새것이 나올 때마다 사면 돈이 많이 들어요'. Giữ ①②③ (① theo bản đã sửa ở A7 câu 22)."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 25,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: '이 대회는 가족이 함께 노래를 부릅니다' có chủ đề '대회는' không hợp với vị ngữ '부릅니다', là câu không chuẩn trong một thông báo mẫu.",
+   "sua": "Sửa thành '이 대회에서는 가족이 함께 노래를 부릅니다.' Sửa cả kịch bản [VOICE] và văn bản đề."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 25,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Nhiễu ④ '대회에서 주는 음식을 소개하려고' in trên đề cho biết cuộc thi có phát đồ ăn, tức là gợi ý trực tiếp đáp án câu 26 ④.",
+   "sua": "Thay ④ câu 25 bằng '노래 대회 결과를 알려 주려고' và ghi nhãn E1 (sai mục đích, sự kiện chưa diễn ra). Nhiễu này không chứa thông tin của câu 26."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 26,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: ③ '비가 오면 대회를 하지 않습니다' bảo vệ được: nếu mưa thì Chủ nhật này không tổ chức thật. Như vậy câu có hai đáp án tiềm năng.",
+   "sua": "Thay ③ bằng '비가 와도 대회는 이번 일요일에 합니다.' và ghi nhãn C3 (trái với '비가 오면 다음 주 일요일에 합니다')."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 29,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Kính chưa sửa xong mà nói '고쳐져서' như việc đã xảy ra, nên sai thời. Thêm vào đó bị động 고쳐지다 là ngữ pháp cấp 3, vượt trần.",
+   "sua": "Sửa lượt cuối của nữ thành '오늘 안경을 고칠 수 있어서 정말 다행이에요. 감사합니다.' Sửa chung với lượt 1 theo A9 câu 29."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 32,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Ba nhiễu đều B1, vi phạm ngưỡng ít nhất 2 chiến lược. Câu 31 và 33 trong cùng nhóm đều đã có B4, nên câu 32 cũng làm được.",
+   "sua": "Thay ② 날짜 bằng ② 공부 và ghi nhãn B4 (phạm trù của chi tiết khác: '수업'). Phương án: ① 요일 ② 공부 ③ 시간 ④ 계절. Ghi nhiễu: ① B1; ② B4; ④ B1."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 35,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Nhãn ① F5 và ② F3 sai định nghĩa: cả hai là sai dạng chia hoặc thì, tức F2.",
+   "sua": "Sau khi sửa đoạn thành '오늘 아침에 시험이 있었습니다. 그래서 어젯밤에 늦게까지 공부를 ( ).', ghi nhiễu: ① F2 (sai thì, hiện tại); ② F2 (sai thì, tương lai); ④ F1. Bỏ chú thích căn cứ cũ và ghi căn cứ: '어젯밤에'."
+  },
+  {
+   "ma_muc": "A9",
+   "cau": 35,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Cùng lỗi với mục A2/A9 câu 35 ở phần xét lại (logic thời gian, ghi chú dẫn '어젯밤' không có trong văn bản).",
+   "sua": "'오늘 아침에 시험이 있었습니다. 그래서 어젯밤에 늦게까지 공부를 ( ).' Đáp án giữ ③ 했습니다."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 37,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Câu 37 cùng tình huống 'thi' với câu 35 trong nhóm 34–39, vi phạm yêu cầu mỗi câu một tình huống (câu 35 sau khi sửa vẫn là tình huống thi).",
+   "sua": "Đổi câu 37 thành '지난 주말에 산에 갔습니다. 산이 ( ) 높아서 힘들었습니다.' Giữ ① 별로 ② 아주 ③ 아마 ④ 먼저, đáp án ② (① cần phủ định đi kèm; ③ không hợp thì quá khứ; ④ sai nghĩa)."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 48,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Khuôn 'lúc đầu khó, giờ vui' lặp ở 46, 47, 48 và cả 28, 53–54, 61–62, 69–70. Thí sinh có thể chọn 'cảm xúc tích cực cuối đoạn' mà không cần hiểu, nên khả năng phân loại giảm. Riêng nhóm 46–48 cả ba câu cùng khuôn là quá dày.",
+   "sua": "Viết lại câu 48 theo khuôn khác (vấn đề, rồi kế hoạch): '저는 지난달에 새 회사에서 일을 시작했습니다. 회사가 집에서 멀어서 아침마다 버스를 두 번 탑니다. 그래서 다음 달에 회사 근처로 이사하려고 합니다.' Phương án: ① 저는 회사 근처로 이사하고 싶습니다 (đáp án) ② 저는 버스 타는 것을 좋아합니다 (D3) ③ 저는 다른 회사를 찾고 싶습니다 (D5) ④ 저는 아침마다 버스를 두 번 탑니다 (D1, chi tiết đúng nhưng không phải ý chính). Giữ 46 và 47."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 52,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Khung 'khó' nhưng chỉ ① gần nội dung, ba nhiễu còn lại xa nên câu thành dễ. Nhãn ③ B3 cũng sai (운동 là chủ đề khác, B1).",
+   "sua": "Phương án mới: ① 물을 마시는 방법 (đáp án) ② 깨끗한 물을 만드는 방법 (B1, cùng chủ thể 물) ③ 아침에 일어나서 하는 일 (B2, chi tiết phụ '아침에 일어나서') ④ 물을 사는 장소 (B2). Không dùng 'ăn ít' trong nhiễu để khỏi lộ đáp án câu 51."
+  },
+  {
+   "ma_muc": "E1",
+   "cau": 53,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Cùng lỗi với A7/E1 câu 53 ở phần xét lại.",
+   "sua": "Thay '노래의 말' bằng '노래 가사' ở đoạn 53–54 và ở phương án ①③ câu 54; '지금은 말을 많이 압니다' sửa thành '지금은 가사를 많이 압니다'."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: ③ '아이들은 아침에 학교에 옵니다' không bị đoạn văn bác, mà theo hiểu biết thông thường thì đúng, nên có thể bị cho là đáp án.",
+   "sua": "Thay ③ bằng '아이들이 저에게 책을 읽어 줍니다.' và ghi nhãn C1 (đảo chủ thể). Sửa luôn nhãn ② thành C5 (đổi thời gian) thay vì C2."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đáp án ① lặp gần nguyên văn câu đầu đoạn, chỉ ở mức dễ, không hợp với khung 'khó'.",
+   "sua": "Đổi đáp án ① thành '저는 아침에는 책을 정리하고 오후에는 아이들에게 책을 읽어 줍니다.' Câu này kết hợp hai câu trong đoạn. Nó đi cùng ② '저는 오후에 책을 정리합니다' và ③ mới (C1), cả hai đều gần bề mặt nên tăng độ khó."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 62,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đáp án ① gần nguyên văn câu đầu đoạn, chỉ ở mức dễ.",
+   "sua": "Đổi đáp án ① thành '친구가 제 메뉴 공부를 도와줬습니다.' Câu này diễn đạt lại '친구에게 도움을 받아서 메뉴를 열심히 공부했습니다' bằng cách đổi góc nhìn 받다 thành 도와주다. Giữ ②③④; ③ '손님이 메뉴를 공부했습니다' là nhiễu gần."
+  },
+  {
+   "ma_muc": "A6",
+   "cau": 63,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Thiệp mời bạn bè dùng 해요체 ('같이 저녁을 먹어요') nhưng lại ký '올림' (khiêm nhường, dùng cho người trên) và có câu 합쇼체, nên mức lịch sự không nhất quán.",
+   "sua": "Lớp chữ [2]: '이번 주 금요일은 제 생일이에요.'; lớp chữ [7]: '수미가' (bỏ 올림). Giữ [3] '같이 저녁을 먹어요.'"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 64,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Ba nhiễu đều C5, chỉ có một chiến lược.",
+   "sua": "Thay ③ '파티는 토요일에 합니다' bằng '친구가 수미 씨를 생일 파티에 초대했습니다.' và ghi nhãn C1 (đảo chủ thể mời). Ghi nhiễu: ① C5; ② C5; ③ C1."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 70,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Ba nhiễu đều C3 phủ định đơn giản, chỉ một chiến lược, không hợp với dạng '알 수 있는 것' cần suy luận.",
+   "sua": "① '저는 대회에서 일 등을 해서 기뻤습니다.' (C7: ghép vế đúng 'vui' với nguyên nhân sai); ② giữ '선생님은 연습을 도와주지 않았습니다.' (C3); ④ '저는 대회에서 빨리 말했습니다.' (C5: đổi '천천히' thành '빨리'). Đáp án ③ giữ nguyên."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "F4",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[phân xử] Dạng 22–24 bắt buộc hỏi '여자의 중심 생각', nên người nữ luôn nêu quan điểm được hỏi; đó là do định dạng, không phải do gán vai. Ba quan điểm (dùng đồ lâu, ăn sáng, mang cơm hộp) là lựa chọn cá nhân về tiền và sức khỏe, không phải chăm sóc người khác hay việc nhà cho gia đình: nữ nấu cho chính mình. Người nam cũng không bị miêu tả tiêu cực. Mức khuôn mẫu nhẹ, không cần sửa đề. Khi soạn đề sau nên luân phiên để người nữ có quan điểm khác kiểu (ví dụ ủng hộ mua đồ mới, đi ăn ngoài)."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 59,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[phân xử] Đặt câu vào ㉡ thì '그 아이들' không có tiền ngữ: trước ㉡ chỉ nói về việc sắp xếp sách, chưa nhắc tới trẻ em. Vì vậy ㉡ bị loại chắc chắn về mặt ngữ pháp và mạch văn. Chỉ ㉢ vừa có tiền ngữ ('아이들에게 책을 읽어 줍니다') vừa dẫn được tới '그래서 저도 기쁩니다'. Đáp án duy nhất."
+  }
+ ]
+}

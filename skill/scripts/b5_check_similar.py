@@ -44,10 +44,37 @@ def parse_exam(dirpath):
     for f in sorted(glob.glob(os.path.join(dirpath, "de-nhap.md"))):
         t = open(f, encoding="utf-8").read()
         ms = list(CAU.finditer(t))
+        # Đoạn văn dùng chung của nhóm (nằm giữa tiêu đề "## Nhóm" và "### câu" đầu) phải được ghép
+        # vào nội dung từng câu của nhóm; nếu không, các câu chung đoạn chỉ còn dòng câu lệnh và
+        # bị báo trùng nhầm giữa các đề.
+        sec_starts = [h.start() for h in re.finditer(r"^## ", t, flags=re.M)]
+        sec_of = {}
+        for i, m in enumerate(ms):
+            sec_of[i] = max([s for s in sec_starts if s < m.start()], default=None)
+        passage = {}
+        for i, m in enumerate(ms):
+            s = sec_of[i]
+            if s is None or s in passage:
+                continue
+            seg = t[s:m.start()]
+            passage[s] = ""
+            if "**Đoạn văn" in seg:
+                seg = re.sub(r"^## .*$|^\*\*Câu lệnh:\*\*.*$|^\*\*Đoạn văn[^\n]*$|^---.*$", "", seg, flags=re.M)
+                passage[s] = seg.strip()
         for i, m in enumerate(ms):
             end = ms[i + 1].start() if i + 1 < len(ms) else len(t)
             body = t[m.end():end]
             body = re.split(r"^(?:---|## )", body, maxsplit=1, flags=re.M)[0]
+            if sec_of[i] is not None and passage.get(sec_of[i]):
+                body = passage[sec_of[i]] + "\n" + body
+            # hình dùng chung (khối [HÌNH] chỉ đặt ở câu đầu của nhóm, vd. 63–64): câu sau lấy lại chữ của hình
+            if "[HÌNH" not in body and sec_of[i] is not None:
+                s0 = sec_of[i]
+                nxt = [h for h in sec_starts if h > s0]
+                sec_txt = t[s0:(nxt[0] if nxt else len(t))]
+                blocks = re.findall(r"```\n(\[HÌNH.*?)```", sec_txt, flags=re.S)
+                if blocks:
+                    body = body + "\n" + "\n".join(blocks)
             da = DAP_AN.search(m.group(2))
             if not da:
                 continue
