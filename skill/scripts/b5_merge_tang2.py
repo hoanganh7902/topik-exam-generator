@@ -24,6 +24,9 @@ ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 CIRC = {"①": 1, "②": 2, "③": 3, "④": 4, "❶": 1, "❷": 2, "❸": 3, "❹": 4}
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+
 def load(p):
     with open(p, encoding="utf-8") as fh:
         return json.load(fh)
@@ -57,7 +60,13 @@ def main():
     G = {int(x["cau"]): x for x in load(a.giai).get("giai", [])}
     G2 = {int(x["cau"]): x for x in (load(a.giai2).get("giai", []) if a.giai2 else [])}
 
-    loi = list(D.get("loi", []))
+    # mục "mềm" (văn phong, nhãn mức khó/nhiễu, logic nhẹ) của người đọc nội dung chỉ ghi nhận, không chặn
+    from b5_merge_native_review import SOFT
+    loi = []
+    for x in D.get("loi", []):
+        if x.get("ma_muc") in SOFT and x.get("muc") == "CẢNH BÁO":
+            x = dict(x, muc="GHI CHÚ", mo_ta="[mềm] " + x.get("mo_ta", ""))
+        loi.append(x)
     can_lai = []
     for n in sorted(G):
         g = G[n]

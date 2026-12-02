@@ -13,7 +13,7 @@ Thư mục dự án: `/Users/jessikaa/MIWIZ/topik-exam-generator`. Đề: `PBT-T
 
 ### Câu cần giải
 
-7, 10, 16, 25, 29, 30, 35, 48, 52, 62
+29, 30, 53, 54
 
 ### Kết quả
 

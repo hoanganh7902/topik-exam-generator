@@ -242,6 +242,12 @@ def main():
         ch = next((x for (p, q), x in chia.items() if p <= n <= q), None)
         if ch and n in khung:
             muc = khung[n]["muc_kho"].strip()
+            # nhóm dùng chung một văn bản: độ dài là đòn bẩy của cả văn bản, so với mức khó CAO NHẤT trong nhóm
+            g = (khung[n].get("nhom_chung") or "").strip()
+            if g:
+                rk = {"dễ": 0, "vừa": 1, "khó": 2}
+                muc = max([khung[m]["muc_kho"].strip() for m in khung if (khung[m].get("nhom_chung") or "").strip() == g] or [muc],
+                          key=lambda x: rk.get(x, -1))
             bac = "dễ" if L <= ch[0] else ("khó" if L >= ch[1] else "vừa")
             if muc in ("dễ", "vừa", "khó") and bac != muc:
                 ghi.append(f"câu {n}: mức khó khung '{muc}', độ dài {L} chữ thuộc khoảng '{bac}' (kiểm các đòn bẩy khác ở vòng 2)")

@@ -33,8 +33,9 @@ def lines_of(g, c):
     if g["boki"]:
         q.append("<보기>")
         for x in g["boki"]:
-            opts = B.OPT.findall(x)
-            q.append("  ".join(f"{m} {t}" for m, t in opts) if opts else x)
+            if B.OPT.findall(x):      # dòng phương án mẫu của <보기> (❶ ② ③ ④) là đáp án: không đưa vào câu hỏi
+                continue
+            q.append(x)
     if g["passage"]:
         q.append("\n".join(g["passage"]))
     q.append(f"{c['n']}." + (f" {c['lenh']}" if c["lenh"] else ""))

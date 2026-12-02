@@ -18,6 +18,8 @@ Vai và quy tắc: skill/evals/vai/00-dieu-phoi.md, quy-tac-chung.md.
 import argparse, datetime, json, os, re, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from b5_merge_native_review import SOFT as SOFT_MUC
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 VAI = os.path.join(ROOT, "skill", "evals", "vai")
 MARK = "## NỘI DUNG GIAO VIỆC"
@@ -315,6 +317,11 @@ def gom(a):
                 continue
             if x.get("quyet_dinh") == "chấp nhận":
                 qd.append({"ma_muc": x["ma_muc"], "cau": x.get("cau"), "quyet_dinh": "chấp nhận", "ly_do": "[phân xử] " + x.get("ly_do", "")})
+            elif x.get("ma_muc") in SOFT_MUC:
+                qd.append({"ma_muc": x["ma_muc"], "cau": x.get("cau"), "quyet_dinh": "chấp nhận",
+                           "ly_do": "[phân xử; mục mềm, ghi nhận không chặn, nên sửa nếu tiện] " + x.get("ly_do", "") + " | " + x.get("sua", "")})
+                loi.append({"ma_muc": x["ma_muc"], "cau": x.get("cau"), "muc": "GHI CHÚ",
+                            "mo_ta": "[mềm] phân xử đề nghị sửa: " + x.get("ly_do", ""), "sua": x.get("sua", x.get("ly_do", ""))})
             else:
                 loi.append({"ma_muc": x["ma_muc"], "cau": x.get("cau"), "muc": "CHẶN",
                             "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: " + x.get("ly_do", ""), "sua": x.get("sua", x.get("ly_do", ""))})

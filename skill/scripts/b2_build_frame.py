@@ -277,6 +277,17 @@ def add_random_tier(level, rows, rng, keep=None):
         else:
             m = next(muc[sk])
             out.append(r + [m, hd, next(dap[sk]), do_dai_muc_tieu(chia, r[0], m)])
+    # Nhóm dùng chung một văn bản: độ dài là đòn bẩy của CẢ văn bản, nên mục tiêu độ dài của mọi câu trong
+    # nhóm lấy theo mức khó cao nhất của nhóm (tránh yêu cầu một đoạn vừa "dài" vừa "ngắn").
+    rk = {"dễ": 0, "vừa": 1, "khó": 2}
+    grp = {}
+    for i, r in enumerate(out):
+        if r[4] != "" and r[8] in rk:
+            grp.setdefault(r[4], []).append(i)
+    for g, idx in grp.items():
+        top = max((out[i][8] for i in idx), key=lambda x: rk[x])
+        for i in idx:
+            out[i][11] = do_dai_muc_tieu(chia, out[idx[0]][0], top)
     return out
 
 

@@ -421,6 +421,54 @@ class TestSimilar(unittest.TestCase):
             self.assertIn("không có gì để so", rep)
 
 
+# ---------------------------------------------------------------- b5_check_nhan, mục mềm
+class TestNhanVaMucMem(unittest.TestCase):
+    def test_nhan_mot_chien_luoc_bi_bao(self):
+        import b5_check_nhan as m
+        t = """
+### câu 7 (3점; khó; đáp án ①)
+
+① 가　② 나　③ 다　④ 라
+
+Nhiễu: ② B1; ③ B1; ④ B1.
+
+### câu 8 (3점; khó; đáp án ①)
+
+① 가　② 나　③ 다　④ 라
+
+Nhiễu: ② B1; ③ B3; ④ B1.
+"""
+        r = m.kiem(t)
+        self.assertEqual([x["cau"] for x in r], [7])
+        self.assertEqual(r[0]["muc"], "CẢNH BÁO")
+
+    def test_ho_F_chi_ghi_chu_va_nhan_cho_dap_an_dung_bi_bat(self):
+        import b5_check_nhan as m
+        t = """
+### câu 34 (2점; vừa; đáp án ②)
+
+① 를　② 로　③ 에　④ 가
+
+Nhiễu: ① F2; ③ F2; ④ F2.
+
+### câu 35 (2점; vừa; đáp án ②)
+
+① 가　② 나　③ 다　④ 라
+
+Nhiễu: ① B1; ② B3; ④ B1.
+"""
+        r = {x["cau"]: x for x in m.kiem(t)}
+        self.assertEqual(r[34]["muc"], "GHI CHÚ")
+        self.assertIn("đáp án đúng", r[35]["mo_ta"])
+
+    def test_muc_mem_khong_thanh_CHAN(self):
+        from b5_merge_native_review import SOFT
+        for ma in ("A7", "D3", "D5", "A4"):
+            self.assertIn(ma, SOFT)
+        for ma in ("A2", "A3", "A5", "B5", "D7", "F4"):
+            self.assertNotIn(ma, SOFT)
+
+
 # ---------------------------------------------------------------- b5_run_evals
 MINI = """
 ## Nhóm 31–33
@@ -656,11 +704,18 @@ class TestBuildFrame(unittest.TestCase):
         self.assertIn("do_dai_muc_tieu", rows[0])
         tien_to = {"dễ": "ngắn", "vừa": "vừa", "khó": "dài"}
         dem = 0
+        rk = {"dễ": 0, "vừa": 1, "khó": 2}
         for r in rows:
             v = r["do_dai_muc_tieu"]
             if v:
                 dem += 1
-                self.assertTrue(v.startswith(tien_to[r["muc_kho"]]), (r["so_cau"], r["muc_kho"], v))
+                muc = r["muc_kho"]
+                if r["nhom_chung"]:   # nhóm chung một văn bản: lấy theo mức khó cao nhất của nhóm
+                    muc = max((x["muc_kho"] for x in rows if x["nhom_chung"] == r["nhom_chung"]), key=lambda m: rk[m])
+                self.assertTrue(v.startswith(tien_to[muc]), (r["so_cau"], muc, v))
+        # mọi câu trong cùng nhóm chung có cùng mục tiêu độ dài
+        for g in {r["nhom_chung"] for r in rows if r["nhom_chung"]}:
+            self.assertEqual(len({r["do_dai_muc_tieu"] for r in rows if r["nhom_chung"] == g}), 1, g)
         self.assertGreater(dem, 30)  # nhiều nhóm có khoảng chia, gồm cả bảng nhóm 49–70
 
     def test_nhom_bang_49_70_cung_co_muc_tieu(self):
@@ -1219,6 +1274,16 @@ class TestBuildDeck(unittest.TestCase):
         self.assertIn("저는 ( ㉠ ) 갑니다.", q)
         self.assertIn("59. 맞지 않는 것", q)          # thẻ <u> bị bỏ
         self.assertNotIn("<u>", q)
+
+    def test_boki_bo_dong_phuong_an_mau(self):
+        import b10_build_deck as D
+        g = dict(a=1, b=4, lenh="고르십시오.", boki=["가 : 우산이에요?", "나 : ____", "❶ 네, 우산이에요.  ② 네, 우산이 많아요.  ③ 아니요  ④ 아니요, 작아요."], passage=[])
+        c = dict(n=1, lenh="", stem=[], opts=[], imgs=[], voice=[])
+        q = D.lines_of(g, c)
+        self.assertIn("가 : 우산이에요?", q)
+        self.assertIn("나 : ____", q)
+        self.assertNotIn("❶", q)                      # phương án mẫu là đáp án, không đưa vào câu hỏi
+        self.assertNotIn("우산이 많아요", q)
 
     def test_tieu_de_bai_hoc_bat_buoc_dung_cau_truc(self):
         import re

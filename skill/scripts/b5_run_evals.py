@@ -29,6 +29,7 @@ rồi báo pass là đủ). tang3.json có thể kèm  "ky_duyet": {"nguoi":"...
 import argparse, datetime, hashlib, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 BD = "<!-- BẮT ĐẦU TỰ SINH -->"
 CAU = re.compile(r"^###\s+câu\s+(\d+)", re.M)
@@ -244,6 +245,18 @@ def tang1(d, root, ma_de):
         info.append(("Kiểm bổ sung (ngày–thứ, tổng điểm, cấm nội dung, voice, trùng đề thật)",
                      f"{sum(x['muc'] == 'CHẶN' for x in ex)} CHẶN, {sum(x['muc'] == 'CẢNH BÁO' for x in ex)} CẢNH BÁO, "
                      f"{sum(x['muc'] == 'GHI CHÚ' for x in ex)} ghi chú"))
+    # hình thức dòng "Nhiễu:" (số chiến lược, nhãn đúng phương án): script làm, tầng 2 không kiểm lại
+    pn = subprocess.run([sys.executable, os.path.join(HERE, "b5_check_nhan.py"), ma_de, "--json"] + extra, capture_output=True, text=True)
+    try:
+        nh = json.loads(pn.stdout)
+    except ValueError:
+        nh = None
+    if nh is None:
+        info.append(("Hình thức dòng Nhiễu", "BỎ QUA (script lỗi)"))
+    else:
+        for x in nh:
+            items.append(issue(x["ma_muc"], x["cau"], x["muc"], x["mo_ta"], 1, x.get("sua")))
+        info.append(("Hình thức dòng Nhiễu", f"{sum(x['muc'] == 'CẢNH BÁO' for x in nh)} CẢNH BÁO, {sum(x['muc'] == 'GHI CHÚ' for x in nh)} ghi chú"))
     return items, info
 
 
@@ -357,6 +370,13 @@ def main():
     hist = load_json(hp, [])
     st = {} if a.ep_tat_ca else load_json(stp, {})
     st.setdefault("cau", {}); st.setdefault("loi", {"2": [], "3": []}); st.setdefault("qd", {})
+    # chuyển lỗi CHẶN cũ thuộc mục mềm (sinh trước khi có quy tắc mục cứng/mềm, 2026-12-02) thành GHI CHÚ
+    from b5_merge_native_review import SOFT
+    for t in ("2", "3"):
+        for x in st["loi"].get(t, []):
+            if x.get("muc") == "CHẶN" and x.get("ma_muc") in SOFT and "yêu cầu sửa CẢNH BÁO" in x.get("mo_ta", ""):
+                x["muc"] = "GHI CHÚ"
+                x["mo_ta"] = "[mềm] " + x["mo_ta"]
     raw = open(dp, encoding="utf-8").read()
     hashes = hash_cau(raw)
     # câu đổi nội dung -> xóa kết quả cũ của câu đó ở mọi tầng

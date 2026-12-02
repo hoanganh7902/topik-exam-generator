@@ -24,6 +24,8 @@ Ba tầng chạy **cùng một đợt** (`b5_round.py`): tầng 1 chạy ngay đ
 - **CẢNH BÁO:** người duyệt phải đọc và ghi quyết định (sửa hoặc chấp nhận kèm lý do).
 - **GHI CHÚ:** thông tin để tham khảo, không cần xử lý.
 
+**Mục cứng và mục mềm (2026-12-02):** các mục A4, A6, A7, A9, D3, D5, E1, G9, J4 là mục **mềm**: người duyệt đề nghị sửa thì ghi vào báo cáo ở mức GHI CHÚ, không chặn vòng 1. Hình thức dòng "Nhiễu:" (D5 về số chiến lược) do `b5_check_nhan.py` kiểm ở tầng 1. D3 so độ dài với mức khó cao nhất của nhóm dùng chung một văn bản. Xem `vai/quy-tac-chung.md` quy tắc 13–16.
+
 ### 0.3 Kết quả trả ra: một báo cáo tổng hợp gửi bước 4
 
 Output duy nhất của vòng 1 là **`exams/pbt/<mã>/bao-cao-vong1.md`** (do `b5_run_evals.py` gom từ cả ba tầng), gửi lại **bước 4** để sửa nội dung các câu chưa pass. Nội dung báo cáo, theo thứ tự:

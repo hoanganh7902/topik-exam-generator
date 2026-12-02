@@ -27,6 +27,13 @@ ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 MUC_RANK = {"GHI CHÚ": 0, "CẢNH BÁO": 1, "CHẶN": 2}
 
 
+# Mã mục "mềm": văn phong, mức khó thực so với nhãn khung, nhãn nhiễu, logic đời thường nhẹ, hình thức nhiễu.
+# Người duyệt ảo yêu cầu sửa các mục này thì GHI NHẬN (GHI CHÚ, không chặn); chỉ mã "cứng" (đáp án, ngữ pháp sai, vượt
+# trình độ, định kiến, lộ đáp án...) mới thành CHẶN. Lý do: không có ngưỡng thì mỗi lượt người duyệt lại nêu thêm góp ý văn phong
+# và bản nháp không bao giờ hội tụ (kinh nghiệm PBT-T1-0002, 2026-12-02).
+SOFT = {"A4", "A6", "A7", "A9", "D3", "D5", "E1", "E4", "J4", "G9", "H3", "G8", "B3", "B4"}
+
+
 def load(p):
     with open(p, encoding="utf-8") as fh:
         return json.load(fh)
@@ -73,6 +80,10 @@ def main():
                 continue
         if final == "chấp nhận":
             chap_nhan.append({"ma_muc": k[0], "cau": k[1], "quyet_dinh": "chấp nhận", "ly_do": "[người duyệt ảo] " + ly_do})
+        elif final == "sửa" and k[0] in SOFT:
+            chap_nhan.append({"ma_muc": k[0], "cau": k[1], "quyet_dinh": "chấp nhận",
+                              "ly_do": "[mục mềm, ghi nhận không chặn; nên sửa nếu tiện] " + ly_do})
+            loi_chot.append({"ma_muc": k[0], "cau": k[1], "muc": "GHI CHÚ", "mo_ta": f"[mềm] người duyệt đề nghị sửa: {ly_do}", "sua": ly_do})
         elif final == "sửa":
             loi_chot.append({"ma_muc": k[0], "cau": k[1], "muc": "CHẶN",
                              "mo_ta": f"người duyệt ảo yêu cầu sửa CẢNH BÁO: {ly_do}", "sua": ly_do})
@@ -84,7 +95,8 @@ def main():
         xa, xb = la.get(k), lb.get(k)
         if xa and xb:
             hi = max((xa, xb), key=lambda z: MUC_RANK.get(z.get("muc"), 0))
-            loi_chot.append({"ma_muc": k[0], "cau": k[1], "muc": hi["muc"], "mo_ta": hi["mo_ta"] + " [A và B cùng nêu]",
+            muc_hi = "GHI CHÚ" if (k[0] in SOFT and hi["muc"] == "CẢNH BÁO") else hi["muc"]
+            loi_chot.append({"ma_muc": k[0], "cau": k[1], "muc": muc_hi, "mo_ta": hi["mo_ta"] + " [A và B cùng nêu]",
                              "sua": hi.get("sua", "")})
         else:
             x = xa or xb
@@ -92,7 +104,8 @@ def main():
                 continue  # chỉ là ghi chú của một người: bỏ qua
             if k in c_xl:
                 if c_xl[k].get("y_kien") == "đồng ý":
-                    loi_chot.append({"ma_muc": k[0], "cau": k[1], "muc": x["muc"],
+                    loi_chot.append({"ma_muc": k[0], "cau": k[1],
+                                     "muc": "GHI CHÚ" if (k[0] in SOFT and x["muc"] == "CẢNH BÁO") else x["muc"],
                                      "mo_ta": x["mo_ta"] + f" [{'A' if xa else 'B'} nêu, người phân xử đồng ý]", "sua": x.get("sua", "")})
             else:
                 bat_dong.append({"loai": "loi", "ma_muc": k[0], "cau": k[1], "nguoi_neu": "A" if xa else "B", "loi": x})
