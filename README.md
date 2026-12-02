@@ -2,7 +2,7 @@
 
 Skill và bộ công cụ Python hỗ trợ soạn đề tham khảo TOPIK theo cấu trúc PBT, sử dụng kho từ vựng theo cấp và quy trình kiểm tra nhiều tầng. Các script hỗ trợ dựng khung, gợi ý từ và kiểm lỗi; nội dung câu hỏi được soạn và duyệt theo design-guide.
 
-Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). Căn cứ và nguồn đối chiếu: [SOURCES.md](SOURCES.md).
+Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). **Các quy tắc người dùng đã chốt (làm việc, số hóa Miwiz, bảo mật): [CLAUDE.md](CLAUDE.md), đọc trước khi làm.** Căn cứ và nguồn đối chiếu: [SOURCES.md](SOURCES.md).
 
 ## Phạm vi và trạng thái (cập nhật 2026-12-02)
 

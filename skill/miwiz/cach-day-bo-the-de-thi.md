@@ -24,8 +24,8 @@
 
 ## Sửa câu hỏi của thẻ đã tạo
 
-Khi `bo-the.json` được sinh lại và câu hỏi đổi (đã xảy ra 2026-12-02: bỏ dòng phương án mẫu ❶②③④ khỏi `<보기>`), sửa thẻ có sẵn bằng `deck-exam-fix-questions.spec.ts` (cần `DECK_URL`, `DECK_JSON` mới, `OLD_JSON` bản cũ; chỉ đổi ô câu hỏi, giữ đáp án, audio, ảnh; dừng nếu thẻ ở vị trí N không phải câu N). Nút lưu của form sửa là "Cập nhật".
+Khi `bo-the-nghe.json` hoặc `bo-the-doc.json` được sinh lại và câu hỏi đổi (đã xảy ra 2026-12-02: bỏ dòng phương án mẫu ❶②③④ khỏi `<보기>`), sửa thẻ có sẵn bằng `deck-exam-fix-questions.spec.ts` (cần `DECK_URL`, `DECK_JSON` mới, `OLD_JSON` bản cũ để đối chiếu, giữ bản cũ trước khi sinh lại; chỉ đổi ô câu hỏi, giữ đáp án, audio, ảnh; dừng nếu thẻ ở vị trí N không phải câu N). Nút lưu của form sửa là "Cập nhật".
 
 ## Đã kiểm trên Miwiz
 
-Đã kiểm lại cả hai bộ sau khi tạo (Nghe 30/30 đạt, Đọc 39/40 và 1 cảnh báo nhầm ở câu 47)  (câu hỏi, đáp án, loại thẻ, audio, ảnh khớp `bo-the.json`; đáp án không nằm trong câu hỏi). Bộ thẻ có 70 thẻ (68 "Trắc nghiệm", 2 "Trắc nghiệm hình ảnh"); mở thử câu 1 (có audio), câu 15 (4 ảnh và audio), câu 40 (có ảnh). Bài học hiện ở "Bộ thẻ liên quan" với 70 thẻ. **Chưa kiểm:** nghe thử audio từng thẻ trên Miwiz (chỉ kiểm có tệp đính kèm), giao diện học trên điện thoại.
+Đã kiểm lại cả hai bộ sau khi tạo (Nghe 30/30 đạt, Đọc 39/40 và 1 cảnh báo nhầm ở câu 47; câu hỏi, đáp án, loại thẻ, audio, ảnh khớp `bo-the.json`; đáp án không nằm trong câu hỏi). Bộ thẻ có 70 thẻ (68 "Trắc nghiệm", 2 "Trắc nghiệm hình ảnh"); mở thử câu 1 (có audio), câu 15 (4 ảnh và audio), câu 40 (có ảnh). Bài học hiện ở "Bộ thẻ liên quan" với 70 thẻ. **Chưa kiểm:** nghe thử audio từng thẻ trên Miwiz (chỉ kiểm có tệp đính kèm), giao diện học trên điện thoại.

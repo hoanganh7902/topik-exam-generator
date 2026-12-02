@@ -46,8 +46,9 @@ def key(x):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ma_de")
-    ap.add_argument("--a", required=True)
-    ap.add_argument("--b", required=True)
+    ap.add_argument("--a", default=None)
+    ap.add_argument("--b", default=None)
+    ap.add_argument("--chia", default=None, help="chia.json: bản A, B duyệt các câu riêng (lượt lớn chia Nghe/Đọc)")
     ap.add_argument("--c", default=None)
     ap.add_argument("--so-de", default=None)
     a = ap.parse_args()
@@ -56,7 +57,9 @@ def main():
     vd = os.path.join(d, "vong1")
     nd = os.path.join(vd, "nguoi-duyet-ao")
     os.makedirs(nd, exist_ok=True)
-    A, B = load(a.a), load(a.b)
+    A, B = (load(a.a) if a.a else {}), (load(a.b) if a.b else {})
+    chia = load(a.chia) if a.chia else None
+    rieng = bool(chia and chia.get("chia"))   # mỗi bản duyệt phần câu riêng
     C = load(a.c) if a.c else None
     c_qd = {key(x): x for x in (C or {}).get("quyet_dinh", [])}
     c_xl = {key(x): x for x in (C or {}).get("xet_lai", [])}
@@ -71,6 +74,9 @@ def main():
         da, db = (xa or {}).get("quyet_dinh"), (xb or {}).get("quyet_dinh")
         if xa and xb and da == db:
             final, ly_do = da, f"{xa.get('ly_do', '')} / {xb.get('ly_do', '')}"
+        elif rieng and (xa is None) != (xb is None):
+            x1 = xa or xb
+            final, ly_do = x1.get("quyet_dinh"), x1.get("ly_do", "") + (" (A)" if xa else " (B)")
         else:
             if k in c_qd:  # người phân xử: đa số 2/3
                 final = c_qd[k].get("quyet_dinh")
@@ -102,6 +108,10 @@ def main():
             x = xa or xb
             if MUC_RANK.get(x.get("muc"), 0) == 0:
                 continue  # chỉ là ghi chú của một người: bỏ qua
+            if k[0] in SOFT and x.get("muc") == "CẢNH BÁO":
+                loi_chot.append({"ma_muc": k[0], "cau": k[1], "muc": "GHI CHÚ",
+                                 "mo_ta": "[mềm] " + x["mo_ta"] + f" [{'A' if xa else 'B'} nêu]", "sua": x.get("sua", "")})
+                continue  # mục mềm một người nêu: ghi nhận, không cần người phân xử
             if k in c_xl:
                 if c_xl[k].get("y_kien") == "đồng ý":
                     loi_chot.append({"ma_muc": k[0], "cau": k[1],
@@ -116,7 +126,14 @@ def main():
         print(f"Có {len(bat_dong)} điểm bất đồng, chưa ghi tang3.json. Giao người phân xử xem: {p}")
         sys.exit(3)
 
-    da_kiem = sorted(set(A.get("da_kiem", [])) & set(B.get("da_kiem", [])))
+    if rieng:
+        da_kiem = sorted({n for n in chia.get("A", []) if n in set(A.get("da_kiem", []))}
+                         | {n for n in chia.get("B", []) if n in set(B.get("da_kiem", []))})
+        thieu = sorted(set(chia.get("A", [])) - set(A.get("da_kiem", [])) | set(chia.get("B", [])) - set(B.get("da_kiem", [])))
+        if thieu:
+            print("Câu được giao nhưng người duyệt chưa đọc:", ",".join(map(str, thieu)))
+    else:
+        da_kiem = sorted(set(A.get("da_kiem", [])) & set(B.get("da_kiem", [])))
     chan = [x for x in loi_chot if x["muc"] == "CHẶN"]
     kl = "không đạt" if chan else "đạt"
     out = {"da_kiem": da_kiem, "loi": loi_chot, "quyet_dinh": chap_nhan,

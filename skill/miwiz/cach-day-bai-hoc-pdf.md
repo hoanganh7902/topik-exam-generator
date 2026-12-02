@@ -1,6 +1,6 @@
 # Cách đẩy bài học dạng PDF lên Miwiz
 
-Đã thử thật trên miwiz.net ngày 2026-12-02 bằng tài khoản của người dùng. Bài thử: <https://miwiz.net/thu-de-tham-khao-topik-i-dap-an-pdf-56170> (chế độ "Chỉ mình tôi", nội dung là `dap-an.pdf` của đề PBT-T1-0001).
+Đã thử thật trên miwiz.net ngày 2026-12-02 bằng tài khoản của người dùng (bài thử đã xóa; bài thật ở mục 6).
 
 ## 1. Miwiz hỗ trợ gì
 
@@ -67,7 +67,7 @@ LESSON_URL=<link bài học> LESSON_DECK_NAME="<đúng tên bộ thẻ>" \
 npx playwright test tests/lesson-create.spec.ts --project=chromium
 ```
 
-Chưa thử bước gắn bộ thẻ trên bài PDF (đã thử tạo bài PDF, chưa tạo bộ thẻ nào).
+Đã thử thật 2026-12-02: gắn hai bộ thẻ (Nghe, Đọc) vào bài PDF, mục "Bộ thẻ liên quan" hiện 2 bộ. **Sau khi gắn luôn chạy `lesson-visibility.spec.ts`** (bài từng tự chuyển sang "Công khai" sau lần lưu này); xem `cach-day-bo-the-de-thi.md`.
 
 ## 5. Cách làm thủ công (nếu không dùng script)
 
@@ -77,9 +77,9 @@ Chưa thử bước gắn bộ thẻ trên bài PDF (đã thử tạo bài PDF, 
 4. Ở mục **Tài liệu đính kèm**, bấm **Thêm file**, chọn `dap-an.pdf` và `script-nghe.pdf`; bộ đếm phải thành 2/10.
 5. Bấm **Hoàn tất**, mở bài vừa tạo kiểm tra các trang PDF hiện đủ.
 
-## 6. Việc cần người dùng kiểm hoặc quyết
+## 6. Bài đã đẩy thật và việc còn mở
 
-- Bài thử `[THỬ] Đề tham khảo TOPIK I - Đáp án (PDF)` ở Kiến Thức › Inbox (riêng tư) hiện có nội dung `de-thi.pdf` và 2 tệp đính kèm, **tiêu đề còn theo kiểu cũ** (chưa đổi sang quy tắc mục 2). Xóa khi không cần. Hai lần dò giao diện đầu có thể đã để lại bản nháp tự lưu `[THỬ] Đề tham khảo TOPIK I - đáp án (xóa được)` cùng chỗ; mình không liệt kê được bài riêng tư nên chưa xác minh.
+- Đã đẩy thật: `[PBT-T1-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK I` (Kiến Thức › Inbox, "Chỉ mình tôi"): https://miwiz.net/pbt-t1-0001-de-tham-khao-so-1-hangugeoneungryeogsiheom-topik-i-56173 , nội dung `de-thi.pdf` (15 trang, 6,7 MB), tài liệu đính kèm `dap-an.pdf` và `script-nghe.pdf`, hai bộ thẻ Nghe và Đọc. Các bài và bộ thẻ thử đã xóa.
 - Chưa biết giới hạn dung lượng và số trang của PDF trên Miwiz (đã đạt với 6,7 MB, 15 trang).
-- Chưa thử gắn bộ thẻ vào bài PDF.
+- Xóa bản thử: `delete-test-items.spec.ts` (chỉ xóa mục có tiền tố "[THỬ"; kiểm tên trên chính trang mục đó). Chỉnh chế độ hiển thị: `lesson-visibility.spec.ts`.
 - Miwiz đổi giao diện thì phải sửa selector trong spec: liên kết "Thay thế nội dung bằng PDF", ô `input[type=file][accept="application/pdf"]`, ô tải nhiều tệp `input[type=file][multiple]`, bộ đếm "Thêm file (n/10)".

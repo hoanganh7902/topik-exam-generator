@@ -36,7 +36,7 @@ Bảy loại thẻ script hỗ trợ (`type` = số loại):
 | 6 | Sắp xếp | `question`, `steps[]` | liệt kê các bước theo thứ tự ĐÚNG |
 | 7 | Xếp từ | `question`, `sentence` | nhập câu đầy đủ, hệ thống tự tách từ |
 
-Loại 8 (trắc nghiệm hình ảnh) và thẻ có audio **chưa hỗ trợ** (cần upload tệp). Trường `giai_thich` (mọi loại) hoặc `note` (loại 1, 3) được điền vào "Thêm giải thích". Các trường khác (`bloom`, `sources`...) script bỏ qua.
+Loại 8 (trắc nghiệm hình ảnh), thẻ có ảnh hoặc audio: script này **không hỗ trợ**; dùng `tests/deck-exam-create.spec.ts` (bộ thẻ của đề thi, xem `cach-day-bo-the-de-thi.md`). Trường `giai_thich` (mọi loại) hoặc `note` (loại 1, 3) được điền vào "Thêm giải thích". Các trường khác (`bloom`, `sources`...) script bỏ qua.
 
 Chạy (trong `skill/miwiz/automation`):
 

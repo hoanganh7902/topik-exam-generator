@@ -69,6 +69,6 @@ Dùng công cụ Write ghi JSON (UTF-8) tại `{KET_QUA_JSON}`:
 ```
 
 - `da_kiem`: liệt kê đủ các câu trong danh sách bạn đã đọc.
-- `quyet_dinh`: đủ MỌI CẢNH BÁO trong bảng mục 3 của gói duyệt (cùng `ma_muc` và `cau` như bảng; cấp đề thì `cau`: null).
+- `quyet_dinh`: đủ mọi CẢNH BÁO trong bảng mục 3 của gói duyệt **có câu nằm trong danh sách "Câu cần duyệt" của bạn** (cùng `ma_muc` và `cau` như bảng). Khi bạn chỉ được giao một phần của đề (Nghe hoặc Đọc), bỏ qua CẢNH BÁO của câu ngoài phần mình; CẢNH BÁO cấp đề (`cau`: null) do bản A quyết, bản B bỏ qua. Khi cả hai bản cùng được giao mọi câu thì quyết đủ tất cả như trước.
 - `loi`: chỉ lỗi bạn thật sự thấy (mã mục A, B, C, D, E, F, G, H theo `skill/evals/evals-vong1.md`).
 - Trả lời cuối (ngắn): đã ghi file chưa, số lỗi CHẶN, số CẢNH BÁO bạn cho `sửa`, kết luận.

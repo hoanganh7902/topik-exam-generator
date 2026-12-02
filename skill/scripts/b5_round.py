@@ -248,12 +248,20 @@ def chuan_bi(a):
     if trich:
         print(f"(Lượt sửa: dùng bản trích vong1/luot/de-trich.md cho vai đọc nội dung và duyệt bản ngữ)")
     base = dict(MA_DE=a.ma_de, THU_MUC_DU_AN=a.thu_muc, **L)
+    # Chia việc duyệt (2026-12-02): lượt lớn (từ 20 câu) thì bản A duyệt phần Nghe (câu 1–30), bản B duyệt phần Đọc (31–70),
+    # mỗi bản quyết CẢNH BÁO của câu mình duyệt (cấp đề: bản A); lượt sửa nhỏ thì cả hai cùng duyệt như trước.
+    chia = len(s3) >= 20 and not a.khong_chia
+    s3a = [n for n in s3 if n <= 30] if chia else list(s3)
+    s3b = [n for n in s3 if n > 30] if chia else list(s3)
+    save_json(os.path.join(luot, "chia.json"), {"chia": chia, "A": s3a, "B": s3b})
+    if chia:
+        print(f"(Chia duyệt: bản A duyệt {len(s3a)} câu Nghe, bản B duyệt {len(s3b)} câu Đọc)")
     jobs = [
         ("giai-mu.md", "02-giai-mu.md", dict(CAU_GIAI=fmt(s2), KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/giai.json"), "giai.json"),
         ("doc.md", "03-doc-noi-dung.md", dict(CAU_DOC=fmt(s2), KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/doc.json"), "doc.json"),
-        ("duyet-A.md", "04-duyet-ban-ngu.md", dict(CAU_DUYET=fmt(s3), GHI_CHU_MU=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/mu-A.md",
+        ("duyet-A.md", "04-duyet-ban-ngu.md", dict(CAU_DUYET=fmt(s3a), GHI_CHU_MU=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/mu-A.md",
                                                   KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/a.json"), "a.json"),
-        ("duyet-B.md", "04-duyet-ban-ngu.md", dict(CAU_DUYET=fmt(s3), GHI_CHU_MU=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/mu-B.md",
+        ("duyet-B.md", "04-duyet-ban-ngu.md", dict(CAU_DUYET=fmt(s3b), GHI_CHU_MU=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/mu-B.md",
                                                   KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/b.json"), "b.json"),
     ]
     print(f"\nĐợt 1: giao cùng lúc {len(jobs)} agent (mô hình khác nhau), mỗi agent nhận đúng một file, không thêm bớt:")
@@ -261,6 +269,8 @@ def chuan_bi(a):
         if (role.startswith("02") or role.startswith("03")) and not s2:
             continue
         if role.startswith("04") and not s3:
+            continue
+        if role.startswith("04") and chia and ((out_name == "duyet-A.md" and not s3a) or (out_name == "duyet-B.md" and not s3b)):
             continue
         text = fill(role_body(role), **base, **kw)
         if trich and (role.startswith("03") or role.startswith("04")):
@@ -325,10 +335,15 @@ def gom(a):
     # tầng 3
     bat_dong = os.path.join(vd, "nguoi-duyet-ao", "bat-dong.json")
     if not ts["tang3"]:
-        if has("a.json") and has("b.json"):
-            args = [a.ma_de, "--a", f("a.json"), "--b", f("b.json")] + extra
+        cj = load_json(f("chia.json"), {"A": [1], "B": [1]})
+        cho_a = has("a.json") or not cj.get("A")
+        cho_b = has("b.json") or not cj.get("B")
+        if cho_a and cho_b and (has("a.json") or has("b.json")):
+            args = [a.ma_de] + (["--a", f("a.json")] if has("a.json") else []) + (["--b", f("b.json")] if has("b.json") else []) + extra
             if has("c.json"):
                 args += ["--c", f("c.json")]
+            if has("chia.json"):
+                args += ["--chia", f("chia.json")]
             rc, out = run("b5_merge_native_review.py", args)
             if rc == 0:
                 ts["tang3"] = True
@@ -420,6 +435,7 @@ def main():
     ap.add_argument("lenh", choices=["chuan-bi", "gom"])
     ap.add_argument("ma_de")
     ap.add_argument("--so-de", default=None)
+    ap.add_argument("--khong-chia", action="store_true", help="cả hai bản duyệt cùng đọc mọi câu (mặc định: lượt từ 20 câu thì chia Nghe/Đọc)")
     ap.add_argument("--bo-qua-chua-gom", action="store_true", help="chuan-bi dù lượt trước chưa gom hết kết quả (sẽ bỏ kết quả đó)")
     ap.add_argument("--noi-tuyen", action="store_true", help="đính nội dung cần đọc vào lời giao việc, để dùng ở ứng dụng không có công cụ đọc/ghi file")
     ap.add_argument("--thu-muc", default=THU_MUC_MAC_DINH, help="đường dẫn thư mục dự án mà agent dùng để đọc/ghi file")
