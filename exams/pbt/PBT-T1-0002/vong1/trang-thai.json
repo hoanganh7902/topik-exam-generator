@@ -1,0 +1,963 @@
+{
+ "cau": {
+  "1": {
+   "hash": "40c94e468eb2da730f8b8971698b3303b2531735",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "2": {
+   "hash": "99960c72651371ea9ee33b58b6ffda8fb54e8935",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "3": {
+   "hash": "98248e3bf4f404e5830c4232979c91721ea6c09b",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "4": {
+   "hash": "52aed62af3c4b876f24a31afa710db850b21b2ab",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "5": {
+   "hash": "cadddeca5b9545e3c8a1af72afc2ad61319308c9",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "6": {
+   "hash": "78f44db23ccd7ddc7762e6a70f96a3b8575f1824",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "7": {
+   "hash": "0264a4cf1e8e25d03924396a4e1daf8dad50a9d2",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "8": {
+   "hash": "76c5759fb027795585f3e703c03a8aa3b8e7bcf9",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "9": {
+   "hash": "3a27e685ab5bfcfd31b577feae99e98efca13fa3",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "10": {
+   "hash": "1c86f32ef3f40c6d9c85313a8837f9e7a2af92b9",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "11": {
+   "hash": "dc9c76beccde5c4b2007296ecd852f03f667e035",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "12": {
+   "hash": "84d6a7c70bd56e74a4468ead238ad0f4402cef4e",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "13": {
+   "hash": "2d0ef6beb22d65003353b4883758815bc2a2fc98",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "14": {
+   "hash": "6a136e885a458b6f625d0202c9794956972de24a",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "15": {
+   "hash": "11346e729390a451c0b98b550d2018e9c9c33a50",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "16": {
+   "hash": "03936204c237962acd19897908c0f9f5a6a0657a",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "17": {
+   "hash": "533817a341da8c4f1cd57ced48ad76aaea3707c9",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "18": {
+   "hash": "edd1a47a6a3118277c0aeac38490d42b6b221016",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "19": {
+   "hash": "e785d12c92ef1346f5766be19479072d9a0465af",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "20": {
+   "hash": "a5bd65bc1ae932001cef4fca87300a2dd5a91845",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "21": {
+   "hash": "796f9f50861aff41842dddef508c4bfa16d888bf",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "22": {
+   "hash": "cbb7e4bc761c3acfae5024f174db59db6a5e8715",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "23": {
+   "hash": "c89c2e8a3a42da1842f2b116866f87469e8b21e8",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "24": {
+   "hash": "4edb7b2ff8c47086f0022ac5d4a8373213707c0b",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "25": {
+   "hash": "42b77e48289e6b4476ebe42dea333eaa11dd7ce7",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "26": {
+   "hash": "bd54b6418306a3321eeebadbf4443c8057236a55",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "27": {
+   "hash": "ee5bd0c802dc7cd4e064f28e853e21c765a19f12",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "28": {
+   "hash": "d22c1886cd1055cc08fc7a946758c0c4d85979d9",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "29": {
+   "hash": "2706de851efde5b0af70f994777d18075428c757",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "30": {
+   "hash": "ad762028ee7c791367a7f8c50335e0e68b9136bc",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "31": {
+   "hash": "07a4ebbdf016f1fb07be04ec682a33078036ede4",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "32": {
+   "hash": "df7aa10e38fbfee6a6280470cbc855b3a16238b3",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "33": {
+   "hash": "e3aeaa3252c55cbdc45b16d4daa79bcf0d58bc58",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "34": {
+   "hash": "d1573da964da0fa6d078dd2804e9d455f006c50a",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "35": {
+   "hash": "c58e54dc84441d5e5f1037b844f1a8e39b49be09",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "36": {
+   "hash": "8b47ade93556b2b331395f8658a6fe2637977eac",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "37": {
+   "hash": "5242ecbeddacc3bf8394d298c15370cb0b931420",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "38": {
+   "hash": "f25b783b732a8398475bd6fa7509bfc5aa832603",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "39": {
+   "hash": "b5598a519576f6c614b0c7b8e0fd5658059e2f77",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "40": {
+   "hash": "f493fc933e06da5c67cb7b7dd2862fc73f80566d",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "41": {
+   "hash": "68cc73eb164f75404e4523d68b3c81c0d2672bfd",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "42": {
+   "hash": "5020adc6651949574203879e02257f6008e15d90",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "43": {
+   "hash": "0bf58912821ffcfcf1e68d54f0c03b4f9aba5db5",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "44": {
+   "hash": "736072521503a7df6064f78e43231e1e3d6329f1",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "45": {
+   "hash": "0a165468975cf776e72a27084926d14e01a9b1bc",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "46": {
+   "hash": "45f43df838362e264397736163c48136b4a62d77",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "47": {
+   "hash": "e50e75473333316560b128b8e7475abb962af4d3",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "48": {
+   "hash": "f98f6c5933eb3ca34afe462246a579668cc1b789",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "49": {
+   "hash": "78aa2739d6f690bcacf0e003b1c1229a6792c454",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "50": {
+   "hash": "e04a2086d1bb0388efae3c362cc18414a8dbe39c",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "51": {
+   "hash": "6ea55f3c22d354179282d6ed7a59ec103c48cd89",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "52": {
+   "hash": "6ba7f2831164023f35c782e2e0d06669e24fb1e9",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "53": {
+   "hash": "5810d297dd313406fb41ec039a5d2294570336da",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "54": {
+   "hash": "88a14024f4be656eba3f4375da21534bd0cf4dc1",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "55": {
+   "hash": "0d9cfd4cf5eff7706d490203f64015c8d2ed7238",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "56": {
+   "hash": "604f5d6d3213875884458046d2d74d6bd2506fc2",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "57": {
+   "hash": "5909676d5023308cefbc85bb4219a956a0f2f3bd",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "58": {
+   "hash": "40e0f0608978f0682155d8e66bf5e61f82c45daf",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "59": {
+   "hash": "db02d26ac7be06968123062b7af456f99a5f9838",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "60": {
+   "hash": "10f1a6407661f8c19a76d37679ad4e4f1c6d30a8",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "61": {
+   "hash": "56112c06c78d8be9b0128c42b24057c938b3d322",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "62": {
+   "hash": "00b2f25f83020d04f3f03c64df4e881e7b3667d7",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "63": {
+   "hash": "6441b6f2c309dc18f34a426a8fe171aca1804a15",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "64": {
+   "hash": "2270bf677b8fcc8be28f0da1eab9ec971976db20",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "65": {
+   "hash": "3b2d3f9acc237698ee795ff2b892216c8f083556",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "66": {
+   "hash": "839858cfb6b4c97e77e19a891161e36e0195b7c1",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "67": {
+   "hash": "edad4d0cf735048393eb2a57d1a193c458f6b474",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "68": {
+   "hash": "63fc6f4524b60057e2fe7695bc4b6f746a92d929",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "69": {
+   "hash": "e9adcb0a83229dc6b25fd519d96027694519387c",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  },
+  "70": {
+   "hash": "3e1715243f23397cd256d8a14bcf9bfbd8e0c999",
+   "pass": {
+    "1": true,
+    "2": false,
+    "3": false
+   }
+  }
+ },
+ "loi": {
+  "2": [],
+  "3": [],
+  "1": [
+   {
+    "ma_muc": "D3",
+    "cau": 29,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 29: mức khó khung 'vừa', độ dài 222 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 45,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 45: mức khó khung 'dễ', độ dài 47 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 65,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 65: mức khó khung 'dễ', độ dài 135 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 69,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 69: mức khó khung 'khó', độ dài 142 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 51,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 51: 1/3 từ vượt trần cho phép: 우리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 52,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 52: 1/3 từ vượt trần cho phép: 우리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 63,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 63: 1/1 từ vượt trần cho phép: 우리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 65,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 65: 2/5 từ vượt trần cho phép: 두다(cấp 3), 이런(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 66,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 66: 2/5 từ vượt trần cho phép: 두다(cấp 3), 이런(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 25,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 25: mẫu '은+분' xuất hiện đầu ở quyển 3 (> 2): …참가하고 싶은 분은 이번 주 금요일까지 공원 사무실에서…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 26,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 26: mẫu '은+분' xuất hiện đầu ở quyển 3 (> 2): …참가하고 싶은 분은 이번 주 금요일까지 공원 사무실에서…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 65,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 65: mẫu '어+두' xuất hiện đầu ở quyển 3 (> 2): …음식에 따라 두는 곳이 다릅니다.…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 66,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 66: mẫu '어+두' xuất hiện đầu ở quyển 3 (> 2): …음식에 따라 두는 곳이 다릅니다.…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 67,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 67: mẫu '는+지' xuất hiện đầu ở quyển 4 (> 2): …불편한 곳이 없는지 꼭 확인해야 합니다.…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 68,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 68: mẫu '는+지' xuất hiện đầu ở quyển 4 (> 2): …불편한 곳이 없는지 꼭 확인해야 합니다.…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 69,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 69: mẫu '다는+것' xuất hiện đầu ở quyển 3 (> 2): …이번 일로 저는 열심히 하면 할 수 있다는 것을 알았습…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 70,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 70: mẫu '다는+것' xuất hiện đầu ở quyển 3 (> 2): …이번 일로 저는 열심히 하면 할 수 있다는 것을 알았습…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 7,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 10 của đề PBT-T1-0001 (điểm giống 0.76); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 10,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 8 của đề PBT-T1-0001 (điểm giống 0.61); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 11,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 14 của đề PBT-T1-0001 (điểm giống 0.61); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 49,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 49 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 50,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 50 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 51,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 51 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 52,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 52 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 53,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 53 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 54,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 54 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 55,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 55 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 56,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 56 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 60,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 60 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 61,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 61 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 62,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 62 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 64,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 64 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 65,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 65 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 66,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 66 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 67,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 67 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 68,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 68 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 69,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 69 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 70,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 70 của đề PBT-T1-0001 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 3,
+    "muc": "GHI CHÚ",
+    "mo_ta": "địa danh thật '한국' trong: 남자 : 한국 음식을 좋아해요?",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 3,
+    "muc": "GHI CHÚ",
+    "mo_ta": "địa danh thật '한국' trong: ① 한국에 갔어요.　② 아니요, 음식이 많아요.　③ 네, 매운 음식을 좋아해요.　④ 아니요",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 21,
+    "muc": "GHI CHÚ",
+    "mo_ta": "địa danh thật '한국' trong: 여자 : 저는 한국 친구에게 요리를 배우고 싶은데 같이 갈래요? 친구 집은 학교에서 가까워",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 22,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "địa danh thật '대전' trong: 남자 : 수미 씨, 휴대전화를 바꿀 거예요? 새 휴대전화가 나왔어요.",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 22,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "địa danh thật '대전' trong: 여자 : 아니요, 제 휴대전화는 아직 잘 돼요. 그리고 사 년 동안 쓰고 있어서 익숙해요.",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 22,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "địa danh thật '대전' trong: 남자 : 하지만 새 휴대전화는 사진도 더 예쁘고 빨라요. 그래도 안 바꿀 거예요?",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 22,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "địa danh thật '대전' trong: ① 새 휴대전화는 사진이 더 예뻐요.　② 휴대전화를 오래 쓰면 불편해요.　③ 사 년마다 휴",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 53,
+    "muc": "GHI CHÚ",
+    "mo_ta": "địa danh thật '한국' trong: 저는 요즘 한국 노래를 자주 듣습니다. 매일 저녁에 한 시간씩 듣습니다. 노래를 들으면 기",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 54,
+    "muc": "GHI CHÚ",
+    "mo_ta": "địa danh thật '한국' trong: ① 저는 인터넷에서 노래의 말을 찾았습니다.　② 저는 한국 노래를 부르지 못합니다.　③ 저",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 55,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "địa danh thật '대전' trong: 요즘은 인터넷으로 물건을 사는 사람이 많습니다. 휴대전화로도 쉽게 살 수 있어서 더 편합니",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 56,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "từ tuyệt đối '항상' ở phương án ③",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+   }
+  ]
+ },
+ "qd": {}
+}

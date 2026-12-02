@@ -1127,5 +1127,41 @@ class TestBuildPdf(unittest.TestCase):
         self.assertEqual(B.esc("맞지 <u>않는</u> <보기> & x"), "맞지 <u>않는</u> &lt;보기&gt; &amp; x")
 
 
+class TestExportOutput(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = os.path.join(self.tmp.name, "exams")
+        self.out = os.path.join(self.tmp.name, "ouput")
+        d = os.path.join(self.root, "PBT-T1-0009")
+        write(os.path.join(d, "de-nhap.md"), "```\n[HÌNH | câu 15 | loại A | tệp 15_1.png | 715x475 px]\n```\n<!-- BẮT ĐẦU TỰ SINH -->\n```\n[TỆP 1-00 | rate -30% | tệp mở đầu]\n(dẫn) x\n```\n")
+        for sub, name in (("pdf", "de-thi.pdf"), ("pdf", "dap-an.pdf"), ("pdf", "script-nghe.pdf"), ("images", "15_1.png"), ("audio", "1-00.mp3")):
+            write(os.path.join(d, sub, name), "x")
+        os.makedirs(os.path.join(d, "images", "_raw"))
+        self.d = d
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def run_it(self):
+        return run_script("b10_export_output.py", ["PBT-T1-0009", "--so-de", self.root, "--ouput", self.out])
+
+    def test_xuat_dung_cau_truc_va_lam_sach_tep_cu(self):
+        os.makedirs(os.path.join(self.out, "PBT-T1-0009", "voice"))
+        write(os.path.join(self.out, "PBT-T1-0009", "voice", "cu.mp3"), "cu")
+        rc, o = self.run_it()
+        self.assertEqual(rc, 0, o)
+        base = os.path.join(self.out, "PBT-T1-0009")
+        self.assertEqual(sorted(os.listdir(base)), ["anh", "dap-an.pdf", "de-thi.pdf", "script-nghe.pdf", "voice"])
+        self.assertEqual(os.listdir(os.path.join(base, "voice")), ["1-00.mp3"])          # tệp cũ bị dọn
+        self.assertEqual(os.listdir(os.path.join(base, "anh")), ["15_1.png"])             # không chép _raw
+
+    def test_thieu_media_thi_dung_va_noi_thieu_gi(self):
+        os.remove(os.path.join(self.d, "audio", "1-00.mp3"))
+        rc, o = self.run_it()
+        self.assertNotEqual(rc, 0)
+        self.assertIn("thiếu audio/1-00.mp3", o)
+        self.assertFalse(os.path.exists(os.path.join(self.out, "PBT-T1-0009")))
+
+
 if __name__ == "__main__":
     unittest.main()
