@@ -1031,5 +1031,48 @@ class TestAgentsExport(unittest.TestCase):
             self.assertNotIn("NỘI DUNG TỰ SINH", d)   # phần kịch bản tự sinh không đính vào
 
 
+
+# ---------------------------------------------------------------- bước 7: audio và ảnh
+class TestStep7(unittest.TestCase):
+    def test_audio_doc_so_va_ten_ky_thi(self):
+        import b7_make_audio as A
+        self.assertEqual(A.sino(30), "삼십"); self.assertEqual(A.sino(11), "십일"); self.assertEqual(A.sino(1), "일")
+        self.assertEqual(A.doc_duoc("정답은 1번입니다. TOPIK II"), "정답은 일 번입니다. 토픽 투")
+
+    def test_audio_parse_kich_ban_tu_sinh(self):
+        import b7_make_audio as A
+        t = ("x\n" + A.BD + "\n```\n[TỆP 1-02 | rate -30% | nghỉ giữa lượt 1,5 s]\n(dẫn) 2번.\n(nghỉ 2,3 s)\n(nam) 안녕?\n(nữ) 네.\n(nghỉ chọn đáp án 24 s)\n```\n" + A.HD)
+        f = A.parse(t)[0]
+        self.assertEqual((f["name"], f["rate"]), ("1-02", "-30%"))
+        kinds = [i[0] for i in f["items"]]
+        self.assertEqual(kinds, ["noi", "nghi", "noi", "nghi", "noi", "nghi"])   # giữa nam và nữ có nghỉ giữa lượt; sau (nữ) là nghỉ chọn đáp án
+        self.assertEqual(f["items"][0][2], "이 번.")
+        self.assertAlmostEqual(f["items"][3][1], 1.5)
+
+    def test_anh_chu_parse_va_dung_hinh(self):
+        import b7_make_text_images as T
+        t = ('[HÌNH | câu 40 | loại B | tệp 40_ve.png | 400x200 px]\nCấu trúc: x\nLớp chữ (code ghép):\n'
+             '  [1] "영화표" | vị trí: trên cùng, giữa | cỡ: tiêu đề | đậm: có | gạch chân: không\n'
+             '  [2] "값 : 12,000원" | vị trí: dòng 1, căn trái | cỡ: thân | đậm: không | gạch chân: không\n```\n')
+        b = T.parse(t)
+        self.assertEqual((b[0]["cau"], b[0]["loai"], len(b[0]["layers"])), (40, "B", 2))
+        with tempfile.TemporaryDirectory() as d:
+            try:
+                T.render(b[0], os.path.join(d, "a.png"))
+            except SystemExit:
+                self.skipTest("thiếu font Noto Sans CJK")
+            from PIL import Image
+            self.assertEqual(Image.open(os.path.join(d, "a.png")).size, (400, 200))
+
+    def test_anh_ai_ke_thua_canh_va_nhan_vat(self):
+        import b7_make_scene_images as S
+        t = ('[HÌNH | câu 15 | loại A | tệp 15_1.png | 715x475 px]\nPhần AI vẽ:\n  Cảnh: tiệm bánh\n  Nhân vật: cô gái\n  Chi tiết cần đo: nhìn điện thoại\n```\n'
+             '```\n[HÌNH | câu 15 | loại A | tệp 15_2.png | 715x475 px]\nPhần AI vẽ:\n  Cảnh chung: như tranh ①\n  Nhân vật: như tranh ①\n  Chi tiết cần đo: chỉ bánh mì\n```\n')
+        b = S.parse(t)
+        self.assertEqual((b[1]["canh"], b[1]["nv"], b[1]["ct"]), ("tiệm bánh", "cô gái", "chỉ bánh mì"))
+        pr = S.prompt_of(b[1], S.style_block())
+        self.assertTrue(pr.startswith("NO TEXT") and pr.rstrip().endswith("NO TEXT: no letters, numbers, Hangul, logos, labels or readable signs anywhere."))
+
+
 if __name__ == "__main__":
     unittest.main()
