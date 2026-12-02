@@ -1,0 +1,28 @@
+Kiem gia thuyet: trong cung muc tieu va dang cau, cau diem CAO hon co do do kho cao hon khong?
+(chi xet cac nhom co ca diem cao va diem thap; chenh = TB cau diem cao - TB cau diem thap, tinh tung ky)
+
+- 질문에 대한 적절한 반응을 파악할 수 있다 | 맞는 대답 고르기: diem 3 vs 4
+- 대화 상황에 적절한 반응을 파악할 수 있다 | 이어지는 말 고르기: diem 3 vs 4
+- 대화를 듣고 담화 상황을 추론할 수 있다 | 담화 장소 고르기: diem 3 vs 4
+- 대화를 듣고 화제를 파악할 수 있다 | 화제 고르기: diem 3 vs 4
+- 대화를 듣고 세부 내용을 파악할 수 있다 | 일치하는 내용 고르기: diem 3 vs 4
+- 짧은 서술문을 읽고 문맥을 파악할 수 있다 | 빈칸에 알맞은 말 고르기: diem 2 vs 3
+- 짧은 서술문을 읽고 세부 내용을 파악할 수 있다 | 일치하는 내용 고르기: diem 2 vs 3
+- 짧은 서술문을 읽고 중심 내용을 추론할 수 있다 | 중심 내용 고르기: diem 2 vs 3
+- 간단한 수필을 읽고 문맥을 파악할 수 있다 | 빈칸에 알맞은 말 고르기: diem 2 vs 3
+- 간단한 수필을 읽고 세부 내용을 파악할 수 있다 | 일치하는 내용 고르기: diem 2 vs 3
+- 설명문을 읽고 문맥을 파악할 수 있다 | 빈칸에 알맞은 말 고르기: diem 2 vs 3
+- 간단한 글을 읽고 글 단위 간의 관계를 추론할 수 있다 | 알맞은 순서로 배열한 것 고르기: diem 2 vs 3
+
+So nhom co diem khac nhau: 12
+
+Tong hop theo chi so (so nhom diem cao > diem thap / tong so nhom; TB chenh):
+  body_chars  : 4/12 nhom cao hon | TB chenh +4.71
+  opt_chars   : 6/12 nhom cao hon | TB chenh +0.45
+  sents       : 3/12 nhom cao hon | TB chenh +0.27
+  n_hi        : 4/12 nhom cao hon | TB chenh -0.09
+  share_l3p   : 5/12 nhom cao hon | TB chenh -0.00
+  share_unk   : 4/12 nhom cao hon | TB chenh +0.00
+  ec          : 4/12 nhom cao hon | TB chenh +0.16
+  etm         : 5/12 nhom cao hon | TB chenh +0.18
+  tok_per_sent: 4/12 nhom cao hon | TB chenh -0.42

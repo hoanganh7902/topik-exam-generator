@@ -1,0 +1,1035 @@
+"""Kiểm thử các script của skill (chạy bằng Python thuần, không cần pytest).
+
+Chạy tất cả:  python3 tests/run_tests.py          (KHÔNG dùng -I: một số test cần kiwipiepy ở gói người dùng)
+Chạy một lớp: python3 -m unittest tests.test_scripts.TestParseCau -v   (từ thư mục gốc dự án)
+
+Mỗi test dựng một "đề giả" nhỏ trong thư mục tạm, không đụng tới exams/ thật.
+Test nào cần kiwipiepy sẽ tự bỏ qua (skip) khi chưa cài, và báo rõ lý do.
+"""
+import csv, importlib, json, os, subprocess, sys, tempfile, textwrap, unittest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.normpath(os.path.join(HERE, ".."))
+SCRIPTS = os.path.join(ROOT, "skill", "scripts")
+sys.path.insert(0, SCRIPTS)
+
+try:
+    import kiwipiepy  # noqa: F401
+    HAS_KIWI = True
+except Exception:  # noqa
+    HAS_KIWI = False
+
+KHUNG_COLS = ["so_cau", "ky_nang", "nhom_dang", "dang_cau", "nhom_chung", "diem", "tran_tu_vung",
+              "kieu_tra_loi", "muc_kho", "huong_dan_chu_de", "dap_an_dung"]
+
+
+def write(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w", encoding="utf-8").write(textwrap.dedent(text).lstrip("\n"))
+
+
+def write_khung(path, rows):
+    """rows: list of dict {so_cau, ky_nang, nhom_dang, diem, tran_tu_vung, muc_kho, dap_an_dung}."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=KHUNG_COLS, delimiter="\t")
+        w.writeheader()
+        for r in rows:
+            base = {c: "" for c in KHUNG_COLS}
+            base.update(ky_nang="Đọc", tran_tu_vung="2", diem="2", muc_kho="vừa")
+            base.update(r)
+            w.writerow(base)
+
+
+def run_script(name, args, cwd=None):
+    p = subprocess.run([sys.executable, os.path.join(SCRIPTS, name)] + args, capture_output=True, text=True, cwd=cwd)
+    return p.returncode, p.stdout + p.stderr
+
+
+# ---------------------------------------------------------------- b5_check_structure
+DRAFT_31 = """
+# PBT-T1-0001: Bản nháp tổng
+
+Trạng thái: thử.
+
+---
+
+## Nhóm 31–33
+
+**Câu lệnh:** 무엇에 대한 내용입니까? <보기>와 같이 알맞은 것을 고르십시오.
+
+<보기>
+월요일입니다. 화요일입니다.
+❶ 요일　② 나라　③ 이름　④ 가게
+
+### câu 31 (2점; vừa; đáp án ①)
+
+아버지가 계십니다. 어머니가 계십니다.
+
+{OPTS}
+
+Nhiễu: ② B1; ③ B4; ④ B1.
+"""
+
+
+class TestParseCau(unittest.TestCase):
+    """Lỗi từng gặp: dòng 'Nhiễu:' chứa ①②④ bị đọc nhầm thành phương án."""
+
+    def setUp(self):
+        self.m = importlib.import_module("b5_check_structure")
+
+    def test_nhieu_khong_thanh_phuong_an(self):
+        text = DRAFT_31.replace("{OPTS}", "① 가족　② 시간　③ 이름　④ 나이")
+        c = self.m.parse_cau(text)
+        self.assertEqual(set(c[31]["options"]), set("①②③④"))
+        self.assertEqual(c[31]["options"]["①"], "가족")
+        self.assertEqual(c[31]["dap_an_text"], "가족")
+        for v in c[31]["options"].values():
+            self.assertNotIn("B1", v)  # nhãn chiến lược không được lọt vào phương án
+
+    def test_nhieu_co_du_hai_ky_hieu_van_khong_thanh_phuong_an(self):
+        """Đúng kiểu lỗi cũ: dòng Nhiễu liệt kê ① và ② (đáp án đúng là ③) rồi ghi đè phương án thật."""
+        text = DRAFT_31.replace("đáp án ①", "đáp án ③").replace("{OPTS}", "① 시간　② 나이　③ 가족　④ 이름") \
+            .replace("Nhiễu: ② B1; ③ B4; ④ B1.", "Nhiễu: ① D1 (chi tiết); ② D5; ④ D5.")
+        c = self.m.parse_cau(text)
+        self.assertEqual(c[31]["options"], {"①": "시간", "②": "나이", "③": "가족", "④": "이름"})
+        self.assertEqual(c[31]["dap_an_text"], "가족")
+
+    def test_diem_va_dap_an_khai_bao(self):
+        c = self.m.parse_cau(DRAFT_31.replace("{OPTS}", "① 가족　② 시간　③ 이름　④ 나이"))
+        self.assertEqual(c[31]["diem"], 2)
+        self.assertEqual(c[31]["dap_an"], "①")
+
+    def test_han_len(self):
+        self.assertEqual(self.m.han_len("아버지가 계십니다. 2번"), 9)  # 4 + 4 + 1 (số và dấu câu không tính)
+
+
+class TestStructureEndToEnd(unittest.TestCase):
+    def make(self, opts):
+        tmp = tempfile.TemporaryDirectory()
+        root = tmp.name
+        d = os.path.join(root, "PBT-T1-0001")
+        write(os.path.join(d, "de-nhap.md"), DRAFT_31.replace("{OPTS}", opts))
+        write_khung(os.path.join(d, "khung.tsv"), [dict(so_cau="31", nhom_dang="31-33", dap_an_dung="①")])
+        return tmp, root
+
+    @unittest.skipUnless(HAS_KIWI, "thiếu kiwipiepy")
+    def test_tu_vuot_tran_trong_phuong_an_bi_bat(self):
+        tmp, root = self.make("① 가족　② 철학　③ 이름　④ 나이")  # 철학 cấp 5
+        with tmp:
+            rc, out = run_script("b5_check_structure.py", ["PBT-T1-0001", "--so-de", root])
+            self.assertNotEqual(rc, 0, out)
+            self.assertIn("철학", out)
+
+    @unittest.skipUnless(HAS_KIWI, "thiếu kiwipiepy")
+    def test_de_sach_khong_co_loi_tu_vung(self):
+        tmp, root = self.make("① 가족　② 시간　③ 이름　④ 나이")
+        with tmp:
+            rc, out = run_script("b5_check_structure.py", ["PBT-T1-0001", "--so-de", root])
+            self.assertNotIn("từ vượt trần", out)
+
+    @unittest.skipUnless(HAS_KIWI, "thiếu kiwipiepy")
+    def test_danh_tu_ghep_tach_duoc_thi_khong_bao(self):
+        tmp, root = self.make("① 영화표　② 시간　③ 이름　④ 나이")  # 영화 + 표 trong kho
+        with tmp:
+            rc, out = run_script("b5_check_structure.py", ["PBT-T1-0001", "--so-de", root])
+            self.assertNotIn("영화표", out)
+
+    def test_kiem_rieng_khoang_cau_khong_bao_thieu_cau_va_khong_ghi_file(self):
+        tmp, root = self.make("① 가족　② 시간　③ 이름　④ 나이")
+        with tmp:
+            # khung có thêm câu 32 chưa soạn: kiểm cả đề thì báo thiếu, kiểm riêng câu 31 thì không
+            write_khung(os.path.join(root, "PBT-T1-0001", "khung.tsv"),
+                        [dict(so_cau="31", nhom_dang="31-33", dap_an_dung="①"),
+                         dict(so_cau="32", nhom_dang="31-33", dap_an_dung="②")])
+            rc_all, out_all = run_script("b5_check_structure.py", ["PBT-T1-0001", "--so-de", root])
+            self.assertIn("chưa có câu", out_all)
+            report = os.path.join(root, "PBT-T1-0001", "bao-cao-cau-truc.md")
+            os.remove(report)
+            rc, out = run_script("b5_check_structure.py", ["PBT-T1-0001", "--so-de", root, "--cau", "31"])
+            self.assertEqual(rc, 0, out)
+            self.assertNotIn("chưa có câu", out)
+            self.assertFalse(os.path.exists(report))  # chế độ từng nhóm không đè báo cáo đầy đủ
+
+    def test_kiem_rieng_van_bat_loi_trong_khoang(self):
+        tmp, root = self.make("① 가족　② 시간　③ 이름　④ 나이")
+        with tmp:
+            write_khung(os.path.join(root, "PBT-T1-0001", "khung.tsv"),
+                        [dict(so_cau="31", nhom_dang="31-33", dap_an_dung="③")])
+            rc, out = run_script("b5_check_structure.py", ["PBT-T1-0001", "--so-de", root, "--cau", "31-33"])
+            self.assertEqual(rc, 1)
+            self.assertIn("khác khung", out)
+
+    def test_kiem_rieng_khoang_khong_co_cau(self):
+        tmp, root = self.make("① 가족　② 시간　③ 이름　④ 나이")
+        with tmp:
+            rc, out = run_script("b5_check_structure.py", ["PBT-T1-0001", "--so-de", root, "--cau", "50-52"])
+            self.assertNotEqual(rc, 0)
+
+    def test_dap_an_khac_khung_bi_bat(self):
+        tmp, root = self.make("① 가족　② 시간　③ 이름　④ 나이")
+        with tmp:
+            write_khung(os.path.join(root, "PBT-T1-0001", "khung.tsv"),
+                        [dict(so_cau="31", nhom_dang="31-33", dap_an_dung="③")])
+            rc, out = run_script("b5_check_structure.py", ["PBT-T1-0001", "--so-de", root])
+            self.assertNotEqual(rc, 0)
+            self.assertIn("khác khung", out)
+
+
+# ---------------------------------------------------------------- b4_gen_scripts
+NGHE = """
+## Nhóm 1–2
+
+**Câu lệnh:** 다음을 듣고 <보기>와 같이 물음에 맞는 대답을 고르십시오.
+
+<보기>
+가 : 우산이에요?
+나 : ____
+❶ 네, 우산이에요.　② 아니요.　③ 네.　④ 아니요, 작아요.
+
+### câu 1 (4점; khó; đáp án ③)
+
+```
+[VOICE | câu 1]
+여자 : 이 신발은 얼마예요?
+```
+① 네.　② 어제요.　③ 삼만 원이에요.　④ 편해요.
+
+## Nhóm 5–6
+
+**Câu lệnh:** 다음을 듣고 <보기>와 같이 이어지는 말을 고르십시오.
+
+<보기>
+가 : 안녕하세요?
+나 : ____
+❶ 안녕하세요?　② 고마워요.　③ 미안해요.　④ 잘 가요.
+
+### câu 5 (4점; dễ; đáp án ①)
+
+```
+[VOICE | câu 5]
+남자 : 생일 축하해요.
+```
+① 고마워요.　② 안녕.　③ 미안해요.　④ 잘 가요.
+
+## Nhóm 25–26
+
+**Câu lệnh:** 다음을 듣고 물음에 답하십시오. (25. 왜 이야기합니까? / 26. 같은 것을 고르십시오.)
+
+```
+[VOICE | câu 25–26]
+[딩동댕]
+여자 : 안내 말씀 드립니다. 내일은 병원이 문을 닫습니다.
+[딩동댕]
+```
+
+### câu 25 (3점; dễ; đáp án ①)
+
+① 알려 주려고　② 소개하려고　③ 안내하려고　④ 신청받으려고
+
+## Nhóm 27–28
+
+**Câu lệnh:** 다음을 듣고 물음에 답하십시오. (27. 무엇에 대해 이야기합니까? / 28. 같은 것을 고르십시오.)
+
+```
+[VOICE | câu 27–28]
+남자 : 집이 어때요?
+여자 : 아주 좋아요.
+```
+
+### câu 27 (3점; dễ; đáp án ②)
+
+① 학교　② 집　③ 회사　④ 병원
+
+## Nhóm 29–30
+
+**Câu lệnh:** 다음을 듣고 물음에 답하십시오. (29. 왜 왔습니까? / 30. 같은 것을 고르십시오.)
+
+```
+[VOICE | câu 29–30]
+여자 : 수업이 있어요?
+남자 : 네, 저녁에 있어요.
+```
+
+### câu 29 (3점; vừa; đáp án ④)
+
+① 책　② 선생님　③ 학교　④ 수업
+
+### câu 30 (4점; dễ; đáp án ④)
+
+① 낮　② 아침　③ 없어요　④ 저녁에 있어요
+"""
+
+
+class TestGenScripts(unittest.TestCase):
+    def setUp(self):
+        self.m = importlib.import_module("b4_gen_scripts")
+        groups, loi = self.m.parse_nghe(NGHE)
+        self.assertEqual(loi, [])
+        self.files = {n: (h, b) for n, h, b in self.m.build_files("T1", groups)}
+
+    def test_danh_sach_tep(self):
+        self.assertEqual(sorted(self.files), ["1-00", "1-01", "1-05", "1-25", "1-26", "1-27", "1-28", "1-29", "1-30"])
+
+    def test_cau_1_doc_hai_lan_khong_co_lai_nghe_va_co_boki(self):
+        head, body = self.files["1-01"]
+        txt = "\n".join(body)
+        self.assertIn("rate -30%", head)
+        self.assertEqual(sum(1 for l in body if l == "(nữ) 이 신발은 얼마예요?"), 2)  # đọc 2 lần
+        self.assertNotIn("다시 들으십시오", txt)  # câu 1–4 chưa có "다시 들으십시오"
+        self.assertEqual(sum(1 for l in body if l == "(nam) 우산이에요?"), 2)  # <보기> đọc 2 lần
+        self.assertIn("정답은 1번입니다", txt)
+        self.assertIn("(nghỉ chọn đáp án 24 s)", txt)
+        self.assertIn("1번부터 2번까지", txt)
+
+    def test_cau_5_co_lai_nghe(self):
+        _, body = self.files["1-05"]
+        self.assertIn("(dẫn) 다시 들으십시오.", body)
+
+    def test_cap_cau_dung_chung_doan_nghe(self):
+        _, b25 = self.files["1-25"]
+        _, b26 = self.files["1-26"]
+        self.assertEqual(sum(1 for l in b25 if l.startswith("(chuông")), 4)  # 2 chuông x 2 lần đọc
+        self.assertEqual(b26, ["(dẫn) 26번.", "(nghỉ chọn đáp án 25 s)"])  # chỉ số câu rồi im lặng
+
+    def test_rate_hoi_thoai_dai(self):
+        self.assertIn("rate -30%", self.files["1-26"][0])  # câu 26 vẫn -30%
+        self.assertIn("rate -35%", self.files["1-27"][0])  # từ câu 27 là -35%
+
+    def test_cau_cuoi_co_loi_ket_va_nghi_45(self):
+        _, body = self.files["1-30"]
+        self.assertIn("(nghỉ chọn đáp án 45 s)", body)
+        self.assertEqual(body[-1], "(dẫn) " + self.m.KET)
+
+    def test_tep_mo_dau(self):
+        _, body = self.files["1-00"]
+        self.assertIn("(nhạc 24 s)", body)
+        self.assertTrue(body[0].startswith("(dẫn) 다음은 듣기 평가를"))
+
+    def test_voice_thieu_nhan_bi_bao(self):
+        bad = NGHE.replace("여자 : 이 신발은 얼마예요?", "이 신발은 얼마예요?")
+        _, loi = self.m.parse_nghe(bad)
+        self.assertTrue(any("nhãn" in x for x in loi))
+
+    def test_khuon_hinh(self):
+        ok = "```\n[HÌNH | câu 7 | loại C | tệp 7_a.png | 717x806 px]\nCấu trúc: bảng\nLớp chữ (code ghép):\n  [1] \"x\"\n```"
+        old = "```\n[HÌNH | câu 15 | 4 tranh]\nCảnh chung: ...\n```"
+        _, l1 = self.m.check_hinh([("n", ok)])
+        _, l2 = self.m.check_hinh([("n", old)])
+        self.assertEqual(l1, [])
+        self.assertTrue(any("sai khuôn" in x for x in l2))
+
+
+# ---------------------------------------------------------------- b5_check_similar
+class TestSimilar(unittest.TestCase):
+    def make_pair(self, new_text):
+        tmp = tempfile.TemporaryDirectory()
+        root = tmp.name
+        old = """
+        ## Nhóm 31–33
+
+        **Câu lệnh:** 무엇에 대한 내용입니까?
+
+        ### câu 31 (2점; vừa; đáp án ①)
+
+        아버지가 계십니다. 어머니가 계십니다.
+
+        ① 가족　② 시간　③ 이름　④ 나이
+
+        Nhiễu: ② B1; ③ B4; ④ B1.
+
+        ### câu 32 (2점; vừa; đáp án ②)
+
+        오늘은 비가 옵니다. 내일은 눈이 옵니다.
+
+        ① 시간　② 날씨　③ 요일　④ 계절
+
+        Nhiễu: ① B1.
+        """
+        write(os.path.join(root, "PBT-T1-0001", "de-nhap.md"), old)
+        write(os.path.join(root, "PBT-T1-0002", "de-nhap.md"), new_text)
+        for m in ("PBT-T1-0001", "PBT-T1-0002"):
+            write_khung(os.path.join(root, m, "khung.tsv"),
+                        [dict(so_cau="31", nhom_dang="31-33", dap_an_dung="①"),
+                         dict(so_cau="32", nhom_dang="31-33", dap_an_dung="②")])
+        return tmp, root
+
+    def test_trung_y_bi_loc_va_khac_y_khong(self):
+        new = """
+        ## Nhóm 31–33
+
+        **Câu lệnh:** 무엇에 대한 내용입니까?
+
+        ### câu 31 (2점; vừa; đáp án ①)
+
+        아버지가 계십니다. 어머니가 계십니다.
+
+        ① 가족　② 시간　③ 이름　④ 나이
+
+        ### câu 32 (2점; vừa; đáp án ③)
+
+        저는 한국 음식을 좋아합니다.
+
+        ① 시간　② 날씨　③ 음식　④ 계절
+        """
+        tmp, root = self.make_pair(new)
+        with tmp:
+            rc, out = run_script("b5_check_similar.py", ["PBT-T1-0002", "--so-de", root])
+            rep = open(os.path.join(root, "PBT-T1-0002", "bao-cao-cung-y.md"), encoding="utf-8").read()
+            self.assertIn("câu 31 ↔ câu 31", rep)          # giống hệt: bị lọc
+            self.assertNotIn("câu 32 ↔", rep)              # khác ý, đáp án ngắn khác nhau: không báo
+
+    def test_chua_co_de_khac_thi_dat_mac_nhien(self):
+        tmp = tempfile.TemporaryDirectory()
+        with tmp:
+            root = tmp.name
+            write(os.path.join(root, "PBT-T1-0001", "de-nhap.md"),
+                  "## Nhóm 31–33\n\n### câu 31 (2점; vừa; đáp án ①)\n\n안녕하세요.\n\n① 가　② 나　③ 다　④ 라\n")
+            write_khung(os.path.join(root, "PBT-T1-0001", "khung.tsv"), [dict(so_cau="31", nhom_dang="31-33", dap_an_dung="①")])
+            rc, out = run_script("b5_check_similar.py", ["PBT-T1-0001", "--so-de", root])
+            rep = open(os.path.join(root, "PBT-T1-0001", "bao-cao-cung-y.md"), encoding="utf-8").read()
+            self.assertIn("không có gì để so", rep)
+
+
+# ---------------------------------------------------------------- b5_run_evals
+MINI = """
+## Nhóm 31–33
+
+**Câu lệnh:** 무엇에 대한 내용입니까?
+
+### câu 31 (2점; vừa; đáp án ①)
+
+아버지가 계십니다. 어머니가 계십니다.
+
+① 가족　② 시간　③ 이름　④ 나이
+
+### câu 32 (2점; vừa; đáp án ②)
+
+오늘은 비가 옵니다. 내일은 눈이 옵니다.
+
+① 시간　② 날씨　③ 요일　④ 계절
+"""
+
+
+class TestRunEvals(unittest.TestCase):
+    """Dấu vân từng câu, điều kiện SẴN SÀNG, chữ ký hết hiệu lực khi câu đổi (chạy --chi-tong-hop, không gọi tầng 1)."""
+
+    def setUp(self):
+        self.m = importlib.import_module("b5_run_evals")
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = self.tmp.name
+        self.d = os.path.join(self.root, "PBT-T1-0001")
+        write(os.path.join(self.d, "de-nhap.md"), MINI)
+        self.vd = os.path.join(self.d, "vong1")
+        os.makedirs(self.vd, exist_ok=True)
+        # đặt sẵn: tầng 1 đã pass cho mọi câu, không còn lỗi tầng 1
+        h = self.m.hash_cau(open(os.path.join(self.d, "de-nhap.md"), encoding="utf-8").read())
+        st = {"cau": {str(n): {"hash": x, "pass": {"1": True, "2": False, "3": False}} for n, x in h.items()},
+              "loi": {"1": [], "2": [], "3": []}, "qd": {}}
+        json.dump(st, open(os.path.join(self.vd, "trang-thai.json"), "w", encoding="utf-8"))
+        json.dump([], open(os.path.join(self.vd, "tang1.json"), "w"))
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def put(self, t, obj):
+        json.dump(obj, open(os.path.join(self.vd, f"tang{t}.json"), "w", encoding="utf-8"), ensure_ascii=False)
+
+    def run_evals(self, *extra):
+        return run_script("b5_run_evals.py", ["PBT-T1-0001", "--so-de", self.root, "--chi-tong-hop"] + list(extra))
+
+    def report(self):
+        return open(os.path.join(self.d, "bao-cao-vong1.md"), encoding="utf-8").read()
+
+    KY = {"nguoi": "thử", "ngay": "2026-12-01", "ket_luan": "đạt"}
+
+    def test_hash_chi_doi_khi_cau_doi(self):
+        t = open(os.path.join(self.d, "de-nhap.md"), encoding="utf-8").read()
+        h1 = self.m.hash_cau(t)
+        h2 = self.m.hash_cau(t.replace("내일은 눈이 옵니다", "내일은 눈이 옵니다 아주"))
+        self.assertEqual(h1[31], h2[31])
+        self.assertNotEqual(h1[32], h2[32])
+
+    def test_phan_loai_loi(self):
+        c = self.m.classify
+        self.assertEqual(c("câu 21: từ vượt trần trong phương án: 창가(cấp 4)"), "B2")
+        self.assertEqual(c("câu 37: nội dung 21 chữ Hàn ngoài khoảng 10–19"), "B9")
+        self.assertEqual(c("bản nháp chưa có câu: 49"), "I1")
+        self.assertEqual(c("câu 3: đáp án ② khác khung ③"), "A1")
+        self.assertEqual(c("câu 58: mẫu vượt cấp 2 -다고/-자고 말하다: …"), "B5")
+        self.assertEqual(c("câu 8: mẫu '은데요' xuất hiện đầu ở quyển 3 (> 2): …"), "B5")
+
+    def test_pass_het_thi_san_sang(self):
+        self.put(2, {"da_kiem": [31, 32], "loi": []})
+        self.put(3, {"da_kiem": [31, 32], "loi": [], "ky_duyet": self.KY})
+        rc, out = self.run_evals()
+        self.assertEqual(rc, 0, out)
+        self.assertIn("SẴN SÀNG GIAO NGƯỜI DÙNG DUYỆT", self.report())
+
+    def test_mac_dinh_khong_can_chu_ky(self):
+        """Người dùng chốt 2026-12-01: người duyệt làm đúng nguyên tắc rồi báo pass là đủ, không bắt buộc chữ ký."""
+        self.put(2, {"da_kiem": [31, 32], "loi": []})
+        self.put(3, {"da_kiem": [31, 32], "loi": []})
+        rc, out = self.run_evals()
+        self.assertEqual(rc, 0, out)
+        self.assertIn("SẴN SÀNG GIAO NGƯỜI DÙNG DUYỆT", self.report())
+
+    def test_che_do_nguoi_that_yeu_cau_chu_ky(self):
+        self.put(2, {"da_kiem": [31, 32], "loi": []})
+        self.put(3, {"da_kiem": [31, 32], "loi": []})
+        rc, _ = self.run_evals("--yeu-cau-ky")
+        self.assertEqual(rc, 1)
+        self.assertIn("CHƯA ĐƯỢC GIAO", self.report())
+
+    def test_loi_chan_khong_duoc_chap_nhan(self):
+        loi = [{"ma_muc": "A2", "cau": 31, "muc": "CHẶN", "mo_ta": "hai đáp án", "sua": "sửa"}]
+        self.put(2, {"da_kiem": [31, 32], "loi": loi,
+                     "quyet_dinh": [{"ma_muc": "A2", "cau": 31, "quyet_dinh": "chấp nhận", "ly_do": "thử"}]})
+        self.put(3, {"da_kiem": [31, 32], "loi": [], "ky_duyet": self.KY})
+        rc, _ = self.run_evals()
+        self.assertEqual(rc, 1)  # CHẶN không bao giờ được "chấp nhận"
+
+    def test_canh_bao_can_quyet_dinh(self):
+        cb = [{"ma_muc": "D3", "cau": 32, "muc": "CẢNH BÁO", "mo_ta": "lệch mức khó", "sua": "x"}]
+        self.put(2, {"da_kiem": [31, 32], "loi": cb})
+        self.put(3, {"da_kiem": [31, 32], "loi": [], "ky_duyet": self.KY})
+        rc, _ = self.run_evals()
+        self.assertEqual(rc, 1)  # còn CẢNH BÁO chưa có quyết định
+        # thêm quyết định hợp lệ: ghi lại tầng 2 với quyết định (file cũ đã được áp dụng một lần và chuyển đi)
+        self.put(2, {"da_kiem": [], "loi": [],
+                     "quyet_dinh": [{"ma_muc": "D3", "cau": 32, "quyet_dinh": "chấp nhận", "ly_do": "đòn bẩy khác bù"}]})
+        self.put(3, {"da_kiem": [], "loi": [], "ky_duyet": self.KY})
+        rc, out = self.run_evals()
+        self.assertEqual(rc, 0, out)
+
+    def test_cau_doi_thi_chi_cau_do_phai_duyet_lai_va_chu_ky_het_hieu_luc(self):
+        self.put(2, {"da_kiem": [31, 32], "loi": []})
+        self.put(3, {"da_kiem": [31, 32], "loi": [], "ky_duyet": self.KY})
+        self.assertEqual(self.run_evals("--yeu-cau-ky")[0], 0)
+        p = os.path.join(self.d, "de-nhap.md")
+        t = open(p, encoding="utf-8").read().replace("내일은 눈이 옵니다", "내일은 눈이 많이 옵니다")
+        open(p, "w", encoding="utf-8").write(t)
+        rc, _ = self.run_evals("--yeu-cau-ky")
+        self.assertEqual(rc, 1)
+        rep = self.report()
+        self.assertIn("Tầng 2: mọi câu đã pass (còn 1 câu chưa: 32)", rep)  # chỉ câu 32 bị test lại
+        self.assertIn("cần ký lại", rep)  # ở chế độ người thật, chữ ký không còn hiệu lực
+
+    def test_file_tang_chi_ap_dung_mot_lan(self):
+        self.put(2, {"da_kiem": [31, 32], "loi": []})
+        self.run_evals()
+        self.assertFalse(os.path.exists(os.path.join(self.vd, "tang2.json")))
+        self.assertTrue(os.listdir(os.path.join(self.vd, "da-xu-ly")))
+
+
+# ---------------------------------------------------------------- b5_check_grammar
+@unittest.skipUnless(HAS_KIWI and os.path.exists(os.path.join(ROOT, "vocab", "grammar_patterns.tsv")),
+                     "thiếu kiwipiepy hoặc vocab/grammar_patterns.tsv (chạy a1d_grammar_levels.py)")
+class TestGrammar(unittest.TestCase):
+    def run_text(self, body):
+        tmp = tempfile.TemporaryDirectory()
+        root = tmp.name
+        d = os.path.join(root, "PBT-T1-0001")
+        write(os.path.join(d, "de-nhap.md"),
+              "## Nhóm 31–33\n\n**Câu lệnh:** 무엇에 대한 내용입니까?\n\n### câu 31 (2점; vừa; đáp án ①)\n\n" + body +
+              "\n\n① 가족　② 시간　③ 이름　④ 나이\n")
+        write_khung(os.path.join(d, "khung.tsv"), [dict(so_cau="31", nhom_dang="31-33", dap_an_dung="①")])
+        rc, out = run_script("b5_check_grammar.py", ["PBT-T1-0001", "--so-de", root, "--cau", "31"])
+        tmp.cleanup()
+        return rc, out
+
+    def test_mau_trong_danh_sach_chan_bi_chan(self):
+        for body, ten in (("비가 오더라도 갑니다.", "더라도"), ("친구가 온다고 말했습니다.", "gián tiếp"),
+                          ("그 사람은 키가 크잖아요.", "잖아")):
+            rc, out = self.run_text(body)
+            self.assertEqual(rc, 1, f"{ten}: {out}")
+
+    def test_cau_don_gian_khong_bi_chan(self):
+        rc, out = self.run_text("아버지가 계십니다. 어머니가 계십니다.")
+        self.assertEqual(rc, 0, out)
+
+    def test_trich_dan_truc_tiep_khong_bi_chan(self):
+        rc, out = self.run_text('손님이 "빵을 잘 아시네요."라고 말했습니다.')
+        self.assertEqual(rc, 0, out)
+        self.assertIn("0 CHẶN", out)
+
+    def test_kinh_ngu_ghep_mau_da_day_khong_bi_canh_bao(self):
+        rc, out = self.run_text("다음 주부터 오실 수 있어요.")
+        self.assertNotIn("'시+ᆯ+수'", out)
+
+
+# ---------------------------------------------------------------- b5_make_review_pack
+class TestReviewPack(unittest.TestCase):
+    def setUp(self):
+        self.m = importlib.import_module("b5_run_evals")
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = self.tmp.name
+        self.d = os.path.join(self.root, "PBT-T1-0001")
+        write(os.path.join(self.d, "de-nhap.md"), MINI)
+        self.vd = os.path.join(self.d, "vong1")
+        os.makedirs(self.vd, exist_ok=True)
+        h = self.m.hash_cau(open(os.path.join(self.d, "de-nhap.md"), encoding="utf-8").read())
+        self.st = {"cau": {str(n): {"hash": x, "pass": {"1": True, "2": True, "3": False}} for n, x in h.items()},
+                   "loi": {"1": [], "2": [], "3": []}, "qd": {}}
+        self.canh = [{"ma_muc": "D3", "cau": 32, "muc": "CẢNH BÁO", "mo_ta": "mức khó lệch", "sua": "chỉnh đòn bẩy", "tang": 1}]
+        self.save()
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def save(self):
+        json.dump(self.st, open(os.path.join(self.vd, "trang-thai.json"), "w", encoding="utf-8"))
+        json.dump(self.canh, open(os.path.join(self.vd, "tang1.json"), "w", encoding="utf-8"), ensure_ascii=False)
+
+    def run_pack(self):
+        return run_script("b5_make_review_pack.py", ["PBT-T1-0001", "--so-de", self.root, "--doc-ky", "31"])
+
+    def test_goi_co_bang_canh_bao_trich_cau_va_chu_ky(self):
+        rc, out = self.run_pack()
+        self.assertEqual(rc, 0, out)
+        pack = open(os.path.join(self.d, "goi-duyet-ban-ngu.md"), encoding="utf-8").read()
+        self.assertIn("| 1 | 32 | D3 | mức khó lệch | chỉnh đòn bẩy | |", pack)
+        self.assertIn("#### câu 32", pack)            # có trích câu liên quan
+        self.assertIn("오늘은 비가 옵니다", pack)
+        self.assertIn("Mã phiên bản nội dung", pack)
+        self.assertIn("Kết luận (chữ ký không bắt buộc)", pack)
+        self.assertIn("**31**", pack)                  # câu nên đọc kỹ thêm
+
+    def test_cau_da_co_quyet_dinh_khong_dua_vao_goi(self):
+        self.st["qd"]["D3|32"] = {"quyet_dinh": "chấp nhận", "ly_do": "ok"}
+        self.save()
+        rc, out = self.run_pack()
+        self.assertEqual(rc, 0, out)
+        pack = open(os.path.join(self.d, "goi-duyet-ban-ngu.md"), encoding="utf-8").read()
+        self.assertIn("CẢNH BÁO còn mở (0 mục)", pack)
+
+    def test_con_loi_chan_thi_khong_soan_goi(self):
+        self.st["loi"]["2"].append({"ma_muc": "A2", "cau": 31, "muc": "CHẶN", "mo_ta": "x", "sua": "y", "tang": 2})
+        self.save()
+        rc, out = self.run_pack()
+        self.assertNotEqual(rc, 0)
+        self.assertFalse(os.path.exists(os.path.join(self.d, "goi-duyet-ban-ngu.md")))
+
+
+# ---------------------------------------------------------------- b2_build_frame
+class TestBuildFrame(unittest.TestCase):
+    def build(self, seed="12345"):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = os.path.join(tmp, "khung.tsv")
+            rc, text = run_script("b2_build_frame.py", ["1", "--seed", seed, "--out", out])
+            self.assertEqual(rc, 0, text)
+            with open(out, encoding="utf-8") as fh:
+                return list(csv.DictReader(fh, delimiter="\t"))
+
+    def test_co_cot_do_dai_muc_tieu_khop_muc_kho(self):
+        rows = self.build()
+        self.assertIn("do_dai_muc_tieu", rows[0])
+        tien_to = {"dễ": "ngắn", "vừa": "vừa", "khó": "dài"}
+        dem = 0
+        for r in rows:
+            v = r["do_dai_muc_tieu"]
+            if v:
+                dem += 1
+                self.assertTrue(v.startswith(tien_to[r["muc_kho"]]), (r["so_cau"], r["muc_kho"], v))
+        self.assertGreater(dem, 30)  # nhiều nhóm có khoảng chia, gồm cả bảng nhóm 49–70
+
+    def test_nhom_bang_49_70_cung_co_muc_tieu(self):
+        rows = {int(r["so_cau"]): r for r in self.build()}
+        for n in (49, 61, 69):
+            self.assertTrue(rows[n]["do_dai_muc_tieu"], n)
+
+    def test_cung_seed_cung_ket_qua(self):
+        a, b = self.build("777"), self.build("777")
+        self.assertEqual([(r["muc_kho"], r["dap_an_dung"]) for r in a], [(r["muc_kho"], r["dap_an_dung"]) for r in b])
+
+
+# ---------------------------------------------------------------- b5_merge_native_review
+class TestMergeNative(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = self.tmp.name
+        self.d = os.path.join(self.root, "PBT-T1-0001")
+        os.makedirs(os.path.join(self.d, "vong1"), exist_ok=True)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def j(self, name, obj):
+        p = os.path.join(self.tmp.name, name)
+        json.dump(obj, open(p, "w", encoding="utf-8"), ensure_ascii=False)
+        return p
+
+    def merge(self, a, b, c=None):
+        args = ["PBT-T1-0001", "--so-de", self.root, "--a", self.j("a.json", a), "--b", self.j("b.json", b)]
+        if c is not None:
+            args += ["--c", self.j("c.json", c)]
+        return run_script("b5_merge_native_review.py", args)
+
+    def tang3(self):
+        return json.load(open(os.path.join(self.d, "vong1", "tang3.json"), encoding="utf-8"))
+
+    QD = lambda self, q, ma="B5", cau=8: {"ma_muc": ma, "cau": cau, "quyet_dinh": q, "ly_do": "lý do"}
+
+    def test_hai_nguoi_cung_chap_nhan(self):
+        rc, out = self.merge({"da_kiem": [8, 9], "quyet_dinh": [self.QD("chấp nhận")]},
+                             {"da_kiem": [8, 10], "quyet_dinh": [self.QD("chấp nhận")]})
+        self.assertEqual(rc, 0, out)
+        t = self.tang3()
+        self.assertEqual(t["da_kiem"], [8])                 # chỉ câu cả hai đã đọc
+        self.assertEqual(t["quyet_dinh"][0]["quyet_dinh"], "chấp nhận")
+        self.assertEqual(t["ky_duyet"]["ket_luan"], "đạt")
+        self.assertIn("mô phỏng", t["ky_duyet"]["nguoi"])
+
+    def test_hai_nguoi_cung_sua_thanh_loi_chan(self):
+        rc, _ = self.merge({"da_kiem": [8], "quyet_dinh": [self.QD("sửa")]}, {"da_kiem": [8], "quyet_dinh": [self.QD("sửa")]})
+        self.assertEqual(rc, 0)
+        t = self.tang3()
+        self.assertEqual([x["muc"] for x in t["loi"]], ["CHẶN"])
+        self.assertEqual(t["ky_duyet"]["ket_luan"], "không đạt")
+
+    def test_bat_dong_thi_dung_va_khong_ghi_tang3(self):
+        rc, out = self.merge({"da_kiem": [8], "quyet_dinh": [self.QD("chấp nhận")]}, {"da_kiem": [8], "quyet_dinh": [self.QD("sửa")]})
+        self.assertEqual(rc, 3, out)
+        self.assertFalse(os.path.exists(os.path.join(self.d, "vong1", "tang3.json")))
+        bd = json.load(open(os.path.join(self.d, "vong1", "nguoi-duyet-ao", "bat-dong.json"), encoding="utf-8"))
+        self.assertEqual(bd[0]["cau"], 8)
+
+    def test_nguoi_phan_xu_quyet_theo_da_so(self):
+        a = {"da_kiem": [8], "quyet_dinh": [self.QD("chấp nhận")]}
+        b = {"da_kiem": [8], "quyet_dinh": [self.QD("sửa")]}
+        rc, _ = self.merge(a, b, {"quyet_dinh": [self.QD("chấp nhận")]})
+        self.assertEqual(rc, 0)
+        self.assertEqual(self.tang3()["quyet_dinh"][0]["quyet_dinh"], "chấp nhận")
+        rc, _ = self.merge(a, b, {"quyet_dinh": [self.QD("sửa")]})
+        self.assertEqual(rc, 0)
+        self.assertEqual(self.tang3()["loi"][0]["muc"], "CHẶN")
+
+    def test_loi_ca_hai_cung_neu_duoc_giu_muc_cao(self):
+        la = {"ma_muc": "A5", "cau": 12, "muc": "CẢNH BÁO", "mo_ta": "nghi lỗi"}
+        lb = {"ma_muc": "A5", "cau": 12, "muc": "CHẶN", "mo_ta": "sai ngữ pháp"}
+        rc, _ = self.merge({"da_kiem": [12], "loi": [la]}, {"da_kiem": [12], "loi": [lb]})
+        self.assertEqual(rc, 0)
+        self.assertEqual(self.tang3()["loi"][0]["muc"], "CHẶN")
+
+    def test_loi_chi_mot_nguoi_neu_phai_phan_xu_va_ghi_chu_bi_bo(self):
+        chan = {"ma_muc": "F4", "cau": 20, "muc": "CHẶN", "mo_ta": "định kiến giới"}
+        ghi = {"ma_muc": "E2", "cau": 21, "muc": "GHI CHÚ", "mo_ta": "bình thường"}
+        rc, _ = self.merge({"da_kiem": [20, 21], "loi": [chan, ghi]}, {"da_kiem": [20, 21]})
+        self.assertEqual(rc, 3)  # lỗi CHẶN chỉ một người nêu: cần phân xử; ghi chú một người thì bỏ qua
+        rc, _ = self.merge({"da_kiem": [20, 21], "loi": [chan, ghi]}, {"da_kiem": [20, 21]},
+                           {"xet_lai": [{"ma_muc": "F4", "cau": 20, "y_kien": "không đồng ý", "ly_do": "chưa đủ căn cứ"}]})
+        self.assertEqual(rc, 0)
+        self.assertEqual(self.tang3()["loi"], [])
+        rc, _ = self.merge({"da_kiem": [20, 21], "loi": [chan, ghi]}, {"da_kiem": [20, 21]},
+                           {"xet_lai": [{"ma_muc": "F4", "cau": 20, "y_kien": "đồng ý", "ly_do": "đúng"}]})
+        self.assertEqual(rc, 0)
+        self.assertEqual(self.tang3()["loi"][0]["ma_muc"], "F4")
+
+
+# ---------------------------------------------------------------- b5_make_blind_copy
+BLIND_DRAFT = """
+# PBT-T1-0001: Bản nháp tổng
+
+Ghi chú soạn: đáp án đúng nằm ở khung.
+
+---
+## Nhóm 1–2
+
+**Câu lệnh:** 다음을 듣고 <보기>와 같이 물음에 맞는 대답을 고르십시오.
+
+### câu 1 (4점; khó; đáp án ③)
+
+```
+[VOICE | câu 1]
+여자 : 이 신발은 얼마예요?
+```
+① 네　② 삼월이에요　③ 삼만 원이에요　④ 편해요
+
+Nhiễu: ① A2; ② A2; ④ A6.
+
+### câu 2 (3점; vừa; đáp án ④)
+
+```
+[HÌNH | câu 2 | loại A | tệp 2_1.png | 715x475 px]
+Phần AI vẽ: cảnh
+Đáp án đúng: ④ (khớp cột dap_an_dung)
+Chiến lược nhiễu: J1
+```
+
+Ghi chú: ảnh khớp đáp án ④.
+
+---
+
+## Nhóm 3–3
+
+**Câu lệnh:** 읽고 고르십시오.
+
+### câu 3 (2점; dễ; đáp án ①)
+
+본문입니다.
+
+① 가　② 나　③ 다　④ 라
+
+Nhiễu: ② B1.
+
+<!-- BẮT ĐẦU TỰ SINH -->
+## Kịch bản voice theo tệp (tự sinh)
+[TỆP 1-01] đáp án ③
+<!-- HẾT TỰ SINH -->
+"""
+
+
+class TestBlindCopy(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = self.tmp.name
+        self.d = os.path.join(self.root, "X")
+        write(os.path.join(self.d, "de-nhap.md"), BLIND_DRAFT)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def blind(self, *extra):
+        rc, out = run_script("b5_make_blind_copy.py", ["X", "--so-de", self.root] + list(extra))
+        txt = open(os.path.join(self.d, "vong1", "ban-mu.md"), encoding="utf-8").read() if rc == 0 else ""
+        return rc, out, txt
+
+    def test_bo_dap_an_nhieu_va_ghi_chu(self):
+        rc, out, t = self.blind()
+        self.assertEqual(rc, 0, out)
+        t = t.split("\n", 1)[1]                        # bỏ dòng tiêu đề của bản mù
+        for bad in ("đáp án","Nhiễu", "Đáp án đúng", "Chiến lược", "Ghi chú", "tự sinh", "khó", "TỆP"):
+            self.assertNotIn(bad, t)
+        self.assertIn("### câu 1 (4점)", t)
+        self.assertIn("[VOICE | câu 1]", t)          # giữ lời đọc
+        self.assertIn("Phần AI vẽ: cảnh", t)           # giữ mô tả hình
+        self.assertIn("③ 삼만 원이에요", t)             # giữ phương án
+
+    def test_loc_theo_cau_giu_ca_nhom(self):
+        rc, out, t = self.blind("--cau", "3")
+        self.assertEqual(rc, 0, out)
+        self.assertIn("### câu 3 (2점)", t)
+        self.assertNotIn("### câu 1", t)
+
+
+# ---------------------------------------------------------------- b5_merge_tang2
+class TestMergeTang2(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = self.tmp.name
+        self.d = os.path.join(self.root, "X")
+        write_khung(os.path.join(self.d, "khung.tsv"),
+                    [{"so_cau": "1", "dap_an_dung": "③"}, {"so_cau": "2", "dap_an_dung": "①"}])
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def j(self, name, obj):
+        p = os.path.join(self.tmp.name, name)
+        json.dump(obj, open(p, "w", encoding="utf-8"), ensure_ascii=False)
+        return p
+
+    def merge(self, giai, giai2=None, doc=None):
+        doc = doc or {"da_kiem": [1, 2], "loi": [], "quyet_dinh": []}
+        args = ["X", "--so-de", self.root, "--doc", self.j("d.json", doc), "--giai", self.j("g.json", {"giai": giai})]
+        if giai2 is not None:
+            args += ["--giai2", self.j("g2.json", {"giai": giai2})]
+        return run_script("b5_merge_tang2.py", args)
+
+    def tang2(self):
+        return json.load(open(os.path.join(self.d, "vong1", "tang2.json"), encoding="utf-8"))
+
+    G = lambda self, n, c, **kw: dict({"cau": n, "chon": c, "chac_chan": "cao"}, **kw)
+
+    def test_khop_het_khong_loi(self):
+        rc, out = self.merge([self.G(1, 3), self.G(2, 1)])
+        self.assertEqual(rc, 0, out)
+        t = self.tang2()
+        self.assertEqual(t["loi"], [])
+        self.assertEqual(t["da_kiem"], [1, 2])
+
+    def test_khop_nhung_nghi_ngo_thanh_canh_bao(self):
+        rc, _ = self.merge([self.G(1, 3, chac_chan="thấp"), self.G(2, 1, co_dap_an_thu_hai=True)])
+        self.assertEqual(rc, 0)
+        self.assertEqual([(x["cau"], x["muc"]) for x in self.tang2()["loi"]], [(1, "CẢNH BÁO"), (2, "CẢNH BÁO")])
+
+    def test_lech_can_nguoi_giai_thu_hai(self):
+        rc, out = self.merge([self.G(1, 2), self.G(2, 1)])
+        self.assertEqual(rc, 3, out)
+        self.assertFalse(os.path.exists(os.path.join(self.d, "vong1", "tang2.json")))
+        cl = json.load(open(os.path.join(self.d, "vong1", "can-giai-lai.json"), encoding="utf-8"))
+        self.assertEqual([x["cau"] for x in cl], [1])
+
+    def test_giai2_khop_la_canh_bao_giai2_lech_la_chan(self):
+        rc, _ = self.merge([self.G(1, 2), self.G(2, 1)], [self.G(1, 3)])
+        self.assertEqual(rc, 0)
+        self.assertEqual([(x["ma_muc"], x["muc"]) for x in self.tang2()["loi"]], [("A3", "CẢNH BÁO")])
+        rc, _ = self.merge([self.G(1, 2), self.G(2, 1)], [self.G(1, 4)])
+        self.assertEqual(rc, 0)
+        self.assertEqual(self.tang2()["loi"][0]["muc"], "CHẶN")
+
+    def test_chap_nhan_ky_hieu_tron_va_chi_tinh_cau_ca_hai_kiem(self):
+        rc, _ = self.merge([self.G(1, "③")], doc={"da_kiem": [1, 2], "loi": [], "quyet_dinh": []})
+        self.assertEqual(rc, 0)
+        self.assertEqual(self.tang2()["da_kiem"], [1])
+
+
+# ---------------------------------------------------------------- b5_check_extra
+EXTRA_DRAFT = """
+# PBT-T1-0001: Bản nháp tổng
+
+---
+## Nhóm 31–32
+
+**Câu lệnh:** 무엇에 대한 내용입니까? <보기>와 같이 알맞은 것을 고르십시오.
+
+### câu 31 (2점; vừa; đáp án ①)
+
+```
+[HÌNH | câu 31 | loại B | tệp 31_ve.png | 100x100 px]
+Lớp chữ (code ghép):
+  [1] "5월 16일 (토)" | vị trí: a
+  [2] "5월 18일 (화)" | vị trí: b
+```
+
+① 가　② 나　③ 다　④ 라
+
+Nhiễu: ② B1.
+
+### câu 32 (2점; vừa; đáp án ②)
+
+저는 열 월에 한국에 갑니다. 정치 이야기를 합니다. 삼십 개가 있습니다.
+
+① 가가　② 나나　③ 다다　④ 라라
+
+Nhiễu: ① B1.
+
+---
+## Nhóm 1–4
+
+**Câu lệnh:** 다음을 듣고 <보기>와 같이 물음에 맞는 대답을 고르십시오.
+
+### câu 1 (4점; khó; đáp án ③)
+
+```
+[VOICE | câu 1]
+여자 : 이거 3,000원이에요?
+```
+① 가가　② 나나　③ 다다　④ 라라
+
+Nhiễu: ① A2.
+"""
+
+
+class TestCheckExtra(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = self.tmp.name
+        self.d = os.path.join(self.root, "PBT-T1-0001")
+        write(os.path.join(self.d, "de-nhap.md"), EXTRA_DRAFT)
+        write_khung(os.path.join(self.d, "khung.tsv"), [{"so_cau": "1", "dap_an_dung": "③"}, {"so_cau": "31", "dap_an_dung": "①"},
+                                                         {"so_cau": "32", "dap_an_dung": "②"}])
+        rc, out = run_script("b5_check_extra.py", ["PBT-T1-0001", "--so-de", self.root, "--json"])
+        self.rc = rc
+        self.items = json.loads(out)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def has(self, ma, cau, muc=None):
+        return any(x["ma_muc"] == ma and x["cau"] == cau and (muc is None or x["muc"] == muc) for x in self.items)
+
+    def test_ngay_thu_khong_nhat_quan_la_chan(self):
+        # 5/16 là thứ Bảy thì 5/18 phải là Hai, không phải Ba
+        self.assertTrue(self.has("A8", 31, "CHẶN"))
+        self.assertEqual(self.rc, 1)
+
+    def test_chu_de_cam_va_don_vi_dem(self):
+        self.assertTrue(self.has("F1", 32, "CHẶN"))          # 정치
+        self.assertTrue(self.has("B8", 32, "CẢNH BÁO"))      # 열 월 (thuần Hàn + 월), 삼십 개 (Hán Hàn + 개)
+        self.assertEqual(sum(1 for x in self.items if x["ma_muc"] == "B8" and x["cau"] == 32), 2)
+
+    def test_chu_so_trong_loi_doc(self):
+        self.assertTrue(self.has("G3", 1, "CẢNH BÁO"))
+
+    def test_kiem_cap_de_khong_chay_khi_khung_nho(self):
+        self.assertFalse(any(x["ma_muc"] in ("D1", "D4", "G6", "C6") for x in self.items))
+
+
+# ---------------------------------------------------------------- b5_round + file vai trò (dùng lại cho mọi đề)
+class TestRound(unittest.TestCase):
+    def setUp(self):
+        import b5_round as RD
+        self.RD = RD
+
+    BASE = dict(MA_DE="PBT-T1-0001", THU_MUC_DU_AN="/x", LOAI_DE="TOPIK I (PBT)", TRINH_DO="cấp 1–2", DESIGN_GUIDE="g")
+
+    def test_moi_file_vai_dien_het_bien(self):
+        """Mỗi file vai phải điền được hết biến với bộ biến mà b5_round.py cung cấp: đổi tên biến ở một nơi mà quên nơi kia sẽ bị bắt."""
+        riêng = dict(CAU_GIAI="1", CAU_DOC="1", CAU_DUYET="1", GHI_CHU_MU="m", KET_QUA_JSON="k", BAT_DONG="không có", CANH_BAO_MO="-")
+        for f in ("02-giai-mu.md", "03-doc-noi-dung.md", "04-duyet-ban-ngu.md", "05-phan-xu.md"):
+            out = self.RD.fill(self.RD.role_body(f), **self.BASE, **riêng)
+            self.assertNotIn("{MA_DE}", out)
+
+    def test_file_vai_khong_gan_de_cu_the(self):
+        for f in sorted(os.listdir(self.RD.VAI)):
+            t = open(os.path.join(self.RD.VAI, f), encoding="utf-8").read()
+            self.assertNotRegex(t, r"PBT-T\d-\d{4}", f"{f} gắn với một mã đề cụ thể")
+
+    def test_loai_de_theo_ma(self):
+        self.assertIn("TOPIK I", self.RD.loai_de("PBT-T1-0007")["LOAI_DE"])
+        self.assertIn("TOPIK II", self.RD.loai_de("PBT-T2-0001")["LOAI_DE"])
+        with self.assertRaises(SystemExit):
+            self.RD.loai_de("ABC")
+
+    def test_bien_thieu_thi_dung(self):
+        with self.assertRaises(SystemExit):
+            self.RD.fill("xin chào {MA_DE} {KHONG_CO}", MA_DE="x")
+
+
+# ---------------------------------------------------------------- xuất agent và chế độ tự chứa
+class TestAgentsExport(unittest.TestCase):
+    def test_vai_json_tro_dung_file_vai(self):
+        v = json.load(open(os.path.join(ROOT, "skill", "agents", "vai.json"), encoding="utf-8"))["vai"]
+        for x in v:
+            self.assertTrue(os.path.exists(os.path.join(ROOT, x["file_vai"])), x["file_vai"])
+            self.assertIn(x["bac"], ("nhe", "manh", "khac"))
+
+    def test_xuat_claude_code_va_markdown_va_json(self):
+        with tempfile.TemporaryDirectory() as t:
+            rc, out = run_script("b5_export_agents.py", ["claude-code", "--out", t, "--model-map", "nhe=haiku"])
+            self.assertEqual(rc, 0, out)
+            gm = open(os.path.join(t, "evals-giai-mu.md"), encoding="utf-8").read()
+            self.assertIn("model: haiku", gm)
+            self.assertIn("tools: Read, Write\n", gm)
+            rc, out = run_script("b5_export_agents.py", ["markdown", "--out", t + "/md"])
+            self.assertEqual(rc, 0, out)
+            self.assertFalse(open(os.path.join(t, "md", "evals-giai-mu.md"), encoding="utf-8").read().startswith("---"))
+            rc, out = run_script("b5_export_agents.py", ["json", "--out", t + "/v.json"])
+            self.assertEqual(len(json.load(open(t + "/v.json", encoding="utf-8"))["vai"]), 5)
+
+    def test_model_map_sai_thi_dung(self):
+        rc, _ = run_script("b5_export_agents.py", ["json", "--out", "/tmp/x.json", "--model-map", "xx=a"])
+        self.assertNotEqual(rc, 0)
+
+    def test_tu_chua_chay_lai_khong_dinh_trung(self):
+        import b5_round as RD
+        with tempfile.TemporaryDirectory() as t:
+            luot = os.path.join(t, "vong1", "luot")
+            os.makedirs(luot)
+            write(os.path.join(t, "de-nhap.md"), "# x\n## Nhóm 1–1\nnội dung đề\n" + RD.BD + "\nNỘI DUNG TỰ SINH\n")
+            write(os.path.join(t, "vong1", "ban-mu.md"), "bản mù\n")
+            write(os.path.join(luot, "giai-mu.md"), "lời giao\n")
+            write(os.path.join(luot, "doc.md"), "lời giao\n")
+            RD.tu_chua(t, luot, True)
+            RD.tu_chua(t, luot, True)
+            g = open(os.path.join(luot, "giai-mu.md"), encoding="utf-8").read()
+            self.assertEqual(g.count("Phụ lục"), 1)
+            self.assertIn("bản mù", g)
+            d = open(os.path.join(luot, "doc.md"), encoding="utf-8").read()
+            self.assertIn("nội dung đề", d)
+            self.assertNotIn("NỘI DUNG TỰ SINH", d)   # phần kịch bản tự sinh không đính vào
+
+
+if __name__ == "__main__":
+    unittest.main()

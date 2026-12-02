@@ -1,0 +1,123 @@
+{
+ "da_kiem": [
+  8,
+  9,
+  13,
+  15,
+  18,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  43,
+  46,
+  53,
+  54,
+  56,
+  57,
+  59,
+  60,
+  63,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "D5",
+   "cau": 9,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Ba nhiễu ① 은행, ② 공원, ③ 극장 đều ghi cùng một chiến lược B4 (\"địa điểm không liên quan\"). chung.md mục 5.1 yêu cầu 3 nhiễu của một câu dùng ít nhất 2 chiến lược khác nhau. Ngoài ra nhãn B4 (phạm trù của chi tiết khác trong nội dung) không khớp thật: trong lời đọc không có chi tiết nào gợi 은행, 공원 hay 극장. Lý do sai vẫn xác định được (gọi món 비빔밥 và 물 là ở 식당), nên không phải lỗi đáp án.",
+   "sua": "Đổi ① 은행 thành một địa điểm cùng nhóm cửa hàng ăn uống nhưng không bán 비빔밥, ví dụ 빵집, và ghi B1. Giữ ② 공원 và ③ 극장 là nhiễu xa. Như vậy câu có 2 chiến lược (B1, B4) mà vẫn dễ. Không dùng 커피숍 vì đã có trong <보기>."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 28,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Ba trong bốn phương án câu 28 nhắc việc dọn nhà: ② \"새 집 근처\", ③ \"이사하기 전에\", ④ \"이사를 했어요\". Người chỉ nhìn đề in câu 28 đã suy ra chủ đề câu 27 là \"새로 이사한 집\" (đáp án ②) mà không cần nghe. Đây là lộ đáp án chéo giữa hai câu dùng chung đoạn nghe. Mức nhẹ vì câu 27 vẫn có thể giải được bằng nghe, nhưng làm giảm giá trị đo của câu 27.",
+   "sua": "Sửa nhiễu ③ và ④ của câu 28 để không chứa từ 이사 hay 새 집, nhưng vẫn sai xác định được. Ví dụ ③ \"여자는 전에 회사까지 이십 분 걸렸어요\" (C5, đổi thời gian; thực tế trước là một giờ). Với ④, đổi sang thông tin khác, ví dụ \"남자는 지하철로 출근해요\" (C4, không được nhắc). Đáp án ② giữ nguyên. Sau khi sửa kiểm lại A2 và D5 của câu 28."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 29,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhiễu ① \"한국어 수업 시간을 물어보려고\" (E5) còn bảo vệ được một phần. Lượt thoại thứ hai của người nữ hỏi \"저녁에 하는 한국어 수업이 있어요?\" là câu hỏi về giờ học, nên thí sinh có thể coi đó là lý do đến. Đáp án ④ \"신청하려고\" chỉ đúng hơn nhờ suy từ lượt cuối (\"저녁반으로 할게요\", \"이름과 전화번호를 쓰면 돼요?\"). Sau khi bỏ chữ 신청 khỏi lời đọc, câu đã đúng mức vừa, nhưng ① gần đáp án hơn mức cần. Ngoài ra ③ \"학교 위치\" là nhiễu lộ liễu vì lời đọc không hề nhắc 학교.",
+   "sua": "Đổi ① thành chi tiết phụ cụ thể hơn và ít bảo vệ được, ví dụ \"한국어 책을 사려고\" (E5, chi tiết phụ: 책 한 권에 만 원). Có thể đổi ③ thành \"한국어 선생님을 만나려고\" (E1) để nhiễu bớt lộ. Đáp án ④ và chiến lược E giữ nguyên."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 46,
+   "muc": "CHẶN",
+   "mo_ta": "Câu 46 dùng \"친구가 맛있다고 해서 기뻤고\": lời nói gián tiếp -(ㄴ/는)다고 하다 thuộc cấp 3 (trong giáo trình trích xuất, mẫu này chỉ hệ thống ở quyển 3, quyển 2 không có), vượt cấp 1–2 của TOPIK I. Căn cứ cho đáp án ③ nằm đúng ở câu này nên không thể bỏ qua.",
+   "sua": "Đổi thành \"친구가 맛있게 먹어서 기뻤고 다음에도 만들어 주고 싶습니다.\" (-아서, -게 đều cấp 1–2). Căn cứ cho ③ (기뻤고, 다음에도 만들어 주고 싶습니다) giữ nguyên, các nhiễu không đổi."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 65,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ③ 타지만: \"하루에 삼십 분만 타지만 몸이 가벼워집니다\" vẫn đọc được là nhượng bộ (chỉ 30 phút mà người nhẹ đi), nên chưa chắc loại được dứt khoát so với ② 타도. Ghi chú nhiễu \"nối ngược nghĩa\" chưa đủ vô lý.",
+   "sua": "Thay ③ bằng một vĩ tố sai rõ hơn, ví dụ \"타고 싶어서\" hoặc \"타러\", rồi cập nhật dòng Nhiễu (F1/F3)."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 67,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Chỗ trống ㉠ của 67: phương án ② \"주말에만 하는 것이\" không bị văn bản loại trừ rõ ràng (đoạn chỉ nói \"하루에 십 분만 해도\", không nói tần suất nào là tốt hơn). Đáp án ③ \"매일 조금씩\" chỉ suy ra gián tiếp từ \"하루에 십 분만\".",
+   "sua": "Đổi câu 4 thành \"매일 십 분만 해도 방이 깨끗해집니다.\" để có căn cứ trực tiếp cho \"매일 조금씩\" và loại ②, ①."
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 54,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án đúng ④ \"저는 선물로 받은 카메라로 찍은 사진을 책으로 만들 계획입니다\" dài hơn hẳn ba phương án còn lại (khoảng 36 chữ so với 22–26) và là phương án duy nhất có hai ý ghép, nên có thể đoán đúng nhờ độ dài.",
+   "sua": "Rút ④ còn khoảng 28 chữ, ví dụ \"저는 선물 받은 카메라로 찍은 사진으로 책을 만들 겁니다.\", và/hoặc kéo dài ①②③ thêm một mệnh đề phụ cho cân."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 56,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Khung ghi \"khó\" nhưng mức thực gần \"vừa/dễ\": đáp án ④ gần như nhắc lại câu cuối (시원한 곳에 두십시오), cặp ②④ chỉ khác 시원한/따뜻한 nên chỉ cần dò một từ; ① và ③ sai rõ.",
+   "sua": "Tăng độ khó bằng diễn đạt lại nhiều hơn, ví dụ ④ \"겨울에 먹으려면 차가운 곳에 놓는 것이 좋습니다\" (đồng nghĩa hóa 시원한→차가운 thì cần cân nhắc từ vựng) hoặc đổi ② thành phương án gần hơn như \"사과는 가을에도 시원한 곳에 놓습니다\". Hoặc chấp nhận mức vừa kèm quyết định."
+  },
+  {
+   "ma_muc": "H4",
+   "cau": 63,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Mô tả hình câu 63 ghi \"bong bóng chứa 5 dòng chữ (3 câu)\" nhưng lớp chữ có lời chào cộng 4 câu nội dung (장소 바뀜, 공원이 아니고…, 시간은 그대로…, 읽은 책을…); lớp [5] chứa hai câu trong dòng 4–5. Số câu và số dòng mô tả không khớp lớp chữ, dễ gây vẽ lệch ở bước dựng hình.",
+   "sua": "Sửa mô tả thành \"một bong bóng chứa 5 dòng chữ (lời chào và 4 câu)\" và ghi rõ dòng 4 là \"시간은 그대로 오후 2시입니다.\", dòng 5 là \"읽은 책을 꼭 가지고 오세요.\" (tách thành hai lớp [5a], [5b])."
+  },
+  {
+   "ma_muc": "D8",
+   "cau": 67,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Loại chỗ trống ㉠ trong 8 chỗ trống 49, 51, 53, 55, 61, 65, 67, 69: vĩ tố nối 3 (49, 61, 65), liên từ 1 (53), cụm 4 (51 cụm vị ngữ, 55 cụm vị ngữ, 67 cụm danh từ hóa, 69 cụm vị ngữ). Nếu tính \"cụm\" là một loại (đúng theo mô tả D8: liên từ, vĩ tố, cụm) thì 4/8 = 50%, vượt 40%. Nếu tách cụm vị ngữ và cụm danh từ thì 3/8 = 37,5% đạt.",
+   "sua": "Muốn chắc đạt: đổi một trong 51, 55 hoặc 69 sang dạng một từ (liên từ hoặc trạng từ), ví dụ 55 thành chỗ trống trạng từ chỉ mức độ. Hoặc người duyệt ghi quyết định chấp nhận theo cách tách loại."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 15,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập chọn đúng ③ nhưng mức chắc vừa, phương án hai ①; Hỏi giá bánh dâu: tranh 3 (cô gái gần chạm bánh dâu). Tranh 1 (đưa thẻ trả tiền) có thể là bước sau khi nghe giá, nhưng câu hỏi giá khớp nhất với tranh 3.",
+   "sua": "Kiểm lại phương án hai."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D3",
+   "cau": 18,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Độ dài của câu 18 chỉ ở bậc vừa (khoảng 71–76 chữ Hàn, khoảng chia vừa 66–84), nên không phải đòn bẩy làm khó. Mức khó được bù bằng các đòn bẩy khác của nhóm 17–21 và khớp muc_kho 'khó'. Một là mức suy luận: đáp án ② 'sẽ mua mũ xanh' không được nói thẳng. Nó được diễn đạt lại từ 파란색으로 주세요 và phải kết hợp hai lượt (lượt 3 chào mũ đỏ giá 만 오천 원, lượt 4 từ chối màu đỏ và chọn xanh). Hai là độ gần của nhiễu: ① '빨간 모자를 샀어요' dùng đúng từ khóa của món được chào và đánh vào người nghe lơ đãng. ④ 'đổi giá thành 이만 원' cùng khung số tiền với 만 오천 원. ③ đảo chủ thể mua. Ba nhiễu dùng ba chiến lược khác nhau (C3, C1, C5). Ba là số thông tin phải giữ: màu, giá, người nhận quà, bước ngoặt đổi màu, trong 4 lượt. Khó ở mức đầu của bậc khó, không lệch rõ so với muc_kho; các câu khó khác của nhóm (17, 20) cũng có độ dài tương đương. Không có lỗi A2, A5, A10: ①, ③, ④ sai xác định được, lời đọc đủ căn cứ, '만 오천 원' đọc khớp cách in."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Độ dài 61–66 chữ thuộc nhóm ngắn, nhưng đòn bẩy khác bù lại: (1) chỉ (가) có mốc mở đầu rõ (어제), còn vị trí (라), (다), (나) phải ghép ba dấu hiệu độc lập là \"먼저\", \"영화가 끝난 후에\" và \"그날\" (đại từ không có tiền ngữ ở đầu đoạn); (2) nhiễu ④ (라)-(가)-(다)-(나) khác đáp án đúng một cặp liền kề, là mồi tự nhiên cho thí sinh chỉ bắt \"먼저\" mà bỏ qua \"그날\"; (3) ① và ② đều bị loại chỉ khi hiểu \"먼저\" và \"후에\". Thứ tự (가)-(라)-(다)-(나) là duy nhất bảo vệ được: ④ sai vì \"그날\" đứng đầu không có tiền ngữ, ② sai vì \"먼저\" đặt sau cảnh xem phim, ① sai vì 커피 sau phim đứng trước phần nhận xét phim và cuộc gặp. Mức thực \"vừa\" (thiên về vừa–dễ) khớp muc_kho."
+  }
+ ]
+}

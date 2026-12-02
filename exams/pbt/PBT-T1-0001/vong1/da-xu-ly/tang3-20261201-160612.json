@@ -1,0 +1,295 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "D3",
+   "cau": 3,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đồng ý câu thực tế dễ: đáp án lặp từ khóa 일, 많. Đổi đáp án ① thành '네, 매일 늦게까지 일해요.' (tự nhiên, vẫn trả lời đúng câu hỏi bận không), giữ ② ③ ④. Cùng vấn đề này ở câu 1 và 4 (xem mục lỗi). / Câu hỏi có/không, đáp án lặp từ khóa 일, 많 và nhiễu ② mâu thuẫn rõ (아니요 + 바빠요): người cấp 1 cũng giải được, thực tế dễ, không phải 'khó'. Đổi đáp án đúng sang diễn đạt không trùng từ khóa, ví dụ '네, 매일 늦게까지 일해요'.",
+   "sua": "Đồng ý câu thực tế dễ: đáp án lặp từ khóa 일, 많. Đổi đáp án ① thành '네, 매일 늦게까지 일해요.' (tự nhiên, vẫn trả lời đúng câu hỏi bận không), giữ ② ③ ④. Cùng vấn đề này ở câu 1 và 4 (xem mục lỗi). / Câu hỏi có/không, đáp án lặp từ khóa 일, 많 và nhiễu ② mâu thuẫn rõ (아니요 + 바빠요): người cấp 1 cũng giải được, thực tế dễ, không phải 'khó'. Đổi đáp án đúng sang diễn đạt không trùng từ khóa, ví dụ '네, 매일 늦게까지 일해요'."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 19,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Lời dặn '이 약은/을 하루에 세 번 드세요' gần như y hệt giữa câu 7 và câu 19, cộng thêm thông báo bệnh viện 25–26: bối cảnh y tế quá dày. Đổi bối cảnh câu 19 sang nơi chưa dùng (ví dụ ngân hàng: mở tài khoản, cần mang hộ chiếu, đến trước 4 giờ), nhiễu vẫn theo C1/C5. / Y tế lặp ở 7 (약국), 19 (병원), 25-26 (병원/약국) và cụm '하루에 세 번 드세요' lặp nguyên văn ở 7 và 19; vượt ngưỡng trùng. Đổi bối cảnh câu 19 sang nơi khác (ví dụ ngân hàng, công ty) hoặc đổi cụm thuốc ở câu 19 thành '식사 후에' và sửa nhiễu ②.",
+   "sua": "Lời dặn '이 약은/을 하루에 세 번 드세요' gần như y hệt giữa câu 7 và câu 19, cộng thêm thông báo bệnh viện 25–26: bối cảnh y tế quá dày. Đổi bối cảnh câu 19 sang nơi chưa dùng (ví dụ ngân hàng: mở tài khoản, cần mang hộ chiếu, đến trước 4 giờ), nhiễu vẫn theo C1/C5. / Y tế lặp ở 7 (약국), 19 (병원), 25-26 (병원/약국) và cụm '하루에 세 번 드세요' lặp nguyên văn ở 7 và 19; vượt ngưỡng trùng. Đổi bối cảnh câu 19 sang nơi khác (ví dụ ngân hàng, công ty) hoặc đổi cụm thuốc ở câu 19 thành '식사 후에' và sửa nhiễu ②."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 22,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: '-아/어야겠다' nhiều giáo trình xếp cấp 3, có nghi ngờ đáng kể. Đổi lượt cuối thành '하지만 건강을 위해 이제부터 일찍 자고 운동도 할 거예요.' (khớp đáp án ④). Nên đổi luôn chủ đề câu 47 vì trùng ý câu này. / '해야겠어요' (-아/어야겠다) là ngữ pháp cấp 3. Đổi thành '일찍 자고 운동도 하려고 해요' (-(으)려고 하다, cấp 2, đã dùng ở câu 18); đáp án ④ '운동할 거예요' vẫn là cách diễn đạt lại.",
+   "sua": "'-아/어야겠다' nhiều giáo trình xếp cấp 3, có nghi ngờ đáng kể. Đổi lượt cuối thành '하지만 건강을 위해 이제부터 일찍 자고 운동도 할 거예요.' (khớp đáp án ④). Nên đổi luôn chủ đề câu 47 vì trùng ý câu này. / '해야겠어요' (-아/어야겠다) là ngữ pháp cấp 3. Đổi thành '일찍 자고 운동도 하려고 해요' (-(으)려고 하다, cấp 2, đã dùng ở câu 18); đáp án ④ '운동할 거예요' vẫn là cách diễn đạt lại."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 23,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Học tiếng Hàn lặp ở 20, 23, 29–30 là quá nhiều cho một đề. Đổi câu 23 sang chủ đề khác, ví dụ đi làm bằng xe buýt hay đi bộ như gợi ý; giữ cấu trúc nam nêu cách của mình, nữ nêu quan điểm ở câu cuối. / Học tiếng Hàn lặp ở câu 20, 23, 29-30. Đổi chủ đề câu 23 sang chủ đề khác (ví dụ đi làm bằng cách đi bộ, giữ cấu trúc nam nêu cách, nữ nêu quan điểm) cho đa dạng.",
+   "sua": "Học tiếng Hàn lặp ở 20, 23, 29–30 là quá nhiều cho một đề. Đổi câu 23 sang chủ đề khác, ví dụ đi làm bằng xe buýt hay đi bộ như gợi ý; giữ cấu trúc nam nêu cách của mình, nữ nêu quan điểm ở câu cuối. / Học tiếng Hàn lặp ở câu 20, 23, 29-30. Đổi chủ đề câu 23 sang chủ đề khác (ví dụ đi làm bằng cách đi bộ, giữ cấu trúc nam nêu cách, nữ nêu quan điểm) cho đa dạng."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 24,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: '미안하다는 말' là dẫn gián tiếp -다는, vượt cấp 2, lại nằm ở phương án nhiễu thí sinh phải đọc. Đổi ④ thành '비가 오는 날에는 우산을 꼭 가지고 다녀야 해요.' (vẫn là nhiễu D4 quá rộng/lệch). / '미안하다는 말' là lời nói gián tiếp (-다는), cấp 3. Phương án ④ đổi thành '미안해요라고 자주 말해야 해요' hoặc '친구에게 자주 전화해야 해요' (nhiễu quá rộng/lệch D4 vẫn giữ).",
+   "sua": "'미안하다는 말' là dẫn gián tiếp -다는, vượt cấp 2, lại nằm ở phương án nhiễu thí sinh phải đọc. Đổi ④ thành '비가 오는 날에는 우산을 꼭 가지고 다녀야 해요.' (vẫn là nhiễu D4 quá rộng/lệch). / '미안하다는 말' là lời nói gián tiếp (-다는), cấp 3. Phương án ④ đổi thành '미안해요라고 자주 말해야 해요' hoặc '친구에게 자주 전화해야 해요' (nhiễu quá rộng/lệch D4 vẫn giữ)."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 50,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: '-(으)며' là văn viết cấp 3, '비를 맞다' cũng khó với cấp 2. Đổi ③ thành '저는 지난 토요일에 비가 왔지만 산에 갔습니다.' / '비를 맞으며' dùng -(으)며 (văn viết, cấp 3). Đổi thành '비를 맞고 산에 올라갔습니다'; ③ vẫn sai vì không đi được.",
+   "sua": "'-(으)며' là văn viết cấp 3, '비를 맞다' cũng khó với cấp 2. Đổi ③ thành '저는 지난 토요일에 비가 왔지만 산에 갔습니다.' / '비를 맞으며' dùng -(으)며 (văn viết, cấp 3). Đổi thành '비를 맞고 산에 올라갔습니다'; ③ vẫn sai vì không đi được."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 55,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: '먹으려면' ở câu cuối đoạn: '-(으)려면' có nghi ngờ cấp 3 và dễ thay mà không đổi nghĩa. Sửa đoạn văn: '겨울에도 먹고 싶으면 시원한 곳에 놓으십시오.' Đáp án 56 ④ vẫn đúng. / '먹으려면' (-(으)려면) trong đoạn dùng chung 55-56 hơi vượt cấp 2 (thường cấp 3). Sửa một lần ở đoạn: '겨울에도 먹고 싶으면 시원한 곳에 놓으십시오.' (cùng sửa cho câu 56).",
+   "sua": "'먹으려면' ở câu cuối đoạn: '-(으)려면' có nghi ngờ cấp 3 và dễ thay mà không đổi nghĩa. Sửa đoạn văn: '겨울에도 먹고 싶으면 시원한 곳에 놓으십시오.' Đáp án 56 ④ vẫn đúng. / '먹으려면' (-(으)려면) trong đoạn dùng chung 55-56 hơi vượt cấp 2 (thường cấp 3). Sửa một lần ở đoạn: '겨울에도 먹고 싶으면 시원한 곳에 놓으십시오.' (cùng sửa cho câu 56)."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 56,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng đoạn văn với câu 55: sửa '먹으려면' thành '먹고 싶으면' như trên. Phương án ④ '따뜻하지 않은 곳에 놓으면 겨울에도 먹을 수 있습니다' giữ nguyên, vẫn khớp. / Cùng đoạn với câu 55: '먹으려면' vượt cấp 2; sửa thành '겨울에도 먹고 싶으면' (sửa chung với câu 55). Đáp án ④ vẫn suy được từ '시원한 곳'.",
+   "sua": "Cùng đoạn văn với câu 55: sửa '먹으려면' thành '먹고 싶으면' như trên. Phương án ④ '따뜻하지 않은 곳에 놓으면 겨울에도 먹을 수 있습니다' giữ nguyên, vẫn khớp. / Cùng đoạn với câu 55: '먹으려면' vượt cấp 2; sửa thành '겨울에도 먹고 싶으면' (sửa chung với câu 55). Đáp án ④ vẫn suy được từ '시원한 곳'."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 63,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Chỉ sửa nhãn, không đổi nội dung: dòng Nhiễu thành '① E1; ② E1 (mời thay vì báo); ④ E5 (chi tiết phụ 읽은 책을 가지고 오세요 bị đẩy thành mục đích)', và 'Chiến lược nhiễu' trong khối [HÌNH] cho khớp. Nội dung các phương án đã ổn, đáp án ③ duy nhất. / Nhãn nhiễu sai: ② 초대 không phải E4 mà là E1 (cùng chủ đề 모임, khác nội dung); ④ nên là E5 (chi tiết phụ '읽은 책' đẩy thành mục đích). Sửa dòng Nhiễu và dòng chiến lược trong khối [HÌNH] thành ① E1; ② E1; ④ E5. Nội dung phương án giữ nguyên, ba phương án sai đều sai rõ.",
+   "sua": "Chỉ sửa nhãn, không đổi nội dung: dòng Nhiễu thành '① E1; ② E1 (mời thay vì báo); ④ E5 (chi tiết phụ 읽은 책을 가지고 오세요 bị đẩy thành mục đích)', và 'Chiến lược nhiễu' trong khối [HÌNH] cho khớp. Nội dung các phương án đã ổn, đáp án ③ duy nhất. / Nhãn nhiễu sai: ② 초대 không phải E4 mà là E1 (cùng chủ đề 모임, khác nội dung); ④ nên là E5 (chi tiết phụ '읽은 책' đẩy thành mục đích). Sửa dòng Nhiễu và dòng chiến lược trong khối [HÌNH] thành ① E1; ② E1; ④ E5. Nội dung phương án giữ nguyên, ba phương án sai đều sai rõ."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 1,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 1 ghi 'khó' nhưng là câu hỏi '얼마예요?' với một phương án duy nhất là giá ('삼만 오천 원이에요'); câu 4 ('무엇을 해요?' → '집에서 영화를 봐요') cũng vậy. Thực tế chỉ ở mức dễ, giống vấn đề gói nêu ở câu 3. [A nêu, người phân xử đồng ý]",
+   "sua": "Hạ nhãn xuống dễ/vừa hoặc đưa nhiễu gần hơn (ví dụ câu 1 thêm một phương án cũng là số nhưng sai loại: '세 켤레 있어요')."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 20,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lời đọc '저도 어제 밤 열두 시까지 숙제를 했어요.' và phương án ② '여자는 어제 밤 열두 시까지 숙제를 했어요.' dùng 'Ngày hôm qua + 밤' viết rời 어제 밤; dạng chuẩn là 어젯밤. Đề mẫu mà dạy dạng không chuẩn thì người học dễ chép theo. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi '어제 밤' thành '어젯밤' ở cả lời đọc và phương án ②."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 21,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ① '남자는 세 명이 왔어요.' gượng: chủ đề 남자 đi với vị ngữ '세 명이 왔어요' không khớp, người bản ngữ không nói vậy. Phương án sai cũng phải đúng ngữ pháp, nếu không sẽ bị loại chỉ vì câu sai, không vì nội dung. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi ① thành '손님은 세 명이에요.' hoặc '남자는 친구 두 명과 왔어요.'"
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 24,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lượt cuối '아니에요. 같이 쓰면 되니까 같이 쓰고 가요.' lặp '같이' ba lần trong hai lượt liền nhau, nghe vụng. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành '아니에요. 제 우산이 크니까 같이 쓰고 가요.'"
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 25,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Thông báo 25–26: '의사 선생님들이 건강 교육에 가시기 때문입니다' và phương án 26 ④ '교육을 갑니다' không tự nhiên (thường nói 교육을 받으러 가다). '진료' khó so với cấp 2, có thể thay bằng từ dễ hơn. [A nêu, người phân xử đồng ý]",
+   "sua": "'의사 선생님들이 교육을 받으러 가시기 때문입니다'; 26 ④ '의사 선생님들은 다음 주에 교육을 받으러 갑니다'; '오후에는 진료를 하지 않으니' thành '오후에는 문을 열지 않으니'."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 26,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ① '병원은 토요일에 문을 닫습니다.' có thể bị cãi là đúng: thứ Bảy bệnh viện thật sự đóng cửa (lúc 12 giờ). Ý định nhiễu là 'nghỉ cả ngày thứ Bảy' nhưng câu chữ chưa nói rõ. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi ① thành '병원은 토요일에 문을 열지 않습니다.' hoặc '병원은 토요일 하루 종일 쉽니다.'"
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 27,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Trùng chủ đề: câu 27-28 (chuyển nhà, gần có chợ và công viên) và câu 59-60 (chuyển nhà, công viên trước nhà, chợ bên cạnh) gần như cùng bộ chi tiết (이사, 공원, 시장). [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi nhóm 59-60 sang chủ đề khác (ví dụ trường học mới) hoặc đổi nhóm 27-28 sang chủ đề khác; ít nhất bỏ cặp 공원/시장 ở một trong hai."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 29,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lời đọc '지금도 이름을 쓰면 다음 주부터 오실 수 있어요.' gượng ('지금도' sai nghĩa) và lệch kính ngữ trong cùng câu (쓰면 / 오실). Viết '십오 만 원' sai khoảng cách. [A nêu, người phân xử đồng ý]",
+   "sua": "'지금 이름을 쓰시면 다음 주부터 오실 수 있어요.'; '십오만 원'."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 34,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "'어제 친구( ) 같이 갔습니다. 영화가 좋았습니다.' thiếu nơi đến nên câu cụt; '영화가 좋았습니다' kém tự nhiên hơn '재미있었습니다'. [A nêu, người phân xử đồng ý]",
+   "sua": "'어제 친구( ) 같이 극장에 갔습니다. 영화가 재미있었습니다.'"
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 39,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "'생일이었습니다.' không nói sinh nhật của ai, câu sau phải tự suy ra là sinh nhật em. [A và B cùng nêu]",
+   "sua": "'어제는 동생 생일이었습니다. 제가 동생( ) 책을 줬습니다.'"
+  },
+  {
+   "ma_muc": "D8",
+   "cau": 44,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Chủ đề sinh nhật lặp ở năm câu: 5, 13, 18 (생일 선물), 39, 44. 도서관 cũng có mặt ở <보기> 17, 8, 16, 20, 35, 58; tên 수미 dùng ở <보기> 17, câu 20, 22, 27. [A nêu, người phân xử đồng ý]",
+   "sua": "Giữ sinh nhật ở tối đa hai câu (ví dụ 5 và 44); câu 39 đổi bối cảnh ('친구가 아파서 제가 친구( ) 약을 줬습니다.' hoặc tương tự); câu 18 đổi lý do mua ('어머니 선물'); đổi tên ở 22 hoặc 27."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 44,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Chủ đề 'sinh nhật' lặp 5 lần trong đề: câu 5, 13, 18 (quà sinh nhật), 39, 44. Quá nhiều so với đề thật. [B nêu, người phân xử đồng ý]",
+   "sua": "Giữ tối đa 2 câu sinh nhật; đổi câu 39 ('생일이었습니다') và câu 44 sang dịp khác (ví dụ ngày nghỉ, đi chợ) và câu 18 sang quà khác."
+  },
+  {
+   "ma_muc": "D8",
+   "cau": 47,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 47 (mệt, ngủ muộn, từ hôm nay sẽ ngủ sớm) trùng ý câu 22 (mệt, ngủ 12 giờ, từ giờ sẽ ngủ sớm và tập thể dục). [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi chủ đề câu 47 (ví dụ: hay quên đồ nên từ hôm nay ghi vào sổ), giữ ý chính ở câu cuối."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 47,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 47 ('오늘부터 일찍 자려고 합니다') lặp ý chính của câu 22 ('이제부터 일찍 자고 운동도 해야겠어요'): cùng quyết tâm đi ngủ sớm. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi nội dung câu 47 sang chủ đề khác (ví dụ quyết tâm uống nước nhiều, đi bộ), giữ cấu trúc ý chính ở câu cuối."
+  },
+  {
+   "ma_muc": "D8",
+   "cau": 59,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đoạn 59–60 gần trùng nội dung Nghe 27–28: chuyển nhà mới, gần công viên và chợ, cuối tuần tập thể dục ở công viên. Bài Nghe làm lộ bối cảnh bài Đọc, cả đề thiếu đa dạng. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi bối cảnh một trong hai (ví dụ 59–60 kể về lớp học/ký túc xá mới hoặc chuyển chỗ làm), giữ cấu trúc câu chèn '그 이유는 ... 때문입니다'."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 61,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "'고양이는 낮에 하루 종일 많이 잡니다.' thừa và mâu thuẫn (낮에 + 하루 종일 + 많이). [A và B cùng nêu]",
+   "sua": "'고양이는 낮에 많이 잡니다.'"
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 67,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "'방은 하루만 지나도 다시 깨끗하지 않습니다. 그래서 자주 하면 십 분이면 됩니다.' gượng: phủ định vụng thay cho 더러워지다; hai -면 liền nhau; '그래서' nối không đúng quan hệ. Hai câu này là căn cứ cho đáp án ③ nên cần rõ. [A nêu, người phân xử đồng ý]",
+   "sua": "'방은 하루만 지나도 다시 더러워집니다. 하지만 매일 하면 십 분만 해도 됩니다.'"
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B5",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '-(으)ㄴ데요' làm đuôi câu mềm khi đề nghị ('빌리고 싶은데요') được dạy ở cấp 2 trong nhiều giáo trình và xuất hiện thường xuyên trong đề TOPIK I thật. Nghĩa rõ, người học cấp 2 nghe hiểu được; đổi thành '빌리고 싶어요' cũng được nhưng không cần. / '빌리고 싶은데요' là cách xin phép/đề nghị rất phổ biến, thường dạy ở giáo trình cấp 2 (-(으)ㄴ/는데요 mềm hóa). Thay bằng '빌리고 싶어요' sẽ kém tự nhiên ở quầy thư viện. Người học chỉ cần hiểu ý, không cần dùng, và không nằm ở đáp án/chỗ trống."
+  },
+  {
+   "ma_muc": "F2",
+   "cau": 10,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '중국' là tên nước thuộc từ vựng cấp 1 (bài quốc tịch), không phải địa danh cụ thể, không gắn quảng cáo hay định kiến; đề TOPIK I thật dùng tên nước bình thường. Gửi thư ra nước ngoài là tình huống tự nhiên ở bưu điện. Nếu dự án muốn áp quy tắc tuyệt đối thì '외국에' cũng đúng. / '중국' là tên nước phổ thông trong từ vựng cấp 1 (nhóm quốc gia), không phải địa danh gây phân biệt hay thương hiệu; đề thật cũng dùng tên nước. Nếu nhóm quản lý muốn nghiêm theo mục 8, có thể đổi sang '외국에' mà không đổi đáp án, nhưng không bắt buộc."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: ① 또 là đáp án duy nhất; ② 그러나, ③ 하지만, ④ 그러면 đều sai rõ vì câu sau chỉ thêm một cách dùng nữa. Việc ② và ③ cùng nghĩa giúp loại trừ nhanh hơn, nhưng câu được gắn nhãn dễ, 2 điểm, nên chấp nhận được. Các phương án thay thế (그런데, 그래서, 그리고) đều có thể bị bảo vệ là hợp lý và làm mất tính duy nhất của đáp án, nên rủi ro khi sửa lớn hơn lợi ích. Gợi ý không bắt buộc: bộ 그래서/그러나/그러면/하지만 đã dùng ở câu 53 và cặp 그러나/하지만 cũng có ở câu 38, nên lần soạn sau tránh để cùng một cặp đồng nghĩa lặp lại ba lần. (A: sửa; B: chấp nhận)"
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: Đọc như người bản ngữ: thứ tự ② (나)-(가)-(다)-(라) đặt 'Tôi đã muốn đọc cuốn sách đó' (저는 그 책을 읽고 싶었습니다) SAU khi đã mượn sách bằng '그래서', nên mạch bị quay ngược lại thành vụng. (다) là động cơ dẫn tới '그래서 ... 빌렸습니다', nên chỉ ① (나)-(다)-(가)-(라) liền mạch. Thứ tự ② là phương án nhiễu gần, hợp với nhãn khó, chứ không phải đáp án thứ hai chấp nhận được. (A: chấp nhận; B: sửa)"
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đoạn ngắn nhưng phải suy hai bước (đại từ '그 책' quyết định câu mở đầu; '그래서' buộc (다) đứng trước (가)) và có nhiễu gần ②. Mức khó thực ở khoảng vừa đến khó, chấp nhận nhãn khung; mức khó chỉ là ước lượng (D9). / Câu 2 điểm, dạng sắp xếp có đại từ '그 책' phải suy ra câu mở đầu; với người học cấp 1-2 đây là mức vừa đến khó dù chỉ 64 chữ. Độ dài không phải đòn bẩy chính ở dạng này."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-01",
+  "ket_luan": "không đạt"
+ }
+}

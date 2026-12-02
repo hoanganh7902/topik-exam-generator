@@ -1,0 +1,137 @@
+# Design-guide TOPIK I PBT: Nghe (câu 1–30)
+
+Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Câu lệnh theo hướng dẫn câu lệnh NIIED hiện hành.
+
+Lời thoại viết dạng `여자 :` / `남자 :` (hoặc `가 :` / `나 :` ở <보기>); lượt trả lời cần chọn để trống bằng `____`. Độ dài tính bằng số chữ Hàn của lời thoại. Quy tắc chung ở `chung.md`.
+
+### Câu 1–4: Chọn câu trả lời đúng
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 듣고 <보기>와 같이 물음에 맞는 대답을 고르십시오.
+- **Đo (cố định):** Nhận biết phản hồi phù hợp với câu hỏi; dạng câu: Chọn câu trả lời đúng.
+- **Điểm (cố định):** 4, 4, 3, 3.
+- **Bắt buộc của dạng câu:** Có <보기> mẫu trước nhóm. Hội thoại **2 lượt**: người thứ nhất hỏi, lượt trả lời để trống; 4 phương án là câu trả lời.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Kiểu câu hỏi: có/không hoặc từ nghi vấn (언제, 어디, 누구, 무엇, 얼마, 무슨...). Chọn ngẫu nhiên từng câu, không cố định theo số câu.
+  - Dạng phương án tùy kiểu hỏi (có thể mở bằng "네,"/"아니요," hoặc là câu trả lời trực tiếp); không bắt buộc theo một mẫu cố định.
+  - Chủ đề, bối cảnh, người hỏi (nam/nữ) tùy chọn.
+- **Giới hạn:** nội dung 9–13 chữ Hàn, 2 lượt thoại; mỗi phương án trung bình 5–8.8 chữ; không có từ ngoài trần cấp 2.
+- **Họ phương án nhiễu áp dụng:** A (Phản hồi hội thoại, câu nói tiếp theo). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Kiểu câu hỏi (có/không dễ hơn từ nghi vấn). Mức trùng từ khóa giữa câu hỏi và đáp án đúng (trùng nhiều dễ hơn).
+
+### Câu 5–6: Chọn câu nói tiếp theo
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 듣고 <보기>와 같이 이어지는 말을 고르십시오.
+- **Đo (cố định):** Nhận biết phản hồi phù hợp với tình huống hội thoại; dạng câu: Chọn câu nói tiếp theo.
+- **Điểm (cố định):** 4, 3.
+- **Bắt buộc của dạng câu:** Có <보기>. Hội thoại **2 lượt**, lượt hai để trống; 4 phương án là câu nói tiếp theo.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Tình huống giao tiếp: chào gặp mặt, chia tay, cảm ơn, xin lỗi, chúc mừng, nhờ vả, mời, hỏi thăm, nhận điện thoại... Hai câu của nhóm dùng hai tình huống khác nhau.
+  - Hình thức 4 phương án (câu xã giao cố định hoặc câu đáp theo ngữ cảnh) tùy chọn.
+- **Giới hạn:** nội dung 10–22 chữ Hàn, 2 lượt thoại; mỗi phương án trung bình 4–7 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 14 chữ; vừa 14–18; dài ≥ 18.
+- **Họ phương án nhiễu áp dụng:** A (Phản hồi hội thoại, câu nói tiếp theo). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Độ phổ biến của tình huống. Mức giống nhau về khung câu giữa 4 phương án.
+
+### Câu 7–10: Chọn địa điểm
+
+- **Câu lệnh chuẩn (giữ nguyên):** 여기는 어디입니까? <보기>와 같이 알맞은 것을 고르십시오.
+- **Đo (cố định):** Nghe hội thoại, suy luận tình huống; dạng câu: Chọn địa điểm diễn ra hội thoại.
+- **Điểm (cố định):** 3, 3, 3, 4.
+- **Bắt buộc của dạng câu:** Có <보기>. Hội thoại **2 lượt** diễn ra tại một địa điểm; 4 phương án là danh từ chỉ địa điểm.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Địa điểm lấy từ danh từ nơi chốn trong kho từ cấp 1–2; mỗi câu một địa điểm khác nhau, không lặp địa điểm đáp án trong cùng một nhóm.
+  - Địa điểm được gợi bằng từ khóa trực tiếp hay bằng hai chi tiết kết hợp: tùy chọn.
+  - Người nói (nam/nữ), vai (khách/nhân viên, bạn bè...) tùy chọn.
+- **Giới hạn:** nội dung 19–27 chữ Hàn, 2 lượt thoại; mỗi phương án trung bình 2–3.8 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu.
+- **Họ phương án nhiễu áp dụng:** B (Địa điểm, chủ đề, phạm trù, tình huống, vai). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Địa điểm gợi bằng một từ khóa (dễ) hay bằng kết hợp hai chi tiết (khó). Số địa điểm nhiễu cùng nhóm với đáp án đúng.
+
+### Câu 11–14: Chọn chủ đề
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음은 무엇에 대해 말하고 있습니까? <보기>와 같이 알맞은 것을 고르십시오.
+- **Đo (cố định):** Nghe hội thoại, nắm chủ đề; dạng câu: Chọn chủ đề.
+- **Điểm (cố định):** 3, 3, 4, 3.
+- **Bắt buộc của dạng câu:** Có <보기>. Hội thoại **2 lượt**; 4 phương án là danh từ phạm trù ngắn; đáp án bao quát cả hai lượt.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Phạm trù lấy từ danh từ cấp 1–2 (이름, 가족, 직업, 취미, 날씨, 생일, 음식, 교통...); mỗi câu một phạm trù khác nhau.
+  - Phạm trù được nêu thẳng trong hội thoại hay phải khái quát: tùy chọn.
+- **Giới hạn:** nội dung 14–29 chữ Hàn, 2 lượt thoại; mỗi phương án trung bình 1.5–2 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 19 chữ; vừa 19–24; dài ≥ 24.
+- **Họ phương án nhiễu áp dụng:** B (Địa điểm, chủ đề, phạm trù, tình huống, vai). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Phạm trù nêu thẳng (dễ) hay phải khái quát từ ví dụ (khó). Số phương án nhiễu cùng nhóm nghĩa với đáp án.
+
+### Câu 15–16: Chọn tranh khớp
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 듣고 가장 알맞은 그림을 고르십시오.
+- **Đo (cố định):** Nghe hội thoại, suy luận tình huống; dạng câu: Chọn tranh khớp.
+- **Điểm (cố định):** 4, 4.
+- **Bắt buộc của dạng câu:** Hội thoại **2 lượt** về một tình huống; 4 phương án là **4 tranh** (không có chữ). Bản nháp mô tả mỗi tranh bằng một câu tiếng Việt để dựng hình ở bước 6; chỉ một tranh khớp.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Tình huống (hành động, địa điểm, vật dụng), nhân vật và bối cảnh tùy chọn; hai câu của nhóm dùng hai tình huống khác nhau.
+  - Tranh khác nhau ở một chi tiết hay hai chi tiết: tùy chọn.
+- **Giới hạn:** nội dung 18–34 chữ Hàn, 2 lượt thoại; mỗi phương án trung bình 0 chữ; không có từ ngoài trần cấp 2. Khoảng chia độ dài: ngắn ≤ 23 chữ; vừa 23–29; dài ≥ 29.
+- **Họ phương án nhiễu áp dụng:** J (Chọn tranh, đồ thị). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Số chi tiết phân biệt các tranh (một chi tiết dễ hơn hai chi tiết).
+
+### Câu 17–21: Chọn nội dung khớp với hội thoại
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 듣고 <보기>와 같이 대화 내용과 같은 것을 고르십시오.
+- **Đo (cố định):** Nghe hội thoại, nắm chi tiết; dạng câu: Chọn nội dung khớp.
+- **Điểm (cố định):** 3, 3, 3, 3, 3.
+- **Bắt buộc của dạng câu:** Có <보기>. Hội thoại nhiều lượt giữa một nam và một nữ; 4 phương án là câu hoàn chỉnh; đúng một phương án khớp một chi tiết.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Bối cảnh: cửa hàng, nhà, trường, bệnh viện, nhà hàng, điện thoại, đường phố, công ty, ngân hàng, bưu điện... Năm câu của nhóm dùng bối cảnh khác nhau.
+  - Số lượt thoại trong giới hạn; vị trí của chi tiết đúng trong hội thoại (đầu, giữa, cuối); chủ ngữ của phương án (여자는/남자는/cả hai/vật) tùy chọn.
+- **Giới hạn:** nội dung 49–101 chữ Hàn, 3–4 lượt thoại; mỗi phương án trung bình 10.8–16.5 chữ; tối đa 3 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 66 chữ; vừa 66–84; dài ≥ 84.
+- **Họ phương án nhiễu áp dụng:** C (Nội dung khớp, chi tiết). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Độ dài và số lượt thoại. Chi tiết nói trực tiếp (dễ) hay diễn đạt lại, kết hợp hai lượt (khó). Độ gần của phương án nhiễu với đáp án.
+
+### Câu 22–24: Chọn ý chính của người nữ
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 듣고 여자의 중심 생각을 고르십시오.
+- **Đo (cố định):** Nghe hội thoại, suy luận ý chính; dạng câu: Chọn ý chính.
+- **Điểm (cố định):** 3, 3, 3.
+- **Bắt buộc của dạng câu:** Hội thoại nam và nữ; câu hỏi luôn về **ý chính của người nữ**; 4 phương án là mệnh đề một câu; đáp án là quan điểm hoặc mong muốn của người nữ, không phải chi tiết đơn lẻ.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Chủ đề, bối cảnh, người mở lời (nam hay nữ), cách người nữ thể hiện quan điểm (đồng ý, phản đối, mong muốn, quyết định).
+- **Giới hạn:** nội dung 65–129 chữ Hàn, 4 lượt thoại; mỗi phương án trung bình 12.2–15.8 chữ; tối đa 3 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 86 chữ; vừa 86–108; dài ≥ 108.
+- **Họ phương án nhiễu áp dụng:** D (Ý chính, chủ đề). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Ý chính nói thẳng ở lượt cuối (dễ) hay phải suy từ lý do và lựa chọn (khó). Độ dài hội thoại.
+
+### Câu 25–26: Thông báo (một người nói): mục đích và chi tiết
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 듣고 물음에 답하십시오. (25. 여자가 왜 이 이야기를 하고 있는지 고르십시오. / 26. 들은 내용과 같은 것을 고르십시오.)
+- **Câu 25 (cố định):** Nghe diễn ngôn truyền thông, suy luận ý đồ hoặc mục đích của người nói; dạng câu: Chọn ý đồ/mục đích của người nói.
+- **Câu 26 (cố định):** Nghe diễn ngôn truyền thông, nắm chi tiết; dạng câu: Chọn nội dung khớp.
+- **Điểm (cố định):** 3, 4.
+- **Bắt buộc của dạng câu:** Một đoạn **độc thoại** dạng thông báo hoặc phát thanh do **người nữ** đọc, có chuông 딩동댕 ở đầu và cuối. Câu 25 hỏi mục đích, câu 26 chọn nội dung khớp.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Loại thông báo: giao thông, cửa hàng, công ty, trường học, tòa nhà, sự kiện, dịch vụ...
+  - Mục đích nêu ở đầu hay cuối đoạn; hình thức vế mục đích (~려고, ~고 싶어서...) tùy chọn.
+- **Giới hạn:** nội dung 117–141 chữ Hàn, 1 lượt thoại; mỗi phương án trung bình 10.5–18 chữ; tối đa 5 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 125 chữ; vừa 125–133; dài ≥ 133.
+- **Họ phương án nhiễu áp dụng:** E (Mục đích, lý do, ý đồ), C (Nội dung khớp, chi tiết). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Độ dài đoạn. Mục đích nêu rõ (dễ) hay phải suy từ cả đoạn (khó). Chi tiết khớp từ (dễ) hay phải đối chiếu số liệu (khó).
+
+### Câu 27–28: Hội thoại dài: chủ đề và chi tiết
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 듣고 물음에 답하십시오. (27. 두 사람이 무엇에 대해 이야기를 하고 있는지 고르십시오. / 28. 들은 내용과 같은 것을 고르십시오.)
+- **Câu 27 (cố định):** Nghe hội thoại, nắm chủ đề; dạng câu: Chọn chủ đề.
+- **Câu 28 (cố định):** Nghe hội thoại, nắm chi tiết; dạng câu: Chọn nội dung khớp.
+- **Điểm (cố định):** 3, 4.
+- **Bắt buộc của dạng câu:** Hội thoại **nhiều lượt**. Câu 27 hỏi hai người nói về điều gì; câu 28 chọn nội dung khớp.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Chủ đề, bối cảnh, quan hệ hai người; hình thức phương án câu 27 (cụm danh từ, tùy chọn cùng từ trung tâm hoặc không).
+- **Giới hạn:** nội dung 135–196 chữ Hàn, 6 lượt thoại; mỗi phương án trung bình 8–18.8 chữ; tối đa 3 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 155 chữ; vừa 155–176; dài ≥ 176.
+- **Họ phương án nhiễu áp dụng:** B (Địa điểm, chủ đề, phạm trù, tình huống, vai), C (Nội dung khớp, chi tiết). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Độ dài và số lượt thoại. Chủ đề lặp nhiều lần (dễ) hay chỉ nêu qua chi tiết (khó).
+
+### Câu 29–30: Hội thoại dài: lý do và chi tiết
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 듣고 물음에 답하십시오. (29. 여자가 이곳에 온 이유를 고르십시오. / 30. 들은 내용과 같은 것을 고르십시오.)
+- **Câu 29 (cố định):** Nghe hội thoại, nắm chi tiết; dạng câu: Chọn ý đồ/mục đích/lý do.
+- **Câu 30 (cố định):** Nghe hội thoại, nắm chi tiết; dạng câu: Chọn nội dung khớp.
+- **Điểm (cố định):** 3, 4.
+- **Bắt buộc của dạng câu:** Hội thoại **nhiều lượt**, là nhóm Nghe dài nhất đề. Câu 29 hỏi lý do người nữ đến nơi đó; câu 30 chọn nội dung khớp.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Nơi chốn và lý do đến (tư vấn, mua hàng, nhờ giúp, đăng ký, hỏi thông tin...), bối cảnh, nghề nghiệp của người nam tùy chọn.
+- **Giới hạn:** nội dung 171–230 chữ Hàn, 6 lượt thoại; mỗi phương án trung bình 10.8–19 chữ; tối đa 4 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 191 chữ; vừa 191–210; dài ≥ 210.
+- **Họ phương án nhiễu áp dụng:** E (Mục đích, lý do, ý đồ), C (Nội dung khớp, chi tiết). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Độ dài hội thoại. Lý do nói ngay lượt đầu (dễ) hay nói rải rác có chi tiết phụ (khó).

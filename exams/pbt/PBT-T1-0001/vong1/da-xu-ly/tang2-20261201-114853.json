@@ -1,0 +1,59 @@
+{
+ "da_kiem": [
+  26,
+  29,
+  30,
+  46,
+  55,
+  63,
+  65,
+  66,
+  67,
+  68
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 55,
+   "muc": "CHẶN",
+   "mo_ta": "Phương án ③ \"그래서\" vẫn bảo vệ được: đoạn nói \"사과는 달고 맛있어서 많은 사람이 좋아합니다. 그냥 먹어도 맛있고 주스로 만들어 마셔도 좋습니다. ( ㉠ ) 케이크나 빵에도 넣습니다.\" Người bản ngữ có thể đọc \"(vì tốt/ngon như vậy) nên cũng cho vào bánh\" là tự nhiên, nên có hai đáp án (① 또 và ③ 그래서). Ghi chú nhiễu coi ③ là sai vì \"주스로 마셔도 좋다\" không phải lý do, nhưng ngữ cảnh không loại dứt khoát. Mức nghi ngờ vừa, theo A2 vẫn tính CHẶN.",
+   "sua": "Thay ③ \"그래서\" bằng một liên từ sai logic rõ (ví dụ \"그래도\", F3), hoặc sửa câu trước ㉠ thành mô tả thuần túy không gợi quan hệ nhân quả. Giữ ② \"그러나\" và ④ \"그러면\"."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 29,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhiễu ③ \"한국어 선생님을 만나려고\" ghi nhãn E4. Theo chung.md E4 là \"mục đích gần nghĩa nhưng khác loại văn bản (알려 주려고/안내하려고/확인하려고)\". ③ là mục đích khác đối tượng cùng chủ đề, tức E1, không phải E4. Đáp án và tính sai của ③ vẫn đúng, chỉ lệch nhãn.",
+   "sua": "Đổi nhãn ③ thành E1 (hoặc E2) trong dòng Nhiễu."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 30,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhiễu ③ \"여자는 낮에 학교에 다녀요\" ghi nhãn C2 (chi tiết có thật nhưng gán sai nhân vật). Lời đọc nói \"저는 낮에 일을 해서\", không có chi tiết nào về học ở trường, nên ③ là C3 (trái nội dung) hoặc C7. Đáp án ④ duy nhất đúng, ② \"오만 원\" sai rõ so với \"십오 만 원\".",
+   "sua": "Đổi nhãn ③ thành C3 (hoặc C7)."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 67,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhiễu ④ \"친구와 같이 하는 것이\" ghi nhãn F5 (từ có trong đoạn nhưng không hợp vị trí), nhưng \"친구\" không xuất hiện trong đoạn 67–68. ④ sai vì không có căn cứ, không phải F5.",
+   "sua": "Đổi nhãn ④ (ví dụ F1 hoặc F4), hoặc đổi ④ thành cụm dùng từ có trong đoạn (ví dụ liên quan 정리/창문) nếu muốn giữ F5. Phải bảo đảm cụm mới vẫn sai rõ."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 67,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "muc_kho là khó, nhưng sau khi thêm \"주말에도 평일에도 매일 십 분만 해도\" thì đáp án ③ \"매일 조금씩\" gần như diễn đạt lại một vế liền trước ㉠. ① (한 달에 하루) và ② (주말에만) bị loại trực tiếp bằng chữ trong đoạn. Mức khó thực ước lượng chỉ ở mức vừa (có thể vừa-dễ). A10 đã đạt, nhưng đòn bẩy khó đã yếu.",
+   "sua": "Chấp nhận kèm lý do (căn cứ phải rõ để A2/A10 đạt) hoặc tăng độ gần của nhiễu, ví dụ ② thành cụm gần hơn như \"하루에 삼십 분씩 하는 것이\" nhưng phải kiểm lại A2. Mức khó của nhóm đã có câu 68 khó đối trọng."
+  },
+  {
+   "ma_muc": "I4",
+   "cau": 67,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Trong de-nhap.md thiếu dòng trống giữa câu cuối của đoạn (\"...기분도 좋아집니다.\") và tiêu đề \"### câu 67 ...\", có thể làm bộ phân tích bản nháp gộp dòng. Không ảnh hưởng nội dung.",
+   "sua": "Thêm một dòng trống trước \"### câu 67\"."
+  }
+ ],
+ "quyet_dinh": []
+}

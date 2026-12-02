@@ -1,0 +1,23 @@
+{
+ "da_kiem": [
+  58,
+  63
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 58,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đáp án ① (나)-(다)-(가)-(라) đúng. Nhiễu ② (나)-(가)-(다)-(라) sai nhưng không tuyệt đối: \"친구가 ... 알려 줬습니다. 그래서 도서관에 가서 그 책을 빌렸습니다.\" đọc khá tự nhiên (\"그래서\" nối với (나)); chỉ có (다) \"읽고 싶었습니다\" đặt sau khi đã mượn sách là lệch mạch mong muốn -> mượn. Lỗi ngắn gọn, người đọc kỹ vẫn loại được, nhưng là nhiễu G3 khá gần, có thể bị coi là hợp lý thứ hai bởi một số người bản ngữ.",
+   "sua": "Nếu muốn chắc chắn hơn: làm (다) gắn chặt làm nguyên nhân của (가), ví dụ (다) \"저는 그 책이 읽고 싶어서 ...\" hoặc đổi (가) thành \"그래서 도서관에 가서 그 책을 빌렸습니다\" kèm (다) \"저는 그 책이 정말 읽고 싶었습니다.\" Hoặc chấp nhận và ghi quyết định (bậc 'khó' của khung cho phép nhiễu gần). Người duyệt bản ngữ (tầng 3) nên xem lại cặp ①/②."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 63,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhãn nhiễu ② ghi \"E4 (초대 thay vì 안내)\" nhưng E4 trong chung.md là 'mục đích gần nghĩa nhưng khác loại văn bản (알려 주려고/안내하려고/확인하려고)'. 초대 (mời) không gần nghĩa 안내 nên nhãn đúng hơn là E1 (cùng chủ đề 모임 nhưng khác nội dung). Chiến lược trong khối [HÌNH] (E1, E4, E5) cũng không khớp: E5 không có phương án nào dùng rõ (④ \"읽을 책을 알려 주려고\" thực ra gần E5/E1 vì tin nhắn có nhắc \"읽은 책\").",
+   "sua": "Sửa dòng Nhiễu và dòng 'Chiến lược nhiễu' thành: ① E1; ② E1 (hoặc E2); ④ E5 (chi tiết phụ \"읽은 책을 가지고 오세요\" bị đẩy thành mục đích). Hoặc đổi nội dung ② thành loại E4 thật, ví dụ \"모임 시간을 확인하려고\" / \"모임 시간이 바뀐 것을 알려 주려고\" (nhưng kiểm lại để không gần ③)."
+  }
+ ],
+ "quyet_dinh": []
+}

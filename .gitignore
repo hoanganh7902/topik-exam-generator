@@ -1,0 +1,15 @@
+# hệ điều hành, bộ nhớ đệm
+.DS_Store
+__pycache__/
+*.pyc
+
+# tài liệu có bản quyền hoặc quá nặng: giữ ở máy, không đưa lên repo
+textbooks/
+exams/pbt/TOPIK_De_thi/
+exams/pbt/_text/
+reference-docs/
+vocab/krdict_han_viet.jsonl
+skill/tessdata/
+
+# trạng thái chạy tạm của evals (sinh lại được)
+exams/pbt/*/vong1/ban-mu.md

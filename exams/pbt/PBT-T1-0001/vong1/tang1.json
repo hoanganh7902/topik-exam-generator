@@ -1,0 +1,381 @@
+[
+ {
+  "ma_muc": "B3",
+  "cau": null,
+  "muc": "GHI CHÚ",
+  "mo_ta": "3 từ ngoài kho giáo trình: 이거 (câu 5; KRDICT 초급); 이쪽 (câu 21; KRDICT 초급); 저희 (câu 25,26; KRDICT 초급)",
+  "tang": 1,
+  "sua": "Chỉ để biết: ghi vào báo cáo từ ngoài giáo trình."
+ },
+ {
+  "ma_muc": "D4",
+  "cau": null,
+  "muc": "GHI CHÚ",
+  "mo_ta": "điểm kỳ vọng của thí sinh ngưỡng cấp 1 = 98 (ngưỡng 80 ± 15); đây là ước lượng theo giả định (evals-vong1.md D.1, D9)",
+  "tang": 1,
+  "sua": "Cân lại phân bố mức khó dễ/vừa/khó nếu lệch quá nhiều."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 6,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 6: mức khó khung 'khó', độ dài 12 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 11,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 11: mức khó khung 'vừa', độ dài 17 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 12,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 12: mức khó khung 'khó', độ dài 23 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 16,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 16: mức khó khung 'vừa', độ dài 20 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 17,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 17: mức khó khung 'khó', độ dài 67 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 18,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 18: mức khó khung 'khó', độ dài 76 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 19,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 19: mức khó khung 'vừa', độ dài 53 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 20,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 20: mức khó khung 'khó', độ dài 62 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 22,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 22: mức khó khung 'vừa', độ dài 78 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 23,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 23: mức khó khung 'vừa', độ dài 72 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 44,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 44: mức khó khung 'vừa', độ dài 44 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 47,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 47: mức khó khung 'vừa', độ dài 52 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 55,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 55: mức khó khung 'dễ', độ dài 129 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 57,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 57: mức khó khung 'vừa', độ dài 66 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 58,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 58: mức khó khung 'khó', độ dài 64 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 59,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 59: mức khó khung 'vừa', độ dài 108 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 61,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 61: mức khó khung 'vừa', độ dài 109 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 5,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 5: 1/1 từ vượt trần cho phép: 이거(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 20,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 20: 1/3 từ vượt trần cho phép: 우리(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 21,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 21: 1/3 từ vượt trần cho phép: 이쪽(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 25,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 25: 2/5 từ vượt trần cho phép: 저희(ngoài kho), 평소(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 26,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 26: 2/5 từ vượt trần cho phép: 저희(ngoài kho), 평소(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 27,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 27: 2/3 từ vượt trần cho phép: 햇빛(cấp 3), 훨씬(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 28,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 28: 2/3 từ vượt trần cho phép: 햇빛(cấp 3), 훨씬(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 29,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 29: 1/4 từ vượt trần cho phép: 수업료(cấp 4)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 30,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 30: 1/4 từ vượt trần cho phép: 수업료(cấp 4)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 42,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 42: 1/2 từ vượt trần cho phép: 영업(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 59,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 59: 1/3 từ vượt trần cho phép: 심다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 60,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 60: 1/3 từ vượt trần cho phép: 심다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 61,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 61: 3/6 từ vượt trần cho phép: 가까이(cấp 3), 나비(cấp 6), 우리(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 62,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 62: 3/6 từ vượt trần cho phép: 가까이(cấp 3), 나비(cấp 6), 우리(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 67,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 67: 1/4 từ vượt trần cho phép: 끝내다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 68,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 68: 1/4 từ vượt trần cho phép: 끝내다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 8,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 8: mẫu '은데요' xuất hiện đầu ở quyển 3 (> 2): …이 책을 빌리고 싶은데요.…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "F2",
+  "cau": 10,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "địa danh thật '중국' trong: 여자 : 이 편지를 중국에 보내고 싶어요.",
+  "tang": 1,
+  "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "F2",
+  "cau": 29,
+  "muc": "GHI CHÚ",
+  "mo_ta": "địa danh thật '한국' trong: 여자 : 안녕하세요. 저녁에 하는 한국어 수업이 있어요? 저는 지난달에 한국에 왔어요.",
+  "tang": 1,
+  "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+ },
+ {
+  "ma_muc": "F2",
+  "cau": 40,
+  "muc": "GHI CHÚ",
+  "mo_ta": "địa danh thật '한국' trong: 장소 : 한국극장 2관",
+  "tang": 1,
+  "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+ },
+ {
+  "ma_muc": "F2",
+  "cau": 40,
+  "muc": "GHI CHÚ",
+  "mo_ta": "địa danh thật '한국' trong: ① 이 영화표는 한국극장에서 쓸 수 있습니다.　② 영화는 오후 세 시에 시작합니다.　③ 영",
+  "tang": 1,
+  "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+ },
+ {
+  "ma_muc": "F2",
+  "cau": 42,
+  "muc": "GHI CHÚ",
+  "mo_ta": "địa danh thật '한국' trong: 한국식당 메뉴",
+  "tang": 1,
+  "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+ },
+ {
+  "ma_muc": "F2",
+  "cau": 48,
+  "muc": "GHI CHÚ",
+  "mo_ta": "địa danh thật '한국' trong: 저는 한국에 온 지 일 년이 되었습니다. 처음에는 한국말을 몰라서 힘들었습니다. 지금은 한",
+  "tang": 1,
+  "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+ },
+ {
+  "ma_muc": "F2",
+  "cau": 48,
+  "muc": "GHI CHÚ",
+  "mo_ta": "địa danh thật '한국' trong: ① 저는 한국말을 더 배우고 싶습니다.　② 저는 한국에서 사는 것이 좋습니다.　③ 저는 한",
+  "tang": 1,
+  "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 53,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 53: mức khó khung 'vừa', độ dài 129 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 69,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 69: mức khó khung 'vừa', độ dài 135 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ }
+]

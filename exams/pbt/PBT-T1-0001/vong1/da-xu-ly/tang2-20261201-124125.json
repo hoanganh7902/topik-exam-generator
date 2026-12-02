@@ -1,0 +1,35 @@
+{
+ "da_kiem": [
+  29,
+  30,
+  38,
+  55,
+  61,
+  67,
+  68
+ ],
+ "loi": [
+  {
+   "ma_muc": "D5",
+   "cau": 55,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Sau khi đổi ③ thành \"하지만\", cả ba nhiễu đều cùng một chiến lược F3 (② 그러나 F3, ③ 하지만 F3, ④ 그러면 F3). ② \"그러나\" và ③ \"하지만\" lại cùng nghĩa nghịch ý. Vậy D5 (ít nhất 2 chiến lược khác nhau trong câu) chưa đạt. Đáp án ① \"또\" vẫn duy nhất đúng (câu sau là ý thêm vào), không phải lỗi CHẶN.",
+   "sua": "Đổi một nhiễu sang chiến lược khác, ví dụ ④ \"그러면\" thành \"그래서\" (F1, quan hệ nguyên nhân không có giữa hai câu), hoặc ③ thành \"그래서\"; giữ đúng một từ nghịch ý. Cập nhật dòng Nhiễu: tương ứng."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 61,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Nhiễu ③ \"무서우면서\" gắn nhãn F1 (\"đúng ngữ pháp, sai nghĩa\"), nhưng thực tế sai vì ~(으)면서 cần cùng chủ ngữ (고양이가 무서우면서 / 저는 가까이 가지 못했습니다), nên gần F2 (sai hình thức) hơn. Vẫn xác định được là sai, ④ \"무서워서\" duy nhất đúng; ① \"무서우면\" là phương án đọc được gần nhất nhưng vô nghĩa với \"처음에는\" và \"하지만 지금은\". Không ảnh hưởng đáp án; D5 vẫn có 2 chiến lược (F3, F1).",
+   "sua": "Tùy chọn: sửa mô tả nhãn ③ thành \"F2 (~면서 cần cùng chủ ngữ, sai chức năng) hoặc F1 (đồng thời, sai nghĩa)\" cho khớp thực tế."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 30,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Nhiễu ② \"한 달에 오만 원\" nằm trong âm \"십오 만 원\" của lời đọc (\"오 만 원\"), tạo bẫy nghe gần âm. Không tạo đáp án đúng thứ hai (đúng là 십오 만 원), nhưng làm câu khung \"dễ\" hơi khó hơn. Chấp nhận được vì đáp án ④ (9시 끝나요) rõ ràng.",
+   "sua": "Không bắt buộc. Nếu muốn giữ mức dễ thuần, đổi ② thành số xa âm hơn (ví dụ \"한 달에 이십 만 원\")."
+  }
+ ],
+ "quyet_dinh": []
+}

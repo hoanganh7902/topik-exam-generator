@@ -1,0 +1,34 @@
+{
+ "da_kiem": [],
+ "loi": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Kiểm lại: '영화' là từ khóa đáp án ở câu 4 (② 집에서 영화를 봐요), câu 40 (cả vé là 영화표, phương án đáp án ② 영화는 오후 세 시에 시작합니다) và câu 50 (④ ... 집에서 영화를 봤습니다); ngoài ra câu 6 còn có '같이 영화 볼래요?'. Câu 4 và câu 50 còn trùng gần nguyên cụm '집에서 영화를 보다'. Vượt mức tối đa 2. Câu 40 và 50 gắn chặt với văn bản/đoạn, khó đổi; câu 4 là câu độc lập, đổi rẻ nhất.",
+   "sua": "Câu 4: đổi đáp án ② '집에서 영화를 봐요.' thành '② 집에서 음악을 들어요.' (음악 chưa xuất hiện trong nội dung đề; 운동/청소/요리 đã dùng nhiều nên tránh). Giữ ①③④ và dòng Nhiễu; câu ④ '아주 재미있어요' vẫn là A6 hợp lệ."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 32,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đồng ý với cảnh báo: ① 시간 và ③ 요일 cùng phạm trù thời gian, đoạn không có gợi ý thời gian; '요일' lại là đáp án của <보기> ngay phía trên nên bị loại tức thì. Câu thực chất còn 2 lựa chọn (값/과일), dễ hơn mức 'vừa'.",
+   "sua": "Đổi ③ 요일 thành '③ 가게' (B4: nơi gắn với cảnh mua bán táo và bánh mì nhưng đoạn không nói đến cửa hàng, thu hút người đọc đoán theo bối cảnh). Giữ ① 시간 (B1, gợi từ các con số), ② 값 (đáp án), ④ 과일 (B3). Không dùng '음식' vì 사과 và 빵 đều là đồ ăn nên có thể bảo vệ được. Cập nhật dòng Nhiễu: ③ B4."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 69,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Trùng mục bất đồng D3 câu 69 ở phần quyet_dinh; một quyết định là đủ: sửa nhiễu ① và ③ (và có thể đáp án ② thành '빵 이름을 외웠습니다') như đã ghi ở đó.",
+   "sua": "Xem quyet_dinh D3 câu 69."
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 69,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Trùng mục bất đồng D6 câu 69 ở phần quyet_dinh; được giải quyết khi thay ① theo quyết định D3 câu 69.",
+   "sua": "Xem quyet_dinh D6 câu 69."
+  }
+ ],
+ "quyet_dinh": []
+}

@@ -1,0 +1,386 @@
+#!/usr/bin/env python3
+"""A2e - THU VIEN du lieu va ham cho design-guide TOPIK I (duoc a2g_build_guides.py import). Chay a2g de sinh file.
+
+Nguyen tac: chi CO DINH cau truc de theo standard + cau lenh chuan + muc tieu do + diem.
+Moi thu khac (chu de, tu vung, boi canh, kieu nhieu, kieu cho trong, do kho) la LINH HOAT va phai da dang hoa.
+Khong gan kieu nhieu hay cau tao chi tiet theo so cau.
+
+Chay: python3 a2e_build_guide_topik1.py <thu_muc_project>
+Doc : standard/pbt/_work/topik1_measures.tsv, topik1_points_test.txt,
+      reference-docs/item-design-docs-topik/_text/khung-danh-gia_TOPIK-I.tsv, vocab/topics.md
+Ghi : design-guide/pbt/chung.md, topik1-nghe.md, topik1-doc.md, design-guide/.samples-hash
+Cac gioi han (do dai, tu ngoai tran) tinh tu so do that khi chay.
+"""
+import csv
+import hashlib
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(sys.argv[1]).resolve()
+W = ROOT / "standard" / "pbt" / "_work"
+OUT = ROOT / "design-guide" / "pbt"
+
+frame = {int(r["cau"]): r for r in csv.DictReader(
+    (ROOT / "reference-docs" / "item-design-docs-topik" / "_text" / "khung-danh-gia_TOPIK-I.tsv").open(encoding="utf-8"),
+    delimiter="\t")}
+meas = list(csv.DictReader((W / "topik1_measures.tsv").open(encoding="utf-8"), delimiter="\t"))
+for m in meas:
+    for k in ("q", "points", "body_chars", "opt_chars", "sents", "turns", "n_content", "n_hi"):
+        m[k] = float(m[k])
+    for k in ("share_l1", "share_l2", "share_l3p", "share_unk"):
+        m[k] = float(m[k])
+by_g = defaultdict(list)
+for m in meas:
+    by_g[(m["part"], m["group"])].append(m)
+
+
+def rng(rows, key):
+    v = [r[key] for r in rows]
+    a, b = min(v), max(v)
+    return f"{a:g}–{b:g}" if a != b else f"{a:g}"
+
+
+def tiers(rows):
+    v = [r["body_chars"] for r in rows]
+    a, b = min(v), max(v)
+    if b - a < 10:
+        return None
+    t1, t2 = a + (b - a) / 3, b - (b - a) / 3
+    return f"ngắn ≤ {t1:.0f} chữ; vừa {t1:.0f}–{t2:.0f}; dài ≥ {t2:.0f}"
+
+
+def pts(a, b):
+    return ", ".join(str(int(frame[q]["diem"])) for q in range(a, b + 1))
+
+
+def hi_max(rows):
+    return max(int(r["n_hi"]) for r in rows)
+
+
+# ====================== THU VIEN CHIEN LUOC NHIEU THEO HO DANG CAU ======================
+FAM = {
+ "A": ("Phản hồi hội thoại", "Nghe 1–6", [
+    ("A1", "Lặp từ khóa của câu hỏi nhưng đổi vị ngữ cho sai nghĩa", "hỏi \"사람이 많아요?\" → \"아니요, 사람이 좋아요\""),
+    ("A2", "Sai loại thông tin", "hỏi thời gian, đáp bằng nơi chốn hoặc người"),
+    ("A3", "Sai chiều khẳng định/phủ định", "\"네,\" đi với nội dung phủ định"),
+    ("A4", "Sai chức năng giao tiếp", "đáp lời chia tay bằng lời chào gặp mặt"),
+    ("A5", "Sai thì hoặc ngôi", "hỏi quá khứ, đáp hiện tại"),
+    ("A6", "Đúng ngữ pháp nhưng không liên quan tình huống", "")]),
+ "B": ("Địa điểm, chủ đề, phạm trù", "Nghe 7–14, 27; Đọc 31–33, 52", [
+    ("B1", "Cùng nhóm nghĩa nhưng không khớp từ khóa", "đáp án là bưu điện, nhiễu là hiệu thuốc, hiệu sách, chợ"),
+    ("B2", "Lấy một từ phụ trong nội dung làm phương án", ""),
+    ("B3", "Phạm trù quá rộng hoặc quá hẹp so với nội dung", ""),
+    ("B4", "Phạm trù của chi tiết khác trong nội dung", "nói về tên nhưng chọn \"gia đình\""),
+    ("B5", "Gần âm hoặc gần nghĩa dễ nhầm", "chỉ dùng cho Nghe")]),
+ "C": ("Nội dung khớp, chi tiết", "Nghe 17–21, 26, 28, 30; Đọc 43–45, 50, 54, 56, 60, 62, 64, 66, 68, 70", [
+    ("C1", "Đảo chủ thể", "nam ↔ nữ; người này ↔ người kia"),
+    ("C2", "Chi tiết có thật nhưng gán sai nhân vật hoặc sự kiện", ""),
+    ("C3", "Trái với nội dung", "phủ định hoặc ngược lại"),
+    ("C4", "Thông tin không được nhắc tới", ""),
+    ("C5", "Đổi số liệu, thời gian, địa điểm hoặc đối tượng", ""),
+    ("C6", "Khái quát quá mức hoặc tuyệt đối hóa", "\"luôn\", \"tất cả\""),
+    ("C7", "Suy diễn sai từ một chi tiết", "")]),
+ "D": ("Ý chính", "Nghe 22–24; Đọc 46–48", [
+    ("D1", "Chi tiết đúng nhưng không phải ý chính", ""),
+    ("D2", "Ý của nhân vật khác", ""),
+    ("D3", "Trái với quan điểm của người nói hoặc người viết", ""),
+    ("D4", "Quá hẹp hoặc quá rộng so với ý chính", ""),
+    ("D5", "Dùng từ khóa của nội dung nhưng suy ra ý sai", "")]),
+ "E": ("Mục đích, lý do", "Nghe 25, 29; Đọc 63", [
+    ("E1", "Mục đích hoặc lý do cùng chủ đề nhưng khác nội dung", ""),
+    ("E2", "Mục đích hoặc lý do của nhân vật khác", ""),
+    ("E3", "Hệ quả hoặc kết quả thay vì mục đích, lý do", ""),
+    ("E4", "Mục đích gần nghĩa nhưng khác loại văn bản", "알려 주려고 / 안내하려고 / 확인하려고"),
+    ("E5", "Ý có trong nội dung nhưng chỉ là chi tiết phụ", "")]),
+ "F": ("Điền chỗ trống", "Đọc 34–39 và câu đầu của các nhóm 49–56, 61–62, 65–70", [
+    ("F1", "Cùng từ loại, đúng ngữ pháp, sai nghĩa theo văn cảnh", "듭니다 / 납니다 / 옵니다 / 잡니다"),
+    ("F2", "Đúng nghĩa nhưng sai hình thức", "trợ từ, vĩ tố hoặc dạng chia sai chức năng"),
+    ("F3", "Sai quan hệ logic với câu trước và sau", "liên từ hoặc vĩ tố nối ngược nghĩa"),
+    ("F4", "Gần nghĩa nhưng khác phạm vi hoặc sắc thái", ""),
+    ("F5", "Từ có trong đoạn nhưng không hợp vị trí", ""),
+    ("F6", "Đối nghĩa", "")]),
+ "G": ("Sắp xếp câu", "Đọc 57–58", [
+    ("G1", "Đảo một cặp câu liền kề", ""),
+    ("G2", "Đặt câu có liên từ hoặc đại từ chỉ định ở đầu", ""),
+    ("G3", "Đảo quan hệ nguyên nhân – kết quả", ""),
+    ("G4", "Đảo mạch thời gian", "")]),
+ "H": ("Chèn câu", "Đọc 59", [
+    ("H1", "Vị trí đứng trước câu có liên từ hoặc đại từ đối chiếu", ""),
+    ("H2", "Vị trí cắt giữa cặp nguyên nhân – kết quả", ""),
+    ("H3", "Vị trí chấp nhận được về nghĩa chung nhưng đứt tiền ngữ của đại từ", "")]),
+ "I": ("Chọn nội dung KHÔNG khớp", "Đọc 40–42 (ba phương án khớp, một phương án sai)", [
+    ("I1", "Phương án sai đổi giờ hoặc ngày", ""),
+    ("I2", "Phương án sai đổi địa điểm", ""),
+    ("I3", "Phương án sai đổi giá hoặc số lượng", ""),
+    ("I4", "Phương án sai đổi đối tượng hoặc điều kiện", ""),
+    ("I5", "Phương án sai nêu mục không có trong văn bản", "")]),
+ "J": ("Chọn tranh", "Nghe 15–16", [
+    ("J1", "Tranh sai hành động", ""),
+    ("J2", "Tranh sai địa điểm hoặc bối cảnh", ""),
+    ("J3", "Tranh sai đối tượng hoặc số người", ""),
+    ("J4", "Tranh sai đồ vật", "")]),
+}
+
+# ====================== TUNG NHOM CAU: CO DINH / LINH HOAT ======================
+NGHE = {
+ (1, 4): dict(title="Chọn câu trả lời đúng", cmd="다음을 듣고 <보기>와 같이 물음에 맞는 대답을 고르십시오.", fam="A",
+   fixed=["Có <보기> mẫu trước nhóm. Hội thoại **2 lượt**: người thứ nhất hỏi, lượt trả lời để trống; 4 phương án là câu trả lời."],
+   flex=["Kiểu câu hỏi: có/không hoặc từ nghi vấn (언제, 어디, 누구, 무엇, 얼마, 무슨...). Chọn ngẫu nhiên từng câu, không cố định theo số câu.",
+         "Dạng phương án tùy kiểu hỏi (có thể mở bằng \"네,\"/\"아니요,\" hoặc là câu trả lời trực tiếp); không bắt buộc theo một mẫu cố định.",
+         "Chủ đề, bối cảnh, người hỏi (nam/nữ) tùy chọn."],
+   levers=["Kiểu câu hỏi (có/không dễ hơn từ nghi vấn).", "Mức trùng từ khóa giữa câu hỏi và đáp án đúng (trùng nhiều dễ hơn)."]),
+ (5, 6): dict(title="Chọn câu nói tiếp theo", cmd="다음을 듣고 <보기>와 같이 이어지는 말을 고르십시오.", fam="A",
+   fixed=["Có <보기>. Hội thoại **2 lượt**, lượt hai để trống; 4 phương án là câu nói tiếp theo."],
+   flex=["Tình huống giao tiếp: chào gặp mặt, chia tay, cảm ơn, xin lỗi, chúc mừng, nhờ vả, mời, hỏi thăm, nhận điện thoại... Hai câu của nhóm dùng hai tình huống khác nhau.",
+         "Hình thức 4 phương án (câu xã giao cố định hoặc câu đáp theo ngữ cảnh) tùy chọn."],
+   levers=["Độ phổ biến của tình huống.", "Mức giống nhau về khung câu giữa 4 phương án."]),
+ (7, 10): dict(title="Chọn địa điểm", cmd="여기는 어디입니까? <보기>와 같이 알맞은 것을 고르십시오.", fam="B",
+   fixed=["Có <보기>. Hội thoại **2 lượt** diễn ra tại một địa điểm; 4 phương án là danh từ chỉ địa điểm."],
+   flex=["Địa điểm lấy từ danh từ nơi chốn trong kho từ cấp 1–2; mỗi câu một địa điểm khác nhau, không lặp địa điểm đáp án trong cùng một nhóm.",
+         "Địa điểm được gợi bằng từ khóa trực tiếp hay bằng hai chi tiết kết hợp: tùy chọn.",
+         "Người nói (nam/nữ), vai (khách/nhân viên, bạn bè...) tùy chọn."],
+   levers=["Địa điểm gợi bằng một từ khóa (dễ) hay bằng kết hợp hai chi tiết (khó).", "Số địa điểm nhiễu cùng nhóm với đáp án đúng."]),
+ (11, 14): dict(title="Chọn chủ đề", cmd="다음은 무엇에 대해 말하고 있습니까? <보기>와 같이 알맞은 것을 고르십시오.", fam="B",
+   fixed=["Có <보기>. Hội thoại **2 lượt**; 4 phương án là danh từ phạm trù ngắn; đáp án bao quát cả hai lượt."],
+   flex=["Phạm trù lấy từ danh từ cấp 1–2 (이름, 가족, 직업, 취미, 날씨, 생일, 음식, 교통...); mỗi câu một phạm trù khác nhau.",
+         "Phạm trù được nêu thẳng trong hội thoại hay phải khái quát: tùy chọn."],
+   levers=["Phạm trù nêu thẳng (dễ) hay phải khái quát từ ví dụ (khó).", "Số phương án nhiễu cùng nhóm nghĩa với đáp án."]),
+ (15, 16): dict(title="Chọn tranh khớp", cmd="다음을 듣고 가장 알맞은 그림을 고르십시오.", fam="J",
+   fixed=["Hội thoại **2 lượt** về một tình huống; 4 phương án là **4 tranh** (không có chữ). Bản nháp mô tả mỗi tranh bằng một câu tiếng Việt để dựng hình ở bước 6; chỉ một tranh khớp."],
+   flex=["Tình huống (hành động, địa điểm, vật dụng), nhân vật và bối cảnh tùy chọn; hai câu của nhóm dùng hai tình huống khác nhau.",
+         "Tranh khác nhau ở một chi tiết hay hai chi tiết: tùy chọn."],
+   levers=["Số chi tiết phân biệt các tranh (một chi tiết dễ hơn hai chi tiết)."]),
+ (17, 21): dict(title="Chọn nội dung khớp với hội thoại", cmd="다음을 듣고 <보기>와 같이 대화 내용과 같은 것을 고르십시오.", fam="C",
+   fixed=["Có <보기>. Hội thoại nhiều lượt giữa một nam và một nữ; 4 phương án là câu hoàn chỉnh; đúng một phương án khớp một chi tiết."],
+   flex=["Bối cảnh: cửa hàng, nhà, trường, bệnh viện, nhà hàng, điện thoại, đường phố, công ty, ngân hàng, bưu điện... Năm câu của nhóm dùng bối cảnh khác nhau.",
+         "Số lượt thoại trong giới hạn; vị trí của chi tiết đúng trong hội thoại (đầu, giữa, cuối); chủ ngữ của phương án (여자는/남자는/cả hai/vật) tùy chọn."],
+   levers=["Độ dài và số lượt thoại.", "Chi tiết nói trực tiếp (dễ) hay diễn đạt lại, kết hợp hai lượt (khó).", "Độ gần của phương án nhiễu với đáp án."]),
+ (22, 24): dict(title="Chọn ý chính của người nữ", cmd="다음을 듣고 여자의 중심 생각을 고르십시오.", fam="D",
+   fixed=["Hội thoại nam và nữ; câu hỏi luôn về **ý chính của người nữ**; 4 phương án là mệnh đề một câu; đáp án là quan điểm hoặc mong muốn của người nữ, không phải chi tiết đơn lẻ."],
+   flex=["Chủ đề, bối cảnh, người mở lời (nam hay nữ), cách người nữ thể hiện quan điểm (đồng ý, phản đối, mong muốn, quyết định)."],
+   levers=["Ý chính nói thẳng ở lượt cuối (dễ) hay phải suy từ lý do và lựa chọn (khó).", "Độ dài hội thoại."]),
+ (25, 26): dict(title="Thông báo (một người nói): mục đích và chi tiết", cmd="다음을 듣고 물음에 답하십시오. (25. 여자가 왜 이 이야기를 하고 있는지 고르십시오. / 26. 들은 내용과 같은 것을 고르십시오.)", fam="E+C",
+   fixed=["Một đoạn **độc thoại** dạng thông báo hoặc phát thanh do **người nữ** đọc, có chuông 딩동댕 ở đầu và cuối. Câu 25 hỏi mục đích, câu 26 chọn nội dung khớp."],
+   flex=["Loại thông báo: giao thông, cửa hàng, công ty, trường học, tòa nhà, sự kiện, dịch vụ...", "Mục đích nêu ở đầu hay cuối đoạn; hình thức vế mục đích (~려고, ~고 싶어서...) tùy chọn."],
+   levers=["Độ dài đoạn.", "Mục đích nêu rõ (dễ) hay phải suy từ cả đoạn (khó).", "Chi tiết khớp từ (dễ) hay phải đối chiếu số liệu (khó)."]),
+ (27, 28): dict(title="Hội thoại dài: chủ đề và chi tiết", cmd="다음을 듣고 물음에 답하십시오. (27. 두 사람이 무엇에 대해 이야기를 하고 있는지 고르십시오. / 28. 들은 내용과 같은 것을 고르십시오.)", fam="B+C",
+   fixed=["Hội thoại **nhiều lượt**. Câu 27 hỏi hai người nói về điều gì; câu 28 chọn nội dung khớp."],
+   flex=["Chủ đề, bối cảnh, quan hệ hai người; hình thức phương án câu 27 (cụm danh từ, tùy chọn cùng từ trung tâm hoặc không)."],
+   levers=["Độ dài và số lượt thoại.", "Chủ đề lặp nhiều lần (dễ) hay chỉ nêu qua chi tiết (khó)."]),
+ (29, 30): dict(title="Hội thoại dài: lý do và chi tiết", cmd="다음을 듣고 물음에 답하십시오. (29. 여자가 이곳에 온 이유를 고르십시오. / 30. 들은 내용과 같은 것을 고르십시오.)", fam="E+C",
+   fixed=["Hội thoại **nhiều lượt**, là nhóm Nghe dài nhất đề. Câu 29 hỏi lý do người nữ đến nơi đó; câu 30 chọn nội dung khớp."],
+   flex=["Nơi chốn và lý do đến (tư vấn, mua hàng, nhờ giúp, đăng ký, hỏi thông tin...), bối cảnh, nghề nghiệp của người nam tùy chọn."],
+   levers=["Độ dài hội thoại.", "Lý do nói ngay lượt đầu (dễ) hay nói rải rác có chi tiết phụ (khó)."]),
+}
+
+DOC = {
+ (31, 33): dict(title="Chọn chủ đề của đoạn ngắn", cmd="무엇에 대한 내용입니까? <보기>와 같이 알맞은 것을 고르십시오.", fam="B",
+   fixed=["Có <보기>. Hai câu ngắn cùng một chủ đề; 4 phương án là danh từ phạm trù ngắn, đáp án bao quát cả hai câu."],
+   flex=["Phạm trù (가족, 나라, 나이, 날씨, 시간, 값, 이름, 생일...), mỗi câu một phạm trù khác nhau; chủ ngữ (저/형/친구/vật) tùy chọn.",
+         "Phạm trù nêu qua từ khóa trực tiếp hay phải khái quát: tùy chọn."],
+   levers=["Phạm trù qua từ khóa trực tiếp (dễ) hay khái quát (khó)."]),
+ (34, 39): dict(title="Điền từ vào chỗ trống", cmd="<보기>와 같이 ( )에 들어갈 말로 가장 알맞은 것을 고르십시오.", fam="F",
+   fixed=["Có <보기>. Một đến hai câu ngắn, **đúng một chỗ trống ( )**; 4 phương án cùng từ loại."],
+   flex=["Loại chỗ trống: trợ từ, danh từ, trạng từ, hoặc dạng chia của động từ/tính từ. Chọn ngẫu nhiên từng câu, không cố định theo số câu. Ở đề thật, hai câu 3 điểm (37, 38) chỉ gặp trạng từ hoặc vị ngữ; giữ điều này.",
+         "Chủ đề và bối cảnh câu tùy chọn; từ vựng rút theo chủ đề."],
+   levers=["Loại chỗ trống (trợ từ, danh từ dễ hơn trạng từ, vị ngữ).", "Dấu hiệu nghĩa nằm ngay câu trước (dễ) hay phải theo cả hai câu (khó)."]),
+ (40, 42): dict(title="Văn bản thực dụng: chọn nội dung KHÔNG khớp", cmd="다음을 읽고 맞지 않는 것을 고르십시오.", fam="I",
+   fixed=["Văn bản thực dụng **dạng hình hoặc biểu mẫu**; bản nháp ghi nội dung bằng chữ để dựng hình ở bước 6. 4 phương án là mệnh đề ngắn, **ba khớp, một sai**; chữ \"않는\" trong câu lệnh được gạch chân."],
+   flex=["Loại văn bản: dự báo thời tiết, vé, thời khóa biểu, lịch, thực đơn, bảng giá, thông báo, bản đồ... Ba câu của nhóm dùng ba loại khác nhau.",
+         "Số mục trong văn bản trong giới hạn; kiểu chi tiết bị đổi ở phương án sai (xem họ I)."],
+   levers=["Số mục tương tự cần đối chiếu (ít dễ hơn nhiều)."]),
+ (43, 45): dict(title="Đoạn 3 câu: chọn nội dung khớp", cmd="다음을 읽고 내용이 같은 것을 고르십시오.", fam="C",
+   fixed=["Đoạn **3 câu** về việc trong đời sống; 4 phương án là mệnh đề; đúng một phương án khớp."],
+   flex=["Chủ đề, nhân vật (저, gia đình, bạn bè), thì (quá khứ, hiện tại, dự định) tùy chọn; ba câu của nhóm dùng ba chủ đề khác nhau."],
+   levers=["Phương án đúng lặp lại một câu (dễ) hay diễn đạt lại, kết hợp hai câu (khó).", "Độ dài đoạn."]),
+ (46, 48): dict(title="Đoạn 3 câu: chọn ý chính của người viết", cmd="다음을 읽고 중심 내용을 고르십시오.", fam="D",
+   fixed=["Đoạn **3 câu** của người xưng 저는/나; câu hỏi về ý chính (tình cảm hoặc mong muốn của người viết); 4 phương án là câu xưng 저는."],
+   flex=["Chủ đề và loại ý chính (mong muốn, tình cảm, quyết định, nhận xét); hình thức kết thúc phương án (~싶습니다, ~좋습니다, ~합니다...) tùy chọn."],
+   levers=["Ý chính nằm ở câu cuối nêu thẳng (dễ) hay phải rút từ lý do và hành động (khó)."]),
+}
+
+LONG = [(49, 50, "Tùy bút ngắn"), (51, 52, "Văn giải thích"), (53, 54, "Tùy bút ngắn"), (55, 56, "Văn giải thích"),
+        (61, 62, "Tùy bút ngắn"), (65, 66, "Văn giải thích"), (67, 68, "Văn giải thích"), (69, 70, "Tùy bút ngắn")]
+
+DOC_OTHER = {
+ (57, 58): dict(title="Sắp xếp các câu theo thứ tự đúng", cmd="다음을 순서에 맞게 배열한 것을 고르십시오.", fam="G",
+   fixed=["Bốn câu đánh dấu **(가)(나)(다)(라)** được đảo thứ tự; 4 phương án là 4 hoán vị. Thứ tự đúng được xác định bằng liên từ, đại từ chỉ định và mạch thời gian hoặc nguyên nhân."],
+   flex=["Chủ đề, loại mạch (thời gian, nguyên nhân – kết quả, so sánh), câu nào làm câu đầu tùy chọn; hai câu của nhóm dùng hai kiểu mạch khác nhau."],
+   levers=["Câu mở đầu rõ (dễ) hay phải suy từ đại từ chỉ định (khó).", "Số hoán vị nhiễu chỉ khác đáp án một cặp."]),
+ (59, 60): dict(title="Chèn câu vào vị trí đúng và chọn nội dung khớp", cmd="59. 다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오. / 60. 윗글의 내용과 같은 것을 고르십시오.", fam="H+C",
+   fixed=["Đoạn có **bốn vị trí ㉠ ㉡ ㉢ ㉣**; câu cần chèn in ngay trong câu hỏi 59; 4 phương án luôn là ㉠㉡㉢㉣ theo thứ tự. Câu 60 chọn nội dung khớp."],
+   flex=["Chủ đề đoạn; vị trí đúng (ngẫu nhiên trong bốn vị trí); câu chèn dựa vào liên từ, đại từ hay nội dung."],
+   levers=["Câu chèn có đại từ hoặc liên từ chỉ rõ vị trí (dễ) hay chỉ liên kết qua nội dung (khó)."]),
+ (63, 64): dict(title="Văn bản thông báo/tin nhắn: mục đích và chi tiết", cmd="63. 왜 윗글을 썼는지 맞는 것을 고르십시오. / 64. 윗글의 내용과 같은 것을 고르십시오.", fam="E+C",
+   fixed=["Văn bản **dạng hình** (thông báo, tin nhắn, thư mời, quảng cáo); bản nháp ghi nội dung bằng chữ để dựng hình ở bước 6. Câu 63 hỏi mục đích viết, câu 64 chọn nội dung khớp."],
+   flex=["Loại văn bản và bối cảnh (lớp học, câu lạc bộ, cửa hàng, thư mời, tin nhắn bạn bè, thông báo chung cư...); hình thức vế mục đích tùy chọn."],
+   levers=["Mục đích nêu trong tiêu đề (dễ) hay phải suy từ cấu trúc văn bản (khó).", "Chi tiết là một số liệu hay là giờ kèm nơi chốn."]),
+}
+
+
+def fam_line(fam):
+    return ", ".join(f"{f} ({FAM[f][0]})" for f in fam.split("+"))
+
+
+def limits(rows, nghe, img):
+    if img:
+        s = "nội dung là hình hoặc biểu mẫu (không tính chữ)"
+    else:
+        s = f"nội dung {rng(rows, 'body_chars')} chữ Hàn"
+        if nghe and rows[0]["turns"] > 0:
+            s += f", {rng(rows, 'turns')} lượt thoại"
+        elif not nghe and rows[0]["sents"] > 0:
+            s += f", {rng(rows, 'sents')} câu"
+    s += f"; mỗi phương án trung bình {rng(rows, 'opt_chars')} chữ"
+    hi = hi_max(rows)
+    s += "; không có từ ngoài trần cấp 2" if hi == 0 else f"; tối đa {hi} từ ngoài trần cấp 2 mỗi câu"
+    t = None if img else tiers(rows)
+    return s + (f". Khoảng chia độ dài: {t}" if t else "") + "."
+
+
+def section(a, b, spec, part):
+    nghe = part == "nghe"
+    rows = by_g[(part, f"{a}-{b}")]
+    img = (a, b) in ((40, 42), (63, 64))
+    L = [f"### Câu {a}–{b}: {spec['title']}", ""]
+    L.append(f"- **Câu lệnh chuẩn (giữ nguyên):** {spec['cmd']}")
+    goals = [(q, frame[q]["muc_tieu_vi"] or frame[q]["muc_tieu_danh_gia"], frame[q]["loai_cau_vi"] or frame[q]["loai_cau"],
+              frame[q]["muc_tieu_danh_gia"], frame[q]["loai_cau"]) for q in range(a, b + 1)]
+    if len({(g[3], g[4]) for g in goals}) == 1:
+        L.append(f"- **Đo (cố định):** {goals[0][1]}; dạng câu: {goals[0][2]}.")
+    else:
+        for g in goals:
+            L.append(f"- **Câu {g[0]} (cố định):** {g[1]}; dạng câu: {g[2]}.")
+    L.append(f"- **Điểm (cố định):** {pts(a, b)}.")
+    L.append("- **Bắt buộc của dạng câu:** " + " ".join(spec["fixed"]))
+    L.append("- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**")
+    L += [f"  - {x}" for x in spec["flex"]]
+    L.append(f"- **Giới hạn:** {limits(rows, nghe, img)}")
+    L.append(f"- **Họ phương án nhiễu áp dụng:** {fam_line(spec['fam'])}. Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.")
+    L.append("- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** " + " ".join(spec["levers"]))
+    L.append("")
+    return L
+
+
+def doc_long():
+    L = ["## Câu 49–56, 61–62, 65–70: đoạn dài có chỗ trống ㉠", ""]
+    L.append("Tám nhóm hai câu có chung hình thức: một đoạn văn dài, **câu đầu điền chỗ trống ㉠**, **câu sau hỏi nội dung** (chủ đề ở 52, điều có thể biết ở 70).")
+    L.append("")
+    L.append("- **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 물음에 답하십시오. Câu đầu: ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. Câu sau: 윗글의 내용과 같은 것을 고르십시오. (Riêng 51–52: câu sau là 무엇에 대한 내용인지 맞는 것을 고르십시오; 69–70: 윗글의 내용으로 알 수 있는 것을 고르십시오.)")
+    L.append("- **Bắt buộc:** đúng **một** chỗ trống ㉠ trong đoạn; câu sau có 4 phương án là mệnh đề; loại văn bản (tùy bút hay văn giải thích) và điểm theo bảng dưới (cố định).")
+    L.append("- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**")
+    L.append("  - **Loại chỗ trống ㉠:** chọn ngẫu nhiên cho từng chỗ trong ba loại: (a) liên từ (그래서/그러나/그리고/그러면), (b) cùng một gốc từ với 4 vĩ tố nối khác nhau (먹지만/먹거나/먹는 데/먹으면), (c) cụm vị ngữ hoặc cụm từ có nội dung khác nhau. Không cố định loại theo số câu.")
+    L.append("  - Chủ đề, nhân vật, thì, mạch triển khai (nguyên nhân, so sánh, kể chuyện, giải thích); vị trí chỗ trống trong đoạn; kiểu câu chi tiết (xem họ C). Mỗi nhóm trong 8 nhóm dùng một chủ đề khác nhau.")
+    L.append("- **Họ phương án nhiễu áp dụng:** F (chỗ trống), C (câu chi tiết), B (câu chủ đề của 52), D hoặc C (câu 70 hỏi điều có thể biết).")
+    L.append("")
+    L.append("| Câu | Loại văn bản (cố định) | Điểm (cố định) | Nội dung (chữ) | Số câu trong đoạn | Từ ngoài trần tối đa | Khoảng chia độ dài |")
+    L.append("|---|---|---|---|---|---|---|")
+    for a, b, kind in LONG:
+        rows = by_g[("doc", f"{a}-{b}")]
+        L.append(f"| {a}–{b} | {kind} | {pts(a, b)} | {rng(rows, 'body_chars')} | {rng(rows, 'sents')} | {hi_max(rows)} | {tiers(rows) or '–'} |")
+    L.append("")
+    L.append("- **Đòn bẩy độ khó:** độ dài đoạn; loại chỗ trống (liên từ nối hai câu rõ quan hệ là dễ, cụm vị ngữ phải hợp với hai câu liền kề là khó); câu chi tiết lặp lại một câu (dễ) hay diễn đạt lại (khó); câu 70 yêu cầu suy luận.")
+    L.append("")
+    return L
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    topics = (ROOT / "vocab" / "topics.md").read_text(encoding="utf-8")
+    t1 = re.findall(r"- Bai \d+: (.+)", topics.split("## Cap 2")[0])
+    t2 = re.findall(r"- Bai \d+: (.+)", topics.split("## Cap 2")[1].split("## Cap 3")[0])
+    txt_pt = (W / "topik1_points_test.txt").read_text(encoding="utf-8")
+    n_pt = re.search(r"So nhom co diem khac nhau: (\d+)", txt_pt).group(1)
+
+    hdr = lambda title: [f"# Design-guide TOPIK I PBT: {title}", "",
+        "Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Câu lệnh theo hướng dẫn câu lệnh NIIED hiện hành.", ""]
+
+    # ===================== CHUNG =====================
+    C = hdr("quy tắc chung")
+    C += ["## 1. Cố định và linh hoạt", "",
+          "Mỗi đề soạn ra phải **đúng cấu trúc chuẩn** và mỗi đề phải **khác các đề khác**. Vì vậy chỉ cố định những thứ sau, mọi thứ còn lại linh hoạt:", "",
+          "**Cố định (không được đổi):**",
+          "- Cấu trúc đề theo `PBT-standard.md`: số câu, thứ tự các nhóm câu, điểm từng câu.",
+          "- **Câu lệnh chuẩn** của từng nhóm câu, giữ nguyên văn.",
+          "- Mục tiêu đo và dạng câu của từng câu (xem dòng \"Đo (cố định)\" ở file Nghe và Đọc), kể cả loại văn bản của câu Đọc.",
+          "- 4 phương án ①②③④, đúng một đáp án; các điều kiện hợp lệ ở mục 6 và danh mục cấm ở mục 8.", "",
+          "**Linh hoạt (phải đa dạng hóa, chọn ngẫu nhiên cho mỗi đề):** chủ đề và bối cảnh, từ vựng cụ thể, nhân vật, kiểu phương án nhiễu, loại chỗ trống, hình thức câu trả lời, vị trí đáp án đúng, độ khó từng câu, độ dài trong giới hạn. **Không gán các thứ này theo số câu.** Ví dụ không được quy định \"câu 28 luôn đảo chủ thể\" hay \"câu 29 luôn là lý do của nhân vật khác\".", ""]
+    C += ["## 2. Chủ đề và bối cảnh", "",
+          "- Mỗi nhóm câu rút **ngẫu nhiên** chủ đề riêng từ mục lục giáo trình; hai nhóm trong cùng một đề không dùng cùng chủ đề (trừ hai câu dùng chung một đoạn).",
+          "- Cấp 1: " + ", ".join(t1) + ".",
+          "- Cấp 2: " + ", ".join(t2) + ".",
+          "- Bối cảnh Nghe rút từ các nơi và tình huống đời sống: cửa hàng, nhà, trường, bệnh viện, nhà hàng, điện thoại, đường phố, công ty, ngân hàng, bưu điện, thông báo cộng đồng...",
+          "- Chủ đề và bối cảnh được phép lặp lại giữa các đề; không có ràng buộc trùng ở cấp chủ đề. Chống trùng nằm ở cấp câu hỏi và đáp án (mục 5, quy tắc 7).", ""]
+    C += ["## 3. Từ vựng", "",
+          "- **Trần từ vựng TOPIK I là cấp 2** (kho cộng dồn cấp 1–2 trong `vocab/vocab_final.tsv`). Từ rút theo chủ đề đã chọn (từ của các bài học cùng chủ đề), không dùng một bộ từ cố định cho mọi đề.",
+          "- Từ khóa mang đáp án (danh từ, động từ) không lặp lại ở quá 2 câu trong cùng một đề.",
+          "- Câu ngắn (Nghe 1–16, Đọc 31–39) không dùng từ ngoài trần. Đoạn dài được dùng ít từ ngoài trần, không vượt mức \"từ ngoài trần tối đa\" của nhóm; đó phải là từ thông dụng, không nằm ở chỗ trống hay phương án đáp án, và phải ghi vào báo cáo \"từ ngoài giáo trình\".",
+          "- Tên riêng hư cấu thông dụng (민수, 수미, 마이클, 김준호), số và tín hiệu âm thanh (딩동댕) không tính vào trần.", ""]
+    C += ["## 4. Phương án nhiễu: thư viện chiến lược", "",
+          "Mỗi họ dạng câu có một thư viện chiến lược. Với mỗi câu trắc nghiệm, soạn đáp án đúng trước, rồi **rút ngẫu nhiên** chiến lược cho từng phương án nhiễu từ họ tương ứng. Bản nháp ghi chiến lược đã dùng cho từng nhiễu để kiểm tra, nhưng việc gán là ngẫu nhiên, không theo số câu.", ""]
+    for key, (name, scope, strat) in FAM.items():
+        C.append(f"**Họ {key}: {name}** (áp dụng: {scope})")
+        C.append("")
+        for sid, desc, ex in strat:
+            C.append(f"- {sid}: {desc}" + (f" ({ex})." if ex else "."))
+        C.append("")
+    C += ["## 5. Quy tắc đa dạng (kiểm được bằng script)", "",
+          "Các ngưỡng dưới đây là **tham số mặc định**, chỉnh được khi cần:", "",
+          "1. Mỗi câu có 3 nhiễu dùng **ít nhất 2 chiến lược khác nhau**.",
+          "2. Trong một đề, mỗi chiến lược chiếm tối đa 35% số nhiễu của họ (khi họ có từ 9 nhiễu trở lên). Hai câu liền kề cùng họ không dùng cùng tổ hợp chiến lược.",
+          "3. **Vị trí đáp án đúng** ngẫu nhiên, đạt phân bố ở mục 6; không gắn một kiểu nhiễu với một vị trí.",
+          "4. Độ dài và khung ngữ pháp của đáp án đúng không khác hệ thống với nhiễu; đáp án đúng không luôn là phương án dài nhất hoặc ngắn nhất.",
+          "5. **Loại chỗ trống** (liên từ, vĩ tố, cụm) chọn ngẫu nhiên; trong 8 nhóm đoạn dài của phần Đọc có ít nhất 2 loại khác nhau và mỗi loại không quá 4 chỗ.",
+          "6. **Chủ đề và bối cảnh** không trùng giữa các nhóm trong đề (mục 2); được phép lặp với các đề khác. Nghe 30 câu dùng ít nhất 6 bối cảnh khác nhau.",
+          "7. **Độ giống giữa hai đề:** tỉ lệ câu cùng ý với một câu của đề khác (cùng tình huống, cùng thông tin cần nghe hoặc đọc và cùng đáp án đúng, dù diễn đạt khác) không quá 20% so với bất kỳ đề nào trong sổ đề. Lặp chủ đề hoặc bối cảnh không tính là giống; nội dung câu hỏi và đáp án phải khác.",
+          "8. **Độ khó:** bậc từng câu rút ngẫu nhiên theo phân bố cố định của đề (bảng khung câu ở bước 3), không gắn một bậc với một số câu cố định giữa các đề.", ""]
+    C += ["## 6. Điều kiện hợp lệ của mọi câu trắc nghiệm", "",
+          "- 4 phương án, **đúng một đáp án**; câu lệnh giữ nguyên văn.",
+          "- Đáp án đúng phân bố gần đều ①–④: Nghe 30 câu mỗi phương án 7–8 lần; Đọc 40 câu mỗi phương án đúng 10 lần.",
+          "- Điểm từng câu theo `PBT-standard.md`, không đổi theo độ khó của câu soạn.",
+          "- Đủ căn cứ: giải được từ đoạn văn, hội thoại hoặc hình trong chính bản nháp.",
+          "- Phương án sai phải sai **xác định được lý do**; không tạo phương án thứ hai bảo vệ được; đáp án đúng không lộ qua độ dài, lỗi ngữ pháp hay cách diễn đạt khác biệt.", ""]
+    C += ["## 7. Độ khó", "",
+          f"**Không dùng điểm của câu làm bậc độ khó** (kiểm trên {n_pt} nhóm có điểm khác nhau: câu điểm cao không nhất quán dài hơn hay khó từ hơn câu điểm thấp). Bậc dễ, vừa, khó của một câu đặt bằng các đòn bẩy; mỗi nhóm câu ghi đòn bẩy riêng ở file Nghe và Đọc:", "",
+          "1. **Độ dài nội dung** trong giới hạn của nhóm (khoảng chia ngắn, vừa, dài). Nhóm có giới hạn quá hẹp (chênh dưới 10 chữ) không dùng đòn bẩy này.",
+          "2. **Mức suy luận:** chi tiết nói trực tiếp dễ hơn chi tiết phải diễn đạt lại hoặc suy ra.",
+          "3. **Độ gần của phương án nhiễu:** nhiễu khác rõ nội dung là dễ; nhiễu cùng từ khóa với đáp án, chỉ khác chủ thể hoặc điều kiện là khó.",
+          "4. **Số lượt thoại và số thông tin phải giữ** (Nghe).", ""]
+    C += ["## 8. Danh mục cấm nội dung", "",
+          "- Không dùng tên người nổi tiếng, thương hiệu, tổ chức hoặc địa danh có thật; dùng tên hư cấu thông dụng.",
+          "- Không dùng chủ đề chính trị, tôn giáo, bạo lực, y tế nặng, nội dung người lớn, hay kiến thức chuyên môn ngoài đời sống thường ngày.",
+          "- Không đòi hỏi kiến thức văn hóa Hàn đặc thù ngoài những gì đã học ở cấp 1–2.",
+          "- Không tạo độ khó bằng yếu tố ngoài mục tiêu đo: từ ngoài trần, câu dài hơn giới hạn, âm thanh khó nghe, hay thiếu dữ kiện để giải.",
+          "- Không để hai phương án cùng đúng, và không để đáp án đúng phụ thuộc vào cách hiểu riêng của người giải.", ""]
+    (OUT / "chung.md").write_text("\n".join(C), encoding="utf-8")
+
+    # ===================== NGHE =====================
+    N = hdr("Nghe (câu 1–30)")
+    N += ["Lời thoại viết dạng `여자 :` / `남자 :` (hoặc `가 :` / `나 :` ở <보기>); lượt trả lời cần chọn để trống bằng `____`. Độ dài tính bằng số chữ Hàn của lời thoại. Quy tắc chung (cố định và linh hoạt, thư viện nhiễu, quy tắc đa dạng, từ vựng, độ khó, cấm) ở `chung.md`.", ""]
+    for (a, b), sp in NGHE.items():
+        N += section(a, b, sp, "nghe")
+    (OUT / "topik1-nghe.md").write_text("\n".join(N), encoding="utf-8")
+
+    # ===================== DOC =====================
+    D = hdr("Đọc (câu 31–70)")
+    D += ["Độ dài tính bằng số chữ Hàn của đoạn và câu hỏi (không tính phương án); nhóm hai câu dùng chung một đoạn thì đoạn tính cho cả hai câu. Quy tắc chung ở `chung.md`.", ""]
+    for (a, b), sp in DOC.items():
+        D += section(a, b, sp, "doc")
+    D += doc_long()
+    for (a, b), sp in DOC_OTHER.items():
+        D += section(a, b, sp, "doc")
+    (OUT / "topik1-doc.md").write_text("\n".join(D), encoding="utf-8")
+
+    h = []
+    for p in sorted((ROOT / "exams" / "pbt" / "_text" / "TOPIK_I").glob("Ky_*/*.txt")):
+        h.append(f"{p.relative_to(ROOT)}\t{hashlib.sha256(p.read_bytes()).hexdigest()[:16]}")
+    (ROOT / "design-guide" / ".samples-hash").write_text("\n".join(h), encoding="utf-8")
+    for n in ("topik1-chung", "topik1-nghe", "topik1-doc"):
+        t = (OUT / f"{n}.md").read_text(encoding="utf-8")
+        print(n, len(t.splitlines()), "dong,", len(t), "ky tu")
+
+
+if __name__ == "__main__":
+    print("Dung a2g_build_guides.py de sinh toan bo design-guide (file nay la thu vien du lieu TOPIK I).")

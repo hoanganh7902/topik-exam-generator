@@ -1,0 +1,293 @@
+#!/usr/bin/env python3
+"""Bước 4 (cuối): kiểm bản nháp `de-nhap.md` và tự sinh kịch bản voice theo từng tệp vào chính file đó.
+
+Chạy được cho MỌI đề PBT (TOPIK I hoặc II), không gắn với một đề cụ thể.
+  python3 -I skill/scripts/b4_gen_scripts.py <mã đề> [--so-de <thư mục exams/pbt>] [--ep]
+
+Đọc  : exams/pbt/<mã>/khung.tsv và de-nhap.md (một file duy nhất, soạn tay các câu hỏi, khối [VOICE] và khối [HÌNH]).
+Ghi  : thêm/thay phần "Kịch bản voice theo tệp (tự sinh)" ở CUỐI de-nhap.md, giữa hai dòng
+       <!-- BẮT ĐẦU TỰ SINH --> và <!-- HẾT TỰ SINH -->. Chạy lại bao nhiêu lần cũng được.
+In   : báo cáo kiểm (thêm --chi-kiem để chỉ kiểm, không ghi). Có lỗi thì KHÔNG ghi (trừ khi thêm --ep) và thoát mã 1.
+
+Quy tắc voice lấy từ standard/media-standard.md Phần 1 (mục 1.3 tốc độ, 1.4 số lần đọc,
+1.5 khoảng nghỉ, 1.6 lời dẫn). Nếu tiêu chuẩn đổi, sửa các hằng số ở đầu file này.
+Khuôn khối nháp: skill/SKILL.md mục "Định dạng kịch bản trong bản nháp".
+"""
+import argparse, csv, glob, os, re, sys
+
+# ---------------- hằng số lấy từ media-standard.md ----------------
+MO_DAU_THONG_BAO = ("다음은 듣기 평가를 위한 시험 녹음 부분입니다. 감독관과 수험생은 녹음된 내용을 들으면서 "
+                    "음성 파일의 상태가 좋은지, 소리의 크기가 적당한지, 시험장 주변에 소음이 없는지 등을 확인해 주시기 바랍니다. "
+                    "문제가 있을 때에는 재생을 정지시키는 조치를 취해 주십시오. 음악이 끝난 후에 듣기 평가가 시작될 예정입니다.")
+KET = "듣기 시험이 끝났습니다. 수고하셨습니다."
+LAI = "다시 들으십시오."
+INTRO = {
+    "T1": ["지금부터 한국어능력시험 TOPIK I 듣기 시험을 시작하겠습니다.",
+           "1번부터 30번까지는 듣기 문제입니다. 잘 듣고 알맞은 답을 고르십시오.",
+           "문제는 한 번호마다 두 번씩 읽겠습니다."],
+    "T2": ["지금부터 한국어능력시험 TOPIK II 듣기 시험을 시작하겠습니다.",
+           "1번부터 50번까지는 듣기 문제입니다. 문제를 잘 듣고 질문에 맞는 답을 고르십시오."],
+}
+SO_NGHE = {"T1": 30, "T2": 50}
+GAP_LUOT = "1,5 s"          # nghỉ giữa các lượt thoại
+GAP_SAU_SO = "2,3 s"        # sau khi đọc số câu
+GAP_2LAN_NGAN, GAP_2LAN_DAI = ("1 s", "1 s"), ("2,5 s", "2,2 s")  # quanh "다시 들으십시오" (câu ngắn / đoạn dài)
+GAP_2LAN_KHONG_LOI = "4 s"  # giữa hai lần đọc khi chưa có "다시 들으십시오" (TOPIK I câu 1–4)
+
+
+def rate_t1(n):
+    return "-30%" if n <= 26 else "-35%"
+
+
+def nghi_cuoi(loai, n):
+    if loai == "T1":
+        return 45 if n == 30 else (24 if n <= 16 else 25)
+    if n == 15:
+        return 17
+    return 13 if n <= 12 else 15
+
+
+CAU = re.compile(r"^###\s+câu\s+(\d+)", re.M)
+NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)\s*[–-]\s*(\d+)\s*$", re.M)
+VOICE = re.compile(r"```\n\[VOICE \| câu (\d+)(?:\s*[–-]\s*(\d+))?\]\n(.*?)\n```", re.S)
+HINH = re.compile(r"```\n(\[HÌNH[^\n]*)\n(.*?)\n```", re.S)
+HINH_HEAD = re.compile(r"^\[HÌNH \| câu (\d+) \| loại ([A-E]) \| tệp ([\w\-.]+\.png) \| (\d+)x(\d+) px\]$")
+NUM = "①②③④"
+
+
+def doc_file(p):
+    return open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+
+
+def parse_voice_lines(body):
+    """Trả danh sách (vai, văn bản) với vai in {nam, nu, chuong}; lỗi trả ra ds loi."""
+    out, loi = [], []
+    for l in body.splitlines():
+        l = l.strip()
+        if not l:
+            continue
+        if l.startswith("남자 :"):
+            out.append(("nam", l[4:].strip()))
+        elif l.startswith("여자 :"):
+            out.append(("nu", l[4:].strip()))
+        elif l.startswith("[딩동댕]"):
+            out.append(("chuong", ""))
+        else:
+            loi.append(l)
+    return out, loi
+
+
+def parse_boki(block):
+    """block: các dòng giữa <보기> và '### câu'. Trả (dòng đọc [(vai,txt)], số đáp án mẫu hoặc None)."""
+    lines = [l.strip() for l in block.splitlines() if l.strip()]
+    dap = None
+    opt = ""
+    for l in lines:
+        if l[0] in "❶❷❸❹":
+            dap = "❶❷❸❹".index(l[0]) + 1
+            m = re.match(r"❶\s*(.*?)(?=\s*[②③④]|$)", l) if l[0] == "❶" else None
+            opt = m.group(1).strip() if m else ""
+    voice = []
+    for l in lines:
+        m = re.match(r"(남자|여자|가|나)\s*:\s*(.*)$", l)
+        if not m:
+            continue
+        role = {"남자": "nam", "여자": "nu", "가": "nam", "나": "nu"}[m.group(1)]  # 가=nam, 나=nu
+        txt = m.group(2).strip()
+        if txt.replace("_", "") == "":
+            txt = opt
+        voice.append((role, txt))
+    return voice, dap
+
+
+def parse_nghe(text):
+    """Trả (groups, loi). group: dict(a,b,lenh,boki,dap_boki,voices{n_start:(end,lines)})."""
+    groups, loi = [], []
+    ms = list(NHOM.finditer(text))
+    for i, m in enumerate(ms):
+        sec = text[m.end(): ms[i + 1].start() if i + 1 < len(ms) else len(text)]
+        a, b = int(m.group(1)), int(m.group(2))
+        lm = re.search(r"\*\*Câu lệnh:\*\*\s*(.+)", sec)
+        lenh = lm.group(1).strip() if lm else ""
+        lenh = re.sub(r"\s*\(\d+\..*$", "", lenh)  # bỏ phần câu hỏi trong ngoặc của nhóm đọc chung
+        boki, dap = None, None
+        bm = re.search(r"<보기>\n(.*?)(?=\n###|\n```)", sec, re.S)
+        if bm:
+            boki, dap = parse_boki(bm.group(1))
+        voices = {}
+        for vm in VOICE.finditer(sec):
+            s = int(vm.group(1))
+            e = int(vm.group(2) or vm.group(1))
+            lines, bad = parse_voice_lines(vm.group(3))
+            for x in bad:
+                loi.append(f"câu {s}: dòng voice không có nhãn 남자/여자: {x[:40]}")
+            voices[s] = (e, lines)
+        groups.append(dict(a=a, b=b, lenh=lenh, boki=boki, dap_boki=dap, voices=voices))
+    return groups, loi
+
+
+def speakers(lines):
+    return {r for r, _ in lines if r in ("nam", "nu")}
+
+
+def render(lines):
+    tag = {"nam": "(nam)", "nu": "(nữ)", "chuong": "(chuông 딩동댕)"}
+    return [f"{tag[r]} {t}".rstrip() for r, t in lines]
+
+
+def build_files(loai, groups):
+    """Sinh danh sách tệp: [(tên, header, [dòng])]."""
+    files = []
+    mo_dau = ["(dẫn) " + MO_DAU_THONG_BAO, "(nghỉ 1 s)", "(nhạc 24 s)", "(nghỉ 3 s)"]
+    prefix = "1" if loai == "T1" else "2"
+    rate0 = "-30%" if loai == "T1" else "-20%"
+    files.append((f"{prefix}-00", f"[TỆP {prefix}-00 | rate {rate0} | tệp mở đầu]", mo_dau))
+    last = SO_NGHE[loai]
+    for g in groups:
+        for n in range(g["a"], g["b"] + 1):
+            # tìm khối voice bao n
+            blk = next(((s, e, ls) for s, (e, ls) in g["voices"].items() if s <= n <= e), None)
+            if not blk:
+                continue
+            s, e, lines = blk
+            hai_lan = (loai == "T1") or (g["a"] >= 21)
+            if loai == "T1":
+                rate = rate_t1(n)
+            else:
+                rate = "-35%" if len(speakers(lines)) >= 2 else "-20%"
+            nghi = nghi_cuoi(loai, n)
+            body = []
+            if n == 1:
+                body += ["(dẫn) " + x for x in INTRO[loai]]
+            if n == g["a"]:
+                rng = f"{g['a']}번부터 {g['b']}번까지 " if loai == "T1" else ""
+                body.append("(dẫn) " + rng + g["lenh"])
+                if loai == "T2":
+                    body.append("(dẫn) " + ("두 번 읽겠습니다." if hai_lan else "한 번 읽겠습니다."))
+                if loai == "T1" and g["boki"]:
+                    for _ in range(2):
+                        body += render(g["boki"]) + ["(nghỉ 1 s)"]
+                    body.append(f"(dẫn) 정답은 {g['dap_boki']}번입니다.")
+            body.append(f"(dẫn) {n}번.")
+            if n == s:
+                body.append(f"(nghỉ {GAP_SAU_SO})")
+                dai = e > s or len(lines) > 4
+                body += render(lines)
+                if hai_lan:
+                    if loai == "T1" and n < 5:
+                        body.append(f"(nghỉ {GAP_2LAN_KHONG_LOI})")
+                    else:
+                        g1, g2 = GAP_2LAN_DAI if dai else GAP_2LAN_NGAN
+                        body += [f"(nghỉ {g1})", "(dẫn) " + LAI, f"(nghỉ {g2})"]
+                    body += render(lines)
+            body.append(f"(nghỉ chọn đáp án {nghi} s)")
+            if n == last:
+                body.append("(dẫn) " + KET)
+            head = f"[TỆP {prefix}-{n:02d} | rate {rate} | nghỉ giữa lượt {GAP_LUOT}]"
+            files.append((f"{prefix}-{n:02d}", head, body))
+    return files
+
+
+def check_hinh(texts):
+    """Gom khối [HÌNH]; trả (ds khối, lỗi)."""
+    blocks, loi = [], []
+    names, per_cau = {}, {}
+    for src, t in texts:
+        for m in HINH.finditer(t):
+            head, body = m.group(1).strip(), m.group(2)
+            hm = HINH_HEAD.match(head)
+            if not hm:
+                loi.append(f"[HÌNH] sai khuôn (cần: [HÌNH | câu N | loại A-E | tệp ten.png | WxH px]): {head[:70]}")
+                blocks.append((head, body, None))
+                continue
+            n, loai_h, name, w, h = int(hm.group(1)), hm.group(2), hm.group(3), int(hm.group(4)), int(hm.group(5))
+            if name in names:
+                loi.append(f"tên tệp ảnh trùng: {name}")
+            names[name] = n
+            per_cau.setdefault((n, loai_h), []).append(name)
+            if loai_h == "A" and (w, h) not in ((715, 475), (715, 477)):
+                loi.append(f"{name}: tranh loại A phải 715x475 (hoặc 715x477 ở TOPIK II), thấy {w}x{h}")
+            if loai_h in "BCDE" and "Lớp chữ" not in body:
+                loi.append(f"{name}: loại {loai_h} thiếu 'Lớp chữ'")
+            if loai_h in "ABD" and "Phần AI vẽ" not in body:
+                loi.append(f"{name}: loại {loai_h} thiếu 'Phần AI vẽ'")
+            blocks.append((head, body, hm))
+    for (n, lh), ns in per_cau.items():
+        if lh == "A" and len(ns) != 4:
+            loi.append(f"câu {n}: loại A cần đúng 4 tranh, thấy {len(ns)}")
+    return blocks, loi
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("ma_de")
+    ap.add_argument("--so-de", default=None)
+    ap.add_argument("--ep", action="store_true", help="vẫn ghi de-nhap.md dù có lỗi")
+    ap.add_argument("--chi-kiem", action="store_true", help="chỉ kiểm, không ghi gì vào de-nhap.md")
+    a = ap.parse_args()
+    root = a.so_de or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "exams", "pbt")
+    d = os.path.join(os.path.normpath(root), a.ma_de)
+    m = re.match(r"PBT-(T[12])-\d+$", a.ma_de)
+    if not m:
+        sys.exit("Mã đề phải dạng PBT-T1-0001 hoặc PBT-T2-0001")
+    loai = m.group(1)
+    kp = os.path.join(d, "khung.tsv")
+    if not os.path.exists(kp):
+        sys.exit(f"Thiếu {kp}")
+    with open(kp, encoding="utf-8") as fh:
+        khung = list(csv.DictReader(fh, delimiter="\t"))
+    cau_khung = [int(r["so_cau"]) for r in khung]
+    dp = os.path.join(d, "de-nhap.md")
+    raw = doc_file(dp)
+    if not raw:
+        sys.exit(f"Thiếu {dp}")
+    BD, KT = "<!-- BẮT ĐẦU TỰ SINH -->", "<!-- HẾT TỰ SINH -->"
+    if BD in raw:
+        raw = raw[:raw.index(BD)].rstrip() + "\n"
+    parts = [("nhap", raw)]
+    loi, canh_bao = [], []
+    # đủ câu so với khung
+    have = {int(x) for x in CAU.findall(raw)}
+    thieu = [n for n in cau_khung if n not in have]
+    thua = sorted(have - set(cau_khung))
+    if thieu:
+        loi.append("bản nháp chưa có câu: " + ", ".join(map(str, thieu)))
+    if thua:
+        loi.append("bản nháp có câu ngoài khung: " + ", ".join(map(str, thua)))
+    # voice
+    groups, l2 = parse_nghe(raw)
+    loi += l2
+    files = build_files(loai, groups)
+    nghe_cau = sorted(n for g in groups for s, (e, _) in g["voices"].items() for n in range(s, e + 1))
+    exp_nghe = [int(r["so_cau"]) for r in khung if r["ky_nang"].strip().lower().startswith("nghe")]
+    sai = [n for n in exp_nghe if n not in nghe_cau]
+    if sai:
+        loi.append("câu Nghe chưa có khối [VOICE]: " + ", ".join(map(str, sai)))
+    if len(files) != SO_NGHE[loai] + 1 and not sai:
+        loi.append(f"số tệp voice {len(files)} khác dự kiến {SO_NGHE[loai] + 1}")
+    # ảnh (kiểm tại chỗ, không chép lại)
+    blocks, l3 = check_hinh(parts)
+    loi += l3
+    out = ["", BD, "", "## Kịch bản voice theo tệp (tự sinh)", "",
+           "Giọng dẫn đề đọc dòng (dẫn); (nam) và (nữ) dùng giọng nam, nữ; (nghỉ …) là im lặng; (chuông 딩동댕) và (nhạc …) lấy từ `b7_make_signals.py`. "
+           "Tiêu chí: `standard/media-standard.md` Phần 1. Phần này do `b4_gen_scripts.py` sinh, đừng sửa tay (sửa khối [VOICE] của câu rồi chạy lại).", ""]
+    for name, head, body in files:
+        out += ["```", head] + body + ["```", ""]
+    out += [KT, ""]
+    print(f"Mã đề {a.ma_de} | tệp voice: {len(files)} | khối ảnh: {len(blocks)} | câu trong khung: {len(cau_khung)}")
+    if loi:
+        print("LỖI:")
+        for x in loi:
+            print(" -", x)
+    if loi and not a.ep:
+        print("Không ghi vào de-nhap.md (sửa lỗi hoặc thêm --ep).")
+        sys.exit(1)
+    if a.chi_kiem:
+        print("Chỉ kiểm (không ghi).")
+        sys.exit(1 if loi else 0)
+    open(dp, "w", encoding="utf-8").write(raw.rstrip() + "\n" + "\n".join(out))
+    print("Đã ghi phần tự sinh vào", dp)
+
+
+if __name__ == "__main__":
+    main()

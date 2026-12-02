@@ -1,0 +1,27 @@
+{
+ "da_kiem": [],
+ "loi": [
+  {
+   "ma_muc": "A4",
+   "cau": 32,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Tự đọc: đoạn '사과는 이천 원입니다. 빵은 삼천 원입니다.' không có chi tiết nào về cửa hàng, nên ③ 가게 không phải 'phạm trù của chi tiết khác trong nội dung' (B4). ③ bị loại vì cùng trường nghĩa mua bán với 값 nhưng không khớp nội dung, tức B1. Sau sửa câu 32 có B1 (①③) và B3 (④), vẫn đủ 2 chiến lược. Nội dung đề không cần đổi.",
+   "sua": "Dòng Nhiễu câu 32: '① B1; ③ B1 (cùng trường nghĩa mua bán, đoạn không nói đến cửa hàng); ④ B3 (quá hẹp: chỉ 사과 là trái cây, 빵 thì không). Phạm trù: giá cả.'"
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 69,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Tự đọc: '집에서 매일 빵을 많이 먹었습니다' có thể bị bảo vệ bằng chuỗi 'ăn bánh nhiều → hiểu bánh → giới thiệu được → khách khen 빵을 잘 아시네요'. Chỉ loại được nhờ nguyên nhân cụ thể '빵 이름을 몰라서'; rủi ro hai đáp án có thật với người học tranh luận. Thay ③ bằng phương án vẫn gần (cùng 빵, cùng khuôn với đáp án) nhưng không thể giải thích việc biết tên bánh hay hiểu bánh.",
+   "sua": "Câu 69, phương án: ① 손님 이름을 공부했습니다　② 빵 이름을 공부했습니다　③ 빵 값을 공부했습니다　④ 손님에게 빵을 설명했습니다 (đáp án vẫn ②). Đoạn văn: '그 말을 들으니' → '그 말을 들어서' (xem xet_lai B5). Từ đã kiểm trong vocab_final.tsv: 공부하다 (1), 값 (1), 이름 (1), 손님 (1), 설명하다 (2)."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 69,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Tự đọc: ④ '손님에게 빵을 설명했습니다' không sai hình thức; nó sai vì mâu thuẫn với '집에서' trước chỗ trống và với '설명하지 못했습니다' ở câu trước, đúng định nghĩa F7. ① lặp '손님', '이름' có trong đoạn nhưng đặt sai chỗ, khớp F5 hơn F1. Áp dụng cùng phương án mới ở mục A2 câu 69.",
+   "sua": "Dòng Nhiễu câu 69: '① F5 (손님, 이름 có trong đoạn nhưng không hợp vị trí; học tên khách không giải quyết việc không biết tên bánh); ③ F1 (cùng khuôn …을 공부했습니다, cùng nói về bánh, đúng ngữ pháp nhưng học giá không giải quyết việc không biết tên bánh); ④ F7 (việc giải thích cho khách mâu thuẫn với 집에서 và với 설명하지 못했습니다). Loại chỗ trống: cụm vị ngữ.'"
+  }
+ ],
+ "quyet_dinh": []
+}

@@ -1,0 +1,130 @@
+# Design-guide TOPIK I PBT: Đọc (câu 31–70)
+
+Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Câu lệnh theo hướng dẫn câu lệnh NIIED hiện hành.
+
+Độ dài tính bằng số chữ Hàn của đoạn và câu hỏi (không tính phương án); nhóm hai câu dùng chung một đoạn thì đoạn tính cho cả hai câu. Quy tắc chung ở `chung.md`.
+
+### Câu 31–33: Chọn chủ đề của đoạn ngắn
+
+- **Câu lệnh chuẩn (giữ nguyên):** 무엇에 대한 내용입니까? <보기>와 같이 알맞은 것을 고르십시오.
+- **Đo (cố định):** Đọc đoạn văn tả ngắn, nắm chủ đề; dạng câu: Chọn chủ đề.
+- **Điểm (cố định):** 2, 2, 2.
+- **Bắt buộc của dạng câu:** Có <보기>. Hai câu ngắn cùng một chủ đề; 4 phương án là danh từ phạm trù ngắn, đáp án bao quát cả hai câu.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Phạm trù (가족, 나라, 나이, 날씨, 시간, 값, 이름, 생일...), mỗi câu một phạm trù khác nhau; chủ ngữ (저/형/친구/vật) tùy chọn.
+  - Phạm trù nêu qua từ khóa trực tiếp hay phải khái quát: tùy chọn.
+- **Giới hạn:** nội dung 13–21 chữ Hàn, 2 câu; mỗi phương án trung bình 1–2 chữ; không có từ ngoài trần cấp 2.
+- **Họ phương án nhiễu áp dụng:** B (Địa điểm, chủ đề, phạm trù, tình huống, vai). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Phạm trù qua từ khóa trực tiếp (dễ) hay khái quát (khó).
+
+### Câu 34–39: Điền từ vào chỗ trống
+
+- **Câu lệnh chuẩn (giữ nguyên):** <보기>와 같이 ( )에 들어갈 말로 가장 알맞은 것을 고르십시오.
+- **Đo (cố định):** Đọc đoạn văn tả ngắn, nắm văn cảnh; dạng câu: Chọn từ/cụm điền vào chỗ trống.
+- **Điểm (cố định):** 2, 2, 2, 3, 3, 2.
+- **Bắt buộc của dạng câu:** Có <보기>. Một đến hai câu ngắn, **đúng một chỗ trống ( )**; 4 phương án cùng từ loại.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Loại chỗ trống: trợ từ, danh từ, trạng từ, hoặc dạng chia của động từ/tính từ. Chọn ngẫu nhiên từng câu, không cố định theo số câu. Ở đề thật, hai câu 3 điểm (37, 38) chỉ gặp trạng từ hoặc vị ngữ; giữ điều này.
+  - Chủ đề và bối cảnh câu tùy chọn; từ vựng rút theo chủ đề.
+- **Giới hạn:** nội dung 10–19 chữ Hàn, 2 câu; mỗi phương án trung bình 1–6 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu.
+- **Họ phương án nhiễu áp dụng:** F (Điền chỗ trống). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Loại chỗ trống (trợ từ, danh từ dễ hơn trạng từ, vị ngữ). Dấu hiệu nghĩa nằm ngay câu trước (dễ) hay phải theo cả hai câu (khó).
+
+### Câu 40–42: Văn bản thực dụng: chọn nội dung KHÔNG khớp
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 맞지 않는 것을 고르십시오.
+- **Đo (cố định):** Đọc văn bản thực dụng, nắm chi tiết; dạng câu: Chọn nội dung KHÔNG khớp.
+- **Điểm (cố định):** 3, 3, 3.
+- **Bắt buộc của dạng câu:** Văn bản thực dụng **dạng hình hoặc biểu mẫu**; bản nháp ghi nội dung bằng chữ để dựng hình ở bước 6. 4 phương án là mệnh đề ngắn, **ba khớp, một sai**; chữ "않는" trong câu lệnh được gạch chân.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Loại văn bản: dự báo thời tiết, vé, thời khóa biểu, lịch, thực đơn, bảng giá, thông báo, bản đồ... Ba câu của nhóm dùng ba loại khác nhau.
+  - Số mục trong văn bản trong giới hạn; kiểu chi tiết bị đổi ở phương án sai (xem họ I).
+- **Giới hạn:** nội dung là hình hoặc biểu mẫu (không tính chữ); mỗi phương án trung bình 7.8–16.5 chữ; tối đa 2 từ ngoài trần cấp 2 mỗi câu.
+- **Họ phương án nhiễu áp dụng:** I (Chọn nội dung KHÔNG khớp). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Số mục tương tự cần đối chiếu (ít dễ hơn nhiều).
+
+### Câu 43–45: Đoạn 3 câu: chọn nội dung khớp
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 내용이 같은 것을 고르십시오.
+- **Đo (cố định):** Đọc đoạn văn tả ngắn, nắm chi tiết; dạng câu: Chọn nội dung khớp.
+- **Điểm (cố định):** 3, 2, 3.
+- **Bắt buộc của dạng câu:** Đoạn **3 câu** về việc trong đời sống; 4 phương án là mệnh đề; đúng một phương án khớp.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Chủ đề, nhân vật (저, gia đình, bạn bè), thì (quá khứ, hiện tại, dự định) tùy chọn; ba câu của nhóm dùng ba chủ đề khác nhau.
+- **Giới hạn:** nội dung 41–56 chữ Hàn, 3 câu; mỗi phương án trung bình 11–15.8 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 46 chữ; vừa 46–51; dài ≥ 51.
+- **Họ phương án nhiễu áp dụng:** C (Nội dung khớp, chi tiết). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Phương án đúng lặp lại một câu (dễ) hay diễn đạt lại, kết hợp hai câu (khó). Độ dài đoạn.
+
+### Câu 46–48: Đoạn 3 câu: chọn ý chính của người viết
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 중심 내용을 고르십시오.
+- **Đo (cố định):** Đọc đoạn văn tả ngắn, suy luận ý chính; dạng câu: Chọn ý chính.
+- **Điểm (cố định):** 3, 3, 2.
+- **Bắt buộc của dạng câu:** Đoạn **3 câu** của người xưng 저는/나; câu hỏi về ý chính (tình cảm hoặc mong muốn của người viết); 4 phương án là câu xưng 저는.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Chủ đề và loại ý chính (mong muốn, tình cảm, quyết định, nhận xét); hình thức kết thúc phương án (~싶습니다, ~좋습니다, ~합니다...) tùy chọn.
+- **Giới hạn:** nội dung 38–59 chữ Hàn, 3 câu; mỗi phương án trung bình 11.8–15.8 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 45 chữ; vừa 45–52; dài ≥ 52.
+- **Họ phương án nhiễu áp dụng:** D (Ý chính, chủ đề). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Ý chính nằm ở câu cuối nêu thẳng (dễ) hay phải rút từ lý do và hành động (khó).
+
+## Câu 49–56, 61–62, 65–70: đoạn dài có chỗ trống ㉠
+
+Tám nhóm hai câu có chung hình thức: một đoạn văn dài, **câu đầu điền chỗ trống ㉠**, **câu sau hỏi nội dung** (chủ đề ở 52, điều có thể biết ở 70).
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 물음에 답하십시오. Câu đầu: ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. Câu sau: 윗글의 내용과 같은 것을 고르십시오. (Riêng 51–52: câu sau là 무엇에 대한 내용인지 맞는 것을 고르십시오; 69–70: 윗글의 내용으로 알 수 있는 것을 고르십시오.)
+- **Bắt buộc:** đúng **một** chỗ trống ㉠ trong đoạn; câu sau có 4 phương án là mệnh đề; loại văn bản (tùy bút hay văn giải thích) và điểm theo bảng dưới (cố định).
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - **Loại chỗ trống ㉠:** chọn ngẫu nhiên cho từng chỗ trong ba loại: (a) liên từ (그래서/그러나/그리고/그러면), (b) cùng một gốc từ với 4 vĩ tố nối khác nhau (먹지만/먹거나/먹는 데/먹으면), (c) cụm vị ngữ hoặc cụm từ có nội dung khác nhau. Không cố định loại theo số câu.
+  - Chủ đề, nhân vật, thì, mạch triển khai (nguyên nhân, so sánh, kể chuyện, giải thích); vị trí chỗ trống trong đoạn; kiểu câu chi tiết (xem họ C). Mỗi nhóm trong 8 nhóm dùng một chủ đề khác nhau.
+- **Họ phương án nhiễu áp dụng:** F (chỗ trống), C (câu chi tiết), B (câu chủ đề của 52), D hoặc C (câu 70 hỏi điều có thể biết).
+
+| Câu | Loại văn bản (cố định) | Điểm (cố định) | Nội dung (chữ) | Số câu trong đoạn | Từ ngoài trần tối đa | Khoảng chia độ dài |
+|---|---|---|---|---|---|---|
+| 49–50 | Tùy bút ngắn | 2, 2 | 91–119 | 5–7 | 2 | ngắn ≤ 100 chữ; vừa 100–110; dài ≥ 110 |
+| 51–52 | Văn giải thích | 3, 2 | 94–121 | 6 | 3 | ngắn ≤ 103 chữ; vừa 103–112; dài ≥ 112 |
+| 53–54 | Tùy bút ngắn | 2, 3 | 113–134 | 5–7 | 2 | ngắn ≤ 120 chữ; vừa 120–127; dài ≥ 127 |
+| 55–56 | Văn giải thích | 2, 3 | 94–152 | 4–8 | 3 | ngắn ≤ 113 chữ; vừa 113–133; dài ≥ 133 |
+| 61–62 | Tùy bút ngắn | 2, 2 | 100–146 | 5–8 | 6 | ngắn ≤ 115 chữ; vừa 115–131; dài ≥ 131 |
+| 65–66 | Văn giải thích | 2, 3 | 124–148 | 5–7 | 5 | ngắn ≤ 132 chữ; vừa 132–140; dài ≥ 140 |
+| 67–68 | Văn giải thích | 3, 3 | 125–145 | 5–6 | 4 | ngắn ≤ 132 chữ; vừa 132–138; dài ≥ 138 |
+| 69–70 | Tùy bút ngắn | 3, 3 | 135–151 | 7–8 | 4 | ngắn ≤ 140 chữ; vừa 140–146; dài ≥ 146 |
+
+- **Đòn bẩy độ khó:** độ dài đoạn; loại chỗ trống (liên từ nối hai câu rõ quan hệ là dễ, cụm vị ngữ phải hợp với hai câu liền kề là khó); câu chi tiết lặp lại một câu (dễ) hay diễn đạt lại (khó); câu 70 yêu cầu suy luận.
+
+### Câu 57–58: Sắp xếp các câu theo thứ tự đúng
+
+- **Câu lệnh chuẩn (giữ nguyên):** 다음을 순서에 맞게 배열한 것을 고르십시오.
+- **Đo (cố định):** Đọc đoạn văn ngắn, suy luận quan hệ giữa các câu; dạng câu: Chọn thứ tự sắp xếp đúng.
+- **Điểm (cố định):** 3, 2.
+- **Bắt buộc của dạng câu:** Bốn câu đánh dấu **(가)(나)(다)(라)** được đảo thứ tự; 4 phương án là 4 hoán vị. Thứ tự đúng được xác định bằng liên từ, đại từ chỉ định và mạch thời gian hoặc nguyên nhân.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Chủ đề, loại mạch (thời gian, nguyên nhân – kết quả, so sánh), câu nào làm câu đầu tùy chọn; hai câu của nhóm dùng hai kiểu mạch khác nhau.
+- **Giới hạn:** nội dung 63–95 chữ Hàn, 4 câu; mỗi phương án trung bình 4 chữ; tối đa 4 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 74 chữ; vừa 74–84; dài ≥ 84.
+- **Họ phương án nhiễu áp dụng:** G (Sắp xếp câu). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Câu mở đầu rõ (dễ) hay phải suy từ đại từ chỉ định (khó). Số hoán vị nhiễu chỉ khác đáp án một cặp.
+
+### Câu 59–60: Chèn câu vào vị trí đúng và chọn nội dung khớp
+
+- **Câu lệnh chuẩn (giữ nguyên):** 59. 다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오. / 60. 윗글의 내용과 같은 것을 고르십시오.
+- **Câu 59 (cố định):** Đọc tùy bút ngắn, suy luận quan hệ giữa các câu; dạng câu: Chọn vị trí chèn câu.
+- **Câu 60 (cố định):** Đọc tùy bút ngắn, nắm chi tiết; dạng câu: Chọn nội dung khớp.
+- **Điểm (cố định):** 2, 3.
+- **Bắt buộc của dạng câu:** Đoạn có **bốn vị trí ㉠ ㉡ ㉢ ㉣**; câu cần chèn in ngay trong câu hỏi 59; 4 phương án luôn là ㉠㉡㉢㉣ theo thứ tự. Câu 60 chọn nội dung khớp.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Chủ đề đoạn; vị trí đúng (ngẫu nhiên trong bốn vị trí); câu chèn dựa vào liên từ, đại từ hay nội dung.
+- **Giới hạn:** nội dung 99–158 chữ Hàn, 4–7 câu; mỗi phương án trung bình 0–18.5 chữ; tối đa 3 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 119 chữ; vừa 119–138; dài ≥ 138.
+- **Họ phương án nhiễu áp dụng:** H (Chèn câu), C (Nội dung khớp, chi tiết). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Câu chèn có đại từ hoặc liên từ chỉ rõ vị trí (dễ) hay chỉ liên kết qua nội dung (khó).
+
+### Câu 63–64: Văn bản thông báo/tin nhắn: mục đích và chi tiết
+
+- **Câu lệnh chuẩn (giữ nguyên):** 63. 왜 윗글을 썼는지 맞는 것을 고르십시오. / 64. 윗글의 내용과 같은 것을 고르십시오.
+- **Câu 63 (cố định):** Đọc diễn ngôn truyền thông, suy luận ý đồ hoặc mục đích của người viết; dạng câu: Chọn ý đồ/mục đích của người viết.
+- **Câu 64 (cố định):** Đọc diễn ngôn truyền thông, nắm chi tiết; dạng câu: Chọn nội dung khớp.
+- **Điểm (cố định):** 2, 3.
+- **Bắt buộc của dạng câu:** Văn bản **dạng hình** (thông báo, tin nhắn, thư mời, quảng cáo); bản nháp ghi nội dung bằng chữ để dựng hình ở bước 6. Câu 63 hỏi mục đích viết, câu 64 chọn nội dung khớp.
+- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
+  - Loại văn bản và bối cảnh (lớp học, câu lạc bộ, cửa hàng, thư mời, tin nhắn bạn bè, thông báo chung cư...); hình thức vế mục đích tùy chọn.
+- **Giới hạn:** nội dung là hình hoặc biểu mẫu (không tính chữ); mỗi phương án trung bình 11.2–18.5 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu.
+- **Họ phương án nhiễu áp dụng:** E (Mục đích, lý do, ý đồ), C (Nội dung khớp, chi tiết). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
+- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Mục đích nêu trong tiêu đề (dễ) hay phải suy từ cấu trúc văn bản (khó). Chi tiết là một số liệu hay là giờ kèm nơi chốn.

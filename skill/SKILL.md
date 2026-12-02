@@ -1,0 +1,143 @@
+---
+name: topik-exam-generator
+description: Tạo một đề thi TOPIK hoàn chỉnh (hiện hỗ trợ PBT, TOPIK I và II; IBT làm sau) đúng cấu trúc chính thức, dùng từ vựng theo giáo trình, có đáp án và bản in được, rồi đưa lên Miwiz. Dùng khi người dùng yêu cầu tạo, soạn hoặc xuất một đề thi TOPIK, hoặc yêu cầu học lại giáo trình / xây lại design-guide.
+---
+
+# Skill tạo đề thi TOPIK
+
+Trạng thái: **khung điều phối v0.2 (luồng Phần B 10 bước chốt 2026-11-27; đang làm chi tiết từng bước, bước 1 đã xong).** Cột "Chi tiết" trong bảng bước cho biết bước nào đã có nội dung cụ thể. Bước nào ghi "chưa làm" thì skill phải dừng và báo, không tự đoán.
+
+## Đầu vào và đầu ra
+
+- Đầu vào: yêu cầu tạo một đề. Chỉ cần biết **hình thức** (PBT hoặc IBT) và **loại** (TOPIK I hoặc II). Thiếu thì hỏi lại. Không hỏi cấp độ hay chủ đề: đề là kho đề chuẩn như thi thật, cấp do tổng điểm quyết định.
+- Đầu ra: một đề hoàn chỉnh gồm đề in được (Word/PDF), đáp án, script phần Nghe, đáp án mẫu và barem phần Viết, báo cáo kiểm tra, các file audio, và (sau khi upload Miwiz) bài học đính kèm PDF cùng các bộ thẻ tạo từ nội dung bài học. Lưu trong `exams/<pbt|ibt>/` với mã đề dạng `PBT-T1-0001`.
+
+## Nguyên tắc bất biến
+
+1. Cấu trúc đề (số câu, điểm, thời gian) chỉ lấy từ `standard/`. Không tự đặt.
+2. Cách soạn nội dung chỉ lấy từ `design-guide/`. Không bịa quy tắc ra đề.
+3. Từ vựng tích lũy: mỗi câu chỉ dùng từ có cấp nhỏ hơn hoặc bằng trần cấp của câu đó. Từ ngoài kho chỉ dùng khi tra ra cấp hợp lệ và phải ghi vào báo cáo "từ ngoài giáo trình".
+4. Nội dung chưa có nguồn thì ghi "chưa kiểm", không suy ra.
+5. Mọi việc máy làm được thì dùng **script**, không dùng mô hình (đếm câu, điểm, từ vượt trần, phân bố đáp án). Lý do: chính xác hơn và gần như không tốn token.
+6. Không giao đề khi chưa qua kiểm. Không upload khi người dùng chưa xác nhận.
+
+## Phần A: xây dựng (chỉ chạy khi người dùng yêu cầu, không chạy mỗi lần tạo đề)
+
+| Bước | Việc | Đầu ra lưu thành file | Chi tiết |
+|---|---|---|---|
+| A1 | Đọc giáo trình trong `textbooks/raw/`, trích kho từ vựng theo cấp và danh sách chủ đề | `vocab/by-level/<book>.tsv`, `vocab/master.tsv`, `vocab/lessons.tsv`, `vocab/topics.md`, `vocab/.textbook-hash.tsv` | **đã làm và đã chốt (v2, 2026-11-26)**: kho từ chính thức là `vocab/vocab_final.tsv` (script `a1b_extract_full.py` rồi `a1c_finalize_vocab.py`, lấy từ cả 12 PDF, bỏ tên riêng, gắn nghĩa KRDICT). Bản v1 cũ: chạy `python3 -I skill/scripts/a1_extract_vocab.py <thư mục project>`. Script lấy bảng "Bảng từ mới" cuối 6 sách chính (không đọc workbook), chuẩn hóa, gắn bài và chủ đề, gộp theo cấp thấp nhất. Việc còn mở: đối chiếu danh sách ngoài (NIKL), bảng từ trong từng bài, từ riêng (địa danh, số) |
+| A2 | Đọc **một lần** tài liệu chính thức trong `reference-docs/official-docs-topik-pbt/` (Quy định NIIED số 218, hướng dẫn viết TOPIK II, v.v.), tài liệu thiết kế câu hỏi trong `reference-docs/item-design-docs-topik/` (khung đánh giá, hướng dẫn câu lệnh, tài liệu về độ khó) và các đề thật (`exams/pbt/`, `samples/<loại>/`). Đo từ đề thật để dựng bản chuẩn cấu trúc PBT TOPIK I và II; rồi rút quy tắc đồng nhất, ngưỡng đo được, danh mục cấm nội dung, đòn bẩy độ khó, và viết design-guide gọn, tự chứa đủ | `standard/pbt/PBT-standard.md` (**đã làm và đã chốt 2026-11-26**); `design-guide/<loại>/*.md`, `design-guide/.samples-hash` (PBT: **đã chốt 2026-11-27**, gồm `chung.md` dùng cho TOPIK I và II, `topik1-nghe.md`, `topik1-doc.md`, `topik2-nghe.md`, `topik2-doc.md`, `topik2-viet.md`) | thư mục `reference-docs/` (gồm `official-docs-topik-pbt/` và `item-design-docs-topik/`) chỉ là nơi lưu tài liệu, dùng cho bước này (dựng bản chuẩn và design-guide) và **chỉ gọi, đọc lại khi người dùng yêu cầu**. Mục lục: mục "Tài liệu tham chiếu" trong `README.md` của dự án (trỏ tới đúng thư mục con và file) |
+
+**Hướng thiết kế A2 (chốt 2026-11-26):** design-guide chỉ chứa (1) ràng buộc để một câu hợp lệ, danh mục cấm, ngưỡng đo được; (2) "đòn bẩy độ khó" của từng dạng câu, đo được bằng script (cấp từ vựng, độ dài đoạn, số bước suy luận, độ gần nghĩa của đáp án nhiễu), rút từ đề thật. Không viết kiểu "bắt chước đề mẫu". Đa dạng đến từ bảng khung bước 3: mỗi câu có mức khó mục tiêu và chủ đề rút ngẫu nhiên từ `vocab/topics.md`, mỗi đề có phân bố độ khó cố định. Không gắn nhãn "chưa kiểm" cho độ khó; đặt tên đề thành phẩm kiểu "Đề tham khảo ..." ở bước cuối khi cấu trúc đề đã xong.
+
+## Phần B: mỗi lần tạo đề
+
+| Bước | Việc | Cách làm | Chi tiết |
+|---|---|---|---|
+| 1 | Nhận yêu cầu (hình thức + loại đề), cấp mã đề tiếp theo, kiểm điều kiện (standard, vocab, design-guide của loại đó đã có chưa). Thiếu thì dừng và nói thiếu gì (IBT hiện thiếu, làm sau) | script | **đã làm và đã chốt (2026-11-27)**: `python3 -I skill/scripts/b1_init_exam.py <thư mục project> pbt <1\|2> [--reserve]`. Chỉ kiểm file có và không rỗng; mã đề lấy bằng quét `exams/pbt/` (lớn nhất + 1); mặc định không tạo gì, thêm `--reserve` mới tạo thư mục giữ chỗ |
+| 2 | Đọc `standard/<loại>/` đúng loại đề, dựng bảng khung từng câu (số câu, dạng, điểm, trần từ vựng, nhóm đọc chung) | script + đọc ngắn | **đã làm và đã chốt cả hai tầng (2026-11-27)**: `python3 -I skill/scripts/b2_build_frame.py <1\|2> [--out khung.tsv] [--seed N]`. Tầng cố định theo `PBT-standard.md`, tự kiểm số câu, tổng điểm, số liên tục. Tầng ngẫu nhiên thêm 3 cột: `muc_kho` (dễ/vừa/khó chia đều 1/3 mỗi phần, không gán theo vị trí, Viết không có), `huong_dan_chu_de` (CHỈ ghi quy tắc của nhóm, ví dụ "mỗi câu một địa điểm khác nhau" hoặc "cả nhóm một chủ đề", đúng như đề thật; KHÔNG gán chủ đề hay bối cảnh cụ thể, việc chọn do bước 4 làm từ kho ứng viên của `b4_vocab_hint.py`), `dap_an_dung` (đúng phân bố, không quá 3 câu liên tiếp cùng đáp án), `do_dai_muc_tieu` (mục tiêu độ dài nội dung theo mức khó: dễ gắn khoảng "ngắn", vừa gắn "vừa", khó gắn "dài" của design-guide, ví dụ "dài (≥ 131 chữ Hàn)"; để trống nếu nhóm không dùng độ dài làm đòn bẩy; thêm 2026-12-01 để người soạn viết đúng độ dài ngay từ đầu, tránh CẢNH BÁO D3). Cùng `--seed` ra cùng kết quả; `--keep-from <khung cũ>` giữ nguyên `muc_kho` và `dap_an_dung` của khung cũ. Chủ đề và bối cảnh được phép lặp giữa các đề; chống trùng ở cấp câu hỏi và đáp án (design-guide chung.md mục 5, quy tắc 7), kiểm ở bước 5. Khi tạo đề thật, lưu bảng khung thành `exams/pbt/<mã đề>/khung.tsv` |
+| 3 | Đọc **chỉ file design-guide của loại đề đang tạo** và `standard/media-standard.md` (để viết đúng định dạng kịch bản voice và mô tả hình). Chỉ đọc media-standard ở bước này, không đọc lại ở bước 7 | đọc file | **đã chốt (2026-11-27)**: không có script. Định dạng kịch bản voice và mô tả hình ghi ở mục "Định dạng kịch bản trong bản nháp" bên dưới bảng. `standard/media-standard.md` đã chốt ở mức hiện tại (2026-11-27): số đo thật về tệp âm thanh, khoảng nghỉ, tỷ lệ và kích thước hình; các mục chưa đo (giọng, tốc độ, số lần đọc, lời dẫn, tín hiệu) ghi "chưa viết" |
+| 4 | Soạn bản nháp `.md` theo khung (viết nội dung đúng cột `do_dai_muc_tieu` của câu khi có), **kèm kịch bản voice và mô tả hình** cho từng câu cần. Truy xuất từ trong kho bằng script. Từ ngoài kho thì tra từ điển, gán cấp, ghi báo cáo. **Kiểm từng nhóm ngay khi soạn (người dùng chốt 2026-12-01):** sau khi soạn xong MỖI nhóm câu chạy `python3 skill/scripts/b5_check_structure.py <mã đề> --cau <a>-<b>` (không dùng `-I`; chỉ in ra màn hình, không ghi file, không báo thiếu câu chưa soạn); còn lỗi (từ vượt trần trong phương án, độ dài ngoài khoảng, điểm hoặc đáp án lệch khung) thì sửa ngay rồi mới soạn nhóm sau, để không dồn lỗi đến bước 5. Đầu ra: bản nháp `.md` đúng cấu trúc **Cuối bước 4:** soạn thẳng một file `exams/pbt/<mã>/de-nhap.md` (nội dung câu hỏi, khối `[VOICE]`, khối `[HÌNH]`), rồi chạy `python3 -I skill/scripts/b4_gen_scripts.py <mã đề>` (chạy cho mọi đề, chạy lại nhiều lần được). Script kiểm: đủ câu so với khung, mọi câu Nghe có `[VOICE]`, đủ số tệp voice, khối `[HÌNH]` đúng khuôn (loại A–E, tên tệp, kích thước, lớp chữ); không có lỗi thì tự sinh ở cuối `de-nhap.md` phần **kịch bản voice theo từng tệp** (lời dẫn, số câu, số lần đọc, nghỉ, rate, chuông, nhạc theo `standard/media-standard.md` Phần 1; định dạng `[TỆP 1-07 \| rate -30% \| ...]`). Có lỗi thì không ghi. **Nhận lại báo cáo từ bước 5:** khi có `bao-cao-vong1.md` thì chỉ sửa các câu trong "Phiếu sửa theo câu" (và vấn đề cấp đề), sửa trực tiếp trong `de-nhap.md`, không viết lại cả đề; khi giao việc sửa cho một phiên khác thì dùng ĐÚNG vai `skill/evals/vai/07-sua-loi.md` (điền danh sách câu, không bỏ bớt ràng buộc); sau khi sửa chạy lại `b4_gen_scripts.py` rồi gọi lại bước 5 (xem "Vòng lặp bước 4 và bước 5") | mô hình, một lượt có cấu trúc | **đang làm (2026-11-30), đề PBT-T1-0001**. Chuẩn bị: `b1_init_exam.py --reserve` (cấp mã), `b2_build_frame.py --out exams/pbt/<mã>/khung.tsv`, `b4_vocab_hint.py <khung.tsv> <tu-goi-y.md>` (gợi ý từ theo chủ đề, cấp ≤ trần). Bản nháp là một file `de-nhap.md`: Nghe 30 câu và Đọc 31–48 đã soạn, còn Đọc 49–70. Lưu ý: khung gán chủ đề/bối cảnh theo nhóm nhưng design-guide cần theo câu ở nhóm độc lập, cần sửa b2 |
+| 5 | **Evals vòng 1 trên bản nháp, một lượt cho mọi vai** (đặc tả các mục kiểm: `skill/evals/evals-vong1.md`; vai trò và lời giao việc dùng lại cho mọi đề: `skill/evals/vai/`, điều phối: `vai/00-dieu-phoi.md`, quy tắc: `vai/quy-tac-chung.md`). Chạy `python3 skill/scripts/b5_round.py chuan-bi <mã đề>` (không dùng `-I`; chạy tầng 1, chọn câu mới hoặc đã sửa cần test, dựng bản mù và gói duyệt, ghi lời giao việc đã điền biến vào `vong1/luot/`), giao CÙNG LÚC bốn agent khác nhau (giải mù, đọc nội dung, duyệt bản ngữ A, duyệt bản ngữ B) mỗi agent đúng một file lời giao việc, rồi `b5_round.py gom <mã đề>` gộp kết quả; còn bất đồng, câu lệch đáp án hoặc CẢNH BÁO chưa quyết thì ghi lời giao việc đợt 2 (người giải thứ hai, người phân xử), giao cùng lúc rồi gom lại. Output duy nhất là **`bao-cao-vong1.md`** gửi lại bước 4 để sửa (phiếu sửa theo câu); sau khi sửa chạy lại `chuan-bi`, **chỉ câu mới hoặc đã sửa được test lại**. Tối đa 3 lượt sửa; quá thì dừng và báo lỗi còn lại. **Người dùng chỉ duyệt (bước 6) khi báo cáo ghi SẴN SÀNG** (mọi câu pass cả 3 tầng, hết CHẶN, mọi CẢNH BÁO có quyết định). Vòng 1 chỉ kiểm bản nháp; **vòng 2** (kiểm audio, ảnh, PDF và bài trên Miwiz) chạy một lần sau khi mọi thứ đã tạo xong (sau bước 10), xem `skill/evals/evals-vong2.md`. Công cụ tầng 1 gồm `b5_check_structure.py`, `b5_check_grammar.py` (cần `kiwipiepy`), `b5_check_similar.py`, `b5_check_extra.py`; TOPIK II xem `skill/evals/evals-topik2.md` | script + mô hình + người bản ngữ | công cụ và vai trò vòng 1 cho TOPIK I đã đủ dùng lại; TOPIK II và vòng 2 mới là mô tả |
+| 6 | **Cổng duyệt:** chỉ khi `bao-cao-vong1.md` ghi **SẴN SÀNG GIAO NGƯỜI DÙNG DUYỆT** (pass hết evals vòng 1, người dùng chốt 2026-12-01) mới trả bản nháp `.md` cho người dùng đọc và duyệt toàn bộ; chưa SẴN SÀNG thì không trình, quay lại bước 4 sửa. Chưa duyệt thì không sang bước 7 | người dùng | chưa làm |
+| 7 | Sau khi duyệt: gọi skill khác tạo audio và ảnh theo kịch bản và mô tả đã có trong bản nháp đã duyệt. Làm sau bước 6 để khỏi tốn khi đề phải sửa | skill tạo media (người dùng sẽ cung cấp) | chưa làm. **Voice:** dùng `edge-tts`, giọng và vai theo `standard/media-standard.md` mục 1.2 (SunHi nữ, InJoon nam, Hyunsu dẫn đề); đọc kịch bản `[VOICE | câu N]` trong bản nháp đã duyệt, xuất MP3 theo mục 1.8. Script tạo audio chưa viết, viết khi làm bước này. **Ảnh:** dùng model `gemini-2.5-flash-image` (cần khóa Gemini của người dùng), prompt dựng từ khối `[HÌNH | câu N]` và phong cách ở mục 2.3; script chưa viết. Tham khảo cách làm: tài liệu `module-tao-anh-va-audio-chu-han.md` người dùng đã gửi (riêng cho chữ Hán, chỉ lấy khối cấm chữ ở đầu và cuối prompt, cổng xem từng ảnh) |
+| 8 | Đọc `skill/templates/`, đưa bản nháp đã duyệt, ảnh và audio vào mẫu chuẩn một đề thi, xuất PDF đề, đáp án, script Nghe, barem Viết, cùng các file audio | script | chưa làm, chưa có template |
+| 9 | Hỏi người dùng xác nhận rồi upload lên Miwiz | công cụ Miwiz | chưa làm, chưa xác định công cụ upload |
+| 10 | Gọi skill `exercise-creation-assistant` để tạo bài học đính kèm PDF đề và các bộ thẻ từ nội dung bài học đã số hóa. Skill này tự dừng chờ người dùng "chốt" ở từng bước | skill có sẵn | chưa làm |
+
+### Vòng lặp bước 4 và bước 5 (một lượt cho mọi vai)
+
+1. **Bước 4 soạn** `de-nhap.md`, chạy `b4_gen_scripts.py` đến khi không lỗi.
+2. **Bước 5, đợt 1:** `python3 skill/scripts/b5_round.py chuan-bi <mã đề>`, giao cùng lúc bốn agent theo `vong1/luot/*.md`, rồi `python3 skill/scripts/b5_round.py gom <mã đề>`.
+3. **Đợt 2 (chỉ khi cần):** giao `giai-mu-2.md` và `phan-xu.md` cùng lúc, rồi `gom` lại.
+4. Báo cáo chưa SẴN SÀNG thì quay lại bước 4: giao vai `07-sua-loi.md` sửa đúng các câu trong phiếu, chạy lại `b4_gen_scripts.py`, rồi lặp lại từ mục 2; chỉ câu mới hoặc đã sửa được test lại, các kiểm cấp đề luôn chạy lại.
+5. Tối đa 3 lượt sửa; quá thì dừng và báo lỗi còn lại cho người dùng.
+6. Báo cáo ghi **SẴN SÀNG GIAO NGƯỜI DÙNG DUYỆT** thì mới sang bước 6.
+Quy tắc giữ trạng thái: `exams/pbt/<mã>/vong1/` (trang-thai.json, lich-su.json, tang1.json, luot/, da-xu-ly/) do script quản lý, không sửa tay.
+
+Không có bước so hash ở Phần B (đã bỏ 2026-11-27). Khi giáo trình hoặc đề mẫu thay đổi thì xử lý ở Phần A (chạy lại A1 hoặc A2).
+
+Bước chưa có công cụ (7, 8, 9): nếu thiếu thì bỏ qua, ghi rõ trong báo cáo cuối là "chưa thực hiện", không báo là đã xong.
+
+### Định dạng kịch bản trong bản nháp (dùng ở bước 3–4; đã chốt 2026-11-27)
+
+Bản nháp ghi kịch bản ngay cạnh từng câu cần voice hoặc hình, để bước tạo media đọc và làm theo, không tự đoán. Quy định kỹ thuật chung (tỷ lệ, kích thước, tốc độ, phong cách) nằm ở `standard/media-standard.md`, đọc ở bước 3.
+
+**Voice** (theo định dạng đề thật và dòng quy ước ở design-guide Nghe):
+
+```
+[VOICE | câu 7]
+남자 : 여기 얼마예요?
+여자 : 오천 원이에요.
+```
+Mỗi câu hoặc đoạn nghe dùng chung một khối, tiêu đề ghi số câu. Mỗi lượt thoại một dòng, nhãn `남자 :` hoặc `여자 :`; độc thoại chỉ một nhãn. Tín hiệu âm thanh ghi dòng riêng (`[딩동댕]`). Lượt cần chọn để trống `____` chỉ nằm ở đề in, không đưa vào kịch bản đọc.
+
+**Quy tắc bắt buộc (người dùng chốt 2026-11-30):** trước khi tạo voice, bản nháp phải chứa **toàn bộ kịch bản đọc**, gồm cả lời dẫn (tệp mở đầu, lời mở đầu câu 1, lời dẫn từng nhóm, đọc <보기>, "N번", "다시 들으십시오", lời kết), viết đầy đủ theo từng tệp âm thanh. Bước tạo voice chỉ đọc đúng văn bản trong bản nháp, không tự thêm hay sửa lời. Lời dẫn mẫu để soạn nằm ở `standard/media-standard.md` mục 1.6a.
+
+**Cùng nguyên tắc cho ảnh:** bản nháp phải chứa **kịch bản tạo ảnh hoàn chỉnh** cho từng hình (prompt đầy đủ gồm cảnh chung, nhân vật, chi tiết từng tranh, quy tắc phong cách và tham chiếu ở `standard/media-standard.md` mục 2, kích thước, tên tệp đầu ra), đủ để bước tạo ảnh chạy ngay mà không phải soạn thêm. **Người dùng duyệt bản nháp một lần ở bước 6; sau đó bước 7 chỉ thực hiện đúng kịch bản, không xin duyệt lại.** (Kiểm từng ảnh sau khi tạo để bắt lỗi AI vẽ sai chi tiết vẫn bắt buộc, nhưng đó là kiểm tra kết quả, không phải duyệt lại nội dung.)
+**Vị trí (người dùng chốt 2026-11-30):** kịch bản voice đầy đủ và kịch bản ảnh nằm **trong chính bản nháp tổng của đề** (`de-nhap.md`, MỘT file duy nhất soạn trực tiếp cả Nghe và Đọc; không tách file khối, người dùng chốt bỏ việc tách 2026-12-01), để người dùng duyệt **một lần duy nhất** cả nội dung câu hỏi lẫn kịch bản media. Không tách file kịch bản riêng.
+
+**Hình: một khung chung cho 5 loại A–E** (phân loại ở `standard/media-standard.md` mục 2.2; người dùng duyệt khung 2026-11-30). Mỗi hình một khối `[HÌNH]`; bước 7 tự ghép NO TEXT + khối phong cách (media-standard 2.3) + phần cảnh ghi ở đây + dòng cấm, nên **bản nháp không lặp lại khối phong cách**. Chữ trong hình do code ghép, AI chỉ vẽ phần không chữ.
+
+```
+[HÌNH | câu {N} | loại {A|B|C|D|E} | tệp {số câu}_{tên}.png | {rộng}x{cao} px]
+Phần AI vẽ (loại A, B, D; loại C chỉ khi có nền bản đồ hoặc cảnh):
+  Cảnh: <địa điểm tổng thể và đồ vật chính, nêu vị trí tương đối>
+  Nhân vật: <số người, nam/nữ, tuổi gần đúng, trang phục, hành động>
+  Chi tiết cần đo: <vật, số lượng, vị trí; vật được chỉ đặt sát tay nhân vật>
+  Vùng để trống cho chữ: <vị trí, nếu có>
+Lớp chữ (loại B, C, D, E; code ghép, ghi đúng từng ký tự):
+  [1] "<nội dung>" | vị trí: <trên/giữa/dưới, trái/phải> | cỡ: <tiêu đề/thân/nhỏ> | đậm: <có/không> | gạch chân: <có/không>
+  [2] ...
+Cấu trúc (loại C, D, E):
+  - Bảng, lịch: số hàng, số cột, nội dung từng ô
+  - Giao diện (email, bài đăng, tin nhắn): thanh tiêu đề, các trường, nút
+  - Đồ thị: loại, tiêu đề, đơn vị, số liệu đầy đủ từng đối tượng
+Đáp án đúng: <số> (khớp cột dap_an_dung trong bảng khung)
+Chiến lược nhiễu: <J? hoặc I? trong design-guide/pbt/chung.md>
+```
+
+Quy ước theo loại:
+
+- **A (tranh chọn đáp án; TOPIK I Nghe 15–16, TOPIK II Nghe 1–2):** mỗi câu 4 khối `[HÌNH]` (tranh ①–④) dùng chung một **cảnh chung** (địa điểm tổng thể, nhân vật cùng người cùng quần áo); mỗi tranh chỉ khác chỗ trong địa điểm, hành động, đồ vật hoặc góc nhìn (chi tiết cần đo). Không có chữ. Số chi tiết phân biệt theo mức khó của câu. Đặt cảnh chung ở khối tranh ①, các khối sau ghi "Cảnh chung: như tranh ①" rồi chỉ ghi phần khác.
+- **B (vật có chữ):** phần AI vẽ vật hoặc nền với mặt chữ để trống; chữ ghi ở "Lớp chữ" kèm vị trí trên vật.
+- **C (hình thông tin: thực đơn, bảng giá, lịch, thời khóa biểu, bản đồ thời tiết):** thường không cần AI; ghi "Cấu trúc" và "Lớp chữ"; nếu có nền bản đồ hoặc cảnh thì ghi phần AI vẽ không chữ.
+- **D (giao diện màn hình: email, bài đăng, tin nhắn):** ghi "Cấu trúc" giao diện và "Lớp chữ"; ảnh người hoặc cảnh trong bài đăng (nếu có) ghi ở phần AI vẽ, không chữ.
+- **E (đồ thị, bảng số liệu; TOPIK II Nghe 3, Đọc 10, Viết 53):** không cần AI; ghi loại đồ thị, tiêu đề, đơn vị và bảng số liệu đầy đủ. Với 4 phương án đồ thị (TOPIK II Nghe 3) ghi đủ số liệu của cả bốn, đánh dấu phương án đúng.
+- Chữ gạch chân hoặc in đậm trong câu lệnh (ví dụ "않는" ở TOPIK I Đọc 40–42) ghi ở phần câu hỏi, không ghi ở khối hình.
+
+## Lưu ý vận hành tối ưu (bắt buộc theo khi làm từng bước)
+
+Chi phí chủ yếu nằm ở **token output** (soạn nháp, sửa lỗi) và việc **gửi lại ngữ cảnh dài** ở mỗi lượt. Output đắt gấp khoảng 5 lần input. Mục tiêu: ít lượt, ngữ cảnh ngắn, ít output thừa, mà vẫn đủ mọi bước ở Phần B.
+
+**Phải làm**
+
+1. **Việc máy làm được thì viết script, không nhờ mô hình.** Gồm: đếm câu và điểm, tổng thời gian, phân bố đáp án ①②③④, quét từ vượt trần, kiểm mã đề trùng, ghép template. Script đặt trong `skill/scripts/`, in kết quả ngắn (đạt/lỗi kèm số câu).
+2. **Chỉ đọc đúng file cần.** Tạo TOPIK I PBT thì chỉ đọc standard và design-guide của TOPIK I PBT. Không đọc loại khác, không đọc `samples/`, `textbooks/raw/`.
+3. **Đặt phần cố định ở đầu prompt** (standard, design-guide) để dùng cache; phần thay đổi (khung câu, bản nháp) đặt sau.
+4. **Soạn bản nháp một lượt có cấu trúc**, theo khung từng câu ở bước 2 (bước 4). Không soạn từng câu qua nhiều lượt trò chuyện.
+5. **Tra từ vựng bằng script** theo từng câu với trần của câu đó. Không đưa cả kho từ vào prompt. Chỉ đưa vào prompt danh sách từ gợi ý ngắn cho nhóm câu đang soạn.
+6. **Sửa theo câu, test lại theo câu.** Khi evals báo lỗi, bước 4 chỉ sửa các câu trong phiếu sửa của `bao-cao-vong1.md`, không viết lại cả đề; gọi lại evals thì chỉ câu mới hoặc đã sửa được test lại, câu đã pass không test lại.
+7. **Vòng 2 chia hai tầng.** Script lọc lỗi đo được trước. Mô hình chỉ đọc các mục còn lại và trả về danh sách lỗi ngắn (số câu, lỗi, gợi ý sửa), không chép lại đề.
+8. **Chọn model theo việc.** Model nhẹ cho bước cơ học (định dạng, tra từ, ghép template). Model mạnh cho phán đoán ngữ pháp, độ tự nhiên tiếng Hàn, đáp án duy nhất và đáp án nhiễu.
+9. **Việc không cần chờ phản hồi ngay** có thể chạy theo hàng đợi (batch) để rẻ hơn.
+10. **Tạo hình và giọng nói chỉ sau khi người dùng duyệt bản nháp (bước 6)**, vì đề còn sửa thì làm sớm là uổng.
+11. **Ghi kết quả trung gian ra file** (bản nháp, báo cáo evals), để lượt sau đọc đúng phần cần, không phụ thuộc ngữ cảnh hội thoại dài.
+
+**Không làm**
+
+- Không đọc lại giáo trình hoặc đề mẫu khi tạo đề. Chỉ Phần A mới đọc, và chỉ khi người dùng yêu cầu.
+- Không dùng mô hình để đếm, cộng điểm, hay đối chiếu danh sách từ.
+- Không chép lại toàn bộ đề trong phần giải thích hay báo cáo. Báo cáo chỉ nêu số câu và lỗi.
+- Không lặp vòng sửa quá **3 lần**. Quá thì dừng và báo các lỗi còn lại cho người dùng.
+- Không in cả bảng từ vựng, cả bản nháp, hay cả design-guide ra màn hình trong lúc làm.
+
+**Không được đánh đổi chất lượng lấy token**
+
+Các tiết kiệm trên chỉ áp dụng khi không làm mất bước nào của Phần B. Không bỏ tầng nào của evals vòng 1 (nhất là tầng 3 người bản ngữ), không bỏ bước kiểm từ vượt trần, không bỏ xác nhận trước khi upload để tiết kiệm. Nếu một bước bị bỏ vì thiếu công cụ (7, 8, 9) thì ghi rõ "chưa thực hiện" trong báo cáo cuối.
+
+**Khi viết chi tiết từng bước:** mỗi bước phải ghi rõ (a) việc nào do script, việc nào do mô hình, (b) file đọc vào và file ghi ra, (c) đầu ra mẫu ngắn của script. Cập nhật cột "Chi tiết" trong bảng khi xong.
+
+## Việc skill không làm
+
+Chưa chấm bài viết của thí sinh. IBT chưa hỗ trợ (làm sau PBT, theo từng bước riêng).
