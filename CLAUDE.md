@@ -43,6 +43,6 @@ Project tạo đề tham khảo TOPIK (PBT) rồi số hóa lên Miwiz. Quy trì
 
 ## 5. Việc còn mở (cập nhật 2026-12-02)
 
-Đề `PBT-T1-0002`: đạt evals vòng 1 và vòng 2 phần máy nhưng audio 45,3 phút (chuẩn 40–42,5), cần rút gọn hội thoại Nghe 17–30 trước khi dùng; chưa export vào `ouput/` và chưa số hóa. Việc dọn: gom các lần so đáp án với `khung.tsv` ở `b5_check_structure`, `b8`, `b9`, `b10` vào một hàm dùng chung.
+Đề `PBT-T1-0002`: đạt evals vòng 1 và vòng 2 phần máy nhưng audio 45,3 phút (chuẩn 40–42,5), cần rút gọn hội thoại Nghe 17–30 trước khi dùng; chưa export vào `ouput/` và chưa số hóa.
 
 TOPIK II chưa có đề nào (chỉ có `skill/evals/evals-topik2.md`; PDF và bộ thẻ T2 cần mở rộng); chưa nghe lại audio và xem hết tranh bằng tai, mắt; vòng 2 phần Miwiz (U1 đến U3) chưa làm; chưa có script upload audio, ảnh lên Miwiz ngoài thẻ.
