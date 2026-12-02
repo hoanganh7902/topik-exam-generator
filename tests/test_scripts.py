@@ -464,7 +464,7 @@ class TestRunEvals(unittest.TestCase):
         self.put(3, {"da_kiem": [31, 32], "loi": [], "ky_duyet": self.KY})
         rc, out = self.run_evals()
         self.assertEqual(rc, 0, out)
-        self.assertIn("SẴN SÀNG GIAO NGƯỜI DÙNG DUYỆT", self.report())
+        self.assertIn("ĐẠT EVALS VÒNG 1", self.report())
 
     def test_mac_dinh_khong_can_chu_ky(self):
         """Người dùng chốt 2026-12-01: người duyệt làm đúng nguyên tắc rồi báo pass là đủ, không bắt buộc chữ ký."""
@@ -472,14 +472,14 @@ class TestRunEvals(unittest.TestCase):
         self.put(3, {"da_kiem": [31, 32], "loi": []})
         rc, out = self.run_evals()
         self.assertEqual(rc, 0, out)
-        self.assertIn("SẴN SÀNG GIAO NGƯỜI DÙNG DUYỆT", self.report())
+        self.assertIn("ĐẠT EVALS VÒNG 1", self.report())
 
     def test_che_do_nguoi_that_yeu_cau_chu_ky(self):
         self.put(2, {"da_kiem": [31, 32], "loi": []})
         self.put(3, {"da_kiem": [31, 32], "loi": []})
         rc, _ = self.run_evals("--yeu-cau-ky")
         self.assertEqual(rc, 1)
-        self.assertIn("CHƯA ĐƯỢC GIAO", self.report())
+        self.assertIn("CHƯA ĐẠT EVALS VÒNG 1", self.report())
 
     def test_loi_chan_khong_duoc_chap_nhan(self):
         loi = [{"ma_muc": "A2", "cau": 31, "muc": "CHẶN", "mo_ta": "hai đáp án", "sua": "sửa"}]

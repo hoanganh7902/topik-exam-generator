@@ -2,7 +2,7 @@
 
 Phạm vi: kiểm **bản nháp từ bước 4** (`exams/pbt/<mã>/de-nhap.md`): văn bản câu hỏi, đáp án, kịch bản voice (`[VOICE]` và phần tự sinh theo tệp), mô tả ảnh (`[HÌNH]`). **Chưa có** audio, ảnh thật, PDF. Mục tiêu: đảm bảo đề đúng, đúng phạm vi, đo đúng năng lực, phân loại được trình độ, đúng giáo dục và đúng đạo đức, trước khi tốn công tạo media và đẩy lên Miwiz.
 
-Người dùng chỉ duyệt sau khi pass hết evals. Đề đạt vòng 1 thì sang bước 6 (người dùng duyệt), rồi tạo audio, ảnh, PDF và bài trên Miwiz; **vòng 2** (kiểm các thứ đã tạo thật) chạy một lần sau đó, xem `evals-vong2.md`.
+Không còn bước người dùng duyệt (người dùng chốt 2026-12-02): pass đủ evals vòng 1 là sang bước 7. Đề đạt vòng 1 thì tạo audio, ảnh, PDF và bài trên Miwiz; **vòng 2** (kiểm các thứ đã tạo thật) chạy một lần sau đó, xem `evals-vong2.md`.
 
 Hiện áp dụng cho **PBT TOPIK I** (TOPIK II thêm mục riêng khi làm).
 
@@ -28,7 +28,7 @@ Ba tầng chạy **cùng một đợt** (`b5_round.py`): tầng 1 chạy ngay đ
 
 Output duy nhất của vòng 1 là **`exams/pbt/<mã>/bao-cao-vong1.md`** (do `b5_run_evals.py` gom từ cả ba tầng), gửi lại **bước 4** để sửa nội dung các câu chưa pass. Nội dung báo cáo, theo thứ tự:
 
-1. **Kết luận** và **điều kiện giao người dùng duyệt** (danh sách tích: tầng 1, 2, 3 mọi câu đã pass; không còn CHẶN; mọi CẢNH BÁO có quyết định; người duyệt tầng 3 đã đọc mọi câu và báo đạt, chữ ký không bắt buộc).
+1. **Kết luận** và **điều kiện đạt** (danh sách tích: tầng 1, 2, 3 mọi câu đã pass; không còn CHẶN; mọi CẢNH BÁO có quyết định; người duyệt tầng 3 đã đọc mọi câu và báo đạt, chữ ký không bắt buộc).
 2. **Phạm vi test vòng này:** câu mới hoặc đã sửa, câu đã pass không test lại, câu cần kiểm ở tầng 2 và 3.
 3. **Tóm tắt theo mảng** (CHẶN, CẢNH BÁO, ghi chú).
 4. **Phiếu sửa theo câu** (việc cho bước 4): mỗi câu liệt kê từng lỗi gồm mức, mã mục, tầng, vấn đề và **yêu cầu sửa** cụ thể.
@@ -51,12 +51,12 @@ rồi chạy `python3 skill/scripts/b5_run_evals.py <mã đề> --chi-tong-hop`.
 
 Sau khi bước 4 sửa, gọi lại `python3 skill/scripts/b5_run_evals.py <mã đề>`. Mỗi câu có dấu vân của nội dung (câu, phần dùng chung của nhóm, `[VOICE]`, `[HÌNH]`). Câu có dấu vân không đổi và đã pass một tầng thì **không test lại tầng đó**; chỉ câu mới hoặc câu đã sửa được test lại ở cả ba tầng (sửa một câu trong nhóm dùng chung đoạn văn hoặc đoạn nghe thì cả nhóm được test lại). Các kiểm **cấp đề** (đủ câu, phân bố đáp án, tổng điểm...) luôn chạy lại vì một câu đổi có thể làm lệch cả đề. `--ep-tat-ca` bỏ ghi nhớ và test lại tất cả.
 
-### 0.4 Điều kiện đạt vòng 1 và giao người dùng duyệt
+### 0.4 Điều kiện đạt vòng 1
 
-**Người dùng chỉ duyệt (bước 6) sau khi pass hết evals** (người dùng chốt 2026-12-01). Chỉ khi báo cáo ghi "SẴN SÀNG GIAO NGƯỜI DÙNG DUYỆT" mới được trình bản nháp cho người dùng. Điều kiện (script tự kiểm, thoát mã 0 chỉ khi đủ):
+**Không còn bước người dùng duyệt** (người dùng chốt 2026-12-02): chỉ cần pass đủ evals. Khi báo cáo ghi "ĐẠT EVALS VÒNG 1" thì sang bước 7 (tạo audio, ảnh). Điều kiện (script tự kiểm, thoát mã 0 chỉ khi đủ):
 
 1. Mọi câu đã pass cả ba tầng; không còn lỗi CHẶN.
-2. Mọi CẢNH BÁO đã có quyết định "chấp nhận" hoặc "đã sửa" kèm lý do (do tầng 2 hoặc tầng 3 ghi), nên người dùng không phải xử lý CẢNH BÁO ở bước 6.
+2. Mọi CẢNH BÁO đã có quyết định "chấp nhận" hoặc "đã sửa" kèm lý do (do tầng 2 hoặc tầng 3 ghi), nên không còn CẢNH BÁO nào treo khi sang bước 7.
 3. Tầng 3 (người duyệt ảo hoặc người thật) đã đọc mọi câu và báo đạt; **không bắt buộc chữ ký** (chỉ bắt buộc khi chạy `--yeu-cau-ky` ở chế độ người thật). Câu nào đổi thì chỉ câu đó phải duyệt lại.
 4. Bản nháp đã chạy `b4_gen_scripts.py` (có phần kịch bản voice tự sinh) không lỗi.
 

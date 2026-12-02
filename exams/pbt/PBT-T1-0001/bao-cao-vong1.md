@@ -4,15 +4,15 @@ Ngày: 2026-12-02 | Lần chạy (vòng sửa): 27
 
 **Gửi cho:** bước 4 (soạn bản nháp) để sửa nội dung các mục dưới đây. Chỉ sửa các câu trong phiếu, không viết lại cả đề. Sau khi sửa, gọi lại evals: chỉ câu mới hoặc câu đã sửa được test lại, câu đã pass không test lại.
 
-## Kết luận: SẴN SÀNG GIAO NGƯỜI DÙNG DUYỆT (bước 6)
+## Kết luận: ĐẠT EVALS VÒNG 1 (sang bước 7)
 
 - Lỗi CHẶN còn mở: **0**
 - CẢNH BÁO còn mở (người duyệt quyết): **0**
 - Ghi chú: 30
 
-## Điều kiện giao người dùng duyệt (bước 6)
+## Điều kiện đạt evals vòng 1
 
-Người dùng chỉ duyệt sau khi pass hết evals. Cần đủ mọi điều kiện:
+Pass đủ evals là sang bước 7, không cần người dùng duyệt. Cần đủ mọi điều kiện:
 
 - [x] Tầng 1: mọi câu đã pass
 - [x] Tầng 2: mọi câu đã pass

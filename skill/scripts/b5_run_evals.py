@@ -16,9 +16,9 @@ Tầng 2 (mô hình), tầng 3 (người bản ngữ) ghi kết quả vào  exam
     "mo_ta":"...","sua":"... (tùy chọn)","trang_thai":"mở|chấp nhận (tùy chọn)"}]}
 rồi chạy lại với --chi-tong-hop. Tầng 2 chỉ được mở khi tầng 1 hết lỗi CHẶN; tầng 3 chỉ khi tầng 2 hết lỗi CHẶN.
 Output duy nhất gửi bước 4: exams/pbt/<mã>/bao-cao-vong1.md. Trạng thái lưu ở vong1/ (trang-thai.json, lich-su.json, tang1.json).
-NGƯỜI DÙNG CHỈ DUYỆT (bước 6) SAU KHI PASS HẾT EVALS (người dùng chốt 2026-12-01): báo cáo có mục "Điều kiện giao người dùng
-duyệt"; chỉ khi đủ (mọi câu pass cả 3 tầng, không còn lỗi CHẶN, mọi CẢNH BÁO đã có quyết định "chấp nhận" hoặc "đã sửa" do
-tầng 2/3 ghi, và người duyệt bản ngữ đã ký trên đúng nội dung hiện tại) thì ghi SẴN SÀNG. Thoát mã 0 chỉ khi SẴN SÀNG.
+KHÔNG CÒN BƯỚC NGƯỜI DÙNG DUYỆT (người dùng chốt 2026-12-02): pass đủ evals là sang bước 7. Báo cáo có mục "Điều kiện đạt
+evals vòng 1"; chỉ khi đủ (mọi câu pass cả 3 tầng, không còn lỗi CHẶN, mọi CẢNH BÁO đã có quyết định "chấp nhận" hoặc "đã sửa" do
+tầng 2/3 ghi, và người duyệt bản ngữ đã ký trên đúng nội dung hiện tại) thì ghi ĐẠT EVALS VÒNG 1. Thoát mã 0 chỉ khi đạt.
 Quyết định CẢNH BÁO: tang2.json/tang3.json có thêm  "quyet_dinh": [{"ma_muc":"D3","cau":12,"quyet_dinh":"chấp nhận|đã sửa","ly_do":"..."}]
 (áp cho CẢNH BÁO của mọi tầng; lỗi CHẶN không được chấp nhận, chỉ hết khi câu được kiểm lại và pass).
 Chữ ký tầng 3 KHÔNG còn bắt buộc (người dùng chốt 2026-12-01: người duyệt, người thật hoặc người duyệt ảo, làm đúng nguyên tắc
@@ -263,13 +263,13 @@ def render(ma_de, items, info, vong, d, scope):
          f"Ngày: {datetime.date.today().isoformat()} | Lần chạy (vòng sửa): {vong}", "",
          "**Gửi cho:** bước 4 (soạn bản nháp) để sửa nội dung các mục dưới đây. Chỉ sửa các câu trong phiếu, không viết lại cả đề. "
          "Sau khi sửa, gọi lại evals: chỉ câu mới hoặc câu đã sửa được test lại, câu đã pass không test lại.", "",
-         f"## Kết luận: {'SẴN SÀNG GIAO NGƯỜI DÙNG DUYỆT (bước 6)' if scope['san_sang'] else 'CHƯA ĐƯỢC GIAO NGƯỜI DÙNG DUYỆT (chưa pass hết evals)'}", "",
+         f"## Kết luận: {'ĐẠT EVALS VÒNG 1 (sang bước 7)' if scope['san_sang'] else 'CHƯA ĐẠT EVALS VÒNG 1 (chưa pass hết evals)'}", "",
          f"- Lỗi CHẶN còn mở: **{len(chan)}**", f"- CẢNH BÁO còn mở (người duyệt quyết): **{len(canh)}**", f"- Ghi chú: {len(gc)}", ""]
     if info:
         L += ["| Tầng 1 kiểm | Kết quả |", "|---|---|"] + [f"| {a} | {b} |" for a, b in info] + [""]
 
-    L += ["## Điều kiện giao người dùng duyệt (bước 6)", "",
-          "Người dùng chỉ duyệt sau khi pass hết evals. Cần đủ mọi điều kiện:", ""]
+    L += ["## Điều kiện đạt evals vòng 1", "",
+          "Pass đủ evals là sang bước 7, không cần người dùng duyệt. Cần đủ mọi điều kiện:", ""]
     for txt, ok in scope["dk"]:
         L.append(f"- [{'x' if ok else ' '}] {txt}")
     L += ["", "## 0. Phạm vi test vòng này", ""]
@@ -484,7 +484,7 @@ def main():
     open(p, "w", encoding="utf-8").write(text)
     print(f"Đã ghi {p}")
     print(f"  Câu mới/đã sửa được test: {len(moi)} | câu đã pass không test lại: {len(bo_qua_all)}")
-    print(f"  {'SẴN SÀNG giao người dùng duyệt' if scope['san_sang'] else 'CHƯA ĐƯỢC giao người dùng duyệt'} | CHẶN {nchan} | CẢNH BÁO {ncanh} | Ghi chú {ngc}")
+    print(f"  {'ĐẠT EVALS VÒNG 1 (sang bước 7)' if scope['san_sang'] else 'CHƯA ĐẠT EVALS VÒNG 1'} | CHẶN {nchan} | CẢNH BÁO {ncanh} | Ghi chú {ngc}")
     sys.exit(0 if scope["san_sang"] else 1)
 
 

@@ -77,7 +77,7 @@ Script gộp tầng 2 và tầng 3, cập nhật báo cáo `bao-cao-vong1.md`, v
 
 **Bước 4. Đợt 2 (chỉ khi cần):** giao `giai-mu-2.md` và `phan-xu.md` cùng lúc, rồi chạy lại `b5_round.py gom <mã đề>`.
 
-**Bước 5. Kết quả:** `bao-cao-vong1.md` ghi SẴN SÀNG thì sang bước 6 (người dùng duyệt). Chưa SẴN SÀNG thì báo cáo là phiếu sửa: giao vai `07-sua-loi.md` sửa đúng các câu trong phiếu, rồi lặp lại từ bước 1; chỉ câu đã sửa được test lại.
+**Bước 5. Kết quả:** `bao-cao-vong1.md` ghi ĐẠT EVALS VÒNG 1 thì sang bước 7 (tạo audio, ảnh), không cần người dùng duyệt. Chưa đạt thì báo cáo là phiếu sửa: giao vai `07-sua-loi.md` sửa đúng các câu trong phiếu, rồi lặp lại từ bước 1; chỉ câu đã sửa được test lại.
 
 Tối đa 3 lượt sửa; quá thì dừng và báo người dùng lỗi còn lại.
 

@@ -358,8 +358,8 @@ def gom(a):
         for w in wave2:
             print("  - vong1/luot/" + w)
         print(f"Rồi chạy lại: python3 skill/scripts/b5_round.py gom {a.ma_de}")
-    elif "SẴN SÀNG GIAO" in conclusion(d):
-        print("Sang bước 6 (người dùng duyệt).")
+    elif "ĐẠT EVALS VÒNG 1" in conclusion(d):
+        print("Đạt evals vòng 1: sang bước 7 (tạo audio, ảnh), không cần người dùng duyệt.")
     else:
         chan, canh = phieu_sua(d)
         ok = da_chap_nhan(d)
