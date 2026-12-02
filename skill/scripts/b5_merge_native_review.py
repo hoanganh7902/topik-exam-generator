@@ -78,7 +78,11 @@ def main():
             x1 = xa or xb
             final, ly_do = x1.get("quyet_dinh"), x1.get("ly_do", "") + (" (A)" if xa else " (B)")
         else:
-            if k in c_qd:  # người phân xử: đa số 2/3
+            if k not in c_qd and k[0] in SOFT:   # mục mềm hai người bất đồng: ghi nhận, không cần người phân xử
+                final = "sửa"
+                ly_do = f"hai người duyệt bất đồng ở mục mềm (A: {da}; B: {db}); " + " / ".join(
+                    str(x.get("ly_do", "")) for x in (xa, xb) if x and x.get("quyet_dinh") == "sửa")
+            elif k in c_qd:  # người phân xử: đa số 2/3
                 final = c_qd[k].get("quyet_dinh")
                 ly_do = f"phân xử: {c_qd[k].get('ly_do', '')} (A: {da}; B: {db})"
             else:

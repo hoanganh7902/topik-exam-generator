@@ -16,6 +16,8 @@ Mọi vai chạy **cùng một đợt**, không nối tiếp từng tầng. Mỗ
 | `06-tong-hop.md` | Tổng hợp | máy | một báo cáo duy nhất và cổng SẴN SÀNG |
 | `07-sua-loi.md` | Sửa lỗi | mô hình soạn đề | sửa đúng các câu trong phiếu sửa (bước 4) |
 
+**Chia việc duyệt:** lượt từ 20 câu trở lên, bản A duyệt Nghe và bản B duyệt Đọc (`vong1/luot/chia.json`); lượt nhỏ cả hai cùng duyệt. Người phân xử chỉ xét mục cứng; mục mềm do hai người bất đồng hoặc một người nêu thì tự ghi nhận GHI CHÚ.
+
 Các mô hình A đến E nên khác nhau. Người giải mù không được thấy kết quả của ai.
 
 ## Agent chạy các vai

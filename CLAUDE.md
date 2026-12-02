@@ -14,6 +14,7 @@ Project tạo đề tham khảo TOPIK (PBT) rồi số hóa lên Miwiz. Quy trì
 
 1. Cấp mã, dựng khung, soạn `de-nhap.md` (bước 1 đến 4) theo `standard/` và `design-guide/`.
 2. **Evals vòng 1 một lượt cho mọi vai**: `python3 skill/scripts/b5_round.py chuan-bi|gom <mã đề>`; vai và lời giao việc ở `skill/evals/vai/`, đừng tự soạn prompt. Báo cáo ghi **ĐẠT EVALS VÒNG 1** thì đi tiếp. **Không còn bước người dùng duyệt giữa chừng.** Mỗi đề tối đa 3 lượt sửa.
+   Quy tắc evals đã chốt 2026-12-02: mục **mềm** (A4, A6, A7, A9, D3, D5, E1, G9, J4...; danh sách `SOFT` trong `b5_merge_native_review.py`) chỉ ghi GHI CHÚ, không chặn; lượt từ 20 câu chia việc duyệt (bản A: Nghe, bản B: Đọc); phân xử chỉ cho mục cứng; lượt sửa đọc bản trích `de-trich.md`; `chuan-bi` từ chối khi lượt trước chưa `gom`; sửa script tầng 1 thì chạy `b5_run_evals.py <mã> --lai-tang1`. `b4_gen_scripts.py` in ước lượng thời lượng audio (TOPIK I chuẩn 40–42,5 phút) và tự kiểm cấu trúc; `b7_make_audio.py` chạy từng đợt ≤100 s, chạy lại tới khi hết.
 3. Tạo media (`b7_*`: audio, tranh AI, hình chữ, đồ thị), ghép PDF (`b8_build_pdf.py`), kiểm máy vòng 2 (`b9_check_media.py`).
 4. **Xuất file cuối** `python3 skill/scripts/b10_export_output.py <mã đề>` vào thư mục **`ouput/<mã đề>/`** (tên thư mục viết đúng là `ouput`): `de-thi.pdf`, `dap-an.pdf`, `script-nghe.pdf`, `anh/`, `voice/`. Mỗi mã đề một thư mục. Người dùng xem bản cuối ở đây trước khi số hóa lên Miwiz.
 5. Số hóa lên Miwiz (bước 5 trở xuống) **chỉ khi người dùng đồng ý**. Playwright điều khiển trình duyệt thật bằng tài khoản của người dùng: chạy được trên máy người dùng; trong sandbox phải cài trình duyệt và thư viện (xem `reference` trong ghi nhớ hoặc `skill/miwiz/`).
@@ -41,5 +42,7 @@ Project tạo đề tham khảo TOPIK (PBT) rồi số hóa lên Miwiz. Quy trì
 - Tài liệu tham chiếu (`reference-docs/`, `textbooks/`, đề thật) chỉ đọc lại khi người dùng yêu cầu.
 
 ## 5. Việc còn mở (cập nhật 2026-12-02)
+
+Đề `PBT-T1-0002`: đạt evals vòng 1 và vòng 2 phần máy nhưng audio 45,3 phút (chuẩn 40–42,5), cần rút gọn hội thoại Nghe 17–30 trước khi dùng; chưa export vào `ouput/` và chưa số hóa. Việc dọn: gom các lần so đáp án với `khung.tsv` ở `b5_check_structure`, `b8`, `b9`, `b10` vào một hàm dùng chung.
 
 TOPIK II chưa có đề nào (chỉ có `skill/evals/evals-topik2.md`; PDF và bộ thẻ T2 cần mở rộng); chưa nghe lại audio và xem hết tranh bằng tai, mắt; vòng 2 phần Miwiz (U1 đến U3) chưa làm; chưa có script upload audio, ảnh lên Miwiz ngoài thẻ.

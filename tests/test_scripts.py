@@ -423,6 +423,22 @@ class TestSimilar(unittest.TestCase):
 
 # ---------------------------------------------------------------- b5_check_nhan, mục mềm
 class TestNhanVaMucMem(unittest.TestCase):
+    def test_chia_duyet_nghe_doc_va_muc_mem_khong_can_phan_xu(self):
+        with tempfile.TemporaryDirectory() as root:
+            vd = os.path.join(root, "PBT-T1-0009", "vong1")
+            lt = os.path.join(vd, "luot")
+            write(os.path.join(lt, "chia.json"), json.dumps({"chia": True, "A": [1], "B": [31]}))
+            write(os.path.join(lt, "a.json"), json.dumps({"da_kiem": [1], "loi": [], "quyet_dinh": [
+                {"ma_muc": "B5", "cau": 1, "quyet_dinh": "chấp nhận", "ly_do": "x"}]}))
+            write(os.path.join(lt, "b.json"), json.dumps({"da_kiem": [31], "loi": [
+                {"ma_muc": "A7", "cau": 31, "muc": "CẢNH BÁO", "mo_ta": "gượng", "sua": "đổi"}], "quyet_dinh": []}))
+            rc, out = run_script("b5_merge_native_review.py", ["PBT-T1-0009", "--a", os.path.join(lt, "a.json"),
+                                 "--b", os.path.join(lt, "b.json"), "--chia", os.path.join(lt, "chia.json"), "--so-de", root])
+            self.assertEqual(rc, 0, out)      # không cần người phân xử
+            t = json.load(open(os.path.join(vd, "tang3.json"), encoding="utf-8"))
+            self.assertEqual(t["da_kiem"], [1, 31])
+            self.assertEqual([x["muc"] for x in t["loi"]], ["GHI CHÚ"])
+
     def test_dia_danh_khong_khop_chuoi_con(self):
         import re
         import b5_check_extra as e
