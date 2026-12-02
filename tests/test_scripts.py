@@ -1074,5 +1074,58 @@ class TestStep7(unittest.TestCase):
         self.assertTrue(pr.startswith("NO TEXT") and pr.rstrip().endswith("NO TEXT: no letters, numbers, Hangul, logos, labels or readable signs anywhere."))
 
 
+class TestChartImages(unittest.TestCase):
+    BLOCK = ("```\n[HÌNH | câu 3 | loại E | tệp 03_1.png | 400x300 px]\nLoại đồ thị: cột\nTiêu đề: 제목\nĐơn vị: %\nChuỗi: 가 | 나\nSố liệu:\n  a | 1 | 2\n  b | 3 | 4\nĐáp án đúng: ①\n```\n")
+
+    def test_parse_va_ve_dung_kich_thuoc(self):
+        import b7_make_chart_images as C
+        b = C.parse(self.BLOCK)[0]
+        self.assertEqual((b["loai"], b["chuoi"], b["rows"][1]), ("cột", ["가", "나"], ["b", "3", "4"]))
+        with tempfile.TemporaryDirectory() as t:
+            try:
+                C.render(b, os.path.join(t, "a.png"))
+            except SystemExit:
+                self.skipTest("thiếu font Noto Sans CJK")
+            from PIL import Image
+            self.assertEqual(Image.open(os.path.join(t, "a.png")).size, (400, 300))
+
+    def test_tron_tong_phai_100_va_hang_thieu_so(self):
+        import b7_make_chart_images as C
+        pie = self.BLOCK.replace("loại đồ thị: cột", "").replace("Loại đồ thị: cột", "Loại đồ thị: tròn").replace("Chuỗi: 가 | 나\n", "").replace("  a | 1 | 2\n  b | 3 | 4", "  a | 60\n  b | 30")
+        with self.assertRaises(C.DataError):
+            C.validate(C.parse(pie)[0])                      # tổng 90 khác 100
+        bad = self.BLOCK.replace("  b | 3 | 4", "  b | 3")
+        with self.assertRaises(C.DataError):
+            C.validate(C.parse(bad)[0])                      # hàng thiếu một giá trị
+
+    def test_kiem_khuon_E_trong_b4(self):
+        import b4_gen_scripts as G
+        blocks, loi = G.check_hinh([("x", "```\n[HÌNH | câu 3 | loại E | tệp 03_1.png | 400x300 px]\nLoại đồ thị: cột\n```\n")])
+        self.assertTrue(any("Số liệu" in x for x in loi))
+
+
+class TestBuildPdf(unittest.TestCase):
+    DRAFT = ("## Nhóm 1–2\n\n**Câu lệnh:** 다음을 듣고 고르십시오.\n\n<보기>\n가 : 우산이에요?\n나 : ____\n❶ 네　② 아니요　③ 몰라요　④ 좋아요\n\n"
+             "### câu 1 (4점; khó; đáp án ③)\n\n```\n[VOICE | câu 1]\n여자 : 얼마예요?\n```\n① 가　② 나　③ 다　④ 라\n\nNhiễu: ① A2.\n\n"
+             "### câu 2 (3점; vừa; đáp án ①)\n\n① 가　② 나　③ 다　④ 라\n\nNhiễu: ② A1.\n\n---\n\n"
+             "## Nhóm 59–60\n\n**Câu lệnh:** 읽고 답하십시오.\n\n**Đoạn văn (dùng chung):**\n\n저는 ( ㉠ ) 갑니다.\n\n### câu 59 (2점; vừa; đáp án ②)\n\n**Câu lệnh:** 문장을 고르십시오.\n\n> 그 이유는 비가 왔기 때문입니다.\n\n① ㉠　② ㉡　③ ㉢　④ ㉣\n\nNhiễu: ① x.\n")
+
+    def test_parse_nhom_boki_doan_van_va_bo_nhieu(self):
+        import b8_build_pdf as B
+        g = B.parse(self.DRAFT)
+        self.assertEqual([(x["a"], x["b"]) for x in g], [(1, 2), (59, 59 + 1)])
+        self.assertEqual(g[0]["boki"][0], "가 : 우산이에요?")
+        self.assertEqual(g[0]["items"][0]["dap_an"], "③")
+        self.assertEqual(g[0]["items"][0]["voice"], ["여자 : 얼마예요?"])
+        self.assertEqual([m for m, _ in g[0]["items"][1]["opts"]], ["①", "②", "③", "④"])
+        self.assertEqual(g[1]["passage"], ["저는 ( ㉠ ) 갑니다."])         # đoạn văn sau dòng trống vẫn được giữ
+        self.assertEqual(g[1]["items"][0]["stem"], ["> 그 이유는 비가 왔기 때문입니다."])
+        self.assertFalse(any("Nhiễu" in s for x in g for c in x["items"] for s in c["stem"]))
+
+    def test_esc_giu_gach_chan_va_thoat_boki(self):
+        import b8_build_pdf as B
+        self.assertEqual(B.esc("맞지 <u>않는</u> <보기> & x"), "맞지 <u>않는</u> &lt;보기&gt; &amp; x")
+
+
 if __name__ == "__main__":
     unittest.main()

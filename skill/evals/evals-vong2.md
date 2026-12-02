@@ -1,6 +1,6 @@
 # Evals vòng 2: kiểm bài hoàn chỉnh, một lượt duy nhất
 
-Trạng thái: **bản mô tả, chưa chạy lần nào, chưa có script.** Vòng 1 (`evals-vong1.md`) chỉ kiểm bản nháp văn bản. Vòng 2 chạy **một lần**, sau khi mọi thứ đã tạo xong: audio, ảnh, PDF và bài học cùng bộ thẻ trên Miwiz (bước 7 đến 10). Không tách trước/sau upload.
+Trạng thái: **phần máy đã có script `skill/scripts/b9_check_media.py` (M1, M2, M3, M4 ASR, M6, M8, M9, M10; chạy trên PBT-T1-0001 ngày 2026-12-02, báo cáo `bao-cao-vong2.md`).** Các mục cần người hoặc hệ thống ngoài (M5, M7, U1 đến U3) chưa làm. Vòng 1 (`evals-vong1.md`) chỉ kiểm bản nháp văn bản. Vòng 2 chạy **một lần**, sau khi mọi thứ đã tạo xong: audio, ảnh, PDF và bài học cùng bộ thẻ trên Miwiz (bước 7 đến 10). Không tách trước/sau upload.
 
 Vai trò và cách chạy dùng lại khung của vòng 1 (`skill/evals/vai/`): máy kiểm trước, các vai mô hình hoặc người chạy cùng một đợt, một báo cáo duy nhất, lỗi quay lại bước tương ứng (nội dung về bước 4, media về bước 7, ghép về bước 8). Chỉ tạo lại media của câu bị sửa.
 

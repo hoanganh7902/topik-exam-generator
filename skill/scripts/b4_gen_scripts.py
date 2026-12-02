@@ -207,8 +207,12 @@ def check_hinh(texts):
             per_cau.setdefault((n, loai_h), []).append(name)
             if loai_h == "A" and (w, h) not in ((715, 475), (715, 477)):
                 loi.append(f"{name}: tranh loại A phải 715x475 (hoặc 715x477 ở TOPIK II), thấy {w}x{h}")
-            if loai_h in "BCDE" and "Lớp chữ" not in body:
+            if loai_h in "BCD" and "Lớp chữ" not in body:
                 loi.append(f"{name}: loại {loai_h} thiếu 'Lớp chữ'")
+            if loai_h == "E":
+                for fld in ("Loại đồ thị:", "Số liệu:"):
+                    if fld not in body:
+                        loi.append(f"{name}: loại E thiếu '{fld[:-1]}'")
             if loai_h in "ABD" and "Phần AI vẽ" not in body:
                 loi.append(f"{name}: loại {loai_h} thiếu 'Phần AI vẽ'")
             blocks.append((head, body, hm))
