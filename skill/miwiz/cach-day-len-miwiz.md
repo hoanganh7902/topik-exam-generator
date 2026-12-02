@@ -67,12 +67,9 @@ npx playwright test tests/lesson-create.spec.ts --project=chromium
 - Sửa nội dung bài đã có: `LESSON_REPLACE=1 LESSON_URL=<link>/update LESSON_HTML=... LESSON_FIELD=... LESSON_TOPIC=...` (kèm `LESSON_RAW=1` nếu dùng HTML gốc).
 - Kiểm tra sau khi lưu: mở trang bài học, xem hết nội dung, thấy bộ thẻ ở "Bộ thẻ liên quan", Lĩnh vực và Chủ đề đúng.
 
-## 4. Chưa có: đẩy PDF vào bài học
+## 4. Đẩy PDF vào bài học
 
-Script hiện chỉ nhận **nội dung HTML** (và ảnh qua "Chèn ảnh"). **Không có đoạn mã nào đính kèm hay tải tệp PDF lên bài học**, và mình chưa biết trình soạn bài học của Miwiz có ô tải PDF hay không. Hai hướng:
-
-1. **Bài học là các trang PDF dạng ảnh:** xuất mỗi trang `de-thi.pdf` thành PNG (`pdftoppm -r 110 -png`), đặt vào `bai-hoc-anh/`, tạo HTML chỉ gồm các dòng `<p>[[ANH:trang-01.png]]</p>`... rồi chạy script ở mục 3 **không** dùng `LESSON_RAW`. Dùng được ngay với mã có sẵn, nhưng người học xem ảnh, không tải được PDF.
-2. **Đính kèm tệp PDF thật:** cần xem giao diện trang `https://miwiz.net/create-lesson` có chức năng tải tệp hay liên kết không (ví dụ bằng `npx playwright codegen https://miwiz.net/create-lesson` trên máy người dùng), rồi viết thêm một bước vào `lesson-create.spec.ts`. Việc này cần bạn xác nhận Miwiz có hỗ trợ.
+Miwiz có sẵn chức năng "Thay thế nội dung bằng PDF" ở trang tạo bài học (đã thử thật 2026-12-02). Script và cách làm: **`cach-day-bai-hoc-pdf.md`** (`tests/lesson-pdf-create.spec.ts`). Bài PDF không dùng HTML.
 
 ## 5. Lưu ý
 

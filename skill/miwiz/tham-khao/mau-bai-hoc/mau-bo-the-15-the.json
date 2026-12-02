@@ -1,0 +1,428 @@
+{
+  "deckName": "Giao tiếp & Thuyết trình - Bộ 1: Cần thiết",
+  "slideSource": "giao-tiep-thuyet-trinh",
+  "loaiBo": "can-thiet",
+  "cards": [
+    {
+      "type": 6,
+      "bloom": "nho",
+      "sources": [
+        "K01",
+        "K02"
+      ],
+      "question": "Sắp xếp 5 giai đoạn của phễu giao tiếp, từ nhiều thông tin nhất đến ít thông tin nhất:",
+      "steps": [
+        "Điều bạn nghĩ trong đầu",
+        "Điều bạn thực sự nói ra",
+        "Điều người khác nghe được",
+        "Điều người khác hiểu được",
+        "Điều người khác thực sự làm"
+      ],
+      "giai_thich": "Slide 9: “PHỄU GIAO TIẾP ĐẢO NGƯỢC — Trong giao tiếp, thông tin liên tục bị hao hụt.” Thứ tự từ nhiều đến ít: 100% “Điều bạn nghĩ trong đầu”, 80% “Điều bạn thực sự nói ra”, 60% “Điều người khác nghe được”, 40% “Điều người khác hiểu được”, 20% “Điều người khác thực sự làm”."
+    },
+    {
+      "type": 5,
+      "bloom": "nho",
+      "sources": [
+        "K07",
+        "K08",
+        "K09",
+        "K10",
+        "K11",
+        "K12"
+      ],
+      "question": "Chọn các mô tả ĐÚNG về hai chìa khoá của giao tiếp hiệu quả:",
+      "answers": [
+        {
+          "text": "Chìa khoá 1 là diễn đạt có cấu trúc: sắp xếp ý theo trình tự rõ ràng để người nghe dễ theo dõi",
+          "correct": true
+        },
+        {
+          "text": "Chìa khoá 1 là diễn đạt giàu trí tuệ cảm xúc: có sự ấm áp mới chạm đến lòng người",
+          "correct": false
+        },
+        {
+          "text": "Chìa khoá 2 là diễn đạt giàu trí tuệ cảm xúc: nhận biết cảm xúc của mình và cân nhắc cảm xúc người nghe",
+          "correct": true
+        },
+        {
+          "text": "Chìa khoá 2 gồm Nguyên lý Kim tự tháp, Mô hình SCQA và Mô hình FIRE",
+          "correct": false
+        },
+        {
+          "text": "Chìa khoá 1 gồm Nguyên lý Kim tự tháp, Mô hình SCQA và Phương pháp thuyết trình trong thang máy",
+          "correct": true
+        }
+      ],
+      "giai_thich": "Slide 10, 11: Chìa khoá 1 là “Diễn đạt có cấu trúc: Có logic mới có thể nói trúng trọng tâm”, nghĩa là “Sắp xếp ý theo trình tự rõ ràng, giúp người nghe dễ theo dõi và nắm được điều quan trọng.”, gồm “Nguyên lý Kim tự tháp; Mô hình SCQA; Phương pháp thuyết trình trong thang máy”. Chìa khoá 2 là “Có sự ấm áp mới có thể chạm đến lòng người”, gồm “Mô hình LEAPS; Mô hình DESC; Mô hình OFND; Mô hình FFC; Mô hình SCRTV”."
+    },
+    {
+      "type": 4,
+      "bloom": "nho",
+      "sources": [
+        "K22"
+      ],
+      "statement": "Trong nguyên tắc MECE, ME nghĩa là bao phủ toàn diện, không bỏ sót.",
+      "isTrue": false,
+      "giai_thich": "Slide 16: Mệnh đề sai vì gán nhầm ME và CE. Slide ghi: “ME: Không chồng chéo, mỗi phần độc lập với nhau. CE: Bao phủ toàn diện, không bỏ sót.”"
+    },
+    {
+      "type": 7,
+      "bloom": "nho",
+      "sources": [
+        "K42"
+      ],
+      "question": "Xếp các từ thành câu nêu cách nói trong 30 giây theo nguyên tắc thang máy:",
+      "sentence": "nói rõ ý chính, đủ ý hỗ trợ, chốt điều cần nhớ",
+      "giai_thich": "Slide 20: Nguyên tắc thang máy ghi: “30 giây: nói rõ ý chính, đủ ý hỗ trợ, chốt điều cần nhớ”."
+    },
+    {
+      "type": 5,
+      "bloom": "hieu",
+      "sources": [
+        "K23",
+        "K25",
+        "K26",
+        "K27",
+        "K28",
+        "K29"
+      ],
+      "question": "Chọn các mô tả ĐÚNG về cách xây dựng và diễn đạt theo nguyên lý Kim tự tháp:",
+      "answers": [
+        {
+          "text": "Đưa kết luận trước, ý trên bao quát ý dưới",
+          "correct": true
+        },
+        {
+          "text": "Khi diễn đạt, đi từ dưới lên trên: nêu ý nhỏ trước rồi mới tổng kết",
+          "correct": false
+        },
+        {
+          "text": "Mỗi nhóm ý tưởng thuộc cùng một phạm trù logic",
+          "correct": true
+        },
+        {
+          "text": "Trong cấu trúc tháp, luận cứ nằm trên luận điểm nhánh",
+          "correct": false
+        },
+        {
+          "text": "Các ý có thể sắp theo trình tự thời gian, không gian hoặc mức độ quan trọng",
+          "correct": true
+        }
+      ],
+      "giai_thich": "Slide 16: “Đưa kết luận trước.” và “Ý trên bao quát ý dưới”, mỗi nhóm “Mỗi nhóm ý tưởng phải thuộc cùng một phạm trù logic”, trình tự “Trình tự thời gian / trình tự không gian / trình tự theo mức độ quan trọng”. “Tư duy từ dưới lên trên” là cách suy nghĩ, còn diễn đạt đi từ trên xuống. Tháp có “Luận điểm nhánh A | Luận điểm nhánh B → Luận cứ A1, A2, B1, B2”, luận cứ nằm dưới."
+    },
+    {
+      "type": 2,
+      "bloom": "hieu",
+      "sources": [
+        "K24"
+      ],
+      "question": "Trong mô hình SCQA, phần Situation khác phần Complication ở chỗ nào?",
+      "answers": [
+        {
+          "text": "Situation nêu xung đột, Complication nêu bối cảnh",
+          "correct": false
+        },
+        {
+          "text": "Situation nêu vấn đề, Complication nêu giải pháp",
+          "correct": false
+        },
+        {
+          "text": "Situation nêu bối cảnh, Complication nêu xung đột",
+          "correct": true
+        },
+        {
+          "text": "Situation nêu giải pháp, Complication nêu câu hỏi",
+          "correct": false
+        }
+      ],
+      "giai_thich": "Slide 16: “S (Situation): Bối cảnh. C (Complication): Xung đột. Q (Question): Vấn đề / câu hỏi. A (Answer): Giải pháp / câu trả lời.” Các đáp án còn lại đã đảo hoặc ghép sai vai của các chữ cái."
+    },
+    {
+      "type": 5,
+      "bloom": "hieu",
+      "sources": [
+        "K15",
+        "K17",
+        "K18",
+        "K20"
+      ],
+      "question": "Chọn các mô tả ĐÚNG về mô hình Shannon–Weaver:",
+      "answers": [
+        {
+          "text": "Là mô hình tuyến tính, giao tiếp là quá trình truyền thông tin từ nguồn đến đích",
+          "correct": true
+        },
+        {
+          "text": "Feedback đi từ Information Source đến Receiver",
+          "correct": false
+        },
+        {
+          "text": "Có 7 thành phần, trong đó có Noise Source và Feedback",
+          "correct": true
+        },
+        {
+          "text": "Nhiễu là yếu tố giúp thông tin truyền đi chính xác hơn",
+          "correct": false
+        },
+        {
+          "text": "Nhiễu là yếu tố cản trở hoặc làm sai lệch thông tin, tác động vào kênh truyền",
+          "correct": true
+        }
+      ],
+      "giai_thich": "Slide 13, 14: Mô hình “is a linear model that explains communication as a process of transmitting information from a source to a destination”, gồm “Information Source, Transmitter, Channel, Receiver, Destination, Noise Source, and Feedback”. “Nhiễu: cản trở hoặc làm sai lệch thông tin.”, “Noise tác động vào Channel”. “Feedback quay từ Receiver về Information Source”, không phải chiều ngược lại."
+    },
+    {
+      "type": 2,
+      "bloom": "hieu",
+      "sources": [
+        "K71"
+      ],
+      "question": "Một nhân viên báo cáo kịp thời, đầy đủ ở những thời điểm cần thiết và biết bàn bạc sớm khi có vấn đề xảy ra. Nhân viên này thuộc rank nào trong Hou-ren-sou?",
+      "answers": [
+        {
+          "text": "Rank 2",
+          "correct": false
+        },
+        {
+          "text": "Rank 3",
+          "correct": true
+        },
+        {
+          "text": "Rank 4",
+          "correct": false
+        },
+        {
+          "text": "Rank 5",
+          "correct": false
+        }
+      ],
+      "giai_thich": "Slide 35: Rank 3 là “Báo cáo kịp thời, đầy đủ ở những thời điểm, giai đoạn cần thiết. Biết bàn bạc sớm khi có vấn đề xảy ra.” Rank 4 khác ở chỗ “Biết bàn bạc thời điểm hợp lý khi có vấn đề xảy ra.”"
+    },
+    {
+      "type": 6,
+      "bloom": "van-dung",
+      "tinhHuong": "thuong",
+      "sources": [
+        "K30",
+        "K31",
+        "K32",
+        "K43",
+        "K44",
+        "K45",
+        "K48",
+        "K49"
+      ],
+      "question": "Sếp hỏi: \"Chiến dịch quảng cáo tháng này đến đâu rồi, thứ Hai có kịp ra mắt không em?\"\n\nBáo cáo ban đầu của bạn: \"Dạ báo cáo anh, nhìn chung chiến dịch vẫn đang bám sát kế hoạch ạ. Tụi em đã họp bàn rất nhiều lần với bên thiết kế về màu sắc. Hiện đã duyệt xong 3 trong 4 mẫu quảng cáo. Mẫu cuối bị trễ 2 ngày vì bên thiết kế phải sửa lại logo, em đã nhờ họ ưu tiên làm trước. Em cũng đổi phông chữ banner cho dễ đọc hơn, cái này không ảnh hưởng gì đến tiến độ ạ. Bên thiết kế hẹn gửi mẫu cuối chiều thứ Sáu, nếu đúng hẹn thì thứ Hai mình ra mắt được ạ.\"\n\nDiễn đạt lại thành lời đáp 30 giây: kết luận trước, rồi các luận cứ, rồi chốt. Xếp các câu sau theo đúng thứ tự nên nói:",
+      "steps": [
+        "Chiến dịch kịp ra mắt vào thứ Hai ạ.",
+        "Đã duyệt xong 3 trên 4 mẫu quảng cáo.",
+        "Mẫu cuối trễ 2 ngày vì bên thiết kế sửa lại logo, em đã nhờ họ ưu tiên làm trước.",
+        "Bên thiết kế hẹn gửi mẫu cuối chiều thứ Sáu.",
+        "Chiến dịch vẫn bám mốc thứ Hai, em sẽ báo anh ngay nếu có thay đổi ạ."
+      ],
+      "giai_thich": "Slide 17, 20, 21: Đỉnh tháp “Đưa kết luận tổng quát lên đầu”, thân tháp “Phân loại ngang theo MECE”, đáy tháp “Tăng logic theo chiều dọc”. Theo ví dụ của slide: đã xong “Nhóm đã hoàn thành các chức năng chính và kiểm thử xong 90% hạng mục.”, vấn đề “Hiện còn hai lỗi nhỏ, dự kiến sửa xong chiều nay.”, mốc “Ngày mai, nhóm sẽ kiểm tra lại toàn bộ trước khi gửi khách hàng nghiệm thu.” Chốt “Nhắc lại kết luận cốt lõi.”"
+    },
+    {
+      "type": 6,
+      "bloom": "van-dung",
+      "tinhHuong": "thuong",
+      "sources": [
+        "K24"
+      ],
+      "question": "Bạn cần thuyết phục sếp duyệt thêm ngân sách quảng cáo. Xếp các câu sau thành đoạn trình bày theo mô hình SCQA:",
+      "steps": [
+        "Quý này công ty đang chạy chiến dịch quảng cáo cho dòng sản phẩm mới.",
+        "Nhưng ngân sách đã dùng hết 90% trong khi lượng khách tiếp cận mới đạt một nửa mục tiêu.",
+        "Vậy làm thế nào để đạt mục tiêu trong 2 tuần còn lại?",
+        "Em đề xuất duyệt thêm 20% ngân sách để chạy thêm hai kênh mới."
+      ],
+      "giai_thich": "Slide 16: “S (Situation): Bối cảnh. C (Complication): Xung đột. Q (Question): Vấn đề / câu hỏi. A (Answer): Giải pháp / câu trả lời.” Bốn câu lần lượt là bối cảnh, xung đột, câu hỏi, giải pháp."
+    },
+    {
+      "type": 5,
+      "bloom": "van-dung",
+      "tinhHuong": "thuong",
+      "sources": [
+        "K03",
+        "K04",
+        "K05",
+        "K06"
+      ],
+      "question": "Một nhóm làm việc gặp nhiều sự cố khi giao tiếp. Chọn những cách xử lý đúng cho từng sự cố:",
+      "answers": [
+        {
+          "text": "Sự cố: Bạn nói một mạch nhưng chính bạn cũng chưa rõ điều cần nhấn mạnh. Cách xử lý: Viết ra các ý chính trước khi nói.",
+          "correct": true
+        },
+        {
+          "text": "Sự cố: Người nghe tỏ ra chưa hiểu rõ điều bạn nói. Cách xử lý: Loại bỏ những yếu tố gây nhiễu khỏi buổi họp.",
+          "correct": false
+        },
+        {
+          "text": "Sự cố: Người nghe tỏ ra chưa hiểu rõ điều bạn nói. Cách xử lý: Nhắc lại để xác nhận mọi người đã hiểu đúng.",
+          "correct": true
+        },
+        {
+          "text": "Sự cố: Bạn giao việc xong nhưng chưa ai báo lại kết quả. Cách xử lý: Ghi lại ý chính của việc đã giao.",
+          "correct": false
+        },
+        {
+          "text": "Sự cố: Buổi họp liên tục bị điện thoại và tiếng ồn làm gián đoạn. Cách xử lý: Loại bỏ những yếu tố gây nhiễu.",
+          "correct": true
+        }
+      ],
+      "giai_thich": "Slide 9: “Không nắm trọng tâm → Ghi ý chính”, “Bị xao nhãng → Loại nhiễu”, “Chưa hiểu rõ → Nhắc lại xác nhận”, “Thiếu phản hồi → Theo dõi, giám sát”. Ba cách ghép đúng theo cặp của slide, hai cách còn lại đã đổi sai cặp."
+    },
+    {
+      "type": 5,
+      "bloom": "van-dung",
+      "tinhHuong": "thuong",
+      "sources": [
+        "K56",
+        "K65",
+        "K67",
+        "K69",
+        "K70"
+      ],
+      "question": "Chọn những câu nói EQ cao đúng với từng tình huống (góp ý, giao việc, nhờ giúp, hỏi thăm):",
+      "answers": [
+        {
+          "text": "Khi góp ý phương án của đồng nghiệp: Tôi hiểu bạn đã dành nhiều công sức cho phương án này. Có vài điểm cần điều chỉnh. Mình cùng xem lại để phương án hoàn thiện hơn nhé?",
+          "correct": true
+        },
+        {
+          "text": "Khi được giao một việc đơn giản: Được, việc này đơn giản nên anh sẽ làm nhanh trong hôm nay nhé.",
+          "correct": false
+        },
+        {
+          "text": "Khi cần cấp trên hỗ trợ: Hiện tại dự án này đang hơi vướng ở phần nguồn lực và cần thêm người phối hợp ở phần X. Mình đã tổng hợp lại những khó khăn đang gặp phải, mong bạn hỗ trợ sắp xếp để công việc có thể tiếp tục nhé.",
+          "correct": true
+        },
+        {
+          "text": "Khi bất ngờ được nhờ giúp: Hiện tại chị đang có một vài việc cần hoàn thành nên chị chưa giúp được em, em nhờ bạn khác nhé.",
+          "correct": false
+        },
+        {
+          "text": "Khi cấp trên hỏi \"Dạo này có bận không?\": Dạ em đang xử lý một số đầu việc theo kế hoạch. Anh có việc gì cần gấp không? Nếu anh có việc gấp cần ưu tiên, em có thể sắp xếp lại công việc để hỗ trợ anh ạ.",
+          "correct": true
+        }
+      ],
+      "giai_thich": "Slide 23, 28, 30, 32, 33: Câu xem nhẹ việc được giao sai vì cần “Không xem nhẹ công việc, vẫn thể hiện sự nghiêm túc và cẩn thận.” Câu từ chối thẳng sai vì cần “Vừa giữ ranh giới, vừa tránh khiến đối phương cảm thấy bị từ chối thẳng thừng.” Ba câu đúng: “Ghi nhận nỗ lực, nêu vấn đề cụ thể và mời cùng giải quyết.”, “Không chỉ nêu khó khăn mà còn chỉ rõ điều cần hỗ trợ.”, “Giúp cấp trên nắm được tình hình và cho thấy khả năng chủ động sắp xếp công việc.”"
+    },
+    {
+      "type": 5,
+      "bloom": "van-dung",
+      "tinhHuong": "kho",
+      "sources": [
+        "K36",
+        "K37",
+        "K38",
+        "K42",
+        "K43",
+        "K44",
+        "K45",
+        "K48",
+        "K49"
+      ],
+      "question": "Sếp hỏi: \"Hội nghị khách hàng tuần sau chuẩn bị đến đâu rồi, địa điểm đã chốt chưa em?\"\n\nBáo cáo ban đầu của bạn: \"Dạ báo cáo anh, đợt này bên em phối hợp với nhiều bên nên cũng khá bận rộn ạ. Em đã gửi xong 150 thư mời khách hàng và đã có 90 người xác nhận tham dự. Phần chốt địa điểm đang bị chậm 3 ngày vì khách sạn yêu cầu bổ sung giấy phép tổ chức, em đã gửi bản bổ sung hôm qua. Đội em cũng đang chọn mẫu thẻ đeo cho đẹp, cái này thì chưa gấp ạ. Nếu khách sạn duyệt trong tuần này thì mình vẫn kịp tổ chức đúng ngày, còn nếu sang tuần sau nữa thì có thể phải dời lịch khoảng 1 tuần ạ.\"\n\nBạn muốn đáp trong 30 giây theo từng bước. Chọn những câu đúng với bước đã ghi:",
+      "answers": [
+        {
+          "text": "Bước 1 (5 giây đầu): Địa điểm hiện chưa chốt xong, đang chậm 3 ngày ạ.",
+          "correct": true
+        },
+        {
+          "text": "Bước 1 (5 giây đầu): Đợt này bên em phối hợp với nhiều bên nên cũng khá bận rộn ạ.",
+          "correct": false
+        },
+        {
+          "text": "Bước 2 (20 giây tiếp): Đã gửi xong 150 thư mời, 90 người xác nhận. Khách sạn yêu cầu bổ sung giấy phép nên chậm, em đã gửi bản bổ sung hôm qua.",
+          "correct": true
+        },
+        {
+          "text": "Bước 2 (20 giây tiếp): Đội em cũng đang chọn mẫu thẻ đeo cho đẹp, cái này thì chưa gấp ạ.",
+          "correct": false
+        },
+        {
+          "text": "Bước 3 (5 giây cuối): Nếu khách sạn duyệt trong tuần này thì vẫn kịp ngày, em sẽ báo anh ngay khi có kết quả ạ.",
+          "correct": true
+        }
+      ],
+      "giai_thich": "Slide 19, 20, 21: Bước 1 “Nêu ngay kết luận, đi thẳng vào trọng tâm và thu hút người nghe ngay từ đầu.” Bước 2 “không quá 3 ý chính”, “Chọn 2–3 ý quan trọng nhất.”, tránh “kể lan man”. Bước 3 “Nhắc lại kết luận để củng cố sự ghi nhớ.” và “Nếu cần, nêu đề xuất hoặc bước tiếp theo.” Cả bài gói trong “30 giây: nói rõ ý chính, đủ ý hỗ trợ, chốt điều cần nhớ”."
+    },
+    {
+      "type": 5,
+      "bloom": "van-dung",
+      "tinhHuong": "kho",
+      "sources": [
+        "K51",
+        "K52",
+        "K57",
+        "K58",
+        "K59",
+        "K60"
+      ],
+      "question": "Buổi họp đang căng. Đồng nghiệp tên Hùng bực vì phần việc của bạn nộp trễ 2 ngày làm dự án chậm; bạn biết số liệu đầu vào đến muộn vào thứ Tư. Bạn muốn xử lý theo từng bước. Chọn những câu đúng với bước đã ghi:",
+      "answers": [
+        {
+          "text": "Bước 1 (Cảm xúc): Mình hiểu bạn đang rất lo vì dự án bị chậm.",
+          "correct": true
+        },
+        {
+          "text": "Bước 1 (Cảm xúc): Chuyện này chủ yếu do bên bạn gửi số liệu muộn thôi.",
+          "correct": false
+        },
+        {
+          "text": "Bước 2 (Sự việc): Mình cùng xem lại sự việc: phần việc này nộp trễ 2 ngày, số liệu đầu vào đến vào thứ Tư.",
+          "correct": true
+        },
+        {
+          "text": "Bước 2 (Sự việc): Bạn lúc nào cũng gửi số liệu muộn nên mới ra nông nỗi này.",
+          "correct": false
+        },
+        {
+          "text": "Bước 3 (Giải pháp): Mình đề xuất nộp bản đầu trong ngày mai, các phần sau hai bên chốt lại lịch cho khớp nhé?",
+          "correct": true
+        }
+      ],
+      "giai_thich": "Slide 23, 24: Cốt lõi là “biết kiểm soát cảm xúc, không để những bất đồng về quan điểm khiến cuộc trò chuyện trở nên căng thẳng”, vì con người “rất nhạy cảm với thái độ của đối phương”. Bước Cảm xúc “Ghi nhận và thấu hiểu: Giúp đối phương cảm thấy an toàn trong cuộc trao đổi.” Bước Sự việc “Quay về những sự việc khách quan, tránh công kích cá nhân.” Bước Giải pháp “Đưa ra lựa chọn khả thi và thống nhất bước tiếp theo.”"
+    },
+    {
+      "type": 5,
+      "bloom": "van-dung",
+      "tinhHuong": "kho",
+      "sources": [
+        "K62",
+        "K63",
+        "K64",
+        "K66",
+        "K68"
+      ],
+      "question": "Chọn những câu nói EQ cao đúng với từng tình huống (bị hỏi khó, bị giao thêm việc, được khen, mắc sai sót):",
+      "answers": [
+        {
+          "text": "Khi sếp hỏi điều bạn chưa chắc chắn: Phần này em cần kiểm tra lại một chút để chắc chắn hơn. Em sẽ kiểm tra lại luôn rồi phản hồi anh/chị sớm nhé ạ.",
+          "correct": true
+        },
+        {
+          "text": "Khi được giao nhiệm vụ khó: Em biết nhiệm vụ này khá nhiều khó khăn, em xin phép chờ anh/chị hướng dẫn thêm rồi mới bắt đầu ạ.",
+          "correct": false
+        },
+        {
+          "text": "Khi đang nhiều việc mà được giao thêm: Em đang xử lý công việc X. Anh/chị cho em hỏi công việc này có gấp không ạ? Anh cho em deadline để em sắp xếp công việc nhé ạ?",
+          "correct": true
+        },
+        {
+          "text": "Khi được sếp khen: Em xin cảm ơn anh/chị đã ghi nhận ạ, đó là nhờ cả nhóm hỗ trợ em rất nhiều.",
+          "correct": false
+        },
+        {
+          "text": "Khi thực sự xảy ra sai sót: Dạ vâng, đúng là trong khâu này em đã có sơ xuất. Em đã nhận ra và đang điều chỉnh khắc phục ạ.",
+          "correct": true
+        }
+      ],
+      "giai_thich": "Slide 25, 26, 27, 29, 31: Ba câu đúng là câu mẫu của slide: “Phần này em cần kiểm tra lại một chút để chắc chắn hơn.”, “Em đang xử lý công việc X.” và “Dạ vâng, đúng là trong khâu này em đã có sơ xuất.” Việc khó cần “tìm cách giải quyết” chứ không chờ hướng dẫn, lời khen cần thêm “Em sẽ tiếp tục cố gắng”."
+    }
+  ]
+}
