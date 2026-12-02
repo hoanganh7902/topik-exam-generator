@@ -11,6 +11,8 @@ import { LoginPage } from '../pages/LoginPage';
  * Env tuỳ chọn: LESSON_DRY=1 (điền hết, tải PDF, KHÔNG bấm Hoàn tất)
  *               LESSON_PUBLIC=1 ("Công khai"; mặc định "Chỉ mình tôi")
  *               LESSON_URL=<link bài học đã lưu>: không tạo mới, mở bài đó để kiểm tra (và thay PDF nếu có LESSON_PDF + LESSON_REPLACE=1)
+ *               LESSON_ATTACH=<tệp1>,<tệp2>,...: các tệp thêm vào "Tài liệu đính kèm" của bài (tối đa 10; ví dụ đáp án và script Nghe).
+ *                 Dùng với LESSON_URL để thêm tệp vào bài đã có. Thêm lại tệp đã có sẽ bị trùng.
  *               LESSON_SHOT_DIR: thư mục ghi ảnh chụp (mặc định outputs/)
  * Ghi chú: Miwiz tự đổi tên tệp PDF thành dãy số khi tải lên. Gắn bộ thẻ vào bài học dùng lesson-create.spec.ts
  * (LESSON_URL + LESSON_DECK_NAME), không cần HTML.
@@ -23,6 +25,7 @@ const TOPIC = process.env.LESSON_TOPIC ?? '';
 const DRY = process.env.LESSON_DRY === '1';
 const URL_EXIST = process.env.LESSON_URL;
 const SHOT = process.env.LESSON_SHOT_DIR ?? 'outputs';
+const ATTACH = (process.env.LESSON_ATTACH ?? '').split(',').map((x) => x.trim()).filter(Boolean);
 
 async function chooseFieldAndTopic(page: import('@playwright/test').Page) {
   await page.locator('button, [role=combobox]').filter({ hasText: 'LĨNH VỰC' }).first().click();
@@ -40,6 +43,18 @@ async function uploadPdf(page: import('@playwright/test').Page) {
   // khung xem PDF xuất hiện: có huy hiệu "PDF" và nút "Tải về"
   await expect(page.getByRole('button', { name: /Tải về/ })).toBeVisible({ timeout: 60_000 });
   await page.waitForTimeout(3000);
+}
+
+/** Thêm tệp vào "Tài liệu đính kèm" (ô tải nhiều tệp, mục "Thêm file (n/10)") rồi chờ bộ đếm tăng đúng số tệp đã thêm. */
+async function attachFiles(page: import('@playwright/test').Page) {
+  for (const f of ATTACH) if (!fs.existsSync(f)) throw new Error('Không thấy tệp đính kèm: ' + f);
+  const counter = page.getByText(/Thêm file \(\d+\/10\)/).first();
+  await counter.waitFor({ timeout: 15_000 });
+  const before = Number(((await counter.innerText()).match(/\((\d+)\//) ?? [])[1] ?? 0);
+  await page.locator('input[type="file"][multiple]').first().setInputFiles(ATTACH.map((f) => path.resolve(f)));
+  await expect(page.getByText(`Thêm file (${before + ATTACH.length}/10)`)).toBeVisible({ timeout: 90_000 });
+  console.log(`✓ Đã thêm ${ATTACH.length} tệp đính kèm (${before} → ${before + ATTACH.length}/10)`);
+  await page.waitForTimeout(2000);
 }
 
 test('tạo bài học từ PDF', async ({ page }) => {
@@ -60,6 +75,7 @@ test('tạo bài học từ PDF', async ({ page }) => {
     await page.locator('input[name="title"]').fill(TITLE);
     await chooseFieldAndTopic(page);
     await uploadPdf(page);
+    if (ATTACH.length) await attachFiles(page);
     await page.locator('textarea[name="description"]').fill(DESC);
     await page.getByRole('radio').nth(process.env.LESSON_PUBLIC === '1' ? 1 : 0).click(); // 0 = "Chỉ mình tôi", 1 = "Công khai"
     await page.waitForTimeout(800);
@@ -73,14 +89,16 @@ test('tạo bài học từ PDF', async ({ page }) => {
     await page.goto(URL_EXIST);
     await page.waitForLoadState('networkidle');
     await page.waitForTimeout(2500);
-    if (process.env.LESSON_REPLACE === '1' && PDF) {
+    const replace = process.env.LESSON_REPLACE === '1' && !!PDF;
+    if (replace || ATTACH.length) {
       await page.goto(URL_EXIST.replace(/\/?$/, '').replace(/\/update$/, '') + '/update');
       await page.waitForLoadState('networkidle');
       await page.waitForTimeout(2500);
-      await uploadPdf(page);
+      if (replace) await uploadPdf(page);
+      if (ATTACH.length) await attachFiles(page);
       await page.getByRole('button', { name: 'Hoàn tất' }).click();
       await page.waitForTimeout(7000);
-      console.log('Đã thay PDF | URL: ' + page.url());
+      console.log('Đã cập nhật bài | URL: ' + page.url());
     }
   }
 
@@ -96,5 +114,7 @@ test('tạo bài học từ PDF', async ({ page }) => {
   await page.waitForTimeout(3000);
   const badge = (await page.getByText('PDF', { exact: true }).count()) > 0 && (await page.getByRole('button', { name: /Tải về/ }).count()) > 0;
   console.log(canvases > 0 && badge ? `✓ Bài học hiển thị PDF (có khung vẽ PDF, có nút Tải về ở trang sửa)` : `⚠ Chưa thấy PDF đúng (canvas=${canvases}, huy hiệu PDF/Tải về=${badge}), xem ảnh chụp`);
+  const att = await page.getByText(/Thêm file \(\d+\/10\)/).first().innerText().catch(() => '(không thấy)');
+  console.log('Tài liệu đính kèm: ' + att);
   console.log('Link bài học: ' + viewUrl);
 });

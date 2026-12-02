@@ -12,32 +12,47 @@ Trang tạo bài học (`https://miwiz.net/create-lesson`) có liên kết **"Th
 - Mục **"Thêm file (0/10)"** là phần đính kèm tối đa 10 tệp, tách khỏi nội dung PDF; chưa dùng và chưa thử trong lần này.
 - Trang tạo bài còn có ô **Thumbnail** (khuyến nghị 16:9, ảnh), ô **Giá bán (MiCoin)** (mặc định 0) và **Ôn tập ngắt quãng** (tắt mặc định).
 
-## 2. Chạy bằng script (trên máy người dùng)
+## 2. Cấu trúc bài học của đề thi (người dùng chốt 2026-12-02)
+
+- **Nội dung bài học = chỉ `de-thi.pdf`** (nút "Thay thế nội dung bằng PDF").
+- **`dap-an.pdf` và `script-nghe.pdf` = "Tài liệu đính kèm"** của bài (mục "Thêm file (n/10)", tối đa 10 tệp, nhận mọi loại tệp, thêm được nhiều tệp một lần). Audio và ảnh không đưa lên Miwiz trong cấu trúc này.
+- **Tiêu đề:** `[Mã đề] Đề tham khảo số N - <tiêu đề lấy trong đề thi PDF>`, ví dụ `[PBT-T1-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK I`. Sinh bằng `python3 skill/scripts/b10_lesson_title.py <mã đề>` (N là số thứ tự trong mã đề, tiêu đề là dòng chữ đầu trang 1 của PDF). Cách hiểu "số N" là số thứ tự của mã đề do mình suy ra; nếu bạn muốn đánh số khác thì đổi trong script.
+- Mặc định "Chỉ mình tôi". Lĩnh vực và Chủ đề do người dùng chọn.
+
+Các file cần nằm sẵn ở `ouput/<mã đề>/` (xuất bằng `python3 skill/scripts/b10_export_output.py <mã đề>`).
+
+## 2b. Chạy bằng script (trên máy người dùng)
 
 Script: `skill/miwiz/automation/tests/lesson-pdf-create.spec.ts`. Cài đặt một lần xem `cach-day-len-miwiz.md` mục 1 (`npm install`, `npx playwright install chromium`, điền `.env`).
 
 ```
+MA=PBT-T1-0001
 cd skill/miwiz/automation
-LESSON_PDF=../../../exams/pbt/PBT-T1-0001/pdf/de-thi.pdf \
-LESSON_TITLE="Đề tham khảo TOPIK I - PBT-T1-0001" \
-LESSON_DESC="Đề tham khảo TOPIK I gồm 70 câu Nghe và Đọc." \
-LESSON_FIELD="Kiến Thức" LESSON_TOPIC="Inbox" \
+LESSON_TITLE="$(python3 ../../scripts/b10_lesson_title.py $MA)" \
+LESSON_PDF=../../../ouput/$MA/de-thi.pdf \
+LESSON_ATTACH=../../../ouput/$MA/dap-an.pdf,../../../ouput/$MA/script-nghe.pdf \
+LESSON_DESC="Đề tham khảo TOPIK I gồm 70 câu Nghe và Đọc; đáp án và script Nghe ở Tài liệu đính kèm." \
+LESSON_FIELD="<lĩnh vực>" LESSON_TOPIC="<chủ đề>" \
 npx playwright test tests/lesson-pdf-create.spec.ts --project=chromium
 ```
 
 | Biến | Bắt buộc | Ý nghĩa |
 |---|---|---|
-| `LESSON_PDF` | có | đường dẫn file PDF |
-| `LESSON_TITLE` | có | tên bài học |
+| `LESSON_PDF` | có | PDF làm nội dung bài (đề thi) |
+| `LESSON_ATTACH` | không | các tệp đính kèm, ngăn bằng dấu phẩy (đáp án, script Nghe) |
+| `LESSON_TITLE` | có | tên bài học (theo quy tắc ở mục 2) |
 | `LESSON_DESC` | có | mô tả, tối đa 255 ký tự |
-| `LESSON_FIELD`, `LESSON_TOPIC` | có | Lĩnh vực và Chủ đề, **gõ đúng chữ trên Miwiz** (xem mục 3) |
-| `LESSON_DRY=1` | không | điền và tải PDF nhưng chưa bấm Hoàn tất (ảnh chụp ở `outputs/lesson-pdf-before-save.png`) |
+| `LESSON_FIELD`, `LESSON_TOPIC` | có | Lĩnh vực và Chủ đề, **gõ đúng chữ trên Miwiz** (mục 3) |
+| `LESSON_DRY=1` | không | điền, tải PDF và tệp đính kèm nhưng chưa bấm Hoàn tất (ảnh `outputs/lesson-pdf-before-save.png`) |
 | `LESSON_PUBLIC=1` | không | "Công khai" (mặc định "Chỉ mình tôi") |
-| `LESSON_URL=<link>` | không | không tạo mới, chỉ mở bài đã có để kiểm tra |
-| `LESSON_URL` + `LESSON_REPLACE=1` + `LESSON_PDF` | không | thay PDF của bài đã có |
+| `LESSON_URL=<link>` | không | không tạo mới, mở bài đã có (kiểm tra, hoặc thêm tệp) |
+| `LESSON_URL` + `LESSON_REPLACE=1` + `LESSON_PDF` | không | thay PDF nội dung của bài đã có |
+| `LESSON_URL` + `LESSON_ATTACH` | không | thêm tệp đính kèm vào bài đã có (thêm lại tệp đã có sẽ bị trùng) |
 | `LESSON_SHOT_DIR` | không | thư mục ghi ảnh chụp (mặc định `outputs/`) |
 
-Script đăng nhập, tạo bài, bấm **Hoàn tất**, in **link bài học**, rồi mở lại trang xem và trang sửa để kiểm tra (có khung vẽ PDF, có nút Tải về). Thành công thì in `✓ Bài học hiển thị PDF ...` và `Link bài học: ...`. Chạy mất khoảng 30 giây. Nên chạy `LESSON_DRY=1` trước.
+Script đăng nhập, tạo bài, bấm **Hoàn tất**, mở lại trang xem và trang sửa để kiểm tra, rồi in `✓ Bài học hiển thị PDF`, `Tài liệu đính kèm: Thêm file (2/10)` và **link bài học**. Chạy khoảng 40 giây. Nên chạy `LESSON_DRY=1` trước.
+
+Đã thử thật ngày 2026-12-02: thay nội dung của bài thử bằng `de-thi.pdf` (15 trang, 6,7 MB) và thêm 2 tệp đính kèm (`dap-an.pdf`, `script-nghe.pdf`): đạt, bộ đếm lên 2/10. Nhánh **tạo bài mới kèm tệp đính kèm** dùng cùng hàm `attachFiles` nhưng **chưa chạy trọn** (chỉ nhánh cập nhật bài có sẵn đã thử).
 
 ## 3. Lĩnh vực và Chủ đề có sẵn (tài khoản thử, 2026-12-02)
 
@@ -58,11 +73,13 @@ Chưa thử bước gắn bộ thẻ trên bài PDF (đã thử tạo bài PDF, 
 
 1. Vào `miwiz.net/create-lesson`, nhập tên bài học.
 2. Chọn Lĩnh vực, Chủ đề; nhập Mô tả; chọn "Chỉ mình tôi" hoặc "Công khai".
-3. Bấm **Thay thế nội dung bằng PDF**, chọn file PDF, chờ khung xem PDF hiện ra.
-4. Bấm **Hoàn tất**, mở bài vừa tạo kiểm tra các trang PDF hiện đủ.
+3. Bấm **Thay thế nội dung bằng PDF**, chọn `de-thi.pdf`, chờ khung xem PDF hiện ra.
+4. Ở mục **Tài liệu đính kèm**, bấm **Thêm file**, chọn `dap-an.pdf` và `script-nghe.pdf`; bộ đếm phải thành 2/10.
+5. Bấm **Hoàn tất**, mở bài vừa tạo kiểm tra các trang PDF hiện đủ.
 
 ## 6. Việc cần người dùng kiểm hoặc quyết
 
-- Bài thử `[THỬ] Đề tham khảo TOPIK I - Đáp án (PDF)` đang nằm trong Kiến Thức › Inbox (riêng tư). Xóa khi không cần. Hai lần dò giao diện trước khi tạo bài thử có thể đã để lại **bản nháp tự lưu** cùng tên bắt đầu bằng `[THỬ] Đề tham khảo TOPIK I - đáp án (xóa được)` trong cùng chỗ; nếu thấy thì xóa. Mình không có cách liệt kê bài riêng tư trong tài khoản nên chưa xác minh được.
-- Chưa thử PDF lớn như `de-thi.pdf` (15 trang, khoảng 6,7 MB) và chưa biết giới hạn dung lượng hay số trang của Miwiz. Nên thử bằng `LESSON_DRY=1` trước.
-- Miwiz đổi giao diện thì phải cập nhật selector trong spec (nút "Thay thế nội dung bằng PDF" và ô `input[type=file][accept="application/pdf"]`).
+- Bài thử `[THỬ] Đề tham khảo TOPIK I - Đáp án (PDF)` ở Kiến Thức › Inbox (riêng tư) hiện có nội dung `de-thi.pdf` và 2 tệp đính kèm, **tiêu đề còn theo kiểu cũ** (chưa đổi sang quy tắc mục 2). Xóa khi không cần. Hai lần dò giao diện đầu có thể đã để lại bản nháp tự lưu `[THỬ] Đề tham khảo TOPIK I - đáp án (xóa được)` cùng chỗ; mình không liệt kê được bài riêng tư nên chưa xác minh.
+- Chưa biết giới hạn dung lượng và số trang của PDF trên Miwiz (đã đạt với 6,7 MB, 15 trang).
+- Chưa thử gắn bộ thẻ vào bài PDF.
+- Miwiz đổi giao diện thì phải sửa selector trong spec: liên kết "Thay thế nội dung bằng PDF", ô `input[type=file][accept="application/pdf"]`, ô tải nhiều tệp `input[type=file][multiple]`, bộ đếm "Thêm file (n/10)".

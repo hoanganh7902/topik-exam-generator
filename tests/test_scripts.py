@@ -1163,5 +1163,21 @@ class TestExportOutput(unittest.TestCase):
         self.assertFalse(os.path.exists(os.path.join(self.out, "PBT-T1-0009")))
 
 
+class TestLessonTitle(unittest.TestCase):
+    def test_tieu_de_theo_quy_tac(self):
+        import b10_lesson_title as T
+        with tempfile.TemporaryDirectory() as t:
+            from reportlab.pdfgen import canvas
+            os.makedirs(os.path.join(t, "PBT-T1-0012", "pdf"))
+            try:
+                c = canvas.Canvas(os.path.join(t, "PBT-T1-0012", "pdf", "de-thi.pdf"))
+                c.setFont("Helvetica", 14); c.drawString(100, 700, "Test Exam Title"); c.save()
+            except Exception:
+                self.skipTest("không dựng được PDF thử")
+            self.assertEqual(T.title_of("PBT-T1-0012", t), "[PBT-T1-0012] Đề tham khảo số 12 - Test Exam Title")
+            with self.assertRaises(SystemExit):
+                T.title_of("ABC", t)
+
+
 if __name__ == "__main__":
     unittest.main()
