@@ -1,6 +1,6 @@
 # Báo cáo tổng hợp evals vòng 1: PBT-T1-0002
 
-Ngày: 2026-12-02 | Lần chạy (vòng sửa): 12
+Ngày: 2026-12-02 | Lần chạy (vòng sửa): 15
 
 **Gửi cho:** bước 4 (soạn bản nháp) để sửa nội dung các mục dưới đây. Chỉ sửa các câu trong phiếu, không viết lại cả đề. Sau khi sửa, gọi lại evals: chỉ câu mới hoặc câu đã sửa được test lại, câu đã pass không test lại.
 
@@ -8,7 +8,16 @@ Ngày: 2026-12-02 | Lần chạy (vòng sửa): 12
 
 - Lỗi CHẶN còn mở: **0**
 - CẢNH BÁO còn mở (người duyệt quyết): **0**
-- Ghi chú: 52
+- Ghi chú: 59
+
+| Tầng 1 kiểm | Kết quả |
+|---|---|
+| Đủ câu, voice, khối [HÌNH] | ĐẠT |
+| Điểm, đáp án, phân bố, độ dài, từ vượt trần | ĐẠT |
+| Ngữ pháp vượt cấp 2 | 0 CHẶN, 2 CẢNH BÁO |
+| Câu cùng ý với đề khác | 0 cặp nghi ngờ (tầng 2 kết luận) |
+| Kiểm bổ sung (ngày–thứ, tổng điểm, cấm nội dung, voice, trùng đề thật) | 0 CHẶN, 4 CẢNH BÁO, 7 ghi chú |
+| Hình thức dòng Nhiễu | 0 CẢNH BÁO, 5 ghi chú |
 
 ## Điều kiện đạt evals vòng 1
 
@@ -23,7 +32,7 @@ Pass đủ evals là sang bước 7, không cần người dùng duyệt. Cần 
 ## 0. Phạm vi test vòng này
 
 - Câu **mới hoặc đã sửa** (được test lại): không có
-- Câu **đã pass, không test lại**: 70 câu (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70)
+- Câu **đã pass, không test lại**: 0 câu
 - Tầng 2 cần kiểm các câu: không có (không có)
 - Tầng 3 cần kiểm các câu: không có (không có)
 
@@ -32,7 +41,7 @@ Pass đủ evals là sang bước 7, không cần người dùng duyệt. Cần 
 | Mảng | CHẶN | CẢNH BÁO | Ghi chú |
 |---|---|---|---|
 | B. Phạm vi kiến thức | 0 | 0 | 8 |
-| D. Phân loại trình độ | 0 | 0 | 6 |
+| D. Phân loại trình độ | 0 | 0 | 13 |
 | F. Đạo đức | 0 | 0 | 5 |
 | Khác | 0 | 0 | 33 |
 
@@ -52,6 +61,13 @@ Pass đủ evals là sang bước 7, không cần người dùng duyệt. Cần 
 
 - câu đề B3: 2 từ ngoài kho giáo trình: 영화표 (câu 8; KRDICT không có); 이쪽 (câu 7; KRDICT 초급)
 - câu đề D4: điểm kỳ vọng của thí sinh ngưỡng cấp 1 = 97 (ngưỡng 80 ± 15); đây là ước lượng theo giả định (evals-vong1.md D.1, D9)
+- câu 29 D3: câu 29: mức khó khung 'khó', độ dài 203 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 45 D3: câu 45: mức khó khung 'dễ', độ dài 47 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 47 D3: câu 47: mức khó khung 'vừa', độ dài 57 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 53 D3: câu 53: mức khó khung 'dễ', độ dài 126 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 59 D3: câu 59: mức khó khung 'khó', độ dài 103 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 65 D3: câu 65: mức khó khung 'khó', độ dài 133 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 67 D3: câu 67: mức khó khung 'khó', độ dài 134 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
 - câu 7 B1: câu 7: 1/1 từ vượt trần cho phép: 이쪽(ngoài kho)
 - câu 14 B1: câu 14: 1/1 từ vượt trần cho phép: 햇빛(cấp 3)
 - câu 51 B1: câu 51: 1/3 từ vượt trần cho phép: 우리(cấp 3)
@@ -62,13 +78,13 @@ Pass đủ evals là sang bước 7, không cần người dùng duyệt. Cần 
 - câu 3 F2: địa danh thật '한국' trong: 남자 : 한국 음식을 좋아해요?
 - câu 3 F2: địa danh thật '한국' trong: ① 한국에 갔어요.　② 아니요, 음식이 많아요.　③ 네, 매운 음식을 좋아해요.　④ 아니요
 - câu 21 F2: địa danh thật '한국' trong: 여자 : 저는 내일 한국 친구 집에서 요리를 배우는데 같이 갈래요? 친구 집은 학교에서 가
+- câu 53 F2: địa danh thật '한국' trong: 저는 요즘 한국 노래를 자주 듣습니다. 매일 저녁에 한 시간씩 듣습니다. 노래를 들으면 기
+- câu 54 F2: địa danh thật '한국' trong: ① 저는 인터넷에서 글을 읽었습니다.　② 저는 한국 노래를 부르지 못합니다.　③ 저는 처음
 - câu 34 D5: 3 nhiễu chỉ dùng một chiến lược (F2); quy tắc: ít nhất 2 chiến lược khác nhau
 - câu 36 D5: 3 nhiễu chỉ dùng một chiến lược (F1); quy tắc: ít nhất 2 chiến lược khác nhau
 - câu 39 D5: 3 nhiễu chỉ dùng một chiến lược (F2); quy tắc: ít nhất 2 chiến lược khác nhau
-- câu 65 D5: 3 nhiễu chỉ dùng một chiến lược (F3); quy tắc: ít nhất 2 chiến lược khác nhau
-- câu 53 F2: địa danh thật '한국' trong: 저는 요즘 한국 노래를 자주 듣습니다. 매일 저녁에 한 시간씩 듣습니다. 노래를 들으면 기
-- câu 54 F2: địa danh thật '한국' trong: ① 저는 인터넷에서 글을 읽었습니다.　② 저는 한국 노래를 부르지 못합니다.　③ 저는 처음
 - câu 53 D5: 3 nhiễu chỉ dùng một chiến lược (F3); quy tắc: ít nhất 2 chiến lược khác nhau
+- câu 65 D5: 3 nhiễu chỉ dùng một chiến lược (F3); quy tắc: ít nhất 2 chiến lược khác nhau
 - câu 3 G9: ④ "아니요, 정말 좋아해요" và ② "아니요, 음식이 많아요" tự mâu thuẫn hoặc lạc ngay trên đề in, thí sinh loại được mà không cần nghe; còn lại ① và ③.
 - câu 9 D3: Khung "khó" nhưng "통장을 만들고 싶어요" là từ khóa trực tiếp của 은행; nhiễu 병원, 학교, 가게 khá xa.
 - câu 31 D3: Khung "khó" nhưng phạm trù 나이 lộ thẳng qua "스무 살", "열여섯 살" (từ khóa trực tiếp), theo đòn bẩy nhóm là dễ.
@@ -119,6 +135,9 @@ Pass đủ evals là sang bước 7, không cần người dùng duyệt. Cần 
 | 10 | 2026-12-02 | 1 | 0 | 5 | 46 |
 | 11 | 2026-12-02 | 4 | 0 | 4 | 45 |
 | 12 | 2026-12-02 | 4 | 0 | 4 | 48 |
+| 13 | 2026-12-02 | 0 | 0 | 0 | 52 |
+| 14 | 2026-12-02 | 0 | 0 | 0 | 52 |
+| 15 | 2026-12-02 | 0 | 0 | 0 | 59 |
 
 ## 7. Chạy lại sau khi sửa
 

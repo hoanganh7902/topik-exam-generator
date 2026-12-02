@@ -1,0 +1,46 @@
+import { test } from '@playwright/test';
+
+/**
+ * Kiểm từng thẻ của một bộ thẻ đề thi trên Miwiz so với bo-the-*.json: câu hỏi, đáp án, loại thẻ, audio, ảnh; không còn ❶ trong câu hỏi.
+ * Env: DECK_URL, DECK_JSON; tuỳ chọn FROM, TO (khoảng câu; mặc định cả bộ). Mỗi thẻ mất khoảng 7 giây nên chia lô nếu bộ dài.
+ */
+import * as fs from 'fs';
+import { LoginPage } from '../pages/LoginPage';
+const norm = (s: string) => s.replace(/\s+/g, ' ').trim();
+test('kiểm bộ thẻ', async ({ page }) => {
+  test.setTimeout(900_000);
+  const cards = JSON.parse(fs.readFileSync(process.env.DECK_JSON!, 'utf-8')).cards as any[];
+  const first = cards[0].cau;
+  const from = Number(process.env.FROM ?? first), to = Number(process.env.TO ?? cards[cards.length - 1].cau);
+  const lp = new LoginPage(page); await lp.goto(); await lp.login(process.env.MIWIZ_USER!, process.env.MIWIZ_PASS!);
+  const pencil = 'button:has([class*="pencil"]), button:has([class*="ri-edit"]), button:has([class*="edit-line"])';
+  const bad: string[] = []; let ok = 0;
+  for (const c of cards.filter(x => x.cau >= from && x.cau <= to)) {
+    await page.goto(process.env.DECK_URL!); await page.waitForLoadState('networkidle'); await page.waitForTimeout(1800);
+    const b = page.locator(pencil).nth(c.cau - first + 1); await b.scrollIntoViewIfNeeded(); await b.click();
+    const dlg = page.locator('[role="dialog"]'); await dlg.locator('textarea[name="question"]').waitFor({ timeout: 15000 }); await page.waitForTimeout(1200);
+    const got = await dlg.evaluate((el) => ({
+      q: (el.querySelector('textarea[name="question"]') as HTMLTextAreaElement).value,
+      type: (el.querySelector('select') as HTMLSelectElement | null)?.selectedOptions[0]?.textContent?.trim() ?? el.textContent?.match(/\d\. (Trắc nghiệm hình ảnh|Trắc nghiệm)/)?.[0] ?? '',
+      ans: [...el.querySelectorAll('input[name^="answers."][name$=".answer_text"]')].map(i => (i as HTMLInputElement).value),
+      audio: el.querySelectorAll('audio').length,
+      img: el.querySelectorAll('img').length,
+    }));
+    const errs: string[] = [];
+    if (norm(got.q) !== norm(c.question)) errs.push('câu hỏi khác bản dữ liệu');
+    if (/[❶❷❸❹]/.test(got.q)) errs.push('còn ❶ trong câu hỏi');
+    if (c.type === 2) {
+      const want = c.answers.map((a: any) => norm(a.text));
+      if (JSON.stringify(got.ans.map(norm)) !== JSON.stringify(want)) errs.push('đáp án khác: ' + JSON.stringify(got.ans));
+      for (const t of want) if (t.length > 6 && norm(got.q).includes(t)) errs.push('đáp án lọt vào câu hỏi: ' + t);
+      if (!/Trắc nghiệm/.test(got.type) || /hình ảnh/.test(got.type)) errs.push('sai loại: ' + got.type);
+    } else if (!/hình ảnh/.test(got.type)) errs.push('sai loại: ' + got.type);
+    if (c.audio && got.audio < 1) errs.push('mất audio');
+    if (!c.audio && got.audio > 0) errs.push('có audio thừa');
+    const wantImg = c.type === 8 ? c.answers.length : (c.image ? 1 : 0);
+    if (got.img < wantImg) errs.push(`thiếu ảnh (${got.img}/${wantImg})`);
+    if (errs.length) bad.push(`câu ${c.cau}: ${errs.join('; ')}`); else ok++;
+    await page.keyboard.press('Escape'); await page.waitForTimeout(400);
+  }
+  console.log(`KIỂM ${from}-${to}: đạt ${ok}, lỗi ${bad.length}`); bad.forEach(x => console.log('  LỖI', x));
+});

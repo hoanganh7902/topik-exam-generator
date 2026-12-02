@@ -218,7 +218,7 @@ def check_lines(lines, I):
                 if w in line:
                     I.add("F2", cau, "CHẶN", f"thương hiệu/sự kiện thật '{w}' trong: {line.strip()[:50]}", "Thay bằng tên chung hoặc tên hư cấu.")
             for w in DIA_DANH:
-                if re.search(w + LOAI_TRU_DIA_DANH, line):
+                if re.search(r"(?<![가-힣])" + w + LOAI_TRU_DIA_DANH, line):   # không khớp chuỗi con (대전 trong 휴대전화)
                     I.add("F2", cau, "GHI CHÚ" if w == "한국" else "CẢNH BÁO", f"địa danh thật '{w}' trong: {line.strip()[:50]}", "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết.")
             for m in re.finditer(r"\d{2,3}-\d{3,4}-\d{4}|\d{3,}-\d{2,}-\d{4,}|[\w.]+@[\w.]+", line):
                 fake = re.search(r"1234|5678|0000|1111|9999", m.group(0))

@@ -9,6 +9,7 @@
 Giữa hai dòng nói liên tiếp: nghỉ giữa lượt (ghi ở đầu tệp) nếu cùng là nam/nữ, 0,6 s nếu là lời dẫn.
 Xuất MP3 44,1 kHz stereo 128 kbps (standard/media-standard.md 1.8) vào exams/pbt/<mã>/audio/<N-NN>.mp3, kèm audio/bao-cao-audio.md
 (thời lượng từng tệp và tổng, so với 40–42 phút). Đoạn đã tổng hợp được lưu ở audio/_cache (chạy lại không tổng hợp lại).
+Mỗi lần chạy tối đa --gioi-han-giay (mặc định 100 s), tệp đã có và mới hơn de-nhap.md được bỏ qua: chạy lại cùng lệnh tới khi hết.
 Cần: edge-tts (pip install edge-tts), ffmpeg, numpy. Giọng dẫn đề hay lỗi NoAudioReceived lần đầu nên tự thử lại.
 Chuông, nhạc: tự tạo bằng b7_make_signals.py nếu chưa có trong audio/_signals.
 """
@@ -130,12 +131,31 @@ def encode(pcm, out):
         raise RuntimeError("ffmpeg mã hóa lỗi: " + p.stderr.decode()[:200])
 
 
-async def build(files, out, cache, sig, par):
+def dur_mp3(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", path],
+                       capture_output=True, text=True)
+    return float(r.stdout.strip())
+
+
+async def build(files, out, cache, sig, par, moc=0.0, han=None, lam_lai=False):
+    """moc: thời điểm sửa de-nhap.md; tệp mp3 mới hơn mốc thì bỏ qua (chạy tiếp lượt trước).
+    han: số giây tối đa cho một lần chạy; hết thì dừng trước tệp kế (chạy lại cùng lệnh để làm tiếp)."""
+    import time
+    t0 = time.time()
     sem = asyncio.Semaphore(par)
     chuong, nhac = ensure_signals(sig)
     pcm_cache = {}
     res = []
     for f in files:
+        dst0 = os.path.join(out, f["name"] + ".mp3")
+        if not lam_lai and os.path.exists(dst0) and os.path.getmtime(dst0) >= moc:
+            d0 = dur_mp3(dst0)
+            res.append((f["name"], d0))
+            print(f"  {f['name']}.mp3  {d0:6.1f} s (đã có, bỏ qua)", flush=True)
+            continue
+        if han is not None and time.time() - t0 > han:
+            res.append((f["name"], None))     # chưa làm
+            continue
         tasks = {}
         for it in f["items"]:
             if it[0] == "noi" and (it[1], it[2]) not in tasks:
@@ -168,6 +188,8 @@ def main():
     ap.add_argument("--out", default=None)
     ap.add_argument("--so-de", default=None)
     ap.add_argument("--song-song", type=int, default=4)
+    ap.add_argument("--gioi-han-giay", type=int, default=100, help="dừng trước tệp kế khi chạy quá số giây này (công cụ có giới hạn ~120 s); chạy lại cùng lệnh để làm tiếp, 0 = không giới hạn")
+    ap.add_argument("--lam-lai", action="store_true", help="tạo lại cả các tệp đã có và mới hơn de-nhap.md")
     a = ap.parse_args()
     root = os.path.normpath(a.so_de or os.path.join(ROOT, "exams", "pbt"))
     d = os.path.join(root, a.ma_de)
@@ -181,7 +203,13 @@ def main():
         if not files:
             sys.exit("Không có tệp nào khớp --tep")
     print(f"Tạo {len(files)} tệp vào {out}")
-    res = asyncio.run(build(files, out, cache, os.path.join(out, "_signals"), a.song_song))
+    moc = os.path.getmtime(os.path.join(d, "de-nhap.md"))
+    res = asyncio.run(build(files, out, cache, os.path.join(out, "_signals"), a.song_song, moc,
+                            a.gioi_han_giay or None, a.lam_lai))
+    chua = [n for n, sec in res if sec is None]
+    if chua:
+        print(f"CHƯA XONG: còn {len(chua)} tệp ({', '.join(chua[:6])}{'...' if len(chua) > 6 else ''}). Chạy lại đúng lệnh này để làm tiếp.")
+        sys.exit(2)
     if not a.tep:
         tot = sum(s for _, s in res) / 60
         rp = [f"# Báo cáo audio: {a.ma_de}", "", f"- Số tệp: {len(res)}", f"- Tổng thời lượng: {tot:.1f} phút (đề thật: TOPIK I 41,8 phút; thời gian làm bài 40 phút; chấp nhận 40–42)", "",

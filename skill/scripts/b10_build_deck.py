@@ -3,8 +3,11 @@
 
   python3 skill/scripts/b10_build_deck.py <mã đề> [--so-de <thư mục exams/pbt>] [--ouput <thư mục>]
 
-Ghi ouput/<mã đề>/bo-the.json (đầu vào của skill/miwiz/automation/tests/deck-exam-create.spec.ts). Quy tắc (người dùng chốt 2026-12-02):
-  - tên bộ thẻ = tiêu đề bài học (b10_lesson_title.py): "[Mã đề] Đề tham khảo số N - <tiêu đề trong PDF>"
+Ghi HAI bộ thẻ (người dùng chốt 2026-12-02: mỗi kỹ năng một bộ, như hai phần thi riêng của đề thật):
+  ouput/<mã đề>/bo-the-nghe.json (câu Nghe 1-30) và bo-the-doc.json (câu Đọc 31-70), đầu vào của skill/miwiz/automation/tests/deck-exam-create.spec.ts.
+Quy tắc:
+  - tên bộ thẻ = tiêu đề bài học (b10_lesson_title.py) có chèn Nghe hoặc Đọc ngay sau số đề, trước tiêu đề PDF:
+    "[Mã đề] Đề tham khảo số N - Nghe - <tiêu đề trong PDF>" (người dùng chốt 2026-12-02)
   - mọi câu là trắc nghiệm 4 phương án -> thẻ loại 2 "Trắc nghiệm"; câu chọn tranh (khối [HÌNH] loại A, 4 tranh) -> thẻ loại 8 "Trắc nghiệm hình ảnh"
     với 4 ảnh làm 4 đáp án, đúng thứ tự ①②③④
   - câu Nghe: đính kèm audio của câu (ouput/<mã>/voice/1-NN.mp3); câu thứ hai của nhóm dùng chung đoạn nghe (26, 28, 30...) đính kèm
@@ -108,13 +111,22 @@ def main():
         loi.append("số thẻ không khớp số câu trong khung")
     if loi:
         sys.exit("Không sinh được bộ thẻ:\n  - " + "\n  - ".join(loi[:15]))
-    n8 = sum(1 for c in cards if c["type"] == 8)
-    deck = {"deckName": title, "ma_de": a.ma_de, "cards": cards}
     os.makedirs(out_dir, exist_ok=True)
-    json.dump(deck, open(os.path.join(out_dir, "bo-the.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{title}\n{len(cards)} thẻ: {len(cards) - n8} trắc nghiệm, {n8} trắc nghiệm hình ảnh; "
-          f"{sum('audio' in c for c in cards)} thẻ có audio, {sum('image' in c for c in cards)} thẻ có ảnh trong câu hỏi")
-    print("->", os.path.join(out_dir, "bo-the.json"))
+    os.makedirs(out_dir, exist_ok=True)
+    old = os.path.join(out_dir, "bo-the.json")
+    if os.path.exists(old):
+        os.remove(old)                      # bản gộp 70 thẻ cũ không còn dùng
+    print(title)
+    for key, ten, sel in (("nghe", "Nghe", lambda c: c["cau"] <= 30), ("doc", "Đọc", lambda c: c["cau"] > 30)):
+        part = [c for c in cards if sel(c)]
+        if not part:
+            continue
+        m = re.match(r"^(\[.+?\] Đề tham khảo số \d+) - (.+)$", title)
+        name = f"{m.group(1)} - {ten} - {m.group(2)}" if m else f"{title} - {ten}"
+        deck = {"deckName": name, "ma_de": a.ma_de, "ky_nang": key, "cau_dau": part[0]["cau"], "cards": part}
+        json.dump(deck, open(os.path.join(out_dir, f"bo-the-{key}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"  {deck['deckName']}: {len(part)} thẻ ({sum(c['type'] == 8 for c in part)} hình ảnh, {sum('audio' in c for c in part)} audio, "
+              f"{sum('image' in c for c in part)} ảnh trong câu hỏi) -> bo-the-{key}.json")
 
 
 if __name__ == "__main__":

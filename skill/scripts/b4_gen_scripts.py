@@ -222,6 +222,30 @@ def check_hinh(texts):
     return blocks, loi
 
 
+SEC_PER_CHAR = 0.4609 * 1.03   # giây mỗi chữ Hàn (hồi quy trên 2 đề đã tạo audio, cộng 3% an toàn); sai số ~1–4%
+
+
+def uoc_thoi_luong(files):
+    """Ước lượng tổng thời lượng audio (phút) từ phần kịch bản tự sinh: chữ Hàn của các dòng nói nhân SEC_PER_CHAR
+    cộng tổng các quãng nghỉ, nhạc, chuông ghi trong dòng "(nghỉ … s)", "(nhạc … s)"."""
+    tong = 0.0
+    for _name, _head, body in files:
+        for l in body:
+            m = re.match(r"\((nghỉ[^)]*?)([\d,]+) s\)", l)
+            if m:
+                tong += float(m.group(2).replace(",", "."))
+                continue
+            if l.startswith(("(nhạc", "(chuông")):
+                mm = re.search(r"([\d,]+) s", l)
+                if mm:
+                    tong += float(mm.group(1).replace(",", "."))
+                continue
+            m = re.match(r"\((dẫn|nam|nữ)\) (.*)", l)
+            if m:
+                tong += SEC_PER_CHAR * len(re.findall(r"[가-힣]", m.group(2)))
+    return tong / 60
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ma_de")
@@ -279,6 +303,11 @@ def main():
         out += ["```", head] + body + ["```", ""]
     out += [KT, ""]
     print(f"Mã đề {a.ma_de} | tệp voice: {len(files)} | khối ảnh: {len(blocks)} | câu trong khung: {len(cau_khung)}")
+    uoc = uoc_thoi_luong(files)
+    if loai == "T1":
+        print(f"Ước lượng thời lượng audio: {uoc:.1f} phút (chuẩn 40–42,5)" + ("  <-- CẢNH BÁO: ngoài chuẩn, rút gọn hội thoại dài ở phần Nghe" if not 40 <= uoc <= 42.5 else ""))
+    else:
+        print(f"Ước lượng thời lượng audio: {uoc:.1f} phút (TOPIK II chưa có chuẩn đo)")
     if loi:
         print("LỖI:")
         for x in loi:
@@ -291,6 +320,15 @@ def main():
         sys.exit(1 if loi else 0)
     open(dp, "w", encoding="utf-8").write(raw.rstrip() + "\n" + "\n".join(out))
     print("Đã ghi phần tự sinh vào", dp)
+    # kiểm cấu trúc ngay sau mỗi lần ghi, để lỗi (độ dài, từ vượt trần, điểm, đáp án) hiện ra trước khi sang bước 5
+    import subprocess
+    r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "b5_check_structure.py"),
+                        a.ma_de, "--cau", f"{min(cau_khung)}-{max(cau_khung)}"] + (["--so-de", a.so_de] if a.so_de else []),
+                       capture_output=True, text=True)
+    dong = [l for l in r.stdout.splitlines() if "LỖI" in l or l.startswith("Kiểm riêng")]
+    print("Kiểm cấu trúc tự động:", dong[0] if dong else "(không có kết quả)")
+    for l in dong[1:]:
+        print(l)
 
 
 if __name__ == "__main__":

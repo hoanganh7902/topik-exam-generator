@@ -423,6 +423,14 @@ class TestSimilar(unittest.TestCase):
 
 # ---------------------------------------------------------------- b5_check_nhan, mục mềm
 class TestNhanVaMucMem(unittest.TestCase):
+    def test_dia_danh_khong_khop_chuoi_con(self):
+        import re
+        import b5_check_extra as e
+        w = "대전"
+        kh = lambda line: re.search(r"(?<![가-힣])" + w + e.LOAI_TRU_DIA_DANH, line)
+        self.assertIsNone(kh("휴대전화를 바꿀 거예요?"))
+        self.assertIsNotNone(kh("대전에 갑니다."))
+
     def test_nhan_mot_chien_luoc_bi_bao(self):
         import b5_check_nhan as m
         t = """
@@ -467,6 +475,57 @@ Nhiễu: ① B1; ② B3; ④ B1.
             self.assertIn(ma, SOFT)
         for ma in ("A2", "A3", "A5", "B5", "D7", "F4"):
             self.assertNotIn(ma, SOFT)
+
+
+# ---------------------------------------------------------------- tối ưu chi phí (2026-12-02)
+class TestToiUu(unittest.TestCase):
+    def test_uoc_thoi_luong_cong_dung(self):
+        import b4_gen_scripts as g
+        files = [("1-01", "[TỆP 1-01 | rate -30%]", ["(dẫn) 안녕하세요", "(nghỉ 4 s)", "(nam) 가나다", "(nhạc 10 s)"])]
+        phut = g.uoc_thoi_luong(files)
+        mong = (g.SEC_PER_CHAR * (5 + 3) + 4 + 10) / 60
+        self.assertAlmostEqual(phut, mong, places=6)
+
+    def test_dung_trich_chi_giu_nhom_can_test(self):
+        import b5_round as r
+        with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as luot:
+            write(os.path.join(d, "de-nhap.md"), """
+            # Tiêu đề
+
+            ## Nhóm 1–2
+
+            ### câu 1 (3점; dễ; đáp án ①)
+
+            가나다
+
+            ## Nhóm 3–4
+
+            **Đoạn văn (dùng chung câu 3–4; ngắn):**
+
+            라마바
+
+            ### câu 3 (3점; dễ; đáp án ①)
+
+            사아자
+
+            ### câu 4 (3점; dễ; đáp án ①)
+
+            차카타
+            """)
+            self.assertTrue(r.dung_trich(d, {4}, luot))
+            t = open(os.path.join(luot, "de-trich.md"), encoding="utf-8").read()
+            self.assertIn("라마바", t)       # đoạn chung của nhóm có câu 4
+            self.assertNotIn("가나다", t)    # nhóm 1–2 không cần test
+
+    def test_chuan_bi_tu_choi_khi_luot_chua_gom(self):
+        with tempfile.TemporaryDirectory() as root:
+            d = os.path.join(root, "PBT-T1-0009")
+            write(os.path.join(d, "de-nhap.md"), "## Nhóm 31–33\n\n### câu 31 (2점; vừa; đáp án ①)\n\nx\n")
+            write(os.path.join(d, "vong1", "luot", "a.json"), "{}")
+            write(os.path.join(d, "vong1", "luot", "trang-thai-luot.json"), '{"tang2": true, "tang3": false}')
+            rc, out = run_script("b5_round.py", ["chuan-bi", "PBT-T1-0009", "--so-de", root])
+            self.assertNotEqual(rc, 0)
+            self.assertIn("chưa gom", out)
 
 
 # ---------------------------------------------------------------- b5_run_evals
@@ -1284,6 +1343,14 @@ class TestBuildDeck(unittest.TestCase):
         self.assertIn("나 : ____", q)
         self.assertNotIn("❶", q)                      # phương án mẫu là đáp án, không đưa vào câu hỏi
         self.assertNotIn("우산이 많아요", q)
+
+    def test_ten_bo_the_chen_nghe_doc_sau_so_de(self):
+        import re
+        spec = open(os.path.join(ROOT, "skill", "scripts", "b10_build_deck.py"), encoding="utf-8").read()
+        title = "[PBT-T1-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK I"
+        m = re.match(r"^(\[.+?\] Đề tham khảo số \d+) - (.+)$", title)
+        self.assertEqual(f"{m.group(1)} - Nghe - {m.group(2)}", "[PBT-T1-0001] Đề tham khảo số 1 - Nghe - 한국어능력시험 TOPIK I")
+        self.assertIn("bo-the-{key}.json", spec)
 
     def test_tieu_de_bai_hoc_bat_buoc_dung_cau_truc(self):
         import re

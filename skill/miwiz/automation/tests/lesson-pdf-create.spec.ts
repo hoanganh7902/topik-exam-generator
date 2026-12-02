@@ -13,7 +13,7 @@ import { LoginPage } from '../pages/LoginPage';
  *               LESSON_URL=<link bài học đã lưu>: không tạo mới, mở bài đó để kiểm tra (và thay PDF nếu có LESSON_PDF + LESSON_REPLACE=1)
  *               LESSON_ATTACH=<tệp1>,<tệp2>,...: các tệp thêm vào "Tài liệu đính kèm" của bài (tối đa 10; ví dụ đáp án và script Nghe).
  *                 Dùng với LESSON_URL để thêm tệp vào bài đã có. Thêm lại tệp đã có sẽ bị trùng.
- *               DECK_JSON: nếu có, kiểm tên bộ thẻ trong file phải TRÙNG tiêu đề bài học
+ *               DECK_JSON: nếu có, kiểm tên bộ thẻ trong file = tiêu đề bài học (có thể chèn "Nghe" hoặc "Đọc" ngay sau số đề)
  *               LESSON_SHOT_DIR: thư mục ghi ảnh chụp (mặc định outputs/)
  * Ghi chú: Miwiz tự đổi tên tệp PDF thành dãy số khi tải lên. Gắn bộ thẻ vào bài học dùng lesson-create.spec.ts
  * (LESSON_URL + LESSON_DECK_NAME), không cần HTML.
@@ -75,7 +75,8 @@ test('tạo bài học từ PDF', async ({ page }) => {
     if (!path.resolve(PDF).includes(code) || ATTACH.some((f) => !path.resolve(f).includes(code))) throw new Error(`Tệp PDF hoặc tệp đính kèm không thuộc mã đề ${code} (đường dẫn phải chứa mã đề)`);
     if (process.env.DECK_JSON) {
       const dn = JSON.parse(fs.readFileSync(process.env.DECK_JSON, 'utf-8')).deckName;
-      if (dn !== TITLE) throw new Error(`Tên bộ thẻ "${dn}" khác tiêu đề bài học "${TITLE}" (phải giống nhau)`);
+      const ok = [TITLE, ...['Nghe', 'Đọc'].map((k) => TITLE.replace(/^(.*? số \d+) - /, `$1 - ${k} - `))];
+      if (!ok.includes(dn)) throw new Error(`Tên bộ thẻ "${dn}" phải là tiêu đề bài học "${TITLE}", có thể chèn "Nghe" hoặc "Đọc" ngay sau số đề`);
     }
     if (DESC.length > 255) throw new Error('LESSON_DESC dài hơn 255 ký tự');
     await page.goto('https://miwiz.net/create-lesson');

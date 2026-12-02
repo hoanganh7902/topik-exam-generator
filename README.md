@@ -11,12 +11,13 @@ Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). Căn cứ và ngu�
 | PBT TOPIK I | Dùng được từ cấp mã đến bài học trên Miwiz (trừ bộ thẻ); đề thử `PBT-T1-0001` đã qua các bước 1 đến 9 |
 | PBT TOPIK II | Có bản chuẩn, design-guide và công cụ dựng khung; **chưa có đề T2 nào**, evals T2 và PDF T2 chỉ mới có mô tả (`skill/evals/evals-topik2.md`) |
 | Kho kiến thức | Từ vựng theo cấp, chủ đề, mẫu ngữ pháp |
-| Evals vòng 1 (bản nháp) | Một lượt cho mọi vai: script, giải mù, đọc nội dung, hai người duyệt bản ngữ, phân xử; `PBT-T1-0001` **ĐẠT** |
-| Media | Audio (edge-tts), tranh AI, hình chữ, đồ thị loại E (`b7_*`); đã tạo cho `PBT-T1-0001` (31 audio, 12 hình) |
+| Evals vòng 1 (bản nháp) | Một lượt cho mọi vai: script, giải mù, đọc nội dung, hai người duyệt bản ngữ, phân xử; `PBT-T1-0001` và `PBT-T1-0002` **ĐẠT**. Từ 2026-12-02: mục cứng/mềm (mục mềm như văn phong, nhãn mức khó, chất lượng nhiễu chỉ ghi chú, không chặn), hình thức dòng Nhiễu do `b5_check_nhan.py` kiểm, độ dài của nhóm chung văn bản theo mức khó cao nhất, lượt sửa dùng bản trích `de-trich.md`, `chuan-bi` không chạy khi lượt trước chưa `gom` |
+| Media | Audio (edge-tts), tranh AI, hình chữ, đồ thị loại E (`b7_*`); đã tạo cho `PBT-T1-0001` và `PBT-T1-0002` (31 audio, 12 hình mỗi đề). Audio tạo theo từng đợt ≤100 s và làm tiếp được; `b4_gen_scripts.py` ước lượng thời lượng audio ngay khi ghi kịch bản |
 | PDF | Đề, đáp án, script Nghe (`b8_build_pdf.py`) cho TOPIK I |
 | Evals vòng 2 | Phần máy đạt (`b9_check_media.py`); chưa nghe lại audio, chưa xem hết tranh, chưa kiểm phần Miwiz |
 | File cuối để xem | `ouput/<mã đề>/` (`b10_export_output.py`): `de-thi.pdf`, `dap-an.pdf`, `script-nghe.pdf`, `anh/`, `voice/` |
-| Miwiz | `PBT-T1-0001` đã số hóa (riêng tư, Kiến Thức › Inbox): bài học PDF (đề thi là nội dung; đáp án và script Nghe là tài liệu đính kèm) và bộ thẻ 70 thẻ cùng tên, có audio và hình, gắn vào bài (`skill/miwiz/`). Chưa nghe lại từng thẻ trên Miwiz |
+| Miwiz | `PBT-T1-0001` đã số hóa (riêng tư, Kiến Thức › Inbox): bài học PDF (đề thi là nội dung; đáp án và script Nghe là tài liệu đính kèm) và hai bộ thẻ Nghe (30 thẻ) và Đọc (40 thẻ), có audio và hình, gắn vào bài (`skill/miwiz/`). Chưa nghe lại từng thẻ trên Miwiz |
+| Đề thử thứ hai | `PBT-T1-0002` (TOPIK I): qua bước 1–8, evals vòng 1 đạt, vòng 2 phần máy đạt; **audio 45,3 phút, vượt chuẩn 40–42,5**, cần rút gọn hội thoại Nghe 17–30 trước khi dùng; chưa số hóa lên Miwiz |
 | IBT | Chưa hỗ trợ |
 
 Đề sau khi đạt evals vòng 1 đi thẳng sang tạo media; người dùng xem bản PDF cuối trong `ouput/` trước khi số hóa lên Miwiz.

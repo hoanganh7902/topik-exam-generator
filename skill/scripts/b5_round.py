@@ -178,6 +178,29 @@ def conclusion(d):
 
 
 # ---------------------------------------------------------------- chuẩn bị
+def dung_trich(d, can, luot):
+    """Lượt sửa: ghi vong1/luot/de-trich.md chỉ gồm các nhóm câu có câu cần test (cả đoạn dùng chung), để agent không
+    đọc lại cả đề. Trả về True nếu có dùng bản trích (khi số câu cần test nhỏ hơn nhiều so với cả đề)."""
+    raw = open(os.path.join(d, "de-nhap.md"), encoding="utf-8").read()
+    if "<!-- BẮT ĐẦU TỰ SINH -->" in raw:
+        raw = raw[:raw.index("<!-- BẮT ĐẦU TỰ SINH -->")]
+    parts = re.split(r"(?m)^(?=## )", raw)
+    head, body = parts[0], parts[1:]
+    giu = []
+    for sec in body:
+        m = re.match(r"## Nhóm (\d+)(?:[–-](\d+))?", sec)
+        if not m:
+            continue
+        lo, hi = int(m.group(1)), int(m.group(2) or m.group(1))
+        if any(lo <= n <= hi for n in can):
+            giu.append(sec.rstrip() + "\n")
+    if not giu or len(giu) > 14:      # gần như cả đề: đọc đề đầy đủ
+        return False
+    open(os.path.join(luot, "de-trich.md"), "w", encoding="utf-8").write(
+        "# Bản trích cho lượt sửa (chỉ các nhóm câu có câu cần kiểm; không phải cả đề)\n\n" + "\n".join(giu))
+    return True
+
+
 def chuan_bi(a):
     d = os.path.join(a.root, a.ma_de)
     if not os.path.exists(os.path.join(d, "de-nhap.md")):
@@ -187,6 +210,13 @@ def chuan_bi(a):
     luot = os.path.join(vd, "luot")
     extra = ["--so-de", a.root]
 
+    # không để mất kết quả agent chưa gom: lượt cũ còn file kết quả mà chưa gom đủ thì dừng
+    ts_cu = load_json(os.path.join(luot, "trang-thai-luot.json"), None)
+    if os.path.isdir(luot) and ts_cu is not None and not a.bo_qua_chua_gom:
+        co_kq = [f for f in ("giai.json", "doc.json", "a.json", "b.json", "c.json") if os.path.exists(os.path.join(luot, f))]
+        if co_kq and not (ts_cu.get("tang2") and ts_cu.get("tang3")):
+            sys.exit(f"Lượt trước còn kết quả chưa gom hết ({', '.join(co_kq)}). Chạy: python3 skill/scripts/b5_round.py gom {a.ma_de}"
+                     " (nếu còn 'Đợt 2' thì giao phan-xu.md rồi gom lại). Muốn bỏ lượt cũ thì thêm --bo-qua-chua-gom.")
     rc, out = run("b5_run_evals.py", [a.ma_de] + extra)
     print("Tầng 1:", (out.splitlines() or ["(không có đầu ra)"])[-1])
     if not os.path.exists(os.path.join(vd, "trang-thai.json")):
@@ -214,6 +244,9 @@ def chuan_bi(a):
     if rc != 0:
         sys.exit("Không dựng được gói duyệt:\n" + out)
 
+    trich = dung_trich(d, set(s2) | set(s3), luot) if (set(s2) | set(s3)) else False
+    if trich:
+        print(f"(Lượt sửa: dùng bản trích vong1/luot/de-trich.md cho vai đọc nội dung và duyệt bản ngữ)")
     base = dict(MA_DE=a.ma_de, THU_MUC_DU_AN=a.thu_muc, **L)
     jobs = [
         ("giai-mu.md", "02-giai-mu.md", dict(CAU_GIAI=fmt(s2), KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/giai.json"), "giai.json"),
@@ -229,7 +262,12 @@ def chuan_bi(a):
             continue
         if role.startswith("04") and not s3:
             continue
-        open(os.path.join(luot, out_name), "w", encoding="utf-8").write(fill(role_body(role), **base, **kw))
+        text = fill(role_body(role), **base, **kw)
+        if trich and (role.startswith("03") or role.startswith("04")):
+            text = text.replace(f"exams/pbt/{a.ma_de}/de-nhap.md", f"exams/pbt/{a.ma_de}/vong1/luot/de-trich.md")
+            text = ("> LƯỢT SỬA: file `vong1/luot/de-trich.md` chỉ chứa các nhóm câu cần kiểm (kèm đoạn dùng chung). "
+                    "Đọc file này thay cho `de-nhap.md` đầy đủ và không mở `de-nhap.md`; các câu ngoài danh sách đã pass, không bàn lại.\n\n") + text
+        open(os.path.join(luot, out_name), "w", encoding="utf-8").write(text)
         print(f"  - vong1/luot/{out_name}  ->  kết quả: vong1/luot/{res}")
     tu_chua(d, luot, a.noi_tuyen)
     print(f"\nCâu test tầng 2: {fmt(s2)}\nCâu test tầng 3: {fmt(s3)}")
@@ -382,6 +420,7 @@ def main():
     ap.add_argument("lenh", choices=["chuan-bi", "gom"])
     ap.add_argument("ma_de")
     ap.add_argument("--so-de", default=None)
+    ap.add_argument("--bo-qua-chua-gom", action="store_true", help="chuan-bi dù lượt trước chưa gom hết kết quả (sẽ bỏ kết quả đó)")
     ap.add_argument("--noi-tuyen", action="store_true", help="đính nội dung cần đọc vào lời giao việc, để dùng ở ứng dụng không có công cụ đọc/ghi file")
     ap.add_argument("--thu-muc", default=THU_MUC_MAC_DINH, help="đường dẫn thư mục dự án mà agent dùng để đọc/ghi file")
     a = ap.parse_args()

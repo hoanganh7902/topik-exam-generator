@@ -10,6 +10,7 @@ import { LoginPage } from '../pages/LoginPage';
  * Chỉ đổi ô câu hỏi, giữ nguyên đáp án, audio, ảnh và giải thích.
  */
 const DECK_URL = process.env.DECK_URL!;
+const CAU_DAU: number = process.env.DECK_JSON && fs.existsSync(process.env.DECK_JSON) ? (JSON.parse(fs.readFileSync(process.env.DECK_JSON, 'utf-8')).cau_dau ?? 1) : 1;
 const norm = (s: string) => s.replace(/\s+/g, ' ').trim();
 const load = (p?: string) => (JSON.parse(fs.readFileSync(p!, 'utf-8')).cards as { cau: number; question: string }[]);
 
@@ -28,7 +29,8 @@ test('sửa câu hỏi thẻ đề thi', async ({ page }) => {
     await page.goto(DECK_URL);
     await page.waitForLoadState('networkidle');
     await page.waitForTimeout(2500);
-    const btn = page.locator(pencil).nth(c.cau); // 0 = sửa bộ thẻ; 1..N = từng thẻ theo thứ tự
+    const pos = c.cau - (CAU_DAU - 1); // vị trí trong bộ: bộ Đọc bắt đầu từ câu 31 nhưng là thẻ số 1
+    const btn = page.locator(pencil).nth(pos); // 0 = sửa bộ thẻ; 1..N = từng thẻ theo thứ tự
     await btn.scrollIntoViewIfNeeded();
     await btn.click();
     const ta = page.locator('[role="dialog"] textarea[name="question"]');

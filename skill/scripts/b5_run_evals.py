@@ -177,7 +177,7 @@ def tang1(d, root, ma_de):
             continue
         ma = classify(t)
         if ma == "D3":
-            items.append(issue("D3", cau_of(t), "CẢNH BÁO", t, 1))
+            items.append(issue("D3", cau_of(t), "GHI CHÚ", t, 1))   # D3 là mục mềm (2026-12-02): chỉ ghi nhận, không qua người duyệt
         else:
             items.append(issue("B1", cau_of(t), "GHI CHÚ", t, 1, "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."))
     info.append(("Điểm, đáp án, phân bố, độ dài, từ vượt trần",
