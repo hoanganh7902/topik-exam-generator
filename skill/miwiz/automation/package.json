@@ -1,0 +1,20 @@
+{
+  "name": "miwiz-korean-e2e",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for Miwiz Korean",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report ./outputs/playwright-report",
+    "codegen": "playwright codegen",
+    "create-deck": "playwright test flashcard-create --project=chromium --headed --timeout=90000"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^17.4.2",
+    "typescript": "^5.4.0"
+  }
+}

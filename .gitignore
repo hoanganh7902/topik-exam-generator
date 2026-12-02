@@ -18,3 +18,9 @@ exams/pbt/*/vong1/ban-mu.md
 exams/pbt/*/audio/
 exams/pbt/*/images/_raw/
 exams/pbt/*/vong2/asr/
+
+# Miwiz automation: không đưa tài khoản và đầu ra chạy lên git
+skill/miwiz/automation/.env
+skill/miwiz/automation/node_modules/
+skill/miwiz/automation/outputs/
+skill/miwiz/automation/data/decks/*.approved
