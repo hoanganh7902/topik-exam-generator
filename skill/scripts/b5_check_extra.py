@@ -35,7 +35,7 @@ CIRC = "①②③④"
 SKIP_PREFIX = ("Nhiễu", "Ghi chú", "Đáp án đúng", "Chiến lược", "Phần AI vẽ", "Cấu trúc", "Vùng để", "Trạng thái", "Khối ")
 
 # ---- hằng số có thể chỉnh (ước lượng, hiệu chỉnh khi có audio thật ở vòng 2)
-SYL_PER_SEC_BASE = 4.5      # âm tiết/giây của giọng edge-tts ở tốc độ gốc; tốc độ thực = base * (1 + rate)
+SYL_PER_SEC_BASE = 3.3      # âm tiết/giây của giọng edge-tts ở tốc độ gốc (đo 2026-12-02 trên audio thật PBT-T1-0001: ước 35,4 phút so với 42,6 phút thật)
 PAUSE_PER_LINE = 0.5        # giây nghỉ tự nhiên cuối mỗi dòng đọc
 GIO_TOI_THIEU, GIO_TOI_DA = 34.0, 46.0      # phút: ngoài khoảng này thì CẢNH BÁO (đề thật 41,8; thời gian làm bài 40)
 P_NGUONG = {  # xác suất làm đúng giả định của thí sinh ngưỡng (evals-vong1.md D.1)

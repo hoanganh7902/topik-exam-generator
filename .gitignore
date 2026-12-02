@@ -13,3 +13,6 @@ skill/tessdata/
 
 # trạng thái chạy tạm của evals (sinh lại được)
 exams/pbt/*/vong1/ban-mu.md
+
+# media sinh ra (nặng, tạo lại được bằng b7_make_audio.py)
+exams/pbt/*/audio/
