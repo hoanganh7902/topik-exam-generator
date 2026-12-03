@@ -22,7 +22,7 @@ Trạng thái (2026-12-02): **luồng Phần B chạy hết bước 1 đến 10 
 6. Không giao đề khi chưa qua kiểm. Không upload khi người dùng chưa xác nhận.
 7. **Không ghi mật khẩu, token hay khóa API vào file, lệnh lưu lại hay ghi chú**; không đọc `.env`. Không tự đẩy GitHub (người dùng tự push).
 8. **Số hóa lên Miwiz theo quy định đã chốt** (bài học: chỉ đề thi là nội dung, đáp án và script Nghe là tài liệu đính kèm, tiêu đề `[Mã đề] Đề tham khảo số N - <tiêu đề PDF>`; bộ thẻ: tách Nghe và Đọc, tên chèn Nghe/Đọc sau số đề, mỗi câu một thẻ đúng loại như đề, câu hỏi chỉ có đề và đáp án chỉ ở ô đáp án, câu Nghe có audio, câu có hình có ảnh). Tóm tắt ở `CLAUDE.md` mục 3; chi tiết ở `skill/miwiz/`.
-9. **Sau mỗi lần lưu bài học ở trang sửa, đặt lại và đọc chế độ hiển thị** (`lesson-visibility.spec.ts`); mặc định "Chỉ mình tôi".
+9. **Sau mỗi lần lưu bài học ở trang sửa, đặt lại và đọc chế độ hiển thị** (`lesson-visibility.spec.ts`); mặc định từ 2026-12-03 là "Công khai", chủ đề Tiếng Hàn mỗi ngày › Đề thi TOPIK 1 (xem CLAUDE.md mục 3).
 10. **Sau khi tạo bộ thẻ phải kiểm từng thẻ trên Miwiz** (`deck-exam-verify.spec.ts`), và chỉ xóa hoặc sửa mục do mình tạo (bản thử có tiền tố `[THỬ`).
 11. **File cuối đưa người dùng xem lưu ở `ouput/<mã đề>/`** (`b10_export_output.py`), mỗi mã đề một thư mục.
 

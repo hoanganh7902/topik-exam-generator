@@ -24,7 +24,7 @@ Project tạo đề tham khảo TOPIK (PBT) rồi số hóa lên Miwiz. Quy trì
 **Bài học** (`skill/miwiz/cach-day-bai-hoc-pdf.md`):
 - Chỉ `de-thi.pdf` là nội dung bài học (nút "Thay thế nội dung bằng PDF"). `dap-an.pdf` và `script-nghe.pdf` là **Tài liệu đính kèm**. Audio và ảnh không đưa lên bài.
 - Tiêu đề: `[Mã đề] Đề tham khảo số N - <tiêu đề trong đề thi PDF>`, sinh bằng `python3 skill/scripts/b10_lesson_title.py <mã đề>`. Script đẩy bài từ chối tiêu đề sai cấu trúc.
-- **Từ 2026-12-03 (người dùng chốt): đẩy lên Miwiz thì đặt "Công khai"** (`LESSON_PUBLIC=1` khi tạo bài; sau mọi lần lưu ở trang sửa chạy `lesson-visibility.spec.ts` với `VISIBILITY=cong-khai`). Trước đó mặc định là "Chỉ mình tôi" (PBT-T1-0001 và PBT-T1-0002 đang để riêng tư). Đặt ở **Tiếng Hàn mỗi ngày › Đề thi TOPIK 1** (chủ đề mới tạo 2026-12-03 bằng `topic-create.spec.ts`; người dùng chốt, thay cho Kiến Thức › Inbox); đổi lĩnh vực, chủ đề, chế độ của bài đã có bằng `lesson-move.spec.ts`. (Cũ: Kiến Thức › Inbox (chủ đề "Tiếng Hàn mỗi ngày › Động từ cơ bản 1" không hợp). Sau **mọi** lần lưu ở trang sửa (gắn bộ thẻ, thêm tệp), chạy `lesson-visibility.spec.ts` để đặt lại và đọc chế độ hiển thị (bài từng tự đổi chế độ sau khi lưu).
+- **Từ 2026-12-03 (người dùng chốt): đẩy lên Miwiz thì đặt "Công khai"**, ở lĩnh vực **Tiếng Hàn mỗi ngày › Đề thi TOPIK 1** (chủ đề tạo bằng `topic-create.spec.ts`; bài có sẵn đổi bằng `lesson-move.spec.ts`; `LESSON_PUBLIC=1` khi tạo bài). Sau **mọi** lần lưu ở trang sửa (gắn bộ thẻ, thêm tệp) chạy `lesson-visibility.spec.ts` với `VISIBILITY=cong-khai` để đặt lại và đọc chế độ hiển thị (bài từng tự đổi chế độ sau khi lưu). PBT-T1-0002 đã theo quy tắc này; PBT-T1-0001 vẫn riêng tư, Kiến Thức › Inbox (quy tắc cũ), chưa đổi.
 
 **Bộ thẻ** (`skill/miwiz/cach-day-bo-the-de-thi.md`):
 - **Tách hai bộ: Nghe (câu 1–30) và Đọc (31–70)**, cùng gắn vào bài. Tên: `[Mã đề] Đề tham khảo số N - Nghe - <tiêu đề PDF>` và `... - Đọc - ...` (Nghe/Đọc đặt ngay sau số đề, trước tiêu đề PDF).
@@ -41,8 +41,8 @@ Project tạo đề tham khảo TOPIK (PBT) rồi số hóa lên Miwiz. Quy trì
 - Không đưa lên git: `textbooks/`, đề thật, `reference-docs/`, KRDICT, `ouput/`, audio, ảnh gốc, `.env`.
 - Tài liệu tham chiếu (`reference-docs/`, `textbooks/`, đề thật) chỉ đọc lại khi người dùng yêu cầu.
 
-## 5. Việc còn mở (cập nhật 2026-12-02)
+## 5. Việc còn mở (cập nhật 2026-12-03)
 
 Đề `PBT-T1-0002`: đã rút gọn hội thoại Nghe 17–30 (audio 42,6 phút, ngang `PBT-T1-0001`, hơi vượt chuẩn 42,5), đạt evals vòng 1, vòng 2 phần máy và đã số hóa lên Miwiz 2026-12-03 (bài học + hai bộ thẻ, kiểm 70/70 thẻ đạt): https://miwiz.net/pbt-t1-0002-de-tham-khao-so-2-hangugeoneungryeogsiheom-topik-i-56189 (bộ thẻ Nghe flashcard/deck/29475, Đọc flashcard/deck/29476).
 
-TOPIK II chưa có đề nào (chỉ có `skill/evals/evals-topik2.md`; PDF và bộ thẻ T2 cần mở rộng); chưa nghe lại audio và xem hết tranh bằng tai, mắt; vòng 2 phần Miwiz (U1 đến U3) chưa làm; chưa có script upload audio, ảnh lên Miwiz ngoài thẻ.
+TOPIK II chưa có đề nào (chỉ có `skill/evals/evals-topik2.md`; PDF và bộ thẻ T2 cần mở rộng); chưa nghe lại audio và xem hết tranh bằng tai, mắt; vòng 2: M5 (nghe tai), U2 (người xem bài học và bộ thẻ), U3 (dữ liệu thí sinh) chưa làm, U1 đã kiểm bằng `deck-exam-verify.spec.ts`; chưa có script upload audio, ảnh lên Miwiz ngoài thẻ.

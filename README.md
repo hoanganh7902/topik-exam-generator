@@ -17,7 +17,7 @@ Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). **Các quy tắc n
 | Evals vòng 2 | Phần máy đạt (`b9_check_media.py`); chưa nghe lại audio, chưa xem hết tranh, chưa kiểm phần Miwiz |
 | File cuối để xem | `ouput/<mã đề>/` (`b10_export_output.py`): `de-thi.pdf`, `dap-an.pdf`, `script-nghe.pdf`, `anh/`, `voice/` |
 | Miwiz | `PBT-T1-0001` đã số hóa (riêng tư, Kiến Thức › Inbox): bài học PDF (đề thi là nội dung; đáp án và script Nghe là tài liệu đính kèm) và hai bộ thẻ Nghe (30 thẻ) và Đọc (40 thẻ), có audio và hình, gắn vào bài (`skill/miwiz/`). Chưa nghe lại từng thẻ trên Miwiz |
-| Đề thử thứ hai | `PBT-T1-0002` (TOPIK I): qua bước 1–10, evals vòng 1 và vòng 2 phần máy đạt; audio 42,6 phút (đã rút gọn từ 45,3); đã số hóa lên Miwiz (riêng tư): https://miwiz.net/pbt-t1-0002-de-tham-khao-so-2-hangugeoneungryeogsiheom-topik-i-56189 |
+| Đề thử thứ hai | `PBT-T1-0002` (TOPIK I): qua bước 1–10, evals vòng 1 và vòng 2 phần máy đạt; audio 42,6 phút (đã rút gọn từ 45,3); đã số hóa lên Miwiz (công khai, Tiếng Hàn mỗi ngày › Đề thi TOPIK 1): https://miwiz.net/pbt-t1-0002-de-tham-khao-so-2-hangugeoneungryeogsiheom-topik-i-56189 |
 | IBT | Chưa hỗ trợ |
 
 Đề sau khi đạt evals vòng 1 đi thẳng sang tạo media; người dùng xem bản PDF cuối trong `ouput/` trước khi số hóa lên Miwiz.
