@@ -8,7 +8,13 @@ Số câu đọc được: 70/70.
 
 ## Ghi chú
 
-- câu 29: mức khó khung 'khó', độ dài 203 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 17: mức khó khung 'vừa', độ dài 62 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 20: mức khó khung 'khó', độ dài 65 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 21: mức khó khung 'vừa', độ dài 59 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 22: mức khó khung 'khó', độ dài 79 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 23: mức khó khung 'vừa', độ dài 76 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 25: mức khó khung 'khó', độ dài 118 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 29: mức khó khung 'khó', độ dài 172 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
 - câu 45: mức khó khung 'dễ', độ dài 47 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
 - câu 47: mức khó khung 'vừa', độ dài 57 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
 - câu 53: mức khó khung 'dễ', độ dài 126 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)

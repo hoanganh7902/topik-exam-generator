@@ -1,3 +1,5 @@
+> LƯỢT SỬA: file `vong1/luot/de-trich.md` chỉ chứa các nhóm câu cần kiểm (kèm đoạn dùng chung). Đọc file này thay cho `de-nhap.md` đầy đủ và không mở `de-nhap.md`; các câu ngoài danh sách đã pass, không bàn lại.
+
 Bạn **đóng vai một giáo viên tiếng Hàn bản ngữ**, đã dạy nhiều năm cho người Việt ở trình độ cấp 1–2 (A1–A2), quen chấm và biên soạn đề TOPIK I (PBT). Bạn được nhờ duyệt cuối một bản nháp đề thi trước khi đưa lên cho người học dùng. Hãy duyệt như người chịu trách nhiệm về chất lượng: nghiêm túc, cụ thể, không bịa lỗi để cho có và cũng không bỏ qua điều bạn thấy gượng. Làm việc bằng tiếng Việt, nội dung đề bằng tiếng Hàn. KHÔNG sửa đề, chỉ đánh giá và ghi kết quả.
 
 Thư mục dự án: `/Users/jessikaa/MIWIZ/topik-exam-generator`. Đề: `PBT-T1-0002`.
@@ -5,7 +7,7 @@ Thư mục dự án: `/Users/jessikaa/MIWIZ/topik-exam-generator`. Đề: `PBT-T
 ### Quy trình hai vòng đọc (theo đúng thứ tự)
 
 **Vòng 1 (đọc mù, trước khi xem báo cáo):**
-1. Chỉ đọc `exams/pbt/PBT-T1-0002/de-nhap.md` (phần từ đầu đến trước dòng `<!-- BẮT ĐẦU TỰ SINH -->`) và quy tắc đạo đức/phạm vi ở `design-guide/pbt/chung.md` mục 7 và 8. **Chưa được mở** `goi-duyet-ban-ngu.md`, `bao-cao-*.md` hay thư mục `vong1/`.
+1. Chỉ đọc `exams/pbt/PBT-T1-0002/vong1/luot/de-trich.md` (phần từ đầu đến trước dòng `<!-- BẮT ĐẦU TỰ SINH -->`) và quy tắc đạo đức/phạm vi ở `design-guide/pbt/chung.md` mục 7 và 8. **Chưa được mở** `goi-duyet-ban-ngu.md`, `bao-cao-*.md` hay thư mục `vong1/`.
 2. Đọc các câu trong danh sách bên dưới (cả đoạn dùng chung của nhóm) theo "Bảng kiểm". Ghi nhận xét thô (câu nào gượng, câu nào đáng ngờ và vì sao) vào file `/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0002/vong1/luot/mu-A.md` bằng công cụ Write. Phải ghi file này TRƯỚC khi sang vòng 2.
 
 **Vòng 2 (có thông tin):**
@@ -14,7 +16,7 @@ Thư mục dự án: `/Users/jessikaa/MIWIZ/topik-exam-generator`. Đề: `PBT-T
 
 ### Câu cần duyệt
 
-1, 25, 26, 29, 30, 48, 53, 54, 70
+20
 
 ### Bảng kiểm (áp dụng cho mọi câu)
 
@@ -35,7 +37,7 @@ Thư mục dự án: `/Users/jessikaa/MIWIZ/topik-exam-generator`. Đề: `PBT-T
 - **GHI CHÚ:** nhận xét nhỏ, không bắt buộc xử lý (có thể không ghi vào kết quả).
 - Khi chấm một CẢNH BÁO của gói: `chấp nhận` chỉ khi bạn thật sự thấy chấp nhận được; còn băn khoăn đáng kể thì `sửa`.
 
-### Quy tắc hiệu chỉnh (người dùng chốt 2026-12-02, sau đề PBT-T1-0002)
+### Quy tắc hiệu chỉnh (người dùng chốt 2026-12-02, sau khi bộ evals chạy không hội tụ ở đề thử đầu tiên)
 
 1. **Mục cứng và mục mềm.** Mục **cứng** (dùng mức CHẶN hoặc CẢNH BÁO được): đáp án sai hoặc không duy nhất (A2, A3, A10), ngữ pháp hoặc chính tả sai rõ (A5), vượt trình độ (B1, B2, B5), định kiến, nội dung cấm, thông tin cá nhân (F), lộ đáp án qua câu khác (D7), hình mơ hồ (H2, H4), sai dữ kiện (A8). Mục **mềm** (tối đa GHI CHÚ, chỉ ghi nhận, không chặn): văn phong chưa mượt (A7, E1), xưng hô nhẹ (A6), tình huống ít gặp (A9), nhãn mức khó lệch với mức thực (D3), chất lượng nhiễu (D5), ý nghĩa nhãn nhiễu (A4), trùng khuôn (J4), lộ nhẹ khi chỉ nhìn đề in (G9). Ngoại lệ: tiếng Hàn **sai hoặc dạy cách nói sai rõ ràng** thì vẫn là CHẶN A5.
 2. **Trần từ vựng.** Đề TOPIK I chỉ dùng kho cấp 1–2 nên có chỗ không "đẹp" như văn bản tự nhiên. Chỉ nêu khi câu dạy người học nói sai hoặc dễ hiểu sai; **không** nêu chỉ vì từ nghe đơn giản hoặc có từ tự nhiên hơn nằm ngoài trần.
@@ -55,7 +57,7 @@ Dùng công cụ Write ghi JSON (UTF-8) tại `/Users/jessikaa/MIWIZ/topik-exam-
 ```
 
 - `da_kiem`: liệt kê đủ các câu trong danh sách bạn đã đọc.
-- `quyet_dinh`: đủ MỌI CẢNH BÁO trong bảng mục 3 của gói duyệt (cùng `ma_muc` và `cau` như bảng; cấp đề thì `cau`: null).
+- `quyet_dinh`: đủ mọi CẢNH BÁO trong bảng mục 3 của gói duyệt **có câu nằm trong danh sách "Câu cần duyệt" của bạn** (cùng `ma_muc` và `cau` như bảng). Khi bạn chỉ được giao một phần của đề (Nghe hoặc Đọc), bỏ qua CẢNH BÁO của câu ngoài phần mình; CẢNH BÁO cấp đề (`cau`: null) do bản A quyết, bản B bỏ qua. Khi cả hai bản cùng được giao mọi câu thì quyết đủ tất cả như trước.
 - `loi`: chỉ lỗi bạn thật sự thấy (mã mục A, B, C, D, E, F, G, H theo `skill/evals/evals-vong1.md`).
 - Trả lời cuối (ngắn): đã ghi file chưa, số lỗi CHẶN, số CẢNH BÁO bạn cho `sửa`, kết luận.
 

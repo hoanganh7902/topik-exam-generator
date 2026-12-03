@@ -41,14 +41,6 @@
  },
  {
   "ma_muc": "D3",
-  "cau": 29,
-  "muc": "GHI CHÚ",
-  "mo_ta": "câu 29: mức khó khung 'khó', độ dài 203 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
-  "tang": 1,
-  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
- },
- {
-  "ma_muc": "D3",
   "cau": 45,
   "muc": "GHI CHÚ",
   "mo_ta": "câu 45: mức khó khung 'dễ', độ dài 47 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
@@ -152,22 +144,6 @@
   "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
  },
  {
-  "ma_muc": "B5",
-  "cau": 25,
-  "muc": "CẢNH BÁO",
-  "mo_ta": "câu 25: mẫu '은+분' xuất hiện đầu ở quyển 3 (> 2): …대회에 나가고 싶은 분은 이번 주 금요일까지 공원 사무…",
-  "tang": 1,
-  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
- },
- {
-  "ma_muc": "B5",
-  "cau": 26,
-  "muc": "CẢNH BÁO",
-  "mo_ta": "câu 26: mẫu '은+분' xuất hiện đầu ở quyển 3 (> 2): …대회에 나가고 싶은 분은 이번 주 금요일까지 공원 사무…",
-  "tang": 1,
-  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
- },
- {
   "ma_muc": "F2",
   "cau": 3,
   "muc": "GHI CHÚ",
@@ -180,14 +156,6 @@
   "cau": 3,
   "muc": "GHI CHÚ",
   "mo_ta": "địa danh thật '한국' trong: ① 한국에 갔어요.　② 아니요, 음식이 많아요.　③ 네, 매운 음식을 좋아해요.　④ 아니요",
-  "tang": 1,
-  "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
- },
- {
-  "ma_muc": "F2",
-  "cau": 21,
-  "muc": "GHI CHÚ",
-  "mo_ta": "địa danh thật '한국' trong: 여자 : 저는 내일 한국 친구 집에서 요리를 배우는데 같이 갈래요? 친구 집은 학교에서 가",
   "tang": 1,
   "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
  },
@@ -213,7 +181,8 @@
   "muc": "CẢNH BÁO",
   "mo_ta": "từ tuyệt đối '항상' ở phương án ③",
   "tang": 1,
-  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+  "trang_thai": "chấp nhận"
  },
  {
   "ma_muc": "D5",
@@ -254,5 +223,85 @@
   "mo_ta": "3 nhiễu chỉ dùng một chiến lược (F3); quy tắc: ít nhất 2 chiến lược khác nhau",
   "tang": 1,
   "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 17,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 17: mức khó khung 'vừa', độ dài 62 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 21,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 21: mức khó khung 'vừa', độ dài 59 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 22,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 22: mức khó khung 'khó', độ dài 79 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 23,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 23: mức khó khung 'vừa', độ dài 76 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 25,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 25: mức khó khung 'khó', độ dài 118 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 29,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 29: mức khó khung 'khó', độ dài 172 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 25,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 25: mẫu '은+분' xuất hiện đầu ở quyển 3 (> 2): …대회에 나가고 싶은 분은 이번 주 금요일까지 공원 사무…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 26,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 26: mẫu '은+분' xuất hiện đầu ở quyển 3 (> 2): …대회에 나가고 싶은 분은 이번 주 금요일까지 공원 사무…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "F2",
+  "cau": 21,
+  "muc": "GHI CHÚ",
+  "mo_ta": "địa danh thật '한국' trong: 여자 : 내일 한국 친구 집에서 요리를 배워요. 같이 갈래요?",
+  "tang": 1,
+  "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 20,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 20: mức khó khung 'khó', độ dài 65 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
  }
 ]

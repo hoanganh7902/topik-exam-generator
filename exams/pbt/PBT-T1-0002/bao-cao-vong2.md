@@ -8,7 +8,7 @@ Phần máy chỉ kiểm các điều đo được. Các mục ở cuối báo c
 
 | Mục | Mức | Kết quả |
 |---|---|---|
-| M2 | CẢNH BÁO | tổng thời lượng 45.3 phút, ngoài khoảng 40–42.5 phút |
+| M2 | CẢNH BÁO | tổng thời lượng 42.6 phút, ngoài khoảng 40–42.5 phút |
 | M10 | GHI CHÚ | đáp án và điểm của 70 câu trong dap-an.pdf khớp khung.tsv |
 | M10 | GHI CHÚ | script Nghe đủ 30 câu |
 | M3 | GHI CHÚ | âm lượng trong khoảng ở cả 31 tệp (trung bình -24 đến -19 dB) |
