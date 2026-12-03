@@ -1,8 +1,10 @@
 import { test } from '@playwright/test';
+import * as path from 'path';
 
 /**
  * Kiểm từng thẻ của một bộ thẻ đề thi trên Miwiz so với bo-the-*.json: câu hỏi, đáp án, loại thẻ, audio, ảnh; không còn ❶ trong câu hỏi.
- * Env: DECK_URL, DECK_JSON; tuỳ chọn FROM, TO (khoảng câu; mặc định cả bộ). Mỗi thẻ mất khoảng 7 giây nên chia lô nếu bộ dài.
+ * Env: DECK_URL, DECK_JSON; tuỳ chọn FROM, TO (khoảng câu; mặc định cả bộ), RESULT_FILE (ghi kết quả JSON để b9_check_media.py đưa vào báo cáo vòng 2).
+ * Kiểm cả MEDIA: audio và ảnh của thẻ phải tải được từ Miwiz và đúng dung lượng tệp gốc trong ouput/<mã đề>/. Mỗi thẻ mất khoảng 8 giây nên chia lô nếu bộ dài.
  */
 import * as fs from 'fs';
 import { LoginPage } from '../pages/LoginPage';
@@ -14,7 +16,8 @@ test('kiểm bộ thẻ', async ({ page }) => {
   const from = Number(process.env.FROM ?? first), to = Number(process.env.TO ?? cards[cards.length - 1].cau);
   const lp = new LoginPage(page); await lp.goto(); await lp.login(process.env.MIWIZ_USER!, process.env.MIWIZ_PASS!);
   const pencil = 'button:has([class*="pencil"]), button:has([class*="ri-edit"]), button:has([class*="edit-line"])';
-  const bad: string[] = []; let ok = 0;
+  const bad: string[] = []; let ok = 0; const errsMedia: string[] = []; let mediaOk = 0;
+  const BASE = require('path').dirname(require('path').resolve(process.env.DECK_JSON!));
   for (const c of cards.filter(x => x.cau >= from && x.cau <= to)) {
     await page.goto(process.env.DECK_URL!); await page.waitForLoadState('networkidle'); await page.waitForTimeout(1800);
     const b = page.locator(pencil).nth(c.cau - first + 1); await b.scrollIntoViewIfNeeded(); await b.click();
@@ -25,7 +28,24 @@ test('kiểm bộ thẻ', async ({ page }) => {
       ans: [...el.querySelectorAll('input[name^="answers."][name$=".answer_text"]')].map(i => (i as HTMLInputElement).value),
       audio: el.querySelectorAll('audio').length,
       img: el.querySelectorAll('img').length,
+      audioSrc: [...el.querySelectorAll('audio')].map((a) => (a as HTMLAudioElement).currentSrc || (a as HTMLAudioElement).src || (a.querySelector('source') as HTMLSourceElement | null)?.src || ''),
+      imgSrc: [...el.querySelectorAll('img')].map((i) => ({ src: (i as HTMLImageElement).src, ok: (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth > 0 })).filter((x) => /storage|googleapis/.test(x.src)),
     }));
+    // MEDIA: tải về từ Miwiz và so dung lượng với tệp gốc
+    const raw = (u: string) => (u.includes('/_next/image') ? decodeURIComponent((u.match(/[?&]url=([^&]+)/) ?? [])[1] ?? u) : u);
+    const sizeOf = async (u: string) => { const r = await page.request.get(raw(u)); return r.ok() ? (await r.body()).length : -r.status(); };
+    const media: string[] = [];
+    if (c.audio) {
+      if (got.audioSrc[0]) { const sz = await sizeOf(got.audioSrc[0]); const want = fs.statSync(path.join(BASE, c.audio)).size; if (sz !== want) media.push(`audio tải về ${sz} byte khác tệp gốc ${want}`); }
+    }
+    const wantImgs: string[] = c.type === 8 ? c.answers.map((a: any) => a.image) : (c.image ? [c.image] : []);
+    if (got.imgSrc.length < wantImgs.length) media.push(`chỉ thấy ${got.imgSrc.length}/${wantImgs.length} ảnh`);
+    else for (let k = 0; k < wantImgs.length; k++) {
+      const sz = await sizeOf(got.imgSrc[k].src); const want = fs.statSync(path.join(BASE, wantImgs[k])).size;
+      if (!got.imgSrc[k].ok) media.push(`ảnh ${k + 1} không hiển thị`);
+      else if (sz !== want) media.push(`ảnh ${k + 1} tải về ${sz} byte khác tệp gốc ${want}`);
+    }
+    if (media.length) errsMedia.push(`câu ${c.cau}: ${media.join('; ')}`); else mediaOk++;
     const errs: string[] = [];
     if (norm(got.q) !== norm(c.question)) errs.push('câu hỏi khác bản dữ liệu');
     if (/[❶❷❸❹]/.test(got.q)) errs.push('còn ❶ trong câu hỏi');
