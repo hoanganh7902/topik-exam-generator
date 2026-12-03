@@ -12,12 +12,14 @@ Project tạo đề tham khảo TOPIK (PBT) rồi số hóa lên Miwiz. Quy trì
 
 ## 2. Luồng tạo một đề (TOPIK I đã chạy hết; TOPIK II chỉ có mô tả)
 
-1. Cấp mã, dựng khung, soạn `de-nhap.md` (bước 1 đến 4) theo `standard/` và `design-guide/`.
-2. **Evals vòng 1 một lượt cho mọi vai**: `python3 skill/scripts/b5_round.py chuan-bi|gom <mã đề>`; vai và lời giao việc ở `skill/evals/vai/`, đừng tự soạn prompt. Báo cáo ghi **ĐẠT EVALS VÒNG 1** thì đi tiếp. **Không còn bước người dùng duyệt giữa chừng.** Mỗi đề tối đa 3 lượt sửa.
+Có 5 giai đoạn dưới đây; số bước 1–10 là số của bảng Phần B trong `skill/SKILL.md` (bước 3 gộp vào bước 4, bước 6 đã bỏ). Khi nói "bước N" luôn hiểu theo `SKILL.md`.
+
+1. Cấp mã, dựng khung, soạn `de-nhap.md` (SKILL.md bước 1–4) theo `standard/` và `design-guide/`.
+2. **Evals vòng 1 một lượt cho mọi vai** (SKILL.md bước 5): `python3 skill/scripts/b5_round.py chuan-bi|gom <mã đề>`; vai và lời giao việc ở `skill/evals/vai/`, đừng tự soạn prompt. Báo cáo ghi **ĐẠT EVALS VÒNG 1** thì đi tiếp. **Không còn bước người dùng duyệt giữa chừng.** Mỗi đề tối đa 3 lượt sửa.
    Quy tắc evals đã chốt 2026-12-02: mục **mềm** (A4, A6, A7, A9, D3, D5, E1, G9, J4...; danh sách `SOFT` trong `b5_merge_native_review.py`) chỉ ghi GHI CHÚ, không chặn; lượt từ 20 câu chia việc duyệt (bản A: Nghe, bản B: Đọc); phân xử chỉ cho mục cứng; lượt sửa đọc bản trích `de-trich.md`; `chuan-bi` từ chối khi lượt trước chưa `gom`; sửa script tầng 1 thì chạy `b5_run_evals.py <mã> --lai-tang1`. `b4_gen_scripts.py` in ước lượng thời lượng audio (TOPIK I chuẩn 40–42,5 phút) và tự kiểm cấu trúc; `b7_make_audio.py` chạy từng đợt ≤100 s, chạy lại tới khi hết.
-3. Tạo media (`b7_*`: audio, tranh AI, hình chữ, đồ thị), ghép PDF (`b8_build_pdf.py`), kiểm máy vòng 2 (`b9_check_media.py`).
+3. Tạo media (SKILL.md bước 7: `b7_*`: audio, tranh AI, hình chữ, đồ thị), ghép PDF (bước 8: `b8_build_pdf.py`), kiểm máy vòng 2 (`b9_check_media.py`).
 4. **Xuất file cuối** `python3 skill/scripts/b10_export_output.py <mã đề>` vào thư mục **`ouput/<mã đề>/`** (tên thư mục viết đúng là `ouput`): `de-thi.pdf`, `dap-an.pdf`, `script-nghe.pdf`, `anh/`, `voice/`. Mỗi mã đề một thư mục. Người dùng xem bản cuối ở đây trước khi số hóa lên Miwiz.
-5. Số hóa lên Miwiz (bước 5 trở xuống) **chỉ khi người dùng đồng ý**. Playwright điều khiển trình duyệt thật bằng tài khoản của người dùng: chạy được trên máy người dùng; trong sandbox phải cài trình duyệt và thư viện (xem `reference` trong ghi nhớ hoặc `skill/miwiz/`).
+5. Số hóa lên Miwiz (SKILL.md bước 9 bài học, bước 10 bộ thẻ) **chỉ khi người dùng đồng ý**. Playwright điều khiển trình duyệt thật bằng tài khoản của người dùng: chạy được trên máy người dùng; trong sandbox phải cài trình duyệt và thư viện (xem `reference` trong ghi nhớ hoặc `skill/miwiz/`).
 
 ## 3. Quy định số hóa lên Miwiz (người dùng chốt 2026-12-02)
 
