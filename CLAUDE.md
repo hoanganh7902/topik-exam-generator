@@ -24,7 +24,7 @@ Project tạo đề tham khảo TOPIK (PBT) rồi số hóa lên Miwiz. Quy trì
 **Bài học** (`skill/miwiz/cach-day-bai-hoc-pdf.md`):
 - Chỉ `de-thi.pdf` là nội dung bài học (nút "Thay thế nội dung bằng PDF"). `dap-an.pdf` và `script-nghe.pdf` là **Tài liệu đính kèm**. Audio và ảnh không đưa lên bài.
 - Tiêu đề: `[Mã đề] Đề tham khảo số N - <tiêu đề trong đề thi PDF>`, sinh bằng `python3 skill/scripts/b10_lesson_title.py <mã đề>`. Script đẩy bài từ chối tiêu đề sai cấu trúc.
-- Mặc định "Chỉ mình tôi", đặt ở Kiến Thức › Inbox (chủ đề "Tiếng Hàn mỗi ngày › Động từ cơ bản 1" không hợp). Sau **mọi** lần lưu ở trang sửa (gắn bộ thẻ, thêm tệp), chạy `lesson-visibility.spec.ts` để đặt lại và đọc chế độ hiển thị: bài từng tự chuyển sang "Công khai".
+- **Từ 2026-12-03 (người dùng chốt): đẩy lên Miwiz thì đặt "Công khai"** (`LESSON_PUBLIC=1` khi tạo bài; sau mọi lần lưu ở trang sửa chạy `lesson-visibility.spec.ts` với `VISIBILITY=cong-khai`). Trước đó mặc định là "Chỉ mình tôi" (PBT-T1-0001 và PBT-T1-0002 đang để riêng tư). Đặt ở Kiến Thức › Inbox (chủ đề "Tiếng Hàn mỗi ngày › Động từ cơ bản 1" không hợp). Sau **mọi** lần lưu ở trang sửa (gắn bộ thẻ, thêm tệp), chạy `lesson-visibility.spec.ts` để đặt lại và đọc chế độ hiển thị (bài từng tự đổi chế độ sau khi lưu).
 
 **Bộ thẻ** (`skill/miwiz/cach-day-bo-the-de-thi.md`):
 - **Tách hai bộ: Nghe (câu 1–30) và Đọc (31–70)**, cùng gắn vào bài. Tên: `[Mã đề] Đề tham khảo số N - Nghe - <tiêu đề PDF>` và `... - Đọc - ...` (Nghe/Đọc đặt ngay sau số đề, trước tiêu đề PDF).
