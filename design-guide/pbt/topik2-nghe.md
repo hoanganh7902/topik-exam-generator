@@ -271,3 +271,9 @@ Lời thoại viết dạng `여자 :` / `남자 :`; lượt cần chọn để 
 - **Giới hạn:** nội dung 237–308 chữ Hàn, 1 lượt thoại; mỗi phương án trung bình 15.8–20 chữ; từ vựng: cấp 1–2 chiếm 41–60%, cấp 5–6 tối đa 22%, từ ngoài kho tối đa 10 từ mỗi câu. Khoảng chia độ dài: ngắn ≤ 261 chữ; vừa 261–284; dài ≥ 284.
 - **Họ phương án nhiễu áp dụng:** C (Nội dung khớp, chi tiết), K (Thái độ, tâm trạng, cách nói). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
 - **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Độ dài (gần cận trên của giới hạn là khó). Mức trừu tượng của chủ đề và số thuật ngữ.
+
+## Ghi chú khi soạn (2026-12-03, từ đề PBT-T2-0001)
+
+- Nhóm 37–48: ngoài câu lệnh chuẩn, ghi thêm dòng `**Câu giới thiệu:**` (loại chương trình: 교양 프로그램, 대담, 강연, 다큐멘터리...) để b4 đưa vào lời dẫn.
+- Câu lệnh có "또는" (nhóm 39–40, 45–46, 47–48, 49–50): mỗi đề chỉ in MỘT trong hai cách hỏi; script kiểm chấp nhận cả hai.
+- Độ dài nội dung Nghe T2 nằm trong khoảng đề thật vẫn có thể cho audio dài hơn 62 phút nếu dùng rate −20%/−35% của media-standard 1.3 (xem `skill/evals/evals-topik2.md` mục 5); soạn gần cận dưới của khoảng độ dài khi nhiều nhóm "dài".

@@ -16,7 +16,7 @@ import argparse, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 BD = "<!-- BẮT ĐẦU TỰ SINH -->"
-NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)\s*[–-]\s*(\d+)\s*$")
+NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$")
 CAU = re.compile(r"^###\s+câu\s+(\d+)\s*\(([^;)]*)[^)]*\)\s*$")
 BO = re.compile(r"^(Nhiễu|Đáp án đúng|Chiến lược nhiễu|Ghi chú\s*:)")
 
@@ -63,13 +63,15 @@ def main():
     for l in lines:
         m = NHOM.match(l)
         if m:
-            cur = {"a": int(m.group(1)), "b": int(m.group(2)), "lines": []}
+            cur = {"a": int(m.group(1)), "b": int(m.group(2) or m.group(1)), "lines": []}
             groups.append(cur)
         cur["lines"].append(l)
 
     out = [f"# {a.ma_de}: bản đề mù (không đáp án, không mức khó, không chiến lược nhiễu)", ""]
     ncau = []
     for g in groups:
+        if any(l.startswith("[VIẾT |") for l in g["lines"]):
+            continue        # TOPIK II phần Viết: không có phương án để giải mù; người đọc nội dung duyệt đề bài và đáp án mẫu
         if want is not None and not any(g["a"] <= n <= g["b"] for n in want):
             continue
         in_code, buf = False, []

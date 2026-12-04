@@ -20,7 +20,7 @@ import b5_run_evals as R  # noqa: E402
 
 BD = "<!-- BẮT ĐẦU TỰ SINH -->"
 CAU = re.compile(r"^###\s+câu\s+(\d+)", re.M)
-NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)\s*[–-]\s*(\d+)\s*$", re.M)
+NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$", re.M)
 
 
 def version_code(text):
@@ -43,7 +43,7 @@ def excerpt(text, n):
             head = sec[: cm[0].start()].strip()
             end = cm[j + 1].start() if j + 1 < len(cm) else len(sec)
             body = re.split(r"^---\s*$", sec[c.start():end], maxsplit=1, flags=re.M)[0].strip()
-            return f"## Nhóm {gm.group(1)}–{gm.group(2)}\n{head}\n\n{body}"
+            return f"## Nhóm {gm.group(1)}–{gm.group(2) or gm.group(1)}\n{head}\n\n{body}"
     return "(không tìm thấy câu trong bản nháp)"
 
 
@@ -74,7 +74,7 @@ def main():
     n_cau = len(st["cau"])
 
     L = [f"# Gói duyệt cho người bản ngữ: {a.ma_de}", "",
-         f"- Đề: TOPIK I (PBT), {n_cau} câu. Bản nháp đầy đủ: `exams/pbt/{a.ma_de}/de-nhap.md`.",
+         f"- Đề: {'TOPIK II' if '-T2-' in a.ma_de else 'TOPIK I'} (PBT), {n_cau} câu. Bản nháp đầy đủ: `exams/pbt/{a.ma_de}/de-nhap.md`.",
          f"- **Mã phiên bản nội dung: `{ver}`** (chữ ký chỉ có hiệu lực với đúng phiên bản này; đề đổi thì cần duyệt lại).",
          ("- Gói này soạn khi mọi vai chạy cùng một đợt: tầng 1 (script) đã chạy; tầng 2 (giải mù, đọc nội dung) đang chạy song song, nên các CẢNH BÁO "
           "do tầng 2 phát hiện chưa có trong bảng; người phân xử sẽ quyết các mục đó sau."

@@ -33,7 +33,7 @@ sys.path.insert(0, HERE)
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 BD = "<!-- BẮT ĐẦU TỰ SINH -->"
 CAU = re.compile(r"^###\s+câu\s+(\d+)", re.M)
-NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)\s*[–-]\s*(\d+)\s*$", re.M)
+NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$", re.M)
 
 MUC = {
     "A1": ("A. Đúng đắn", "Sửa điểm hoặc đáp án khai báo trong tiêu đề câu cho khớp khung.tsv; nếu nội dung đang khớp đáp án khác thì sửa nội dung, không sửa khung."),

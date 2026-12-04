@@ -6,7 +6,7 @@ Chạy một lớp: python3 -m unittest tests.test_scripts.TestParseCau -v   (t�
 Mỗi test dựng một "đề giả" nhỏ trong thư mục tạm, không đụng tới exams/ thật.
 Test nào cần kiwipiepy sẽ tự bỏ qua (skip) khi chưa cài, và báo rõ lý do.
 """
-import csv, importlib, json, os, subprocess, sys, tempfile, textwrap, unittest
+import csv, importlib, json, os, shutil, subprocess, sys, tempfile, textwrap, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
@@ -274,7 +274,7 @@ class TestGenScripts(unittest.TestCase):
     def test_cau_1_doc_hai_lan_khong_co_lai_nghe_va_co_boki(self):
         head, body = self.files["1-01"]
         txt = "\n".join(body)
-        self.assertIn("rate -30%", head)
+        self.assertIn("rate +0%", head)
         self.assertEqual(sum(1 for l in body if l == "(nữ) 이 신발은 얼마예요?"), 2)  # đọc 2 lần
         self.assertNotIn("다시 들으십시오", txt)  # câu 1–4 chưa có "다시 들으십시오"
         self.assertEqual(sum(1 for l in body if l == "(nam) 우산이에요?"), 2)  # <보기> đọc 2 lần
@@ -293,8 +293,9 @@ class TestGenScripts(unittest.TestCase):
         self.assertEqual(b26, ["(dẫn) 26번.", "(nghỉ chọn đáp án 25 s)"])  # chỉ số câu rồi im lặng
 
     def test_rate_hoi_thoai_dai(self):
-        self.assertIn("rate -30%", self.files["1-26"][0])  # câu 26 vẫn -30%
-        self.assertIn("rate -35%", self.files["1-27"][0])  # từ câu 27 là -35%
+        # từ 2026-12-04 mọi câu TOPIK I đọc tốc độ bình thường (voice cũ -30%/-35% bị phản hồi là chậm)
+        self.assertIn("rate +0%", self.files["1-26"][0])
+        self.assertIn("rate +0%", self.files["1-27"][0])
 
     def test_cau_cuoi_co_loi_ket_va_nghi_45(self):
         _, body = self.files["1-30"]
@@ -499,7 +500,7 @@ class TestToiUu(unittest.TestCase):
         import b4_gen_scripts as g
         files = [("1-01", "[TỆP 1-01 | rate -30%]", ["(dẫn) 안녕하세요", "(nghỉ 4 s)", "(nam) 가나다", "(nhạc 10 s)"])]
         phut = g.uoc_thoi_luong(files)
-        mong = (g.SEC_PER_CHAR * (5 + 3) + 4 + 10) / 60
+        mong = (g.SEC_PER_CHAR_T1_RATE0 * (5 + 3) + 4 + 10) / 60
         self.assertAlmostEqual(phut, mong, places=6)
 
     def test_dung_trich_chi_giu_nhom_can_test(self):
@@ -1224,6 +1225,29 @@ class TestStep7(unittest.TestCase):
             from PIL import Image
             self.assertEqual(Image.open(os.path.join(d, "a.png")).size, (400, 200))
 
+    def test_anh_chu_loai_d_ve_du_moi_lop(self):
+        """Hồi quy 2026-12-03: loại D từng bỏ qua lớp có vị trí 'dòng N', 'thân thư', 'thanh tiêu đề, giữa', 'góc dưới'."""
+        import b7_make_text_images as T
+        email = ('[HÌNH | câu 63 | loại D | tệp 63_e.png | 1090x515 px]\nCấu trúc: x\nLớp chữ (code ghép):\n'
+                 '  [1] "이메일" | vị trí: thanh trên cùng, giữa | cỡ: tiêu đề | đậm: có | gạch chân: không\n'
+                 '  [2] "받는 사람 : 가" | vị trí: dưới thanh tiêu đề, dòng 1 | cỡ: nhỏ | đậm: không | gạch chân: không\n'
+                 '  [3] "보낸 사람 : 나" | vị trí: dòng 2 | cỡ: nhỏ | đậm: không | gạch chân: không\n'
+                 '  [4] "제목 : 책" | vị trí: dòng 3 | cỡ: nhỏ | đậm: có | gạch chân: không\n'
+                 + "".join(f'  [{5 + i}] "본문 {i}" | vị trí: thân thư, dòng {i + 1} | cỡ: thân | đậm: không | gạch chân: không\n' for i in range(5))
+                 + '  [10] "나" | vị trí: dưới cùng, căn phải | cỡ: nhỏ | đậm: không | gạch chân: không\n```\n')
+        msg = ('[HÌNH | câu 63 | loại D | tệp 63_m.png | 1090x515 px]\nCấu trúc: x\nLớp chữ (code ghép):\n'
+               '  [1] "수미" | vị trí: thanh tiêu đề, giữa | cỡ: tiêu đề | đậm: có | gạch chân: không\n'
+               '  [2] "안녕" | vị trí: bong bóng 1, căn trái | cỡ: thân | đậm: không | gạch chân: không\n'
+               '  [3] "오후 4:10" | vị trí: góc dưới bên phải | cỡ: nhỏ | đậm: không | gạch chân: không\n```\n')
+        with tempfile.TemporaryDirectory() as d:
+            for t in (email, msg):
+                b = T.parse(t)[0]
+                try:
+                    n = T.render(b, os.path.join(d, b["tep"]))
+                except SystemExit:
+                    self.skipTest("thiếu font Noto Sans CJK")
+                self.assertEqual(n, len(b["layers"]))
+
     def test_anh_ai_ke_thua_canh_va_nhan_vat(self):
         import b7_make_scene_images as S
         t = ('[HÌNH | câu 15 | loại A | tệp 15_1.png | 715x475 px]\nPhần AI vẽ:\n  Cảnh: tiệm bánh\n  Nhân vật: cô gái\n  Chi tiết cần đo: nhìn điện thoại\n```\n'
@@ -1334,7 +1358,7 @@ class TestLessonTitle(unittest.TestCase):
                 c.setFont("Helvetica", 14); c.drawString(100, 700, "Test Exam Title"); c.save()
             except Exception:
                 self.skipTest("không dựng được PDF thử")
-            self.assertEqual(T.title_of("PBT-T1-0012", t), "[PBT-T1-0012] Đề tham khảo số 12 - Test Exam Title")
+            self.assertEqual(T.title_of("PBT-T1-0012", t), "[PBT-T1-0012] Đề tham khảo số 12 - Test Exam Title - Nghe + Đọc")
             with self.assertRaises(SystemExit):
                 T.title_of("ABC", t)
 
@@ -1374,6 +1398,34 @@ class TestBuildDeck(unittest.TestCase):
         self.assertIn("TITLE_RE", spec)
         self.assertIn("Đề tham khảo số", spec)
         self.assertIn("DECK_JSON", spec)
+
+
+class TestU1Miwiz(unittest.TestCase):
+    def test_u1_gop_ket_qua_va_so_anh_theo_noi_dung(self):
+        import json, b9_check_media as M
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as t:
+            d = os.path.join(t, "exams", "X"); out = os.path.join(M.ROOT, "ouput", "PBT-T1-ZZZZ")
+            self.addCleanup(lambda: shutil.rmtree(out, ignore_errors=True))
+            os.makedirs(os.path.join(d, "vong2", "miwiz-anh", "nghe")); os.makedirs(os.path.join(out, "anh"))
+            a, b = Image.new("L", (64, 64), 0), Image.new("L", (64, 64), 255)
+            for i in range(32): a.putpixel((i, i), 255); b.putpixel((i, i), 0)       # hai ảnh khác nhau rõ
+            a.save(os.path.join(out, "anh", "a.png")); b.save(os.path.join(out, "anh", "b.png"))
+            json.dump({"cards": [{"cau": 15, "type": 8, "answers": [{"image": "anh/a.png"}, {"image": "anh/b.png"}]}]}, open(os.path.join(out, "bo-the-nghe.json"), "w"))
+            a.save(os.path.join(d, "vong2", "miwiz-anh", "nghe", "15_1.bin"), "PNG")
+            a.save(os.path.join(d, "vong2", "miwiz-anh", "nghe", "15_2.bin"), "PNG")   # ảnh 2 trên Miwiz lại là ảnh a: sai thứ tự
+            json.dump({"rows": [{"ma": "U1", "muc": "GHI CHÚ", "mo_ta": "ok"}]}, open(os.path.join(d, "vong2", "u1-bai.json"), "w"))
+            rep = M.Rep()
+            M.check_u1(d, rep, "PBT-T1-ZZZZ")
+            muc = [(r[1]) for r in rep.rows]
+            self.assertIn("CHẶN", muc)                              # ảnh 2 không khớp ảnh gốc
+            self.assertTrue(any("ok" == r[2] for r in rep.rows))   # kết quả spec được gộp
+
+    def test_chua_co_ket_qua_u1_thi_canh_bao(self):
+        import b9_check_media as M
+        with tempfile.TemporaryDirectory() as t:
+            rep = M.Rep(); M.check_u1(t, rep, "PBT-T1-ZZZZ")
+            self.assertEqual(rep.rows[0][1], "CẢNH BÁO")
 
 
 if __name__ == "__main__":

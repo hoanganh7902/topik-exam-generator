@@ -27,7 +27,8 @@ const DRY = process.env.LESSON_DRY === '1';
 const URL_EXIST = process.env.LESSON_URL;
 const SHOT = process.env.LESSON_SHOT_DIR ?? 'outputs';
 /** Cấu trúc tiêu đề bài học của đề thi (người dùng chốt 2026-12-02): "[Mã đề] Đề tham khảo số N - <tiêu đề trong đề thi PDF>". */
-const TITLE_RE = /^\[PBT-T[12]-\d{4}\] Đề tham khảo số \d+ - \S.*$/;
+const TITLE_RE = /^\[PBT-T[12]-\d{4}\] Đề tham khảo số \d+ - \S.* - (Nghe \+ Đọc|Nghe \+ Viết|Đọc)$/;   // kỹ năng ở cuối tiêu đề (2026-12-04)
+const TITLE_BASE = (t: string) => t.replace(/ - (Nghe \+ Đọc|Nghe \+ Viết|Đọc)$/, '');
 const ATTACH = (process.env.LESSON_ATTACH ?? '').split(',').map((x) => x.trim()).filter(Boolean);
 
 async function chooseFieldAndTopic(page: import('@playwright/test').Page) {
@@ -75,7 +76,7 @@ test('tạo bài học từ PDF', async ({ page }) => {
     if (!path.resolve(PDF).includes(code) || ATTACH.some((f) => !path.resolve(f).includes(code))) throw new Error(`Tệp PDF hoặc tệp đính kèm không thuộc mã đề ${code} (đường dẫn phải chứa mã đề)`);
     if (process.env.DECK_JSON) {
       const dn = JSON.parse(fs.readFileSync(process.env.DECK_JSON, 'utf-8')).deckName;
-      const ok = [TITLE, ...['Nghe', 'Đọc'].map((k) => TITLE.replace(/^(.*? số \d+) - /, `$1 - ${k} - `))];
+      const ok = [TITLE_BASE(TITLE), ...['Nghe', 'Đọc', 'Viết'].map((k) => TITLE_BASE(TITLE).replace(/^(.*? số \d+) - /, `$1 - ${k} - `))];
       if (!ok.includes(dn)) throw new Error(`Tên bộ thẻ "${dn}" phải là tiêu đề bài học "${TITLE}", có thể chèn "Nghe" hoặc "Đọc" ngay sau số đề`);
     }
     if (DESC.length > 255) throw new Error('LESSON_DESC dài hơn 255 ký tự');

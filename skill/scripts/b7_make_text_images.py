@@ -140,22 +140,73 @@ def render(b, out):
         return fit(d, x["text"], SIZE.get(x["size"], 42), x["bold"], maxw or W - 2 * pad)
 
     y = pad
+    drawn = 0
     if b["loai"] == "D":
-        bar_h = 96
+        # Loại D: mọi lớp chữ đều phải được vẽ. Phân loại theo từ khóa trong "vị trí":
+        #   thanh tiêu đề (không phải "dưới thanh tiêu đề") hoặc "trên cùng" -> chữ trong thanh
+        #   "dưới thanh tiêu đề" -> trường thông tin (người nhận, người gửi, tiêu đề)
+        #   "bong bóng" -> khung tin nhắn
+        #   "góc dưới", "dưới cùng", "chân" -> chân (giờ gửi, chữ ký); có "phải" thì căn phải
+        #   còn lại ("thân thư", "dòng N"...) -> các dòng thân thư căn trái
+        def kind(x):
+            p = x["pos"]
+            if "dưới thanh tiêu đề" in p:
+                return "send"
+            if "bong bóng" in p:
+                return "bub"
+            if "trên cùng" in p or "thanh tiêu đề" in p:
+                return "bar"
+            if "thân thư" not in p and re.search(r"dòng \d", p) and not ("góc dưới" in p or "dưới cùng" in p):
+                return "send"  # "dòng N" không thuộc thân thư = trường thông tin (người gửi, tiêu đề...)
+            if "góc dưới" in p or "dưới cùng" in p or "chân" in p:
+                return "foot"
+            return "body"
+        grp = {k: [x for x in L if kind(x) == k] for k in ("bar", "send", "bub", "foot", "body")}
+        for s in [1.0 - 0.05 * i for i in range(0, 10)]:
+            sz = lambda k: max(18, int(SIZE.get(k, 42) * s))
+            gap = max(6, int(14 * s))
+            bar_h = int(96 * s)
+            h = bar_h + int(24 * s)
+            h += sum(sz(x["size"]) + gap + 8 for x in grp["send"])
+            if grp["send"] and grp["body"]:
+                h += int(16 * s)
+            h += sum(sz(x["size"]) + gap for x in grp["body"])
+            if grp["bub"]:
+                bf0 = font(sz("thân"), False)
+                n0 = sum(len(wrap(d, x["text"], bf0, W - 2 * pad - 60)) for x in grp["bub"])
+                h += n0 * (sz("thân") + gap) + 44
+            h += sum(sz(x["size"]) + 14 for x in grp["foot"])
+            if h <= H - pad // 2:
+                break
+        sz = lambda k: max(18, int(SIZE.get(k, 42) * s))
+        gap = max(6, int(14 * s))
+        bar_h = int(96 * s)
         d.rectangle([0, 0, W, bar_h], fill=BAR)
         d.line([0, bar_h, W, bar_h], fill=LINE, width=2)
-        for x in top:
-            f = txt(x)
-            d.text((W / 2, bar_h / 2), x["text"], font=f, fill=INK, anchor="mm")
-        y = bar_h + 24
-        for x in send:
-            d.text((pad, y), x["text"], font=txt(x), fill=INK)
-            y += SIZE.get(x["size"], 32) + 22
-        if bub:
-            bf = font(SIZE["thân"], False)
+        for x in grp["bar"]:
+            d.text((W / 2, bar_h / 2), x["text"], font=fit(d, x["text"], sz(x["size"]), x["bold"], W - 2 * pad), fill=INK, anchor="mm")
+            drawn += 1
+        y = bar_h + int(24 * s)
+        for x in grp["send"]:
+            d.text((pad, y), x["text"], font=fit(d, x["text"], sz(x["size"]), x["bold"], W - 2 * pad), fill=INK)
+            y += sz(x["size"]) + gap + 8
+            drawn += 1
+        if grp["send"] and grp["body"]:
+            d.line([pad, y, W - pad, y], fill=LINE, width=2)
+            y += int(16 * s)
+        for x in grp["body"]:
+            f = fit(d, x["text"], sz(x["size"]), x["bold"], W - 2 * pad)
+            d.text((pad, y), x["text"], font=f, fill=INK)
+            if x["ul"]:
+                w = d.textlength(x["text"], font=f)
+                d.line([pad, y + f.size * 1.15, pad + w, y + f.size * 1.15], fill=INK, width=2)
+            y += sz(x["size"]) + gap
+            drawn += 1
+        if grp["bub"]:
+            bf = font(sz("thân"), False)
             maxw = W - 2 * pad - 60
-            paras = [wrap(d, x["text"], bf, maxw) for x in bub]
-            lh = SIZE["thân"] + 14
+            paras = [wrap(d, x["text"], bf, maxw) for x in grp["bub"]]
+            lh = sz("thân") + gap
             n = sum(len(p) for p in paras)
             bh = n * lh + 44
             d.rounded_rectangle([pad, y, W - pad, y + bh], radius=26, fill=BUBBLE, outline=LINE, width=2)
@@ -164,6 +215,16 @@ def render(b, out):
                 for ln in p:
                     d.text((pad + 30, ty), ln, font=bf, fill=INK)
                     ty += lh
+            drawn += len(grp["bub"])
+        fy = H - pad // 2
+        for x in reversed(grp["foot"]):
+            f = fit(d, x["text"], sz(x["size"]), x["bold"], W - 2 * pad)
+            if "phải" in x["pos"]:
+                d.text((W - pad, fy), x["text"], font=f, fill=INK, anchor="rb")
+            else:
+                d.text((W / 2, fy), x["text"], font=f, fill=INK, anchor="mb")
+            fy -= sz(x["size"]) + 14
+            drawn += 1
     else:
         for x in top:
             f = txt(x)
@@ -184,7 +245,8 @@ def render(b, out):
                 if kind:
                     icon(d, kind, pad + 44, y + rh / 2, 30)
                 xl = pad + 110
-            f = fit(d, left, SIZE.get(x["size"], 42), x["bold"], (W - pad - xl) - (260 if price else 0))
+            # chữ không được cao quá ~62% chiều cao dòng, nếu không đường kẻ cắt qua chữ khi bảng nhiều dòng (hồi quy 2026-12-04, đề 0009 câu 42 có 9 dòng)
+            f = fit(d, left, min(SIZE.get(x["size"], 42), max(24, int(rh * 0.62))), x["bold"], (W - pad - xl) - (260 if price else 0))
             d.text((xl, y + rh / 2), left, font=f, fill=INK, anchor="lm")
             if price:
                 d.text((W - pad, y + rh / 2), price, font=f, fill=INK, anchor="rm")
@@ -197,9 +259,11 @@ def render(b, out):
         for x in foot:
             f = txt(x)
             d.text((W / 2, H - pad - SIZE["nhỏ"] / 2), x["text"], font=f, fill=INK, anchor="mm")
+        drawn = len(top) + len(rows) + len(foot)  # bong bóng và "dưới thanh tiêu đề" chỉ vẽ ở loại D
     d.rectangle([1, 1, W - 2, H - 2], outline=LINE, width=3)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     im.save(out, "PNG", dpi=(300, 300))
+    return drawn
 
 
 def main():
@@ -221,8 +285,10 @@ def main():
     for b in blocks:
         if not b["layers"]:
             sys.exit(f"Khối câu {b['cau']} không có lớp chữ")
-        render(b, os.path.join(out, b["tep"]))
-        print(f"  câu {b['cau']} loại {b['loai']}: {b['tep']} {b['w']}x{b['h']} ({len(b['layers'])} lớp chữ)")
+        drawn = render(b, os.path.join(out, b["tep"]))
+        if drawn != len(b["layers"]):
+            sys.exit(f"Câu {b['cau']} ({b['tep']}): chỉ vẽ {drawn}/{len(b['layers'])} lớp chữ; có lớp có 'vị trí' mà bố cục không hiểu. Sửa 'vị trí' trong de-nhap.md hoặc script.")
+        print(f"  câu {b['cau']} loại {b['loai']}: {b['tep']} {b['w']}x{b['h']} ({drawn}/{len(b['layers'])} lớp chữ đã vẽ)")
 
 
 if __name__ == "__main__":

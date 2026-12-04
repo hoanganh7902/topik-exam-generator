@@ -217,7 +217,7 @@ def guide_for(level, sk, nd, chung):
 
 
 def load_chia(level):
-    """{(a, b): (ngắn_tối_đa, dài_tối_thiểu)} từ khoảng chia độ dài trong design-guide của loại đề.
+    """{(kỹ năng, a, b): (ngắn_tối_đa, dài_tối_thiểu)} từ khoảng chia độ dài trong design-guide của loại đề.
     Nhóm không có khoảng chia (chênh quá nhỏ nên guide không dùng độ dài làm đòn bẩy) thì không có trong kết quả."""
     import re as _re
     names = ("topik1-nghe.md", "topik1-doc.md") if level == "1" else ("topik2-nghe.md", "topik2-doc.md")
@@ -226,21 +226,22 @@ def load_chia(level):
         p = ROOT / "design-guide" / "pbt" / f
         if not p.exists():
             continue
+        sk = "Nghe" if f.endswith("nghe.md") else "Đọc"      # số câu Nghe và Đọc của TOPIK II trùng nhau
         t = p.read_text(encoding="utf-8")
         for m in _re.finditer(r"^### Câu (\d+)[–-](\d+):.*?(?=^### |^## |\Z)", t, _re.M | _re.S):
             c = _re.search(r"ngắn ≤ (\d+)[^;]*;\s*vừa [^;]*;\s*dài ≥ (\d+)", m.group(0))
             if c:
-                out[(int(m.group(1)), int(m.group(2)))] = (int(c.group(1)), int(c.group(2)))
+                out[(sk, int(m.group(1)), int(m.group(2)))] = (int(c.group(1)), int(c.group(2)))
         for r in _re.finditer(r"^\|\s*(\d+)[–-](\d+)\s*\|.*?ngắn ≤ (\d+) chữ;[^;]*;\s*dài ≥ (\d+)", t, _re.M):
-            out[(int(r.group(1)), int(r.group(2)))] = (int(r.group(3)), int(r.group(4)))
+            out[(sk, int(r.group(1)), int(r.group(2)))] = (int(r.group(3)), int(r.group(4)))
     return out
 
 
-def do_dai_muc_tieu(chia, so_cau, muc):
+def do_dai_muc_tieu(chia, sk, so_cau, muc):
     """Mục tiêu độ dài nội dung (chữ Hàn) theo mức khó: dễ gắn khoảng ngắn, vừa gắn khoảng vừa, khó gắn khoảng dài.
     Chỉ là đòn bẩy độ dài của design-guide; trống nếu nhóm không dùng độ dài làm đòn bẩy."""
-    for (a, b), (ngan, dai) in chia.items():
-        if a <= int(so_cau) <= b:
+    for (k, a, b), (ngan, dai) in chia.items():
+        if k == sk and a <= int(so_cau) <= b:
             if muc == "dễ":
                 return f"ngắn (≤ {ngan} chữ Hàn)"
             if muc == "vừa":
@@ -273,21 +274,21 @@ def add_random_tier(level, rows, rng, keep=None):
             out.append(r + ["", hd, "", ""])
         elif keep is not None:
             m = keep[r[0]][0]
-            out.append(r + [m, hd, keep[r[0]][1], do_dai_muc_tieu(chia, r[0], m)])
+            out.append(r + [m, hd, keep[r[0]][1], do_dai_muc_tieu(chia, sk, r[0], m)])
         else:
             m = next(muc[sk])
-            out.append(r + [m, hd, next(dap[sk]), do_dai_muc_tieu(chia, r[0], m)])
+            out.append(r + [m, hd, next(dap[sk]), do_dai_muc_tieu(chia, sk, r[0], m)])
     # Nhóm dùng chung một văn bản: độ dài là đòn bẩy của CẢ văn bản, nên mục tiêu độ dài của mọi câu trong
     # nhóm lấy theo mức khó cao nhất của nhóm (tránh yêu cầu một đoạn vừa "dài" vừa "ngắn").
     rk = {"dễ": 0, "vừa": 1, "khó": 2}
     grp = {}
     for i, r in enumerate(out):
         if r[4] != "" and r[8] in rk:
-            grp.setdefault(r[4], []).append(i)
+            grp.setdefault((r[1], r[4]), []).append(i)    # Nghe và Đọc T2 cùng có nhóm "21-22": khóa theo kỹ năng
     for g, idx in grp.items():
         top = max((out[i][8] for i in idx), key=lambda x: rk[x])
         for i in idx:
-            out[i][11] = do_dai_muc_tieu(chia, out[idx[0]][0], top)
+            out[i][11] = do_dai_muc_tieu(chia, out[idx[0]][1], out[idx[0]][0], top)
     return out
 
 
@@ -353,9 +354,18 @@ def main(argv):
     print(f"Seed: {seed} (chạy lại với --seed {seed} để ra đúng kết quả này)")
     if out:
         with open(out, "w", encoding="utf-8") as f:
-            f.write("\t".join(HEADER) + "\n")
-            for r in rows:
-                f.write("\t".join(str(x) for x in r) + "\n")
+            if level == "2":
+                # TOPIK II: Nghe và Đọc cùng đánh số 1-50, nên khung dùng số câu PHẲNG ở cột so_cau (Nghe 1-50, Viết 51-54, Đọc 55-104)
+                # để các script kiểm và evals (khóa theo số câu) không bị trùng; số câu thật trên đề ở cột so_cau_de.
+                f.write("\t".join(HEADER + ["so_cau_de"]) + "\n")
+                for r in rows:
+                    thuc = int(r[0])
+                    flat = thuc + 54 if r[1] == "Đọc" else thuc
+                    f.write("\t".join(str(x) for x in [flat] + list(r[1:]) + [thuc]) + "\n")
+            else:
+                f.write("\t".join(HEADER) + "\n")
+                for r in rows:
+                    f.write("\t".join(str(x) for x in r) + "\n")
     by = {}
     for r in rows:
         by.setdefault(r[1], []).append(r)

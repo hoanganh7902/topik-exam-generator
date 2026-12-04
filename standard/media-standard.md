@@ -38,10 +38,10 @@ Các tiêu chí dưới đây rút ra từ số đo đề thật **một lần**
 
 | Loại | rate |
 |---|---|
-| TOPIK I câu 1–26 (hội thoại ngắn, thông báo) | −30% |
-| TOPIK I câu 27–30 (hội thoại dài) | −35% |
-| TOPIK II độc thoại (bản tin, thông báo, bài giảng) | −20% |
-| TOPIK II hội thoại hai người | −35% |
+| TOPIK I câu 1–26 (hội thoại ngắn, thông báo) | 0% (tốc độ bình thường; người dùng chốt 2026-12-04, trước đó −30% bị phản hồi là chậm quá) |
+| TOPIK I câu 27–30 (hội thoại dài) | 0% (tốc độ bình thường; trước đó −35%) |
+| TOPIK II độc thoại (bản tin, thông báo, bài giảng) | 0% (tốc độ bình thường; người dùng chốt 2026-12-03, trước đó −20%) |
+| TOPIK II hội thoại hai người | 0% (tốc độ bình thường; trước đó −35%) |
 
 ### 1.4 Số lần đọc
 
@@ -178,8 +178,9 @@ Cấu trúc bộ tệp:
 
 - Có đủ số tệp (TOPIK I: 31, TOPIK II: 51).
 - Đúng định dạng và thông số ở mục 1.8.
-- Tổng thời lượng chênh không quá khoảng 2 phút so với thời gian làm bài (TOPIK I: 40 đến 42 phút; TOPIK II: 60 đến 62 phút).
+- Tổng thời lượng chênh không quá khoảng 2 phút so với thời gian làm bài (TOPIK I: 40 đến 42 phút). TOPIK II: do đọc tốc độ bình thường (mục 1.3), chấp nhận khoảng 50 đến 62 phút (người dùng chốt 2026-12-03; đề thật 62,0 phút, đề PBT-T2-0001 tạo ra 51,3 phút).
 - Nghe lại các từ khó phát âm.
+- **Ghi chú đo TOPIK II (2026-12-03, PBT-T2-0001):** rate −20%/−35% ở mục 1.3 cho tổng thời lượng ước 67–70 phút với đề có tổng chữ Nghe nằm trong khoảng đề thật, vượt chuẩn 60–62 phút; chưa rõ do rate hay độ dài nội dung (mới tổng hợp thử 7 tệp, xem `skill/evals/evals-topik2.md` mục 5). Chờ quyết định trước khi đổi rate.
 
 ## Phần 2. Hình ảnh (ảnh)
 

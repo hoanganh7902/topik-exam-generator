@@ -75,14 +75,24 @@ def main():
     except Exception:
         sys.exit("Thiếu kiwipiepy: pip install kiwipiepy")
     import b5_check_structure as S
+    import t2num as T
     from a1d_grammar_levels import patterns_of
     root = os.path.normpath(a.so_de or os.path.join(ROOT, "exams", "pbt"))
     d = os.path.join(root, a.ma_de)
     text = open(os.path.join(d, "de-nhap.md"), encoding="utf-8").read()
     if "<!-- BẮT ĐẦU TỰ SINH -->" in text:
         text = text[:text.index("<!-- BẮT ĐẦU TỰ SINH -->")]
-    cau = S.parse_cau(text)
-    voice = S.parse_voice_groups(text)
+    mm = re.match(r"PBT-(T[12])-\d+$", a.ma_de)
+    if not mm:
+        sys.exit("Mã đề phải dạng PBT-T1-0001 hoặc PBT-T2-0001")
+    loai = mm.group(1)
+    t2 = loai == "T2"
+    if t2 and a.tran == 2:
+        a.tran = 6          # TOPIK II: trần cấp 6; không có danh sách chặn tay (evals-topik2.md 2b)
+    cau = S.parse_cau(text, loai)
+    voice = S.parse_voice_groups(text, loai)
+    if a.cau and t2:
+        sys.exit("TOPIK II: --cau chưa hỗ trợ (khóa Nghe/Đọc trùng số); chạy cả đề")
     if a.cau:
         m = re.match(r"^(\d+)(?:[-–](\d+))?$", a.cau.strip())
         if not m:
@@ -93,13 +103,17 @@ def main():
     kiwi = Kiwi()
     chan, canh, ghi = [], [], []
     for n, c in sorted(cau.items()):
-        nd = voice.get(n, "") if n <= 30 else (c["group_passage"] + "\n" + c["stem"])
+        if t2 and T.part_from_key(n) == "viet":
+            continue
+        lab = T.label(n, loai)
+        nghe = (T.part_from_key(n) == "nghe") if t2 else n <= 30
+        nd = voice.get(n, "") if nghe else (c["group_passage"] + "\n" + c["stem"])
         full = nd + "\n" + "\n".join(c["options"].values())
-        for rx, name in BLOCKLIST:
+        for rx, name in ([] if t2 else BLOCKLIST):
             m = re.search(rx, full)
             if m:
                 s = max(0, m.start() - 12)
-                chan.append(f"câu {n}: mẫu vượt cấp 2 {name}: …{full[s:m.end() + 8].strip()}…")
+                chan.append(f"{lab}: mẫu vượt cấp 2 {name}: …{full[s:m.end() + 8].strip()}…")
         seen = set()
         for sent in SENT.findall(full):
             sent = sent.strip()
@@ -113,9 +127,9 @@ def main():
                 found, fb = known_level(p, pats)
                 if found:
                     if fb is not None and fb > a.tran:
-                        canh.append(f"câu {n}: mẫu '{p}' xuất hiện đầu ở quyển {fb} (> {a.tran}): …{sent[:30]}…")
+                        canh.append(f"{lab}: mẫu '{p}' xuất hiện đầu ở quyển {fb} (> {a.tran}): …{sent[:30]}…")
                 else:
-                    ghi.append(f"câu {n}: mẫu '{p}' không thấy trong giáo trình: …{sent[:30]}…")
+                    (canh if t2 else ghi).append(f"{lab}: mẫu '{p}' không thấy trong giáo trình: …{sent[:30]}…")
     rep = [f"# Báo cáo ngữ pháp: {a.ma_de}", "", f"Số câu kiểm: {len(cau)}.", "",
            "## CHẶN (mẫu trong danh sách chặn tay)", ""] + ([f"- {x}" for x in chan] or ["(không có)"]) + \
           ["", "## CẢNH BÁO (mẫu chưa được dạy ở cấp 1–2)", ""] + ([f"- {x}" for x in canh] or ["(không có)"]) + \

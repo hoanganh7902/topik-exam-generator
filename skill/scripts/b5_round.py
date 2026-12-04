@@ -251,8 +251,9 @@ def chuan_bi(a):
     # Chia việc duyệt (2026-12-02): lượt lớn (từ 20 câu) thì bản A duyệt phần Nghe (câu 1–30), bản B duyệt phần Đọc (31–70),
     # mỗi bản quyết CẢNH BÁO của câu mình duyệt (cấp đề: bản A); lượt sửa nhỏ thì cả hai cùng duyệt như trước.
     chia = len(s3) >= 20 and not a.khong_chia
-    s3a = [n for n in s3 if n <= 30] if chia else list(s3)
-    s3b = [n for n in s3 if n > 30] if chia else list(s3)
+    cut = 54 if "-T2-" in a.ma_de else 30           # TOPIK II (số phẳng): Nghe + Viết 1-54 cho bản A, Đọc 55-104 cho bản B
+    s3a = [n for n in s3 if n <= cut] if chia else list(s3)
+    s3b = [n for n in s3 if n > cut] if chia else list(s3)
     save_json(os.path.join(luot, "chia.json"), {"chia": chia, "A": s3a, "B": s3b})
     if chia:
         print(f"(Chia duyệt: bản A duyệt {len(s3a)} câu Nghe, bản B duyệt {len(s3b)} câu Đọc)")
@@ -418,6 +419,14 @@ def gom(a):
         for w in wave2:
             print("  - vong1/luot/" + w)
         print(f"Rồi chạy lại: python3 skill/scripts/b5_round.py gom {a.ma_de}")
+        # đợt 2 chỉ còn phân xử nhưng đã có lỗi CHẶN cần sửa: dựng sẵn lời giao việc sửa lỗi để sửa song song (2026-12-04)
+        chan_s, canh_s = phieu_sua(d)
+        if chan_s and all(w.startswith("phan-xu") for w in wave2):
+            ok_s = da_chap_nhan(d)
+            txt_s = lambda xs: "\n".join("- " + x for x in xs) if xs else "(không có)"
+            open(f("sua-loi.md"), "w", encoding="utf-8").write(
+                fill(role_body("07-sua-loi.md"), **base, CHAN=txt_s(chan_s), CANH_BAO=txt_s(canh_s), KHONG_SUA=txt_s(ok_s[:30]) if ok_s else "(không có)"))
+            print(f"Đã có {len(chan_s)} lỗi CHẶN: lời giao việc sửa lỗi dựng sẵn ở vong1/luot/sua-loi.md (vai 07), có thể giao ngay, không cần chờ phân xử.")
     elif "ĐẠT EVALS VÒNG 1" in conclusion(d):
         print("Đạt evals vòng 1: sang bước 7 (tạo audio, ảnh), không cần người dùng duyệt.")
     else:

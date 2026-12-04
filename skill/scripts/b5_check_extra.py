@@ -28,6 +28,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
 import b5_check_structure as S  # noqa: E402
+import t2num as T  # noqa: E402
+
+LOAI = "T1"        # đặt lại trong main(): "T1" hoặc "T2" (TOPIK II chạy từng PHẦN, xem main_t2)
+PART = None        # phần đang kiểm khi LOAI == "T2": "nghe" | "doc" | "viet"
 
 BD = "<!-- BẮT ĐẦU TỰ SINH -->"
 HG = re.compile(r"[가-힣]")
@@ -43,6 +47,15 @@ P_NGUONG = {  # xác suất làm đúng giả định của thí sinh ngưỡng 
     2: {"dễ": 0.95, "vừa": 0.80, "khó": 0.50},
 }
 NGUONG_DIEM = {1: 80, 2: 140}
+# TOPIK II (evals-topik2.md mục 2b, chốt 2026-12-03): ngưỡng tổng 300, xác suất của thí sinh ngưỡng theo dễ/vừa/khó
+P_NGUONG_T2 = {
+    3: {"dễ": 0.75, "vừa": 0.40, "khó": 0.10},
+    4: {"dễ": 0.85, "vừa": 0.50, "khó": 0.15},
+    5: {"dễ": 0.90, "vừa": 0.70, "khó": 0.30},
+    6: {"dễ": 0.95, "vừa": 0.85, "khó": 0.50},
+}
+NGUONG_DIEM_T2 = {3: 120, 4: 150, 5: 190, 6: 230}
+GIO_T2_THIEU, GIO_T2_DA = 50.0, 64.0   # phút (đề thật 62,0; thời gian làm bài 60); hiệu chỉnh khi có audio thật
 DO_LECH_NGUONG = 15         # độ lệch mặc định của evals-vong1.md D.1: vượt thì ghi GHI CHÚ
 DO_LECH_CANH_BAO = 30       # CẢNH BÁO chỉ khi lệch vượt mức này (khung chia đều dễ/vừa/khó vốn cho ngưỡng cấp 1 cao hơn ~18 điểm)
 TY_LE_DAI_NHAT = 0.45       # D6: trên mức này số câu đáp án đúng luôn dài nhất (hoặc ngắn nhất) thì CẢNH BÁO
@@ -307,11 +320,13 @@ def check_diem(khung, I):
 
 
 def check_c6(cau, I):
-    p = os.path.join(ROOT, "reference-docs", "item-design-docs-topik", "_text", "khung-danh-gia_TOPIK-I.tsv")
+    p = os.path.join(ROOT, "reference-docs", "item-design-docs-topik", "_text",
+                     "khung-danh-gia_TOPIK-II.tsv" if LOAI == "T2" else "khung-danh-gia_TOPIK-I.tsv")
     if not os.path.exists(p):
         return
     with open(p, encoding="utf-8") as fh:
-        rows = [int(r["cau"]) for r in csv.DictReader(fh, delimiter="\t")]
+        rows = [int(r["cau"]) + (T.DOC_OFFSET if (LOAI == "T2" and PART == "doc") else 0)
+                for r in csv.DictReader(fh, delimiter="\t") if LOAI != "T2" or r["phan"] == PART]
     thieu = [n for n in rows if n not in cau]
     if thieu:
         I.add("C6", None, "CHẶN", f"thiếu câu đo mục tiêu đánh giá 평가틀: {', '.join(map(str, thieu))}", "Soạn các câu còn thiếu.")
@@ -320,13 +335,18 @@ def check_c6(cau, I):
 # ---------------------------------------------------------------- A11, G5
 def guide_sections():
     out = {}
-    for f in ("topik1-nghe.md", "topik1-doc.md"):
+    off = T.DOC_OFFSET if (LOAI == "T2" and PART == "doc") else 0     # số phẳng của Đọc T2
+    if LOAI == "T2":
+        files = ("topik2-nghe.md",) if PART == "nghe" else ("topik2-doc.md",)
+    else:
+        files = ("topik1-nghe.md", "topik1-doc.md")
+    for f in files:
         t = open(os.path.join(ROOT, "design-guide", "pbt", f), encoding="utf-8").read()
         for m in re.finditer(r"^### Câu (\d+)[–-](\d+):.*?(?=^### |^## |\Z)", t, re.M | re.S):
             seg = m.group(0)
             lenh = re.search(r"\*\*Câu lệnh chuẩn[^*]*\*\*\s*(.+)", seg)
             luot = re.search(r"(\d+)(?:[–-](\d+))?\s*lượt thoại", seg)
-            out[(int(m.group(1)), int(m.group(2)))] = dict(
+            out[(int(m.group(1)) + off, int(m.group(2)) + off)] = dict(
                 lenh=lenh.group(1).strip() if lenh else None,
                 luot=(int(luot.group(1)), int(luot.group(2) or luot.group(1))) if luot else None,
                 trong="để trống" in seg)
@@ -348,7 +368,20 @@ def lenh_hop_le(guide_line):
         ok.add(re.sub(r"^[\s(]*\d+\.\s*", "", part).strip(" ()"))
     if " / " in g:   # nhóm hai câu hỏi: lời dẫn chung của nhóm (design-guide có thể không ghi riêng) cũng hợp lệ
         ok.update({"다음을 읽고 물음에 답하십시오.", "다음을 듣고 물음에 답하십시오."})
-    sents = [x.strip() for x in re.findall(r"[^.?]*?(?:십시오|습니까)[.?]", re.sub(r"\d+\.\s*", "", g))]
+    # "X 또는 Y": design-guide ghi hai cách hỏi nối bằng 또는, đề thật chỉ in một; chấp nhận từng cách (và mọi tổ hợp của dòng nhóm)
+    if " 또는 " in g and "(" in g:
+        import itertools
+        pre, _, inner = g.partition("(")
+        opts = []
+        for x in [y.strip(" /)") for y in inner.split(" / ")]:
+            num = re.match(r"^\d+\.\s*", x)
+            body = x[num.end():] if num else x
+            vs = [v.strip() for v in body.split(" 또는 ")]
+            opts.append([(num.group(0) if num else "") + v for v in vs])
+        for combo in itertools.product(*opts):
+            ok.add(f"{pre}({' / '.join(combo)})".strip())
+            ok.update(re.sub(r"^[\s(]*\d+\.\s*", "", c).strip(" ()") for c in combo)
+    sents = [x.strip(" /") for x in re.findall(r"[^.?]*?(?:십시오|습니까)[.?]", re.sub(r"\d+\.\s*", "", g))]
     for i in range(len(sents)):
         for j in range(i, len(sents)):
             ok.add(" ".join(sents[i:j + 1]))
@@ -358,13 +391,14 @@ def lenh_hop_le(guide_line):
 def check_guide(text, lines, I):
     G = guide_sections()
     for m in S.NHOM.finditer(text):
-        a, b = int(m.group(1)), int(m.group(2))
+        a, b = int(m.group(1)), int(m.group(2) or m.group(1))
         g = G.get((a, b))
         if not g or not g["lenh"]:
             continue
         ok = lenh_hop_le(g["lenh"])
         for cau, kind, line in lines:
-            if kind == "head" and a <= cau <= b and norm_lenh(line) not in ok:
+            if kind == "head" and a <= cau <= b and norm_lenh(line) not in ok and not any(
+                    "~" in o and re.fullmatch(re.escape(o).replace(re.escape("~로/으로"), r"[^./?]+(?:으로|로)"), norm_lenh(line)) for o in ok):
                 I.add("A11", cau, "CHẶN", f"câu lệnh nhóm {a}–{b} khác design-guide: '{norm_lenh(line)}' ≠ '{norm_lenh(g['lenh'])}'",
                       "Chép nguyên văn câu lệnh chuẩn từ design-guide.")
     # G5: số lượt thoại (lượt trả lời để trống nằm ở phương án nên không có trong lời đọc)
@@ -373,7 +407,7 @@ def check_guide(text, lines, I):
         if kind == "voice" and re.match(r"\s*(남자|여자)\s*:", line):
             voice[cau] = voice.get(cau, 0) + 1
     for (a, b), g in G.items():
-        if not g["luot"] or a > 30:
+        if not g["luot"] or (LOAI == "T1" and a > 30) or (LOAI == "T2" and PART != "nghe"):
             continue
         lo, hi = g["luot"]
         cho_phep = set(range(lo, hi + 1)) | (set(range(lo - 1, hi)) if g["trong"] else set())
@@ -412,22 +446,26 @@ def check_g6(text, I):
                 continue
             m = re.match(r"\((?:dẫn|nam|nữ)\)\s*(.*)", l)
             if m:
-                total += hlen(m.group(1)) / sp + PAUSE_PER_LINE
+                total += hlen(m.group(1)) / sp * (0.80 if LOAI == "T2" else 1.0)   # T2 ở rate 0%: hiệu chỉnh trên audio thật 51,3 phút + PAUSE_PER_LINE
     phut = total / 60.0
-    if not (GIO_TOI_THIEU <= phut <= GIO_TOI_DA):
-        I.add("G6", None, "CẢNH BÁO", f"thời lượng audio ước lượng {phut:.1f} phút, ngoài khoảng {GIO_TOI_THIEU:.0f}–{GIO_TOI_DA:.0f} phút "
-              "(thời gian làm bài 40 phút; ước lượng sai số vài phút, đo lại ở vòng 2)", "Chỉnh khoảng nghỉ hoặc số lần đọc; xem media-standard 1.3–1.6.")
+    lo_g, hi_g, tg = (GIO_T2_THIEU, GIO_T2_DA, 60) if LOAI == "T2" else (GIO_TOI_THIEU, GIO_TOI_DA, 40)
+    # TOPIK I: từ 2026-12-04 voice tốc độ bình thường, người dùng chốt lấy thời lượng tự nhiên, không còn chuẩn 40–42,5 (chỉ tính, không cảnh báo)
+    if LOAI == "T2" and not (lo_g <= phut <= hi_g):
+        I.add("G6", None, "CẢNH BÁO", f"thời lượng audio ước lượng {phut:.1f} phút, ngoài khoảng {lo_g:.0f}–{hi_g:.0f} phút "
+              f"(thời gian làm bài {tg} phút; ước lượng sai số vài phút, đo lại ở vòng 2)", "Chỉnh khoảng nghỉ hoặc số lần đọc; xem media-standard 1.3–1.6.")
     return phut
 
 
 # ---------------------------------------------------------------- J2, J3, B3
 def check_j2(cau, I):
-    p = os.path.join(ROOT, "standard", "pbt", "_work", "topik1_items.jsonl")
+    p = os.path.join(ROOT, "standard", "pbt", "_work", "topik2_items.jsonl" if LOAI == "T2" else "topik1_items.jsonl")
     if not os.path.exists(p):
         return
     real = []
     for l in open(p, encoding="utf-8"):
         o = json.loads(l)
+        if LOAI == "T2" and o.get("part") != PART:
+            continue
         txt = " ".join([o.get("passage", ""), o.get("stem", "")] + list(o.get("options", [])))
         real.append((o.get("ky", ""), o.get("q"), hangul(txt), bigrams(txt)))
     for n, c in sorted(cau.items()):
@@ -467,7 +505,7 @@ def check_b3(cau, voice_txt, I):
         return
     ngoai = {}
     for n, c in cau.items():
-        src = (voice_txt.get(n, "") if n <= 30 else "") + "\n" + c["group_passage"] + "\n" + c["stem"] + "\n" + "\n".join(c["options"].values())
+        src = (voice_txt.get(n, "") if (PART == "nghe" if LOAI == "T2" else n <= 30) else "") + "\n" + c["group_passage"] + "\n" + c["stem"] + "\n" + "\n".join(c["options"].values())
         for t in kiwi.tokenize(re.sub(r"[㉠㉡㉢㉣_]", " ", src)):
             if t.tag in S.KEEP:
                 lem = t.form + ("다" if t.tag in ("VV", "VA", "VX") else "")
@@ -491,6 +529,68 @@ def check_b3(cau, voice_txt, I):
           "Chỉ để biết: ghi vào báo cáo từ ngoài giáo trình.")
 
 
+# ---------------------------------------------------------------- TOPIK II
+def check_diem_t2(khung, I):
+    """D1 và D4 cho TOPIK II (khung khóa theo t2num). Viết không có mức khó: giả định đạt cùng tỷ lệ với ngưỡng."""
+    tot = {}
+    for r in khung.values():
+        tot[r["_part"]] = tot.get(r["_part"], 0) + int(r["diem"])
+    for k, ten in (("nghe", "Nghe"), ("doc", "Đọc"), ("viet", "Viết")):
+        if tot.get(k) != 100:
+            I.add("D1", None, "CHẶN", f"tổng điểm {ten} = {tot.get(k)} (cần 100)", "Sửa điểm trong khung hoặc dựng lại khung.")
+    if sum(tot.values()) != 300:
+        I.add("D1", None, "CHẶN", f"tổng điểm cả đề = {sum(tot.values())} (cần 300)", "Sửa điểm trong khung hoặc dựng lại khung.")
+    E = {}
+    for lv, p in P_NGUONG_T2.items():
+        ty = NGUONG_DIEM_T2[lv] / 300.0
+        e = sum(int(r["diem"]) * p.get(r["muc_kho"], ty) for r in khung.values())   # Viết: muc_kho trống -> đúng tỷ lệ ngưỡng
+        E[lv] = e
+        lech = abs(e - NGUONG_DIEM_T2[lv])
+        if lech > DO_LECH_NGUONG * 1.5:
+            I.add("D4", None, "CẢNH BÁO" if lech > DO_LECH_CANH_BAO * 1.5 else "GHI CHÚ",
+                  f"điểm kỳ vọng của thí sinh ngưỡng cấp {lv} = {e:.0f} (ngưỡng {NGUONG_DIEM_T2[lv]}); ước lượng theo giả định (evals-topik2.md 2b)",
+                  "Cân lại phân bố mức khó dễ/vừa/khó nếu lệch quá nhiều.")
+    return E
+
+
+def main_t2(a, d, raw, text):
+    global LOAI, PART
+    LOAI = "T2"
+    khung = T.load_khung(os.path.join(d, "khung.tsv"), "T2")
+    I = Issues()
+    seen_parts = {}
+    for part, seg in T.split_parts(text):
+        seen_parts[part] = seg
+    full = len(khung) == 104
+    for part, seg in seen_parts.items():
+        PART = part
+        n0 = len(I.items)
+        cau = S._parse_section(seg)
+        if part != "viet":
+            lines = scan_lines(seg)
+            voice_txt = S._voice_groups(seg)
+            check_lines(lines, I)
+            check_answers(cau, I, full)
+            check_loai_trong(seg, I)
+            check_guide(seg, lines, I)
+            check_j2(cau, I)
+            check_j3(lines, I)
+            check_b3(cau, voice_txt, I)
+        if full:
+            check_c6(cau, I)
+            if part == "nghe":
+                lines = scan_lines(seg)
+                check_f5(lines, I)
+        for x in I.items[n0:]:
+            x["mo_ta"] = f"[{ {'nghe': 'Nghe', 'doc': 'Đọc', 'viet': 'Viết'}[part] }] " + x["mo_ta"]
+    info = {}
+    if full:
+        info["diem_ky_vong"] = check_diem_t2(khung, I)
+        PART = "nghe"
+        info["phut_audio"] = check_g6(raw, I)
+    return I, info
+
+
 # ---------------------------------------------------------------- chính
 def main():
     ap = argparse.ArgumentParser()
@@ -498,12 +598,16 @@ def main():
     ap.add_argument("--so-de", default=None)
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
-    if not re.match(r"PBT-T1-\d+$", a.ma_de):
-        sys.exit("Hiện chỉ hỗ trợ mã đề TOPIK I dạng PBT-T1-0001")
+    mm = re.match(r"PBT-(T[12])-\d+$", a.ma_de)
+    if not mm:
+        sys.exit("Mã đề phải dạng PBT-T1-0001 hoặc PBT-T2-0001")
     root = os.path.normpath(a.so_de or os.path.join(ROOT, "exams", "pbt"))
     d = os.path.join(root, a.ma_de)
     raw = open(os.path.join(d, "de-nhap.md"), encoding="utf-8").read()
     text = raw[:raw.index(BD)] if BD in raw else raw
+    if mm.group(1) == "T2":
+        I, info = main_t2(a, d, raw, text)
+        return xuat(a, I, info)
     khung = load_khung(d)
     full = len(khung) == 70
     cau = S.parse_cau(text)
@@ -523,6 +627,10 @@ def main():
         check_c6(cau, I)
         info["nam_nu"] = check_f5(lines, I)
         info["phut_audio"] = check_g6(raw, I)
+    return xuat(a, I, info)
+
+
+def xuat(a, I, info):
     if a.json:
         print(json.dumps(I.items, ensure_ascii=False))
     else:

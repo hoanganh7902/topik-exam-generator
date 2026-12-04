@@ -17,8 +17,10 @@ from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
+sys.path.insert(0, HERE)
+import t2num as T  # noqa: E402
 CAU = re.compile(r"^###\s+câu\s+(\d+)\s*\(([^)]*)\)", re.M)
-NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)\s*[–-]\s*(\d+)\s*$", re.M)
+NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$", re.M)
 CIRC = "①②③④"
 HAN = re.compile(r"[가-힣]")
 KEEP = {"NNG", "NP", "VV", "VA", "VX", "MAG", "MM", "XR"}  # bỏ NNB (것, 때문, 년...): danh từ phụ thuộc, không tính
@@ -44,10 +46,12 @@ def load_kho():
 def load_limits(loai):
     """Trả {(a,b): dict(min,max,ngoai)} từ design-guide topik1-nghe.md và topik1-doc.md."""
     lim = {}
-    for f in ("topik1-nghe.md", "topik1-doc.md"):
+    t2 = loai == "T2"
+    for f in (("topik2-nghe.md", "topik2-doc.md") if t2 else ("topik1-nghe.md", "topik1-doc.md")):
+        off = T.DOC_OFFSET if (t2 and f.endswith("doc.md")) else 0
         t = open(os.path.join(ROOT, "design-guide", "pbt", f), encoding="utf-8").read()
         for m in re.finditer(r"^### Câu (\d+)[–-](\d+):.*?(?=^### |^## |\Z)", t, re.M | re.S):
-            a, b = int(m.group(1)), int(m.group(2))
+            a, b = int(m.group(1)) + off, int(m.group(2)) + off
             seg = m.group(0)
             g = re.search(r"\*\*Giới hạn:\*\*([^\n]*)", seg)
             if not g:
@@ -60,10 +64,12 @@ def load_limits(loai):
             if "không có từ ngoài trần" in g:
                 d["ngoai"] = 0
             else:
-                n = re.search(r"tối đa (\d+) từ ngoài trần", g)
+                n = re.search(r"tối đa (\d+) từ ngoài trần", g) or re.search(r"từ ngoài kho tối đa (\d+) từ", g)
                 if n:
                     d["ngoai"] = int(n.group(1))
             lim[(a, b)] = d
+        if t2:
+            continue
         # bảng nhóm đoạn dài có chỗ trống ㉠
         for r in re.finditer(r"^\|\s*(\d+)[–-](\d+)\s*\|[^|]*\|[^|]*\|\s*(\d+)[–-](\d+)\s*\|[^|]*\|\s*(\d+)\s*\|", t, re.M):
             a, b = int(r.group(1)), int(r.group(2))
@@ -71,28 +77,32 @@ def load_limits(loai):
     return lim
 
 
-def load_chia():
+def load_chia(loai="T1"):
     """{(a,b): (ngắn_max, dài_min)} từ 'ngắn ≤ X; vừa X–Y; dài ≥ Y' trong design-guide; cả bảng nhóm 49–70."""
     out = {}
-    for f in ("topik1-nghe.md", "topik1-doc.md"):
+    t2 = loai == "T2"
+    for f in (("topik2-nghe.md", "topik2-doc.md") if t2 else ("topik1-nghe.md", "topik1-doc.md")):
+        off = T.DOC_OFFSET if (t2 and f.endswith("doc.md")) else 0
         t = open(os.path.join(ROOT, "design-guide", "pbt", f), encoding="utf-8").read()
         for m in re.finditer(r"^### Câu (\d+)[–-](\d+):.*?(?=^### |^## |\Z)", t, re.M | re.S):
             c = re.search(r"ngắn ≤ (\d+)[^;]*;\s*vừa [^;]*;\s*dài ≥ (\d+)", m.group(0))
             if c:
-                out[(int(m.group(1)), int(m.group(2)))] = (int(c.group(1)), int(c.group(2)))
+                out[(int(m.group(1)) + off, int(m.group(2)) + off)] = (int(c.group(1)), int(c.group(2)))
+        if t2:
+            continue
         for r in re.finditer(r"^\|\s*(\d+)[–-](\d+)\s*\|.*?ngắn ≤ (\d+) chữ;[^;]*;\s*dài ≥ (\d+)", t, re.M):
             out[(int(r.group(1)), int(r.group(2)))] = (int(r.group(3)), int(r.group(4)))
     return out
 
 
-def parse_cau(text):
+def _parse_section(text, part=None):
     """Trả {n: dict(diem, muc, dap_an, noi_dung_cau, options, dap_an_text, group_passage)}."""
     out = {}
     ms = list(NHOM.finditer(text))
     for i, gm in enumerate(ms):
         sec = text[gm.end(): ms[i + 1].start() if i + 1 < len(ms) else len(text)]
         sec = re.split(r"^---\s*$", sec, maxsplit=1, flags=re.M)[0] if False else sec
-        a, b = int(gm.group(1)), int(gm.group(2))
+        a, b = int(gm.group(1)), int(gm.group(2) or gm.group(1))
         cm = list(CAU.finditer(sec))
         if not cm:
             continue
@@ -132,12 +142,37 @@ def parse_cau(text):
             out[int(c.group(1))] = dict(
                 diem=int(pt.group(1)) if pt else None,
                 dap_an=da.group(1) if da else None,
-                stem="\n".join(stem), options=opts, group=(a, b), group_passage=group_passage,
+                stem="\n".join(stem), options=opts, raw=body, group=(a, b), group_passage=group_passage,
                 dap_an_text=opts.get(da.group(1), "") if da else "")
     return out
 
 
-def parse_voice_groups(text):
+def parse_cau(text, loai="T1"):
+    """TOPIK I: khóa = số câu. TOPIK II: khóa theo t2num (Nghe n, Viết n, Đọc n+100)."""
+    if loai != "T2":
+        return _parse_section(text)
+    out = {}
+    for part, seg in T.split_parts(text):
+        sec = _parse_section(seg, part)
+        bad = [n for n in sec if T.out_of_range(part, n)]
+        if bad:
+            sys.exit(f"TOPIK II: câu {', '.join(map(str, bad))} nằm ngoài khoảng số phẳng của PHẦN {part.upper()} "
+                     f"{T.PART_RANGE[part]} (Đọc đánh số phẳng 55-104, xem t2num.py)")
+        out.update(sec)
+    return out
+
+
+def parse_voice_groups(text, loai="T1"):
+    if loai == "T2":
+        res = {}
+        for part, seg in T.split_parts(text):
+            if part == "nghe":
+                res.update(_voice_groups(seg))
+        return res
+    return _voice_groups(text)
+
+
+def _voice_groups(text):
     """Với nhóm Nghe dùng chung đoạn nghe: gán nội dung đoạn cho cả hai câu."""
     res = {}
     for m in re.finditer(r"```\n\[VOICE \| câu (\d+)(?:\s*[–-]\s*(\d+))?\]\n(.*?)\n```", text, re.S):
@@ -155,48 +190,67 @@ def main():
     ap.add_argument("--cau", default=None, help="chỉ kiểm khoảng câu này, ví dụ 31-33 hoặc 40; dùng lúc soạn từng nhóm "
                     "(không kiểm cấp đề, không ghi file báo cáo)")
     a = ap.parse_args()
-    if not re.match(r"PBT-T1-\d+$", a.ma_de):
-        sys.exit("Hiện chỉ hỗ trợ mã đề TOPIK I dạng PBT-T1-0001")
+    mm = re.match(r"PBT-(T[12])-\d+$", a.ma_de)
+    if not mm:
+        sys.exit("Mã đề phải dạng PBT-T1-0001 hoặc PBT-T2-0001")
+    loai = mm.group(1)
     root = os.path.normpath(a.so_de or os.path.join(ROOT, "exams", "pbt"))
     d = os.path.join(root, a.ma_de)
     text = open(os.path.join(d, "de-nhap.md"), encoding="utf-8").read()
     BD = "<!-- BẮT ĐẦU TỰ SINH -->"
     if BD in text:
         text = text[:text.index(BD)]
-    with open(os.path.join(d, "khung.tsv"), encoding="utf-8") as fh:
-        khung = {int(r["so_cau"]): r for r in csv.DictReader(fh, delimiter="\t")}
-    cau = parse_cau(text)
-    voice = parse_voice_groups(text)
+    khung = T.load_khung(os.path.join(d, "khung.tsv"), loai)
+    cau = parse_cau(text, loai)
+    voice = parse_voice_groups(text, loai)
     lo_hi = None
     if a.cau:
-        m = re.match(r"^(\d+)(?:[-–](\d+))?$", a.cau.strip())
-        if not m:
-            sys.exit("--cau phải dạng 31-33 hoặc 40")
-        lo_hi = (int(m.group(1)), int(m.group(2) or m.group(1)))
+        sp = a.cau.strip().lower()
+        if sp == "all":
+            lo_hi = (0, 10 ** 6)
+        else:
+            m = re.match(r"^(?:(nghe|doc|đọc|viet|viết):)?(\d+)(?:[-–](\d+))?$", sp)
+            if not m:
+                sys.exit("--cau phải dạng 31-33, 40, all; TOPIK II: nghe:1-3, doc:5-8, viet:51-52")
+            off = T.DOC_OFFSET if m.group(1) in ("doc", "đọc") else 0
+            if loai == "T2" and not m.group(1) and int(m.group(2)) <= 0:
+                sys.exit("TOPIK II: --cau dạng nghe:1-3, doc:5-8 (số thật của Đọc), viet:51-52, 55-58 (số phẳng) hoặc all")
+            lo_hi = (int(m.group(2)) + off, int(m.group(3) or m.group(2)) + off)
         cau = {n: c for n, c in cau.items() if lo_hi[0] <= n <= lo_hi[1]}
         if not cau:
             sys.exit(f"Không thấy câu nào trong khoảng {a.cau} của de-nhap.md")
-    lim = load_limits("T1")
+    lim = load_limits(loai)
     loi, ghi = [], []
 
+    t2 = loai == "T2"
+    lab = lambda n: T.label(n, loai)  # noqa: E731
+    nghe_of = lambda n: T.part_from_key(n) == "nghe" if t2 else n <= 30  # noqa: E731
+    viet_of = lambda n: t2 and T.part_from_key(n) == "viet"  # noqa: E731
     # 1. điểm, đáp án khớp khung
     for n, c in sorted(cau.items()):
         k = khung.get(n)
         if not k:
-            loi.append(f"câu {n}: không có trong khung")
+            loi.append(f"{lab(n)}: không có trong khung")
             continue
         if c["diem"] != int(k["diem"]):
-            loi.append(f"câu {n}: điểm {c['diem']} khác khung {k['diem']}")
+            loi.append(f"{lab(n)}: điểm {c['diem']} khác khung {k['diem']}")
+        if viet_of(n):
+            continue
         if c["dap_an"] != k["dap_an_dung"]:
-            loi.append(f"câu {n}: đáp án {c['dap_an']} khác khung {k['dap_an_dung']}")
-        if len(c["options"]) != 4 and not re.search(r"\[HÌNH \| câu %d \| loại A" % n, text):
-            loi.append(f"câu {n}: có {len(c['options'])} phương án (cần 4)")
+            loi.append(f"{lab(n)}: đáp án {c['dap_an']} khác khung {k['dap_an_dung']}")
+        co_hinh = re.search(r"\[HÌNH \| câu %d \| loại %s" % (n, "[A-E]" if t2 else "A"), text)
+        if len(c["options"]) != 4 and not co_hinh:
+            loi.append(f"{lab(n)}: có {len(c['options'])} phương án (cần 4)")
     thieu = [n for n in khung if n not in cau]
     if thieu and not lo_hi:
-        loi.append("chưa có câu: " + ", ".join(map(str, thieu)))
+        loi.append("chưa có câu: " + ", ".join(lab(n) for n in thieu))
 
     # 2. phân bố đáp án
-    for ten, lo, hi, tar in (() if lo_hi else (("Nghe", 1, 30, (7, 8)), ("Đọc", 31, 70, (10, 10)))):
+    if t2:
+        phan_bo = (("Nghe", 1, 50, (11, 14)), ("Đọc", 55, 104, (11, 14)))
+    else:
+        phan_bo = (("Nghe", 1, 30, (7, 8)), ("Đọc", 31, 70, (10, 10)))
+    for ten, lo, hi, tar in (() if lo_hi else phan_bo):
         ns = [n for n in range(lo, hi + 1) if n in cau]
         if len(ns) != hi - lo + 1:
             ghi.append(f"phân bố đáp án {ten}: chưa đủ câu ({len(ns)}/{hi - lo + 1}), bỏ qua")
@@ -209,7 +263,7 @@ def main():
         for p, q in zip(ns, ns[1:]):
             run = run + 1 if cau[p]["dap_an"] == cau[q]["dap_an"] else 1
             if run > 3:
-                loi.append(f"{ten}: quá 3 câu liên tiếp cùng đáp án tới câu {q}")
+                loi.append(f"{ten}: quá 3 câu liên tiếp cùng đáp án tới {lab(q)}")
                 break
 
     # 3. độ dài
@@ -220,12 +274,14 @@ def main():
         return None
 
     seen = set()
-    chia = load_chia()
+    chia = load_chia(loai)
     for n, c in sorted(cau.items()):
         v = group_lim(n)
         if not v or v["min"] is None:
             continue
-        if n <= 30:
+        if viet_of(n):
+            continue
+        if nghe_of(n):
             nd = voice.get(n, "")
             key = ("nghe", nd)
         else:
@@ -237,7 +293,7 @@ def main():
         seen.add(key)
         L = han_len(nd)
         if not (v["min"] <= L <= v["max"]):
-            loi.append(f"câu {n}: nội dung {L} chữ Hàn ngoài khoảng {v['min']}–{v['max']}")
+            loi.append(f"{lab(n)}: nội dung {L} chữ Hàn ngoài khoảng {v['min']}–{v['max']}")
         # ghi chú: độ dài so với mức khó mục tiêu (chỉ là một trong các đòn bẩy, không phải lỗi)
         ch = next((x for (p, q), x in chia.items() if p <= n <= q), None)
         if ch and n in khung:
@@ -250,7 +306,37 @@ def main():
                           key=lambda x: rk.get(x, -1))
             bac = "dễ" if L <= ch[0] else ("khó" if L >= ch[1] else "vừa")
             if muc in ("dễ", "vừa", "khó") and bac != muc:
-                ghi.append(f"câu {n}: mức khó khung '{muc}', độ dài {L} chữ thuộc khoảng '{bac}' (kiểm các đòn bẩy khác ở vòng 2)")
+                ghi.append(f"{lab(n)}: mức khó khung '{muc}', độ dài {L} chữ thuộc khoảng '{bac}' (kiểm các đòn bẩy khác ở vòng 2)")
+
+    # 3b. Viết (TOPIK II): đáp án mẫu câu 53 trong 200-300 ký tự, câu 54 trong 600-700 (cả dấu cách, dấu câu)
+    if t2:
+        for k2 in (53, 54):
+            if k2 not in cau:
+                continue
+            body = cau[k2]["raw"]
+            m2 = re.search(r"Đáp án mẫu:\s*\n(.*?)(?=\nLỗi thường gặp:|\nÝ chính|\Z)", body, re.S)
+            if not m2:
+                loi.append(f"câu {k2} (Viết): thiếu khối 'Đáp án mẫu:'")
+                continue
+            sample = re.sub(r"\s*\n\s*", "", m2.group(1).strip())
+            lo2, hi2 = (200, 300) if k2 == 53 else (600, 700)
+            if not lo2 <= len(sample) <= hi2:
+                loi.append(f"câu {k2} (Viết): đáp án mẫu {len(sample)} ký tự, ngoài {lo2}–{hi2}")
+            if re.search(r"(?m)^\s*[-•·]", m2.group(1)):
+                loi.append(f"câu {k2} (Viết): đáp án mẫu có gạch đầu dòng (cần văn xuôi)")
+            if re.search(r"(니다|[어아]요)[.?!]", sample):
+                loi.append(f"câu {k2} (Viết): đáp án mẫu dùng đuôi -ㅂ/습니다 hoặc -아/어요 (cần -ㄴ/는다)")
+            if "Ý chính" not in body:
+                ghi.append(f"câu {k2} (Viết): thiếu dòng 'Ý chính' cho thẻ Miwiz")
+        for k2 in (51, 52):
+            if k2 not in cau:
+                continue
+            body = cau[k2]["raw"]
+            for ch in ("㉠", "㉡"):
+                if not re.search(ch + r"\s*[^\n]*\|\s*Chấp nhận", body) and not re.search(r"(?m)^\s*" + ch, body):
+                    loi.append(f"câu {k2} (Viết): đáp án mẫu thiếu {ch}")
+            if "Ý chính" not in body:
+                ghi.append(f"câu {k2} (Viết): thiếu dòng 'Ý chính' cho thẻ Miwiz")
 
     # 4. từ vượt trần
     try:
@@ -262,10 +348,12 @@ def main():
         ghi.append("THIẾU kiwipiepy: bỏ qua kiểm từ vượt trần (cài bằng: pip install kiwipiepy)")
     if kiwi:
         for n, c in sorted(cau.items()):
+            if viet_of(n):
+                continue
             tran = int(khung[n]["tran_tu_vung"]) if n in khung else 2
             v = group_lim(n)
             maxn = v["ngoai"] if v and v["ngoai"] is not None else 1
-            nd = voice.get(n, "") if n <= 30 else (c["group_passage"] + "\n" + c["stem"])
+            nd = voice.get(n, "") if nghe_of(n) else (c["group_passage"] + "\n" + c["stem"])
             opts_text = "\n".join(c["options"].values())
             vuot, vuot_opt = set(), set()
             for src, bucket in ((nd, vuot), (opts_text, vuot_opt)):
@@ -293,11 +381,11 @@ def main():
                     i += 1
             # từ vượt trần chỉ là lỗi nếu nằm ở phương án; ở nội dung thì đếm theo giới hạn
             if vuot_opt:
-                loi.append(f"câu {n}: từ vượt trần trong phương án: {', '.join(sorted(vuot_opt))}")
+                loi.append(f"{lab(n)}: từ vượt trần trong phương án: {', '.join(sorted(vuot_opt))}")
             if len(vuot) > maxn:
-                loi.append(f"câu {n}: {len(vuot)} từ vượt trần (tối đa {maxn}): {', '.join(sorted(vuot))}")
+                loi.append(f"{lab(n)}: {len(vuot)} từ vượt trần (tối đa {maxn}): {', '.join(sorted(vuot))}")
             elif vuot:
-                ghi.append(f"câu {n}: {len(vuot)}/{maxn} từ vượt trần cho phép: {', '.join(sorted(vuot))}")
+                ghi.append(f"{lab(n)}: {len(vuot)}/{maxn} từ vượt trần cho phép: {', '.join(sorted(vuot))}")
 
     if lo_hi:
         # chế độ soạn từng nhóm: chỉ in ra màn hình, không ghi file (tránh đè báo cáo đầy đủ của evals)
@@ -308,7 +396,7 @@ def main():
         for x in ghi:
             print(" - ghi chú:", x)
         sys.exit(1 if loi else 0)
-    rep = [f"# Báo cáo cấu trúc: {a.ma_de}", "", f"Số câu đọc được: {len(cau)}/70.", ""]
+    rep = [f"# Báo cáo cấu trúc: {a.ma_de}", "", f"Số câu đọc được: {len(cau)}/{len(khung)}.", ""]
     rep += ["## Lỗi", ""] + ([f"- {x}" for x in loi] or ["(không có)"]) + ["", "## Ghi chú", ""] + ([f"- {x}" for x in ghi] or ["(không có)"]) + [""]
     p = os.path.join(d, "bao-cao-cau-truc.md")
     open(p, "w", encoding="utf-8").write("\n".join(rep))

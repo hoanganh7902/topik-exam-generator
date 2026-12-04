@@ -55,7 +55,7 @@ def main():
     os.makedirs(vd, exist_ok=True)
 
     with open(os.path.join(d, "khung.tsv"), encoding="utf-8") as fh:
-        khung = {int(r["so_cau"]): num(r["dap_an_dung"]) for r in csv.DictReader(fh, delimiter="\t")}
+        khung = {int(r["so_cau"]): (num(r["dap_an_dung"]) if r["dap_an_dung"].strip() else None) for r in csv.DictReader(fh, delimiter="\t")}   # TOPIK II Viết: không có đáp án trắc nghiệm
     D = load(a.doc)
     G = {int(x["cau"]): x for x in load(a.giai).get("giai", [])}
     G2 = {int(x["cau"]): x for x in (load(a.giai2).get("giai", []) if a.giai2 else [])}
@@ -72,6 +72,8 @@ def main():
         g = G[n]
         if n not in khung:
             print(f"Câu {n} không có trong khung.tsv"); sys.exit(1)
+        if khung[n] is None:
+            continue        # câu Viết: không giải mù (bản mù không có)
         chon, dung = num(g["chon"]), khung[n]
         if chon == dung:
             nghi = []

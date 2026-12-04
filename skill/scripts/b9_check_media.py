@@ -72,10 +72,14 @@ def check_audio(d, rep, files):
             vols[n] = (float(mm.group(1)), float(mp.group(1)))
     phut = tot / 60
     if dur_by:
-        if not (GIO_MIN <= phut <= GIO_MAX):
-            rep.add("M2", "CẢNH BÁO", f"tổng thời lượng {phut:.1f} phút, ngoài khoảng {GIO_MIN:.0f}–{GIO_MAX:.1f} phút")
+        g0, g1 = GIO_T2 if LOAI == "T2" else (GIO_MIN, GIO_MAX)
+        # TOPIK I: từ 2026-12-04 voice tốc độ bình thường, không còn chuẩn 40–42,5 (người dùng chốt); chỉ ghi nhận thời lượng
+        if LOAI != "T2" and not (g0 <= phut <= g1):
+            rep.add("M2", "GHI CHÚ", f"tổng thời lượng {phut:.1f} phút (TOPIK I không còn chuẩn thời lượng bắt buộc từ 2026-12-04)")
+        elif not (g0 <= phut <= g1):
+            rep.add("M2", "CẢNH BÁO", f"tổng thời lượng {phut:.1f} phút, ngoài khoảng {g0:.0f}–{g1:.1f} phút")
         else:
-            rep.add("M2", "GHI CHÚ", f"tổng thời lượng {phut:.1f} phút, trong khoảng {GIO_MIN:.0f}–{GIO_MAX:.1f} phút")
+            rep.add("M2", "GHI CHÚ", f"tổng thời lượng {phut:.1f} phút, trong khoảng {g0:.0f}–{g1:.1f} phút")
         short = [n for n, s in dur_by.items() if s < 8]
         if short:
             rep.add("M2", "CẢNH BÁO", f"tệp quá ngắn (< 8 giây): {', '.join(short)}")
@@ -219,8 +223,142 @@ def check_images(d, rep):
         rep.add("M6", "GHI CHÚ", f"cả {len(heads)} hình đúng kích thước khối [HÌNH] và hệ RGB")
 
 
+# ---------------------------------------------------------------- U1 (kết quả kiểm trên Miwiz do các spec Playwright ghi vào vong2/)
+def pix(path):
+    """Ảnh xám 128x85 để so từng điểm (ahash 16x16 không phân biệt được các đồ thị tròn gần giống nhau, TOPIK II Nghe 3)."""
+    from PIL import Image
+    return list(Image.open(path).convert("L").resize((128, 85)).getdata())
+
+
+def ahash(path):
+    from PIL import Image
+    im = Image.open(path).convert("L").resize((16, 16))
+    px = list(im.getdata())
+    m = sum(px) / len(px)
+    return [1 if v >= m else 0 for v in px]
+
+
+def check_u1(d, rep, ma_de):
+    """Đưa kết quả U1 (vong2/u1-*.json do exam-u1-lesson.spec.ts và deck-exam-verify.spec.ts ghi) vào báo cáo; so nội dung ảnh Miwiz với ảnh gốc."""
+    vd = os.path.join(d, "vong2")
+    files = sorted(glob.glob(os.path.join(vd, "u1-*.json")))
+    if not files:
+        rep.add("U1", "CẢNH BÁO", "chưa kiểm trên Miwiz (chưa có vong2/u1-*.json; chạy exam-u1-lesson.spec.ts và deck-exam-verify.spec.ts)")
+        return
+    for f in files:
+        for r in json.load(open(f, encoding="utf-8")).get("rows", []):
+            rep.add(r["ma"], r["muc"], r["mo_ta"])
+    import t2num as T2N
+    out = T2N.ouput_dir(ROOT, ma_de)
+    for key in ("nghe", "doc"):
+        dump = os.path.join(vd, "miwiz-anh", key)
+        jf = os.path.join(out, f"bo-the-{key}.json")
+        if not (os.path.isdir(dump) and os.path.exists(jf)):
+            continue
+        ok = bad = 0
+        for c in json.load(open(jf, encoding="utf-8"))["cards"]:
+            want = [a["image"] for a in c["answers"] if "image" in a] if c["type"] == 8 else ([c["image"]] if c.get("image") else [])
+            if not want:
+                continue
+            loc = [pix(os.path.join(out, w)) for w in want]
+            for k, w in enumerate(want, 1):
+                p = os.path.join(dump, f"{c['cau']}_{k}.bin")
+                if not os.path.exists(p):
+                    rep.add("U1", "CẢNH BÁO", f"bộ {key}: chưa có ảnh tải về của câu {c['cau']} ảnh {k}")
+                    bad += 1
+                    continue
+                try:
+                    h = pix(p)
+                except Exception as e:  # noqa
+                    rep.add("U1", "CHẶN", f"bộ {key}: câu {c['cau']} ảnh {k} tải về không đọc được ({e})")
+                    bad += 1
+                    continue
+                dist = [round(sum(abs(x - y) for x, y in zip(h, l)) / len(h), 1) for l in loc]   # độ lệch điểm ảnh trung bình (0-255)
+                best = dist.index(min(dist))
+                if best != k - 1 or dist[k - 1] > 12:
+                    rep.add("U1", "CHẶN", f"bộ {key}: câu {c['cau']} ảnh {k} trên Miwiz không khớp ảnh gốc {w} (lệch {dist[k - 1]}/255, giống nhất ảnh {best + 1})")
+                    bad += 1
+                else:
+                    ok += 1
+        if ok + bad:
+            rep.add("U1", "GHI CHÚ" if not bad else "CHẶN", f"bộ {key}: so nội dung hình trên Miwiz với ảnh gốc, đúng {ok}/{ok + bad} ảnh (đúng thứ tự)")
+
+
 # ---------------------------------------------------------------- M9 M10
+LOAI = "T1"        # đặt trong main(): "T1" | "T2"
+GIO_T2 = (50.0, 64.0)   # phút, TOPIK II (đề thật 62,0; chuẩn hạ về ~50–62 ngày 2026-12-03 vì đọc tốc độ bình thường, media-standard 1.9)
+
+
+def check_pdf_t2(d, rep, khung):
+    """TOPIK II: hai tệp đề, hai bảng đáp án, một script Nghe. khung khóa theo số phẳng; số thật ở '_so_that'."""
+    import b8_build_pdf as B
+    import t2num as T
+    pd = os.path.join(d, "pdf")
+    names = ("de-thi-nghe-viet.pdf", "dap-an-nghe-viet.pdf", "de-thi-doc.pdf", "dap-an-doc.pdf", "script-nghe.pdf")
+    miss_f = [n for n in names if not os.path.exists(os.path.join(pd, n))]
+    for n in miss_f:
+        rep.add("M9", "CHẶN", f"thiếu {n}")
+    if miss_f:
+        return
+    txt = {}
+    for n in names:
+        rc, out, _ = run(["pdftotext", "-layout", os.path.join(pd, n), "-"])
+        txt[n] = out
+        rc, fo, _ = run(["pdffonts", os.path.join(pd, n)])
+        unemb = [l for l in fo.splitlines()[2:] if l.split() and l.split()[-5:-4] and " no " in l[-30:] and "Helvetica" not in l]
+        if unemb:
+            rep.add("M9", "CẢNH BÁO", f"{n}: font chưa nhúng: {unemb[0].strip()[:60]}")
+    want = {"de-thi-nghe-viet.pdf": ("nghe", "viet"), "de-thi-doc.pdf": ("doc",)}
+    leak, lost_n = [], []
+    for f, parts in want.items():
+        de = txt[f]
+        nums = {int(x) for x in re.findall(r"(?m)^\s*(\d{1,2})\.\s", de) if 1 <= int(x) <= 54}
+        miss = [k["_so_that"] for k in khung.values() if k["_part"] in parts and k["_so_that"] not in nums]
+        if miss:
+            rep.add("M9", "CHẶN", f"{f}: đề in thiếu câu: {miss}")
+        leak += [l.strip() for l in de.splitlines() if VIET.search(l) and not re.search(r"Đề tham khảo|Nghe|Đọc|Viết|Tổng", l)]
+    if leak:
+        rep.add("M9", "CHẶN", f"đề in có chữ Việt của ghi chú soạn: {leak[0][:60]}")
+    flat = {f: re.sub(r"\s+", "", txt[f]) for f in want}
+    groups = B.parse(open(os.path.join(d, "de-nhap.md"), encoding="utf-8").read(), "T2")
+    lost = []
+    for g in groups:
+        f = "de-thi-doc.pdf" if g["part"] == "doc" else "de-thi-nghe-viet.pdf"
+        for c in g["items"]:
+            for _, t in c["opts"]:
+                if re.sub(r"\s+", "", t) not in flat[f]:
+                    lost.append(f"{g['part']} {c['n']}")
+                    break
+    if lost:
+        rep.add("M9", "CHẶN", f"phương án không có trong đề in: {', '.join(lost[:10])}")
+    if not leak and not lost:
+        rep.add("M9", "GHI CHÚ", "hai tệp đề in đủ câu, đủ phương án, không lọt chữ ghi chú soạn")
+    # M10: đáp án trong hai bảng khớp khung (bảng đáp án ghi số thật)
+    for f, parts in (("dap-an-nghe-viet.pdf", ("nghe",)), ("dap-an-doc.pdf", ("doc",))):
+        rows = re.findall(r"(?m)(?:(\d{1,2})\s+([①②③④])\s+(\d))", txt[f])
+        got = {int(a): (b, int(c)) for a, b, c in rows}
+        errs = [f"{k['_part']} {k['_so_that']}: PDF {got.get(k['_so_that'])} khác khung ({k['dap_an_dung']}, {k['diem']})"
+                for k in khung.values() if k["_part"] in parts and got.get(k["_so_that"]) != (k["dap_an_dung"], int(k["diem"]))]
+        if errs:
+            rep.add("M10", "CHẶN", f"{f}: " + "; ".join(errs[:6]))
+        else:
+            rep.add("M10", "GHI CHÚ", f"{f}: đáp án và điểm khớp khung.tsv")
+    vi = [k for k in khung.values() if k["_part"] == "viet"]
+    miss_v = [k["_so_that"] for k in vi if f"{k['_so_that']}번" not in txt["dap-an-nghe-viet.pdf"]]
+    if miss_v:
+        rep.add("M10", "CHẶN", f"dap-an-nghe-viet.pdf thiếu đáp án mẫu Viết: {miss_v}")
+    sc = txt["script-nghe.pdf"]
+    nghe = [k["_so_that"] for k in khung.values() if k["_part"] == "nghe"]
+    lacking = [n for n in nghe if f"{n}번" not in sc]
+    if lacking:
+        rep.add("M10", "CHẶN", f"script Nghe thiếu câu: {lacking}")
+    else:
+        rep.add("M10", "GHI CHÚ", f"script Nghe đủ {len(nghe)} câu")
+
+
 def check_pdf(d, rep, khung):
+    if LOAI == "T2":
+        return check_pdf_t2(d, rep, khung)
     import b8_build_pdf as B
     pd = os.path.join(d, "pdf")
     names = ("de-thi.pdf", "dap-an.pdf", "script-nghe.pdf")
@@ -289,7 +427,10 @@ def main():
     d = os.path.join(root, a.ma_de)
     import b7_make_audio as A
     files = A.parse(open(os.path.join(d, "de-nhap.md"), encoding="utf-8").read())
-    khung = {int(r["so_cau"]): r for r in csv.DictReader(open(os.path.join(d, "khung.tsv"), encoding="utf-8"), delimiter="\t")}
+    global LOAI
+    LOAI = "T2" if "-T2-" in a.ma_de else "T1"
+    import t2num as T2N
+    khung = T2N.load_khung(os.path.join(d, "khung.tsv"), LOAI)
     rep = Rep()
     check_audio(d, rep, files)
     if a.asr or a.asr_tep:
@@ -298,6 +439,7 @@ def main():
         check_asr(d, rep, files, set())
     check_images(d, rep)
     check_pdf(d, rep, khung)
+    check_u1(d, rep, a.ma_de)
     ch, cb = rep.n("CHẶN"), rep.n("CẢNH BÁO")
     L = [f"# Báo cáo evals vòng 2 (phần máy): {a.ma_de}", "", f"Ngày: {datetime.date.today().isoformat()}", "",
          f"## Kết luận: {'ĐẠT phần máy' if ch == 0 else 'CHƯA ĐẠT phần máy'} | CHẶN {ch} | CẢNH BÁO {cb} | ghi chú {rep.n('GHI CHÚ')}", "",
@@ -308,7 +450,7 @@ def main():
     L += ["", "## Chưa kiểm bằng máy (cần người hoặc hệ thống ngoài)", "",
           "- M5: nghe lại từ khó phát âm, đồng âm; chuông và nhạc đúng vị trí (cần nghe bằng tai).",
           "- M7: tranh loại A đúng một tranh khớp lời đọc, chi tiết cần đo vẽ đúng (cần xem từng tranh).",
-          "- U1, U2: đề, audio, ảnh, bài học và bộ thẻ trên Miwiz mở và hiển thị đúng (cần công cụ hoặc người thử Miwiz).",
+          "- U2: bài học và bộ thẻ khớp đề về nội dung giảng dạy (cần người xem). U1 (kiểm tự động trên Miwiz) nằm ở bảng trên.",
           "- U3: dữ liệu làm bài thật (độ khó thực, độ phân biệt, nhiễu bị chọn bất thường), chỉ có khi đủ lượt làm.", ""]
     open(os.path.join(d, "bao-cao-vong2.md"), "w", encoding="utf-8").write("\n".join(L))
     print(f"Vòng 2 phần máy: {'ĐẠT' if ch == 0 else 'CHƯA ĐẠT'} | CHẶN {ch} | CẢNH BÁO {cb}  ->  {os.path.join(d, 'bao-cao-vong2.md')}")

@@ -15,6 +15,9 @@ Khuôn khối nháp: skill/SKILL.md mục "Định dạng kịch bản trong b�
 """
 import argparse, csv, glob, os, re, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import t2num as T  # noqa: E402
+
 # ---------------- hằng số lấy từ media-standard.md ----------------
 MO_DAU_THONG_BAO = ("다음은 듣기 평가를 위한 시험 녹음 부분입니다. 감독관과 수험생은 녹음된 내용을 들으면서 "
                     "음성 파일의 상태가 좋은지, 소리의 크기가 적당한지, 시험장 주변에 소음이 없는지 등을 확인해 주시기 바랍니다. "
@@ -36,7 +39,7 @@ GAP_2LAN_KHONG_LOI = "4 s"  # giữa hai lần đọc khi chưa có "다시 들�
 
 
 def rate_t1(n):
-    return "-30%" if n <= 26 else "-35%"
+    return "+0%"   # tốc độ bình thường (người dùng chốt 2026-12-04: voice -30%/-35% bị phản hồi là chậm quá); xem media-standard 1.3
 
 
 def nghi_cuoi(loai, n):
@@ -48,7 +51,7 @@ def nghi_cuoi(loai, n):
 
 
 CAU = re.compile(r"^###\s+câu\s+(\d+)", re.M)
-NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)\s*[–-]\s*(\d+)\s*$", re.M)
+NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$", re.M)
 VOICE = re.compile(r"```\n\[VOICE \| câu (\d+)(?:\s*[–-]\s*(\d+))?\]\n(.*?)\n```", re.S)
 HINH = re.compile(r"```\n(\[HÌNH[^\n]*)\n(.*?)\n```", re.S)
 HINH_HEAD = re.compile(r"^\[HÌNH \| câu (\d+) \| loại ([A-E]) \| tệp ([\w\-.]+\.png) \| (\d+)x(\d+) px\]$")
@@ -106,10 +109,12 @@ def parse_nghe(text):
     ms = list(NHOM.finditer(text))
     for i, m in enumerate(ms):
         sec = text[m.end(): ms[i + 1].start() if i + 1 < len(ms) else len(text)]
-        a, b = int(m.group(1)), int(m.group(2))
+        a, b = int(m.group(1)), int(m.group(2) or m.group(1))
         lm = re.search(r"\*\*Câu lệnh:\*\*\s*(.+)", sec)
         lenh = lm.group(1).strip() if lm else ""
         lenh = re.sub(r"\s*\(\d+\..*$", "", lenh)  # bỏ phần câu hỏi trong ngoặc của nhóm đọc chung
+        gm = re.search(r"\*\*Câu giới thiệu:\*\*\s*(.+)", sec)       # TOPIK II câu 37-48: "다음은 교양 프로그램입니다. 잘 듣고 ..." đọc sau câu lệnh
+        gioi_thieu = gm.group(1).strip() if gm else ""
         boki, dap = None, None
         bm = re.search(r"<보기>\n(.*?)(?=\n###|\n```)", sec, re.S)
         if bm:
@@ -122,7 +127,7 @@ def parse_nghe(text):
             for x in bad:
                 loi.append(f"câu {s}: dòng voice không có nhãn 남자/여자: {x[:40]}")
             voices[s] = (e, lines)
-        groups.append(dict(a=a, b=b, lenh=lenh, boki=boki, dap_boki=dap, voices=voices))
+        groups.append(dict(a=a, b=b, lenh=lenh, gioi_thieu=gioi_thieu, boki=boki, dap_boki=dap, voices=voices))
     return groups, loi
 
 
@@ -140,7 +145,7 @@ def build_files(loai, groups):
     files = []
     mo_dau = ["(dẫn) " + MO_DAU_THONG_BAO, "(nghỉ 1 s)", "(nhạc 24 s)", "(nghỉ 3 s)"]
     prefix = "1" if loai == "T1" else "2"
-    rate0 = "-30%" if loai == "T1" else "-20%"
+    rate0 = "+0%"
     files.append((f"{prefix}-00", f"[TỆP {prefix}-00 | rate {rate0} | tệp mở đầu]", mo_dau))
     last = SO_NGHE[loai]
     for g in groups:
@@ -154,7 +159,7 @@ def build_files(loai, groups):
             if loai == "T1":
                 rate = rate_t1(n)
             else:
-                rate = "-35%" if len(speakers(lines)) >= 2 else "-20%"
+                rate = "+0%"      # TOPIK II: tốc độ bình thường (người dùng chốt 2026-12-03); xem media-standard 1.3
             nghi = nghi_cuoi(loai, n)
             body = []
             if n == 1:
@@ -163,6 +168,8 @@ def build_files(loai, groups):
                 rng = f"{g['a']}번부터 {g['b']}번까지 " if loai == "T1" else ""
                 body.append("(dẫn) " + rng + g["lenh"])
                 if loai == "T2":
+                    if g.get("gioi_thieu"):
+                        body.append("(dẫn) " + g["gioi_thieu"])
                     body.append("(dẫn) " + ("두 번 읽겠습니다." if hai_lan else "한 번 읽겠습니다."))
                 if loai == "T1" and g["boki"]:
                     for _ in range(2):
@@ -222,10 +229,12 @@ def check_hinh(texts):
     return blocks, loi
 
 
+SEC_PER_CHAR_T2 = 0.4609 * 1.03 * 0.513   # lời đọc TOPIK II ở rate 0% (tốc độ bình thường): hiệu chỉnh 2026-12-03 trên audio thật 51 tệp của PBT-T2-0001 (51,3 phút)
+SEC_PER_CHAR_T1_RATE0 = 0.4609 * 1.03 * 0.68   # T1 ở rate 0%: ước từ hệ số -30%/-35% x ~0,68, CHƯA hiệu chỉnh trên audio thật
 SEC_PER_CHAR = 0.4609 * 1.03   # giây mỗi chữ Hàn (hồi quy trên 2 đề đã tạo audio, cộng 3% an toàn); sai số ~1–4%
 
 
-def uoc_thoi_luong(files):
+def uoc_thoi_luong(files, loai="T1"):
     """Ước lượng tổng thời lượng audio (phút) từ phần kịch bản tự sinh: chữ Hàn của các dòng nói nhân SEC_PER_CHAR
     cộng tổng các quãng nghỉ, nhạc, chuông ghi trong dòng "(nghỉ … s)", "(nhạc … s)"."""
     tong = 0.0
@@ -242,7 +251,7 @@ def uoc_thoi_luong(files):
                 continue
             m = re.match(r"\((dẫn|nam|nữ)\) (.*)", l)
             if m:
-                tong += SEC_PER_CHAR * len(re.findall(r"[가-힣]", m.group(2)))
+                tong += (SEC_PER_CHAR_T2 if loai == "T2" else SEC_PER_CHAR_T1_RATE0) * len(re.findall(r"[가-힣]", m.group(2)))
     return tong / 60
 
 
@@ -264,7 +273,8 @@ def main():
         sys.exit(f"Thiếu {kp}")
     with open(kp, encoding="utf-8") as fh:
         khung = list(csv.DictReader(fh, delimiter="\t"))
-    cau_khung = [int(r["so_cau"]) for r in khung]
+    kh_map = T.load_khung(kp, loai)
+    cau_khung = list(kh_map)            # khóa nội bộ (TOPIK II: Đọc n -> n+100, xem t2num.py)
     dp = os.path.join(d, "de-nhap.md")
     raw = doc_file(dp)
     if not raw:
@@ -275,19 +285,21 @@ def main():
     parts = [("nhap", raw)]
     loi, canh_bao = [], []
     # đủ câu so với khung
-    have = {int(x) for x in CAU.findall(raw)}
+    have = {int(x) for x in CAU.findall(raw)}      # TOPIK II: số phẳng (Nghe 1-50, Viết 51-54, Đọc 55-104)
+    if loai == "T2" and not T.PART_RE.search(raw):
+        loi.append("TOPIK II: de-nhap.md thiếu các dòng '# PHẦN NGHE', '# PHẦN VIẾT', '# PHẦN ĐỌC'")
     thieu = [n for n in cau_khung if n not in have]
     thua = sorted(have - set(cau_khung))
     if thieu:
-        loi.append("bản nháp chưa có câu: " + ", ".join(map(str, thieu)))
+        loi.append("bản nháp chưa có câu: " + ", ".join(T.label(n, loai) for n in thieu))
     if thua:
-        loi.append("bản nháp có câu ngoài khung: " + ", ".join(map(str, thua)))
+        loi.append("bản nháp có câu ngoài khung: " + ", ".join(T.label(n, loai) for n in thua))
     # voice
     groups, l2 = parse_nghe(raw)
     loi += l2
     files = build_files(loai, groups)
     nghe_cau = sorted(n for g in groups for s, (e, _) in g["voices"].items() for n in range(s, e + 1))
-    exp_nghe = [int(r["so_cau"]) for r in khung if r["ky_nang"].strip().lower().startswith("nghe")]
+    exp_nghe = [int(r["so_cau"]) for r in khung if r["ky_nang"].strip().lower().startswith("nghe")]  # Nghe: khóa = số câu
     sai = [n for n in exp_nghe if n not in nghe_cau]
     if sai:
         loi.append("câu Nghe chưa có khối [VOICE]: " + ", ".join(map(str, sai)))
@@ -303,11 +315,13 @@ def main():
         out += ["```", head] + body + ["```", ""]
     out += [KT, ""]
     print(f"Mã đề {a.ma_de} | tệp voice: {len(files)} | khối ảnh: {len(blocks)} | câu trong khung: {len(cau_khung)}")
-    uoc = uoc_thoi_luong(files)
+    uoc = uoc_thoi_luong(files, loai)
     if loai == "T1":
-        print(f"Ước lượng thời lượng audio: {uoc:.1f} phút (chuẩn 40–42,5)" + ("  <-- CẢNH BÁO: ngoài chuẩn, rút gọn hội thoại dài ở phần Nghe" if not 40 <= uoc <= 42.5 else ""))
+        # 2026-12-04: voice T1 đọc tốc độ bình thường; người dùng chốt lấy thời lượng tự nhiên, không rút/kéo cho vừa 40–42,5 (chuẩn cũ ứng với -30%/-35%)
+        print(f"Ước lượng thời lượng audio: {uoc:.1f} phút (chỉ tham khảo, hệ số T1 ở rate 0% chưa hiệu chỉnh; không có chuẩn thời lượng bắt buộc)")
     else:
-        print(f"Ước lượng thời lượng audio: {uoc:.1f} phút (TOPIK II chưa có chuẩn đo)")
+        print(f"Ước lượng thời lượng audio: {uoc:.1f} phút (TOPIK II: chuẩn 50–62 ở tốc độ bình thường, cảnh báo ngoài 50–64)"
+              + ("  <-- CẢNH BÁO: ngoài khoảng, rút gọn hoặc bổ sung hội thoại ở phần Nghe" if not 50 <= uoc <= 64 else ""))
     if loi:
         print("LỖI:")
         for x in loi:
@@ -323,7 +337,7 @@ def main():
     # kiểm cấu trúc ngay sau mỗi lần ghi, để lỗi (độ dài, từ vượt trần, điểm, đáp án) hiện ra trước khi sang bước 5
     import subprocess
     r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "b5_check_structure.py"),
-                        a.ma_de, "--cau", f"{min(cau_khung)}-{max(cau_khung)}"] + (["--so-de", a.so_de] if a.so_de else []),
+                        a.ma_de, "--cau", ("all" if loai == "T2" else f"{min(cau_khung)}-{max(cau_khung)}")] + (["--so-de", a.so_de] if a.so_de else []),
                        capture_output=True, text=True)
     dong = [l for l in r.stdout.splitlines() if "LỖI" in l or l.startswith("Kiểm riêng")]
     print("Kiểm cấu trúc tự động:", dong[0] if dong else "(không có kết quả)")

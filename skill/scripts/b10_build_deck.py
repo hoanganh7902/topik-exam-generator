@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh bộ thẻ Miwiz của một đề từ de-nhap.md: MỖI CÂU MỘT THẺ, đúng loại câu của đề. Dùng lại cho mọi đề TOPIK I.
+"""Sinh bộ thẻ Miwiz của một đề từ de-nhap.md: MỖI CÂU MỘT THẺ, đúng loại câu của đề. TOPIK I: hai bộ Nghe, Đọc. TOPIK II: ba bộ Nghe (1-50), Đọc (1-50), Viết (51-54; thẻ loại 1 Nhớ/Quên: mặt trước là đề, mặt sau là đáp án mẫu kèm ý chính gạch đầu dòng).
 
   python3 skill/scripts/b10_build_deck.py <mã đề> [--so-de <thư mục exams/pbt>] [--ouput <thư mục>]
 
@@ -23,7 +23,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
 import b8_build_pdf as B  # noqa: E402
-import b10_lesson_title as T  # noqa: E402
+import b10_lesson_title as TT  # noqa: E402
+import t2num as T2  # noqa: E402
 
 CIRC = "①②③④"
 
@@ -46,44 +47,89 @@ def lines_of(g, c):
     return re.sub(r"</?u>", "", "\n".join(x for x in q if x is not None))
 
 
+def hinh_thanh_chu(raw, n):
+    """Nội dung chữ của các khối [HÌNH | câu n ...] trong phần Viết: lớp chữ (loại D) hoặc tiêu đề + số liệu (loại E)."""
+    seg = raw.split("# PHẦN VIẾT", 1)[-1].split("# PHẦN ĐỌC", 1)[0]
+    out = []
+    for m in re.finditer(r"```\n\[HÌNH \| câu %d \| loại ([A-E])[^\n]*\n(.*?)\n```" % n, seg, re.S):
+        loai, body = m.group(1), m.group(2)
+        if loai in "BCD":
+            out += [re.match(r'\s*\[\d+\]\s*"(.*?)"', l).group(1) for l in body.splitlines() if re.match(r'\s*\[\d+\]\s*"', l)]
+        elif loai == "E":
+            tt = re.search(r"Tiêu đề:\s*(.+)", body)
+            ch = re.search(r"Chuỗi:\s*(.+)", body)
+            if tt:
+                out.append(tt.group(1).strip())
+            if ch:
+                out.append("(" + ch.group(1).strip() + ")")
+            sl = re.search(r"Số liệu:\n((?:[ \t]+.+\n?)+)", body)
+            if sl:
+                out += [x.strip() for x in sl.group(1).splitlines() if x.strip()]
+            out.append("")
+    return "\n".join(out).strip()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ma_de")
     ap.add_argument("--so-de", default=None)
-    ap.add_argument("--ouput", default=os.path.join(ROOT, "ouput"))
+    ap.add_argument("--ouput", default=None, help="thư mục gốc của file cuối (mặc định ouput/Topik1 hoặc ouput/Topik2)")
     a = ap.parse_args()
     root = os.path.normpath(a.so_de or os.path.join(ROOT, "exams", "pbt"))
     d = os.path.join(root, a.ma_de)
-    out_dir = os.path.join(a.ouput, a.ma_de)
+    out_dir = T2.ouput_dir(ROOT, a.ma_de, a.ouput)
     raw = open(os.path.join(d, "de-nhap.md"), encoding="utf-8").read()
-    groups = B.parse(raw)
+    mm = re.match(r"PBT-(T[12])-\d+$", a.ma_de)
+    if not mm:
+        sys.exit("Mã đề phải dạng PBT-T1-0001 hoặc PBT-T2-0001")
+    loai = mm.group(1)
+    t2 = loai == "T2"
+    groups = B.parse(raw, loai)
+    raw_viet = raw
+    pre = "2" if t2 else "1"
+    kk = (lambda c: T2.key(c["part"], c["n"])) if t2 else (lambda c: c["n"])  # noqa: E731
+    pt = lambda c: c["part"] if t2 else ("nghe" if c["n"] <= 30 else "doc")  # noqa: E731
     # "Hình dùng chung câu X–Y (khối [HÌNH] đặt ở câu X)": hình của câu X cũng gắn cho các câu còn lại của cặp
     chung = {}
     for m in re.finditer(r"Hình dùng chung câu (\d+)\s*[–-]\s*(\d+)", raw):
         for k in range(int(m.group(1)) + 1, int(m.group(2)) + 1):
-            chung[k] = int(m.group(1))
-    own = {c["n"]: c["imgs"] for g in groups for c in g["items"]}
-    khung = {int(r["so_cau"]): r for r in csv.DictReader(open(os.path.join(d, "khung.tsv"), encoding="utf-8"), delimiter="\t")}
-    title = T.title_of(a.ma_de, root)
+            chung[k] = int(m.group(1))     # số câu như viết trong de-nhap.md (TOPIK II: số phẳng), khớp khóa kk(c)
+    own = {kk(c): c["imgs"] for g in groups for c in g["items"]}
+    khung = T2.load_khung(os.path.join(d, "khung.tsv"), loai)
+    titles = ({"nghe": TT.title_of(a.ma_de, root, "nghe-viet", False), "viet": TT.title_of(a.ma_de, root, "nghe-viet", False), "doc": TT.title_of(a.ma_de, root, "doc", False)}
+              if t2 else {"nghe": TT.title_of(a.ma_de, root, None, False), "doc": TT.title_of(a.ma_de, root, None, False)})
     cards, loi = [], []
     for g in groups:
         for c in g["items"]:
             n = c["n"]
-            if len(c["opts"]) != 4 and not [i for i in c["imgs"] if i["loai"] == "A"]:
+            key_c = kk(c)
+            if t2 and c["part"] == "viet":
+                front = lines_of(g, c)
+                if c["imgs"] or g["imgs"]:
+                    # thẻ loại 1 không đính kèm ảnh: đưa nội dung chữ/số liệu của hình vào mặt trước
+                    front += "\n" + hinh_thanh_chu(raw_viet, n)
+                back = "Đáp án mẫu:\n" + "\n".join(c["mau"])
+                if c["y"]:
+                    back += "\n\nÝ chính:\n" + "\n".join("- " + x for x in c["y"])
+                if not c["mau"]:
+                    loi.append(f"Viết {n}: thiếu đáp án mẫu")
+                cards.append({"cau": n, "_k": key_c, "diem": c["diem"], "type": 1, "front": front, "back": back})
+                continue
+            if len(c["opts"]) != 4 and not [i for i in (c["imgs"] or g["imgs"]) if i["loai"] in "AE"]:   # TOPIK II Nghe 3: 4 đồ thị loại E làm phương án
                 loi.append(f"câu {n}: không có đúng 4 phương án")
                 continue
             ans_i = CIRC.index(c["dap_an"]) if c["dap_an"] in CIRC else -1
-            if ans_i < 0 or c["dap_an"] != khung[n]["dap_an_dung"]:
-                loi.append(f"câu {n}: đáp án {c['dap_an']} không khớp khung {khung[n]['dap_an_dung']}")
+            if ans_i < 0 or c["dap_an"] != khung[key_c]["dap_an_dung"]:
+                loi.append(f"{T2.label(key_c, loai)}: đáp án {c['dap_an']} không khớp khung {khung[key_c]['dap_an_dung']}")
                 continue
-            pics = [i for i in (c["imgs"] or g["imgs"]) if i["loai"] == "A"]
-            card = {"cau": n, "diem": c["diem"]}
+            pics = [i for i in (c["imgs"] or g["imgs"]) if i["loai"] in "AE"]
+            card = {"cau": n, "_k": key_c, "diem": c["diem"]}
             # audio (câu Nghe)
-            if n <= 30:
+            if pt(c) == "nghe":
                 tr = n
                 if n != g["a"] and g.get("voice_g"):
                     tr = g["a"]
-                card["audio"] = f"voice/1-{tr:02d}.mp3"
+                card["audio"] = f"voice/{pre}-{tr:02d}.mp3"
                 script = c["voice"] or g.get("voice_g", [])
                 gi = "Đáp án đúng: " + c["dap_an"]
                 sc = " / ".join(x.strip() for x in script if x.strip())
@@ -96,7 +142,7 @@ def main():
             else:
                 card.update(type=2, question=lines_of(g, c))
                 card["answers"] = [{"text": t, "correct": k == ans_i} for k, (_, t) in enumerate(c["opts"])]
-                im = [i for i in (c["imgs"] or g["imgs"] or own.get(chung.get(n), [])) if i["loai"] in "BCD"]
+                im = [i for i in (c["imgs"] or g["imgs"] or (own.get(chung[key_c], []) if key_c in chung else [])) if i["loai"] in "BCD"]
                 if im:
                     card["image"] = f"anh/{im[0]['tep']}"
             for k in ("audio", "image"):
@@ -106,8 +152,8 @@ def main():
                 if "image" in ans and not os.path.isfile(os.path.join(out_dir, ans["image"])):
                     loi.append(f"câu {n}: thiếu tệp {ans['image']}")
             cards.append(card)
-    cards.sort(key=lambda x: x["cau"])
-    if sorted(x["cau"] for x in cards) != sorted(khung):
+    cards.sort(key=lambda x: x["_k"])
+    if sorted(x["_k"] for x in cards) != sorted(khung):
         loi.append("số thẻ không khớp số câu trong khung")
     if loi:
         sys.exit("Không sinh được bộ thẻ:\n  - " + "\n  - ".join(loi[:15]))
@@ -116,14 +162,19 @@ def main():
     old = os.path.join(out_dir, "bo-the.json")
     if os.path.exists(old):
         os.remove(old)                      # bản gộp 70 thẻ cũ không còn dùng
-    print(title)
-    for key, ten, sel in (("nghe", "Nghe", lambda c: c["cau"] <= 30), ("doc", "Đọc", lambda c: c["cau"] > 30)):
+    print("\n".join(sorted(set(titles.values()))))
+    if t2:
+        bo = (("nghe", "Nghe", lambda c: c["_k"] <= 50), ("doc", "Đọc", lambda c: c["_k"] > 54), ("viet", "Viết", lambda c: 50 < c["_k"] <= 54))
+    else:
+        bo = (("nghe", "Nghe", lambda c: c["_k"] <= 30), ("doc", "Đọc", lambda c: c["_k"] > 30))
+    for key, ten, sel in bo:
         part = [c for c in cards if sel(c)]
         if not part:
             continue
+        title = titles[key]
         m = re.match(r"^(\[.+?\] Đề tham khảo số \d+) - (.+)$", title)
         name = f"{m.group(1)} - {ten} - {m.group(2)}" if m else f"{title} - {ten}"
-        deck = {"deckName": name, "ma_de": a.ma_de, "ky_nang": key, "cau_dau": part[0]["cau"], "cards": part}
+        deck = {"deckName": name, "ma_de": a.ma_de, "ky_nang": key, "cau_dau": part[0]["cau"], "cards": [{k: v for k, v in c.items() if k != "_k"} for c in part]}
         json.dump(deck, open(os.path.join(out_dir, f"bo-the-{key}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"  {deck['deckName']}: {len(part)} thẻ ({sum(c['type'] == 8 for c in part)} hình ảnh, {sum('audio' in c for c in part)} audio, "
               f"{sum('image' in c for c in part)} ảnh trong câu hỏi) -> bo-the-{key}.json")

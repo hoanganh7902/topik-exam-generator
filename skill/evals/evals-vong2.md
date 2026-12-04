@@ -17,7 +17,7 @@ Vai trò và cách chạy dùng lại khung của vòng 1 (`skill/evals/vai/`): 
 | M7 | Ảnh loại A: đúng một tranh khớp lời đọc, chi tiết cần đo vẽ đúng (AI hay vẽ sai chi tiết) | mô hình thị giác + người xem |
 | M8 | Ảnh có chữ (loại B, C, D): lớp chữ khớp từng ký tự với bản nháp, đọc rõ ở 300 ppi | OCR + người xem |
 | M9 | PDF đề: đủ câu, đánh số, đúng mẫu, ảnh không vỡ; đáp án, script Nghe, barem khớp bản nháp đã duyệt | script + người xem |
-| U1 | Trên Miwiz: đề mở được, audio và ảnh hiện đúng câu; đáp án trên hệ thống khớp bản nháp | công cụ Miwiz hoặc người thử |
+| U1 | Trên Miwiz: bài học (tiêu đề, chế độ hiển thị, trang PDF, tài liệu đính kèm tải về đúng dung lượng, đủ hai bộ thẻ) và từng thẻ (câu hỏi, đáp án, loại thẻ, audio tải về đúng dung lượng, ảnh hiển thị và đúng nội dung hình, đúng thứ tự) | **tự động**: `exam-u1-lesson.spec.ts` và `deck-exam-verify.spec.ts` ghi `vong2/u1-*.json`, `b9_check_media.py` gộp vào báo cáo |
 | U2 | Bài học và bộ thẻ khớp đề (từ vựng, ngữ pháp rút từ đúng câu) | người xem |
 | U3 | Dữ liệu làm bài thật (độ khó thực, độ phân biệt, nhiễu bị chọn bất thường): thay các ước lượng D3, D4, D9 của vòng 1; chỉ có khi đủ lượt làm, báo cáo sau, không chặn | thống kê |
 

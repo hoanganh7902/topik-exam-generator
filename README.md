@@ -9,7 +9,7 @@ Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). **Các quy tắc n
 | Hạng mục | Trạng thái |
 |---|---|
 | PBT TOPIK I | Dùng được từ cấp mã đến bài học trên Miwiz (trừ bộ thẻ); đề thử `PBT-T1-0001` đã qua các bước 1 đến 9 |
-| PBT TOPIK II | Có bản chuẩn, design-guide và công cụ dựng khung; **chưa có đề T2 nào**, evals T2 và PDF T2 chỉ mới có mô tả (`skill/evals/evals-topik2.md`) |
+| PBT TOPIK II | Có bản chuẩn, design-guide và công cụ dựng khung; **chưa có đề T2 nào**; từ 2026-12-03 script kiểm tầng 1, b4, b8 (PDF) và b10 (bộ thẻ Nghe/Đọc/Viết) đã hỗ trợ T2 (thử bằng đề giả); chuỗi evals `b5_round` (chuan-bi) và `b9` đã chỉnh theo số câu phẳng, `b7` chưa thử (xem `skill/evals/evals-topik2.md` mục 3) |
 | Kho kiến thức | Từ vựng theo cấp, chủ đề, mẫu ngữ pháp |
 | Evals vòng 1 (bản nháp) | Một lượt cho mọi vai: script, giải mù, đọc nội dung, hai người duyệt bản ngữ, phân xử; `PBT-T1-0001` và `PBT-T1-0002` **ĐẠT**. Từ 2026-12-02: mục cứng/mềm (mục mềm như văn phong, nhãn mức khó, chất lượng nhiễu chỉ ghi chú, không chặn), hình thức dòng Nhiễu do `b5_check_nhan.py` kiểm, độ dài của nhóm chung văn bản theo mức khó cao nhất, lượt sửa dùng bản trích `de-trich.md`, `chuan-bi` không chạy khi lượt trước chưa `gom`; lượt từ 20 câu chia việc duyệt (A: Nghe, B: Đọc); phân xử chỉ cho mục cứng |
 | Media | Audio (edge-tts), tranh AI, hình chữ, đồ thị loại E (`b7_*`); đã tạo cho `PBT-T1-0001` và `PBT-T1-0002` (31 audio, 12 hình mỗi đề). Audio tạo theo từng đợt ≤100 s và làm tiếp được; `b4_gen_scripts.py` ước lượng thời lượng audio ngay khi ghi kịch bản |
