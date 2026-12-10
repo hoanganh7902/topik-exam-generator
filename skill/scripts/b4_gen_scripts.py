@@ -88,6 +88,12 @@ def parse_boki(block):
     dap = None
     opt = ""
     for l in lines:
+        # Hai cách ghi đáp án mẫu của <보기>: dấu ❶ ngay đầu dòng phương án (cũ), hoặc dòng riêng "정답: ❶" / "정답: ①" (các đề từ T1-0050).
+        # Bản cũ chỉ hiểu cách thứ nhất nên cách thứ hai ra "정답은 None번입니다" trong kịch bản (2026-12-10).
+        mm = re.match(r"정답\s*[:：]\s*([❶❷❸❹①②③④])", l)
+        if mm:
+            dap = ("❶❷❸❹".index(mm.group(1)) if mm.group(1) in "❶❷❸❹" else "①②③④".index(mm.group(1))) + 1
+            continue
         if l[0] in "❶❷❸❹":
             dap = "❶❷❸❹".index(l[0]) + 1
             m = re.match(r"❶\s*(.*?)(?=\s*[②③④]|$)", l) if l[0] == "❶" else None
@@ -121,6 +127,8 @@ def parse_nghe(text):
         bm = re.search(r"<보기>\n(.*?)(?=\n###|\n```)", sec, re.S)
         if bm:
             boki, dap = parse_boki(bm.group(1))
+            if dap is None:   # không có đáp án mẫu thì lời dẫn thành "정답은 None번입니다": báo lỗi thay vì sinh kịch bản sai
+                loi.append(f"nhóm {a}–{b}: <보기> không có đáp án mẫu (cần dòng '정답: ❶' hoặc dấu ❶ ở phương án)")
         voices = {}
         for vm in VOICE.finditer(sec):
             s = int(vm.group(1))

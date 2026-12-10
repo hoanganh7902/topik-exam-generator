@@ -10,6 +10,7 @@ import b5_check_similar as S  # noqa: E402
 import b4_gop_phan as G  # noqa: E402
 import b1_da_dung as D  # noqa: E402
 import b1_init_exam as INIT  # noqa: E402
+import b4_gen_scripts as GS  # noqa: E402
 
 
 def write(path, text):
@@ -241,13 +242,29 @@ class TestDaDung(unittest.TestCase):
             for rel in INIT.required_files("pbt", "1"):
                 write(os.path.join(t, rel), "x")
             khung, txt = de_loai("우체국")
-            write(os.path.join(t, "exams", "pbt", "PBT-T1-0001", "khung.tsv"), khung)
-            write(os.path.join(t, "exams", "pbt", "PBT-T1-0001", "de-nhap.md"), txt)
+            for ma in ("PBT-T1-0001", "PBT-T1-0002"):   # bảng chỉ liệt kê đáp án đã dùng từ 2 đề trở lên
+                write(os.path.join(t, "exams", "pbt", ma, "khung.tsv"), khung)
+                write(os.path.join(t, "exams", "pbt", ma, "de-nhap.md"), txt)
             r = subprocess.run([sys.executable, os.path.join(SCRIPTS, "b1_init_exam.py"), t, "pbt", "1", "--reserve"], capture_output=True, text=True)
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-            f = os.path.join(t, "exams", "pbt", "PBT-T1-0002", "da-dung.md")
+            f = os.path.join(t, "exams", "pbt", "PBT-T1-0003", "da-dung.md")
             self.assertTrue(os.path.isfile(f), r.stdout)
             self.assertIn("우체국", open(f, encoding="utf-8").read())
+
+
+class TestBoKiDapAnMau(unittest.TestCase):
+    """Hồi quy 2026-12-10: đáp án mẫu <보기> viết dòng riêng 'Đáp án: ❶' bị đọc ra None (lời dẫn '정답은 None번입니다' vào audio)."""
+
+    def test_hai_cach_ghi_dap_an_mau(self):
+        self.assertEqual(GS.parse_boki("가 : 이름이 뭐예요?\n나 : ____\n❶ 민수예요.　② 학생이에요.　③ a　④ b")[1], 1)
+        self.assertEqual(GS.parse_boki("여자 : 지금?\n남자 : 네.\n①네.　②학교.　③책.　④오늘.\n정답: ❶")[1], 1)
+        self.assertEqual(GS.parse_boki("가 : x\n나 : y\n정답: ②")[1], 2)
+        self.assertEqual(GS.parse_boki("가 : x\n나 : y\n정답：❸")[1], 3)   # dấu hai chấm toàn chiều
+
+    def test_thieu_dap_an_mau_bao_loi_khong_sinh_none(self):
+        text = "## Nhóm 1–2\n\n**Câu lệnh:** 다음을 듣고 물음에 답하십시오.\n\n<보기>\n가 : x\n나 : y\n\n### câu 1 (4점; dễ; đáp án ①)\n\n```\n[VOICE | câu 1]\n남자 : 안녕하세요.\n```\n"
+        groups, loi = GS.parse_nghe(text)
+        self.assertTrue(any("không có đáp án mẫu" in x for x in loi), loi)
 
 
 if __name__ == "__main__":

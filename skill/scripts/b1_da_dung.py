@@ -93,13 +93,16 @@ def cmd_tao(a):
         theo_nhom[nhom].append((len({m for m, _, _ in lst}), lst[0][2], sorted({m for m, _, _ in lst})))
     dong = [f"# Đáp án ĐÃ DÙNG ({a.loai}, {n_de} đề đã có" + (f", bỏ qua {a.ma}" if a.ma else "") + ")", "",
             "Không dùng lại các đáp án đúng dưới đây cho cùng nhóm câu (đã xuất hiện ở các đề khác). Chọn đáp án/chủ đề CHƯA có trong danh sách. "
-            "Số trong ngoặc là số đề đã dùng. Chỉ liệt kê đáp án ngắn (đến 12 chữ Hàn).", ""]
+            "Số trong ngoặc là số đề đã dùng. Chỉ liệt kê đáp án ngắn (đến 12 chữ Hàn) đã dùng từ 2 đề trở lên; nhóm không có mục nào thì không liệt kê (đáp án mở).", ""]
     for nhom in sorted(theo_nhom, key=lambda x: [int(p) for p in re.findall(r"\d+", x)] or [999]):
-        muc = sorted(theo_nhom[nhom], key=lambda x: (-x[0], x[1]))
+        tat_ca = sorted(theo_nhom[nhom], key=lambda x: (-x[0], x[1]))
+        muc = [x for x in tat_ca if x[0] >= 2]   # chỉ liệt kê đáp án đã dùng từ 2 đề trở lên (đáp án dùng 1 lần là đáp án mở, liệt kê chỉ làm file phình: 47 KB cho 1493 đáp án)
+        if not muc:
+            continue
         dong.append(f"## Nhóm {nhom}")
         dong.append("; ".join(f"{t} ({n})" for n, t, _ in muc))
-        if muc[0][0] >= 3:   # nhóm từ vựng đóng (một đáp án đã dùng ở ≥ 3 đề): gợi ý các đáp án ÍT dùng nhất để chọn trước
-            thap = sorted(muc, key=lambda x: (x[0], x[1]))[:8]
+        if tat_ca[0][0] >= 3:   # nhóm từ vựng đóng (một đáp án đã dùng ở ≥ 3 đề): gợi ý các đáp án ÍT dùng nhất để chọn trước
+            thap = sorted(tat_ca, key=lambda x: (x[0], x[1]))[:8]
             dong.append("ÍT DÙNG NHẤT (ưu tiên chọn, hoặc đáp án chưa có trong danh sách): " + "; ".join(f"{t} ({n})" for n, t, _ in thap))
         dong.append("")
     out = "\n".join(dong)
