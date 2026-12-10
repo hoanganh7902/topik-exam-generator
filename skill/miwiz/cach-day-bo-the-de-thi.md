@@ -1,3 +1,5 @@
+> **Ghi chú 2026-12-10:** cách đẩy bằng Playwright mô tả dưới đây đã được thay bằng script API (`skill/miwiz/api/day-de-len-miwiz.py`, xem CLAUDE.md mục 3a); các tệp `.spec.ts` và `day-*.sh` được nhắc ở đây đã xóa (còn trong git, commit 176c384). Các quy tắc về cấu trúc bài học và bộ thẻ bên dưới vẫn đúng.
+
 # Cách tạo bộ thẻ cho đề thi trên Miwiz
 
 Đã chạy thật ngày 2026-12-02 cho `PBT-T1-0001`: **hai bộ thẻ**, Nghe (30 thẻ) và Đọc (40 thẻ), cùng gắn vào một bài học. Quy định số hóa (người dùng chốt):

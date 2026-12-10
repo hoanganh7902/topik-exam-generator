@@ -1628,13 +1628,6 @@ class TestBuildDeck(unittest.TestCase):
         self.assertNotIn("② 날씨", question)
         self.assertEqual(item["opts"], [("①", "나라"), ("②", "이름"), ("③", "값"), ("④", "집")])
 
-    def test_tieu_de_bai_hoc_bat_buoc_dung_cau_truc(self):
-        import re
-        spec = open(os.path.join(ROOT, "skill", "miwiz", "automation", "tests", "lesson-pdf-create.spec.ts"), encoding="utf-8").read()
-        self.assertIn("TITLE_RE", spec)
-        self.assertIn("Đề tham khảo số", spec)
-        self.assertIn("DECK_JSON", spec)
-
 
 class TestU1Miwiz(unittest.TestCase):
     def test_u1_gop_ket_qua_va_so_anh_theo_noi_dung(self):

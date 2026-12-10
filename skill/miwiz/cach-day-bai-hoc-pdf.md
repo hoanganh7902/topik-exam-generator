@@ -1,3 +1,5 @@
+> **Ghi chú 2026-12-10:** cách đẩy bằng Playwright mô tả dưới đây đã được thay bằng script API (`skill/miwiz/api/day-de-len-miwiz.py`, xem CLAUDE.md mục 3a); các tệp `.spec.ts` và `day-*.sh` được nhắc ở đây đã xóa (còn trong git, commit 176c384). Các quy tắc về cấu trúc bài học và bộ thẻ bên dưới vẫn đúng.
+
 # Cách đẩy bài học dạng PDF lên Miwiz
 
 Đã thử thật trên miwiz.net ngày 2026-12-02 bằng tài khoản của người dùng (bài thử đã xóa; bài thật ở mục 6).

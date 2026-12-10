@@ -1,3 +1,5 @@
+> **Ghi chú 2026-12-10:** cách đẩy bằng Playwright mô tả dưới đây đã được thay bằng script API (`skill/miwiz/api/day-de-len-miwiz.py`, xem CLAUDE.md mục 3a); các tệp `.spec.ts` và `day-*.sh` được nhắc ở đây đã xóa (còn trong git, commit 176c384). Các quy tắc về cấu trúc bài học và bộ thẻ bên dưới vẫn đúng.
+
 # Cách tạo bộ thẻ và đẩy bài học lên Miwiz
 
 Lấy từ project `cowork-miwiz-flashcard` (WF_Tao_the.md, WF_Slide_Tao_the.md bước 5–6, hai file spec Playwright), bỏ phần quy trình slide. Mã nằm ở `skill/miwiz/automation/`. Script điều khiển trình duyệt thật bằng **tài khoản Miwiz của người dùng**, nên **chỉ chạy trên máy người dùng**, không chạy được trong sandbox (không có trình duyệt). Không đọc, in hay ghi lại mật khẩu.

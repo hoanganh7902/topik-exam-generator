@@ -4,7 +4,7 @@
   python3 skill/scripts/b10_build_deck.py <mã đề> [--so-de <thư mục exams/pbt>] [--ouput <thư mục>]
 
 Ghi HAI bộ thẻ (người dùng chốt 2026-12-02: mỗi kỹ năng một bộ, như hai phần thi riêng của đề thật):
-  ouput/<mã đề>/bo-the-nghe.json (câu Nghe 1-30) và bo-the-doc.json (câu Đọc 31-70), đầu vào của skill/miwiz/automation/tests/deck-exam-create.spec.ts.
+  ouput/<mã đề>/bo-the-nghe.json (câu Nghe 1-30) và bo-the-doc.json (câu Đọc 31-70), đầu vào của skill/miwiz/api/day-de-len-miwiz.py.
 Quy tắc:
   - tên bộ thẻ = tiêu đề bài học (b10_lesson_title.py) có chèn Nghe hoặc Đọc ngay sau số đề, trước tiêu đề PDF:
     "[Mã đề] Đề tham khảo số N - Nghe - <tiêu đề trong PDF>" (người dùng chốt 2026-12-02)
