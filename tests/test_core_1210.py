@@ -11,6 +11,7 @@ import b4_gop_phan as G  # noqa: E402
 import b1_da_dung as D  # noqa: E402
 import b1_init_exam as INIT  # noqa: E402
 import b4_gen_scripts as GS  # noqa: E402
+import kiem_tai_lieu as KT  # noqa: E402
 
 
 def write(path, text):
@@ -265,6 +266,24 @@ class TestBoKiDapAnMau(unittest.TestCase):
         text = "## Nhóm 1–2\n\n**Câu lệnh:** 다음을 듣고 물음에 답하십시오.\n\n<보기>\n가 : x\n나 : y\n\n### câu 1 (4점; dễ; đáp án ①)\n\n```\n[VOICE | câu 1]\n남자 : 안녕하세요.\n```\n"
         groups, loi = GS.parse_nghe(text)
         self.assertTrue(any("không có đáp án mẫu" in x for x in loi), loi)
+
+
+class TestKiemTaiLieu(unittest.TestCase):
+    def test_bao_duong_dan_khong_ton_tai_va_bo_qua_mau_va_thu_muc_du_lieu(self):
+        with tempfile.TemporaryDirectory() as t:
+            write(os.path.join(t, "skill", "co.md"), "x")
+            write(os.path.join(t, "doc.md"),
+                  "`skill/co.md` `skill/mat.md` `skill/<mau>/x.md` `skill/*.md` `exams/pbt/x` `vocab/by-level/a.tsv` `tests/`")
+            os.makedirs(os.path.join(t, "tests"))
+            loi = KT.kiem(["doc.md"], root=t)
+            self.assertEqual(loi, [("doc.md", "skill/mat.md")])
+
+    def test_tai_lieu_khong_ton_tai_bi_bao(self):
+        with tempfile.TemporaryDirectory() as t:
+            self.assertEqual(KT.kiem(["khong-co.md"], root=t), [("khong-co.md", "(tài liệu không tồn tại)")])
+
+    def test_tai_lieu_that_cua_project_khong_tro_toi_file_da_xoa(self):
+        self.assertEqual(KT.kiem(KT.DOCS), [], "tài liệu trỏ tới đường dẫn không tồn tại")
 
 
 if __name__ == "__main__":
