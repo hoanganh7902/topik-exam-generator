@@ -1,5 +1,6 @@
 """Kiểm thử các script đợt 1 (cải tiến tốc độ): b5_check_mo_ho, b5_check_part, pipeline."""
 import json, os, subprocess, sys, tempfile, textwrap, unittest
+from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
@@ -263,3 +264,87 @@ class TestPipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+
+class TestPipelineMiwiz(unittest.TestCase):
+    """Giai đoạn Miwiz của pipeline.py (không dùng mạng, không chạy script thật)."""
+
+    def test_moi_truong_dung_env_mac_dinh_khi_thieu_tai_khoan(self):
+        with tempfile.TemporaryDirectory() as t:
+            f = os.path.join(t, ".env"); open(f, "w").write("x=1")
+            self.assertEqual(pipeline.moi_truong_miwiz({}, f)["DOTENV_CONFIG_PATH"], f)
+            self.assertNotIn("DOTENV_CONFIG_PATH", pipeline.moi_truong_miwiz({"MIWIZ_USER": "a", "MIWIZ_PASS": "b"}, f))
+            self.assertEqual(pipeline.moi_truong_miwiz({"DOTENV_CONFIG_PATH": "/x"}, f)["DOTENV_CONFIG_PATH"], "/x")
+            self.assertNotIn("DOTENV_CONFIG_PATH", pipeline.moi_truong_miwiz({}, os.path.join(t, "khong-co")))
+
+    def test_thong_bao_thanh_cong_va_loi(self):
+        rec = {"url": {"bai": "https://miwiz.net/lesson/1"}, "so_the": {"nghe": 30, "doc": 40}, "thoi_gian": {"tổng": 31.2}}
+        m = pipeline.thong_bao_miwiz("PBT-T1-0001", True, rec)
+        for x in ("PBT-T1-0001", "https://miwiz.net/lesson/1", "nghe 30 thẻ", "doc 40 thẻ", "31.2"):
+            self.assertIn(x, m)
+        self.assertIn("LỖI", pipeline.thong_bao_miwiz("PBT-T1-0001", False, loi="boom"))
+        self.assertLess(len(pipeline.thong_bao_miwiz("PBT-T1-0001", False, loi="x" * 5000)), 1000)
+
+    def test_gui_telegram_loi_khong_nem_ngoai_le(self):
+        class R: returncode = 1; stdout = ""; stderr = "Lỗi: Chưa đọc được token trong Keychain."
+        with mock.patch.object(pipeline.subprocess, "run", return_value=R):
+            self.assertFalse(pipeline.gui_telegram("PBT-T1-0001", "x", True))
+        with mock.patch.object(pipeline.subprocess, "run", side_effect=OSError("khong co")):
+            self.assertFalse(pipeline.gui_telegram("PBT-T1-0001", "x", False))
+
+    def test_gui_telegram_chon_muc_theo_loai_de(self):
+        seen = []
+        class R: returncode = 0; stdout = "Đã gửi, message_id=1"; stderr = ""
+        def fake(cmd, **kw):
+            seen.append((cmd, kw.get("input"))); return R
+        with mock.patch.object(pipeline.subprocess, "run", side_effect=fake):
+            pipeline.gui_telegram("PBT-T2-0001", "nd", True); pipeline.gui_telegram("PBT-T1-0001", "nd", False)
+        self.assertEqual(seen[0][0][-4:], ["--level", "2", "--event", "complete"])
+        self.assertEqual(seen[1][0][-4:], ["--level", "1", "--event", "failed"])
+        self.assertEqual(seen[0][1], "nd")
+
+    def test_de_da_len_miwiz_ma_de_doi_thi_dung_khong_nap_lai(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = os.path.join(t, "PBT-T1-0097"); os.makedirs(d)
+            open(os.path.join(d, "de-nhap.md"), "w").write("cũ"); open(os.path.join(d, "khung.tsv"), "w").write("")
+            st = {"b10_deck": {"trang_thai": "xong", "hash": pipeline.dau_van_tay(d)}, "b11_miwiz": {"trang_thai": "xong", "hash": "cu"}}
+            sp = os.path.join(d, "trang-thai-pipeline.json")
+            with mock.patch.object(pipeline.subprocess, "run") as run:
+                self.assertFalse(pipeline.giai_doan_miwiz("PBT-T1-0097", d, st, sp, False))
+                run.assert_not_called()
+
+    def test_de_da_len_miwiz_ma_khong_doi_thi_bo_qua(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = os.path.join(t, "PBT-T1-0097"); os.makedirs(d)
+            open(os.path.join(d, "de-nhap.md"), "w").write("moi"); open(os.path.join(d, "khung.tsv"), "w").write("")
+            h = pipeline.dau_van_tay(d)
+            st = {b: {"trang_thai": "xong", "hash": h} for b in pipeline.STEPS_MIWIZ}
+            with mock.patch.object(pipeline.subprocess, "run") as run:
+                self.assertTrue(pipeline.giai_doan_miwiz("PBT-T1-0097", d, st, os.path.join(d, "s.json"), False))
+                run.assert_not_called()
+
+    def test_thieu_tai_khoan_dung_va_khong_goi_script_nap(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = os.path.join(t, "PBT-T1-0097"); os.makedirs(d)
+            open(os.path.join(d, "de-nhap.md"), "w").write("a"); open(os.path.join(d, "khung.tsv"), "w").write("")
+            st = {"b10_deck": {"trang_thai": "xong", "hash": pipeline.dau_van_tay(d)}}
+            calls = []
+            with mock.patch.object(pipeline, "moi_truong_miwiz", return_value={}), \
+                 mock.patch.object(pipeline.subprocess, "run", side_effect=lambda *a, **k: calls.append(a)):
+                ok = pipeline.giai_doan_miwiz("PBT-T1-0097", d, st, os.path.join(d, "s.json"), False)
+            self.assertFalse(ok); self.assertEqual(calls, []); self.assertEqual(st["b11_miwiz"]["trang_thai"], "thieu-khoa")
+
+    def test_loi_nap_gui_telegram_loi_va_dung(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = os.path.join(t, "PBT-T1-0097"); os.makedirs(d)
+            open(os.path.join(d, "de-nhap.md"), "w").write("a"); open(os.path.join(d, "khung.tsv"), "w").write("")
+            st = {"b10_deck": {"trang_thai": "xong", "hash": pipeline.dau_van_tay(d)}}
+            class R: returncode = 1; stdout = "lỗi: đã có bộ thẻ"; stderr = ""
+            sent = []
+            with mock.patch.object(pipeline, "moi_truong_miwiz", return_value={"DOTENV_CONFIG_PATH": "/x"}), \
+                 mock.patch.object(pipeline.subprocess, "run", return_value=R), \
+                 mock.patch.object(pipeline, "gui_telegram", side_effect=lambda *a: sent.append(a)):
+                ok = pipeline.giai_doan_miwiz("PBT-T1-0097", d, st, os.path.join(d, "s.json"), False)
+            self.assertFalse(ok); self.assertEqual(st["b11_miwiz"]["trang_thai"], "loi")
+            self.assertEqual(len(sent), 1); self.assertFalse(sent[0][2])

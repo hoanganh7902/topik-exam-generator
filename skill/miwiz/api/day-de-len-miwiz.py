@@ -369,6 +369,7 @@ def cmd_nap_mot(c, ma, thu):
             c.ok("PATCH", f"/api/v2/lessons/{b}", {"relates": [a]}, "liên kết doc→nv")
 
         # 5) đọc lại bài: công khai, chủ đề, nội dung PDF, đính kèm, liên kết, bộ thẻ gắn
+        share = {}
         for ls in pl:
             lid = lesson_ids[ls["id"]]
             L = c.lesson(lid)
@@ -412,6 +413,7 @@ def cmd_nap_mot(c, ma, thu):
                 errs.append(f"bộ thẻ gắn {have} khác {want}")
             if errs:
                 raise ApiError(f"kiểm bài {ls['id']} ({lid}): " + "; ".join(errs))
+            share[ls["id"]] = (L or {}).get("share_url") or f"https://miwiz.net/lesson/{lid}"
             log(f"{ma}: bài {ls['id']} ({lid}) kiểm ĐẠT")
     except BaseException:
         rollback(c, made)
@@ -425,7 +427,7 @@ def cmd_nap_mot(c, ma, thu):
         log(f"{ma}: DIỄN TẬP ĐẠT, đã xóa hết bản thử. Thời gian: {tm}")
         return {"ma": ma, "thu": True, "tm": tm}
     rec = {"ma": ma, "xong": time.strftime("%F %T"), "bai": lesson_ids, "bo_the": deck_ids, "thoi_gian": tm,
-           "url": {k: f"https://miwiz.net/lesson/{v}" for k, v in lesson_ids.items()}}
+           "url": share, "so_the": {k: len(load_deck(d, k)["cards"]) for k in deck_ids}}
     json.dump(rec, open(os.path.join(STATE, f"{ma}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     log(f"{ma}: XONG. Thời gian: {tm}")
     return rec
