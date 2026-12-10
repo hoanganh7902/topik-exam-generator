@@ -62,6 +62,34 @@ NGHE_NHOM = """# PBT-T1-9002
 """
 
 
+HINH_CHUNG = """## Nhóm 63–64
+
+**Câu lệnh:** 다음을 읽고 물음에 답하십시오.
+
+Hình dùng chung câu 63–64 (khối [HÌNH] đặt ở câu 63).
+
+### câu 63 (2점; dễ; đáp án ④)
+
+```
+[HÌNH | câu 63 | loại B | tệp 63_x.png | 1090x515 px]
+Lớp chữ (code ghép):
+  [1] "가을 음악회" | vị trí: trên cùng
+  [2] "돈 : 무료" | vị trí: dòng thông tin 4
+Đáp án đúng: ④
+```
+
+**Câu lệnh:** 왜 윗글을 썼는지 맞는 것을 고르십시오.
+
+① 선생님을 소개하려고　② 표 값을 알려 주려고　③ 방을 안내하려고　④ 음악회에 초대하려고
+
+### câu 64 (3점; dễ; đáp án ③)
+
+**Câu lệnh:** 윗글의 내용과 같은 것을 고르십시오.
+
+① 일요일에 합니다.　② 아침에 시작합니다.　③ 돈을 내지 않아도 됩니다.　④ 선생님이 옵니다.
+"""
+
+
 class TestSimilar(unittest.TestCase):
     def parse(self, text):
         with tempfile.TemporaryDirectory() as t:
@@ -73,6 +101,13 @@ class TestSimilar(unittest.TestCase):
         for n in (49, 50):
             self.assertIn("작은 나무를 선물로", q[n]["noi_dung"], f"câu {n} phải mang đoạn văn chung")
         self.assertNotIn("다음을 읽고 물음에 답하십시오", q[49]["noi_dung"])  # câu lệnh chuẩn không được tính
+
+    def test_hinh_dung_chung_cau_sau_van_lay_lai_chu_cua_hinh(self):
+        """Hồi quy 2026-12-10: dòng 'khối [HÌNH] đặt ở câu 63' không được làm câu 64 tưởng đã có hình riêng."""
+        q = self.parse(HINH_CHUNG)
+        self.assertIn("가을 음악회", q[64]["noi_dung"])
+        self.assertIn("가을 음악회", q[63]["noi_dung"])
+        self.assertNotIn("Hình dùng chung", q[64]["noi_dung"])
 
     def test_doan_nghe_chung_cho_cau_thu_hai(self):
         q = self.parse(NGHE_NHOM)

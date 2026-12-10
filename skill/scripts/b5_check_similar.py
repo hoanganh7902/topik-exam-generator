@@ -60,7 +60,7 @@ def parse_exam(dirpath):
             # Phần đầu nhóm (đoạn văn chung, [VOICE] chung, hình chung) thuộc về MỌI câu của nhóm, dù đề dùng dấu "**Đoạn văn**" hay
             # chỉ đặt đoạn sau dòng "**Câu lệnh:**" (2026-12-10: bản cũ bỏ sót kiểu thứ hai, nên câu thứ hai của nhóm chỉ còn câu lệnh
             # chuẩn và bị báo trùng 1,00 với mọi đề, đồng thời không so được đoạn chung). Bỏ dòng tiêu đề nhóm và dòng câu lệnh chuẩn.
-            seg = re.sub(r"^## .*$|^\*\*Câu lệnh:\*\*.*$|^\*\*Đoạn văn[^\n]*$|^---.*$", "", seg, flags=re.M)
+            seg = re.sub(r"^## .*$|^\*\*Câu lệnh:\*\*.*$|^\*\*Đoạn văn[^\n]*$|^---.*$|^Hình dùng chung.*$", "", seg, flags=re.M)
             # ví dụ mẫu <보기> của nhóm là phần cố định của dạng bài, không phải nội dung đề: không đưa vào so sánh
             seg = re.sub(r"<보기>.*?(?:\n\s*\n|\Z)", "", seg, flags=re.S)
             passage[s] = seg.strip()
@@ -74,7 +74,9 @@ def parse_exam(dirpath):
             if sec_of[i] is not None and passage.get(sec_of[i]):
                 body = passage[sec_of[i]] + "\n" + body
             # hình dùng chung (khối [HÌNH] chỉ đặt ở câu đầu của nhóm, vd. 63–64): câu sau lấy lại chữ của hình
-            if "[HÌNH" not in body and sec_of[i] is not None:
+            # chỉ coi là "câu đã có hình riêng" khi có KHỐI hình thật ("[HÌNH | câu ..."); dòng ghi chú "(khối [HÌNH] đặt ở câu 63)" không tính
+            # (2026-12-10: bản trước kiểm chuỗi "[HÌNH" trơn nên câu 64 của nhóm hình chung 63–64 không lấy lại chữ của hình, bị báo trùng 1,00 với mọi đề)
+            if not re.search(r"\[HÌNH\s*\|", body) and sec_of[i] is not None:
                 s0 = sec_of[i]
                 nxt = [h for h in sec_starts if h > s0]
                 sec_txt = t[s0:(nxt[0] if nxt else len(t))]
