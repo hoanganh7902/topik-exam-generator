@@ -28,6 +28,7 @@ test('kiểm bộ thẻ', async ({ page }) => {
       q: (el.querySelector('textarea[name="question"]') as HTMLTextAreaElement).value,
       type: (el.querySelector('select') as HTMLSelectElement | null)?.selectedOptions[0]?.textContent?.trim() ?? el.textContent?.match(/\d\. (Trắc nghiệm hình ảnh|Trắc nghiệm)/)?.[0] ?? '',
       ans: [...el.querySelectorAll('input[name^="answers."][name$=".answer_text"]')].map(i => (i as HTMLInputElement).value),
+      correct: [...el.querySelectorAll('button[role="radio"]')].map(b => b.getAttribute('aria-checked') === 'true'),
       audio: el.querySelectorAll('audio').length,
       img: el.querySelectorAll('img').length,
       audioSrc: [...el.querySelectorAll('audio')].map((a) => (a as HTMLAudioElement).currentSrc || (a as HTMLAudioElement).src || (a.querySelector('source') as HTMLSourceElement | null)?.src || ''),
@@ -57,6 +58,9 @@ test('kiểm bộ thẻ', async ({ page }) => {
     const errs: string[] = [];
     if (norm(got.q) !== norm(c.question)) errs.push('câu hỏi khác bản dữ liệu');
     if (/[❶❷❸❹]/.test(got.q)) errs.push('còn ❶ trong câu hỏi');
+    if (JSON.stringify(got.correct) !== JSON.stringify(c.answers.map((a: any) => !!a.correct))) {
+      errs.push('đánh dấu đáp án đúng khác bản dữ liệu');
+    }
     if (c.type === 2) {
       const want = c.answers.map((a: any) => norm(a.text));
       if (JSON.stringify(got.ans.map(norm)) !== JSON.stringify(want)) errs.push('đáp án khác: ' + JSON.stringify(got.ans));

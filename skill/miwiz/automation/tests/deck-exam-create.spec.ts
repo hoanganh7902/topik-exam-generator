@@ -86,7 +86,7 @@ async function addCard(page: Page, c: (typeof cards)[number]) {
   }
   if (process.env.SHOT_EACH === '1') await page.screenshot({ path: path.join(SHOT, `the-${c.cau}-truoc-luu.png`) });
   const [resp] = await Promise.all([
-    page.waitForResponse((r) => r.url().includes('card') && (r.status() === 200 || r.status() === 201), { timeout: 90_000 }),
+    page.waitForResponse((r) => r.url().includes('card') && (r.status() === 200 || r.status() === 201), { timeout: 180_000 }),
     page.locator('button[type="submit"]:has-text("Lưu")').click(),
   ]);
   expect(resp.ok()).toBeTruthy();
@@ -103,13 +103,15 @@ test(`Tạo bộ thẻ đề thi: ${deckName}`, async ({ page }) => {
   if (deckUrl) {
     await page.goto(deckUrl);
     await page.waitForLoadState('networkidle');
+    await page.waitForTimeout(2500);
+    if ((await page.getByText('Bộ thẻ không tồn tại').count()) > 0) throw new Error('Link bộ thẻ sai hoặc đã bị xóa: ' + deckUrl + ' (copy lại link thật từ Miwiz)');
   } else {
     await page.goto('https://miwiz.net/flashcard/my');
     await page.waitForLoadState('networkidle');
     await page.locator('#header-button-add button').click();
     await page.locator('input[name="name"]').fill(deckName);
     await page.locator('button[type="submit"]:has-text("Tạo mới")').click();
-    await page.waitForURL('**/flashcard/deck/**', { timeout: 20_000 });
+    await page.waitForURL('**/flashcard/deck/**', { timeout: 90_000 });
     deckUrl = page.url();
     console.log(`✓ Bộ thẻ "${deckName}" | URL: ${deckUrl}`);
   }

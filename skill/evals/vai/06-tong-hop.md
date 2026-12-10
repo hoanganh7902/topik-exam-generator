@@ -7,7 +7,7 @@
 
 ## Cách gộp
 
-- **Tầng 2:** `b5_merge_tang2.py` so đáp án giải mù với khung. Khớp thì đạt; chắc chắn thấp, có đáp án thứ hai hoặc mơ hồ thì CẢNH BÁO A3; **lệch** thì cần người giải thứ hai (`giai2.json`): cũng lệch là CHẶN A3, khớp khai báo là CẢNH BÁO.
+- **Tầng 2:** `b5_merge_tang2.py` so đáp án giải mù với khung. Khớp thì đạt; chắc chắn thấp, có đáp án thứ hai hoặc mơ hồ thì CẢNH BÁO A3; **lệch** thì CHẶN A3 (vào phiếu sửa; câu được giải mù lại ở lượt sau, không còn người giải thứ hai).
 - **Tầng 3:** `b5_merge_native_review.py` gộp hai người duyệt. Cùng "chấp nhận" thì chấp nhận; cùng "sửa" thì thành lỗi CHẶN gửi bước 4; khác nhau thì bất đồng, vai 05 quyết (đa số 2/3).
 - **CẢNH BÁO còn mở** sau khi gộp: do `canh_bao_mo` của vai 05 quyết (chỉ áp cho mục thật sự còn mở).
 - Chỉ câu **mới hoặc đã sửa** được test lại; câu có dấu vân nội dung không đổi và đã pass một tầng thì không test lại tầng đó. Các kiểm cấp đề luôn chạy lại.

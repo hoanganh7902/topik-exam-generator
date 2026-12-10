@@ -77,7 +77,9 @@ def parse_voice_lines(body):
             out.append(("chuong", ""))
         else:
             loi.append(l)
-    return out, loi
+    # A blank response belongs on the question sheet, never in spoken audio.
+    return [(role, text) for role, text in out
+            if role == "chuong" or text.replace("_", "").strip()], loi
 
 
 def parse_boki(block):

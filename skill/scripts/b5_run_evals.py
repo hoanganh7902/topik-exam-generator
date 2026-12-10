@@ -257,6 +257,16 @@ def tang1(d, root, ma_de):
         for x in nh:
             items.append(issue(x["ma_muc"], x["cau"], x["muc"], x["mo_ta"], 1, x.get("sua")))
         info.append(("Hình thức dòng Nhiễu", f"{sum(x['muc'] == 'CẢNH BÁO' for x in nh)} CẢNH BÁO, {sum(x['muc'] == 'GHI CHÚ' for x in nh)} ghi chú"))
+    # cấu trúc câu sắp xếp và câu chèn (chỉ TOPIK II có hai dạng này): b5_check_mo_ho.py, thêm 2026-12-07
+    if "-T2-" in ma_de:
+        rcm, outm = run("b5_check_mo_ho.py", [ma_de] + extra)
+        nm = 0
+        for l in outm.splitlines():
+            m = re.match(r"CHẶN câu (\d+): (.*)", l)
+            if m:
+                nm += 1
+                items.append(issue("X", int(m.group(1)), "CHẶN", f"cấu trúc câu sắp xếp/chèn: {m.group(2)}", 1))
+        info.append(("Cấu trúc câu sắp xếp, câu chèn", "ĐẠT" if nm == 0 else f"{nm} lỗi CHẶN"))
     return items, info
 
 
@@ -433,7 +443,8 @@ def main():
             st["cau"][str(n)]["pass"]["1"] = not bad
     chan1 = [i for i in items1 if i["muc"] == "CHẶN"]
 
-    # gộp tầng 2, 3 (chỉ khi tầng trước hết CHẶN)
+    # Giữ đủ phát hiện của mọi vai chạy cùng lượt; cổng tầng trước chỉ
+    # chặn việc công nhận pass, không được làm mất kết quả đã nộp.
     items = list(items1)
     scope = {"moi": moi, "bo_qua": bo_qua_all, "tang": {2: None, 3: None}}
     gate_ok = not chan1
@@ -441,19 +452,19 @@ def main():
         f = ftang[t]
         if isinstance(f, list):
             f = {"da_kiem": sorted({x.get("cau") for x in f if x.get("cau") is not None}), "loi": f}
+        checked = set(f.get("da_kiem", []))
+        for x in f.get("loi", []):
+            x["tang"] = t
+            x.setdefault("trang_thai", "mở")
+        st["loi"][str(t)] = [x for x in st["loi"][str(t)] if x.get("cau") not in checked] + f.get("loi", [])
+        for x in st["loi"][str(t)]:
+            x.setdefault("sua", MUC.get(x.get("ma_muc", "X"), MUC["X"])[1])
+        items += st["loi"][str(t)]
         if gate_ok:
-            checked = set(f.get("da_kiem", []))
-            for x in f.get("loi", []):
-                x["tang"] = t
-                x.setdefault("trang_thai", "mở")
-            st["loi"][str(t)] = [x for x in st["loi"][str(t)] if x.get("cau") not in checked] + f.get("loi", [])
             for n in checked:
                 if str(n) in st["cau"]:
                     bad = [x for x in st["loi"][str(t)] if x.get("cau") == n and x["muc"] == "CHẶN"]
                     st["cau"][str(n)]["pass"][str(t)] = not bad
-            for x in st["loi"][str(t)]:
-                x.setdefault("sua", MUC.get(x.get("ma_muc", "X"), MUC["X"])[1])
-            items += st["loi"][str(t)]
             chan_t = [x for x in st["loi"][str(t)] if x["muc"] == "CHẶN"]
             scope["tang"][t] = sorted(n for n in hashes if not st["cau"][str(n)]["pass"][str(t)])
             gate_ok = gate_ok and not chan_t and not scope["tang"][t]

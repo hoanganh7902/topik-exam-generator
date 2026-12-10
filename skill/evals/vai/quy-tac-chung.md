@@ -23,7 +23,7 @@ Các vai mô hình dùng các mô hình hoặc phiên khác nhau.
 5. **Mức lỗi:** CHẶN (đáp án sai hoặc không duy nhất, sai ngữ pháp rõ, vượt trình độ, nội dung cấm hoặc định kiến rõ, thông tin cá nhân thật, tiếng Hàn rất gượng); CẢNH BÁO (còn nghi ngờ); GHI CHÚ (không bắt buộc xử lý). Lỗi CHẶN không được "chấp nhận": chỉ hết khi câu được sửa và kiểm lại.
 6. **Quyết định CẢNH BÁO:** `chấp nhận` kèm lý do cụ thể chỉ khi thật sự chấp nhận được; còn băn khoăn đáng kể thì `sửa`.
 7. **Bất đồng:** đa số 2/3 thắng. Lỗi chỉ một người nêu ở mức CHẶN hoặc CẢNH BÁO thì phải có người phân xử; mức GHI CHÚ của một người thì bỏ qua.
-8. **Lệch đáp án khi giải mù:** giao người giải thứ hai (không biết người đầu chọn gì). Cả hai lệch là CHẶN A3; chỉ người đầu lệch là CẢNH BÁO.
+8. **Lệch đáp án khi giải mù:** CHẶN A3, câu vào phiếu sửa và được giải mù lại ở lượt sau (không còn người giải thứ hai, bỏ 2026-12-07).
 9. **Ghi kết quả JSON UTF-8** đúng lược đồ trong lời giao việc; `da_kiem` liệt kê đủ các câu đã đọc (câu chưa có trong `da_kiem` thì chưa tính là đã kiểm).
 10. **Giới hạn vòng sửa:** tối đa 3 lượt sửa; quá thì dừng và báo người dùng lỗi còn lại, không tự sang bước sau.
 11. **Chỉ test lại câu mới hoặc đã sửa** (dấu vân nội dung); câu không đổi và đã pass một tầng thì không test lại tầng đó.

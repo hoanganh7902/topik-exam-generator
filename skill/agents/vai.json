@@ -5,16 +5,15 @@
       "id": "giai-mu",
       "ten": "evals-giai-mu",
       "file_vai": "skill/evals/vai/02-giai-mu.md",
-      "lenh_giao": ["giai-mu.md", "giai-mu-2.md"],
-      "mo_ta": "Evals vòng 1, vai giải mù. Giải đề TOPIK như thí sinh chỉ từ bản đề mù (không đáp án). Dùng khi b5_round.py đã ghi vong1/luot/giai-mu.md hoặc giai-mu-2.md.",
+      "lenh_giao": ["giai-mu.md"],
+      "mo_ta": "Evals vòng 1, vai giải mù. Giải đề TOPIK như thí sinh chỉ từ bản đề mù (không đáp án). Dùng khi b5_round.py đã ghi vong1/luot/giai-mu.md .",
       "bac": "nhe",
       "cong_cu": ["doc", "ghi"],
       "co_lap": "bắt buộc: ngữ cảnh riêng, chỉ thấy lời giao việc và vong1/ban-mu.md",
       "huong_dan": [
         "Ngoài file lời giao việc, chỉ được đọc đúng MỘT file: exams/pbt/<mã đề>/vong1/ban-mu.md. Không mở file nào khác trong dự án.",
         "Chỉ ghi file JSON kết quả mà lời giao việc chỉ ra. Không sửa đề.",
-        "Không nêu đáp án trong lời trả lời cuối.",
-        "Người giải thứ hai (giai-mu-2) không được biết người đầu chọn gì; dùng mô hình khác nếu có thể."
+        "Không nêu đáp án trong lời trả lời cuối."
       ]
     },
     {

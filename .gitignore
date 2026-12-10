@@ -19,6 +19,9 @@ exams/pbt/*/audio/
 exams/pbt/*/images/_raw/
 exams/pbt/*/vong2/asr/
 
+# khóa tạo ảnh AI (người dùng cho lưu cục bộ 2026-12-05)
+skill/.image.env
+
 # Miwiz automation: không đưa tài khoản và đầu ra chạy lên git
 skill/miwiz/automation/.env
 skill/miwiz/automation/node_modules/
@@ -28,3 +31,4 @@ skill/miwiz/automation/data/decks/*.approved
 # thư mục file cuối đưa người dùng xem (nặng, sinh lại bằng b10_export_output.py)
 ouput/
 exams/pbt/*/vong2/miwiz-anh/
+skill/.pylibs/

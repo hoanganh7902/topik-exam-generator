@@ -8,7 +8,7 @@
   (nghỉ … s) / (nghỉ chọn đáp án … s) / (nghỉ giữa lượt … s)  im lặng        (chuông 딩동댕)  chuông      (nhạc … s)  nhạc mở đầu
 Giữa hai dòng nói liên tiếp: nghỉ giữa lượt (ghi ở đầu tệp) nếu cùng là nam/nữ, 0,6 s nếu là lời dẫn.
 Xuất MP3 44,1 kHz stereo 128 kbps (standard/media-standard.md 1.8) vào exams/pbt/<mã>/audio/<N-NN>.mp3, kèm audio/bao-cao-audio.md
-(thời lượng từng tệp và tổng, so với 40–42 phút). Đoạn đã tổng hợp được lưu ở audio/_cache (chạy lại không tổng hợp lại).
+(thời lượng từng tệp và tổng; TOPIK I không có chuẩn thời lượng bắt buộc từ 2026-12-04, TOPIK II chuẩn 50–62 phút). Đoạn đã tổng hợp được lưu ở audio/_cache (chạy lại không tổng hợp lại).
 Mỗi lần chạy tối đa --gioi-han-giay (mặc định 100 s), tệp đã có và mới hơn de-nhap.md được bỏ qua: chạy lại cùng lệnh tới khi hết.
 Cần: edge-tts (pip install edge-tts), ffmpeg, numpy. Giọng dẫn đề hay lỗi NoAudioReceived lần đầu nên tự thử lại.
 Chuông, nhạc: tự tạo bằng b7_make_signals.py nếu chưa có trong audio/_signals.
@@ -212,7 +212,7 @@ def main():
         sys.exit(2)
     if not a.tep:
         tot = sum(s for _, s in res) / 60
-        rp = [f"# Báo cáo audio: {a.ma_de}", "", f"- Số tệp: {len(res)}", f"- Tổng thời lượng: {tot:.1f} phút (đề thật: TOPIK I 41,8 phút; thời gian làm bài 40 phút; chấp nhận 40–42)", "",
+        rp = [f"# Báo cáo audio: {a.ma_de}", "", f"- Số tệp: {len(res)}", f"- Tổng thời lượng: {tot:.1f} phút (đề thật: TOPIK I 41,8 phút, thời gian làm bài 40 phút; TOPIK I không có chuẩn thời lượng bắt buộc, TOPIK II chuẩn 50–62 phút)", "",
               "| Tệp | Thời lượng (giây) |", "|---|---|"] + [f"| {n} | {s:.1f} |" for n, s in res]
         open(os.path.join(out, "bao-cao-audio.md"), "w", encoding="utf-8").write("\n".join(rp) + "\n")
         print(f"Tổng {tot:.1f} phút; báo cáo: {os.path.join(out, 'bao-cao-audio.md')}")

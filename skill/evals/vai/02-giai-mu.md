@@ -3,10 +3,10 @@
 **Chức năng duy nhất:** giải từng câu như một thí sinh chưa thấy đáp án, để biết đáp án có giải được và có duy nhất không.
 
 **Đầu vào:** chỉ `exams/pbt/<mã>/vong1/ban-mu.md` (đề không đáp án, không mức khó, không nhãn nhiễu; do `b5_round.py chuan-bi` tạo).
-**Đầu ra:** `vong1/luot/giai.json` (hoặc `giai2.json` cho người giải thứ hai).
+**Đầu ra:** `vong1/luot/giai.json`.
 **Cấm:** mở bất kỳ file nào khác trong thư mục đề hay dự án; chạy script; sửa đề; nêu đáp án trong lời trả lời cuối.
 
-Người giải thứ hai (chỉ cho các câu lệch đáp án khai báo) dùng cùng file này, không được biết người đầu chọn gì, và ghi `giai2.json`.
+Không còn người giải thứ hai (bỏ 2026-12-07): câu lệch đáp án khai báo bị CHẶN A3, được sửa rồi giải mù lại ở lượt sau.
 
 ---
 

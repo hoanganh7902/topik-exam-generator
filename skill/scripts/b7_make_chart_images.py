@@ -20,7 +20,7 @@ thì tổng phải bằng 100 (sai lệch quá 0,5 thì dừng, mã thoát 2). B
 vàng nhạt #F4E3A1; chữ #222222; nền trắng; khung #333333), thêm họa tiết để phân biệt được khi in đen trắng. Font Noto Sans CJK KR.
 Xuất PNG RGB đúng WxH vào exams/pbt/<mã>/images/<tên tệp>. Cần: matplotlib, numpy.
 """
-import argparse, glob, os, re, sys
+import argparse, glob, os, re, sys, textwrap
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
@@ -129,7 +129,7 @@ def render(b, out):
     if b["loai"] == "bảng":
         ax = fig.add_axes([0.04, 0.04, 0.92, 0.80 if b["tieu_de"] else 0.92])
         ax.axis("off")
-        head = [""] + b["chuoi"]
+        head = [f"({unit})" if unit else ""] + b["chuoi"]
         cells = [[r[0]] + r[1:] for r in b["rows"]]
         tb = ax.table(cellText=cells, colLabels=head, cellLoc="center", bbox=[0.02, max(0.1, 0.72 - 0.17 * len(cells)), 0.96, min(0.8, 0.17 * (len(cells) + 1))])
         tb.auto_set_font_size(False)
@@ -142,17 +142,25 @@ def render(b, out):
                 c.set_facecolor("#F4E3A1")
                 c.get_text().set_fontweight("bold")
     elif b["loai"] == "tròn":
-        ax = fig.add_axes([0.16, 0.10, 0.68, 0.70 if b["tieu_de"] else 0.8])
+        ax = fig.add_axes([0.24, 0.12, 0.52, 0.70 if b["tieu_de"] else 0.8])
         vals = [float(r[1].replace(",", "")) for r in b["rows"]]
         cols = [COLORS[i % 4] for i in range(len(vals))]
+        label_width = max(4, int(W * .20 / (fs * 100 / 72)))
+        pie_labels = [textwrap.fill(f"{l} {r[1]}{unit}", width=label_width, break_on_hyphens=False)
+                      for l, r in zip(labels, b["rows"])]
         w, _ = ax.pie(vals, colors=cols, startangle=90, counterclock=False, wedgeprops=dict(edgecolor=LINE, linewidth=1.5),
-                      labels=[f"{l} {r[1]}{unit}" for l, r in zip(labels, b["rows"])], textprops=dict(fontsize=fs, color=INK))
+                      labels=pie_labels, textprops=dict(fontsize=fs, color=INK))
         for k, wd in enumerate(w):
             wd.set_hatch(HATCH[k % 4])
         ax.set_aspect("equal")
     else:
         ns = len(b["chuoi"])
         bottom = 0.11 + (0.07 if b["ngang"] else 0) + (0.09 if ns > 1 else 0)
+        label_width = max(3, int(W * .86 / len(labels) / (fs * 100 / 72) * .85))
+        tick_labels = [textwrap.fill(l, width=label_width, break_on_hyphens=False) for l in labels]
+        label_height = max(t.count("\n") + 1 for t in tick_labels) * fs * 100 / 72 * 1.2
+        bottom = max(bottom, (label_height + (fs * 1.8 if b["ngang"] else 10)
+                              + (fs * 1.8 if ns > 1 else 0) + 16) / H)
         top = 0.84 if b["tieu_de"] else 0.94
         ax = fig.add_axes([0.11, bottom, 0.86, top - bottom - (0.04 if (b["doc"] or unit) else 0)])
         data = np.array([[float(v.replace(",", "")) for v in r[1:]] for r in b["rows"]])
@@ -171,7 +179,7 @@ def render(b, out):
                 for xi, v in zip(x, data[:, k]):
                     ax.annotate(f"{v:g}", (xi, v), textcoords="offset points", xytext=(0, 8), ha="center", fontsize=fs * .8, color=INK)
         ax.set_xticks(x)
-        ax.set_xticklabels(labels, fontsize=fs, color=INK)
+        ax.set_xticklabels(tick_labels, fontsize=fs, color=INK)
         ax.tick_params(axis="y", labelsize=fs * .85, colors=INK)
         ax.set_ylim(0, data.max() * 1.18)
         ax.yaxis.grid(True, color="#BBBBBB", linewidth=0.8)
@@ -180,7 +188,7 @@ def render(b, out):
             ax.spines[sp].set_visible(False)
         for sp in ("left", "bottom"):
             ax.spines[sp].set_color(LINE)
-        yl = b["doc"] or (f"({unit})" if unit else "")
+        yl = b["doc"] + (f" ({unit})" if unit else "") if b["doc"] else (f"({unit})" if unit else "")
         if yl:
             ax.text(0, 1.03, yl, transform=ax.transAxes, fontsize=fs * .9, color=INK, ha="left", va="bottom")
         if b["ngang"]:

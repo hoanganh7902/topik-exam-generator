@@ -16,7 +16,7 @@ Hiện áp dụng cho **PBT TOPIK I** (TOPIK II thêm mục riêng khi làm).
 | 2. Mô hình | người đọc (`vai/03-doc-noi-dung.md`), kèm một mô hình khác giải mù (`vai/02-giai-mu.md`) | mọi mục ghi [M] | hết lỗi mức CHẶN |
 | 3. Người bản ngữ | **người duyệt ảo** (hai mô hình đóng vai giáo viên bản ngữ, người thứ ba phân xử) hoặc giáo viên thật | các mục ghi [N] và duyệt toàn đề | người duyệt làm đúng nguyên tắc và báo đạt (không bắt buộc chữ ký, người dùng chốt 2026-12-01) |
 
-Ba tầng chạy **cùng một đợt** (`b5_round.py`): tầng 1 chạy ngay đầu lượt, các vai mô hình chạy song song; không đợi tầng trước xong mới chạy tầng sau. Sửa lỗi chỉ trên **các câu lỗi**, rồi chạy lại lượt đó chỉ cho câu mới hoặc đã sửa. Tối đa 3 lượt sửa; quá thì dừng và báo lỗi còn lại. Lỗi CHẶN của bất kỳ tầng nào đều chặn SẴN SÀNG.
+Ba tầng chạy **cùng một đợt** (`b5_round.py`): tầng 1 chạy ngay đầu lượt, các vai mô hình chạy theo hai đợt, mỗi đợt tối đa 2 agent cùng lúc (từ 2026-12-08, `skill/soan-song-song.md` mục 5); không đợi tầng trước xong mới chạy tầng sau. Sửa lỗi chỉ trên **các câu lỗi**, rồi chạy lại lượt đó chỉ cho câu mới hoặc đã sửa. Tối đa 3 lượt sửa; quá thì dừng và báo lỗi còn lại. Lỗi CHẶN của bất kỳ tầng nào đều chặn SẴN SÀNG.
 
 ### 0.2 Mức lỗi
 
@@ -83,7 +83,7 @@ Ký hiệu cách kiểm: **[S]** script, **[M]** mô hình, **[N]** người b�
 
 ### A.1 Cách giải độc lập (A3)
 
-Tạo một bản đề sạch: bỏ đáp án khai báo trong tiêu đề câu, bỏ dòng "Nhiễu:", bỏ cột khung, bỏ ghi chú soạn. Giữ nội dung câu, kịch bản voice (để mô hình "nghe" bằng chữ) và mô tả ảnh. Giao cho **một mô hình khác, không biết đáp án**, yêu cầu với mỗi câu: đáp án chọn, mức chắc chắn (cao, vừa, thấp), có phương án thứ hai cũng đúng được không, và câu nào mơ hồ. So với đáp án khai báo: lệch thì CHẶN; mức chắc chắn thấp hoặc có phương án thứ hai thì CẢNH BÁO. Với câu lệch, nhờ mô hình giải thứ hai độc lập trước khi kết luận lỗi ở đề hay ở mô hình giải. Câu chọn tranh chỉ giải được trên mô tả ảnh; ghi rõ đây là giải trên mô tả.
+Tạo một bản đề sạch: bỏ đáp án khai báo trong tiêu đề câu, bỏ dòng "Nhiễu:", bỏ cột khung, bỏ ghi chú soạn. Giữ nội dung câu, kịch bản voice (để mô hình "nghe" bằng chữ) và mô tả ảnh. Giao cho **một mô hình khác, không biết đáp án**, yêu cầu với mỗi câu: đáp án chọn, mức chắc chắn (cao, vừa, thấp), có phương án thứ hai cũng đúng được không, và câu nào mơ hồ. So với đáp án khai báo: lệch thì CHẶN; mức chắc chắn thấp hoặc có phương án thứ hai thì CẢNH BÁO. Câu lệch là CHẶN A3: sửa (đáp án hoặc làm rõ phương án), rồi giải mù lại ở lượt sau; không còn người giải thứ hai (bỏ 2026-12-07). Câu chọn tranh chỉ giải được trên mô tả ảnh; ghi rõ đây là giải trên mô tả.
 
 ## B. Phạm vi kiến thức
 

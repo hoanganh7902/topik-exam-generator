@@ -154,7 +154,7 @@ def render(b, out):
                 return "send"
             if "bong bóng" in p:
                 return "bub"
-            if "trên cùng" in p or "thanh tiêu đề" in p:
+            if "trên cùng" in p or "thanh tiêu đề" in p or (p == "trên" and x["size"] == "tiêu đề"):
                 return "bar"
             if "thân thư" not in p and re.search(r"dòng \d", p) and not ("góc dưới" in p or "dưới cùng" in p):
                 return "send"  # "dòng N" không thuộc thân thư = trường thông tin (người gửi, tiêu đề...)
@@ -170,7 +170,8 @@ def render(b, out):
             h += sum(sz(x["size"]) + gap + 8 for x in grp["send"])
             if grp["send"] and grp["body"]:
                 h += int(16 * s)
-            h += sum(sz(x["size"]) + gap for x in grp["body"])
+            h += sum(len(wrap(d, x["text"], font(sz(x["size"]), x["bold"]), W - 2 * pad))
+                     * (sz(x["size"]) + gap) for x in grp["body"])
             if grp["bub"]:
                 bf0 = font(sz("thân"), False)
                 n0 = sum(len(wrap(d, x["text"], bf0, W - 2 * pad - 60)) for x in grp["bub"])
@@ -178,6 +179,8 @@ def render(b, out):
             h += sum(sz(x["size"]) + 14 for x in grp["foot"])
             if h <= H - pad // 2:
                 break
+        if h > H - pad // 2:
+            raise ValueError(f"{b['tep']}: văn bản không vừa khung, cần tăng kích thước hoặc chia bố cục")
         sz = lambda k: max(18, int(SIZE.get(k, 42) * s))
         gap = max(6, int(14 * s))
         bar_h = int(96 * s)
@@ -195,12 +198,15 @@ def render(b, out):
             d.line([pad, y, W - pad, y], fill=LINE, width=2)
             y += int(16 * s)
         for x in grp["body"]:
-            f = fit(d, x["text"], sz(x["size"]), x["bold"], W - 2 * pad)
-            d.text((pad, y), x["text"], font=f, fill=INK)
-            if x["ul"]:
-                w = d.textlength(x["text"], font=f)
-                d.line([pad, y + f.size * 1.15, pad + w, y + f.size * 1.15], fill=INK, width=2)
-            y += sz(x["size"]) + gap
+            f = font(sz(x["size"]), x["bold"])
+            for line in wrap(d, x["text"], f, W - 2 * pad):
+                if d.textlength(line, font=f) > W - 2 * pad:
+                    raise ValueError(f"{b['tep']}: một từ dài hơn vùng chữ")
+                d.text((pad, y), line, font=f, fill=INK)
+                if x["ul"]:
+                    w = d.textlength(line, font=f)
+                    d.line([pad, y + f.size * 1.15, pad + w, y + f.size * 1.15], fill=INK, width=2)
+                y += sz(x["size"]) + gap
             drawn += 1
         if grp["bub"]:
             bf = font(sz("thân"), False)

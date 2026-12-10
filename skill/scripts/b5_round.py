@@ -7,12 +7,12 @@
 
 chuan-bi: chạy tầng 1 (b5_run_evals.py), xác định câu MỚI hoặc ĐÃ SỬA cần test (câu đã pass và không đổi thì không test lại),
   dựng bản mù và gói duyệt, rồi ghi lời giao việc ĐÃ ĐIỀN BIẾN từ file vai trong skill/evals/vai/ vào exams/pbt/<mã>/vong1/luot/:
-    giai-mu.md  doc.md  duyet-A.md  duyet-B.md        (đợt 1: giao cùng lúc bốn agent)
+    giai-mu.md  doc.md  duyet-A.md  duyet-B.md        (đợt 1: giao bốn vai, tối đa 2 agent cùng lúc)
   Lượt cũ trong vong1/luot/ được chuyển vào vong1/da-xu-ly/luot-<giờ>/.
-gom: gộp kết quả trong vong1/luot/ (giai.json, doc.json, a.json, b.json; giai2.json, c.json nếu có) vào tầng 2, tầng 3, rồi chạy
+gom: gộp kết quả trong vong1/luot/ (giai.json, doc.json, a.json, b.json; c.json nếu có) vào tầng 2, tầng 3, rồi chạy
   b5_run_evals.py --chi-tong-hop. Nếu còn việc phải quyết thì ghi lời giao việc đợt 2:
-    giai-mu-2.md (câu lệch đáp án khai báo)   phan-xu.md (bất đồng giữa hai người duyệt, CẢNH BÁO còn mở)
-  rồi chạy lại gom sau khi có giai2.json, c.json. Gom chạy lại nhiều lần được (nhớ phần đã gộp ở luot/trang-thai-luot.json).
+    phan-xu.md (bất đồng giữa hai người duyệt, CẢNH BÁO còn mở)
+  rồi chạy lại gom sau khi có c.json. (Câu giải mù lệch đáp án khai báo là CHẶN A3 và vào phiếu sửa; không còn người giải thứ hai.) Gom chạy lại nhiều lần được (nhớ phần đã gộp ở luot/trang-thai-luot.json).
 Vai và quy tắc: skill/evals/vai/00-dieu-phoi.md, quy-tac-chung.md.
 """
 import argparse, datetime, json, os, re, shutil, subprocess, sys
@@ -265,7 +265,7 @@ def chuan_bi(a):
         ("duyet-B.md", "04-duyet-ban-ngu.md", dict(CAU_DUYET=fmt(s3b), GHI_CHU_MU=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/mu-B.md",
                                                   KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/b.json"), "b.json"),
     ]
-    print(f"\nĐợt 1: giao cùng lúc {len(jobs)} agent (mô hình khác nhau), mỗi agent nhận đúng một file, không thêm bớt:")
+    print(f"\nĐợt 1: giao {len(jobs)} agent (mô hình khác nhau), TỐI ĐA 2 agent cùng lúc (giải mù + đọc, rồi duyệt A + duyệt B; xem soan-song-song.md mục 5), mỗi agent nhận đúng một file, không thêm bớt:")
     for out_name, role, kw, res in jobs:
         if (role.startswith("02") or role.startswith("03")) and not s2:
             continue
@@ -313,21 +313,10 @@ def gom(a):
     if not ts["tang2"]:
         if has("giai.json") and has("doc.json"):
             args = [a.ma_de, "--doc", f("doc.json"), "--giai", f("giai.json")] + extra
-            if has("giai2.json"):
-                args += ["--giai2", f("giai2.json")]
             rc, out = run("b5_merge_tang2.py", args)
             if rc == 0:
                 ts["tang2"] = True
                 tin.append("Tầng 2: " + out.splitlines()[-1])
-            elif rc == 3:
-                lai = load_json(os.path.join(vd, "can-giai-lai.json"), [])
-                cau = [x["cau"] for x in lai]
-                rc2, out2 = run("b5_make_blind_copy.py", [a.ma_de, "--cau", ",".join(map(str, cau))] + extra)
-                open(f("giai-mu-2.md"), "w", encoding="utf-8").write(
-                    fill(role_body("02-giai-mu.md"), **base, CAU_GIAI=fmt(cau),
-                         KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/giai2.json"))
-                wave2.append(f"giai-mu-2.md (người giải thứ hai, câu {fmt(cau)}) -> giai2.json")
-                tin.append(f"Tầng 2: {len(cau)} câu giải lệch đáp án khai báo, cần người giải thứ hai.")
             else:
                 sys.exit("Gộp tầng 2 lỗi:\n" + out)
         else:
@@ -415,7 +404,7 @@ def gom(a):
     print("\n".join(tin))
     print(conclusion(d))
     if wave2:
-        print("\nĐợt 2: giao cùng lúc:")
+        print("\nĐợt 2: giao (tối đa 2 agent cùng lúc):")
         for w in wave2:
             print("  - vong1/luot/" + w)
         print(f"Rồi chạy lại: python3 skill/scripts/b5_round.py gom {a.ma_de}")
@@ -427,7 +416,7 @@ def gom(a):
             open(f("sua-loi.md"), "w", encoding="utf-8").write(
                 fill(role_body("07-sua-loi.md"), **base, CHAN=txt_s(chan_s), CANH_BAO=txt_s(canh_s), KHONG_SUA=txt_s(ok_s[:30]) if ok_s else "(không có)"))
             print(f"Đã có {len(chan_s)} lỗi CHẶN: lời giao việc sửa lỗi dựng sẵn ở vong1/luot/sua-loi.md (vai 07), có thể giao ngay, không cần chờ phân xử.")
-    elif "ĐẠT EVALS VÒNG 1" in conclusion(d):
+    elif "ĐẠT EVALS VÒNG 1" in conclusion(d) and "CHƯA ĐẠT" not in conclusion(d):
         print("Đạt evals vòng 1: sang bước 7 (tạo audio, ảnh), không cần người dùng duyệt.")
     else:
         chan, canh = phieu_sua(d)
@@ -451,6 +440,11 @@ def main():
     a = ap.parse_args()
     a.root = os.path.normpath(a.so_de or os.path.join(ROOT, "exams", "pbt"))
     (chuan_bi if a.lenh == "chuan-bi" else gom)(a)
+    try:  # ghi giờ để đo thời gian từng lượt; lỗi ghi log không được làm hỏng lượt evals
+        import ghi_gio
+        ghi_gio.ghi(a.ma_de, "evals-" + a.lenh, a.root)
+    except Exception:
+        pass
 
 
 if __name__ == "__main__":

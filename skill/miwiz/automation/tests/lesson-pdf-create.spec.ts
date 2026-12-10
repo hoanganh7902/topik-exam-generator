@@ -27,7 +27,7 @@ const DRY = process.env.LESSON_DRY === '1';
 const URL_EXIST = process.env.LESSON_URL;
 const SHOT = process.env.LESSON_SHOT_DIR ?? 'outputs';
 /** Cấu trúc tiêu đề bài học của đề thi (người dùng chốt 2026-12-02): "[Mã đề] Đề tham khảo số N - <tiêu đề trong đề thi PDF>". */
-const TITLE_RE = /^\[PBT-T[12]-\d{4}\] Đề tham khảo số \d+ - \S.* - (Nghe \+ Đọc|Nghe \+ Viết|Đọc)$/;   // kỹ năng ở cuối tiêu đề (2026-12-04)
+const TITLE_RE = /^(\[PBT-T1-\d{4}\] Đề tham khảo số \d+ - \S.*|\[PBT-T2-\d{4}\] Đề tham khảo số \d+ - \S.* - (Nghe \+ Viết|Đọc))$/;   // TOPIK I không hậu tố; TOPIK II hậu tố kỹ năng ở cuối (2026-12-04)
 const TITLE_BASE = (t: string) => t.replace(/ - (Nghe \+ Đọc|Nghe \+ Viết|Đọc)$/, '');
 const ATTACH = (process.env.LESSON_ATTACH ?? '').split(',').map((x) => x.trim()).filter(Boolean);
 
@@ -55,8 +55,13 @@ async function attachFiles(page: import('@playwright/test').Page) {
   const counter = page.getByText(/Thêm file \(\d+\/10\)/).first();
   await counter.waitFor({ timeout: 15_000 });
   const before = Number(((await counter.innerText()).match(/\((\d+)\//) ?? [])[1] ?? 0);
-  await page.locator('input[type="file"][multiple]').first().setInputFiles(ATTACH.map((f) => path.resolve(f)));
-  await expect(page.getByText(`Thêm file (${before + ATTACH.length}/10)`)).toBeVisible({ timeout: 90_000 });
+  // Tải từng tệp để Miwiz không gán cùng nội dung cho nhiều tên tệp.
+  for (const [i, file] of ATTACH.entries()) {
+    await page.locator('input[type="file"][multiple]').first().setInputFiles(path.resolve(file));
+    await expect(page.getByText(`Thêm file (${before + i + 1}/10)`)).toBeVisible({ timeout: 90_000 });
+    await page.waitForLoadState('networkidle');
+    await page.waitForTimeout(2000);
+  }
   console.log(`✓ Đã thêm ${ATTACH.length} tệp đính kèm (${before} → ${before + ATTACH.length}/10)`);
   await page.waitForTimeout(2000);
 }

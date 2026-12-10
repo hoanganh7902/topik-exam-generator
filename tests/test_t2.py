@@ -185,11 +185,57 @@ class TestPdfT2(unittest.TestCase):
             self.assertNotIn("쓰기", doc.split("\n")[0])
             ans = subprocess.run(["pdftotext", os.path.join(pdf, "dap-an-nghe-viet.pdf"), "-"], capture_output=True, text=True).stdout
             self.assertIn("줄어들고 있다", ans)
+            self.assertIn("채점 기준", ans)
+            self.assertIn("12-13×2", ans)
+            self.assertNotIn("standard/pbt/PBT-standard.md", ans)
             ans2 = subprocess.run(["pdftotext", os.path.join(pdf, "dap-an-doc.pdf"), "-"], capture_output=True, text=True).stdout
             self.assertNotIn("줄어들고 있다", ans2)
 
 
 class TestDeckT2(unittest.TestCase):
+    def test_do_thi_don_gan_cau_hoi_bon_do_thi_van_la_bon_dap_an_anh(self):
+        import json, shutil
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as tmp:
+            d = tao_de(tmp, "한국어 " * 60)
+            draft_path = os.path.join(d, "de-nhap.md")
+            draft = open(draft_path, encoding="utf-8").read()
+            images = os.path.join(d, "images")
+            os.makedirs(images)
+            charts = "## Nhóm 3\n### câu 3 (2점; dễ; đáp án ①)\n① (đồ thị ①) ② (đồ thị ②) ③ (đồ thị ③) ④ (đồ thị ④)\n"
+            charts += "```\n[VOICE | câu 3]\n여자 : 안내입니다.\n```\n"
+            for i in range(1, 5):
+                charts += f"```\n[HÌNH | câu 3 | loại E | tệp 3_{i}.png | 100x60 px]\n```\n"
+                Image.new("RGB", (100, 60), "white").save(os.path.join(images, f"3_{i}.png"))
+            draft = draft.replace("# PHẦN NGHE\n", "# PHẦN NGHE\n" + charts)
+            draft = draft.replace("저는 어제 친구를 ( ).", "저는 어제 친구를 ( ).\n```\n[HÌNH | câu 55 | loại E | tệp 55.png | 100x60 px]\n```\n")
+            Image.new("RGB", (100, 60), "white").save(os.path.join(images, "55.png"))
+            with open(draft_path, "w", encoding="utf-8") as f:
+                f.write(draft)
+            rows = khung_rows() + [dict(khung_rows()[0], so_cau="3", so_cau_de="3", dap_an_dung="①")]
+            with open(os.path.join(d, "khung.tsv"), "w", encoding="utf-8", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=COLS, delimiter="\t"); w.writeheader(); w.writerows(rows)
+            subprocess.run([sys.executable, os.path.join(SCRIPTS, "b8_build_pdf.py"), "PBT-T2-9999", "--so-de", tmp], check=True, capture_output=True)
+            text = subprocess.run(["pdftotext", "-layout", os.path.join(d, "pdf", "de-thi-nghe-viet.pdf"), "-"], capture_output=True, text=True).stdout
+            import re
+            q3 = re.search(r"(?ms)^\s*3\.\s*(.*?)(?=^\s*4\.)", text)
+            self.assertIsNotNone(q3, text)
+            self.assertTrue(all(mark in q3.group(1) for mark in "①②③④"), q3.group(1))
+            self.assertNotIn("đồ thị", q3.group(1))
+            out = os.path.join(tmp, "out"); dest = os.path.join(out, "PBT-T2-9999")
+            shutil.copytree(images, os.path.join(dest, "anh")); os.makedirs(os.path.join(dest, "voice"))
+            for n in (3, 4):
+                with open(os.path.join(dest, "voice", f"2-{n:02d}.mp3"), "wb") as f: f.write(b"x")
+            r = subprocess.run([sys.executable, os.path.join(SCRIPTS, "b10_build_deck.py"), "PBT-T2-9999", "--so-de", tmp, "--ouput", out], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            nghe = json.load(open(os.path.join(dest, "bo-the-nghe.json"), encoding="utf-8"))["cards"]
+            doc = json.load(open(os.path.join(dest, "bo-the-doc.json"), encoding="utf-8"))["cards"]
+            self.assertEqual(nghe[0]["type"], 8)
+            self.assertEqual([a["image"] for a in nghe[0]["answers"]], [f"anh/3_{i}.png" for i in range(1, 5)])
+            self.assertEqual(doc[0]["type"], 2)
+            self.assertEqual(len(doc[0]["answers"]), 4)
+            self.assertEqual(doc[0]["image"], "anh/55.png")
+
     def test_ba_bo_the(self):
         import json
         with tempfile.TemporaryDirectory() as tmp:

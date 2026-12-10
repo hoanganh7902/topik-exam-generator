@@ -29,6 +29,29 @@ import t2num as T2  # noqa: E402
 CIRC = "①②③④"
 
 
+def shared_picture_sources(groups, explicit, loai):
+    """Thông báo TOPIK I 63–64 dùng chung ảnh, dù khối ảnh đặt trong câu 63."""
+    result = dict(explicit)
+    if loai == "T1":
+        for group in groups:
+            if group["a"] == 63 and group["b"] == 64:
+                result.setdefault(64, 63)
+    return result
+
+
+def listening_source(group, item):
+    """Nguồn audio của câu thứ hai có thể nằm trong câu đầu của cặp."""
+    if item["voice"]:
+        return item["n"], item["voice"]
+    if group.get("voice_g"):
+        return group["a"], group["voice_g"]
+    if group["b"] == group["a"] + 1 and len(group["items"]) == 2:
+        first = group["items"][0]
+        if first["voice"]:
+            return first["n"], first["voice"]
+    return item["n"], []
+
+
 def lines_of(g, c):
     q = []
     if g["lenh"]:
@@ -44,28 +67,36 @@ def lines_of(g, c):
         q.append("\n".join(g["passage"]))
     q.append(f"{c['n']}." + (f" {c['lenh']}" if c["lenh"] else ""))
     q += c["stem"]
-    return re.sub(r"</?u>", "", "\n".join(x for x in q if x is not None))
+    text = "\n".join(x for x in q if x is not None)
+    # <보기> viết cùng dòng với câu mẫu có thể được parser đưa vào passage.
+    # Dòng phương án mẫu vẫn phải nằm ngoài câu hỏi, bất kể được phân loại ở đâu.
+    text = "\n".join(line for line in text.splitlines() if not (
+        re.match(r"^[ \t]*[①②③④❶❷❸❹]", line) and len(B.OPT.findall(line)) >= 2
+    ))
+    return re.sub(r"</?u>", "", text)
 
 
 def hinh_thanh_chu(raw, n):
     """Nội dung chữ của các khối [HÌNH | câu n ...] trong phần Viết: lớp chữ (loại D) hoặc tiêu đề + số liệu (loại E)."""
     seg = raw.split("# PHẦN VIẾT", 1)[-1].split("# PHẦN ĐỌC", 1)[0]
+    import b7_make_text_images as TextImages
+    import b7_make_chart_images as Charts
     out = []
-    for m in re.finditer(r"```\n\[HÌNH \| câu %d \| loại ([A-E])[^\n]*\n(.*?)\n```" % n, seg, re.S):
-        loai, body = m.group(1), m.group(2)
-        if loai in "BCD":
-            out += [re.match(r'\s*\[\d+\]\s*"(.*?)"', l).group(1) for l in body.splitlines() if re.match(r'\s*\[\d+\]\s*"', l)]
-        elif loai == "E":
-            tt = re.search(r"Tiêu đề:\s*(.+)", body)
-            ch = re.search(r"Chuỗi:\s*(.+)", body)
-            if tt:
-                out.append(tt.group(1).strip())
-            if ch:
-                out.append("(" + ch.group(1).strip() + ")")
-            sl = re.search(r"Số liệu:\n((?:[ \t]+.+\n?)+)", body)
-            if sl:
-                out += [x.strip() for x in sl.group(1).splitlines() if x.strip()]
-            out.append("")
+    # Dùng cùng bộ đọc với bước dựng ảnh: khối có hoặc không có hàng rào Markdown đều hợp lệ.
+    for block in TextImages.parse(seg):
+        if block["cau"] == n:
+            out += [layer["text"] for layer in block["layers"]]
+    for block in Charts.parse(seg):
+        if block["cau"] != n:
+            continue
+        if block["tieu_de"]:
+            out.append(block["tieu_de"])
+        if block["don_vi"]:
+            out.append("단위: " + block["don_vi"])
+        if block["chuoi"]:
+            out.append("(" + " | ".join(block["chuoi"]) + ")")
+        out += [" | ".join(row) for row in block["rows"]]
+        out.append("")
     return "\n".join(out).strip()
 
 
@@ -94,6 +125,7 @@ def main():
     for m in re.finditer(r"Hình dùng chung câu (\d+)\s*[–-]\s*(\d+)", raw):
         for k in range(int(m.group(1)) + 1, int(m.group(2)) + 1):
             chung[k] = int(m.group(1))     # số câu như viết trong de-nhap.md (TOPIK II: số phẳng), khớp khóa kk(c)
+    chung = shared_picture_sources(groups, chung, loai)
     own = {kk(c): c["imgs"] for g in groups for c in g["items"]}
     khung = T2.load_khung(os.path.join(d, "khung.tsv"), loai)
     titles = ({"nghe": TT.title_of(a.ma_de, root, "nghe-viet", False), "viet": TT.title_of(a.ma_de, root, "nghe-viet", False), "doc": TT.title_of(a.ma_de, root, "doc", False)}
@@ -107,7 +139,10 @@ def main():
                 front = lines_of(g, c)
                 if c["imgs"] or g["imgs"]:
                     # thẻ loại 1 không đính kèm ảnh: đưa nội dung chữ/số liệu của hình vào mặt trước
-                    front += "\n" + hinh_thanh_chu(raw_viet, n)
+                    image_text = hinh_thanh_chu(raw_viet, n)
+                    if not image_text:
+                        loi.append(f"Viết {n}: chưa chuyển được nội dung hình thành chữ cho mặt trước")
+                    front += "\n" + image_text
                 back = "Đáp án mẫu:\n" + "\n".join(c["mau"])
                 if c["y"]:
                     back += "\n\nÝ chính:\n" + "\n".join("- " + x for x in c["y"])
@@ -126,11 +161,8 @@ def main():
             card = {"cau": n, "_k": key_c, "diem": c["diem"]}
             # audio (câu Nghe)
             if pt(c) == "nghe":
-                tr = n
-                if n != g["a"] and g.get("voice_g"):
-                    tr = g["a"]
+                tr, script = listening_source(g, c)
                 card["audio"] = f"voice/{pre}-{tr:02d}.mp3"
-                script = c["voice"] or g.get("voice_g", [])
                 gi = "Đáp án đúng: " + c["dap_an"]
                 sc = " / ".join(x.strip() for x in script if x.strip())
                 card["giai_thich"] = gi + (f". Script: {sc}" if sc else "")
@@ -142,7 +174,7 @@ def main():
             else:
                 card.update(type=2, question=lines_of(g, c))
                 card["answers"] = [{"text": t, "correct": k == ans_i} for k, (_, t) in enumerate(c["opts"])]
-                im = [i for i in (c["imgs"] or g["imgs"] or (own.get(chung[key_c], []) if key_c in chung else [])) if i["loai"] in "BCD"]
+                im = [i for i in (c["imgs"] or g["imgs"] or (own.get(chung[key_c], []) if key_c in chung else [])) if i["loai"] in "BCDE"]
                 if im:
                     card["image"] = f"anh/{im[0]['tep']}"
             for k in ("audio", "image"):

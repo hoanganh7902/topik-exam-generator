@@ -46,5 +46,5 @@ Khi `bo-the-nghe.json` hoặc `bo-the-doc.json` được sinh lại và câu h�
 
 **Thư mục file cuối (người dùng tách 2026-12-03):** `ouput/Topik1/<mã đề>/` và `ouput/Topik2/<mã đề>/` (b10_export_output, b10_build_deck, b9 dùng sẵn; đường dẫn trong lệnh Playwright ở trên đổi `ouput/<mã đề>` thành `ouput/Topik2/<mã đề>`).
 
-**Chạy trọn bộ T2:** `bash skill/miwiz/day-t2-len-miwiz.sh PBT-T2-0001` trên máy người dùng (chủ đề "Đề thi TOPIK 2" trong Tiếng Hàn mỗi ngày, ba bộ thẻ, hai bài Công khai, gắn thẻ, đặt lại chế độ hiển thị). Chưa chạy; bộ Viết dùng `flashcard-create.spec.ts` (thẻ loại 1, mặt trước có nội dung chữ/số liệu của hình vì loại 1 không đính kèm ảnh). Nghe câu 3 (4 đồ thị loại E) là thẻ loại 8 như câu chọn tranh.
+**Chạy trọn bộ T2:** `bash skill/miwiz/day-lo-t2-len-miwiz.sh PBT-T2-0001` (từ 2026-12-08; script cũ day-t2-len-miwiz.sh đã bỏ) trên máy người dùng (chủ đề "Đề thi TOPIK 2" trong Tiếng Hàn mỗi ngày, ba bộ thẻ, hai bài Công khai, gắn thẻ, đặt lại chế độ hiển thị). Chưa chạy; bộ Viết dùng `flashcard-create.spec.ts` (thẻ loại 1, mặt trước có nội dung chữ/số liệu của hình vì loại 1 không đính kèm ảnh). Nghe câu 3 (4 đồ thị loại E) là thẻ loại 8 như câu chọn tranh.
 

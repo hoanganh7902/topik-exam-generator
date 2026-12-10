@@ -30,7 +30,7 @@ Lõi mang đi được nguyên vẹn là `vai/*.md`, các script Python và dữ
 
 1. **Ứng dụng có agent riêng và đọc/ghi file** (như Claude Code): `python3 skill/scripts/b5_export_agents.py claude-code --model-map nhe=…,manh=…,khac=…` sinh file agent từ `skill/agents/vai.json` (nguồn trung lập; đổi tên mô hình theo ứng dụng bằng `--model-map`). Định dạng khác: thêm một hàm vào `BO_XUAT` của script, hoặc dùng `json` để có dữ liệu thô viết bộ chuyển đổi.
 2. **Ứng dụng có agent hoặc cuộc hội thoại riêng nhưng không có định dạng file agent:** `b5_export_agents.py markdown` sinh hướng dẫn hệ thống dạng Markdown thuần cho từng vai; lời giao việc trong `vong1/luot/` là prompt hoàn chỉnh.
-3. **Ứng dụng không đọc/ghi được file** (chỉ có khung chat): chạy `b5_round.py chuan-bi <mã> --noi-tuyen` (và `gom <mã> --noi-tuyen`). Mỗi lời giao việc đính sẵn nội dung cần đọc ở phụ lục, và hướng dẫn in JSON trong khối code. Dán lời giao việc vào một cuộc hội thoại mới cho mỗi vai, lưu JSON trả về đúng tên file ở `vong1/luot/` (`giai.json`, `doc.json`, `a.json`, `b.json`, `giai2.json`, `c.json`), rồi chạy `gom`.
+3. **Ứng dụng không đọc/ghi được file** (chỉ có khung chat): chạy `b5_round.py chuan-bi <mã> --noi-tuyen` (và `gom <mã> --noi-tuyen`). Mỗi lời giao việc đính sẵn nội dung cần đọc ở phụ lục, và hướng dẫn in JSON trong khối code. Dán lời giao việc vào một cuộc hội thoại mới cho mỗi vai, lưu JSON trả về đúng tên file ở `vong1/luot/` (`giai.json`, `doc.json`, `a.json`, `b.json`, `c.json`), rồi chạy `gom`.
 
 Yêu cầu tối thiểu để giữ đúng chất lượng: mỗi vai chạy trong **ngữ cảnh riêng** (giải mù không thấy gì ngoài bản mù; hai bản duyệt không thấy nhau; phân xử dùng mô hình khác), và máy chạy được Python 3 (tầng 1 cần `kiwipiepy`).
 
@@ -67,7 +67,7 @@ python3 skill/scripts/b5_round.py chuan-bi <mã đề>
 
 Script chạy tầng 1, xác định câu **mới hoặc đã sửa** cần test (câu đã pass và không đổi nội dung thì không test lại), dựng bản mù, gói duyệt, và ghi sẵn lời giao việc đã điền vào `exams/pbt/<mã>/vong1/luot/`: `giai-mu.md`, `doc.md`, `duyet-A.md`, `duyet-B.md`. Nó in bảng việc cần giao.
 
-**Bước 2. Đợt 1: giao bốn vai cùng lúc** (bốn agent chạy song song, mỗi agent nhận đúng một file lời giao việc trong `vong1/luot/`, không thêm bớt): giải mù, đọc nội dung, duyệt bản ngữ A, duyệt bản ngữ B. Mỗi vai ghi file JSON kết quả vào `vong1/luot/` như lời giao việc ghi.
+**Bước 2. Đợt 1: giao bốn vai thành hai đợt, mỗi đợt 2 agent cùng lúc** (mỗi agent nhận đúng một file lời giao việc trong `vong1/luot/`, không thêm bớt; đợt sau chỉ giao khi đợt trước đã nộp; từ 2026-12-08 để không vượt hạn mức yêu cầu mỗi phút, xem `skill/soan-song-song.md` mục 5): đợt A giải mù + đọc nội dung, đợt B duyệt bản ngữ A + duyệt bản ngữ B. Vẫn đủ bốn vai, không bỏ hay gộp vai nào. Mỗi vai ghi file JSON kết quả vào `vong1/luot/` như lời giao việc ghi. Gặp 429 thì chờ 60 giây rồi chạy lại đúng lệnh, tối đa 3 lần, không giao lại cho agent khác.
 
 **Bước 3. Gom kết quả** (máy):
 
@@ -75,9 +75,9 @@ Script chạy tầng 1, xác định câu **mới hoặc đã sửa** cần test
 python3 skill/scripts/b5_round.py gom <mã đề>
 ```
 
-Script gộp tầng 2 và tầng 3, cập nhật báo cáo `bao-cao-vong1.md`, và nếu còn việc cần quyết thì ghi sẵn lời giao việc đợt 2 (`giai-mu-2.md` khi có câu lệch đáp án, `phan-xu.md` khi hai người duyệt bất đồng hoặc còn CẢNH BÁO chưa có quyết định).
+Script gộp tầng 2 và tầng 3, cập nhật báo cáo `bao-cao-vong1.md`, và nếu còn việc cần quyết thì ghi sẵn lời giao việc đợt 2 (`phan-xu.md` khi hai người duyệt bất đồng hoặc còn CẢNH BÁO chưa có quyết định).
 
-**Bước 4. Đợt 2 (chỉ khi cần):** giao `giai-mu-2.md` và `phan-xu.md` cùng lúc, rồi chạy lại `b5_round.py gom <mã đề>`.
+**Bước 4. Đợt 2 (chỉ khi cần):** giao `phan-xu.md`, rồi chạy lại `b5_round.py gom <mã đề>`.
 
 **Bước 5. Kết quả:** `bao-cao-vong1.md` ghi ĐẠT EVALS VÒNG 1 thì sang bước 7 (tạo audio, ảnh), không cần người dùng duyệt. Chưa đạt thì báo cáo là phiếu sửa: giao vai `07-sua-loi.md` sửa đúng các câu trong phiếu, rồi lặp lại từ bước 1; chỉ câu đã sửa được test lại.
 

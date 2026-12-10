@@ -30,7 +30,7 @@ Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). **Các quy tắc n
 | `skill/scripts/` | `a*` xây kho dữ liệu và design-guide; `b1` đến `b4` cấp mã, khung, bản nháp; `b5_*` evals; `b7_*` audio và hình; `b8_build_pdf.py`; `b9_check_media.py`; `b10_*` xuất file cuối và tiêu đề bài học |
 | `skill/evals/` | Đặc tả evals vòng 1, vòng 2, TOPIK II; `vai/` là hướng dẫn từng vai (dùng lại cho mọi đề) |
 | `skill/agents/vai.json`, `.claude/agents/` | Nguồn trung lập của các vai agent và bản định nghĩa cho Claude (sinh bằng `b5_export_agents.py`) |
-| `skill/miwiz/` | Cách tạo bộ thẻ và đẩy bài học PDF lên Miwiz, script Playwright (`automation/`), tài liệu tham khảo |
+| `skill/miwiz/` | Số hóa lên Miwiz: **`api/` (cách chính từ 2026-12-10: script API, tài liệu API, xem CLAUDE.md mục 3a)**; cách tạo bộ thẻ và đẩy bài học PDF, script Playwright (`automation/`, dự phòng), tài liệu tham khảo |
 | `standard/` | Bản chuẩn cấu trúc PBT và quy chuẩn media |
 | `design-guide/pbt/` | Hướng dẫn thiết kế câu hỏi chung và từng phần |
 | `vocab/` | Kho từ vựng, ngữ pháp, chủ đề |

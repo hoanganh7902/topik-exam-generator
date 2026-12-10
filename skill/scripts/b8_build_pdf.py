@@ -29,6 +29,7 @@ OPT = re.compile(r"([①②③④❶❷❸❹])\s*(.*?)(?=\s*[①②③④❶❷
 SKIP = ("Nhiễu", "[VIẾT", "**Câu giới thiệu",  "Ghi chú", "Đáp án đúng", "Chiến lược", "Mỗi câu:", "Mỗi nhóm", "Trạng thái", "Phạm trù", "Hình dùng chung")
 CIRC = "①②③④"
 SCALE_TRANH, SCALE_VAN_BAN = 1.0, 1.25     # 300 ppi nhân hệ số: tranh theo media-standard 2.6, hình chữ phóng nhẹ cho dễ đọc
+RENDERER_TEXT = "Ý chính Viết Barem mức A-F × 채점 기준 등급 내용 및 과제 수행 글의 전개 언어 사용 문맥 맞춤법 격식 각 문항 빈칸 한 문장"
 
 
 # ---------------------------------------------------------------- phân tích
@@ -38,6 +39,7 @@ def parse(text, loai="T1"):
     lines = text.split("\n")
     groups, g, c, fence, fbuf = [], None, None, None, []
     mode = None          # None | 'boki' | 'passage'
+    unfenced_image = False
     part = None          # TOPIK II: nghe | viet | doc theo dòng '# PHẦN ...'
     vsec = None          # phần Viết: None (đề) | 'mau' | 'loi' | 'y'
     for raw in lines:
@@ -48,6 +50,7 @@ def parse(text, loai="T1"):
             continue
         m = NHOM.match(l)
         if m:
+            unfenced_image = False
             dl = T.DOC_OFFSET if part == "doc" else 0      # TOPIK II: de-nhap.md dùng số phẳng, đề in hiện số thật
             g = dict(a=int(m.group(1)) - dl, b=int(m.group(2) or m.group(1)) - dl, lenh="", boki=[], passage=[], imgs=[], items=[], skipped=[], part=part)
             groups.append(g); c = None; mode = None; fence = None; vsec = None
@@ -56,6 +59,7 @@ def parse(text, loai="T1"):
             continue
         m = CAU.match(l)
         if m and not fence:
+            unfenced_image = False
             hd = m.group(2)
             da = re.search(r"đáp án\s*([①②③④])", hd)
             pt = re.search(r"(\d+)점", hd)
@@ -72,6 +76,8 @@ def parse(text, loai="T1"):
                 if kind.startswith("[HÌNH"):
                     hm = HINH.match(kind)
                     if hm:
+                        image_n = int(hm.group(1)) - (T.DOC_OFFSET if part == "doc" else 0)
+                        tgt = next((item for item in g["items"] if item["n"] == image_n), g)
                         tgt["imgs"].append(dict(tep=hm.group(3), loai=hm.group(2), w=int(hm.group(4)), h=int(hm.group(5))))
                 elif kind.startswith("[VOICE") and c is not None:
                     c["voice"] = fbuf[1:]
@@ -83,6 +89,20 @@ def parse(text, loai="T1"):
             fbuf.append(l)
             continue
         s = l.strip()
+        hm = HINH.match(s)
+        if hm:
+            image_n = int(hm.group(1)) - (T.DOC_OFFSET if part == "doc" else 0)
+            tgt = next((item for item in g["items"] if item["n"] == image_n), g)
+            tgt["imgs"].append(dict(tep=hm.group(3), loai=hm.group(2), w=int(hm.group(4)), h=int(hm.group(5))))
+            unfenced_image = True
+            continue
+        if unfenced_image:
+            if not s or l.startswith((" ", "\t")) or s.startswith((
+                "Phần AI", "Lớp chữ", "Cấu trúc", "Đáp án đúng", "Chiến lược",
+                "Loại đồ thị:", "Tiêu đề:", "Đơn vị:", "Trục ngang:", "Trục dọc:", "Chuỗi:", "Số liệu:"
+            )):
+                continue
+            unfenced_image = False
         if part == "viet" and c is not None and s:
             if s.startswith("Đáp án mẫu:"):
                 vsec = "mau"; continue
@@ -116,8 +136,9 @@ def parse(text, loai="T1"):
             mode = None
             continue
         tgt = c if c is not None else g
-        if s.startswith("**Câu lệnh:**"):
-            tgt["lenh"] = s[len("**Câu lệnh:**"):].strip(); mode = None
+        label = next((prefix for prefix in ("**Câu lệnh:**", "**Câu hỏi:**") if s.startswith(prefix)), None)
+        if label:
+            tgt["lenh"] = s[len(label):].strip(); mode = None
             continue
         if s.startswith("**Đoạn văn"):
             mode = "passage"
@@ -137,12 +158,20 @@ def parse(text, loai="T1"):
                 g["boki"].append(s)
             continue
         if c is None:
-            if mode == "passage":
+            if mode == "passage" or re.search(r"[가-힣]", s):
                 g["passage"].append(s)
+                mode = "passage"
             else:
                 g["skipped"].append(s)
             continue
         c["stem"].append(s)
+    for group in groups:
+        for item in group["items"]:
+            # Tranh và bốn đồ thị lựa chọn đã có số phương án ở lưới hình;
+            # dòng giữ chỗ bằng chữ không phải một hàng đáp án để in.
+            if (any(im["loai"] == "A" for im in item["imgs"])
+                    or (len(item["imgs"]) == 4 and all(im["loai"] == "E" for im in item["imgs"]))):
+                item["opts"] = []
     return groups
 
 
@@ -201,7 +230,7 @@ def font_bytes(bold, chars):
     opts.name_IDs = ["*"]
     opts.hinting = False
     sb = subset.Subsetter(opts)
-    sb.populate(unicodes=[ord(c) for c in set(chars) | set(map(chr, range(32, 127)))])
+    sb.populate(unicodes=[ord(c) for c in set(chars) | set(RENDERER_TEXT) | set(map(chr, range(32, 127)))])
     sb.subset(font)
     cmap = font.getBestCmap()
     missing = sorted(c for c in set(chars) if ord(c) > 126 and ord(c) not in cmap and not c.isspace())
@@ -262,7 +291,7 @@ def build(groups, khung, d, out_dir, ma_de, loai="T1"):
     def img_flow(imgs):
         if not imgs:
             return []
-        if imgs[0]["loai"] == "A":
+        if imgs[0]["loai"] == "A" or (len(imgs) == 4 and all(im["loai"] == "E" for im in imgs)):
             cells = [[Paragraph(CIRC[i], body), img(im, SCALE_TRANH)] for i, im in enumerate(imgs)]
             cw = imgs[0]["w"] / 300 * 72 * SCALE_TRANH + 14
             rows = []
@@ -422,16 +451,35 @@ def build(groups, khung, d, out_dir, ma_de, loai="T1"):
             story.append(PageBreak())
             story.append(Paragraph("쓰기 (Viết): đáp án mẫu và ý chính", sec))
             for c in (c for c in allq if ptn(c) == "viet"):
-                story.append(Paragraph(f"<b>{c['n']}번</b> ({c['diem']}점)", body))
+                sample = [Paragraph(f"<b>{c['n']}번</b> ({c['diem']}점)", body)]
                 for x in c["mau"]:
-                    story.append(Paragraph(esc(x), body))
+                    sample.append(Paragraph(esc(x), body))
                 if c["y"]:
-                    story.append(Paragraph("Ý chính:", small))
+                    sample.append(Paragraph("Ý chính:", small))
                     for x in c["y"]:
-                        story.append(Paragraph("· " + esc(x), body))
-                story.append(Spacer(1, 6 * mm))
-            story.append(Paragraph("Barem và mức A–F: xem standard/pbt/PBT-standard.md mục 5.", small))
-            story.append(Spacer(1, 4 * mm))
+                        sample.append(Paragraph("· " + esc(x), body))
+                sample.append(Spacer(1, 6 * mm))
+                story.append(KeepTogether(sample))
+            # Barem đầy đủ theo PBT-standard.md mục 5; người đọc bản xuất không cần tệp trong dự án.
+            story += [PageBreak(), Paragraph("채점 기준 (Barem)", sec),
+                      Paragraph("51-52번: 각 문항 10점 (㉠ 5점, ㉡ 5점). 문맥, 맞춤법, 격식. 각 빈칸에 한 문장.", body), Spacer(1, 4 * mm)]
+            rubrics = (
+                (53, 30, (7, 7, 16), [("A", "7", "7", "8×2"), ("B", "6", "6", "7×2"),
+                                    ("C", "4-5", "4-5", "5-6×2"), ("D", "3", "3", "4×2"),
+                                    ("E", "2", "2", "3×2"), ("F", "0-1", "0-1", "0-2×2")]),
+                (54, 50, (12, 12, 26), [("A", "11-12", "11-12", "12-13×2"), ("B", "9-10", "9-10", "10-11×2"),
+                                      ("C", "7-8", "7-8", "8-9×2"), ("D", "5-6", "5-6", "6-7×2"),
+                                      ("E", "3-4", "3-4", "4-5×2"), ("F", "0-2", "0-2", "0-3×2")]))
+            for n, total, maxima, bands in rubrics:
+                story.append(Paragraph(f"{n}번 · {total}점", lenh))
+                headers = ["등급", f"내용 및 과제 수행 ({maxima[0]}점)", f"글의 전개 ({maxima[1]}점)", f"언어 사용 ({maxima[2]}점)"]
+                rows = [[Paragraph(x, small) for x in headers]] + [[Paragraph(x, body) for x in row] for row in bands]
+                table = Table(rows, colWidths=[tw * .1] + [tw * .3] * 3, repeatRows=1, hAlign="LEFT")
+                table.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), .4, colors.HexColor("#888888")),
+                                           ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#F4E3A1")),
+                                           ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+                                           ("TOPPADDING", (0, 0), (-1, -1), 3), ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
+                story += [table, Spacer(1, 4 * mm)]
         if t2:
             story.append(Paragraph("Tổng điểm: " + ", ".join(f"{TEN[x]} {tot[x]}" for x in parts_) + ".", body))
         else:
