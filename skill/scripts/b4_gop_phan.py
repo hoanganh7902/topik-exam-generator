@@ -33,6 +33,21 @@ def phan_cua(ten):
     return None
 
 
+def kiem_cau_truc_phan(ten, noi_dung):
+    """Mỗi file phần phải bắt đầu bằng '## Nhóm a–b' và mọi '### câu' phải nằm sau một '## Nhóm' (tác nhân soạn hay làm mất tiêu đề nhóm,
+    kéo theo câu lệnh/đoạn chung không gắn được vào câu)."""
+    loi = []
+    dong_dau = next((l for l in noi_dung.splitlines() if l.strip()), "")
+    if not NHOM.match(dong_dau.strip()):
+        loi.append(f"{ten}: dòng đầu phải là '## Nhóm a–b' (đang là: {dong_dau[:50]!r})")
+    pos_nhom = [m.start() for m in NHOM.finditer(noi_dung)]
+    for m in CAU.finditer(noi_dung):
+        if not pos_nhom or m.start() < pos_nhom[0]:
+            loi.append(f"{ten}: câu {m.group(1)} nằm trước mọi dòng '## Nhóm'")
+            break
+    return loi
+
+
 def gop_hai(truoc, sau):
     """Nối nội dung của file sau vào truoc; xử lý nhóm bị chia đôi. Trả (văn bản, ghi chú)."""
     ghi = []
@@ -70,6 +85,13 @@ def main():
     nhom = {"nghe": [], "viet": [], "doc": [], None: []}
     for f in files:
         nhom[phan_cua(f) if loai == "T2" else None].append(f)
+    if loai == "T1":
+        # TOPIK I: thứ tự theo SỐ CÂU nhỏ nhất trong file (nghe 1–30 trước đọc 31–70), không theo tên file
+        # (2026-12-10: tên doc-a.md xếp trước nghe-a.md theo bảng chữ cái làm Đọc chạy lên trước Nghe)
+        def so_dau(f):
+            ns = [int(x) for x in CAU.findall(open(os.path.join(pd, f), encoding="utf-8").read())]
+            return (min(ns) if ns else 10 ** 6, f)
+        nhom[None].sort(key=so_dau)
     if loai == "T2" and nhom[None]:
         sys.exit("TOPIK II: tên file phần phải bắt đầu bằng nghe, viet hoặc doc: " + ", ".join(nhom[None]))
     loi, ghi_chu, out = [], [], []
@@ -78,6 +100,7 @@ def main():
         txt = ""
         for f in nhom[part]:
             noi_dung = open(os.path.join(pd, f), encoding="utf-8").read().strip() + "\n"
+            loi += kiem_cau_truc_phan(f, noi_dung)
             for n in map(int, CAU.findall(noi_dung)):
                 if part and T.out_of_range(part, n):
                     loi.append(f"{f}: câu {n} ngoài khoảng của phần {part} {T.PART_RANGE[part]}")

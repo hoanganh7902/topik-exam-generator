@@ -81,6 +81,16 @@ def main(argv):
         (exams_dir / code).mkdir(parents=True, exist_ok=False)
     print(f"ĐẠT: đủ điều kiện cho {form.upper()} TOPIK {'I' * int(level)}.")
     print(f"Mã đề tiếp theo: {code}" + (" (đã tạo thư mục giữ chỗ)" if reserve else " (chưa giữ chỗ)"))
+    if reserve and form == "pbt":
+        # Bảng "đáp án ĐÃ DÙNG" cho đề mới (chống trùng từ lúc soạn): ghi vào thư mục đề để đưa vào lời giao việc soạn. Lỗi ở đây không chặn việc cấp mã.
+        import subprocess
+        try:
+            r = subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "b1_da_dung.py"), "tao", PREFIX[level],
+                                "--ma", code, "--so-de", str(exams_dir), "--ghi", str(exams_dir / code / "da-dung.md")],
+                               capture_output=True, text=True, timeout=120)
+            print(r.stdout.strip() if r.returncode == 0 else "Chưa tạo được da-dung.md: " + (r.stderr.strip().splitlines() or ["không rõ"])[-1])
+        except (OSError, subprocess.TimeoutExpired) as e:
+            print(f"Chưa tạo được da-dung.md ({type(e).__name__})")
     return 0
 
 

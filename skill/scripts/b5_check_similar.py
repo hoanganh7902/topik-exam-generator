@@ -57,10 +57,16 @@ def parse_exam(dirpath):
             if s is None or s in passage:
                 continue
             seg = t[s:m.start()]
-            passage[s] = ""
-            if "**Đoạn văn" in seg:
-                seg = re.sub(r"^## .*$|^\*\*Câu lệnh:\*\*.*$|^\*\*Đoạn văn[^\n]*$|^---.*$", "", seg, flags=re.M)
-                passage[s] = seg.strip()
+            # Phần đầu nhóm (đoạn văn chung, [VOICE] chung, hình chung) thuộc về MỌI câu của nhóm, dù đề dùng dấu "**Đoạn văn**" hay
+            # chỉ đặt đoạn sau dòng "**Câu lệnh:**" (2026-12-10: bản cũ bỏ sót kiểu thứ hai, nên câu thứ hai của nhóm chỉ còn câu lệnh
+            # chuẩn và bị báo trùng 1,00 với mọi đề, đồng thời không so được đoạn chung). Bỏ dòng tiêu đề nhóm và dòng câu lệnh chuẩn.
+            seg = re.sub(r"^## .*$|^\*\*Câu lệnh:\*\*.*$|^\*\*Đoạn văn[^\n]*$|^---.*$", "", seg, flags=re.M)
+            # ví dụ mẫu <보기> của nhóm là phần cố định của dạng bài, không phải nội dung đề: không đưa vào so sánh
+            seg = re.sub(r"<보기>.*?(?:\n\s*\n|\Z)", "", seg, flags=re.S)
+            passage[s] = seg.strip()
+        # Đoạn nghe chung của nhiều câu (khối "[VOICE | câu 25–26]" đặt ở câu đầu): các câu còn lại trong khoảng cũng phải mang nội dung đó
+        voices = [(int(a), int(b or a), txt) for a, b, txt in
+                  re.findall(r"\[VOICE\s*\|\s*câu\s*(\d+)(?:\s*[–-]\s*(\d+))?[^\]]*\]\n(.*?)```", t, flags=re.S)]
         for i, m in enumerate(ms):
             end = ms[i + 1].start() if i + 1 < len(ms) else len(t)
             body = t[m.end():end]
@@ -75,6 +81,11 @@ def parse_exam(dirpath):
                 blocks = re.findall(r"```\n(\[HÌNH.*?)```", sec_txt, flags=re.S)
                 if blocks:
                     body = body + "\n" + "\n".join(blocks)
+            if "[VOICE" not in body:
+                for a_, b_, txt in voices:
+                    if a_ <= int(m.group(1)) <= b_:
+                        body = body + "\n" + txt
+                        break
             da = DAP_AN.search(m.group(2))
             if not da:
                 continue
@@ -139,7 +150,9 @@ def main():
                 sc_a = jac(ba, bigrams(o["dap_an"]))
                 # Đáp án trùng được tính khi: nội dung có ít nhiều chung (>= 0.15), hoặc đáp án đủ dài/cụ thể
                 # (>= 6 chữ Hàn) mà trùng gần hết (>= 0.8); đáp án ngắn kiểu một từ thì chỉ trùng thôi chưa đủ.
-                ans_ok = sc_c >= 0.15 or (sc_a >= 0.8 and len(hangul(o["dap_an"])) >= 6)
+                # Đáp án chỉ một hay hai âm tiết (trợ từ 에, 에서; liên từ 그래서) không mang thông tin: không đủ để tính "đáp án trùng"
+                # (2026-12-10: câu 34 ↔ 39 bị 0,58 chỉ vì cùng đáp án "에" dù nội dung chỉ giống 0,17).
+                ans_ok = (sc_c >= 0.15 and min(len(hangul(q["dap_an"])), len(hangul(o["dap_an"]))) >= 3) or (sc_a >= 0.8 and len(hangul(o["dap_an"])) >= 6)
                 sc = max(sc_c, 0.5 * sc_c + 0.5 * sc_a if ans_ok else 0.0)
                 if sc >= a.nguong and (best is None or sc > best[0]):
                     best = (sc, m, o, sc_c, sc_a)
