@@ -46,6 +46,7 @@ Dùng khi đề lớn (TOPIK II có 104 câu). Mỗi tác nhân soạn một ph�
 
 - Phân chủ đề trước; nếu không, giấc ngủ lặp ở 4 nhóm, "đồ gốm" lặp giữa Nghe và Đọc.
 - Hai tác nhân sửa song song cùng một file dễ ghi đè nhau: giao theo nhóm câu khác nhau và dùng Edit nhỏ, hoặc sửa tuần tự.
+- **Lỗi lặp lại ở evals (tổng hợp 2026-12-10):** thông báo/quảng cáo dạng khung chữ T2 câu 59–62 bị J1 vì cùng loại dịch vụ giữa các đề, nên phân loại dịch vụ khác nhau từ đầu; câu chèn (93–95) và sắp xếp (67–69, 57–58 T1) dễ ra hai đáp án; Viết 51–54 cần mẫu và `chon 1, mo_ho true` trong `giai.json`; đồ thị loại E cột cần dòng `Chuỗi:` trước `Số liệu:`; mẫu Viết 54 hay chép đề; nhiễu kiểu "trước–sau" vẫn khớp lời nghe; "한 시" bị nghe thành 1 giờ; trợ từ sai chính tả liền; thứ tự tệp tranh phải khớp đáp án. T1: J1 kẹt ở câu phạm trù 11–14, 31–33, kho chủ đề dạng cơ bản (địa điểm 7–10, phạm trù 11–14, điền 34–39, liên từ 55/69) gần bão hòa sau ~50 đề nên phải chọn đáp án chưa dùng ngay lúc soạn (xem `da-dung.md`). Tác nhân soạn hay mất tiêu đề `## Nhóm` (đã có kiểm trong `b4_gop_phan.py`).
 - Tác nhân tự thêm quy ước khi gặp tình huống mới (ví dụ dòng `**Câu giới thiệu:**`): đọc báo cáo của từng phần trước khi gộp.
 
 ## 5. Mức song song và lỗi 429 (người dùng chốt 2026-12-08)

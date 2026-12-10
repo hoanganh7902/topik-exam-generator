@@ -63,10 +63,10 @@ Nếu Miwiz vẫn là nút thắt sau 2.6, mở lại quyết định A11 (hỏi
 
 | # | Việc | Ghi chú |
 |---|---|---|
-| 4.1 | Tách CLAUDE.md: giữ **quy tắc đang áp dụng** (khoảng 1/3 độ dài hiện tại); chuyển nhật ký lô (T1 0016, T2 0002–0011…, id deck, URL) sang `skill/nhat-ky/` | Sửa CLAUDE.md cần người dùng duyệt từng đoạn bị chuyển |
+| 4.1 | Tách CLAUDE.md: giữ **quy tắc đang áp dụng** (khoảng 1/3 độ dài hiện tại); chuyển nhật ký lô (đã làm rồi xóa 2026-12-10, còn trong git; T1 0016, T2 0002–0011…, id deck, URL) sang `skill/nhat-ky/` | Sửa CLAUDE.md cần người dùng duyệt từng đoạn bị chuyển |
 | 4.2 | Rà `SKILL.md` (38 KB): gộp phần lặp, tách "tham chiếu" khỏi "quy trình"; mỗi bước ghi rõ vào/ra/lệnh | |
 | 4.3 | Chốt giới hạn song song một con số duy nhất và ghi một nơi (hiện: 2 theo 12-08, 5 đề theo 12-09). Đề xuất: tối đa 3 tác nhân cùng lúc, tăng nếu sub2api báo 0 lỗi 429 sau một lô | Người dùng chọn |
-| 4.4 | Cập nhật `cai-tien-workflow-2026-12-07.md`: đánh dấu từng mục ĐÃ LÀM/CHƯA/LOẠI theo thực tế, bỏ phần mô tả đã lỗi thời | |
+| 4.4 | Cập nhật `cai-tien-workflow-2026-12-07.md` (đã xóa 2026-12-10, nội dung còn giá trị chuyển vào SKILL.md): đánh dấu từng mục ĐÃ LÀM/CHƯA/LOẠI theo thực tế, bỏ phần mô tả đã lỗi thời | |
 | 4.5 | Dọn bộ nhớ: gộp các ghi nhớ lô cũ đã xong thành một dòng, xóa thông tin sai (ví dụ "đợt 2 chờ phiên khác") | skill `consolidate-memory` |
 
 ## Giai đoạn 5: giảm công việc mỗi đề (không hạ độ kiểm)
