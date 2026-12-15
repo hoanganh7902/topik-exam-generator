@@ -70,14 +70,14 @@ Công cụ: `skill/miwiz/api/day-de-len-miwiz.py` (+ `miwiz_api.py`; tài liệu
 
 ## 3. Quy định số hóa lên Miwiz (người dùng chốt 2026-12-02)
 
-**Bài học** (`skill/miwiz/cach-day-bai-hoc-pdf.md`):
+**Bài học** (đăng bằng API theo mục 3a):
 - Chỉ `de-thi.pdf` là nội dung bài học (nút "Thay thế nội dung bằng PDF"). `dap-an.pdf` và `script-nghe.pdf` là **Tài liệu đính kèm**. Audio và ảnh không đưa lên bài.
 - **Tiêu đề và giá (chốt 2026-12-12):** theo `skill/miwiz/quy-tac-tieu-de-va-gia.md`. Bài: `Đề luyện thi TOPIK I/II số N - <tiêu đề tiếng Hàn hiện tại của PDF>`; T2 thêm ` - Nghe + Viết` hoặc ` - Đọc`. Không có mã đề trong tiêu đề. Đề 1–20 miễn phí; từ 21 trở đi 5 MiCoin mỗi bài, T2 mỗi phần là một bài. Công cụ sinh tên/giá tự động và kiểm lại khi đăng. **Đặt giá TẠM TẮT từ 2026-12-15 (người dùng yêu cầu):** bài mới đăng miễn phí, không kiểm giá, `lesson-prices` không đổi giá; bật lại bằng `PRICING_ENABLED = True` trong `skill/miwiz/api/exam_naming.py`.
 - **Từ 2026-12-03 (người dùng chốt): đẩy lên Miwiz thì đặt "Công khai"**, ở lĩnh vực **Tiếng Hàn mỗi ngày › Đề thi TOPIK 1** (chủ đề do script API tự chọn theo tên; bài tạo thẳng ở chế độ Công khai, script đọc lại bài để kiểm chế độ và cờ `audience_downgraded`).
 
 **TOPIK II (người dùng chốt 2026-12-03): hai tệp đề như đề thật và đẩy lên Miwiz thành HAI bài.** Bài 1 "Nghe + Viết": nội dung `de-thi-nghe-viet.pdf`, đính kèm `dap-an-nghe-viet.pdf` và `script-nghe.pdf`, gắn bộ thẻ Nghe và Viết. Bài 2 "Đọc": nội dung `de-thi-doc.pdf`, đính kèm `dap-an-doc.pdf`, gắn bộ thẻ Đọc. Tiêu đề bài sinh bằng `b10_lesson_title.py <mã đề> --phan nghe-viet|doc`. Bộ thẻ Viết chỉ dùng thẻ loại 1 kèm ý chính gạch đầu dòng. **Hai bài của cùng một đề liên kết với nhau ở "Tài liệu liên quan" (người dùng chốt 2026-12-04)**: script API đặt `relates` cả hai chiều rồi đọc lại.  Từ 2026-12-10 làm bằng `day-de-len-miwiz.py` (mục 3a).
 
-**Bộ thẻ** (`skill/miwiz/cach-day-bo-the-de-thi.md`):
+**Bộ thẻ** (sinh bằng `b10_build_deck.py`, đăng và kiểm bằng API theo mục 3a):
 - **Tách bộ theo kỹ năng:** T1 Nghe và Đọc; T2 Nghe, Viết, Đọc. Tên: `Luyện nghe/đọc/viết TOPIK I/II số N - TOPIK I/II 듣기/읽기/쓰기` đúng cặp kỹ năng, theo `skill/miwiz/quy-tac-tieu-de-va-gia.md`. Không có mã đề hoặc số lượng câu trong tên bộ.
 - Mỗi câu một thẻ. Câu 4 phương án chữ = loại **"Trắc nghiệm"**; câu chọn tranh (khối `[HÌNH]` loại A, 4 tranh) = loại **"Trắc nghiệm hình ảnh"**. **Luôn giữ đúng loại câu như đề thi.**
 - **Phần câu hỏi chỉ có đề** (câu lệnh nhóm, `<보기>`, đoạn văn, câu hỏi). **Đáp án chỉ nằm ở ô đáp án**: bỏ dòng phương án mẫu ❶②③④ của `<보기>` khỏi câu hỏi.

@@ -31,7 +31,7 @@ Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). **Các quy tắc n
 | `skill/evals/` | Đặc tả evals vòng 1, vòng 2, TOPIK II; `vai/` là hướng dẫn từng vai (dùng lại cho mọi đề) |
 | `AGENTS.md`, `skill/agents/` | Hướng dẫn chung, nguồn vai trung lập, profile model Claude/Codex/generic và cách tích hợp host |
 | `.claude/agents/` | Bản sinh từ vai/profile; A/B riêng, model phân xử chưa khai báo ghi `.unconfigured` |
-| `skill/miwiz/` | Số hóa lên Miwiz: **`api/` (cách chính từ 2026-12-10: script API, tài liệu API, xem CLAUDE.md mục 3a)**; cách tạo bộ thẻ và đẩy bài học PDF, script Playwright (`automation/`, dự phòng), tài liệu tham khảo |
+| `skill/miwiz/` | Số hóa lên Miwiz: **`api/` (cách chính từ 2026-12-10: script API, tài liệu API, xem CLAUDE.md mục 3a)**; quy tắc tiêu đề/giá và thumbnail; `automation/outputs/` lưu trạng thái chạy; tài liệu tham khảo |
 | `standard/` | Bản chuẩn cấu trúc PBT và quy chuẩn media |
 | `design-guide/pbt/` | Hướng dẫn thiết kế câu hỏi chung và từng phần |
 | `vocab/` | Kho từ vựng, ngữ pháp, chủ đề |
