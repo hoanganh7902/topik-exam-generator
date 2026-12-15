@@ -1,0 +1,20 @@
+{
+  "exam": "PBT-T2-0053",
+  "role": "soan",
+  "model": "gpt-6.1-sol",
+  "model_identity": "OpenAI:gpt-6.1",
+  "instruction_sha256": "c1de3f529fe522920df2322968a21657e3d878aa84b0ab4907abe6d8700d3d68",
+  "invocation_id": "51d3b885ea34",
+  "part": "nghe-b",
+  "session_id": "01a275de-6a92-7db0-aeea-872c9540d6e5",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0053/parts/nghe-b.md",
+  "evidence": {
+    "host_log": "/Users/jessikaa/.codex/sessions/2026/12/15/rollout-2026-12-15T01-44-00-01a275de-6a92-7db0-aeea-872c9540d6e5.jsonl",
+    "agent_path": "/root/dieu_phoi_pbt_t2_0049_616ab81bb51a/soan_pbt_t2_0053_nghe_b_51d3b885ea34",
+    "model_provider": "OpenAI",
+    "turn_context_model": "gpt-6.1-sol",
+    "turn_context_effort": "high"
+  }
+}

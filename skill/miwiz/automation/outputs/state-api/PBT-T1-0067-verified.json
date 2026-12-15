@@ -1,0 +1,22 @@
+{
+  "result": "PASS",
+  "exam": "PBT-T1-0067",
+  "cards": {
+    "nghe": 30,
+    "doc": 40
+  },
+  "lesson_ids": {
+    "bai": 56565
+  },
+  "checks": [
+    "every card",
+    "answers",
+    "media",
+    "topic",
+    "public",
+    "PDF names and sizes",
+    "deck links",
+    "T2 related links"
+  ],
+  "verified_at": "2026-12-11T00:03:09+0700"
+}

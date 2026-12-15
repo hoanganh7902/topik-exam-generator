@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "adapter": "codex",
+  "observed_at": "2026-12-11T12:58:32Z",
+  "source": "Current collaboration.spawn_agent tool model catalog; model family identities from catalog names, not route suffixes. Live invocation probes pending.",
+  "capabilities": {"isolated_contexts": true, "read_files": true, "write_files": true, "run_checks": true, "json_results": true},
+  "models": {
+    "gpt-6.1-sol": {"available": true, "identity": "openai:gpt-6.1", "reasoning_efforts": ["high"]},
+    "gpt-5.6-sol": {"available": true, "identity": "openai:gpt-5.6", "reasoning_efforts": ["high"]},
+    "gpt-6-sol": {"available": true, "identity": "openai:gpt-6", "reasoning_efforts": ["high"]}
+  }
+}

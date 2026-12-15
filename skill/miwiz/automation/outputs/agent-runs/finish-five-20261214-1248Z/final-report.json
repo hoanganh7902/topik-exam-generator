@@ -1,0 +1,133 @@
+{
+  "completed_at": "2026-12-14T12:03:23.264469+00:00",
+  "exams": [
+    {
+      "exam": "PBT-T1-0048",
+      "status": "completed_verified",
+      "urls": {
+        "bai": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-48-hangugeoneungryeogsiheom-topik-i--56713"
+      },
+      "lessons": {
+        "bai": 56713
+      },
+      "decks": {
+        "nghe": 29996,
+        "doc": 29997
+      },
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "verified_at": "2026-12-14T13:23:53+0700",
+      "visual_receipt": "skill/miwiz/automation/outputs/agent-runs/finish-five-20261214-1248Z/PBT-T1-0048-visual-review.json",
+      "missing": []
+    },
+    {
+      "exam": "PBT-T2-0037",
+      "status": "completed_verified",
+      "urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-37-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56718",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-37-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56719"
+      },
+      "lessons": {
+        "nv": 56718,
+        "doc": 56719
+      },
+      "decks": {
+        "nghe": 29999,
+        "viet": 30000,
+        "doc": 30001
+      },
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verified_at": "2026-12-14T15:24:57+0700",
+      "visual_receipt": "skill/miwiz/automation/outputs/agent-runs/finish-five-20261214-1248Z/PBT-T2-0037-visual-review.json",
+      "missing": []
+    },
+    {
+      "exam": "PBT-T2-0038",
+      "status": "completed_verified",
+      "urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-38-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56721",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-38-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56722"
+      },
+      "lessons": {
+        "nv": 56721,
+        "doc": 56722
+      },
+      "decks": {
+        "nghe": 30002,
+        "viet": 30003,
+        "doc": 30004
+      },
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verified_at": "2026-12-14T16:56:35+0700",
+      "visual_receipt": "skill/miwiz/automation/outputs/agent-runs/finish-five-20261214-1248Z/PBT-T2-0038-visual-review.json",
+      "missing": []
+    },
+    {
+      "exam": "PBT-T2-0022",
+      "status": "completed_verified",
+      "urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-22-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56723",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-22-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56724"
+      },
+      "lessons": {
+        "nv": 56723,
+        "doc": 56724
+      },
+      "decks": {
+        "nghe": 30005,
+        "viet": 30006,
+        "doc": 30007
+      },
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verified_at": "2026-12-14T18:00:39+0700",
+      "visual_receipt": "skill/miwiz/automation/outputs/agent-runs/finish-five-20261214-1248Z/PBT-T2-0022-visual-review.json",
+      "missing": []
+    },
+    {
+      "exam": "PBT-T2-0028",
+      "status": "completed_verified",
+      "urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-28-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56730",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-28-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56731"
+      },
+      "lessons": {
+        "nv": 56730,
+        "doc": 56731
+      },
+      "decks": {
+        "nghe": 30008,
+        "viet": 30009,
+        "doc": 30010
+      },
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verified_at": "2026-12-14T19:01:57+0700",
+      "visual_receipt": "skill/miwiz/automation/outputs/agent-runs/finish-five-20261214-1248Z/PBT-T2-0028-visual-review.json",
+      "missing": []
+    }
+  ],
+  "final_hien_trang_bai": "PASS5/5,0issues",
+  "new_codes_allocated": false,
+  "T2-0049–0053_started": false,
+  "limitations": [
+    "Audio machine checked, not listened by ear",
+    "U2/U3 not empirically checked"
+  ]
+}

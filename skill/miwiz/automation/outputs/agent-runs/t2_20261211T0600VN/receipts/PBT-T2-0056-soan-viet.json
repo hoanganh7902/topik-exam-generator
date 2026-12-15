@@ -1,0 +1,12 @@
+{
+  "exam": "PBT-T2-0056",
+  "role": "soan",
+  "model": "gpt-6.1-sol",
+  "model_identity": "openai:gpt-6.1",
+  "instruction_sha256": "cba70d10bfd2cf15d83ca892e80482223c1072457e6eddc84f910d116a51ddf0",
+  "session_id": "/root/soan_pbt_t2_0056_viet_b7c551b53b04",
+  "host_reference": "/root/soan_pbt_t2_0056_viet_b7c551b53b04",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "exams/pbt/PBT-T2-0056/parts/viet.md"
+}

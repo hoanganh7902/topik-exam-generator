@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "exam": "PBT-T2-0040",
+  "cards": {
+    "nghe": 50,
+    "viet": 4,
+    "doc": 50
+  },
+  "lesson_ids": {
+    "nv": 56518,
+    "doc": 56519
+  },
+  "checks": [
+    "every card",
+    "answers",
+    "media",
+    "topic",
+    "public",
+    "PDF names and sizes",
+    "deck links",
+    "T2 related links"
+  ],
+  "verified_at": "2026-12-10T11:34:04+0700"
+}

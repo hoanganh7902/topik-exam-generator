@@ -1,0 +1,20 @@
+{
+  "exam": "PBT-T2-0050",
+  "role": "duyet-A",
+  "model": "gpt-6.1-sol",
+  "model_identity": "OpenAI:gpt-6.1",
+  "instruction_sha256": "c8c4152b06b9d4780f9185e8a0f136164dde2831f9e5bc254085508fdd942a4d",
+  "invocation_id": "54035e1ebdbe",
+  "part": null,
+  "session_id": "01a27532-a622-7101-9ab4-06fabd0e8eef",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0050/vong1/luot/a.json",
+  "evidence": {
+    "host_log": "/Users/jessikaa/.codex/sessions/2026/12/14/rollout-2026-12-14T22-36-23-01a27532-a622-7101-9ab4-06fabd0e8eef.jsonl",
+    "agent_path": "/root/dieu_phoi_pbt_t2_0049_616ab81bb51a/duyet_a_pbt_t2_0050_54035e1ebdbe",
+    "model_provider": "OpenAI",
+    "turn_context_model": "gpt-6.1-sol",
+    "turn_context_effort": "high"
+  }
+}

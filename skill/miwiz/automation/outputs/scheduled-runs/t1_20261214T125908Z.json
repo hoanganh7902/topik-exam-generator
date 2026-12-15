@@ -1,0 +1,33 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-i-m-i-t-i",
+  "run_id": "t1_20261214T125908Z",
+  "started_at": "2026-12-14T19:59:08+07:00",
+  "updated_at": "2026-12-14T20:00:04+07:00",
+  "stage": "blocked_preflight",
+  "reason": "runtime",
+  "exam_codes": [],
+  "counts": {"exams": 0, "lessons": 0, "decks": 0, "questions": 0},
+  "urls": [],
+  "doctor": {"exit_code": 0, "result": "Native Python 3.9 runtime OK"},
+  "preflight": {
+    "exit_code": 1,
+    "error": "Thiếu model/danh tính cho vai dieu-phoi",
+    "inventory": "skill/miwiz/automation/outputs/agent-runs/t1_20261214T125908Z/runtime.json",
+    "plan": "skill/miwiz/automation/outputs/agent-runs/t1_20261214T125908Z/plan.json",
+    "probes_completed": 3,
+    "distinct_actual_model_identities_verified": false
+  },
+  "telegram": {
+    "sent": false,
+    "message_id": null,
+    "reason": "Fixed runner notify requires one or more exam codes; allocation is prohibited before successful model preflight. No alternate route attempted."
+  },
+  "actions": [
+    "Read automation memory, CLAUDE.md, skill/SKILL.md and platform/profile/role instructions",
+    "Ran three fresh high model probes, at most two active; all completed PROBE_OK without trusted actual identity metadata",
+    "Saved host evidence without inferring model identity from aliases",
+    "Fixed runner doctor passed; agents codex preflight failed"
+  ],
+  "pending": "Host/provider must expose trusted actual model identities, then rerun preflight before allocating five new codes.",
+  "preserved": "No content, standards, rules, existing lessons/decks or user edits modified; no media, upload, duplicate POST or git push. No approval rejection."
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "adapter": "codex",
+  "observed_at": "2026-12-14T19:59:08+07:00",
+  "capabilities": {"isolated_contexts": true, "read_files": true, "write_files": true, "run_checks": true, "json_results": true},
+  "models": {
+    "gpt-6.1-sol": {"available": true, "identity": null, "reasoning_efforts": ["high"]},
+    "gpt-5.6-sol": {"available": true, "identity": null, "reasoning_efforts": ["high"]},
+    "gpt-6-sol": {"available": true, "identity": null, "reasoning_efforts": ["high"]}
+  },
+  "evidence": {
+    "source": "Current host collaboration schema and live fresh-context probes; no secrets inspected",
+    "probes": [
+      {"requested_model": "gpt-6.1-sol", "requested_reasoning_effort": "high", "fresh_context": true, "task_name": "/root/probe_61", "result": "PROBE_OK", "actual_identity": null},
+      {"requested_model": "gpt-5.6-sol", "requested_reasoning_effort": "high", "fresh_context": true, "task_name": "/root/probe_56", "result": "PROBE_OK", "actual_identity": null},
+      {"requested_model": "gpt-6-sol", "requested_reasoning_effort": "high", "fresh_context": true, "task_name": "/root/probe_6", "result": "PROBE_OK", "actual_identity": null}
+    ],
+    "host_spawn_result_fields": ["task_name"],
+    "host_list_fields": ["agent_name", "agent_status"],
+    "limitation": "No trusted underlying model identity metadata exposed. Requested aliases alone cannot establish distinct actual models for A/B/arbitration."
+  }
+}

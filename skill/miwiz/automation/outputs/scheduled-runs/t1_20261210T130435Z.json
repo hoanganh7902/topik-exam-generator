@@ -1,0 +1,338 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-i-m-i-t-i",
+  "run_id": "t1_20261210T130435Z",
+  "started_at": "2026-12-10T20:04:35+07:00",
+  "codes": [
+    "PBT-T1-0066",
+    "PBT-T1-0067",
+    "PBT-T1-0068",
+    "PBT-T1-0069",
+    "PBT-T1-0070"
+  ],
+  "stage": "complete_all_5_public_and_separately_verified",
+  "updated_at": "2026-12-11T00:43:29+07:00",
+  "eval_pass_codes": [
+    "PBT-T1-0066",
+    "PBT-T1-0067",
+    "PBT-T1-0068",
+    "PBT-T1-0069",
+    "PBT-T1-0070"
+  ],
+  "media_session": {
+    "status": "completed; no active media or upload processes"
+  },
+  "per_question_cache_fix": {
+    "file": "skill/scripts/b5_run_evals.py",
+    "problem": "One lower-tier failure prevented caching clean native-reviewed questions elsewhere",
+    "change": "Cache actual pass per question only when its prior tiers pass, retaining all hard errors and global exam gate",
+    "tests": "12 TestRunEvals PASS",
+    "live_proof": "0066 repair2 preparation selects only question31 for both tiers2/3; zero tier1 blockers or warnings; other69 questions retained through existing script state"
+  },
+  "merge_fix": {
+    "problem": "Repeated decisions sharing (ma_muc,cau) silently overwrote earlier warnings. A later accepted fixed-instruction warning could erase a required paragraph repair.",
+    "change": "Group all reasons; any remaining repair within a review retains repair status. No SOFT list or eval criteria changed. Explicit evals gom-lai reruns normal mergers after corrected reviewer files, without manual state edits or new content round.",
+    "tests": "21 PASS: 7 TestMergeNative, 5 TestRound, 9 ScheduledRunnerTests",
+    "reviewer_corrections": "0066 and0067 native B archived original b.json and corrected only fixed command warnings at52/63; paragraph/option warnings remain. Exact reasons retained."
+  },
+  "repair_rounds": {
+    "PBT-T1-0066": 3,
+    "PBT-T1-0067": 3,
+    "PBT-T1-0068": 3,
+    "PBT-T1-0069": 2,
+    "PBT-T1-0070": 2
+  },
+  "runtime_fix": {
+    "commands": [
+      "check",
+      "scripts",
+      "grammar",
+      "extra",
+      "similar",
+      "evals chuan-bi",
+      "evals gom"
+    ],
+    "tests": "9 PASS",
+    "doctor": "PASS",
+    "grammar_import": "PASS",
+    "live_evals_preparation": "0067 completed native tier 1: 0 blockers, 69 warnings, 58 notes",
+    "rules_changed": false
+  },
+  "exam_stages": {
+    "PBT-T1-0066": "PUBLIC and separate verify PASS 2026-12-10T23:52:23+0700; lesson56564, decks29887/29888; visual proof PASS",
+    "PBT-T1-0067": "PUBLIC and separate verify PASS 2026-12-11T00:03:09+0700; lesson56565, decks29889/29890; visual proof PASS",
+    "PBT-T1-0068": "PUBLIC and separate verify PASS 2026-12-11T00:20:22+0700; lesson56566, decks29891/29892; visual proof PASS",
+    "PBT-T1-0069": "PUBLIC and separate verify PASS 2026-12-11T00:42:13+0700; lesson56569, decks29895/29896; visual proof PASS",
+    "PBT-T1-0070": "PUBLIC and separate verify PASS 2026-12-11T00:39:10+0700; lesson56568, decks29893/29894; visual proof PASS"
+  },
+  "eval_model_map_planned": {
+    "note": "Portable workflow in skill/evals/vai/00-dieu-phoi.md; use available Codex models and separate fresh contexts, no claim of invoking Claude models",
+    "giai_mu": "gpt-5.6-luna",
+    "doc": "gpt-6-luna",
+    "native_A": "gpt-6.1-sol",
+    "native_B": "gpt-5.6-sol",
+    "arbitrator": "gpt-6-astra"
+  },
+  "doctor": "PASS: Native Python 3.9 runtime OK",
+  "frames": {
+    "exams": 5,
+    "questions_per_exam": 70,
+    "listening": 30,
+    "reading": 40
+  },
+  "passed": {
+    "exams": 5,
+    "lessons": 5,
+    "decks": 10,
+    "questions": 350
+  },
+  "telegram_start_message_id": 36,
+  "telegram_failed_message_id": 37,
+  "errors": [
+    {
+      "reason": "runtime",
+      "command": "/usr/bin/python3 skill/scripts/b5_check_grammar.py PBT-T1-0068",
+      "exit_code": 1,
+      "output": "Thiếu kiwipiepy: pip install kiwipiepy",
+      "detail": "Native runtime exists and doctor passes, but direct eval scripts cannot import kiwipiepy. The fixed runner exposes doctor/media/publish/verify/notify only; no permitted eval command loads that runtime. No environment wrapper, dependency installation, runner/rules change, or runtime bypass attempted.",
+      "resolved": true,
+      "resolution": "Native fixed runner commands load existing Python3.9 environment; subsequent evals/media/publish all completed."
+    }
+  ],
+  "stages": [
+    {
+      "at": "2026-12-10T20:04:35+07:00",
+      "stage": "reserved",
+      "codes": "PBT-T1-0066–0070"
+    },
+    {
+      "at": "2026-12-10T20:04:46+07:00",
+      "stage": "telegram_start_sent",
+      "message_id": 36
+    },
+    {
+      "at": "2026-12-10T20:06:40+07:00",
+      "stage": "runtime_block_recorded_telegram_failed_sent",
+      "message_id": 37
+    },
+    {
+      "at": "2026-12-10T21:41:36+07:00",
+      "stage": "runtime_checks_fixed_tests_pass_resumed_drafting",
+      "notes": "Fixed local commands load the existing native runtime, no shell environment assignments or permission/rules changes. Draft authors resumed with at most two concurrent agents. No duplicate Telegram start/failed message."
+    },
+    {
+      "at": "2026-12-10T21:55:16+07:00",
+      "stage": "0067_draft_and_tier1_complete",
+      "blockers": 0,
+      "warnings": 69,
+      "notes": 58,
+      "review_decisions": "pending; no bulk acceptance"
+    },
+    {
+      "at": "2026-12-10T22:00:49+07:00",
+      "stage": "0066_draft_and_tier1_complete",
+      "blockers": 0,
+      "warnings": 90,
+      "notes": 46,
+      "review_decisions": "pending; no bulk acceptance"
+    },
+    {
+      "at": "2026-12-10T22:04:41+07:00",
+      "stage": "0069_draft_and_tier1_complete",
+      "blockers": 0,
+      "warnings": 74,
+      "notes": 49,
+      "review_decisions": "pending; no bulk acceptance"
+    },
+    {
+      "at": "2026-12-10T22:19:13+07:00",
+      "stage": "0068_draft_and_tier1_complete",
+      "blockers": 0,
+      "warnings": 35,
+      "notes": 108,
+      "review_decisions": "pending; no bulk acceptance"
+    },
+    {
+      "at": "2026-12-10T22:19:13+07:00",
+      "stage": "0066_blind_solver_dispatched",
+      "agent": "/root/r0_0066_giai",
+      "model": "gpt-5.6-luna",
+      "context": "fresh; only generated giai-mu.md and ban-mu.md"
+    },
+    {
+      "at": "2026-12-10T22:24:30+07:00",
+      "stage": "0070_draft_and_tier1_complete_all_350_drafted",
+      "blockers": 0,
+      "warnings": 20,
+      "notes": 45,
+      "review_decisions": "pending; no bulk acceptance"
+    },
+    {
+      "at": "2026-12-10T22:47:58+07:00",
+      "stage": "0066_repair1_running_0067_arbitration_running",
+      "notes": "No media or uploads. Active agents /root/r1_0066_repair and /root/r0_0067_arbitrate. All other roles completed; 0068/69/70 independent roles still pending. Preserve all role outputs and backups."
+    },
+    {
+      "at": "2026-12-10T23:05:50+07:00",
+      "stage": "0066_repair2_only31_prepared_0067_repair1_native_in_progress",
+      "notes": "0066 initial26 blockers reduced to1 spelling issue after repair1; arbitration dismissed two native flags44/57 with individual reasons. Repair2 joined 코앞, check31 clean. All4 isolated roles still required for31; blind31 running. No media/uploads."
+    },
+    {
+      "at": "2026-12-10T23:13:34+07:00",
+      "stage": "0066_EVALS_VONG1_PASS_media_dispatched",
+      "notes": "All4 fresh roles checked31; other69 cached only after actual valid independent reviews. Report confirms PASS. Media session26116. No uploads yet. 0067 repair2 prepared selects18,27,28 only. Active model agents /root/r0_0068_doc and /root/r2_0067_giai."
+    },
+    {
+      "at": "2026-12-11T00:02:12+07:00",
+      "stage": "0066_verified_0067_publishing_remaining_evals",
+      "notes": "Deterministic PDF metadata leak and sample spoken-answer parser repaired; relevant52 native testsPASS. No standards/evalscriteria/rules changed. 0066 repaired3 and allvisualproof+remoteverified. 0067 repairs3 exhausted, allvisualproofPASS; upload not interrupted."
+    },
+    {
+      "at": "2026-12-11T00:04:14+07:00",
+      "stage": "2_verified_0068_media_0069_repair1_0070_native"
+    },
+    {
+      "at": "2026-12-11T00:12:41+07:00",
+      "stage": "2_verified_0068_final_visual_repair_0069_0070_recheck",
+      "notes": "FullvisualQA caught0068question15shirt/trouserinconsistency; didnotpublish; finalrepair3 andfull4roles required. 0069repair1 and0070repair1 actualmachineclean."
+    },
+    {
+      "at": "2026-12-11T00:20:58+07:00",
+      "stage": "3_verified_0069_media_0070_final_native",
+      "notes": "0068finalnavy/beigeclothesconsistent, all12images+20PDFpagesreviewed. Publish+separateverifyPASS. No newTelegrammessages."
+    },
+    {
+      "at": "2026-12-11T00:43:29+07:00",
+      "stage": "complete_all_5_public_and_separately_verified",
+      "notes": "5lessons10decks350cards verified,60images104PDFpages viewed, finalTelegram40sent; no unfinished exams."
+    }
+  ],
+  "next_step": "Batch complete. Do not republish/reserve duplicate codes or repeat complete Telegram for this run ID. Next scheduled run allocates new codes.",
+  "urls": [
+    "https://miwiz.net/lesson/pbt-t1-0066-de-tham-khao-so-66-hangugeoneungryeogsiheom-topik-i--56564",
+    "https://miwiz.net/lesson/pbt-t1-0067-de-tham-khao-so-67-hangugeoneungryeogsiheom-topik-i--56565",
+    "https://miwiz.net/lesson/pbt-t1-0068-de-tham-khao-so-68-hangugeoneungryeogsiheom-topik-i--56566",
+    "https://miwiz.net/lesson/pbt-t1-0069-de-tham-khao-so-69-hangugeoneungryeogsiheom-topik-i--56569",
+    "https://miwiz.net/lesson/pbt-t1-0070-de-tham-khao-so-70-hangugeoneungryeogsiheom-topik-i--56568"
+  ],
+  "finished_at": "2026-12-11T00:43:29+07:00",
+  "status": "complete",
+  "results": [
+    {
+      "exam": "PBT-T1-0066",
+      "lesson": 56564,
+      "decks": {
+        "nghe": 29887,
+        "doc": 29888
+      },
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "url": "https://miwiz.net/lesson/pbt-t1-0066-de-tham-khao-so-66-hangugeoneungryeogsiheom-topik-i--56564",
+      "verified_at": "2026-12-10T23:52:23+0700"
+    },
+    {
+      "exam": "PBT-T1-0067",
+      "lesson": 56565,
+      "decks": {
+        "nghe": 29889,
+        "doc": 29890
+      },
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "url": "https://miwiz.net/lesson/pbt-t1-0067-de-tham-khao-so-67-hangugeoneungryeogsiheom-topik-i--56565",
+      "verified_at": "2026-12-11T00:03:09+0700"
+    },
+    {
+      "exam": "PBT-T1-0068",
+      "lesson": 56566,
+      "decks": {
+        "nghe": 29891,
+        "doc": 29892
+      },
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "url": "https://miwiz.net/lesson/pbt-t1-0068-de-tham-khao-so-68-hangugeoneungryeogsiheom-topik-i--56566",
+      "verified_at": "2026-12-11T00:20:22+0700"
+    },
+    {
+      "exam": "PBT-T1-0069",
+      "lesson": 56569,
+      "decks": {
+        "nghe": 29895,
+        "doc": 29896
+      },
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "url": "https://miwiz.net/lesson/pbt-t1-0069-de-tham-khao-so-69-hangugeoneungryeogsiheom-topik-i--56569",
+      "verified_at": "2026-12-11T00:42:13+0700"
+    },
+    {
+      "exam": "PBT-T1-0070",
+      "lesson": 56568,
+      "decks": {
+        "nghe": 29893,
+        "doc": 29894
+      },
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "url": "https://miwiz.net/lesson/pbt-t1-0070-de-tham-khao-so-70-hangugeoneungryeogsiheom-topik-i--56568",
+      "verified_at": "2026-12-11T00:39:10+0700"
+    }
+  ],
+  "visual_review": {
+    "status": "PASS",
+    "all_files_reviewed": true,
+    "images": 60,
+    "pdf_pages": 104,
+    "by_exam": [
+      {
+        "exam": "PBT-T1-0066",
+        "images": 12,
+        "pdf_pages": 21
+      },
+      {
+        "exam": "PBT-T1-0067",
+        "images": 12,
+        "pdf_pages": 21
+      },
+      {
+        "exam": "PBT-T1-0068",
+        "images": 12,
+        "pdf_pages": 20
+      },
+      {
+        "exam": "PBT-T1-0069",
+        "images": 12,
+        "pdf_pages": 21
+      },
+      {
+        "exam": "PBT-T1-0070",
+        "images": 12,
+        "pdf_pages": 21
+      }
+    ],
+    "proof": "exams/pbt/<code>/vong2/visual-review-final.json; SHA256 source/exportPDFs and images; actual view_image calls",
+    "audio_limitations": "M1/M2/M3 machine evidence, no claim of full listening by ear or ASR"
+  },
+  "telegram_complete_message_id": 40,
+  "telegram_complete_sent_at": "2026-12-11T00:42:54+0700",
+  "final_validation": "Each of350 cards and10decklinks, publictopic, PDFnames/sizes, media andanswers read back through fixed native API verifier; explicit verify after each publish. All5PASS.",
+  "remaining": [],
+  "code_fixes_final": {
+    "native_runner": "fixed bounded checks and official scene asset repair --tao-lai-tranh, no arbitrarypaths/prompts; refuses already-published exam; rebuilds PDF/check/export without upload",
+    "native_review": "preserves all duplicate-key decisions and clean per-question pass cache; --lai-gom uses managedstate",
+    "pdf": "removes author metadata",
+    "sample_audio": "correct selected sample answer from separate correctmarker or filledcircle; missing sample answer stops early",
+    "tests": "56 relevant regression tests passed across native runs; final14 runner testsPASS including4 scene repairguard tests; selected code git diff --checkPASS",
+    "rules_or_standards_changed": false
+  }
+}

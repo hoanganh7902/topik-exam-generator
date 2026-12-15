@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "exam": "PBT-T2-0066",
+  "cards": {
+    "nghe": 50,
+    "viet": 4,
+    "doc": 50
+  },
+  "lesson_ids": {
+    "nv": 56631,
+    "doc": 56632
+  },
+  "checks": [
+    "every card",
+    "answers",
+    "media",
+    "topic",
+    "public",
+    "PDF names and sizes",
+    "deck links",
+    "T2 related links",
+    "thumbnails",
+    "visible thumbnail2",
+    "deck thumbnails"
+  ],
+  "verified_at": "2026-12-12T09:43:34+0700"
+}

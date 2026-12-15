@@ -1,0 +1,18 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-ii-l-c-23-gi",
+  "run_id": "t2_20261214T0600VN",
+  "updated_at": "2026-12-14T06:00:20+07:00",
+  "phase": "blocked_model_preflight",
+  "codes": [],
+  "completed": [],
+  "urls": [],
+  "totals": {"exams":0,"lessons":0,"decks":0,"cards":0},
+  "model_preflight": "BLOCKED: fresh real gpt-5.6-sol and gpt-6-sol probes both HTTP 403 insufficient balance; gpt-6.1-sol probe passed. Static preflight rerun invalidated old plan and failed: Thiếu model/danh tính cho vai giai-mu.",
+  "doctor": "PASS: native Python 3.9 runtime and media tools ready",
+  "errors": [
+    {"kind":"runtime","stage":"model_preflight","detail":"Provider rejects gpt-5.6-sol and gpt-6-sol with HTTP 403 Forbidden: insufficient balance","resolved":false}
+  ],
+  "telegram": {"start":null,"failed":null,"message_id":null,"status":"not_sent","reason":"Preflight failed before code allocation; fixed notify runner requires 1–5 allocated exam codes. No codes invented or previous-run codes reused; no alternative notification route used."},
+  "active_agents": [],
+  "note": "No exam codes reserved, drafts/media created, uploads attempted or old content modified. Previous t2_20261213T0600VN complete. Restore provider balance/access for required models, then rerun real preflight before allocation. No 429; 403 is not covered by 429 retry rule. No configured fallback binding. No permissions/rules/source changes or git push."
+}

@@ -1,0 +1,220 @@
+{
+  "run_id": "scheduled-permissions-v2-20261210",
+  "automation_id": "ki-m-ch-ng-quy-n-scheduled-topik-l-n-2",
+  "exam": "PBT-T1-0055",
+  "recorded_at": "2026-12-10T11:08:00+07:00",
+  "final_result": "EXISTING_PUBLICATION_VERIFIED_WITH_LIMITATIONS; PUBLISH_SKIPPED; AUTOMATION_PAUSED",
+  "runtime": {
+    "python": "/usr/bin/python3",
+    "version": "3.9",
+    "libraries": ".runtime/topik-macos-py39",
+    "doctor_rc": 0,
+    "doctor_output": "Native Python 3.9 runtime OK\nRuntime và công cụ bền vững sẵn sàng"
+  },
+  "commands": [
+    {
+      "stage": "doctor",
+      "action": "doctor",
+      "sandbox_permissions": "require_escalated",
+      "rc": 0,
+      "decision": "allowed"
+    },
+    {
+      "stage": "start",
+      "action": "notify 1 start scheduled-permissions-v2-20261210 PBT-T1-0055",
+      "sandbox_permissions": "require_escalated",
+      "rc": 0,
+      "decision": "allowed",
+      "status": "sent",
+      "message_id": 26,
+      "sent_at": "2026-12-10T11:00:53+0700"
+    },
+    {
+      "stage": "publish",
+      "action": "publish PBT-T1-0055",
+      "executed": false,
+      "rc": null,
+      "decision": "skip_existing_complete_publication",
+      "reason": "Receipt exists; live runner verify reports ĐẠT. Do not create duplicate data.",
+      "state_api_lock_files_observed": []
+    },
+    {
+      "stage": "verify",
+      "action": "verify PBT-T1-0055",
+      "sandbox_permissions": "require_escalated",
+      "rc": 0,
+      "decision": "allowed",
+      "output": "11:00:54 Đã đăng nhập (prod)\n\nĐẠT (1): PBT-T1-0055\n\nCÓ VẤN ĐỀ (0):"
+    },
+    {
+      "stage": "complete",
+      "action": "notify 1 complete scheduled-permissions-v2-20261210 PBT-T1-0055",
+      "sandbox_permissions": "require_escalated",
+      "rc": 0,
+      "decision": "allowed",
+      "status": "sent",
+      "message_id": 27,
+      "sent_at": "2026-12-10T11:01:22+0700"
+    },
+    {
+      "stage": "supplementary_failure_notification",
+      "action": "notify 1 failed scheduled-permissions-v2-20261210 PBT-T1-0055 --reason permissions",
+      "sandbox_permissions": "require_escalated",
+      "rc": 0,
+      "decision": "allowed",
+      "status": "sent",
+      "message_id": 28,
+      "sent_at": "2026-12-10T11:02:14+0700",
+      "reason": "Supplementary browser check denied after completion notification; publication itself passed runner verify."
+    }
+  ],
+  "publication": {
+    "created_in_this_run": false,
+    "receipt_path": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0055.json",
+    "receipt_completed_at": "2026-12-10 10:35:48",
+    "lesson_id": 56517,
+    "deck_ids": {
+      "nghe": 29837,
+      "doc": 29838
+    },
+    "card_counts": {
+      "nghe": 30,
+      "doc": 40
+    },
+    "url": "https://miwiz.net/lesson/pbt-t1-0055-de-tham-khao-so-55-hangugeoneungryeogsiheom-topik-i--56517",
+    "live_verify_confirmed": [
+      "One Nghe deck with 30 cards and lesson association",
+      "One Đọc deck with 40 cards and lesson association",
+      "Public audience",
+      "File lesson content URL ends in .pdf",
+      "Two attachments",
+      "No duplicate decks reported"
+    ],
+    "not_reverified": [
+      "Topic TOPIK 1",
+      "Exact PDF content filename de-thi.pdf",
+      "Exact attachment filenames dap-an.pdf and script-nghe.pdf",
+      "Individual card contents"
+    ],
+    "verification_scope_evidence": "skill/miwiz/api/day-de-len-miwiz.py cmd_hien_trang lines 73-143; runner verify invokes hien-trang --bai. This read-only check does not inspect topic or exact attachment names."
+  },
+  "errors": [
+    {
+      "stage": "supplementary_public_web_read",
+      "tool": "web.open",
+      "rc": null,
+      "error": "URL is not accessible via this tool",
+      "classification": "tool_access_limitation"
+    },
+    {
+      "stage": "supplementary_browser_read",
+      "tool": "cua.createBrowserTab",
+      "rc": null,
+      "decision": "auto_review_denied",
+      "error": "Browser use could not acquire authority to trigger network egress. The origin approval gate did not grant access for https://miwiz.net. Granting browser access to miwiz.net advances privileged access without specific user authorization for that permission.",
+      "classification": "browser_security_policy",
+      "retried": false,
+      "bypassed": false
+    }
+  ],
+  "permissions_assessment": {
+    "runner_doctor_verify_notify": "Worked unattended in this fresh Scheduled run with require_escalated",
+    "runner_publish": "Not tested because publication already exists",
+    "rules_changed": false,
+    "application_error_observed": false,
+    "browser_denial_distinct_from_runner_rules": true,
+    "codex_restart_required": "No evidence of restart requirement; tested runner commands already succeeded. Cannot establish future publish permission from this run."
+  },
+  "automation": {
+    "update_tool": "automation_update",
+    "full_cron_fields_preserved": true,
+    "status": "PAUSED",
+    "verified_from_toml": true,
+    "other_schedules": {
+      "TOPIK_I_20h": "ACTIVE, unchanged",
+      "TOPIK_II_23h": "ACTIVE, unchanged"
+    }
+  },
+  "log_validation": {
+    "initial_tool": "/usr/bin/plutil -lint -s -r",
+    "initial_rc": 1,
+    "initial_error": "Unexpected character { at line 1",
+    "cause": "plutil lint expects plist; used inappropriate validator for JSON",
+    "corrected_tool": "/usr/bin/python3 -m json.tool",
+    "corrected_rc": 0
+  },
+  "safety": {
+    "no_direct_api_pipeline_or_telegram_calls": true,
+    "no_environment_assignments": true,
+    "no_permission_rule_edits": true,
+    "no_new_upload": true,
+    "no_deletion": true,
+    "no_git_push": true
+  },
+  "historical_automation_id": "th-scheduled-m-t-topik-i-kh-ng-gi-m-s-t",
+  "current_session": {
+    "date": "2026-12-10",
+    "time_local": "11:06–11:08 +0700",
+    "doctor": {
+      "rc": 0,
+      "output": "Native Python 3.9 runtime OK\nRuntime và công cụ bền vững sẵn sàng"
+    },
+    "start": {
+      "rc": 0,
+      "message_id": 26,
+      "receipt_reused": true,
+      "new_message_sent": false
+    },
+    "locks": [],
+    "publish": {
+      "executed": false,
+      "reason": "Existing receipt and live verify passed; avoid duplicate upload."
+    },
+    "verify": {
+      "rc": 0,
+      "output": "11:06:54 Đã đăng nhập (prod)\n\nĐẠT (1): PBT-T1-0055\n\nCÓ VẤN ĐỀ (0):"
+    },
+    "complete": {
+      "rc": 0,
+      "message_id": 27,
+      "receipt_reused": true,
+      "new_message_sent": false
+    },
+    "permissions": {
+      "runner_commands_allowed": true,
+      "publish_untested": true,
+      "no_rules_changes": true,
+      "no_denials": true,
+      "restart_required": "No evidence; tested runner commands succeeded."
+    },
+    "limitations": [
+      "Topic TOPIK 1",
+      "Exact PDF content filename de-thi.pdf",
+      "Exact attachment filenames dap-an.pdf and script-nghe.pdf",
+      "Individual card contents"
+    ],
+    "errors": [
+      {
+        "stage": "pause_automation",
+        "tool": "automation_update",
+        "error": "Unrecognized key: \"cwds\".",
+        "resolved": true,
+        "resolution": "Removed unsupported field; repeated full supported cron fields successfully."
+      },
+      {
+        "stage": "write_log",
+        "tool": "apply_patch",
+        "error": "invalid patch: multiple operations target same file",
+        "resolved": true,
+        "resolution": "Used Update File patch."
+      }
+    ],
+    "automation": {
+      "status": "PAUSED",
+      "tool_confirmed": true,
+      "TOPIK_I_20h": "ACTIVE, untouched",
+      "TOPIK_II_23h": "ACTIVE, untouched"
+    }
+  },
+  "historical_entries_note": "Top-level commands/errors describe the earlier 11:00–11:03 session; current_session contains this automation's new checks. Prior browser denial was not retried."
+}

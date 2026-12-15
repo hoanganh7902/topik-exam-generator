@@ -1,0 +1,20 @@
+{
+  "exam": "PBT-T2-0053",
+  "role": "phan-xu",
+  "model": "gpt-6-sol",
+  "model_identity": "OpenAI:gpt-6",
+  "instruction_sha256": "62a1818ab740c718e5c35d52431e67aefc3ea63c0bd67c6d181e0364767d5c74",
+  "invocation_id": "acdf7f215cd2",
+  "part": null,
+  "session_id": "01a275ee-0336-7901-aa4d-857d370f1ae3",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0053/vong1/luot/c.json",
+  "evidence": {
+    "host_log": "/Users/jessikaa/.codex/sessions/2026/12/15/rollout-2026-12-15T02-01-02-01a275ee-0336-7901-aa4d-857d370f1ae3.jsonl",
+    "agent_path": "/root/dieu_phoi_pbt_t2_0049_616ab81bb51a/phan_xu_pbt_t2_0053_acdf7f215cd2",
+    "model_provider": "OpenAI",
+    "turn_context_model": "gpt-6-sol",
+    "turn_context_effort": "high"
+  }
+}

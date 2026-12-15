@@ -1,0 +1,170 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-ii-l-c-23-gi",
+  "run_id": "t2_20261212T0600VN",
+  "updated_at": "2026-12-12T10:07:32.121988+07:00",
+  "codes": [
+    "PBT-T2-0064",
+    "PBT-T2-0065",
+    "PBT-T2-0066",
+    "PBT-T2-0067",
+    "PBT-T2-0068"
+  ],
+  "phase": "complete",
+  "model_preflight": "passed; three actual fresh-context probes",
+  "doctor": "passed",
+  "telegram": {
+    "start": 47,
+    "complete": 50,
+    "complete_sent_at": "2026-12-12T10:06:05+0700"
+  },
+  "completed": [
+    "PBT-T2-0064",
+    "PBT-T2-0065",
+    "PBT-T2-0066",
+    "PBT-T2-0067",
+    "PBT-T2-0068"
+  ],
+  "errors": [
+    {
+      "kind": "media",
+      "resolved": true,
+      "detail": "Korean same-people/clothes reference not resolved; fixed parser with regression,272testsPASS,4images regenerated and actually reviewed."
+    },
+    {
+      "kind": "validation",
+      "resolved": true,
+      "detail": "b4 treated <보기> within reading insertion as listening example; fixed intro-only detection, regression and273testsPASS07:03. 0065 scripts now succeeds."
+    },
+    {
+      "kind": "validation",
+      "resolved": true,
+      "detail": "0066 raw source question56 misplaced after79; genericorder/group/duplicatevalidationadded,repair2movedwholequestion,independentR3PASS."
+    },
+    {
+      "kind": "media",
+      "resolved": true,
+      "detail": "0065 multilineemailheaderoverlap;0066object-onlyads;0067abbreviatedBCtextlayers. Genericrenderer/parser/promptfixesandregressions;allfinalassetsactuallyviewed."
+    },
+    {
+      "kind": "review",
+      "resolved": true,
+      "detail": "Root0067q64falsealarmretracted:exactoptionstates20minutesnot20ormore.Fourfreshindependentrolesconfirmeduniqueanswer;noedit."
+    },
+    {
+      "kind": "rate_limit",
+      "resolved": true,
+      "detail": "9observedHTTP429eventsautorecoveredbyfixednativeAPIrunner."
+    }
+  ],
+  "urls": [
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-64-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56623",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-64-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56624"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-65-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56625",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-65-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56626"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-66-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56631",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-66-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56632"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-67-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56633",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-67-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56634"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-68-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56636",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-68-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56637"
+    }
+  ],
+  "note": "COMPLETE5/5 actual API verification104each;100images228PDFpagesactuallyviewed;Telegramcomplete50sent10:06:05VN. Do not re-upload/re-notify.",
+  "exam_stages": {
+    "PBT-T2-0064": "PUBLIC VERIFIED104 2026-12-12T08:35:02+0700;lessonIDs {'nv': 56623, 'doc': 56624};deckIDs {'nghe': 29947, 'viet': 29948, 'doc': 29949}",
+    "PBT-T2-0065": "PUBLIC VERIFIED104 2026-12-12T08:35:01+0700;lessonIDs {'nv': 56625, 'doc': 56626};deckIDs {'nghe': 29950, 'viet': 29951, 'doc': 29952}",
+    "PBT-T2-0066": "PUBLIC VERIFIED104 2026-12-12T09:43:34+0700;lessonIDs {'nv': 56631, 'doc': 56632};deckIDs {'nghe': 29953, 'viet': 29954, 'doc': 29955}",
+    "PBT-T2-0067": "PUBLIC VERIFIED104 2026-12-12T09:44:34+0700;lessonIDs {'nv': 56633, 'doc': 56634};deckIDs {'nghe': 29956, 'viet': 29957, 'doc': 29958}",
+    "PBT-T2-0068": "PUBLIC VERIFIED104 2026-12-12T10:05:19+0700;lessonIDs {'nv': 56636, 'doc': 56637};deckIDs {'nghe': 29959, 'viet': 29960, 'doc': 29961}"
+  },
+  "active_agents": [],
+  "content_repairs": {
+    "PBT-T2-0064": 1,
+    "PBT-T2-0065": 1,
+    "PBT-T2-0066": 2,
+    "PBT-T2-0067": 1,
+    "PBT-T2-0068": 1
+  },
+  "visual_review": {
+    "PBT-T2-0064": {
+      "images": 20,
+      "pdf_pages": 46,
+      "evidence": "exams/pbt/PBT-T2-0064/vong2/kiem-truc-quan.json"
+    },
+    "PBT-T2-0065": {
+      "images": 20,
+      "pdf_pages": 46,
+      "evidence": "exams/pbt/PBT-T2-0065/vong2/kiem-truc-quan.json"
+    },
+    "PBT-T2-0066": {
+      "images": 20,
+      "pdf_pages": 46,
+      "evidence": "exams/pbt/PBT-T2-0066/vong2/kiem-truc-quan.json"
+    },
+    "PBT-T2-0067": {
+      "images": 20,
+      "pdf_pages": 45,
+      "evidence": "exams/pbt/PBT-T2-0067/vong2/kiem-truc-quan.json"
+    },
+    "PBT-T2-0068": {
+      "images": 20,
+      "pdf_pages": 45,
+      "evidence": "exams/pbt/PBT-T2-0068/vong2/kiem-truc-quan.json"
+    }
+  },
+  "totals": {
+    "exams": 5,
+    "lessons": 10,
+    "decks": 15,
+    "cards": 520
+  },
+  "observed_429": 9,
+  "completed_at": "2026-12-12T10:07:32.121988+07:00",
+  "not_done": [],
+  "verification": {
+    "PBT-T2-0064": {
+      "path": "skill/miwiz/automation/outputs/state-api/PBT-T2-0064-verified.json",
+      "verified_at": "2026-12-12T08:35:02+0700"
+    },
+    "PBT-T2-0065": {
+      "path": "skill/miwiz/automation/outputs/state-api/PBT-T2-0065-verified.json",
+      "verified_at": "2026-12-12T08:35:01+0700"
+    },
+    "PBT-T2-0066": {
+      "path": "skill/miwiz/automation/outputs/state-api/PBT-T2-0066-verified.json",
+      "verified_at": "2026-12-12T09:43:34+0700"
+    },
+    "PBT-T2-0067": {
+      "path": "skill/miwiz/automation/outputs/state-api/PBT-T2-0067-verified.json",
+      "verified_at": "2026-12-12T09:44:34+0700"
+    },
+    "PBT-T2-0068": {
+      "path": "skill/miwiz/automation/outputs/state-api/PBT-T2-0068-verified.json",
+      "verified_at": "2026-12-12T10:05:19+0700"
+    }
+  },
+  "validation": {
+    "tests": 296,
+    "tests_result": "PASS",
+    "git_diff_check": "clean",
+    "images_actually_viewed": 100,
+    "pdf_pages_actually_viewed": 228,
+    "visual_hashes_unchanged_after_publish": true,
+    "models": "preflight40d7f0ab8ae54d5d8c4d0f315f04d290;6.1author/content/A,5.6blind/B,6arb;freshcontexts/realreceipts",
+    "lessons_price_micoin_each": 5
+  },
+  "limitations": [
+    "Audio machine checked, not listened by ear (M5); no learner data (U3).",
+    "Minor non-answer illustration/clothing variations and repeated chart unit labels documented in per-exam visual proofs.",
+    "Nine soft A4 distractor metadata/explanation notes remain recorded for0068; no blocking question/answer error after independent EVALS."
+  ]
+}

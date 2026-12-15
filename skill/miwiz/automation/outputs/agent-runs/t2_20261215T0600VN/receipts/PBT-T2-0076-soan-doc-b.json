@@ -1,0 +1,12 @@
+{
+  "exam": "PBT-T2-0076",
+  "role": "soan",
+  "model": "gpt-6.1-sol",
+  "model_identity": "openai:gpt-6.1",
+  "session_id": "/root/soan_pbt_t2_0076_doc_b_be88cef50d17",
+  "instruction_sha256": "1e38186f109a418d9673fce3ccca78ad185f0ebc4037f019cca357a9b8e56b18",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "parts/doc-b.md;parts/doc-b-report.json;25complete0hard0J1,21KRDICT;resumedsamehostsession",
+  "completed_at": "2026-12-15T07:32:24+07:00"
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "t2_20261214T0600VN",
+  "fresh_context": true,
+  "results": [
+    {"session_id":"/root/probe_61","model":"gpt-6.1-sol","status":"completed","output":{"probe":"ok","fresh_context":true}},
+    {"session_id":"/root/probe_56","model":"gpt-5.6-sol","status":"failed","error":"403 Forbidden: insufficient balance","request_id":"c8a65ffc-0aa7-48ac-81e2-4cfb2d80d6f0"},
+    {"session_id":"/root/probe_6","model":"gpt-6-sol","status":"failed","error":"403 Forbidden: insufficient balance","request_id":"ab62fab4-e661-4df9-8cb8-0ddaec5fcda7"}
+  ]
+}

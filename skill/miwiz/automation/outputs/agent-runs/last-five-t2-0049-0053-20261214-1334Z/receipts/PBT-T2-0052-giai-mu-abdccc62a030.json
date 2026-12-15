@@ -1,0 +1,20 @@
+{
+  "exam": "PBT-T2-0052",
+  "role": "giai-mu",
+  "model": "gpt-5.6-sol",
+  "model_identity": "OpenAI:gpt-5.6",
+  "instruction_sha256": "abaf585173331d3223cd7d389e428bcc3760989d9736a68b7c4b11315a9c2207",
+  "invocation_id": "abdccc62a030",
+  "part": null,
+  "session_id": "01a2759f-9686-7d20-80ec-1737071b4cb6",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0052/vong1/luot/giai.json",
+  "evidence": {
+    "host_log": "/Users/jessikaa/.codex/sessions/2026/12/15/rollout-2026-12-15T00-35-22-01a2759f-9686-7d20-80ec-1737071b4cb6.jsonl",
+    "agent_path": "/root/dieu_phoi_pbt_t2_0049_616ab81bb51a/giai_mu_pbt_t2_0052_abdccc62a030",
+    "model_provider": "OpenAI",
+    "turn_context_model": "gpt-5.6-sol",
+    "turn_context_effort": "high"
+  }
+}

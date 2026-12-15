@@ -1,0 +1,153 @@
+diff --git a/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_20261215T0600VN/media-parser-fix/b7_make_scene_images.py.before b/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b7_make_scene_images.py
+index c78734e..6a003cd 100644
+--- a/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_20261215T0600VN/media-parser-fix/b7_make_scene_images.py.before
++++ b/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b7_make_scene_images.py
+@@ -62,6 +62,9 @@ def parse(text):
+         for key, name in (("Cảnh chung:", "canh_chung"), ("Cảnh:", "canh"), ("Nhân vật:", "nv"), ("Chi tiết cần đo:", "ct"), ("Vùng để trống cho chữ:", "vung")):
+             if s.startswith(key):
+                 cur[name] = s[len(key):].strip()
++        numbered_action = re.match(r"^Tranh\s*[①②③④1-4]\s*:\s*(.+)$", s)
++        if numbered_action:
++            cur["ct"] = numbered_action.group(1)
+     # kế thừa: "như tranh ①"
+     blocks = [b for b in blocks if not b["no_ai"] and not (
+         b.get("loai") == "B" and "không có tranh" in b["ct"].lower()
+
+diff --git a/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_20261215T0600VN/media-parser-fix/b7_make_chart_images.py.before b/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b7_make_chart_images.py
+index d9f9ba0..e8d681e 100644
+--- a/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_20261215T0600VN/media-parser-fix/b7_make_chart_images.py.before
++++ b/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b7_make_chart_images.py
+@@ -200,7 +200,13 @@ def render(b, out):
+     unit = b["don_vi"]
+     labels = [r[0] for r in b["rows"]]
+     if b["tieu_de"]:
+-        fig.suptitle(b["tieu_de"], fontsize=fs * 1.25, fontweight="bold", color=INK, y=0.97)
++        title = fig.suptitle(b["tieu_de"], fontsize=fs * 1.25, fontweight="bold", color=INK, y=0.97)
++        fig.canvas.draw()
++        title_box = title.get_window_extent(fig.canvas.get_renderer())
++        if title_box.x0 < W * .025 or title_box.x1 > W * .975:
++            # The annotation layout measures and wraps text without dropping it.
++            plt.close(fig)
++            return render_annotated({**b, "layers": b.get("layers", [])}, out)
+     if b["loai"] == "bảng":
+         ax = fig.add_axes([0.04, 0.04, 0.92, 0.80 if b["tieu_de"] else 0.92])
+         ax.axis("off")
+@@ -220,11 +226,11 @@ def render(b, out):
+         ax = fig.add_axes([0.24, 0.12, 0.52, 0.70 if b["tieu_de"] else 0.8])
+         vals = [float(r[1].replace(",", "")) for r in b["rows"]]
+         cols = [COLORS[i % 4] for i in range(len(vals))]
+-        label_width = max(4, int(W * .20 / (fs * 100 / 72)))
++        label_width = max(4, int(W * .26 / (fs * 100 / 72)))
+         pie_labels = [textwrap.fill(f"{l} {r[1]}{unit}", width=label_width, break_on_hyphens=False)
+                       for l, r in zip(labels, b["rows"])]
+         w, _ = ax.pie(vals, colors=cols, startangle=90, counterclock=False, wedgeprops=dict(edgecolor=LINE, linewidth=1.5),
+-                      labels=pie_labels, textprops=dict(fontsize=fs, color=INK))
++                      labels=pie_labels, labeldistance=1.4, textprops=dict(fontsize=fs, color=INK))
+         for k, wd in enumerate(w):
+             wd.set_hatch(HATCH[k % 4])
+         ax.set_aspect("equal")
+
+diff --git a/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_20261215T0600VN/media-parser-fix/test_scripts.py.before b/Users/jessikaa/MIWIZ/topik-exam-generator/tests/test_scripts.py
+index 574bde7..6d3b52c 100644
+--- a/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_20261215T0600VN/media-parser-fix/test_scripts.py.before
++++ b/Users/jessikaa/MIWIZ/topik-exam-generator/tests/test_scripts.py
+@@ -1685,6 +1685,26 @@ class TestStep7(unittest.TestCase):
+         with self.assertRaises(ValueError):
+             S.parse(block + "Phần AI vẽ:\n```\n")
+ 
++    def test_numbered_picture_actions_reach_prompt_without_cross_option_leak(self):
++        import b7_make_scene_images as S
++        actions = ("nữ mở hộp", "nam đóng cửa", "nữ cất sách", "nam kéo ghế")
++        for labels in ("①②③④", "1234"):
++            text = ""
++            for i, (label, action) in enumerate(zip(labels, actions), 1):
++                text += (f"[HÌNH | câu 2 | loại A | tệp 2_{i}.png | 715x475 px]\n"
++                         "Phần AI vẽ:\nCảnh chung: "
++                         + ("phòng khách; nữ áo xanh, nam áo nâu." if i == 1 else "như tranh ①.")
++                         + f"\nTranh {label}: {action}\n```\n")
++            blocks = S.parse(text)
++            self.assertEqual(len(blocks), 4)
++            for block, action in zip(blocks, actions):
++                prompt = S.prompt_of(block, S.style_block())
++                self.assertEqual(block["ct"], action)
++                self.assertIn("nữ áo xanh, nam áo nâu", prompt)
++                self.assertIn(action, prompt)
++                for other in set(actions) - {action}:
++                    self.assertNotIn(other, prompt)
++
+     def test_korean_same_people_reference_keeps_clothes_and_local_action(self):
+         import b7_make_scene_images as S
+         text = ("[HÌNH | câu 2 | loại A | tệp 2_1.png | 715x477 px]\n"
+@@ -1815,6 +1835,35 @@ class TestStep7(unittest.TestCase):
+ class TestChartImages(unittest.TestCase):
+     BLOCK = ("```\n[HÌNH | câu 3 | loại E | tệp 03_1.png | 400x300 px]\nLoại đồ thị: cột\nTiêu đề: 제목\nĐơn vị: %\nChuỗi: 가 | 나\nSố liệu:\n  a | 1 | 2\n  b | 3 | 4\nĐáp án đúng: ①\n```\n")
+ 
++    def test_long_table_title_remains_complete_inside_canvas(self):
++        import b7_make_chart_images as C
++        from PIL import Image, ImageDraw
++        from unittest.mock import patch
++        title = "마을 행사 참여 조사 (성인 백 명이 각자 가장 관심 있는 활동 한 가지를 선택한 결과)"
++        block = dict(cau=64, tep="table.png", w=900, h=600, loai="bảng",
++                     tieu_de=title, don_vi="명", ngang="", doc="", layers=[],
++                     chuoi=["참여자"], rows=[["활동 가", "40"], ["활동 나", "60"]])
++        original, rendered = ImageDraw.ImageDraw.text, []
++        def capture(draw, xy, text, *args, **kwargs):
++            rendered.append((text, draw.textbbox(xy, text, font=kwargs.get("font"))))
++            return original(draw, xy, text, *args, **kwargs)
++        with tempfile.TemporaryDirectory() as d:
++            out = os.path.join(d, "table.png")
++            try:
++                with patch.object(ImageDraw.ImageDraw, "text", capture):
++                    C.render(block, out)
++            except SystemExit:
++                self.skipTest("thiếu font Noto Sans CJK")
++            self.assertEqual(Image.open(out).size, (900, 600))
++        self.assertEqual("".join(title.split()),
++                         "".join("".join(text.split()) for text, _ in rendered))
++        self.assertGreater(len(rendered), 1)
++        for _, (left, top, right, bottom) in rendered:
++            self.assertGreaterEqual(left, 0)
++            self.assertGreaterEqual(top, 0)
++            self.assertLessEqual(right, block["w"])
++            self.assertLessEqual(bottom, block["h"])
++
+     def test_explicit_axis_scale_is_not_visible_text(self):
+         import b7_make_chart_images as C
+         self.assertEqual(C.axis_scale("대여 수 (0–30, bước 6)"),
+@@ -1906,6 +1955,36 @@ class TestChartImages(unittest.TestCase):
+                     self.assertTrue(any("(%)" in t.get_text() for t in fig.axes[0].texts))
+                 plt.close(fig)
+ 
++    def test_pie_multiline_labels_stay_outside_wedges(self):
++        import b7_make_chart_images as C
++        import matplotlib.pyplot as plt
++        from unittest.mock import patch
++        block = dict(cau=53, tep="pie.png", w=1100, h=900, loai="tròn",
++                     tieu_de="이용 이유", don_vi="%", ngang="", doc="", chuoi=[],
++                     rows=[["이용 비용이 저렴함", "60"], ["시간 절약", "25"],
++                           ["다른 방법으로 이용하기 어려움", "15"]])
++        with tempfile.TemporaryDirectory() as d:
++            try:
++                with patch.object(plt, "close"):
++                    C.render(block, os.path.join(d, "pie.png"))
++            except SystemExit:
++                self.skipTest("thiếu font Noto Sans CJK")
++            fig = plt.gcf()
++            fig.canvas.draw()
++            ax = fig.axes[0]
++            cx, cy = ax.transData.transform((0, 0))
++            radius = ax.transData.transform((1, 0))[0] - cx
++            for label in ax.texts:
++                box = label.get_window_extent(fig.canvas.get_renderer())
++                dx = max(box.x0 - cx, cx - box.x1, 0)
++                dy = max(box.y0 - cy, cy - box.y1, 0)
++                self.assertGreater(dx * dx + dy * dy, radius * radius)
++                self.assertGreaterEqual(box.x0, 0)
++                self.assertGreaterEqual(box.y0, 0)
++                self.assertLessEqual(box.x1, block["w"])
++                self.assertLessEqual(box.y1, block["h"])
++            plt.close(fig)
++
+     def test_kiem_khuon_E_trong_b4(self):
+         import b4_gen_scripts as G
+         blocks, loi = G.check_hinh([("x", "```\n[HÌNH | câu 3 | loại E | tệp 03_1.png | 400x300 px]\nLoại đồ thị: cột\n```\n")])

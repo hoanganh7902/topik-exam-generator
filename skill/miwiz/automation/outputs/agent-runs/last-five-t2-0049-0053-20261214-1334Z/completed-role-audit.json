@@ -1,0 +1,41 @@
+{
+  "status": "receipts_checked",
+  "count": 76,
+  "note": "Không thay thế kiểm JSON kết quả, đọc mù hai vòng hoặc EVALS.",
+  "observed_at": "2026-12-15T02:24:28.800194+07:00",
+  "scope": "All completed subordinate role calls; coordinator still running",
+  "models": [
+    "gpt-5.6-sol",
+    "gpt-6-sol",
+    "gpt-6.1-sol"
+  ],
+  "by_exam": {
+    "PBT-T2-0049": 15,
+    "PBT-T2-0050": 15,
+    "PBT-T2-0051": 9,
+    "PBT-T2-0052": 15,
+    "PBT-T2-0053": 22
+  },
+  "preserved_inputs": {
+    "PBT-T2-0049": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    },
+    "PBT-T2-0050": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    },
+    "PBT-T2-0051": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    },
+    "PBT-T2-0052": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    },
+    "PBT-T2-0053": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    }
+  }
+}

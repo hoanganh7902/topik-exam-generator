@@ -1,0 +1,524 @@
+{
+  "user_authorized": true,
+  "reserved_codes_only": true,
+  "run_id": "resume-five-20261214",
+  "status": "completed_verified",
+  "active_batch": [
+    "PBT-T1-0056",
+    "PBT-T1-0057",
+    "PBT-T1-0058",
+    "PBT-T1-0059",
+    "PBT-T2-0036"
+  ],
+  "exams": [
+    {
+      "code": "PBT-T1-0056",
+      "lessons_required": 1,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "117d20535bd4daa658df0529c6678ba1538343727a61ae748cee3d2f00d910bd",
+      "eval_report_exists": true,
+      "next_action": null,
+      "status": "completed_verified",
+      "parts": [],
+      "machine_blockers": 0,
+      "evals_round1_passed": true,
+      "machine_media_passed": true,
+      "output_directory": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0056",
+      "pdfs": 3,
+      "audio_files": 31,
+      "image_files": 12,
+      "current_visual_repairs": [
+        {
+          "file": "15_2.png",
+          "attempt": 1,
+          "result": "male beige trousers; female skirt, rejected"
+        },
+        {
+          "file": "15_2.png",
+          "attempt": 2,
+          "result": "female trousers; male black trousers, rejected"
+        },
+        {
+          "file": "15_3.png",
+          "attempt": 1,
+          "result": "sofa rather than chair; unresolved"
+        },
+        {
+          "file": "16_2.png",
+          "attempt": 1,
+          "result": "beanbag rather than luggage; rejected"
+        },
+        {
+          "file": "16_2.png",
+          "attempt": 2,
+          "result": "parent reran fixed runner, still purple beanbag; rejected"
+        }
+      ],
+      "pdf_visual_review": {
+        "pages_seen": 20,
+        "layout_pass": true,
+        "all_pages_reviewed": true,
+        "final_changed_pages_reviewed": true,
+        "reviewed_at": "2026-12-14T05:37:32.648333+00:00",
+        "final_pdf_sha256": {
+          "dap-an.pdf": "55d45c3458abb629143e46b0b9f86ccc1671c45e171cc3a34f117b3947497d26",
+          "script-nghe.pdf": "1ad01a4bfd13318927c009043df66737f05420d575c8802d4b163de682910a7c",
+          "de-thi.pdf": "a159f99e75adb0649b2d9ae4d59582ee3e910468c28265c778510c0c9fd6b469"
+        }
+      },
+      "current_warning_count": 0,
+      "visual_notes": "Appearance baseline applied without draft changes. All images inspected; full PDF review retained, changed pages re-rendered and inspected.",
+      "blocking_findings_current_report": 0,
+      "notes": "Content and answer keys unchanged; independent eval results retained.",
+      "current_pdf_sha256": {
+        "dap-an.pdf": "38382a2d3ca4c98982c646375acc7268705208727d3c4a200479b251af613b0f",
+        "script-nghe.pdf": "4bbac22f43d41fa767e3c92d8803671e04a48da960b29091f67af70d37f15480",
+        "de-thi.pdf": "b6ec613883c7b18f443277db68d3e239ff387956aec0214c64900054be8c6820"
+      },
+      "output_files_verified_local": {
+        "pdfs": 3,
+        "images": 12,
+        "voice": 31
+      },
+      "previous_visual_blockers": [
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0056/images/15_2.png",
+          "sha256": "323b0ffbcb1e2c634088fc7628ce0daed8698b77cbd22ed2ee162bdcfa577f3f",
+          "finding": "nam quần tối khác màu be ở nhóm"
+        },
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0056/images/15_3.png",
+          "sha256": "1b831fe79ed243a280f27b786a76a04c896da0af5679cc6b68dcf579dbbae87c",
+          "finding": "sách dưới sofa thay vì ghế như kịch bản"
+        },
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0056/images/16_2.png",
+          "sha256": "fd51aea3f2f415f90b2bd69c380e69cc83a951e6f50d37eee9037bb2268bb1e0",
+          "finding": "ghế túi lười thay vì túi lớn trải sàn"
+        }
+      ],
+      "all_images_visually_passed": true,
+      "upload_verified": true,
+      "lesson_ids": {
+        "bai": 56709
+      },
+      "deck_ids": {
+        "nghe": 29988,
+        "doc": 29989
+      },
+      "lesson_urls": {
+        "bai": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-56-hangugeoneungryeogsiheom-topik-i--56709"
+      },
+      "verified_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T1-0056-verified.json",
+      "upload_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T1-0056.json"
+    },
+    {
+      "code": "PBT-T1-0057",
+      "lessons_required": 1,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "8ea4308c7efa968c1ee22646534255dc270fbeaad801c122aa3413950a4331b1",
+      "eval_report_exists": true,
+      "next_action": null,
+      "status": "completed_verified",
+      "parts": [],
+      "scripts_errors": 0,
+      "current_round_questions": 30,
+      "evals_round1_passed": true,
+      "machine_blockers": 0,
+      "current_warning_count": 0,
+      "notes": "Parent đã publish và verify_full PASS; 30+40thẻ, đủ tệp,thumbnail2/thumbnail bộ thẻ,giá/chủđề.",
+      "blocking_findings_current_report": 0,
+      "machine_media_passed": true,
+      "output_directory": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0057",
+      "pdfs": 3,
+      "audio_files": 31,
+      "image_files": 12,
+      "visual_notes": "Đã xem đủ12ảnh,16_3 tái tạo1lần đạt. Parent xem đủ21trang PDF, so render chỉ trang4 đổi và đã xem lại đạt. Không đổi tệp khi parent publish.",
+      "current_visual_repairs": [
+        {
+          "file": "16_3.png",
+          "attempt": 1,
+          "result": "passed, beige trousers and correct coat handover"
+        }
+      ],
+      "pdf_visual_review": {
+        "pages_seen": 21,
+        "layout_pass": true,
+        "reviewer": "parent",
+        "final_pdf_sha256": {
+          "dap-an.pdf": "9547b2b571ee60e030be617670df8e729d23ac1ee16ad84fbabfbcbc0b308ef3",
+          "script-nghe.pdf": "4a6465557a580d70c4eba8976d5c8d9b7f92c93b8da4a979d91e8962e60a23e1",
+          "de-thi.pdf": "06842772e88ef39282b6ec71e586bff13ea8eb4138216d12b448dd25aea61cb3"
+        }
+      },
+      "all_images_visually_passed": true,
+      "upload_verified": true,
+      "lesson_id": 56699,
+      "deck_ids": {
+        "nghe": 29983,
+        "doc": 29984
+      },
+      "lesson_url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-57-hangugeoneungryeogsiheom-topik-i--56699",
+      "upload_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T1-0057.json",
+      "verified_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T1-0057-verified.json",
+      "output_files_verified_local": {
+        "pdfs": 3,
+        "images": 12,
+        "voice": 31
+      },
+      "lesson_ids": {
+        "bai": 56699
+      },
+      "lesson_urls": {
+        "bai": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-57-hangugeoneungryeogsiheom-topik-i--56699"
+      }
+    },
+    {
+      "code": "PBT-T1-0058",
+      "lessons_required": 1,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "66e447961eb3d6d77aeb68193b4006fb4e2da56af746ac1a480834b85d52c540",
+      "eval_report_exists": true,
+      "next_action": null,
+      "status": "completed_verified",
+      "parts": [],
+      "example_format_repaired": true,
+      "scripts_errors": 0,
+      "evals_round1_passed": true,
+      "machine_blockers": 0,
+      "notes": "Parent đã publish và verify_full PASS; 30+40 thẻ, đủ tệp, thumbnail2, thumbnail bộ thẻ, giá và chủ đề.",
+      "blocking_findings_current_report": 0,
+      "current_warning_count": 0,
+      "machine_media_passed": true,
+      "output_directory": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0058",
+      "pdfs": 3,
+      "audio_files": 31,
+      "image_files": 12,
+      "visual_notes": "Đã xem đủ 12 ảnh. 16_4 tái tạo lần 1 đạt; 16_2 lần 2 đạt. Parent xem đủ 20 trang PDF, so render chỉ trang 4 đổi và đã xem lại đạt.",
+      "current_visual_repairs": [
+        {
+          "file": "16_2.png",
+          "attempt": 1,
+          "result": "rejected: still beige male trousers"
+        },
+        {
+          "file": "16_4.png",
+          "attempt": 1,
+          "result": "passed: beige female trousers"
+        },
+        {
+          "file": "16_2.png",
+          "attempt": 2,
+          "result": "passed: dark male trousers, flat painting on floor"
+        }
+      ],
+      "all_images_visually_passed": true,
+      "pdf_visual_review": {
+        "pages_seen": 20,
+        "layout_pass": true,
+        "reviewer": "parent",
+        "final_pdf_sha256": {
+          "dap-an.pdf": "c73b1050ac6f8280271c2bc1105d4f8bcb4cc096433d0952a3b0ed8ed5f484f0",
+          "script-nghe.pdf": "21a8118832902964cc7025b8e32ce56e766f8105f9c4bbf9b8de9b1e28fba37a",
+          "de-thi.pdf": "7a1adc80107d9c50fc2adeb9680612dd7325236595bc71ef3560d838e2a15de4"
+        }
+      },
+      "upload_verified": true,
+      "lesson_id": 56703,
+      "deck_ids": {
+        "nghe": 29985,
+        "doc": 29986
+      },
+      "lesson_url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-58-hangugeoneungryeogsiheom-topik-i--56703",
+      "upload_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T1-0058.json",
+      "verified_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T1-0058-verified.json",
+      "output_files_verified_local": {
+        "pdfs": 3,
+        "images": 12,
+        "voice": 31
+      },
+      "lesson_ids": {
+        "bai": 56703
+      },
+      "lesson_urls": {
+        "bai": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-58-hangugeoneungryeogsiheom-topik-i--56703"
+      }
+    },
+    {
+      "code": "PBT-T1-0059",
+      "lessons_required": 1,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "6d1c3ef94c8d8b7353c1e0af9aa4cf8a8f17fc8d5c863537c36a39f5c306b568",
+      "eval_report_exists": true,
+      "next_action": null,
+      "status": "completed_verified",
+      "parts": [],
+      "scripts_errors": 0,
+      "evals_round1_passed": true,
+      "machine_blockers": 0,
+      "notes": "Content and answer keys unchanged; independent eval results retained.",
+      "blocking_findings_current_report": 0,
+      "current_warning_count": 0,
+      "machine_media_passed": true,
+      "output_directory": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0059",
+      "pdfs": 3,
+      "audio_files": 31,
+      "image_files": 12,
+      "visual_notes": "Appearance baseline applied without draft changes. All images inspected; full PDF review retained, changed pages re-rendered and inspected.",
+      "current_visual_repairs": [
+        {
+          "file": "15_4.png",
+          "attempt": 1,
+          "result": "passed: upright piano, man seated by door"
+        },
+        {
+          "file": "16_2.png",
+          "attempt": 1,
+          "result": "rejected: both wearing sweaters rather than common shirts"
+        },
+        {
+          "file": "16_3.png",
+          "attempt": 1,
+          "result": "rejected: dog now matches but female beige trousers and hair down"
+        },
+        {
+          "file": "16_4.png",
+          "attempt": 1,
+          "result": "rejected: female trousers corrected, male sweater and brown poodle introduced"
+        },
+        {
+          "file": "16_2.png",
+          "attempt": 2,
+          "result": "rejected: both sweaters, light poodle instead of brown-white dog"
+        },
+        {
+          "file": "16_3.png",
+          "attempt": 2,
+          "result": "rejected: white dog again, female hair down"
+        },
+        {
+          "file": "16_4.png",
+          "attempt": 2,
+          "result": "rejected: female jeans again, male sweater"
+        }
+      ],
+      "all_images_visually_passed": true,
+      "pdf_visual_review": {
+        "pages_seen": 21,
+        "layout_pass": true,
+        "all_pages_reviewed": true,
+        "final_changed_pages_reviewed": true,
+        "reviewed_at": "2026-12-14T05:37:32.648333+00:00",
+        "final_pdf_sha256": {
+          "dap-an.pdf": "a7263fbaa57591bea9ed76c6c29d3e9a0c514a9c5ab066c7ebf3df854038906b",
+          "script-nghe.pdf": "263aff09196669e15e602cbdbad5fe12f7b604c619e92ae97d0670af9cbe2904",
+          "de-thi.pdf": "63b74fb5601a639a9a98c5f27bdbc2c7c09177296c61535ec2647db8215fa667"
+        }
+      },
+      "current_pdf_sha256": {
+        "dap-an.pdf": "774b1d81a38695e4068a055acf1c5e1de15656ab9624ec35cdbcea963a0c632e",
+        "script-nghe.pdf": "1a2918982dd51d6b0e50928a8b8748167a5d982df3085502f33b4f05774d7c79",
+        "de-thi.pdf": "cb3b538574bc67245cd47aee907933d9701c3889baf950ed855190653f124864"
+      },
+      "output_files_verified_local": {
+        "pdfs": 3,
+        "images": 12,
+        "voice": 31
+      },
+      "previous_visual_blockers": [
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0059/images/16_2.png",
+          "sha256": "4aec4f1ce817ae127f3d1d095e36a3efa47b65c12cec70f89b615b4d4975c52c",
+          "finding": "cả hai áo len thay vì sơ mi, chó lông sáng khác nhóm"
+        },
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0059/images/16_3.png",
+          "sha256": "8c0cbe77f6c6847a03d36366bbe284bf7fca54606f521b0b81766d3fe58e195f",
+          "finding": "chó trắng khác chó đốm nâu-trắng, nữ tóc xõa"
+        },
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0059/images/16_4.png",
+          "sha256": "023359579f120f6ff0d999b5ceb4d60951ef381bc04452bb388e66d0c04f9450",
+          "finding": "nữ jeans xanh và áo cổ tròn, nam áo len thay vì sơ mi"
+        }
+      ],
+      "upload_verified": true,
+      "lesson_ids": {
+        "bai": 56710
+      },
+      "deck_ids": {
+        "nghe": 29990,
+        "doc": 29991
+      },
+      "lesson_urls": {
+        "bai": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-59-hangugeoneungryeogsiheom-topik-i--56710"
+      },
+      "verified_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T1-0059-verified.json",
+      "upload_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T1-0059.json"
+    },
+    {
+      "code": "PBT-T2-0036",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "478c5e09c64b3c9aa5b2040577d967957c7b57c0a87f623850113eb027cfe19b",
+      "eval_report_exists": true,
+      "next_action": null,
+      "status": "completed_verified",
+      "parts": [
+        "nghe-a.md",
+        "doc-b.md",
+        "doc-a.md",
+        "viet.md",
+        "nghe-b.md"
+      ],
+      "evals_round1_passed": true,
+      "scripts_errors": 0,
+      "machine_blockers": 0,
+      "notes": "Content and answer keys unchanged; independent eval results retained.",
+      "blocking_findings_current_report": 0,
+      "current_warning_count": 0,
+      "machine_media_passed": true,
+      "output_directory": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik2/PBT-T2-0036",
+      "pdfs": 5,
+      "audio_files": 51,
+      "image_files": 20,
+      "declared_image_blocks": 20,
+      "visual_notes": "Appearance baseline applied without draft changes. All images inspected; full PDF review retained, changed pages re-rendered and inspected.",
+      "current_visual_repairs": [
+        {
+          "file": "1_2.png",
+          "attempt": 1,
+          "result": "rejected: flower type corrected, purple cloth and dark male trousers inconsistent with 1_1"
+        },
+        {
+          "file": "1_3.png",
+          "attempt": 1,
+          "result": "rejected: cloth remains purple, reference 1_1 pink"
+        },
+        {
+          "file": "1_4.png",
+          "attempt": 1,
+          "result": "rejected: cloth remains purple and male dark trousers"
+        },
+        {
+          "file": "2_2.png",
+          "attempt": 1,
+          "result": "rejected: thin yellow metal bar remains instead of wide wooden surface"
+        },
+        {
+          "file": "2_3.png",
+          "attempt": 1,
+          "result": "passed: blue collared shirt and beige trousers, shoes separated on wide wooden surface"
+        },
+        {
+          "file": "2_4.png",
+          "attempt": 1,
+          "result": "passed: blue collared shirt, beige trousers, wooden bar and shoes in box"
+        }
+      ],
+      "pdf_visual_review": {
+        "pages_seen": 45,
+        "layout_pass": true,
+        "all_pages_reviewed": true,
+        "final_changed_pages_reviewed": true,
+        "reviewed_at": "2026-12-14T05:37:32.648333+00:00",
+        "final_pdf_sha256": {
+          "dap-an-doc.pdf": "2da3e0d21e181d25a7b4610f4a04f20079c50381c3ecdfebef98cfbe3e2abeb3",
+          "de-thi-nghe-viet.pdf": "507bd988d95068b54500650deb155717f37f146c60291aa5c0bd35e2652eb881",
+          "script-nghe.pdf": "c0b70facbeb39aad6540d36363d9e1494dd0435c07a1ab7535ccdb77f117764c",
+          "de-thi-doc.pdf": "83a4ed90dfcb714566ef475dd1c320ce69b2344344e6a989863f4beeb59fff72",
+          "dap-an-nghe-viet.pdf": "7bb2f1353a884ed4a9c6d175e93c654f9d9815707e73481ef142814b883428a7"
+        }
+      },
+      "all_images_visually_passed": true,
+      "current_pdf_sha256": {
+        "dap-an-doc.pdf": "0bbf768926a073ccec73031a8be371a1a5eed23e50f1dc3829aeff6055e32a12",
+        "de-thi-nghe-viet.pdf": "bfd444c19fc92cf204f104649ec000c156154c9e59b707756164919212168e8d",
+        "script-nghe.pdf": "615db531cd29a4d79a2a5b3eb758a6479e0adff15a9366afb4e7688b83480dee",
+        "de-thi-doc.pdf": "db3016418fab54173a85de73f3d27341bafaa7a069d81aded6bae13ee37764af",
+        "dap-an-nghe-viet.pdf": "07cc596a1d68100575451afe2a4032e041027c7606156911e6679d11bd72371b"
+      },
+      "output_files_verified_local": {
+        "pdfs": 5,
+        "images": 20,
+        "voice": 51
+      },
+      "previous_visual_blockers": [
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0036/images/1_2.png",
+          "sha256": "7f554a618d4ab600fae7631d7093f9f7290a44d054bfba35e038cd4c12157393",
+          "finding": "vải tím và quần nam tối khác 1_1/1_3; chậu hoa đã đúng loại"
+        },
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0036/images/1_3.png",
+          "sha256": "56e82d507f83319e9d6b08ed67c5a92b71f94c9255ba131a96c12fa21d9503e4",
+          "finding": "vải tím khác vòng vải hồng của 1_1"
+        },
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0036/images/1_4.png",
+          "sha256": "484f847ac64bc87b68044ec07584806a8b989c800ac20577b247be374c6498ed",
+          "finding": "vải tím và quần nam tối khác 1_1/1_3"
+        },
+        {
+          "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0036/images/2_2.png",
+          "sha256": "a22ac749741c9c53aa54a10dcf5d871c7081c04cb422509e356a2909156a7677",
+          "finding": "thanh kim loại vàng mảnh khác thanh gỗ rộng của nhóm"
+        }
+      ],
+      "upload_verified": true,
+      "lesson_ids": {
+        "nv": 56711,
+        "doc": 56712
+      },
+      "deck_ids": {
+        "nghe": 29992,
+        "viet": 29993,
+        "doc": 29994
+      },
+      "lesson_urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-36-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56711",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-36-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56712"
+      },
+      "verified_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T2-0036-verified.json",
+      "upload_receipt": "skill/miwiz/automation/outputs/state-api/PBT-T2-0036.json"
+    }
+  ],
+  "miwiz_precheck": {
+    "all_five_absent": true,
+    "source": "parent actual API hien-trang --bai",
+    "checked_at": "2026-12-14T02:05:56.128473+00:00"
+  },
+  "updated_at": "2026-12-14T05:47:03.858791+00:00",
+  "generation_active": null,
+  "remaining_manual_checks": [
+    "M5: chưa nghe lại audio bằng tai",
+    "U2: chưa có người xem toàn bộ bài học/bộ thẻ trên Miwiz về nội dung giảng dạy",
+    "U3: chưa có dữ liệu thí sinh thật"
+  ],
+  "completed_verified_codes": [
+    "PBT-T1-0056",
+    "PBT-T1-0057",
+    "PBT-T1-0058",
+    "PBT-T1-0059",
+    "PBT-T2-0036"
+  ],
+  "blocked_visual_codes": [],
+  "scope_closed": true,
+  "final_miwiz_readback": {
+    "checked_at": "2026-12-14T05:47:29.423840+00:00",
+    "command": "hien-trang five authorized codes --bai",
+    "passed": [
+      "PBT-T1-0056",
+      "PBT-T1-0057",
+      "PBT-T1-0058",
+      "PBT-T1-0059",
+      "PBT-T2-0036"
+    ],
+    "absent": []
+  }
+}

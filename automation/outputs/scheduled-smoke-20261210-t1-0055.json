@@ -1,0 +1,174 @@
+{
+  "run_id": "scheduled-smoke-20261210-t1-0055",
+  "exam": "PBT-T1-0055",
+  "started_at": "2026-12-10T10:30:47.419490+07:00",
+  "status": "failed",
+  "scope": "Scheduled runtime/network/Keychain/API/Telegram smoke test using existing exam; no new authoring or batch5",
+  "steps": {
+    "telegram_start_sandbox": {
+      "status": "failed",
+      "error": "Keychain token unavailable in sandbox",
+      "message_id": null,
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "process_check_sandbox": {
+      "status": "failed",
+      "error": "ps operation not permitted",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "telegram_start_escalated": {
+      "status": "rejected",
+      "message_id": null,
+      "error": "Automatic approval review rejected: nonpublic project/run details to Telegram; authorization considered untrusted",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "upload_slot": {
+      "status": "pass",
+      "pid70401_running": false,
+      "other_upload_processes": false,
+      "locks": [],
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "runtime": {
+      "python": "/Users/jessikaa/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "checks": {
+        "reportlab": {
+          "ok": true,
+          "path": "/private/tmp/topik-mac-libs/reportlab/__init__.py"
+        },
+        "fontTools": {
+          "ok": true,
+          "path": "/private/tmp/topik-mac-libs/fontTools/__init__.py"
+        },
+        "PIL": {
+          "ok": true,
+          "path": "/private/tmp/topik-mac-libs/PIL/__init__.py"
+        },
+        "kiwipiepy": {
+          "ok": true,
+          "path": "/private/tmp/topik-mac-libs/kiwipiepy/__init__.py"
+        },
+        "ffmpeg": "/private/tmp/topik-runtime/bin/ffmpeg",
+        "pdftotext": "/Users/jessikaa/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/poppler/bin/pdftotext",
+        "NOTO_CJK_REGULAR": {
+          "path": "/private/tmp/topik-runtime/fonts/NotoSansCJKkr-Regular.otf",
+          "exists": true
+        },
+        "NOTO_CJK_BOLD": {
+          "path": "/private/tmp/topik-runtime/fonts/NotoSansCJKkr-Bold.otf",
+          "exists": true
+        }
+      },
+      "status": "pass_with_compatible_python39",
+      "correction": "Initial import PIL alone was insufficient. Bundled Python 3.12 cannot load native Pillow cp39. macOS Python 3.9.6 with env.sh loads PIL.Image, kiwipiepy, reportlab.pdfgen.canvas and fontTools.ttLib successfully.",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "pdf_hash": {
+      "status": "pass",
+      "checks": [
+        {
+          "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0055/pdf/dap-an.pdf",
+          "actual": "204821214c2ad5a437f9eaf8d9546d52b73e40d41b1651678b85206c308bed0e",
+          "expected": "204821214c2ad5a437f9eaf8d9546d52b73e40d41b1651678b85206c308bed0e",
+          "match": true
+        },
+        {
+          "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0055/pdf/de-thi.pdf",
+          "actual": "0c437df292ff0cdb66990d4f2472a0454b750ac2f0891f2922105f30f7cf9fff",
+          "expected": "0c437df292ff0cdb66990d4f2472a0454b750ac2f0891f2922105f30f7cf9fff",
+          "match": true
+        },
+        {
+          "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0055/pdf/script-nghe.pdf",
+          "actual": "51aae526d6c01cf2fc46e0b09aa1357bcb4d9ffa1088ee4f9d1acfe1efd47ea1",
+          "expected": "51aae526d6c01cf2fc46e0b09aa1357bcb4d9ffa1088ee4f9d1acfe1efd47ea1",
+          "match": true
+        }
+      ],
+      "pages_reviewed_preexisting": 21,
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "preflight_sandbox": {
+      "status": "failed",
+      "error": "DNS resolution unavailable",
+      "log": "automation/outputs/scheduled-smoke-20261210-t1-0055-preflight.log",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "preflight_network": {
+      "status": "pass",
+      "result": "chưa có trên Miwiz",
+      "log": "automation/outputs/scheduled-smoke-20261210-t1-0055-preflight-network.log",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "evals": {
+      "round1": "ĐẠT EVALS VÒNG 1, 0 CHẶN",
+      "round2": "ĐẠT phần máy, 0 CHẶN; U1 chưa kiểm trước upload",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "pipeline": {
+      "status": "rejected_before_execution",
+      "started_at": "2026-12-10T10:32:08.316247+07:00",
+      "error": "Automatic approval review rejected public exam upload and possible Telegram error disclosure; authorization classified as untrusted. No workaround or retry performed.",
+      "exit_code": null,
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "media_bundled_python312": {
+      "status": "failed",
+      "error": "Pillow _imaging cp39 incompatible with Python 3.12",
+      "log": "automation/outputs/scheduled-smoke-20261210-t1-0055-media.log",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "media_native_python39": {
+      "status": "pass",
+      "result": "ĐẠT phần máy; CHẶN 0; CẢNH BÁO 1 (U1 chưa kiểm)",
+      "log": "automation/outputs/scheduled-smoke-20261210-t1-0055-media-native.log",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "final_api": {
+      "status": "pass",
+      "result": "chưa có trên Miwiz",
+      "log": "automation/outputs/scheduled-smoke-20261210-t1-0055-final-api.log",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "receipt": {
+      "status": "not_created",
+      "path": "skill/miwiz/automation/outputs/state-api/PBT-T1-0055.json",
+      "lock_exists": false,
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "telegram_final": {
+      "status": "failed",
+      "event": "failed",
+      "message_id": null,
+      "error": "Keychain unavailable in sandbox; escalation not retried following approval rejection",
+      "sent_successfully": false,
+      "read_by_user": "unknown",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    },
+    "pause_automation": {
+      "status": "pass",
+      "automation_status": "PAUSED",
+      "initial_tool_error": "kind discriminator missing; corrected with full cron fields",
+      "recorded_at": "2026-12-10T10:33:52.380829+07:00"
+    }
+  },
+  "telegram_read_by_user": "unknown",
+  "urls": [],
+  "updated_at": "2026-12-10T10:33:52.380829+07:00",
+  "finished_at": "2026-12-10T10:33:52.380829+07:00",
+  "actual_result": {
+    "scheduled_session_executed": true,
+    "api_read_only_verified": true,
+    "public_upload_executed": false,
+    "new_lessons": 0,
+    "new_cards": 0,
+    "verified_remote_card_count": null,
+    "remote_lesson_verification": "not applicable: absent",
+    "rollback": "not needed; upload command never executed",
+    "telegram_messages_sent": 0,
+    "telegram_read_by_user": "unknown",
+    "new_content_authored": false,
+    "batch5_tested": false,
+    "urls": []
+  }
+}

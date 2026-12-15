@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "plan_id": "9570f81868fc4323b7826994de193e92",
+  "exam": "PBT-T1-0056",
+  "role": "doc-noi-dung",
+  "part": null,
+  "invocation_id": "78b09a070fdb",
+  "adapter": "codex",
+  "model": "gpt-6.1-sol",
+  "model_identity": "OpenAI:gpt-6.1",
+  "instruction": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0056/vong1/luot/doc.md",
+  "instruction_sha256": "b04dabf372a01ea00d89551448350f47890340b0bddc2a0021692f6e717b9cb9",
+  "tool": "collaboration.spawn_agent",
+  "arguments": {
+    "task_name": "doc_noi_dung_pbt_t1_0056_78b09a070fdb",
+    "message": "Đọc và làm đúng file lời giao việc: /Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0056/vong1/luot/doc.md",
+    "model": "gpt-6.1-sol",
+    "fork_turns": "none",
+    "reasoning_effort": "high"
+  },
+  "status": "ready_to_dispatch"
+}

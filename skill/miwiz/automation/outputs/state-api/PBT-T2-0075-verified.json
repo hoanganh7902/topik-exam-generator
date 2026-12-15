@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "exam": "PBT-T2-0075",
+  "cards": {
+    "nghe": 50,
+    "viet": 4,
+    "doc": 50
+  },
+  "lesson_ids": {
+    "nv": 56747,
+    "doc": 56748
+  },
+  "checks": [
+    "every card",
+    "answers",
+    "media",
+    "topic",
+    "public",
+    "PDF names and sizes",
+    "deck links",
+    "T2 related links",
+    "thumbnails",
+    "visible thumbnail2",
+    "deck thumbnails"
+  ],
+  "verified_at": "2026-12-15T08:11:22+0700"
+}

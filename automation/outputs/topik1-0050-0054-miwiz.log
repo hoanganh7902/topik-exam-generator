@@ -1,0 +1,6 @@
+[PBT-T1-0053] LỖI ở phase the-doc (xem /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/PBT-T1-0053-run.log)
+[PBT-T1-0054] LỖI ở phase the-doc (xem /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/PBT-T1-0054-run.log)
+[PBT-T1-0052] XONG sau 11 phút. https://miwiz.net/pbt-t1-0052-de-tham-khao-so-52-hangugeoneungryeogsiheom-topik-i-56472  (giờ từng phase: /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/PBT-T1-0052-thoi-gian.log)
+[PBT-T1-0050] XONG sau 11 phút. https://miwiz.net/pbt-t1-0050-de-tham-khao-so-50-hangugeoneungryeogsiheom-topik-i-56473  (giờ từng phase: /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/PBT-T1-0050-thoi-gian.log)
+[PBT-T1-0051] XONG sau 11 phút. https://miwiz.net/pbt-t1-0051-de-tham-khao-so-51-hangugeoneungryeogsiheom-topik-i-56474  (giờ từng phase: /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/PBT-T1-0051-thoi-gian.log)
+== Hết. Kiểm: grep -l '"ok": *false' /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/*-u1.json  (hoặc đọc từng *-run.log)

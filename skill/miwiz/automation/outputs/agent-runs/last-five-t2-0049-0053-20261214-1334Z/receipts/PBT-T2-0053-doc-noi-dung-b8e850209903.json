@@ -1,0 +1,20 @@
+{
+  "exam": "PBT-T2-0053",
+  "role": "doc-noi-dung",
+  "model": "gpt-6.1-sol",
+  "model_identity": "OpenAI:gpt-6.1",
+  "instruction_sha256": "2acbfdf8420009e14b0748cfe42b75ce2f2e8bb71e431fe015aaa5c996090c39",
+  "invocation_id": "b8e850209903",
+  "part": null,
+  "session_id": "01a275f5-2c60-7d50-9a22-59d53a39911c",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0053/vong1/luot/doc.json",
+  "evidence": {
+    "host_log": "/Users/jessikaa/.codex/sessions/2026/12/15/rollout-2026-12-15T02-08-51-01a275f5-2c60-7d50-9a22-59d53a39911c.jsonl",
+    "agent_path": "/root/dieu_phoi_pbt_t2_0049_616ab81bb51a/doc_noi_dung_pbt_t2_0053_b8e850209903",
+    "model_provider": "OpenAI",
+    "turn_context_model": "gpt-6.1-sol",
+    "turn_context_effort": "high"
+  }
+}

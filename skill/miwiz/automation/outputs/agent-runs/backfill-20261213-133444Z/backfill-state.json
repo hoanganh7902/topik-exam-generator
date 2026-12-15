@@ -1,0 +1,259 @@
+{
+  "run_id": "backfill-20261213-133444Z",
+  "user_authorized": true,
+  "reserved_codes_only": true,
+  "status": "batch_incomplete_provider_error",
+  "blocking_reason": null,
+  "exams": [
+    {
+      "code": "PBT-T1-0048",
+      "lessons_required": 1,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "dispatch_full_roles",
+      "status": "evals_prepared",
+      "parts": [
+        "doc.md",
+        "nghe.md"
+      ],
+      "merged_partial_questions": 70,
+      "checks": {
+        "57-58": "0 lỗi; 2 từ vượt trần trong giới hạn"
+      },
+      "machine_blockers": 0,
+      "current_warning_count": 29
+    },
+    {
+      "code": "PBT-T1-0056",
+      "lessons_required": 1,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "6fb6f16a59ce8e63932e0e0a46a36d7353dfa5c90d2534a3bf8be41d763b783e",
+      "eval_report_exists": true,
+      "next_action": "finish_visual_inspection_then_notify_parent",
+      "status": "exported_visual_repair",
+      "parts": [],
+      "blocking_findings_current_report": 14,
+      "machine_blockers": 0,
+      "current_warning_count": 26,
+      "evals_round1_passed": true,
+      "machine_media_passed": true,
+      "output_directory": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0056",
+      "pdfs": 3,
+      "audio_files": 31,
+      "image_files": 12,
+      "visual_notes": "Đã xem đủ12 ảnh; dựng lại15_3,16_2,16_3,15_1; đang15_2 rồi15_4 để thống nhất quần màu be. Cần render/xem20trang PDF cuối."
+    },
+    {
+      "code": "PBT-T1-0057",
+      "lessons_required": 1,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "c5a16a52f6c0a0051fa47700fb46efe18c4ce24517546f5265bca93839100558",
+      "eval_report_exists": true,
+      "next_action": "merge_arbitration_then_repair",
+      "status": "arbitration_running",
+      "parts": [],
+      "blocking_findings_current_report": 2,
+      "repair_notes": "Câu 39/69 sửa hai CHẶN; scripts 0 lỗi; check 39 và 69-70 0 lỗi; tầng 2 cần 39,69; tầng 3 đủ 70 câu; kết quả cũ đã gom và lưu trữ bởi runner chuan-bi-lai.",
+      "notes": "Đã đủ4vai và receipt model; tầng2 sửa39/69 đạt, tầng3 nhiều mục cần sửa; không media."
+    },
+    {
+      "code": "PBT-T1-0058",
+      "lessons_required": 1,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "661c97691e973dadb881c8f38cfa2f26e181368082f98f7a55d0e0b8f021534d",
+      "eval_report_exists": true,
+      "next_action": "complete_missing_roles_preserve_A",
+      "status": "scripts_passed_review_partial",
+      "parts": [],
+      "blocking_findings_current_report": 0,
+      "example_format_repaired": true
+    },
+    {
+      "code": "PBT-T1-0059",
+      "lessons_required": 1,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "9d0e3291cb867601e45b5ab6dd6350122868b6b490616ee1b2b31a43f4264209",
+      "eval_report_exists": true,
+      "next_action": "repair_existing_draft",
+      "status": "pending",
+      "parts": [],
+      "blocking_findings_current_report": 0
+    },
+    {
+      "code": "PBT-T2-0022",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": false,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "draft_reserved_code",
+      "status": "frame_ready",
+      "parts": [],
+      "frame_exists": true,
+      "vocab_hints_exist": true
+    },
+    {
+      "code": "PBT-T2-0028",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": false,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "draft_reserved_code",
+      "status": "frame_ready",
+      "parts": [],
+      "frame_exists": true,
+      "vocab_hints_exist": true
+    },
+    {
+      "code": "PBT-T2-0036",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": true,
+      "draft_sha256": "251acd0e3bf9a09da283263ac9365332e9f9da7da0af0b6a900c85d2619d563d",
+      "eval_report_exists": true,
+      "next_action": "repair_existing_draft",
+      "status": "pending",
+      "parts": [
+        "nghe-a.md",
+        "doc-b.md",
+        "doc-a.md",
+        "viet.md",
+        "nghe-b.md"
+      ],
+      "blocking_findings_current_report": 0
+    },
+    {
+      "code": "PBT-T2-0037",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": false,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "complete_partial",
+      "status": "pending",
+      "parts": [
+        "nghe-a.md",
+        "viet.md",
+        "nghe-b.md"
+      ]
+    },
+    {
+      "code": "PBT-T2-0038",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": false,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "complete_partial",
+      "status": "pending",
+      "parts": [
+        "viet.md"
+      ]
+    },
+    {
+      "code": "PBT-T2-0049",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": false,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "draft_reserved_code",
+      "status": "frame_ready",
+      "parts": [],
+      "frame_exists": true,
+      "vocab_hints_exist": true
+    },
+    {
+      "code": "PBT-T2-0050",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": false,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "draft_reserved_code",
+      "status": "frame_ready",
+      "parts": [],
+      "frame_exists": true,
+      "vocab_hints_exist": true
+    },
+    {
+      "code": "PBT-T2-0051",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": false,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "draft_reserved_code",
+      "status": "frame_ready",
+      "parts": [],
+      "frame_exists": true,
+      "vocab_hints_exist": true
+    },
+    {
+      "code": "PBT-T2-0052",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": false,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "draft_reserved_code",
+      "status": "frame_ready",
+      "parts": [],
+      "frame_exists": true,
+      "vocab_hints_exist": true
+    },
+    {
+      "code": "PBT-T2-0053",
+      "lessons_required": 2,
+      "directory_exists": true,
+      "draft_exists": false,
+      "draft_sha256": null,
+      "eval_report_exists": false,
+      "next_action": "draft_reserved_code",
+      "status": "frame_ready",
+      "parts": [],
+      "frame_exists": true,
+      "vocab_hints_exist": true
+    }
+  ],
+  "total_exams": 15,
+  "total_lessons": 25,
+  "coordinator_agent": "/root/dieu_phoi_pbt_t1_0056_40c6a4914189",
+  "notes": [
+    "Preflight corrected using actual host metadata, no policy changes.",
+    "Lesson 56442 moved to topic 36523 and verified.",
+    "Lesson 56458 is distinct interactive HTML edition of T1-49; preserve it."
+  ],
+  "generation_active": "PBT-T1-0056",
+  "updated_at": "2026-12-13T15:03:22.958995+00:00",
+  "batch_size": 5,
+  "active_batch": [
+    "PBT-T1-0056",
+    "PBT-T1-0057",
+    "PBT-T1-0058",
+    "PBT-T1-0059",
+    "PBT-T2-0036"
+  ],
+  "deferred_codes": [
+    "PBT-T1-0048",
+    "PBT-T2-0022",
+    "PBT-T2-0028",
+    "PBT-T2-0037",
+    "PBT-T2-0038",
+    "PBT-T2-0049",
+    "PBT-T2-0050",
+    "PBT-T2-0051",
+    "PBT-T2-0052",
+    "PBT-T2-0053"
+  ],
+  "batch_instruction": "Finish/report current five before starting next batch. Preserve any earlier preparation of deferred codes.",
+  "coordinator_status": "failed_provider_insufficient_balance",
+  "coordinator_error": "403 Forbidden: insufficient balance"
+}

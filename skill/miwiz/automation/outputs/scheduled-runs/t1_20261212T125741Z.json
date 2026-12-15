@@ -1,0 +1,20 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-i-m-i-t-i",
+  "run_id": "t1_20261212T125741Z",
+  "started_at": "2026-12-12T19:57:41+07:00",
+  "updated_at": "2026-12-12T19:58:33+07:00",
+  "stage": "blocked_preflight",
+  "error": {"reason": "runtime", "exit_code": 1, "message": "Lỗi Scheduled runner: Thiếu model/danh tính cho vai dieu-phoi", "detail": "Cannot verify distinct actual model identities for native A/B/arbitration from host evidence; no model identity fabricated."},
+  "codes": [],
+  "urls": [],
+  "counts": {"exams_passed": 0, "lessons": 0, "decks": 0, "questions": 0},
+  "previous_run": {"run_id": "t1_20261211T125832Z", "status": "completed", "codes": ["PBT-T1-0071", "PBT-T1-0072", "PBT-T1-0073", "PBT-T1-0074", "PBT-T1-0075"], "action": "Preserved; no republishing"},
+  "model_probes": "agent-runs/t1_20261212T125741Z/runtime.json",
+  "telegram": {"sent": false, "message_id": null, "reason": "Preflight blocks code allocation. Fixed notify runner requires 1–5 allocated exam codes; none exist for this run. No alternate channel attempted."},
+  "history": [
+    {"stage": "model_probes_completed", "result": "All requested routes responded; actual model identities unavailable"},
+    {"stage": "blocked_preflight", "at": "2026-12-12T19:58:33+07:00", "result": "Fixed runner agents codex returned exit 1; plan.json status blocked"}
+  ],
+  "remaining": "All five new exams: code allocation, composition, independent evals, media, visual inspection, publication and verification. No new exam codes allocated; no URLs created.",
+  "next_step": "Host/provider must expose trustworthy actual model identity metadata sufficient to establish three distinct models; rerun inventory and fixed-runner preflight before allocation. Do not reuse previous published codes."
+}

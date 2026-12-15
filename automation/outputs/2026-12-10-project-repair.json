@@ -1,0 +1,105 @@
+{
+  "updated_at": "2026-12-10T03:05:57.159408+00:00",
+  "scope": "project repair and real API rehearsals; no new scheduled five-exam batch run",
+  "api_workflow": "skill/miwiz/api/day-de-len-miwiz.py; Playwright scripts removed",
+  "fixes": [
+    "T1 section headings no longer leak into PDF question text",
+    "Missing remote file size now blocks verification",
+    "Attachment URL checked against exact uploaded file",
+    "Attachment re-read handles temporary missing lesson",
+    "Failed rollback prevents false rehearsal success",
+    "Upload network errors normalized",
+    "Manual pipeline does not send Telegram; scheduled batches aggregate final result"
+  ],
+  "validation": {
+    "full_suite": {
+      "tests": 194,
+      "passed": true,
+      "log": "/private/tmp/topik-project-full-tests.log"
+    },
+    "pdf_t1_0055": {
+      "machine_blockers": 0,
+      "pages_visually_reviewed": 21,
+      "exported": true,
+      "cards_built": 70,
+      "report": "exams/pbt/PBT-T1-0055/vong2/pdf-visual-review.json"
+    },
+    "api_t2_0034": {
+      "ma": "PBT-T2-0034",
+      "thu": true,
+      "tm": {
+        "upload": 13.7,
+        "tạo nghe": 8.4,
+        "kiểm nghe": 8.6,
+        "tạo viet": 0.8,
+        "kiểm viet": 0.1,
+        "tạo doc": 69.4,
+        "kiểm doc": 1.4,
+        "tổng": 104.5
+      },
+      "cleanup_verified": true,
+      "so_the": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      }
+    },
+    "api_t1_0055": {
+      "ma": "PBT-T1-0055",
+      "thu": true,
+      "tm": {
+        "upload": 9.3,
+        "tạo nghe": 4.9,
+        "kiểm nghe": 6.3,
+        "tạo doc": 6.7,
+        "kiểm doc": 1.0,
+        "tổng": 29.0
+      },
+      "cleanup_verified": true,
+      "so_the": {
+        "nghe": 30,
+        "doc": 40
+      }
+    },
+    "post_cleanup_remote_check": {
+      "trial_decks_remaining": [],
+      "trial_lesson_statuses": {
+        "56510": 404,
+        "56511": 404,
+        "56512": 404
+      },
+      "production_t2_0034": [
+        {
+          "id": 29817,
+          "cards": 50,
+          "lesson": 56500
+        },
+        {
+          "id": 29816,
+          "cards": 4,
+          "lesson": 56499
+        },
+        {
+          "id": 29815,
+          "cards": 50,
+          "lesson": 56499
+        }
+      ]
+    }
+  },
+  "schedules": {
+    "updated_to_current_api": true,
+    "standalone_per_run": true,
+    "telegram_events": [
+      "start",
+      "final",
+      "error"
+    ],
+    "progress_notifications": false
+  },
+  "remaining": [
+    "Other old exam content-review blockers were not part of this project repair",
+    "Full scheduled five-exam batch not yet revalidated"
+  ],
+  "completed_project_repair_and_rehearsals": true
+}

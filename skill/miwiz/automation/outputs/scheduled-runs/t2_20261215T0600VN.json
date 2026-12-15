@@ -1,0 +1,141 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-ii-l-c-23-gi",
+  "run_id": "t2_20261215T0600VN",
+  "updated_at": "2026-12-15T09:58:59+07:00",
+  "phase": "complete",
+  "codes": [
+    "PBT-T2-0074",
+    "PBT-T2-0075",
+    "PBT-T2-0076",
+    "PBT-T2-0077",
+    "PBT-T2-0078"
+  ],
+  "completed": [
+    "PBT-T2-0074",
+    "PBT-T2-0075",
+    "PBT-T2-0076",
+    "PBT-T2-0077",
+    "PBT-T2-0078"
+  ],
+  "urls": [
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-74-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56744",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-74-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56745"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-75-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56747",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-75-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56748"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-76-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56751",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-76-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56752"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-77-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56754",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-77-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56755"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-78-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56756",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-78-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56757"
+    }
+  ],
+  "totals": {
+    "exams": 5,
+    "lessons": 10,
+    "decks": 15,
+    "cards": 520
+  },
+  "model_preflight": "Three real fresh probes PASS",
+  "doctor": "PASS native Python 3.9/media",
+  "errors": [
+    {
+      "kind": "runtime",
+      "stage": "76_doc_b_author",
+      "detail": "Provider rejected agent turn: Invalid prompt flagged as potentially violating usage policy. Neutral TOPIK reading author task; no sandbox denial, no source/model/role changes.",
+      "resolved": true,
+      "resolution": "Same agent resumed exact unchanged instruction, completed DocB with final checks and report; no alternate model/prompt/rules used."
+    },
+    {
+      "kind": "media-format",
+      "stage": "77_text_media",
+      "detail": "b7_text rejected unnumbered Korean positional labels in59–63 after audio/scenes completed.",
+      "resolved": true,
+      "resolution": "Numberedlayernormalization59–63,fullfreshR3andR4evalsPASS,allmediaandvisualPASS. Clipped64titlefixedinrendererwith307testsPASS,chart+PDFrebuiltandall45pagesactuallyviewed."
+    }
+  ],
+  "telegram": {
+    "start": 53,
+    "complete": 54,
+    "complete_sent_at": "2026-12-15T09:58:06+0700"
+  },
+  "active_agents": [],
+  "note": "COMPLETE5/5 PUBLIC EXPLICITLY VERIFIED:0074–0078;10lessons15decks520cards.102finalimages and228finalPDFpages actually viewed;382sourcefiles unchanged after publication.255audio files machine checked only, no full manual audition.10API429allrecovered.307testsPASS50.933s;gitdiffcheckclean. Telegramstart53,complete54 actuallysent09:58:06VN. No pending work, no duplicate allocation/publish/notify.",
+  "state_api_checked_at": "2026-12-15T09:57:52+07:00",
+  "new_codes_receipts_present": true,
+  "blind74": {
+    "count": 100,
+    "mismatches": 0,
+    "all_high": true
+  },
+  "media_session": null,
+  "publish_session": null,
+  "verify_session": null,
+  "api429": 10,
+  "blind75": {
+    "count": 100,
+    "mismatches": 0,
+    "all_high": true
+  },
+  "tests": {
+    "count": 307,
+    "result": "PASS",
+    "seconds": 50.933
+  },
+  "visual_0076": {
+    "images": 20,
+    "pdfs": 5,
+    "pdf_pages": 44,
+    "audio_machine_checked": 51
+  },
+  "topic_0077": {
+    "warnings": 56,
+    "root_decisions": 56,
+    "unresolved": 0
+  },
+  "blind77": {
+    "count": 100,
+    "mismatches": [],
+    "all_high": true
+  },
+  "blind78": {
+    "count": 100,
+    "mismatches": [],
+    "all_high": true
+  },
+  "topic_0078": {
+    "warnings": 46,
+    "root_decisions": 46,
+    "extra_notes": 1,
+    "unresolved": 0
+  },
+  "visual_0077": {
+    "images": 21,
+    "pdfs": 5,
+    "pdf_pages": 45,
+    "audio_machine_checked": 51
+  },
+  "visual_0078": {
+    "images": 20,
+    "pdfs": 5,
+    "pdf_pages": 45,
+    "audio_machine_checked": 51
+  },
+  "media_totals": {
+    "images": 102,
+    "pdfs": 25,
+    "pdf_pages": 228,
+    "audio": 255,
+    "files": 382
+  },
+  "completed_at": "2026-12-15T09:58:59+07:00"
+}

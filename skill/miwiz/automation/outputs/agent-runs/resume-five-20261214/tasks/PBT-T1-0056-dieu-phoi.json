@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "plan_id": "1f465b25feb04ae8bfae7aedecd84d36",
+  "exam": "PBT-T1-0056",
+  "role": "dieu-phoi",
+  "part": null,
+  "invocation_id": "cddda0d4ecb6",
+  "adapter": "codex",
+  "model": "gpt-6.1-sol",
+  "model_identity": "OpenAI:gpt-6.1",
+  "instruction": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0056/giao-viec/dieu-phoi.md",
+  "instruction_sha256": "8cde28e16029e73fd607c66f7c4e992c9f389675f584138950dac56ec1a6ec04",
+  "tool": "collaboration.spawn_agent",
+  "arguments": {
+    "task_name": "dieu_phoi_pbt_t1_0056_cddda0d4ecb6",
+    "message": "Đọc và làm đúng file lời giao việc: /Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0056/giao-viec/dieu-phoi.md",
+    "model": "gpt-6.1-sol",
+    "fork_turns": "none",
+    "reasoning_effort": "high"
+  },
+  "status": "ready_to_dispatch"
+}

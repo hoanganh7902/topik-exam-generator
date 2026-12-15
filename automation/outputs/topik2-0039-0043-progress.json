@@ -1,0 +1,113 @@
+{
+  "exam_ids": [
+    "PBT-T2-0039",
+    "PBT-T2-0040",
+    "PBT-T2-0041",
+    "PBT-T2-0042",
+    "PBT-T2-0043"
+  ],
+  "request": "5 đề TOPIK II PBT, kiểm duyệt, đăng Miwiz, gửi link Telegram và báo mọi lỗi",
+  "upload_authorized": true,
+  "telegram_authorized": true,
+  "stage": "complete",
+  "completed": true,
+  "runtime_python": "/Users/jessikaa/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "runtime_pythonpath": "/private/tmp/topik-0050-runtime",
+  "telegram_start_message_id": 10,
+  "writing_drafted": [
+    "PBT-T2-0039",
+    "PBT-T2-0040",
+    "PBT-T2-0041",
+    "PBT-T2-0042",
+    "PBT-T2-0043"
+  ],
+  "writing_structure_passed": [
+    "PBT-T2-0039",
+    "PBT-T2-0040",
+    "PBT-T2-0041",
+    "PBT-T2-0042",
+    "PBT-T2-0043"
+  ],
+  "telegram_error_message_ids": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    22,
+    23,
+    24
+  ],
+  "listening_drafted": [
+    "PBT-T2-0039",
+    "PBT-T2-0040",
+    "PBT-T2-0041",
+    "PBT-T2-0042",
+    "PBT-T2-0043"
+  ],
+  "reading_drafted": [
+    "PBT-T2-0039",
+    "PBT-T2-0040",
+    "PBT-T2-0041",
+    "PBT-T2-0042",
+    "PBT-T2-0043"
+  ],
+  "first_exam_machine_blockers": 0,
+  "first_exam_review_stage": "blind_solver_running",
+  "first_exam_audio_minutes": 55.2,
+  "evals_passed": [
+    "PBT-T2-0039",
+    "PBT-T2-0040",
+    "PBT-T2-0041",
+    "PBT-T2-0042",
+    "PBT-T2-0043"
+  ],
+  "miwiz_published": [
+    "PBT-T2-0039",
+    "PBT-T2-0040",
+    "PBT-T2-0041",
+    "PBT-T2-0042",
+    "PBT-T2-0043"
+  ],
+  "pdf_pages_reviewed": {
+    "PBT-T2-0039": 40,
+    "PBT-T2-0040": 42,
+    "PBT-T2-0041": 43,
+    "PBT-T2-0042": 43,
+    "PBT-T2-0043": 43
+  },
+  "scene_images_reviewed": {
+    "PBT-T2-0039": 8,
+    "PBT-T2-0040": 8,
+    "PBT-T2-0041": 8,
+    "PBT-T2-0042": 8,
+    "PBT-T2-0043": 8
+  },
+  "media_machine_passed": [
+    "PBT-T2-0039",
+    "PBT-T2-0040",
+    "PBT-T2-0041",
+    "PBT-T2-0042",
+    "PBT-T2-0043"
+  ],
+  "audio_human_listening_done": false,
+  "exported": [
+    "PBT-T2-0039",
+    "PBT-T2-0040",
+    "PBT-T2-0041",
+    "PBT-T2-0042",
+    "PBT-T2-0043"
+  ],
+  "miwiz_verified_card_count": 520,
+  "tests": {
+    "passed": 201,
+    "failed": 0
+  },
+  "draft_questions": 520,
+  "total_pdf_pages_reviewed": 211,
+  "telegram_complete_message_id": 34,
+  "final_miwiz_audit_issues": 0
+}

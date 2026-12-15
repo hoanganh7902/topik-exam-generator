@@ -1,0 +1,12 @@
+{
+  "exam": "PBT-T2-0071",
+  "role": "soan",
+  "model": "gpt-6.1-sol",
+  "model_identity": "openai:gpt-6.1",
+  "session_id": "/root/soan_pbt_t2_0071_viet_71f440b098a7",
+  "instruction_sha256": "bfc54483d487441e71c88c7fc13cebf21aee0b185a76c699fe0d70c3c6fe8410",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "parts/viet.md; parts/viet-report.json",
+  "completed_at": "2026-12-13T07:57:36.152+07:00"
+}

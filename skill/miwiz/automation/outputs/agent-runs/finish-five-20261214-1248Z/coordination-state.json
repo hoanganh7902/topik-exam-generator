@@ -1,0 +1,441 @@
+{
+  "run": "finish-five-20261214-1248Z",
+  "exams": {
+    "PBT-T1-0048": {
+      "draft": true,
+      "parts": [
+        "doc.md",
+        "nghe.md"
+      ],
+      "status": "completed_verified",
+      "completed_roles": [
+        "giai-mu",
+        "doc-noi-dung",
+        "duyet-A",
+        "duyet-B",
+        "phan-xu"
+      ],
+      "known_blockers": [],
+      "repair_questions": [
+        37,
+        40,
+        45,
+        52
+      ],
+      "visual_review": "skill/miwiz/automation/outputs/agent-runs/finish-five-20261214-1248Z/PBT-T1-0048-visual-review.json",
+      "lesson_id": 56713,
+      "deck_ids": [
+        29996,
+        29997
+      ],
+      "upload_verified_by": "root",
+      "pending_adjudication": [],
+      "open_warnings": []
+    },
+    "PBT-T2-0037": {
+      "draft": false,
+      "parts": [
+        "nghe-a.md",
+        "nghe-b.md",
+        "viet.md"
+      ],
+      "status": "completed_verified",
+      "existing_parts_machine_check": {
+        "nghe-a": {
+          "structure_errors": 0,
+          "grammar_blockers": 0,
+          "grammar_warnings": 5,
+          "suspected_pairs": 0
+        },
+        "nghe-b": {
+          "structure_errors": 0,
+          "grammar_blockers": 0,
+          "grammar_warnings": 8,
+          "suspected_pairs": 0
+        },
+        "viet": {
+          "structure_errors": 0,
+          "grammar_blockers": 0,
+          "grammar_warnings": 0,
+          "suspected_pairs": 0
+        }
+      },
+      "format_repairs": [
+        "code fences cho HÌNH51 và53, không đổi nội dung"
+      ],
+      "completed_parts": [
+        "nghe-a",
+        "nghe-b",
+        "viet",
+        "doc-a",
+        "doc-b"
+      ],
+      "missing_parts": [],
+      "doc_a_checks": "0 lỗi cấu trúc/ngữ pháp/mơ hồ/J1;13 ghi chú",
+      "structure_check": "104 câu0 lỗi",
+      "initial_tang1": {
+        "chan": 0,
+        "canh_bao": 73
+      },
+      "completed_roles": [
+        "giai-mu",
+        "doc-noi-dung",
+        "duyet-A",
+        "duyet-B"
+      ],
+      "known_blockers": [],
+      "repair_questions": [
+        25,
+        47,
+        48,
+        80
+      ],
+      "canonical_source": "de-nhap.md; không gộp lại parts sau sửa",
+      "open_warnings": [],
+      "actual_content_repair_rounds": 3,
+      "full_recheck_reason": "D7c48 giải quyết bằng đổi47; resetbằngscript để48vào phạm vi đủ104c",
+      "full_recheck_completed_roles": [
+        "giai-mu",
+        "doc-noi-dung",
+        "duyet-A",
+        "duyet-B",
+        "phan-xu"
+      ],
+      "final_recheck_scope": [
+        8,
+        71
+      ],
+      "evals_result": "ĐẠT EVALS VÒNG1",
+      "output_dir": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik2/PBT-T2-0037",
+      "media": {
+        "pdfs": 5,
+        "images": 20,
+        "voices": 51,
+        "duration_minutes": 57.6,
+        "machine_blockers": 0
+      },
+      "visual_review_by": "root",
+      "lesson_ids": [
+        56718,
+        56719
+      ],
+      "deck_ids": [
+        29999,
+        30000,
+        30001
+      ],
+      "upload_verified_by": "root",
+      "visual_review": "PBT-T2-0037-visual-review.json",
+      "visual_pages": 46,
+      "visual_images": 20,
+      "pending_adjudication": []
+    },
+    "PBT-T2-0038": {
+      "draft": false,
+      "parts": [
+        "viet.md"
+      ],
+      "status": "completed_verified",
+      "existing_viet_checks": {
+        "structure_errors": 0,
+        "grammar_warnings": 0,
+        "suspected_pairs": 0
+      },
+      "completed_parts": [
+        "nghe-a",
+        "nghe-b",
+        "viet",
+        "doc-a",
+        "doc-b"
+      ],
+      "missing_parts": [],
+      "nghe_a_checks": {
+        "structure_errors": 0,
+        "grammar_warnings": 0,
+        "suspected_pairs": 0,
+        "notes": 11
+      },
+      "supplemental_themes": {
+        "35–36": "lời chào cuộc thi làm âm thanh cho phim",
+        "49–50": "khoảng lặng trong thương lượng; tránh ý khoảng nghỉ chia ranh giới nội dung bài nói của0037"
+      },
+      "nghe_b_checks": {
+        "structure_errors": 0,
+        "grammar_warnings": 2,
+        "suspected_pairs": 0,
+        "notes": 14
+      },
+      "doc_a_checks": {
+        "structure_errors": 0,
+        "grammar_warnings": 0,
+        "ambiguity_errors": 0,
+        "suspected_pairs": 0,
+        "notes": 10
+      },
+      "structure_errors": 0,
+      "source_estimated_audio_minutes": 58.0,
+      "known_blockers": [],
+      "initial_tang1": {
+        "chan": 1,
+        "canh_bao": 34
+      },
+      "format_repairs": [
+        "VOICE21–22/23–24/25–26/27–28/29–30",
+        "8tranhA 715x475 thay1536x1024"
+      ],
+      "completed_roles": [
+        "giai-mu",
+        "doc-noi-dung",
+        "duyet-A",
+        "duyet-B"
+      ],
+      "open_warnings": [],
+      "pending_adjudication": [],
+      "actual_content_repair_rounds": 1,
+      "repair_questions": [
+        43,
+        98,
+        99
+      ],
+      "evals_result": "ĐẠT EVALS VÒNG1",
+      "output_dir": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik2/PBT-T2-0038",
+      "media": {
+        "pdfs": 5,
+        "images": 20,
+        "voices": 51,
+        "duration_minutes": 57.8,
+        "machine_blockers": 0
+      },
+      "visual_review_by": "root",
+      "lesson_ids": [
+        56721,
+        56722
+      ],
+      "deck_ids": [
+        30002,
+        30003,
+        30004
+      ],
+      "upload_verified_by": "root",
+      "visual_review": "PBT-T2-0038-visual-review.json",
+      "visual_pages": 46,
+      "visual_images": 20
+    },
+    "PBT-T2-0022": {
+      "draft": false,
+      "parts": [],
+      "status": "completed_verified",
+      "completed_parts": [
+        "nghe-a",
+        "nghe-b",
+        "doc-a",
+        "doc-b",
+        "viet"
+      ],
+      "missing_parts": [],
+      "supplemental_topics_recorded_in": "giao-viec/nghe-b.md,viet.md,doc-a.md,doc-b.md",
+      "nghe_a_checks": {
+        "structure_errors": 0,
+        "grammar_warnings": 0,
+        "suspected_pairs": 0,
+        "notes": 12
+      },
+      "nghe_b_checks": {
+        "structure_errors": 0,
+        "grammar_blockers": 0,
+        "grammar_warnings": 6,
+        "suspected_pairs": 0
+      },
+      "doc_a_checks": {
+        "structure_errors": 0,
+        "grammar_blockers": 0,
+        "grammar_warnings": 4,
+        "suspected_pairs": 0
+      },
+      "doc_b_checks": {
+        "structure_errors": 0,
+        "grammar_blockers": 0,
+        "grammar_warnings": 11,
+        "ambiguity_errors": 0,
+        "suspected_pairs": 0
+      },
+      "structure_errors": 0,
+      "source_estimated_audio_minutes": 57.4,
+      "known_blockers": [],
+      "initial_tang1": {
+        "chan": 4,
+        "canh_bao": 72
+      },
+      "format_repairs": [
+        "metadataE64 nhãn/chuỗi/dấu phân cách, giữ nguyên dữ liệu"
+      ],
+      "completed_roles": [
+        "giai-mu",
+        "doc-noi-dung",
+        "duyet-A",
+        "duyet-B"
+      ],
+      "actual_content_repair_rounds": 1,
+      "repair_questions": [
+        55,
+        56,
+        80,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "canonical_source": "de-nhap.md; không gộp lại parts sau sửa",
+      "open_warnings": [],
+      "repair_completed_roles": [
+        "giai-mu",
+        "doc-noi-dung"
+      ],
+      "evals_result": "ĐẠT EVALS VÒNG1",
+      "output_dir": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik2/PBT-T2-0022",
+      "media": {
+        "pdfs": 5,
+        "images": 20,
+        "voices": 51,
+        "duration_minutes": 56.4,
+        "machine_blockers": 0
+      },
+      "visual_review_by": "root",
+      "visual_review": "PBT-T2-0022-visual-review.json",
+      "visual_images": 20,
+      "visual_pages": 42,
+      "lesson_ids": [
+        56723,
+        56724
+      ],
+      "deck_ids": [
+        30005,
+        30006,
+        30007
+      ],
+      "upload_verified_by": "root",
+      "verified_at_reported": "18:00:39",
+      "pending_adjudication": []
+    },
+    "PBT-T2-0028": {
+      "draft": false,
+      "parts": [],
+      "status": "completed_verified",
+      "completed_parts": [
+        "nghe-a",
+        "nghe-b",
+        "doc-a",
+        "doc-b",
+        "viet"
+      ],
+      "missing_parts": [],
+      "nghe_a_checks": {
+        "structure_errors": 0,
+        "grammar_blockers": 0,
+        "grammar_warnings": 4,
+        "suspected_pairs": 0,
+        "metadata": "8A715x475;VOICE21–22/23–24/25–26/27–28/29–30 đúng"
+      },
+      "nghe_b_checks": {
+        "structure_errors": 0,
+        "grammar_blockers": 0,
+        "grammar_warnings": 0,
+        "suspected_pairs": 0,
+        "notes": 16
+      },
+      "doc_a_checks": {
+        "structure_errors": 0,
+        "grammar_blockers": 0,
+        "grammar_warnings": 5,
+        "suspected_pairs": 0,
+        "notes": 11
+      },
+      "doc_b_checks": {
+        "structure_errors": 0,
+        "grammar_blockers": 0,
+        "grammar_warnings": 3,
+        "ambiguity_errors": 0,
+        "suspected_pairs": 0
+      },
+      "structure_errors": 0,
+      "source_estimated_audio_minutes": 57.6,
+      "known_blockers": [],
+      "initial_tang1": {
+        "chan": 0,
+        "canh_bao": 61
+      },
+      "completed_roles": [
+        "giai-mu",
+        "doc-noi-dung",
+        "duyet-A",
+        "duyet-B"
+      ],
+      "pending_adjudication": [],
+      "actual_content_repair_rounds": 1,
+      "repair_questions": [
+        56,
+        63
+      ],
+      "canonical_source": "de-nhap.md; không gộp lại parts sau sửa",
+      "open_warnings": [],
+      "repair_completed_roles": [
+        "giai-mu",
+        "doc-noi-dung",
+        "duyet-A",
+        "duyet-B"
+      ],
+      "evals_result": "ĐẠT EVALS VÒNG1",
+      "output_dir": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik2/PBT-T2-0028",
+      "media": {
+        "pdfs": 5,
+        "images": 20,
+        "voices": 51,
+        "duration_minutes": 56.9,
+        "machine_blockers": 0
+      },
+      "renderer_repair": "root sửa writing earlyskip Giải thích;dựng lại PDF bằng runner b8/b9/b10 đạt",
+      "visual_review_by": "root",
+      "known_visual_issues": [],
+      "visual_review": "PBT-T2-0028-visual-review.json",
+      "visual_images": 20,
+      "visual_pages": 48,
+      "lesson_ids": [
+        56730,
+        56731
+      ],
+      "deck_ids": [
+        30008,
+        30009,
+        30010
+      ],
+      "upload_verified_by": "root",
+      "verified_at_reported": "19:01:57"
+    }
+  },
+  "current_exam": "PBT-T2-0028",
+  "current_stage": "complete",
+  "upload_by": "root",
+  "media_hold": {
+    "active": false,
+    "reason": "all5completed_verified; không còn công việc tạo đề hoặc media"
+  },
+  "status": "complete",
+  "completed_at": "2026-12-14T12:03:28.299903+00:00",
+  "limitations": [
+    "Chưa nghe lại audio bằng tai",
+    "U2 chưa có người dùng xem bài/bộ thẻ",
+    "U3 chưa có dữ liệu thí sinh"
+  ],
+  "final_batch_verification": {
+    "by": "root",
+    "result": "PASS",
+    "issues": 0,
+    "reported_at": "19:02:20",
+    "report": "final-report.json"
+  }
+}

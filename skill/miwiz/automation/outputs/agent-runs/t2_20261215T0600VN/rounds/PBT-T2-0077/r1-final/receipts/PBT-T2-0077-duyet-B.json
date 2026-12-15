@@ -1,0 +1,12 @@
+{
+  "exam": "PBT-T2-0077",
+  "role": "duyet-B",
+  "model": "gpt-5.6-sol",
+  "model_identity": "openai:gpt-5.6",
+  "session_id": "/root/duyet_b_pbt_t2_0077_544a1e724215",
+  "instruction_sha256": "e80bdd477b82b0d4a12ee18ee614b6b6b1788577cb30ddef3974d90506b76243",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "Actual host read50,12decisions allaccept,0hard,1selfdetectedA8warningq87; verdictpasswithrevision.",
+  "completed_at": "2026-12-15T08:47:13+07:00"
+}

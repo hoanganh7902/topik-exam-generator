@@ -1,0 +1,20 @@
+{
+  "exam": "PBT-T2-0052",
+  "role": "soan",
+  "model": "gpt-6.1-sol",
+  "model_identity": "OpenAI:gpt-6.1",
+  "instruction_sha256": "45de4e17d4990a89fae1939a4deaa5c2cac6376cdc9a9729972e11f1477f6910",
+  "invocation_id": "2a54302fcbd5",
+  "part": "viet",
+  "session_id": "01a27599-5ece-7f41-997f-f1f3a9356638",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0052/parts/viet.md",
+  "evidence": {
+    "host_log": "/Users/jessikaa/.codex/sessions/2026/12/15/rollout-2026-12-15T00-28-35-01a27599-5ece-7f41-997f-f1f3a9356638.jsonl",
+    "agent_path": "/root/dieu_phoi_pbt_t2_0049_616ab81bb51a/soan_pbt_t2_0052_viet_2a54302fcbd5",
+    "model_provider": "OpenAI",
+    "turn_context_model": "gpt-6.1-sol",
+    "turn_context_effort": "high"
+  }
+}

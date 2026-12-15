@@ -1,0 +1,290 @@
+{
+  "scope": [
+    "PBT-T2-0049",
+    "PBT-T2-0050",
+    "PBT-T2-0051",
+    "PBT-T2-0052",
+    "PBT-T2-0053"
+  ],
+  "completed_at": "2026-12-14T19:45:52.325608+00:00",
+  "status": "completed",
+  "lessons": 10,
+  "decks": 15,
+  "cards": 520,
+  "final_hien_trang": {
+    "passed": 5,
+    "problems": 0
+  },
+  "results": [
+    {
+      "exam": "PBT-T2-0049",
+      "status": "completed",
+      "url": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-49-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56732",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-49-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56733"
+      },
+      "lesson_ids": {
+        "nv": 56732,
+        "doc": 56733
+      },
+      "deck_ids": {
+        "nghe": 30011,
+        "viet": 30012,
+        "doc": 30013
+      },
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verification": {
+        "result": "PASS",
+        "exam": "PBT-T2-0049",
+        "cards": {
+          "nghe": 50,
+          "viet": 4,
+          "doc": 50
+        },
+        "lesson_ids": {
+          "nv": 56732,
+          "doc": 56733
+        },
+        "checks": [
+          "every card",
+          "answers",
+          "media",
+          "topic",
+          "public",
+          "PDF names and sizes",
+          "deck links",
+          "T2 related links",
+          "thumbnails",
+          "visible thumbnail2",
+          "deck thumbnails"
+        ],
+        "verified_at": "2026-12-14T22:13:50+0700"
+      },
+      "visual_review": "skill/miwiz/automation/outputs/agent-runs/last-five-t2-0049-0053-20261214-1334Z/PBT-T2-0049-visual-review.json",
+      "pdf_pages_visually_checked": 46,
+      "images_visually_checked": 20,
+      "missing": []
+    },
+    {
+      "exam": "PBT-T2-0050",
+      "status": "completed",
+      "url": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-50-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56735",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-50-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56736"
+      },
+      "lesson_ids": {
+        "nv": 56735,
+        "doc": 56736
+      },
+      "deck_ids": {
+        "nghe": 30014,
+        "viet": 30015,
+        "doc": 30016
+      },
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verification": {
+        "result": "PASS",
+        "exam": "PBT-T2-0050",
+        "cards": {
+          "nghe": 50,
+          "viet": 4,
+          "doc": 50
+        },
+        "lesson_ids": {
+          "nv": 56735,
+          "doc": 56736
+        },
+        "checks": [
+          "every card",
+          "answers",
+          "media",
+          "topic",
+          "public",
+          "PDF names and sizes",
+          "deck links",
+          "T2 related links",
+          "thumbnails",
+          "visible thumbnail2",
+          "deck thumbnails"
+        ],
+        "verified_at": "2026-12-14T23:18:59+0700"
+      },
+      "visual_review": "skill/miwiz/automation/outputs/agent-runs/last-five-t2-0049-0053-20261214-1334Z/PBT-T2-0050-visual-review.json",
+      "pdf_pages_visually_checked": 46,
+      "images_visually_checked": 20,
+      "missing": []
+    },
+    {
+      "exam": "PBT-T2-0051",
+      "status": "completed",
+      "url": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-51-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56737",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-51-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56738"
+      },
+      "lesson_ids": {
+        "nv": 56737,
+        "doc": 56738
+      },
+      "deck_ids": {
+        "nghe": 30017,
+        "viet": 30018,
+        "doc": 30019
+      },
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verification": {
+        "result": "PASS",
+        "exam": "PBT-T2-0051",
+        "cards": {
+          "nghe": 50,
+          "viet": 4,
+          "doc": 50
+        },
+        "lesson_ids": {
+          "nv": 56737,
+          "doc": 56738
+        },
+        "checks": [
+          "every card",
+          "answers",
+          "media",
+          "topic",
+          "public",
+          "PDF names and sizes",
+          "deck links",
+          "T2 related links",
+          "thumbnails",
+          "visible thumbnail2",
+          "deck thumbnails"
+        ],
+        "verified_at": "2026-12-15T00:08:35+0700"
+      },
+      "visual_review": "skill/miwiz/automation/outputs/agent-runs/last-five-t2-0049-0053-20261214-1334Z/PBT-T2-0051-visual-review.json",
+      "pdf_pages_visually_checked": 47,
+      "images_visually_checked": 20,
+      "missing": []
+    },
+    {
+      "exam": "PBT-T2-0052",
+      "status": "completed",
+      "url": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-52-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56740",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-52-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56741"
+      },
+      "lesson_ids": {
+        "nv": 56740,
+        "doc": 56741
+      },
+      "deck_ids": {
+        "nghe": 30020,
+        "viet": 30021,
+        "doc": 30022
+      },
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verification": {
+        "result": "PASS",
+        "exam": "PBT-T2-0052",
+        "cards": {
+          "nghe": 50,
+          "viet": 4,
+          "doc": 50
+        },
+        "lesson_ids": {
+          "nv": 56740,
+          "doc": 56741
+        },
+        "checks": [
+          "every card",
+          "answers",
+          "media",
+          "topic",
+          "public",
+          "PDF names and sizes",
+          "deck links",
+          "T2 related links",
+          "thumbnails",
+          "visible thumbnail2",
+          "deck thumbnails"
+        ],
+        "verified_at": "2026-12-15T01:24:00+0700"
+      },
+      "visual_review": "skill/miwiz/automation/outputs/agent-runs/last-five-t2-0049-0053-20261214-1334Z/PBT-T2-0052-visual-review.json",
+      "pdf_pages_visually_checked": 46,
+      "images_visually_checked": 20,
+      "missing": []
+    },
+    {
+      "exam": "PBT-T2-0053",
+      "status": "completed",
+      "url": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-53-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56742",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-53-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56743"
+      },
+      "lesson_ids": {
+        "nv": 56742,
+        "doc": 56743
+      },
+      "deck_ids": {
+        "nghe": 30023,
+        "viet": 30024,
+        "doc": 30025
+      },
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verification": {
+        "result": "PASS",
+        "exam": "PBT-T2-0053",
+        "cards": {
+          "nghe": 50,
+          "viet": 4,
+          "doc": 50
+        },
+        "lesson_ids": {
+          "nv": 56742,
+          "doc": 56743
+        },
+        "checks": [
+          "every card",
+          "answers",
+          "media",
+          "topic",
+          "public",
+          "PDF names and sizes",
+          "deck links",
+          "T2 related links",
+          "thumbnails",
+          "visible thumbnail2",
+          "deck thumbnails"
+        ],
+        "verified_at": "2026-12-15T02:44:49+0700"
+      },
+      "visual_review": "skill/miwiz/automation/outputs/agent-runs/last-five-t2-0049-0053-20261214-1334Z/PBT-T2-0053-visual-review.json",
+      "pdf_pages_visually_checked": 45,
+      "images_visually_checked": 20,
+      "missing": []
+    }
+  ],
+  "limitations": [
+    "Audio machine checked; not fully listened by ear",
+    "U2/U3 not empirically checked"
+  ],
+  "other_exam_codes_started": false
+}

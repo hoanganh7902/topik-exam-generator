@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "adapter": "codex",
+  "observed_at": "2026-12-14T05:49:48.195979+00:00",
+  "capabilities": {
+    "isolated_contexts": true,
+    "read_files": true,
+    "write_files": true,
+    "run_checks": true,
+    "json_results": true
+  },
+  "models": {
+    "gpt-5.6-sol": {
+      "available": true,
+      "identity": "OpenAI:gpt-5.6",
+      "reasoning_efforts": [
+        "high"
+      ]
+    },
+    "gpt-6.1-sol": {
+      "available": true,
+      "identity": "OpenAI:gpt-6.1",
+      "reasoning_efforts": [
+        "high"
+      ]
+    },
+    "gpt-6-sol": {
+      "available": true,
+      "identity": "OpenAI:gpt-6",
+      "reasoning_efforts": [
+        "high"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "path": "/Users/jessikaa/.codex/sessions/2026/12/14/rollout-2026-12-14T12-49-22-01a27319-3939-7d62-8230-b405259358a8.jsonl",
+      "session_id": "01a27319-3939-7d62-8230-b405259358a8",
+      "provider": "OpenAI",
+      "model": "gpt-5.6-sol",
+      "effort": "high"
+    },
+    {
+      "path": "/Users/jessikaa/.codex/sessions/2026/12/14/rollout-2026-12-14T12-49-16-01a27319-21f1-7541-8f98-8407960323cd.jsonl",
+      "session_id": "01a27319-21f1-7541-8f98-8407960323cd",
+      "provider": "OpenAI",
+      "model": "gpt-6.1-sol",
+      "effort": "high"
+    },
+    {
+      "path": "/Users/jessikaa/.codex/sessions/2026/12/14/rollout-2026-12-14T12-49-35-01a27319-6ce1-7973-af8b-1362d76227a9.jsonl",
+      "session_id": "01a27319-6ce1-7973-af8b-1362d76227a9",
+      "provider": "OpenAI",
+      "model": "gpt-6-sol",
+      "effort": "high"
+    }
+  ]
+}

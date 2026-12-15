@@ -1,0 +1,175 @@
+{
+  "run_id": "scheduled-permissions-v3-20261210",
+  "automation_id": "ki-m-tra-scheduled-topik-c-p-quy-n",
+  "started_at": "2026-12-10T04:14:40.636Z",
+  "status": "PASS",
+  "commands": [
+    {
+      "step": 1,
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py doctor",
+      "started_at": "2026-12-10T04:14:54.182Z",
+      "status": "passed",
+      "finished_at": "2026-12-10T04:15:06.212Z",
+      "rc": 0,
+      "output": "Native Python 3.9 runtime OK\nRuntime và công cụ bền vững sẵn sàng\n"
+    },
+    {
+      "step": 2,
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py notify 1 start scheduled-permissions-v3-20261210 PBT-T1-0055",
+      "started_at": "2026-12-10T04:15:06.212Z",
+      "status": "passed",
+      "finished_at": "2026-12-10T04:15:21.976Z",
+      "rc": 0,
+      "message_id": 30,
+      "sent_at": "2026-12-10T11:15:07+0700"
+    },
+    {
+      "step": 3,
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py publish PBT-T1-0055",
+      "started_at": "2026-12-10T04:15:21.976Z",
+      "status": "passed",
+      "finished_at": "2026-12-10T04:15:46.763Z",
+      "rc": 0,
+      "created_in_this_run": false,
+      "result": "PASS",
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "lesson_ids": {
+        "bai": 56517
+      },
+      "verified_at": "2026-12-10T11:15:32+0700",
+      "output": "Đã có bản thật được kiểm đủ; không tạo trùng: PBT-T1-0055"
+    },
+    {
+      "step": 4,
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py verify PBT-T1-0055",
+      "started_at": "2026-12-10T04:15:46.764Z",
+      "status": "passed",
+      "finished_at": "2026-12-10T04:16:17.188Z",
+      "rc": 0,
+      "verification": {
+        "result": "PASS",
+        "exam": "PBT-T1-0055",
+        "cards": {
+          "nghe": 30,
+          "doc": 40
+        },
+        "lesson_ids": {
+          "bai": 56517
+        },
+        "checks": [
+          "every card",
+          "answers",
+          "media",
+          "topic",
+          "public",
+          "PDF names and sizes",
+          "deck links",
+          "T2 related links"
+        ],
+        "verified_at": "2026-12-10T11:15:56+0700"
+      }
+    },
+    {
+      "step": 5,
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py notify 1 complete scheduled-permissions-v3-20261210 PBT-T1-0055",
+      "started_at": "2026-12-10T04:16:17.190Z",
+      "status": "passed",
+      "finished_at": "2026-12-10T04:16:42.495Z",
+      "rc": 0,
+      "message_id": 31,
+      "sent_at": "2026-12-10T11:16:18+0700"
+    }
+  ],
+  "created_in_this_run": false,
+  "url": {
+    "bai": "https://miwiz.net/lesson/pbt-t1-0055-de-tham-khao-so-55-hangugeoneungryeogsiheom-topik-i--56517"
+  },
+  "receipts": {
+    "published": {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0055.json",
+      "data": {
+        "ma": "PBT-T1-0055",
+        "xong": "2026-12-10 10:35:48",
+        "bai": {
+          "bai": 56517
+        },
+        "bo_the": {
+          "nghe": 29837,
+          "doc": 29838
+        },
+        "thoi_gian": {
+          "upload": 9.1,
+          "tạo nghe": 5,
+          "kiểm nghe": 6.7,
+          "tạo doc": 6.7,
+          "kiểm doc": 1,
+          "tổng": 29.6
+        },
+        "url": {
+          "bai": "https://miwiz.net/lesson/pbt-t1-0055-de-tham-khao-so-55-hangugeoneungryeogsiheom-topik-i--56517"
+        },
+        "so_the": {
+          "nghe": 30,
+          "doc": 40
+        }
+      }
+    },
+    "verified": {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0055-verified.json",
+      "data": {
+        "result": "PASS",
+        "exam": "PBT-T1-0055",
+        "cards": {
+          "nghe": 30,
+          "doc": 40
+        },
+        "lesson_ids": {
+          "bai": 56517
+        },
+        "checks": [
+          "every card",
+          "answers",
+          "media",
+          "topic",
+          "public",
+          "PDF names and sizes",
+          "deck links",
+          "T2 related links"
+        ],
+        "verified_at": "2026-12-10T11:15:56+0700"
+      }
+    },
+    "start": {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/scheduled-notifications/scheduled-permissions-v3-20261210/start.json",
+      "data": {
+        "status": "sent",
+        "event": "start",
+        "run_id": "scheduled-permissions-v3-20261210",
+        "codes": [
+          "PBT-T1-0055"
+        ],
+        "message_id": 30,
+        "sent_at": "2026-12-10T11:15:07+0700"
+      }
+    },
+    "complete": {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/scheduled-notifications/scheduled-permissions-v3-20261210/complete.json",
+      "data": {
+        "status": "sent",
+        "event": "complete",
+        "run_id": "scheduled-permissions-v3-20261210",
+        "codes": [
+          "PBT-T1-0055"
+        ],
+        "message_id": 31,
+        "sent_at": "2026-12-10T11:16:18+0700"
+      }
+    }
+  },
+  "finished_at": "2026-12-10T04:16:42.496Z",
+  "permission_result": "All five exact runner commands executed with require_escalated and rc=0 without user intervention.",
+  "unverified": "New-data creation and upload branch was not exercised because the existing production receipt was fully verified and creation skipped."
+}

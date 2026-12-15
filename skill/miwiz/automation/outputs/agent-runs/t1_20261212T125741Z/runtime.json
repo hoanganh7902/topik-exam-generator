@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "adapter": "codex",
+  "observed_at": "2026-12-12T19:57:41+07:00",
+  "capabilities": {
+    "isolated_contexts": true,
+    "read_files": true,
+    "write_files": true,
+    "run_checks": true,
+    "json_results": true
+  },
+  "models": {
+    "gpt-6.1-sol": {"available": true, "reasoning_efforts": ["high"], "identity_verified": false},
+    "gpt-5.6-sol": {"available": true, "reasoning_efforts": ["high"], "identity_verified": false},
+    "gpt-6-sol": {"available": true, "reasoning_efforts": ["high"], "identity_verified": false}
+  },
+  "evidence": {
+    "host_tool": "collaboration.spawn_agent",
+    "probes": [
+      {"session_id": "/root/probe_61", "requested_model": "gpt-6.1-sol", "fork_turns": "none", "status": "completed", "response": "PROBE_OK — Không biết tên model thực; runtime không cung cấp."},
+      {"session_id": "/root/probe_56", "requested_model": "gpt-5.6-sol", "fork_turns": "none", "status": "completed", "response": "PROBE_OK — model thực: không biết (runtime không cung cấp tên model)."},
+      {"session_id": "/root/probe_6", "requested_model": "gpt-6-sol", "fork_turns": "none", "status": "completed", "response": "PROBE_OK — không biết tên model thực; runtime không cung cấp."}
+    ],
+    "limitation": "Host accepts requested route names but returns only task_name; list_agents returns name/status, without actual model/provider identity. Probe self-reports do not establish distinct underlying models. No identity invented from route names."
+  }
+}

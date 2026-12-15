@@ -1,0 +1,69 @@
+{
+  "exam": "PBT-T1-0048",
+  "reviewed_at": "2026-12-14T06:21:44.687898+00:00",
+  "pdf_pages": {
+    "de-thi.pdf": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "dap-an.pdf": [
+      1
+    ],
+    "script-nghe.pdf": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "images": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40_doseogwan.png",
+    "41_sopo.png",
+    "42_sup.png",
+    "63_message.png"
+  ],
+  "findings": [],
+  "visual_status": "pass",
+  "limitations": [
+    "Chưa nghe audio bằng tai",
+    "U2/U3 chưa kiểm bằng người hoặc dữ liệu thí sinh"
+  ],
+  "sha256": {
+    "ouput/Topik1/PBT-T1-0048/dap-an.pdf": "3638022e00be2b07b64e3acb4320f3fbb43328608fb9d1511226658be426ac0c",
+    "ouput/Topik1/PBT-T1-0048/script-nghe.pdf": "c00f0714509255df359ab462dfc68eec7efa93fbe0b05eb039d1364c13291725",
+    "ouput/Topik1/PBT-T1-0048/de-thi.pdf": "80ef44d38a838f90f65229c25c0d848ea001a1f50fd4ddcc53c6c549a91dfdf2",
+    "ouput/Topik1/PBT-T1-0048/anh/16_1.png": "2ef6c950b5a4f77d0bf8dc6e6099906429aa669f40d0882a3ad61318c6cdc9ae",
+    "ouput/Topik1/PBT-T1-0048/anh/16_3.png": "a053a045e6f5889d5a2c20fd96e4446920dde62faf0e6cf867dcafaab27e13bc",
+    "ouput/Topik1/PBT-T1-0048/anh/16_2.png": "79d136457dd243cab0b15ced00a1fa3fff7d56b7210d6f00de47adf02c0bd216",
+    "ouput/Topik1/PBT-T1-0048/anh/16_4.png": "0c75dd7ddcd1933f3c0b0d0a040f3688d91a98e12f06c467d9be4b70e17ea76d",
+    "ouput/Topik1/PBT-T1-0048/anh/15_1.png": "60ed7b3ecf7021c0bd3f49f540dd8925bc5aa3a0592166a5c5b9f2d45549a096",
+    "ouput/Topik1/PBT-T1-0048/anh/15_2.png": "d353eae14db7a5c11a656dd701d86f776b35384ce158a221eaa6bae978b2ccd1",
+    "ouput/Topik1/PBT-T1-0048/anh/15_3.png": "dfa4d6b582fb577fb7ab9718abfbaadbc51ff2519add3256ada32d6644d600b2",
+    "ouput/Topik1/PBT-T1-0048/anh/15_4.png": "4c12d0063bcd9b803c4c02eca64e1524a841d9d40173f8dbe9f7d08b6f496ce5",
+    "ouput/Topik1/PBT-T1-0048/anh/63_message.png": "96156a1f804fe72d1ec13f155620f3fb4963678aabbf0dd4a9df6702a3e9596b",
+    "ouput/Topik1/PBT-T1-0048/anh/42_sup.png": "701fad86fe3bfd56375210b6c3e17da7f5d4afa331a68d47fbecd494fff5da52",
+    "ouput/Topik1/PBT-T1-0048/anh/41_sopo.png": "ac58e8cdf300c7b67d7b42e96a402c1646292a1d43d406e3051d8e66e2dbdb62",
+    "ouput/Topik1/PBT-T1-0048/anh/40_doseogwan.png": "ab59885fb4c2723b46a966fc30898cbf6a856958d77f37748c5d107be369b273"
+  }
+}

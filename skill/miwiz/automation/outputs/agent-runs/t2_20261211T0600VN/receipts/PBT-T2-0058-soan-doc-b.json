@@ -1,0 +1,12 @@
+{
+  "exam": "PBT-T2-0058",
+  "role": "soan",
+  "model": "gpt-6.1-sol",
+  "model_identity": "openai:gpt-6.1",
+  "instruction_sha256": "8e312acac0c0bd3d65e54cca4e7540afa8872626779e92aa91cb8475fefa92f6",
+  "session_id": "/root/soan_pbt_t2_0058_doc_b_01d30fa22a33",
+  "host_reference": "/root/soan_pbt_t2_0058_doc_b_01d30fa22a33",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "exams/pbt/PBT-T2-0058/parts/doc-b.md"
+}

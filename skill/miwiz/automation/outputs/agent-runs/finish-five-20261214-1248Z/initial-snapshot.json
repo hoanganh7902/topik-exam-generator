@@ -1,0 +1,127 @@
+{
+  "observed_at": "2026-12-14T05:53:32.693126+00:00",
+  "codes": [
+    {
+      "code": "PBT-T1-0048",
+      "files": [
+        {
+          "path": "exams/pbt/PBT-T1-0048/khung.tsv",
+          "bytes": 14298,
+          "sha256": "eff5042295a90c04346ca17f146596191838b19beda1a7f77ed756f6aca51514"
+        },
+        {
+          "path": "exams/pbt/PBT-T1-0048/de-nhap.md",
+          "bytes": 70421,
+          "sha256": "e3afa4590e07f13447e94f9faa46d7d9ec9fc345ebd3faa2686226e91698fc3d"
+        },
+        {
+          "path": "exams/pbt/PBT-T1-0048/tu-goi-y.md",
+          "bytes": 90800,
+          "sha256": "10af1bbaa0aab625caa25aaa3db72992bc89b4fdb063c0840c09328cc44216fa"
+        },
+        {
+          "path": "exams/pbt/PBT-T1-0048/parts/doc.md",
+          "bytes": 28859,
+          "sha256": "9c29b827acc0620f9beb47725c990761fce0f662fd53de1fdb35d5b86b1937ee"
+        },
+        {
+          "path": "exams/pbt/PBT-T1-0048/parts/nghe.md",
+          "bytes": 22162,
+          "sha256": "d395c10df915689f178896dda6c75c78be82eb72a28b3d04786237ed66564f01"
+        }
+      ],
+      "miwiz_readback": "not_present",
+      "output_present": false
+    },
+    {
+      "code": "PBT-T2-0037",
+      "files": [
+        {
+          "path": "exams/pbt/PBT-T2-0037/khung.tsv",
+          "bytes": 21678,
+          "sha256": "624e188cec43dfa7a3dc99d2377806bbd0cdd4b9cbf764e6120cf0627efbe446"
+        },
+        {
+          "path": "exams/pbt/PBT-T2-0037/tu-goi-y.md",
+          "bytes": 129199,
+          "sha256": "a0fefe6e3af0a800f5e0b3ebd9cd903e951460e06eb31ec66d50a938297fc0bb"
+        },
+        {
+          "path": "exams/pbt/PBT-T2-0037/parts/nghe-a.md",
+          "bytes": 30414,
+          "sha256": "ce1edfc3a9c81d61f5fc57461639cd0207c65f06a04176ec9a1404c62fdb6c98"
+        },
+        {
+          "path": "exams/pbt/PBT-T2-0037/parts/viet.md",
+          "bytes": 7332,
+          "sha256": "f4ae9233fa22ae65bc6b73e5c6ad52b99177a2e769b5cfcb1fc7b4dcbf196324"
+        },
+        {
+          "path": "exams/pbt/PBT-T2-0037/parts/nghe-b.md",
+          "bytes": 23843,
+          "sha256": "f3c43c9e949c6bd23ce867ec3b6d32109211255b711620f74e5a78712d40e1d5"
+        }
+      ],
+      "miwiz_readback": "not_present",
+      "output_present": false
+    },
+    {
+      "code": "PBT-T2-0038",
+      "files": [
+        {
+          "path": "exams/pbt/PBT-T2-0038/khung.tsv",
+          "bytes": 21691,
+          "sha256": "75a73133f48df8b262c15acbbb0a00118d0e28277f4754529abd38f02f6c8f67"
+        },
+        {
+          "path": "exams/pbt/PBT-T2-0038/tu-goi-y.md",
+          "bytes": 130145,
+          "sha256": "043496e26d49cd09ec6f28a7eaf4121579b13ff795501d33a57e39b90ac09e9b"
+        },
+        {
+          "path": "exams/pbt/PBT-T2-0038/parts/viet.md",
+          "bytes": 7515,
+          "sha256": "f0605a7ce8b0453a180ecdfa0ed409682b2c246a2bc72009da0afdb2b8e1012b"
+        }
+      ],
+      "miwiz_readback": "not_present",
+      "output_present": false
+    },
+    {
+      "code": "PBT-T2-0022",
+      "files": [
+        {
+          "path": "exams/pbt/PBT-T2-0022/khung.tsv",
+          "bytes": 21682,
+          "sha256": "667292c44d40e664c54c535ffdbee7331ea01025dc62242b9d8e5b238a33631d"
+        },
+        {
+          "path": "exams/pbt/PBT-T2-0022/tu-goi-y.md",
+          "bytes": 130134,
+          "sha256": "b450b1a32d1a33f0f8adbc55ebb38b40212142d804ceb76e20411f53efd87dc3"
+        }
+      ],
+      "miwiz_readback": "not_present",
+      "output_present": false
+    },
+    {
+      "code": "PBT-T2-0028",
+      "files": [
+        {
+          "path": "exams/pbt/PBT-T2-0028/khung.tsv",
+          "bytes": 21676,
+          "sha256": "cfe7bb4629810e10274e0239e7fa07398580f2e344de29b2bc46c1cdd9d1ce26"
+        },
+        {
+          "path": "exams/pbt/PBT-T2-0028/tu-goi-y.md",
+          "bytes": 129148,
+          "sha256": "a28a74a34e31d49ef5270957096eee7d9abedca6a092d3b69dce8b3b14564de6"
+        }
+      ],
+      "miwiz_readback": "not_present",
+      "output_present": false
+    }
+  ],
+  "other_generation_chat": "idle/completed verified",
+  "miwiz_check": "production hien-trang all five --bai exit 0; all absent"
+}

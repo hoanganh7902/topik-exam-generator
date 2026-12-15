@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "adapter": "codex",
+  "observed_at": "2026-12-14T06:00:20+07:00",
+  "capabilities": {"isolated_contexts": true, "read_files": true, "write_files": true, "run_checks": true, "json_results": true},
+  "models": {
+    "gpt-6.1-sol": {"available": true, "identity": "openai:gpt-6.1", "reasoning_efforts": ["high"]},
+    "gpt-5.6-sol": {"available": false, "identity": "openai:gpt-5.6", "reasoning_efforts": ["high"]},
+    "gpt-6-sol": {"available": false, "identity": "openai:gpt-6", "reasoning_efforts": ["high"]}
+  },
+  "evidence": "Actual fresh probes: /root/probe_61 completed; /root/probe_56 and /root/probe_6 both failed with provider HTTP 403 Forbidden: insufficient balance. No fallback binding authorized/configured."
+}

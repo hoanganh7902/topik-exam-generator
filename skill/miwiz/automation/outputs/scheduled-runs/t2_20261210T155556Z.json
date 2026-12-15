@@ -1,0 +1,22 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-ii-l-c-23-gi",
+  "run_id": "t2_20261210T155556Z",
+  "started_at": "2026-12-10T22:55:56+07:00",
+  "codes": ["PBT-T2-0049", "PBT-T2-0050", "PBT-T2-0051", "PBT-T2-0052", "PBT-T2-0053"],
+  "stage": "incomplete_concurrent_run_wait_timeout",
+  "diagnosis_20261210T231513": "Doctor passed; no Miwiz upload was attempted. Stop was an orchestration decision applying the single-creation-session rule in skill/soan-song-song.md section 5. The five-minute cutoff was selected by the assistant, not imposed by runner, scheduler or an execution timeout. At follow-up TOPIK I remains active and reports exam 0066 EVALS PASS with media generation started. Proper follow-up design is queued resumption with the reserved codes, rather than treating a bounded wait_threads timeout as task failure. No scheduling or skill changes made in this diagnostic follow-up.",
+  "updated_at": "2026-12-10T23:01:53+07:00",
+  "finished_at": "2026-12-10T23:01:53+07:00",
+  "doctor": "PASS: Native Python 3.9 runtime OK",
+  "telegram_start_message_id": 38,
+  "telegram_failed_message_id": 39,
+  "passed": {"exams": 0, "lessons": 0, "decks": 0, "questions": 0},
+  "urls": [],
+  "errors": [{"reason": "timeout", "detail": "Other TOPIK I session remained active throughout a wait exceeding five minutes. skill/soan-song-song.md section 5 permits only one exam creation session at a time. Did not interrupt or message that session, launch competing agents, change shared scripts, draft content, create media or upload. This is a project-session concurrency constraint, not a denied permission or confirmed held upload lock."}],
+  "stages": [
+    {"at": "2026-12-10T22:55:56+07:00", "stage": "doctor_passed_and_active_run_detected", "thread_id": "01a2600d-9b02-70e0-9da0-d0ebb73cc3cf", "title": "Tạo và đăng 5 đề TOPIK I mỗi tối", "state": "active; independent eval roles running"},
+    {"at": "2026-12-10T22:56:45+07:00", "stage": "reserved_and_telegram_start_sent", "message_id": 38, "duplicate_check": "b1_init_exam: next code 0049; local state-api ends at T2-0048; reserved sequentially with da-dung.md"},
+    {"at": "2026-12-10T23:01:53+07:00", "stage": "wait_timeout_and_final_notification_sent", "message_id": 39, "evidence": "Four bounded wait_threads calls returned timedOut with target active/inProgress; final cursor 80904f71-58a6-41cb-ba36-c902621c5182:7. Latest target commentary reports changes to eval result retention and twelve passing tests."}
+  ],
+  "next_step": "When project is free, continue the five reserved codes 0049–0053 from frame creation and drafting; do not reserve another five for this same run. Each directory contains only da-dung.md, no unfinished remote posts. Read current standards/design guides fully before authoring, use isolated eval roles and <=3 repairs. Only after EVALS PASS generate media, inspect every image/PDF page, then serial publish and verify. Start and failed Telegram already sent: do not duplicate."
+}

@@ -1,0 +1,20 @@
+{
+  "exam": "PBT-T2-0053",
+  "role": "sua-loi",
+  "model": "gpt-6.1-sol",
+  "model_identity": "OpenAI:gpt-6.1",
+  "instruction_sha256": "8fe763b41082352314f932be1e847055799df8be190d448c3105897d4c393305",
+  "invocation_id": "0ee31ef6e1e7",
+  "part": null,
+  "session_id": "01a275fb-9746-75e3-971a-57ae63f57aee",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0053/de-nhap.md",
+  "evidence": {
+    "host_log": "/Users/jessikaa/.codex/sessions/2026/12/15/rollout-2026-12-15T02-15-52-01a275fb-9746-75e3-971a-57ae63f57aee.jsonl",
+    "agent_path": "/root/dieu_phoi_pbt_t2_0049_616ab81bb51a/sua_loi_pbt_t2_0053_0ee31ef6e1e7",
+    "model_provider": "OpenAI",
+    "turn_context_model": "gpt-6.1-sol",
+    "turn_context_effort": "high"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "run": "finish-five-20261214-1248Z",
+  "status": "complete",
+  "exams": [
+    {
+      "exam": "PBT-T1-0048",
+      "receipt": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0048.json",
+      "url": {
+        "bai": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-48-hangugeoneungryeogsiheom-topik-i--56713"
+      },
+      "so_the": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "card_count": 70,
+      "status": "completed_verified_by_root"
+    },
+    {
+      "exam": "PBT-T2-0037",
+      "receipt": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T2-0037.json",
+      "url": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-37-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56718",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-37-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56719"
+      },
+      "so_the": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "card_count": 104,
+      "status": "completed_verified_by_root"
+    },
+    {
+      "exam": "PBT-T2-0038",
+      "receipt": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T2-0038.json",
+      "url": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-38-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56721",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-38-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56722"
+      },
+      "so_the": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "card_count": 104,
+      "status": "completed_verified_by_root"
+    },
+    {
+      "exam": "PBT-T2-0022",
+      "receipt": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T2-0022.json",
+      "url": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-22-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56723",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-22-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56724"
+      },
+      "so_the": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "card_count": 104,
+      "status": "completed_verified_by_root"
+    },
+    {
+      "exam": "PBT-T2-0028",
+      "receipt": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T2-0028.json",
+      "url": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-28-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56730",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-28-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56731"
+      },
+      "so_the": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "card_count": 104,
+      "status": "completed_verified_by_root"
+    }
+  ],
+  "totals": {
+    "exams": 5,
+    "lessons": 9,
+    "decks": 14,
+    "cards": 486
+  }
+}

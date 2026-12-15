@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-15T09:34:13+07:00",
+  "tests": 307,
+  "result": "PASS",
+  "seconds": 50.933,
+  "regression_before_fix": {
+    "tests": 307,
+    "failures": 1,
+    "name": "test_long_table_title_remains_complete_inside_canvas",
+    "seconds": 50.049
+  },
+  "scope": "numbered scene actions,pie label placement,and long chart title fit; synthetic tests only"
+}

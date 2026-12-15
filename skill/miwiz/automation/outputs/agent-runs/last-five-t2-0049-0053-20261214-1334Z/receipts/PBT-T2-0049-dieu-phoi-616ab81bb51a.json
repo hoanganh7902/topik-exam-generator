@@ -1,0 +1,20 @@
+{
+  "exam": "PBT-T2-0049",
+  "role": "dieu-phoi",
+  "model": "gpt-6.1-sol",
+  "model_identity": "OpenAI:gpt-6.1",
+  "instruction_sha256": "c42deea798ab0e7f092b95967644f5d9271ddac8f5bb3897b686566fef8ef89f",
+  "invocation_id": "616ab81bb51a",
+  "part": null,
+  "session_id": "01a274c5-e2c7-7582-8b92-3860aac0ec12",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/last-five-t2-0049-0053-20261214-1334Z/coordination-final.json",
+  "evidence": {
+    "host_log": "/Users/jessikaa/.codex/sessions/2026/12/14/rollout-2026-12-14T20-37-35-01a274c5-e2c7-7582-8b92-3860aac0ec12.jsonl",
+    "agent_path": "/root/dieu_phoi_pbt_t2_0049_616ab81bb51a",
+    "model_provider": "OpenAI",
+    "turn_context_model": "gpt-6.1-sol",
+    "turn_context_effort": "high"
+  }
+}

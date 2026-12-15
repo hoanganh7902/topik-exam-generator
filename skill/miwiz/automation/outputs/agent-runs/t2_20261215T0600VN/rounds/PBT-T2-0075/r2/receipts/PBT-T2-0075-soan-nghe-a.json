@@ -1,0 +1,12 @@
+{
+  "exam": "PBT-T2-0075",
+  "role": "soan",
+  "model": "gpt-6.1-sol",
+  "model_identity": "openai:gpt-6.1",
+  "session_id": "/root/soan_pbt_t2_0075_nghe_a_abf5b00654c1",
+  "instruction_sha256": "77bbfcca5fa67f98773b0fa346e9dfb66416a35e3c7c7648cd78595c697cd393",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "parts/nghe-a.md;parts/nghe-a-report.json;30complete0hard0J1,14outside notes",
+  "completed_at": "2026-12-15T06:35:49+07:00"
+}

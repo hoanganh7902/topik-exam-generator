@@ -1,0 +1,67 @@
+{
+  "status": "completed-verified",
+  "run_id": "last-five-t2-0049-0053-20261214-1334Z",
+  "codes": [
+    "PBT-T2-0049",
+    "PBT-T2-0050",
+    "PBT-T2-0051",
+    "PBT-T2-0052",
+    "PBT-T2-0053"
+  ],
+  "exam_count": 5,
+  "lesson_count": 10,
+  "deck_count": 15,
+  "card_count": 520,
+  "pdf_count": 25,
+  "image_count": 100,
+  "voice_file_count": 255,
+  "completed_subordinate_role_receipts": 76,
+  "models": [
+    "gpt-5.6-sol",
+    "gpt-6-sol",
+    "gpt-6.1-sol"
+  ],
+  "input_hashes_preserved": {
+    "PBT-T2-0049": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    },
+    "PBT-T2-0050": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    },
+    "PBT-T2-0051": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    },
+    "PBT-T2-0052": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    },
+    "PBT-T2-0053": {
+      "khung.tsv": true,
+      "tu-goi-y.md": true
+    }
+  },
+  "repair_rounds_used": {
+    "PBT-T2-0049": 1,
+    "PBT-T2-0050": 1,
+    "PBT-T2-0051": 0,
+    "PBT-T2-0052": 1,
+    "PBT-T2-0053": 2
+  },
+  "root_visual_pdf_pages": {
+    "PBT-T2-0049": 46,
+    "PBT-T2-0050": 46,
+    "PBT-T2-0051": 47,
+    "PBT-T2-0052": 46,
+    "PBT-T2-0053": 45
+  },
+  "root_final_catalog_check": "Root hien-trang all5 --bai exit0: DAT5, issues0",
+  "coordinator_receipt": "Parent records after this coordinator final using actual host metadata",
+  "completed_at": "2026-12-15T02:45:50.928436+07:00",
+  "limitations": [
+    "Audio not listened to by ear in coordinator flow; script/media checks passed",
+    "Real candidate-response data U3 not available"
+  ]
+}

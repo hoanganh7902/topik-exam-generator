@@ -1,0 +1,82 @@
+{
+  "exam_ids": [
+    "PBT-T1-0050",
+    "PBT-T1-0051",
+    "PBT-T1-0052",
+    "PBT-T1-0053",
+    "PBT-T1-0054"
+  ],
+  "request": "Tạo đủ 5 đề TOPIK I, đăng Miwiz, kiểm từng thẻ rồi gửi link hoàn chỉnh qua Telegram",
+  "upload_authorized": true,
+  "telegram_authorized": true,
+  "telegram_bot": "miwiz_topik_notify_bot",
+  "runtime_env": "/private/tmp/topik-0050-runtime/env.sh",
+  "stage": "complete",
+  "completed": true,
+  "draft_questions": 350,
+  "miwiz_login_verified": true,
+  "telegram_api_verified": true,
+  "roles_round1_complete": true,
+  "arbitration_round1_complete": true,
+  "repaired": [
+    "PBT-T1-0050",
+    "PBT-T1-0051",
+    "PBT-T1-0052",
+    "PBT-T1-0053",
+    "PBT-T1-0054"
+  ],
+  "round2_prepared": [
+    "PBT-T1-0050"
+  ],
+  "workflow_regression_fixed": true,
+  "workflow_tests": {
+    "passed": 166,
+    "failed": 0
+  },
+  "evals_passed": [
+    "PBT-T1-0050",
+    "PBT-T1-0051",
+    "PBT-T1-0052",
+    "PBT-T1-0053",
+    "PBT-T1-0054"
+  ],
+  "pdf_pages_reviewed": 109,
+  "scene_images_reviewed": 40,
+  "pdf_review_passed": [
+    "PBT-T1-0050",
+    "PBT-T1-0051",
+    "PBT-T1-0052",
+    "PBT-T1-0053",
+    "PBT-T1-0054"
+  ],
+  "batch_order": [
+    "PBT-T1-0053",
+    "PBT-T1-0054",
+    "PBT-T1-0052",
+    "PBT-T1-0050",
+    "PBT-T1-0051"
+  ],
+  "batch_session_id": null,
+  "batch_log": "automation/outputs/topik1-0053-0054-kiem-lai.log",
+  "telegram_config_ready": true,
+  "remaining": [],
+  "pending_remote_question_fixes": [],
+  "question_fix_old_json": "exams/pbt/<ma>/vong2/miwiz-doc-truoc-sua.json",
+  "question_fix_spec": "skill/miwiz/automation/tests/deck-exam-fix-questions.spec.ts",
+  "question_fix_notes": "Batch is still running. Do not start a second Miwiz session. After batch ends, regenerate doc JSON for0053/54 with fixed b10 exporter, run safe question-only patch using OLD_JSON backup and current DECK_JSON, then rerun full card verification and U1 for those two. Future0052/50/51 JSON already regenerated with only question31–39 changed; answers/media unchanged.",
+  "miwiz_fully_verified": [
+    "PBT-T1-0050",
+    "PBT-T1-0051",
+    "PBT-T1-0052",
+    "PBT-T1-0053",
+    "PBT-T1-0054"
+  ],
+  "question_fix_session_id": null,
+  "remote_questions_fixed": [
+    "PBT-T1-0053",
+    "PBT-T1-0054"
+  ],
+  "cards_verified": 350,
+  "completed_at": "2026-12-09T19:53:15.958284+07:00",
+  "telegram_message_id": 6
+}

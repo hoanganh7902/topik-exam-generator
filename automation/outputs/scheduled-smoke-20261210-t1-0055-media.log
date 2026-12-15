@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b9_check_media.py", line 461, in <module>
+    main()
+  File "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b9_check_media.py", line 440, in main
+    check_images(d, rep)
+  File "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b9_check_media.py", line 182, in check_images
+    import b7_make_text_images as T
+  File "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b7_make_text_images.py", line 16, in <module>
+    from PIL import Image, ImageDraw, ImageFont
+  File "/private/tmp/topik-mac-libs/PIL/Image.py", line 90, in <module>
+    from . import _imaging as core
+ImportError: cannot import name '_imaging' from 'PIL' (/private/tmp/topik-mac-libs/PIL/__init__.py)

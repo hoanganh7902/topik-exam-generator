@@ -1,0 +1,14 @@
+{
+  "exam": "PBT-T2-0037",
+  "role": "soan",
+  "model": "gpt-6.1-sol",
+  "model_identity": "OpenAI:gpt-6.1",
+  "instruction_sha256": "e9f05a3cef2d8c5e46437d43dbda9369e23de71b1b6c2e184daca4cd696dd534",
+  "invocation_id": "377ab4064cde",
+  "plan_id": "0cb20951435e4eccbb9d32d5de598a57",
+  "session_id": "01a27338-4018-74d2-a16c-5b16047e98ef",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0037/parts/doc-a.md",
+  "host_evidence": "/Users/jessikaa/.codex/sessions/2026/12/14/rollout-2026-12-14T13-23-16-01a27338-4018-74d2-a16c-5b16047e98ef.jsonl"
+}

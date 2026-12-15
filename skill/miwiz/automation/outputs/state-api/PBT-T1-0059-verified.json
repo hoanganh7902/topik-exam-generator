@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "exam": "PBT-T1-0059",
+  "cards": {
+    "nghe": 30,
+    "doc": 40
+  },
+  "lesson_ids": {
+    "bai": 56710
+  },
+  "checks": [
+    "every card",
+    "answers",
+    "media",
+    "topic",
+    "public",
+    "PDF names and sizes",
+    "deck links",
+    "T2 related links",
+    "thumbnails",
+    "visible thumbnail2",
+    "deck thumbnails"
+  ],
+  "verified_at": "2026-12-14T12:40:56+0700"
+}

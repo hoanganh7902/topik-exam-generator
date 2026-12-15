@@ -1,0 +1,55 @@
+{
+  "updated_at": "2026-12-10T04:17:27.085883+00:00",
+  "scope": "all future TOPIK scheduled runs in this project",
+  "installed_rules": "/Users/jessikaa/.codex/rules/topik-scheduled.rules",
+  "rules_sha256": "27575a3e4aae2cf98df5b1919d56b09e9f283991aa427c74d8cd22b308c68574",
+  "entrypoint": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+  "runtime": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/topik-macos-py39",
+  "python": "/usr/bin/python3 (3.9.6)",
+  "allowed_actions": [
+    "doctor",
+    "media",
+    "publish",
+    "verify",
+    "notify"
+  ],
+  "limits": [
+    "TOPIK T1/T2 exam IDs only",
+    "passed evals required before media/publish",
+    "no arbitrary shell or Telegram body",
+    "notifications only start/complete/failed, paired bot only",
+    "complete requires receipt counts and Miwiz URLs",
+    "no Full Access or generic Python/curl permission"
+  ],
+  "tests": {
+    "total": 209,
+    "passed": true,
+    "positive_and_negative_rule_checks": true,
+    "focused_runner_tests": 6
+  },
+  "verification_job": "ki-m-ch-ng-quy-n-scheduled-topik-l-n-2",
+  "verification_pending": false,
+  "scheduled_verification": {
+    "run_id": "scheduled-permissions-v3-20261210",
+    "doctor": "PASS",
+    "publish_command": "PASS; existing publication fully verified, no duplicate created",
+    "full_api_verification": "PASS;70/70cards,topic,public,PDFs,attachments,decklinks",
+    "telegram_start_message_id": 30,
+    "telegram_complete_message_id": 31,
+    "created_in_this_run": false,
+    "report": "automation/outputs/scheduled-permissions-v3-20261210.json"
+  },
+  "live_api_checks": {
+    "PBT-T1-0055": "PASS70cards",
+    "PBT-T2-0034": "PASS104cards and bidirectional links"
+  },
+  "daily_schedules": {
+    "TOPIK_I": "ACTIVE20:00",
+    "TOPIK_II": "ACTIVE23:00",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "entrypoint": "scheduled_runner.py"
+  },
+  "limitations": [
+    "Scheduled verification reused an existing publication; it did not create a new exam or run a complete five-exam batch."
+  ]
+}

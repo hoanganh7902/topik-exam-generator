@@ -1,0 +1,277 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-ii-l-c-23-gi",
+  "run_id": "t2_20261213T0600VN",
+  "updated_at": "2026-12-13T10:40:47.410+07:00",
+  "codes": [
+    "PBT-T2-0069",
+    "PBT-T2-0070",
+    "PBT-T2-0071",
+    "PBT-T2-0072",
+    "PBT-T2-0073"
+  ],
+  "phase": "complete",
+  "model_preflight": "inventory checked; three actual fresh probes successful: /root/probe_61, /root/probe_56, /root/probe_6",
+  "doctor": "passed",
+  "telegram": {
+    "start": 51,
+    "complete": 52,
+    "complete_sent_at": "2026-12-13T10:40:22+0700"
+  },
+  "completed": [
+    "PBT-T2-0069",
+    "PBT-T2-0070",
+    "PBT-T2-0071",
+    "PBT-T2-0072",
+    "PBT-T2-0073"
+  ],
+  "errors": [
+    {
+      "kind": "media",
+      "resolved": true,
+      "exam": "PBT-T2-0069",
+      "detail": "Actually viewed chart53label25intersectedneighbor30marker. Genericpointlabelplacementcorrected, fixedscopedchartrepaircommand+securityregression;297testsPASS;nativechartregen/PDFrebuildandALL20images42pagesactualreviewPASS.",
+      "resolved_at": "2026-12-13T06:54:30.924+07:00"
+    },
+    {
+      "kind": "media",
+      "exam": "PBT-T2-0070",
+      "resolved": true,
+      "detail": "Actually viewed R1sixsceneimages wrong people/counts. Vietnamese same-people inheritance fixed. Afterregen1_4,2_4PASS;1_2,1_3stillrepeattoys;2_2,2_3cake/muffin. Renderer now carries stable objectinventory withoutpositions; regressionrunning before native4image repair. Resolved by native scoped regenerations; ALL20finalimages+46PDFpagesactuallyviewedPASS, hashesrecorded.",
+      "resolved_at": "2026-12-13T07:46:50.185+07:00"
+    },
+    {
+      "exam": "PBT-T2-0071",
+      "kind": "media",
+      "resolved": true,
+      "detail": "B8fencedVIETandnobrblankfix;stableprops/count/palette+nativeimage5then1regen+PDFonly;ALL20finalimages46PDFpagesviewed,71hashfilesunchangedafterpublish.",
+      "resolved_at": "2026-12-13T09:14:13.141+07:00"
+    },
+    {
+      "exam": "PBT-T2-0073",
+      "kind": "media",
+      "resolved": true,
+      "detail": "Actual scene-map wall position and extra/disconnected arms rejected; generic local placement and continuous-arm prompt repaired, bounded native regeneration; final20images46PDFpages viewed PASS,71hashfiles unchanged.",
+      "resolved_at": "2026-12-13T10:40:20.809+07:00"
+    }
+  ],
+  "urls": [
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-69-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56659",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-69-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56660"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-70-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56661",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-70-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56662"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-71-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56667",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-71-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56668"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-72-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56669",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-72-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56670"
+    },
+    {
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-73-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56674",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-73-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56675"
+    }
+  ],
+  "active_agents": [],
+  "exam_stages": {
+    "PBT-T2-0069": "PUBLIC VERIFIED104; explicitverify2026-12-13T06:57:08+0700;lessons56659/56660,decks29965–29967",
+    "PBT-T2-0070": "PUBLIC VERIFIED104;explicitverify07:50:17;lessons56661/56662,decks29968–29970;20images46pages",
+    "PBT-T2-0071": "PUBLIC VERIFIED104;explicitverify09:12:57;lessons56667/56668,decks29972–29974;20images46pages",
+    "PBT-T2-0072": "PUBLIC VERIFIED104;explicitverify09:47:51;lessons56669/56670,decks29975–29977;20images43pages,68hashfilesunchanged",
+    "PBT-T2-0073": "PUBLIC VERIFIED104;explicitverify10:39:56;lessons56674/56675,decks29978–29980;20images46pages,71hashfilesunchanged"
+  },
+  "collision_check": "Scanned scheduled journals and state-api: no0069–0073 receipts; init reserved max+1 sequentially. Current codex thread list showed no other running project thread; list_sessions unavailable. API upload lock will be checked by native runner before publish.",
+  "note": "COMPLETE5/5 PUBLIC VERIFIED: PBT-T2-0069–0073,10lessons15decks520cards.100finalimages223finalPDFpages actually viewed;348filesunchangedafterpublish.255audiofiles284.8min machinechecked only,notfullmanualaudition.10API429allrecovered.303testsPASS39.803s10:25:48,diffclean. Telegramstart51;complete52 sent10:40:22VN. Noactiveagents/processes; no remerge/republish/notify duplicate. Preserve previous0064–68 and unrelateddirtyrepo.",
+  "content_repairs": {
+    "PBT-T2-0069": 1,
+    "PBT-T2-0070": 1,
+    "PBT-T2-0071": 2,
+    "PBT-T2-0072": 1,
+    "PBT-T2-0073": 1
+  },
+  "media_session": null,
+  "visual_review": {
+    "PBT-T2-0069": {
+      "images": 20,
+      "pdf_pages": 42,
+      "evidence": "exams/pbt/PBT-T2-0069/vong2/kiem-truc-quan.json"
+    },
+    "PBT-T2-0070": {
+      "images": 20,
+      "pdf_pages": 46,
+      "evidence": "exams/pbt/PBT-T2-0070/vong2/kiem-truc-quan.json"
+    },
+    "PBT-T2-0071": {
+      "images": 20,
+      "pdf_pages": 46,
+      "evidence": "exams/pbt/PBT-T2-0071/vong2/kiem-truc-quan.json",
+      "unchanged_after_publish": 71
+    },
+    "PBT-T2-0072": {
+      "images": 20,
+      "pdf_pages": 43,
+      "evidence": "exams/pbt/PBT-T2-0072/vong2/kiem-truc-quan.json"
+    },
+    "PBT-T2-0073": {
+      "result": "PASS",
+      "images": 20,
+      "pdf_pages": 46,
+      "files": 71,
+      "proof": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0073/vong2/kiem-truc-quan.json",
+      "reviewed_at": "2026-12-13T10:36:59.270+07:00"
+    }
+  },
+  "publish_session": null,
+  "observed_429": 10,
+  "totals": {
+    "exams": 5,
+    "lessons": 10,
+    "decks": 15,
+    "cards": 520
+  },
+  "verification": {
+    "PBT-T2-0069": {
+      "result": "PASS",
+      "verified_at": "2026-12-13T06:57:08+0700"
+    },
+    "PBT-T2-0070": {
+      "result": "PASS",
+      "verified_at": "2026-12-13T07:50:17+0700"
+    },
+    "PBT-T2-0071": {
+      "result": "PASS",
+      "exam": "PBT-T2-0071",
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "lesson_ids": {
+        "nv": 56667,
+        "doc": 56668
+      },
+      "checks": [
+        "every card",
+        "answers",
+        "media",
+        "topic",
+        "public",
+        "PDF names and sizes",
+        "deck links",
+        "T2 related links",
+        "thumbnails",
+        "visible thumbnail2",
+        "deck thumbnails"
+      ],
+      "verified_at": "2026-12-13T09:12:57+0700"
+    },
+    "PBT-T2-0072": {
+      "result": "PASS",
+      "exam": "PBT-T2-0072",
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "lesson_ids": {
+        "nv": 56669,
+        "doc": 56670
+      },
+      "checks": [
+        "every card",
+        "answers",
+        "media",
+        "topic",
+        "public",
+        "PDF names and sizes",
+        "deck links",
+        "T2 related links",
+        "thumbnails",
+        "visible thumbnail2",
+        "deck thumbnails"
+      ],
+      "verified_at": "2026-12-13T09:47:51+0700"
+    },
+    "PBT-T2-0073": {
+      "result": "PASS",
+      "exam": "PBT-T2-0073",
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "lesson_ids": {
+        "nv": 56674,
+        "doc": 56675
+      },
+      "checks": [
+        "every card",
+        "answers",
+        "media",
+        "topic",
+        "public",
+        "PDF names and sizes",
+        "deck links",
+        "T2 related links",
+        "thumbnails",
+        "visible thumbnail2",
+        "deck thumbnails"
+      ],
+      "verified_at": "2026-12-13T10:39:56+0700"
+    }
+  },
+  "code_changes": [
+    {
+      "files": [
+        "skill/scripts/b7_make_chart_images.py",
+        "skill/miwiz/scheduled_runner.py",
+        "tests/test_scheduled_runner.py"
+      ],
+      "reason": "0069chart53pointlabel25overlap30;generichigher-neighborlabelplacementandboundednativeE-chartregenerationrepair."
+    },
+    {
+      "files": [
+        "skill/scripts/b7_make_scene_images.py",
+        "tests/test_scripts.py"
+      ],
+      "reason": "0070rejectedsceneimages:resolveVietnameseCùngngườivàquầnáonhưtranhreference;preservestablecountedtoy/breadinventorywithoutanswerpositions,localquantityoverridesbaseline."
+    },
+    {
+      "files": [
+        "skill/scripts/b8_build_pdf.py",
+        "skill/scripts/b7_make_scene_images.py",
+        "tests/test_scripts.py"
+      ],
+      "reason": "0071preservefencedVIETmodelwithoutanswerleak;nonbreakingparenthesizedblanks;stablepropcount/shape/navy."
+    },
+    {
+      "files": [
+        "skill/scripts/b7_make_scene_images.py",
+        "tests/test_scripts.py"
+      ],
+      "reason": "Actual73visualreject2_1/2_4mapsplacedonboardratherthanadjacentwall;genericexplicitwallrelationfromlocalaction,regressionguardsabove/left/right/noinheritedpositionsandpreservesexplicitonboard."
+    }
+  ],
+  "tests": {
+    "result": "PASS",
+    "count": 303,
+    "seconds": 39.803,
+    "finished_at": "2026-12-13T10:25:48+0700",
+    "diff_check": "clean",
+    "git_push": false
+  },
+  "finished_at": "2026-12-13T10:40:47.410+07:00",
+  "visual_totals": {
+    "images": 100,
+    "pdf_pages": 223,
+    "hashed_files_unchanged": 348
+  },
+  "limitations": [
+    "Audio checked automatically, not fully manually auditioned.",
+    "0073chart53duplicates cosmetic title/unit/legend; all9points legible and correct."
+  ]
+}
