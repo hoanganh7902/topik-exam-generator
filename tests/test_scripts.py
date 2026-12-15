@@ -105,6 +105,27 @@ class TestParseCau(unittest.TestCase):
 
 
 class TestStructureEndToEnd(unittest.TestCase):
+    def test_source_order_and_duplicate_ids_are_not_hidden_by_question_map(self):
+        import b5_check_structure as S
+        source = '## Nhóm 55–56\n### câu 55 (2점)\n## Nhóm 79–81\n### câu 79 (2점)\n### câu 56 (2점)\n### câu 79 (2점)\n'
+        errors = S.layout_errors(source)
+        self.assertTrue(any('câu 56:' in e and 'sai thứ tự câu' in e for e in errors))
+        self.assertTrue(any('câu 56:' in e and 'nằm ngoài nhóm 79–81' in e for e in errors))
+        self.assertTrue(any('câu 79:' in e and 'trùng số câu' in e for e in errors))
+        self.assertEqual(S.layout_errors('## Nhóm 55–56\n### câu 55 (2점)\n### câu 56 (2점)\n'), [])
+        self.assertEqual(S.layout_errors(source, (55, 55)), [])
+
+    def test_question_outside_group_blocks_structure_and_has_hard_eval_code(self):
+        import b5_run_evals as E
+        tmp, root = self.make('① 가족 ② 시간 ③ 이름 ④ 나이')
+        with tmp:
+            path = os.path.join(root, 'PBT-T1-0001', 'de-nhap.md')
+            write(path, open(path, encoding='utf-8').read().replace('## Nhóm 31–33', '## Nhóm 34–35'))
+            rc, out = run_script('b5_check_structure.py', ['PBT-T1-0001', '--so-de', root, '--cau', '31'])
+            self.assertNotEqual(rc, 0, out)
+            self.assertIn('nằm ngoài nhóm 34–35', out)
+            self.assertEqual(E.classify('câu 31: nằm ngoài nhóm 34–35; sửa thứ tự câu'), 'I1')
+
     def make(self, opts):
         tmp = tempfile.TemporaryDirectory()
         root = tmp.name
@@ -311,6 +332,17 @@ class TestGenScripts(unittest.TestCase):
         bad = NGHE.replace("여자 : 이 신발은 얼마예요?", "이 신발은 얼마예요?")
         _, loi = self.m.parse_nghe(bad)
         self.assertTrue(any("nhãn" in x for x in loi))
+
+    def test_reading_insertion_bogi_is_not_a_listening_example(self):
+        reading = ("\n## Nhóm 93–95\n\n**Câu lệnh:** 주어진 문장이 들어갈 곳을 고르십시오.\n"
+                   "### câu 93 (2점; vừa; đáp án ④)\n<보기>\n이 두 줄은 다르다.\n"
+                   "본문 (㉠) 문장 (㉡) 문장 (㉢) 문장 (㉣).\n"
+                   "① ㉠ ② ㉡ ③ ㉢ ④ ㉣\n### câu 94\n다음 문장\n")
+        groups, errors = self.m.parse_nghe(NGHE + reading)
+        self.assertEqual(errors, [])
+        files = {n: body for n, _, body in self.m.build_files("T1", groups)}
+        self.assertEqual(set(files), set(self.files))
+        self.assertIn("정답은 1번입니다", "\n".join(files["1-01"]))
 
     def test_khuon_hinh(self):
         ok = "```\n[HÌNH | câu 7 | loại C | tệp 7_a.png | 717x806 px]\nCấu trúc: bảng\nLớp chữ (code ghép):\n  [1] \"x\"\n```"
@@ -613,6 +645,20 @@ class TestRunEvals(unittest.TestCase):
         self.assertEqual(c("câu 58: mẫu vượt cấp 2 -다고/-자고 말하다: …"), "B5")
         self.assertEqual(c("câu 8: mẫu '은데요' xuất hiện đầu ở quyển 3 (> 2): …"), "B5")
 
+    def test_paired_question_inherits_first_questions_shared_media_hash(self):
+        for kind in ("VOICE", "HÌNH"):
+            raw = ("## Nhóm 29–30\n### câu 29 (3점; đáp án ①)\n"
+                   "```\n[" + kind + " | câu 29]\nSHARED_OLD\n```\n① 가 ② 나 ③ 다 ④ 라\n"
+                   "### câu 30 (4점; đáp án ②)\n① 가 ② 나 ③ 다 ④ 라\n")
+            before = self.m.hash_cau(raw)
+            after = self.m.hash_cau(raw.replace("SHARED_OLD", "SHARED_NEW"))
+            self.assertNotEqual(before[29], after[29])
+            self.assertNotEqual(before[30], after[30])
+            own_answer_changed = self.m.hash_cau(raw.replace("đáp án ①", "đáp án ④"))
+            self.assertEqual(before[30], own_answer_changed[30])
+            separate = raw + "```\n[" + kind + " | câu 30]\nOWN_MEDIA\n```\n"
+            self.assertEqual(self.m.hash_cau(separate)[30], self.m.hash_cau(separate.replace("SHARED_OLD", "SHARED_NEW"))[30])
+
     def test_pass_het_thi_san_sang(self):
         self.put(2, {"da_kiem": [31, 32], "loi": []})
         self.put(3, {"da_kiem": [31, 32], "loi": [], "ky_duyet": self.KY})
@@ -642,6 +688,18 @@ class TestRunEvals(unittest.TestCase):
         self.put(3, {"da_kiem": [31, 32], "loi": [], "ky_duyet": self.KY})
         rc, _ = self.run_evals()
         self.assertEqual(rc, 1)  # CHẶN không bao giờ được "chấp nhận"
+
+    def test_other_question_failure_does_not_erase_completed_native_review(self):
+        self.put(2, {"da_kiem": [31, 32], "loi": [
+            {"ma_muc": "A2", "cau": 31, "muc": "CHẶN", "mo_ta": "hai đáp án", "sua": "sửa"}]})
+        self.put(3, {"da_kiem": [31, 32], "loi": []})
+        rc, out = self.run_evals()
+        self.assertEqual(rc, 1, out)
+        with open(os.path.join(self.vd, "trang-thai.json"), encoding="utf-8") as source:
+            state = json.load(source)
+        self.assertTrue(state["cau"]["32"]["pass"]["3"])
+        self.assertFalse(state["cau"]["31"]["pass"]["3"])
+        self.assertIn("CHƯA ĐẠT EVALS VÒNG 1", self.report())
 
     def test_canh_bao_can_quyet_dinh(self):
         cb = [{"ma_muc": "D3", "cau": 32, "muc": "CẢNH BÁO", "mo_ta": "lệch mức khó", "sua": "x"}]
@@ -878,6 +936,21 @@ class TestMergeNative(unittest.TestCase):
         self.assertEqual([x["muc"] for x in t["loi"]], ["CHẶN"])
         self.assertEqual(t["ky_duyet"]["ket_luan"], "không đạt")
 
+    def test_same_code_multiple_warnings_do_not_lose_repair_or_reasons(self):
+        repair = dict(self.QD("sửa"), ly_do="đoạn văn dùng mẫu vượt cấp")
+        accept = dict(self.QD("chấp nhận"), ly_do="câu lệnh chuẩn phải giữ")
+        for decisions in ([repair, accept], [accept, repair]):
+            with self.subTest(decisions=decisions):
+                review = {"da_kiem": [8], "quyet_dinh": decisions}
+                rc, out = self.merge(review, review)
+                self.assertEqual(rc, 0, out)
+                report = self.tang3()
+                self.assertEqual(len(report["loi"]), 1)
+                self.assertEqual(report["loi"][0]["muc"], "CHẶN")
+                self.assertIn(repair["ly_do"], report["loi"][0]["mo_ta"])
+                self.assertIn(accept["ly_do"], report["loi"][0]["mo_ta"])
+                self.assertFalse(report["quyet_dinh"])
+
     def test_bat_dong_thi_dung_va_khong_ghi_tang3(self):
         rc, out = self.merge({"da_kiem": [8], "quyet_dinh": [self.QD("chấp nhận")]}, {"da_kiem": [8], "quyet_dinh": [self.QD("sửa")]})
         self.assertEqual(rc, 3, out)
@@ -915,6 +988,37 @@ class TestMergeNative(unittest.TestCase):
                            {"xet_lai": [{"ma_muc": "F4", "cau": 20, "y_kien": "đồng ý", "ly_do": "đúng"}]})
         self.assertEqual(rc, 0)
         self.assertEqual(self.tang3()["loi"][0]["ma_muc"], "F4")
+
+    def merge_mot_nguoi(self, a, cau):
+        chia = self.j("chia.json", {"chia": True, "A": cau, "B": [], "mot_nguoi": True})
+        args = ["PBT-T1-0001", "--so-de", self.root, "--a", self.j("a.json", a), "--chia", chia]
+        return run_script("b5_merge_native_review.py", args)
+
+    def test_mot_nguoi_duyet_loi_chan_vao_phieu_sua_khong_can_phan_xu(self):
+        chan = {"ma_muc": "F4", "cau": 20, "muc": "CHẶN", "mo_ta": "định kiến giới"}
+        ghi = {"ma_muc": "E2", "cau": 21, "muc": "GHI CHÚ", "mo_ta": "bình thường"}
+        rc, out = self.merge_mot_nguoi({"da_kiem": [20, 21], "loi": [chan, ghi]}, [20, 21])
+        self.assertEqual(rc, 0, out)  # trước đây (hai người) lỗi một người nêu phải chờ phân xử, mã thoát 3
+        report = self.tang3()
+        self.assertEqual([x["ma_muc"] for x in report["loi"]], ["F4"])
+        self.assertEqual(report["loi"][0]["muc"], "CHẶN")
+        self.assertEqual(report["da_kiem"], [20, 21])
+
+    def test_mot_nguoi_duyet_quyet_dinh_cua_nguoi_do_la_quyet_dinh_cuoi(self):
+        accept = {"da_kiem": [8], "quyet_dinh": [self.QD("chấp nhận")]}
+        rc, out = self.merge_mot_nguoi(accept, [8])
+        self.assertEqual(rc, 0, out)
+        self.assertEqual(self.tang3()["quyet_dinh"][0]["quyet_dinh"], "chấp nhận")
+        repair = {"da_kiem": [8], "quyet_dinh": [self.QD("sửa")]}
+        rc, out = self.merge_mot_nguoi(repair, [8])
+        self.assertEqual(rc, 0, out)
+        self.assertEqual(self.tang3()["loi"][0]["muc"], "CHẶN")
+
+    def test_mot_nguoi_duyet_cau_chua_doc_duoc_bao(self):
+        rc, out = self.merge_mot_nguoi({"da_kiem": [8]}, [8, 9])
+        self.assertEqual(rc, 0, out)
+        self.assertIn("chưa đọc: 9", out)
+        self.assertEqual(self.tang3()["da_kiem"], [8])
 
 
 # ---------------------------------------------------------------- b5_make_blind_copy
@@ -1001,6 +1105,39 @@ class TestBlindCopy(unittest.TestCase):
         self.assertEqual(rc, 0, out)
         self.assertIn("### câu 3 (2점)", t)
         self.assertNotIn("### câu 1", t)
+
+    def test_explanations_never_reach_blind_solver(self):
+        for label in ("Giải thích:", "**Giải thích:**", "  Giải thích:"):
+            write(os.path.join(self.d, "de-nhap.md"), BLIND_DRAFT.replace(
+                "Nhiễu: ① A2;", label + " SECRET_CORRECT_ANSWER\n\nNhiễu: ① A2;"))
+            rc, out, t = self.blind()
+            self.assertEqual(rc, 0, out)
+            self.assertNotIn("SECRET_CORRECT_ANSWER", t)
+            self.assertIn("③ 삼만 원이에요", t)
+
+    def test_pdf_excludes_explanations_from_question_text(self):
+        from b8_build_pdf import parse
+        raw = BLIND_DRAFT.replace("Nhiễu: ① A2;", "Giải thích: SECRET_CORRECT_ANSWER\n\n**Giải thích:** SECRET_BOLD\nNhiễu: ① A2;")
+        groups = parse(raw)
+        rendered = json.dumps(groups, ensure_ascii=False)
+        self.assertNotIn("SECRET_CORRECT_ANSWER", rendered)
+        self.assertNotIn("SECRET_BOLD", rendered)
+        self.assertIn("삼만 원이에요", rendered)
+
+    def test_compromised_blind_evidence_invalidated_without_erasing_native_pass(self):
+        from b5_round import invalidate_blind_review
+        vd = os.path.join(self.d, "vong1")
+        state = {"cau": {"1": {"hash": "unchanged", "pass": {"1": True, "2": True, "3": True}}}, "loi": {}}
+        write(os.path.join(vd, "trang-thai.json"), json.dumps(state))
+        write(os.path.join(vd, "ban-mu.md"), "LEAKED_EXPLANATION")
+        audit = invalidate_blind_review(vd)
+        with open(os.path.join(vd, "trang-thai.json")) as f:
+            updated = json.load(f)
+        self.assertEqual(updated["cau"]["1"]["pass"], {"1": True, "2": False, "3": True})
+        with open(os.path.join(audit, "previous-state.json")) as f:
+            self.assertEqual(json.load(f), state)
+        with open(os.path.join(audit, "ban-mu.md")) as f:
+            self.assertEqual(f.read(), "LEAKED_EXPLANATION")
 
 
 # ---------------------------------------------------------------- b5_merge_tang2
@@ -1193,6 +1330,28 @@ class TestRound(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.RD.fill("xin chào {MA_DE} {KHONG_CO}", MA_DE="x")
 
+    def test_explicit_regom_reloads_corrected_reviewer_results(self):
+        from types import SimpleNamespace
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as temp:
+            folder = os.path.join(temp, "PBT-T1-0001", "vong1", "luot")
+            os.makedirs(folder)
+            write(os.path.join(folder, "trang-thai-luot.json"), json.dumps({"tang2": True, "tang3": True, "cbm": True}))
+            for name in ("giai.json", "doc.json", "a.json", "b.json"):
+                write(os.path.join(folder, name), '{}')
+            args = SimpleNamespace(root=temp, ma_de="PBT-T1-0001", thu_muc=ROOT, lai_gom=True, noi_tuyen=False)
+            with patch.object(self.RD, "run", return_value=(0, "merged")) as run, \
+                 patch.object(self.RD, "open_warnings", return_value=[]), \
+                 patch.object(self.RD, "load_state", return_value={"loi": {}}), \
+                 patch.object(self.RD, "tu_chua"), \
+                 patch.object(self.RD, "conclusion", return_value="CHƯA ĐẠT"), \
+                 patch.object(self.RD, "phieu_sua", return_value=([], [])), \
+                 patch.object(self.RD, "da_chap_nhan", return_value=[]):
+                self.RD.gom(args)
+            invoked = [call.args[0] for call in run.call_args_list]
+            self.assertIn("b5_merge_tang2.py", invoked)
+            self.assertIn("b5_merge_native_review.py", invoked)
+
 
 # ---------------------------------------------------------------- xuất agent và chế độ tự chứa
 class TestAgentsExport(unittest.TestCase):
@@ -1241,6 +1400,202 @@ class TestAgentsExport(unittest.TestCase):
 
 # ---------------------------------------------------------------- bước 7: audio và ảnh
 class TestStep7(unittest.TestCase):
+    def test_abbreviated_ad_and_notice_layers_render_every_original_line(self):
+        import b7_make_text_images as T
+        from unittest.mock import patch
+        for kind in ("B", "C"):
+            source = ('[HÌNH | câu 59 | loại ' + kind + ' | tệp notice.png | 1654x945 px]\n'
+                      'Phần AI vẽ: Không có.\nLớp chữ:\n'
+                      '  [trên] 제품 안내\n  [giữa] 첫째 줄입니다.\n'
+                      '  [giữa] 둘째 줄입니다.\n  [dưới] 마지막 줄도 그대로 남깁니다.\n```\n')
+            block = T.parse(source)[0]
+            expected = ["제품 안내", "첫째 줄입니다.", "둘째 줄입니다.", "마지막 줄도 그대로 남깁니다."]
+            self.assertEqual([x["text"] for x in block["layers"]], expected)
+            with tempfile.TemporaryDirectory() as directory:
+                try:
+                    from PIL import ImageDraw
+                    original = ImageDraw.ImageDraw.text
+                    seen = []
+                    def capture(draw, xy, text, *args, **kwargs):
+                        seen.append(text)
+                        return original(draw, xy, text, *args, **kwargs)
+                    with patch.object(ImageDraw.ImageDraw, "text", capture):
+                        self.assertEqual(T.render(block, os.path.join(directory, "notice.png")), 4)
+                    self.assertEqual(seen, expected)
+                except SystemExit:
+                    self.skipTest("thiếu font Noto Sans CJK")
+
+    def test_writing_blank_spaces_survive_wrapping_as_a_single_field(self):
+        import b7_make_text_images as T
+        from PIL import Image, ImageDraw
+        blank = "㉠(" + " " * 28 + ")"
+        text = "그래서 " + blank + ". 답변 부탁드립니다."
+        draw = ImageDraw.Draw(Image.new("RGB", (1000, 500), "white"))
+        try:
+            f = T.font(42, False)
+        except SystemExit:
+            self.skipTest("thiếu font Noto Sans CJK")
+        lines = T.wrap(draw, text, f, 500)
+        self.assertIn(blank, "\n".join(lines))
+        self.assertEqual(" ".join(lines), text)
+        self.assertTrue(all(draw.textlength(line, font=f) <= 500 for line in lines))
+
+    def test_ad_background_removes_outer_rule_without_cropping_illustration(self):
+        import b7_make_scene_images as S
+        from PIL import Image, ImageDraw
+        original = Image.new("RGB", (1536, 1024), "white")
+        draw = ImageDraw.Draw(original)
+        draw.rectangle((12, 12, 1523, 1011), outline="black", width=4)
+        draw.rectangle((600, 800, 900, 990), fill="red")
+        actual = S.ad_background(original, 1654, 886)
+        self.assertEqual(actual.size, (1654, 886))
+        self.assertEqual(actual.crop((0, 0, 1654, 400)).getextrema(), ((255, 255),) * 3)
+        colors = actual.crop((0, 600, 1654, 886)).getcolors(1654 * 286)
+        self.assertTrue(any(color == (255, 0, 0) and count > 1000 for count, color in colors))
+
+    def test_transparent_ad_is_composited_on_white(self):
+        import b7_make_scene_images as S
+        from PIL import Image, ImageDraw
+        source = Image.new("RGBA", (1536, 1024), (0, 0, 0, 0))
+        ImageDraw.Draw(source).rectangle((600, 800, 900, 990), fill=(255, 0, 0, 255))
+        actual = S.ad_background(source, 1654, 886)
+        self.assertEqual(actual.crop((0, 0, 1654, 400)).getextrema(), ((255, 255),) * 3)
+        self.assertEqual(actual.mode, "RGB")
+
+    def test_object_only_ad_overrides_generic_people_style(self):
+        import b7_make_scene_images as S
+        source = ('[HÌNH | câu 61 | loại B | tệp 61_ad.png | 1654x886 px]\nPhần AI vẽ:\n'
+                  '  Cảnh: Quần gấp gọn trên nền trắng; không vẽ thắt lưng.\n'
+                  '  Nhân vật: Không có.\n'
+                  '  Chi tiết cần đo: Không dùng hình để lộ đáp án.\n```\n')
+        block = S.parse(source)[0]
+        prompt = S.prompt_of(block, S.style_block())
+        self.assertIn("no human figures anywhere", prompt)
+        self.assertIn("Required subject and setting: Quần gấp gọn", prompt)
+        self.assertIn("không vẽ thắt lưng", prompt)
+        block["nv"] = ""
+        self.assertIn("no human figures anywhere", S.prompt_of(block, S.style_block()))
+        block["nv"] = "Hai người đứng cạnh cửa."
+        self.assertNotIn("CHARACTER OVERRIDE", S.prompt_of(block, S.style_block()))
+
+    def test_fully_blank_notice_never_gets_unrequested_ai_illustration(self):
+        import b7_make_scene_images as S
+        import b7_make_text_images as T
+        source = ('[HÌNH | câu 63 | loại B | tệp 63_notice.png | 1654x945 px]\nPhần AI vẽ:\n'
+                  '  Cảnh: Tờ thông báo giấy trên nền trơn, mặt giấy trống.\n'
+                  '  Chi tiết cần đo: Không có tranh gợi đáp án.\n'
+                  '  Vùng để trống cho chữ: toàn bộ.\nLớp chữ:\n'
+                  '  [1] "안내" | vị trí: trên | cỡ: tiêu đề | đậm: có | gạch chân: không\n```\n')
+        self.assertEqual(S.parse(source), [])
+        block = T.parse(source)[0]
+        self.assertFalse(block["ai"])
+        with tempfile.TemporaryDirectory() as d:
+            try:
+                self.assertEqual(T.render(block, os.path.join(d, "63.png")), 1)
+            except SystemExit:
+                self.skipTest("thiếu font Noto Sans CJK")
+
+    def test_multiline_ad_preserves_illustration_and_keeps_text_inside_rows(self):
+        import b7_make_text_images as T
+        from PIL import Image, ImageDraw
+        from unittest.mock import patch
+        source = ('[HÌNH | câu 59 | loại B | tệp 59_1.png | 1654x886 px]\nPhần AI vẽ:\n'
+                  '[1] "긴 머리를 예쁘게!" | vị trí: trên | cỡ: tiêu đề | đậm: có | gạch chân: không\n'
+                  '[2] "가볍고 부드러워요.\\n머리에 자국이 남지 않아요." | vị trí: giữa | cỡ: thân | đậm: không | gạch chân: không\n```\n')
+        block = T.parse(source)[0]
+        with tempfile.TemporaryDirectory() as directory:
+            background = os.path.join(directory, "background.png")
+            output = os.path.join(directory, "ad.png")
+            im = Image.new("RGB", (1654, 886), "white")
+            ImageDraw.Draw(im).rectangle((600, 650, 1000, 850), fill="red")
+            im.save(background)
+            with self.assertRaisesRegex(ValueError, "thiếu nền"):
+                T.render(block, output)
+            original = ImageDraw.ImageDraw.text
+            with patch.object(ImageDraw.ImageDraw, "text", autospec=True, side_effect=original) as painted:
+                try:
+                    self.assertEqual(T.render(block, output, background=background), 2)
+                except SystemExit:
+                    self.skipTest("thiếu font Noto Sans CJK")
+            with Image.open(output) as actual:
+                self.assertEqual(actual.getpixel((800, 750)), (255, 0, 0))
+            self.assertEqual([c.args[2] for c in painted.call_args_list if "\n" not in c.args[2]],
+                             ["긴 머리를 예쁘게!", "가볍고 부드러워요.", "머리에 자국이 남지 않아요."])
+            for call in painted.call_args_list:
+                if "font" not in call.kwargs:
+                    continue
+                draw, xy, text = call.args[:3]
+                box = draw.multiline_textbbox(xy, text, font=call.kwargs["font"], anchor="lm")
+                self.assertLess(box[3], 886 * 2 / 3)
+
+    def test_scene_parser_includes_requested_ad_background_and_its_blank_region(self):
+        import b7_make_scene_images as S
+        source = ('[HÌNH | câu 59 | loại B | tệp 59_1.png | 1654x886 px]\nPhần AI vẽ:\n'
+                  'Cảnh: Vòng vải buộc mái tóc.\nChi tiết cần đo: Vòng vải, không phải nhẫn.\n'
+                  'Vùng để trống cho chữ: Hai phần ba phía trên.\n```\n'
+                  '[HÌNH | câu 60 | loại B | tệp 60_1.png | 1654x886 px]\nPhần AI vẽ: Không có.\n```\n')
+        blocks = S.parse(source)
+        self.assertEqual(len(blocks), 1)
+        self.assertEqual((blocks[0]["loai"], blocks[0]["tep"]), ("B", "59_1.png"))
+        prompt = S.prompt_of(blocks[0], S.style_block())
+        self.assertIn("Hai phần ba phía trên.", prompt)
+        self.assertIn("lower third", prompt)
+        self.assertIn("Vòng vải, không phải nhẫn.", prompt)
+
+    def test_pocket_action_keeps_the_named_subpart_visible(self):
+        import b7_make_scene_images as S
+        block = dict(canh="Áo mưa trên ghế.", nv="Hai người.",
+                     ct="Nữ giữ hai mép túi rách của áo mưa; nam dán băng dính.", loai="A")
+        prompt = S.prompt_of(block, S.style_block())
+        self.assertIn(block["ct"], prompt)
+        self.assertIn("sewn outline", prompt)
+        self.assertIn("surrounding garment intact", prompt)
+
+    def test_email_escaped_line_break_and_top_left_fields_render_in_their_regions(self):
+        import b7_make_text_images as T
+        from PIL import ImageDraw
+        from unittest.mock import patch
+        source = ('[HÌNH | câu 51 | loại D | tệp 51_email.png | 1654x945 px]\n'
+                  '[1] "제목: 문의" | vị trí: trên, trái | cỡ: tiêu đề | đậm: có | gạch chân: không\n'
+                  '[2] "받는 사람: 담당자" | vị trí: trên, trái | cỡ: nhỏ | đậm: không | gạch chân: không\n'
+                  '[3] "담당자님께\\n안녕하세요?" | vị trí: giữa, trái | cỡ: thân | đậm: không | gạch chân: không\n```\n')
+        block = T.parse(source)[0]
+        with tempfile.TemporaryDirectory() as directory:
+            original = ImageDraw.ImageDraw.text
+            with patch.object(ImageDraw.ImageDraw, "text", autospec=True, side_effect=original) as painted:
+                try:
+                    self.assertEqual(T.render(block, os.path.join(directory, "email.png")), 3)
+                except SystemExit:
+                    self.skipTest("thiếu font Noto Sans CJK")
+        calls = painted.call_args_list
+        self.assertEqual([c.args[2] for c in calls], ["제목: 문의", "받는 사람: 담당자", "담당자님께", "안녕하세요?"])
+        self.assertEqual(calls[0].kwargs.get("anchor"), "mm")
+        self.assertLess(calls[0].args[1][1], calls[1].args[1][1])
+        self.assertLess(calls[2].args[1][1], calls[3].args[1][1])
+
+    def test_multiline_email_fields_do_not_overlap_subject_or_body(self):
+        import b7_make_text_images as T
+        from PIL import ImageDraw
+        from unittest.mock import patch
+        source = ('[HÌNH | câu 51 | loại D | tệp 51_email.png | 1654x945 px]\n'
+                  '[1] "전자 우편" | vị trí: trên, trái | cỡ: tiêu đề | đậm: có | gạch chân: không\n'
+                  '[2] "보낸 사람: 운영진\\n받는 사람: 회원" | vị trí: trên, trái | cỡ: nhỏ | đậm: không | gạch chân: không\n'
+                  '[3] "제목: 대본 의견" | vị trí: trên, trái | cỡ: thân | đậm: có | gạch chân: không\n'
+                  '[4] "안녕하세요?" | vị trí: giữa, trái | cỡ: thân | đậm: không | gạch chân: không\n```\n')
+        with tempfile.TemporaryDirectory() as directory:
+            original = ImageDraw.ImageDraw.text
+            with patch.object(ImageDraw.ImageDraw, "text", autospec=True, side_effect=original) as painted:
+                try:
+                    T.render(T.parse(source)[0], os.path.join(directory, "email.png"))
+                except SystemExit:
+                    self.skipTest("thiếu font Noto Sans CJK")
+        calls = [c for c in painted.call_args_list if c.kwargs.get("anchor") != "mm"]
+        self.assertEqual([c.args[2] for c in calls],
+                         ["보낸 사람: 운영진", "받는 사람: 회원", "제목: 대본 의견", "안녕하세요?"])
+        for previous, following in zip(calls, calls[1:]):
+            self.assertGreaterEqual(following.args[1][1],
+                                    previous.args[1][1] + previous.kwargs["font"].size + 6)
+
     def test_audio_doc_so_va_ten_ky_thi(self):
         import b7_make_audio as A
         self.assertEqual(A.sino(30), "삼십"); self.assertEqual(A.sino(11), "십일"); self.assertEqual(A.sino(1), "일")
@@ -1270,6 +1625,29 @@ class TestStep7(unittest.TestCase):
                 self.skipTest("thiếu font Noto Sans CJK")
             from PIL import Image
             self.assertEqual(Image.open(os.path.join(d, "a.png")).size, (400, 200))
+
+    def test_long_notice_wraps_without_losing_the_last_sentence(self):
+        import b7_make_text_images as T
+        from PIL import Image, ImageDraw
+        from unittest.mock import patch
+        paragraph = ("이번 금요일 모임은 작은 방에서 진행합니다. " * 8) + "참가비는 없습니다."
+        block = dict(w=1654, h=945, loai="B", tep="63.png", layers=[
+            dict(text="장소 변경 안내", pos="trên", size="tiêu đề", bold=True, ul=False),
+            dict(text=paragraph, pos="giữa", size="thân", bold=False, ul=False)])
+        original, rendered = ImageDraw.ImageDraw.text, []
+        def capture(draw, xy, text, *args, **kwargs):
+            rendered.append(text)
+            return original(draw, xy, text, *args, **kwargs)
+        with tempfile.TemporaryDirectory() as d:
+            bg = os.path.join(d, "background.png")
+            Image.new("RGB", (1654, 945), "white").save(bg)
+            try:
+                with patch.object(ImageDraw.ImageDraw, "text", capture):
+                    self.assertEqual(T.render(block, os.path.join(d, "63.png"), background=bg), 2)
+            except SystemExit:
+                self.skipTest("thiếu font Noto Sans CJK")
+        multiline = next(t for t in rendered if "참가비는 없습니다." in t and "\n" in t)
+        self.assertEqual("".join(multiline.split()), "".join(paragraph.split()))
 
     def test_anh_chu_loai_d_ve_du_moi_lop(self):
         """Hồi quy 2026-12-03: loại D từng bỏ qua lớp có vị trí 'dòng N', 'thân thư', 'thanh tiêu đề, giữa', 'góc dưới'."""
@@ -1328,9 +1706,202 @@ class TestStep7(unittest.TestCase):
         pr = S.prompt_of(b[1], S.style_block())
         self.assertTrue(pr.startswith("NO TEXT") and pr.rstrip().endswith("NO TEXT: no letters, numbers, Hangul, logos, labels or readable signs anywhere."))
 
+    def test_anh_ai_mo_ta_cung_dong_khong_bi_bo_qua(self):
+        import b7_make_scene_images as S
+        description = "Chổi treo trên móc cạnh cửa, cán hướng trên."
+        block = "[HÌNH | câu 2 | loại A | tệp 2_1.png | 715x477 px]\n"
+        parsed = S.parse(block + "Phần AI vẽ: " + description + "\n```\n")[0]
+        self.assertEqual(parsed["ct"], description)
+        self.assertIn(description, S.prompt_of(parsed, S.style_block()))
+        with self.assertRaises(ValueError):
+            S.parse(block + "Phần AI vẽ:\n```\n")
+
+    def test_numbered_picture_actions_reach_prompt_without_cross_option_leak(self):
+        import b7_make_scene_images as S
+        actions = ("nữ mở hộp", "nam đóng cửa", "nữ cất sách", "nam kéo ghế")
+        for labels in ("①②③④", "1234"):
+            text = ""
+            for i, (label, action) in enumerate(zip(labels, actions), 1):
+                text += (f"[HÌNH | câu 2 | loại A | tệp 2_{i}.png | 715x475 px]\n"
+                         "Phần AI vẽ:\nCảnh chung: "
+                         + ("phòng khách; nữ áo xanh, nam áo nâu." if i == 1 else "như tranh ①.")
+                         + f"\nTranh {label}: {action}\n```\n")
+            blocks = S.parse(text)
+            self.assertEqual(len(blocks), 4)
+            for block, action in zip(blocks, actions):
+                prompt = S.prompt_of(block, S.style_block())
+                self.assertEqual(block["ct"], action)
+                self.assertIn("nữ áo xanh, nam áo nâu", prompt)
+                self.assertIn(action, prompt)
+                for other in set(actions) - {action}:
+                    self.assertNotIn(other, prompt)
+
+    def test_korean_same_people_reference_keeps_clothes_and_local_action(self):
+        import b7_make_scene_images as S
+        text = ("[HÌNH | câu 2 | loại A | tệp 2_1.png | 715x477 px]\n"
+                "Cảnh chung: 교실\nNhân vật: 초록 셔츠의 여자와 베이지 셔츠의 남자.\n"
+                "Chi tiết cần đo: 칠판 위를 닦는다.\n```\n"
+                "[HÌNH | câu 2 | loại A | tệp 2_2.png | 715x477 px]\n"
+                "Cảnh chung: như tranh ①.\nNhân vật: 같은 두 사람, 같은 옷.\n"
+                "Chi tiết cần đo: 창문을 닦는다.\n```\n")
+        second = S.parse(text)[1]
+        prompt = S.prompt_of(second, S.style_block())
+        self.assertIn("초록 셔츠의 여자와 베이지 셔츠의 남자", prompt)
+        self.assertIn("창문을 닦는다", prompt)
+        self.assertNotIn("칠판 위를 닦는다", prompt)
+
+    def test_inline_shared_scene_preserves_object_colours_not_answer_positions(self):
+        import b7_make_scene_images as S
+        text = ("[HÌNH | câu 15 | loại A | tệp 15_1.png | 715x475 px]\n"
+                "Phần AI vẽ: Cảnh chung: phòng có ghế gỗ\nNhân vật: nữ áo xanh\n"
+                "Chi tiết cần đo: khăn trắng trên mặt ghế; hộp vuông nâu dưới ghế.\n```\n"
+                "[HÌNH | câu 15 | loại A | tệp 15_2.png | 715x475 px]\n"
+                "Phần AI vẽ: Cảnh chung: như tranh ①\n"
+                "Chi tiết cần đo: hộp trên ghế; khăn dưới ghế\n```\n")
+        second = S.parse(text)[1]
+        self.assertEqual(second["canh"], "phòng có ghế gỗ")
+        self.assertEqual(second["shared_appearance"], "khăn trắng; hộp vuông nâu")
+        prompt = S.prompt_of(second, S.style_block())
+        self.assertIn("hộp trên ghế; khăn dưới ghế", prompt)
+        self.assertNotIn("khăn trắng trên mặt ghế", prompt)
+
+    def test_vietnamese_same_people_reference_resolves_without_copying_answer(self):
+        import b7_make_scene_images as S
+        first = ("[HÌNH | câu 2 | loại A | tệp 2_1.png | 715x477 px]\n"
+                 "Cảnh: quầy bánh\nNhân vật: nam áo trắng tạp dề nâu; nữ áo vàng.\n"
+                 "Chi tiết cần đo: bánh lớn vào túi; bánh nhỏ trên giấy.\n```\n")
+        for reference in ("Cùng người và quần áo như tranh ①.", "Cùng nhân vật như tranh 1."):
+            second = ("[HÌNH | câu 2 | loại A | tệp 2_2.png | 715x477 px]\n"
+                      "Cảnh chung: như tranh ①.\nNhân vật: " + reference + "\n"
+                      "Chi tiết cần đo: hai bánh trên đĩa.\n```\n")
+            block = S.parse(first + second)[1]
+            prompt = S.prompt_of(block, S.style_block())
+            self.assertIn("nam áo trắng tạp dề nâu; nữ áo vàng", prompt)
+            self.assertIn("hai bánh trên đĩa", prompt)
+            self.assertNotIn("bánh lớn vào túi", prompt)
+        explicit = second.replace(reference, "Nữ áo đỏ; nam áo xanh.")
+        self.assertEqual(S.parse(first + explicit)[1]["nv"], "Nữ áo đỏ; nam áo xanh.")
+
+    def test_shared_inventory_keeps_count_and_bread_type_without_positions(self):
+        import b7_make_scene_images as S
+        for original, expected in (
+                ("Trên kệ chỉ có đúng ba đồ chơi gỗ: ô tô tầng trên, thuyền tầng giữa, tàu hỏa dài tầng dưới.", "ba đồ chơi gỗ: ô tô; thuyền; tàu hỏa dài"),
+                ("Nam đặt một ổ bánh lớn vào túi; một ổ bánh nhỏ nằm riêng trên giấy.", "ổ bánh lớn; ổ bánh nhỏ")):
+            text = ("[HÌNH | câu 1 | loại A | tệp 1_1.png | 715x477 px]\n"
+                    "Cảnh: cửa hàng\nNhân vật: nữ áo xanh\nChi tiết cần đo: " + original + "\n```\n"
+                    "[HÌNH | câu 1 | loại A | tệp 1_2.png | 715x477 px]\n"
+                    "Chi tiết cần đo: các đồ vật vào hộp; kệ trống.\n```\n")
+            second = S.parse(text)[1]
+            self.assertEqual(second["shared_inventory"], expected)
+            prompt = S.prompt_of(second, S.style_block())
+            self.assertIn("các đồ vật vào hộp; kệ trống", prompt)
+            self.assertNotIn(original, prompt)
+            if expected.startswith("ba đồ chơi"):
+                changed_count = text.replace("các đồ vật vào hộp; kệ trống", "Chỉ có hai đồ chơi trên kệ.")
+                self.assertEqual(S.parse(changed_count)[1]["shared_inventory"], "")
+
+    def test_shared_prop_shape_and_single_cloth_survive_changed_actions(self):
+        import b7_make_scene_images as S
+        mirror = ("[HÌNH | câu 1 | loại A | tệp 1_1.png | 715x477 px]\n"
+                  "Cảnh chung: phòng có bàn\nNhân vật: nữ áo xanh\n"
+                  "Chi tiết cần đo: gương hình bầu dục có chân đế dựng trên bàn; hộp bên trái.\n```\n"
+                  "[HÌNH | câu 1 | loại A | tệp 1_4.png | 715x477 px]\n"
+                  "Chi tiết cần đo: gương có chân đế trên sàn; hộp trên bàn.\n```\n")
+        prompt = S.prompt_of(S.parse(mirror)[1], S.style_block())
+        self.assertIn("gương hình bầu dục", prompt)
+        self.assertIn("gương có chân đế trên sàn", prompt)
+        self.assertNotIn("hộp bên trái", prompt)
+        cloth = mirror.replace("phòng có bàn", "phòng có sàn gỗ; một tấm vải trải sàn màu xanh sẫm.")
+        cloth = cloth.replace("gương hình bầu dục có chân đế dựng trên bàn; hộp bên trái.", "vải gấp phẳng trên ghế.")
+        cloth = cloth.replace("gương có chân đế trên sàn; hộp trên bàn.", "hai người đặt cuộn vải trên ghế.")
+        prompt = S.prompt_of(S.parse(cloth)[1], S.style_block())
+        self.assertIn("exactly one tấm vải", prompt)
+        self.assertIn("navy blue", prompt)
+        self.assertIn("Do not add a second copy", prompt)
+        self.assertNotIn("vải gấp phẳng", prompt)
+
+    def test_map_positions_use_adjacent_wall_without_inheriting_other_options(self):
+        import b7_make_scene_images as S
+        actions = (
+            "nữ treo bản đồ mở toàn bộ ở phía trên bảng.",
+            "nữ treo bản đồ trên tường bên phải bảng, nửa dưới gấp lên.",
+            "nữ treo bản đồ mở toàn bộ bên trái bảng.",
+            "nữ đặt bản đồ trên bảng, che một phần mặt bảng.")
+        text = ""
+        for i, action in enumerate(actions, 1):
+            text += (f"[HÌNH | câu 2 | loại A | tệp 2_{i}.png | 715x477 px]\n"
+                     + ("Cảnh: lớp học có bảng đen.\nNhân vật: nữ áo xanh, nam áo trắng.\n" if i == 1 else "Cảnh chung: như tranh ①.\n")
+                     + "Chi tiết cần đo: " + action + "\n```\n")
+        prompts = [S.prompt_of(b, S.style_block()) for b in S.parse(text)]
+        for i, position in enumerate(("ABOVE", "RIGHT", "LEFT")):
+            self.assertIn(position, prompts[i])
+            self.assertIn("exposed wall", prompts[i])
+            self.assertIn(actions[i], prompts[i])
+            for other in {"ABOVE", "RIGHT", "LEFT"} - {position}:
+                self.assertNotIn(other, prompts[i])
+        self.assertIn("nửa dưới gấp lên", prompts[1])
+        self.assertNotIn("SPATIAL REQUIREMENT", prompts[3])
+
+    def test_shared_scene_survives_local_scene_without_inheriting_first_action(self):
+        import b7_make_scene_images as S
+        text = ("[HÌNH | câu 1 | loại A | tệp 1_1.png | 715x477 px]\n"
+                "Cảnh chung: tường bên trái; nam áo xanh, nữ áo vàng.\n"
+                "Cảnh: hai người đứng hai đầu tấm gỗ.\n"
+                "Chi tiết cần đo: cùng nâng gỗ\n```\n"
+                "[HÌNH | câu 1 | loại A | tệp 1_2.png | 715x477 px]\n"
+                "Cảnh chung: như tranh ①, bàn ở bên phải.\n"
+                "Cảnh: nam đứng cách xa.\n"
+                "Chi tiết cần đo: nữ nâng một mình\n```\n")
+        first, second = S.parse(text)
+        for block in (first, second):
+            prompt = S.prompt_of(block, S.style_block())
+            self.assertIn("tường bên trái", prompt)
+            self.assertIn("nam áo xanh, nữ áo vàng", prompt)
+        self.assertIn("hai người đứng hai đầu", first["canh"])
+        self.assertNotIn("hai người đứng hai đầu", second["canh"])
+        self.assertIn("bàn ở bên phải", second["canh"])
+        self.assertIn("nam đứng cách xa", second["canh"])
+
 
 class TestChartImages(unittest.TestCase):
     BLOCK = ("```\n[HÌNH | câu 3 | loại E | tệp 03_1.png | 400x300 px]\nLoại đồ thị: cột\nTiêu đề: 제목\nĐơn vị: %\nChuỗi: 가 | 나\nSố liệu:\n  a | 1 | 2\n  b | 3 | 4\nĐáp án đúng: ①\n```\n")
+
+    def test_long_table_title_remains_complete_inside_canvas(self):
+        import b7_make_chart_images as C
+        from PIL import Image, ImageDraw
+        from unittest.mock import patch
+        title = "마을 행사 참여 조사 (성인 백 명이 각자 가장 관심 있는 활동 한 가지를 선택한 결과)"
+        block = dict(cau=64, tep="table.png", w=900, h=600, loai="bảng",
+                     tieu_de=title, don_vi="명", ngang="", doc="", layers=[],
+                     chuoi=["참여자"], rows=[["활동 가", "40"], ["활동 나", "60"]])
+        original, rendered = ImageDraw.ImageDraw.text, []
+        def capture(draw, xy, text, *args, **kwargs):
+            rendered.append((text, draw.textbbox(xy, text, font=kwargs.get("font"))))
+            return original(draw, xy, text, *args, **kwargs)
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, "table.png")
+            try:
+                with patch.object(ImageDraw.ImageDraw, "text", capture):
+                    C.render(block, out)
+            except SystemExit:
+                self.skipTest("thiếu font Noto Sans CJK")
+            self.assertEqual(Image.open(out).size, (900, 600))
+        self.assertEqual("".join(title.split()),
+                         "".join("".join(text.split()) for text, _ in rendered))
+        self.assertGreater(len(rendered), 1)
+        for _, (left, top, right, bottom) in rendered:
+            self.assertGreaterEqual(left, 0)
+            self.assertGreaterEqual(top, 0)
+            self.assertLessEqual(right, block["w"])
+            self.assertLessEqual(bottom, block["h"])
+
+    def test_explicit_axis_scale_is_not_visible_text(self):
+        import b7_make_chart_images as C
+        self.assertEqual(C.axis_scale("대여 수 (0–30, bước 6)"),
+                         ("대여 수", (0, 30, 6)))
+        self.assertEqual(C.axis_scale("응답 비율 (%)"), ("응답 비율 (%)", None))
+        with self.assertRaises(ValueError):
+            C.axis_scale("대여 수 (0–30, bước 0)")
 
     def test_parse_va_ve_dung_kich_thuoc(self):
         import b7_make_chart_images as C
@@ -1352,6 +1923,38 @@ class TestChartImages(unittest.TestCase):
         bad = self.BLOCK.replace("  b | 3 | 4", "  b | 3")
         with self.assertRaises(C.DataError):
             C.validate(C.parse(bad)[0])                      # hàng thiếu một giá trị
+
+    def test_pie_keeps_survey_and_cause_layers_outside_plot(self):
+        import b7_make_chart_images as C
+        from PIL import Image, ImageDraw
+        from unittest.mock import patch
+        source = ('[HÌNH | câu 53 | loại E | tệp 53.png | 1654x945 px]\n'
+                  'Loại đồ thị: tròn\nTiêu đề: 참여 목적\nĐơn vị: %\nSố liệu:\n'
+                  '  선물 제작 | 42\n  취미 개발 | 28\n  교류 | 18\n  취업 준비 | 12\nLớp chữ:\n'
+                  '  [1] "참여자 500명 대상 조사" | vị trí: trên giữa | cỡ: nhỏ | đậm: không | gạch chân: không\n'
+                  '  [2] "선물 제작 목적이 가장 많은 이유" | vị trí: dưới trái | cỡ: thân | đậm: có | gạch chân: không\n'
+                  '  [3] "받는 사람의 취향에 맞게 만들 수 있음 → 만족도를 높일 수 있음" | vị trí: dưới trái | cỡ: thân | đậm: không | gạch chân: không\n```\n')
+        block = C.parse(source)[0]
+        self.assertEqual(len(block["rows"]), 4)
+        self.assertEqual(len(block["layers"]), 3)
+        original, rendered = ImageDraw.ImageDraw.text, []
+        def capture(draw, xy, text, *args, **kwargs):
+            rendered.append((xy, text))
+            return original(draw, xy, text, *args, **kwargs)
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, "53.png")
+            try:
+                with patch.object(ImageDraw.ImageDraw, "text", capture):
+                    C.render(block, out)
+            except SystemExit:
+                self.skipTest("thiếu font Noto Sans CJK")
+            self.assertEqual(Image.open(out).size, (1654, 945))
+        all_text = "".join("".join(t.split()) for _, t in rendered)
+        for text in [block["tieu_de"]] + [x["text"] for x in block["layers"]]:
+            self.assertIn("".join(text.split()), all_text)
+        top = [xy[1] for xy, text in rendered if "500명" in text]
+        bottom = [xy[1] for xy, text in rendered if "이유" in text]
+        self.assertLess(max(top), min(bottom))
 
     def test_nhan_dai_khong_chong_nhau_hoac_bi_cat(self):
         import b7_make_chart_images as C
@@ -1383,6 +1986,36 @@ class TestChartImages(unittest.TestCase):
                     self.assertTrue(any("(%)" in t.get_text() for t in fig.axes[0].texts))
                 plt.close(fig)
 
+    def test_pie_multiline_labels_stay_outside_wedges(self):
+        import b7_make_chart_images as C
+        import matplotlib.pyplot as plt
+        from unittest.mock import patch
+        block = dict(cau=53, tep="pie.png", w=1100, h=900, loai="tròn",
+                     tieu_de="이용 이유", don_vi="%", ngang="", doc="", chuoi=[],
+                     rows=[["이용 비용이 저렴함", "60"], ["시간 절약", "25"],
+                           ["다른 방법으로 이용하기 어려움", "15"]])
+        with tempfile.TemporaryDirectory() as d:
+            try:
+                with patch.object(plt, "close"):
+                    C.render(block, os.path.join(d, "pie.png"))
+            except SystemExit:
+                self.skipTest("thiếu font Noto Sans CJK")
+            fig = plt.gcf()
+            fig.canvas.draw()
+            ax = fig.axes[0]
+            cx, cy = ax.transData.transform((0, 0))
+            radius = ax.transData.transform((1, 0))[0] - cx
+            for label in ax.texts:
+                box = label.get_window_extent(fig.canvas.get_renderer())
+                dx = max(box.x0 - cx, cx - box.x1, 0)
+                dy = max(box.y0 - cy, cy - box.y1, 0)
+                self.assertGreater(dx * dx + dy * dy, radius * radius)
+                self.assertGreaterEqual(box.x0, 0)
+                self.assertGreaterEqual(box.y0, 0)
+                self.assertLessEqual(box.x1, block["w"])
+                self.assertLessEqual(box.y1, block["h"])
+            plt.close(fig)
+
     def test_kiem_khuon_E_trong_b4(self):
         import b4_gen_scripts as G
         blocks, loi = G.check_hinh([("x", "```\n[HÌNH | câu 3 | loại E | tệp 03_1.png | 400x300 px]\nLoại đồ thị: cột\n```\n")])
@@ -1390,6 +2023,109 @@ class TestChartImages(unittest.TestCase):
 
 
 class TestBuildPdf(unittest.TestCase):
+    def test_writing_blank_width_and_parentheses_survive_cjk_paragraph_wrap(self):
+        import b8_build_pdf as B
+        import re
+        from reportlab.lib.styles import ParagraphStyle
+        from reportlab.platypus import Paragraph
+        paragraph = Paragraph(B.esc("앞 문장 " * 20 + "㉡(" + " " * 25 + ")."),
+                              ParagraphStyle("blank", fontName="Helvetica", fontSize=10, wordWrap="CJK"))
+        paragraph.wrap(140, 1000)
+        plain = paragraph.getPlainText()
+        self.assertEqual(len(re.search(r"\((\s+)\)", plain).group(1)), 25)
+        for line in paragraph.blPara.lines:
+            text = "".join(getattr(word, "text", "") for word in line.words)
+            if "(" in text or ")" in text:
+                self.assertIn("㉡(", text)
+                self.assertIn(")", text)
+
+    def test_fenced_writing_keeps_model_separate_from_exam_and_following_image(self):
+        import b8_build_pdf as B
+        body = ("[VIẾT | câu 51 | điểm 10]\nCâu lệnh: 빈칸을 완성하시오.\n"
+                "Văn bản: 아래 편지를 읽으십시오.\nĐáp án mẫu:\n"
+                "㉠ 참여하고 싶습니다.\n㉡ 늦게 와도 되겠습니까?\n"
+                "Lỗi thường gặp: Không in ghi chú.\nÝ chính:\n- 참여 신청\n- 시간 문의\n")
+        image = ("```\n[HÌNH | câu 51 | loại D | tệp 51_email.png | 1654x945 px]\n"
+                 "Phần AI vẽ: Không có.\n```\n")
+        parsed = []
+        for fenced in (False, True):
+            draft = "# PHẦN VIẾT\n## Nhóm 51\n### câu 51 (10점)\n"
+            draft += ("```\n" + body + "```\n") if fenced else body
+            item = B.parse(draft + image, "T2")[0]["items"][0]
+            self.assertEqual(item["stem"], ["아래 편지를 읽으십시오."])
+            self.assertEqual(item["mau"], ["㉠ 참여하고 싶습니다.", "㉡ 늦게 와도 되겠습니까?"])
+            self.assertEqual(item["y"], ["참여 신청", "시간 문의"])
+            self.assertEqual([im["tep"] for im in item["imgs"]], ["51_email.png"])
+            parsed.append(item)
+        self.assertEqual(parsed[0], parsed[1])
+
+    def test_blank_type_authoring_metadata_never_enters_student_content(self):
+        import b8_build_pdf as B
+        draft = MINI.replace("아버지가 계십니다.", "Loại chỗ trống: danh từ\n아버지가 계십니다.")
+        groups = B.parse(draft)
+        self.assertNotIn("Loại chỗ trống", str(groups))
+        self.assertIn("아버지가 계십니다.", str(groups))
+        self.assertIn("가족", str(groups))
+
+    def test_t2_writing_editorial_notes_never_enter_pdf_text(self):
+        import b8_build_pdf as B
+        draft = ("# PHẦN VIẾT\n## Nhóm 53\n### câu 53 (30점)\n"
+                 "[VIẾT | câu 53 | điểm 30]\n"
+                 "Tài liệu: hình 53.png; số liệu giả định.\n"
+                 "Ghi chú: Barem: nội dung 7 điểm.\n"
+                 "Barem: tổ chức 7 điểm.\n한국어 본문\n"
+                 "Đáp án mẫu:\n한국어 모범 답안\n"
+                 "Ghi chú: chỉ dùng khi soạn.\n"
+                 "Lỗi thường gặp: ghi chú\n")
+        item = B.parse(draft, "T2")[0]["items"][0]
+        self.assertEqual(item["stem"], ["한국어 본문"])
+        self.assertEqual(item["mau"], ["한국어 모범 답안"])
+        for label in ("Câu lệnh:", "**Câu lệnh:**"):
+            command = "다음 자료를 보고 글을 쓰시오."
+            with self.subTest(label=label):
+                item = B.parse(draft.replace("[VIẾT | câu 53 | điểm 30]\n",
+                                             "[VIẾT | câu 53 | điểm 30]\n" + label + " " + command + "\n"),
+                               "T2")[0]["items"][0]
+                self.assertEqual(item["lenh"], command)
+                self.assertEqual(item["stem"], ["한국어 본문"])
+
+    def test_t2_bo_ghi_chu_hinh_co_va_khong_co_ngoac(self):
+        import b8_build_pdf as B
+        for label in ("Văn bản", "Tài liệu"):
+            for note in ("xem hình 51.png.", "(xem hình 51.png)",
+                         "xem hai hình 53a.png và 53b.png. Số liệu giả định."):
+                with self.subTest(label=label, note=note):
+                    draft = ("# PHẦN VIẾT\n## Nhóm 51\n### câu 51 (10점)\n"
+                             "[VIẾT | câu 51 | điểm 10]\n"
+                             + label + ": " + note + "\n한국어 본문은 유지한다.\n"
+                             "Đáp án mẫu:\n정답\n")
+                    item = B.parse(draft, "T2")[0]["items"][0]
+                    self.assertEqual(item["stem"], ["한국어 본문은 유지한다."])
+
+    def test_writing_compound_source_label_preserves_inline_and_next_line_korean(self):
+        import b8_build_pdf as B
+        for source in ("Văn bản / Tài liệu / Đề: 아래 전자 우편을 읽으십시오.",
+                       "Văn bản / Tài liệu / Đề:\n아래 전자 우편을 읽으십시오."):
+            with self.subTest(source=source):
+                draft = ("# PHẦN VIẾT\n## Nhóm 51\n### câu 51 (10점)\n"
+                         "[VIẾT | câu 51 | điểm 10]\n" + source + "\n"
+                         "Đáp án mẫu:\n한국어 정답\n")
+                item = B.parse(draft, "T2")[0]["items"][0]
+                self.assertEqual(item["stem"], ["아래 전자 우편을 읽으십시오."])
+                self.assertEqual(item["mau"], ["한국어 정답"])
+
+    def test_t1_phan_doc_khong_lot_vao_cau_nghe_cuoi(self):
+        import b8_build_pdf as B
+        draft = ("# PHẦN NGHE\n## Nhóm 30\n### câu 30 (4점; đáp án ①)\n"
+                 "들은 내용과 같은 것을 고르십시오.\n① 가 ② 나 ③ 다 ④ 라\n"
+                 "# PHẦN ĐỌC\n## Nhóm 31\n### câu 31 (2점; đáp án ②)\n"
+                 "무엇에 대한 이야기입니까?\n① 가 ② 나 ③ 다 ④ 라\n")
+        groups = B.parse(draft, "T1")
+        self.assertEqual([g["items"][0]["n"] for g in groups], [30, 31])
+        self.assertTrue(all(g["part"] is None for g in groups))
+        self.assertNotIn("PHẦN", str(groups))
+        self.assertEqual(groups[0]["items"][0]["stem"], ["들은 내용과 같은 것을 고르십시오."])
+
     DRAFT = ("## Nhóm 1–2\n\n**Câu lệnh:** 다음을 듣고 고르십시오.\n\n<보기>\n가 : 우산이에요?\n나 : ____\n❶ 네　② 아니요　③ 몰라요　④ 좋아요\n\n"
              "### câu 1 (4점; khó; đáp án ③)\n\n```\n[VOICE | câu 1]\n여자 : 얼마예요?\n```\n① 가　② 나　③ 다　④ 라\n\nNhiễu: ① A2.\n\n"
              "### câu 2 (3점; vừa; đáp án ①)\n\n① 가　② 나　③ 다　④ 라\n\nNhiễu: ② A1.\n\n---\n\n"
@@ -1410,6 +2146,8 @@ class TestBuildPdf(unittest.TestCase):
     def test_esc_giu_gach_chan_va_thoat_boki(self):
         import b8_build_pdf as B
         self.assertEqual(B.esc("맞지 <u>않는</u> <보기> & x"), "맞지 <u>않는</u> &lt;보기&gt; &amp; x")
+        self.assertEqual(B.esc("__부르는 동안__ ____"), "<u>부르는 동안</u> ____")
+        self.assertEqual(B.esc("**넣을 문장:** <보기>"), "<b>넣을 문장:</b> &lt;보기&gt;")
 
     def test_nhan_cau_hoi_khong_lot_vao_de_in(self):
         import b8_build_pdf as B
@@ -1534,7 +2272,7 @@ class TestLessonTitle(unittest.TestCase):
                 c.setFont("Helvetica", 14); c.drawString(100, 700, "Test Exam Title"); c.save()
             except Exception:
                 self.skipTest("không dựng được PDF thử")
-            self.assertEqual(T.title_of("PBT-T1-0012", t), "[PBT-T1-0012] Đề tham khảo số 12 - Test Exam Title")   # TOPIK I không hậu tố
+            self.assertEqual(T.title_of("PBT-T1-0012", t), "Đề luyện thi TOPIK I số 12 - Test Exam Title")   # TOPIK I không hậu tố
             with self.assertRaises(SystemExit):
                 T.title_of("ABC", t)
 
@@ -1545,7 +2283,9 @@ class TestBuildDeck(unittest.TestCase):
         body51 = ('[HÌNH | câu 51 | loại D | tệp 51.png | 100x100 px]\nLớp chữ:\n'
                   '  [1] "안내 ㉠(   ) ㉡(   )" | vị trí: giữa | cỡ: thân | đậm: không | gạch chân: không\n')
         body53 = ('[HÌNH | câu 53 | loại E | tệp 53.png | 100x100 px]\nLoại đồ thị: cột\nTiêu đề: 이용 비율\n'
-                  'Đơn vị: %\nChuỗi: 비율\nSố liệu:\n  아침 | 40\n  저녁 | 60\n')
+                  'Đơn vị: %\nChuỗi: 비율\nSố liệu:\n  아침 | 40\n  저녁 | 60\nLớp chữ:\n'
+                  '  [1] "참여자 500명 조사" | vị trí: trên | cỡ: nhỏ | đậm: không | gạch chân: không\n'
+                  '  [2] "사용 이유: 시간을 줄일 수 있음" | vị trí: dưới | cỡ: thân | đậm: không | gạch chân: không\n')
         outputs = []
         for fenced in (False, True):
             fence = (lambda s: "```\n" + s + "```\n") if fenced else (lambda s: s)
@@ -1557,6 +2297,8 @@ class TestBuildDeck(unittest.TestCase):
             self.assertIn('단위: %', chart)
             self.assertIn('아침 | 40', chart)
             self.assertIn('저녁 | 60', chart)
+            self.assertIn('참여자 500명 조사', chart)
+            self.assertIn('사용 이유: 시간을 줄일 수 있음', chart)
             self.assertNotIn('답안', first + chart)
             self.assertNotIn('정답', first + chart)
             outputs.append((first, chart))
@@ -1604,13 +2346,11 @@ class TestBuildDeck(unittest.TestCase):
         self.assertNotIn("❶", q)                      # phương án mẫu là đáp án, không đưa vào câu hỏi
         self.assertNotIn("우산이 많아요", q)
 
-    def test_ten_bo_the_chen_nghe_doc_sau_so_de(self):
-        import re
-        spec = open(os.path.join(ROOT, "skill", "scripts", "b10_build_deck.py"), encoding="utf-8").read()
-        title = "[PBT-T1-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK I"
-        m = re.match(r"^(\[.+?\] Đề tham khảo số \d+) - (.+)$", title)
-        self.assertEqual(f"{m.group(1)} - Nghe - {m.group(2)}", "[PBT-T1-0001] Đề tham khảo số 1 - Nghe - 한국어능력시험 TOPIK I")
-        self.assertIn("bo-the-{key}.json", spec)
+    def test_ten_bo_the_khong_ma_de_dung_ky_nang(self):
+        import b10_lesson_title
+        from exam_naming import deck_title
+        self.assertEqual(deck_title('PBT-T1-0001', 'nghe'), 'Luyện nghe TOPIK I số 1 - TOPIK I 듣기')
+        self.assertEqual(deck_title('PBT-T2-0001', 'doc'), 'Luyện đọc TOPIK II số 1 - TOPIK II 읽기')
 
     def test_boki_cung_dong_khong_lo_phuong_an_mau_vao_the(self):
         import b10_build_deck as D

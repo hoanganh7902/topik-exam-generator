@@ -43,6 +43,26 @@ def key(x):
     return (x.get("ma_muc"), x.get("cau"))
 
 
+def group_decisions(items):
+    """Several warnings can share a question/code; none may overwrite another."""
+    grouped = {}
+    for item in items:
+        k = key(item)
+        grouped.setdefault(k, []).append(item)
+    result = {}
+    for k, rows in grouped.items():
+        if len(rows) == 1:
+            result[k] = rows[0]
+            continue
+        if any(row.get("quyet_dinh") not in ("chấp nhận", "sửa") for row in rows):
+            raise ValueError("Quyết định cảnh báo không hợp lệ")
+        merged = dict(rows[0])
+        merged["quyet_dinh"] = "sửa" if any(row["quyet_dinh"] == "sửa" for row in rows) else "chấp nhận"
+        merged["ly_do"] = " / ".join(row["quyet_dinh"] + ": " + row.get("ly_do", "") for row in rows)
+        result[k] = merged
+    return result
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ma_de")
@@ -60,15 +80,18 @@ def main():
     A, B = (load(a.a) if a.a else {}), (load(a.b) if a.b else {})
     chia = load(a.chia) if a.chia else None
     rieng = bool(chia and chia.get("chia"))   # mỗi bản duyệt phần câu riêng
+    # Một người duyệt duy nhất (2026-12-15, không còn phân xử): lỗi người đó nêu được nhận thẳng (CHẶN vào phiếu sửa),
+    # không chờ người phân xử đồng ý; chia.json ghi "mot_nguoi": true.
+    mot_nguoi = bool(chia and chia.get("mot_nguoi"))
     C = load(a.c) if a.c else None
-    c_qd = {key(x): x for x in (C or {}).get("quyet_dinh", [])}
+    c_qd = group_decisions((C or {}).get("quyet_dinh", []))
     c_xl = {key(x): x for x in (C or {}).get("xet_lai", [])}
 
     chap_nhan, loi_chot, bat_dong = [], [], []
 
     # 1. quyết định CẢNH BÁO
-    qa = {key(x): x for x in A.get("quyet_dinh", [])}
-    qb = {key(x): x for x in B.get("quyet_dinh", [])}
+    qa = group_decisions(A.get("quyet_dinh", []))
+    qb = group_decisions(B.get("quyet_dinh", []))
     for k in sorted(set(qa) | set(qb), key=lambda z: (z[1] if z[1] is not None else 0, str(z[0]))):
         xa, xb = qa.get(k), qb.get(k)
         da, db = (xa or {}).get("quyet_dinh"), (xb or {}).get("quyet_dinh")
@@ -116,11 +139,12 @@ def main():
                 loi_chot.append({"ma_muc": k[0], "cau": k[1], "muc": "GHI CHÚ",
                                  "mo_ta": "[mềm] " + x["mo_ta"] + f" [{'A' if xa else 'B'} nêu]", "sua": x.get("sua", "")})
                 continue  # mục mềm một người nêu: ghi nhận, không cần người phân xử
-            if k in c_xl:
-                if c_xl[k].get("y_kien") == "đồng ý":
+            if mot_nguoi or k in c_xl:
+                if mot_nguoi or c_xl[k].get("y_kien") == "đồng ý":
                     loi_chot.append({"ma_muc": k[0], "cau": k[1],
                                      "muc": "GHI CHÚ" if (k[0] in SOFT and x["muc"] == "CẢNH BÁO") else x["muc"],
-                                     "mo_ta": x["mo_ta"] + f" [{'A' if xa else 'B'} nêu, người phân xử đồng ý]", "sua": x.get("sua", "")})
+                                     "mo_ta": x["mo_ta"] + (" [người duyệt nêu]" if mot_nguoi else f" [{'A' if xa else 'B'} nêu, người phân xử đồng ý]"),
+                                     "sua": x.get("sua", "")})
             else:
                 bat_dong.append({"loai": "loi", "ma_muc": k[0], "cau": k[1], "nguoi_neu": "A" if xa else "B", "loi": x})
 

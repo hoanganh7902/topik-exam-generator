@@ -11,7 +11,7 @@ Các bước (SKILL.md bước 7–8, vòng 2 phần máy, bước 11): b7_audio
   (b7_audio thoát 2 = "CHƯA XONG": tự chạy lại tối đa 12 lần). Bước không áp dụng (đề không có ảnh loại đó) được ghi "bỏ qua".
 - b7_scene cần `IMAGE_API_KEY` (hoặc skill/.image.env); thiếu thì DỪNG ở bước đó và báo rõ, không làm tiếp PDF (PDF cần đủ ảnh).
 - GIAI ĐOẠN MIWIZ (người dùng chốt 2026-12-10: tự đẩy): sau khi xuất `ouput/` xong, chạy b10_deck (sinh bo-the-*.json) rồi b11_miwiz
-  (`skill/miwiz/api/day-de-len-miwiz.py nap <mã>`: bài Công khai + bộ thẻ + kiểm từng thẻ), rồi gửi thông báo Telegram (chỉ gửi đi, không nhận lệnh;
+  (`skill/miwiz/api/day-de-len-miwiz.py nap <mã>`: bài Công khai + bộ thẻ + thumbnail mẫu cố định + kiểm từng thẻ/ảnh), rồi gửi thông báo Telegram (chỉ gửi đi, không nhận lệnh;
   gửi không được thì chỉ ghi chú, không làm hỏng pipeline). Chỉ chạy khi dùng thư mục đề mặc định (không có --so-de) và không --som, không --khong-len-miwiz.
   Đề đã lên Miwiz mà sau đó de-nhap.md đổi thì DỪNG và báo (phải xóa bản cũ rồi nạp lại, script nạp không tự tạo lần hai).
   Tài khoản Miwiz đọc từ MIWIZ_USER/MIWIZ_PASS hoặc DOTENV_CONFIG_PATH (mặc định skill/miwiz/automation/.env nếu có). Không đẩy git. Không đọc hay in khóa.
@@ -24,7 +24,7 @@ import argparse, hashlib, json, os, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
-STEPS = ["b7_audio", "b7_text", "b7_chart", "b7_scene", "b8_pdf", "b9_check", "b10_export"]
+STEPS = ["b7_audio", "b7_scene", "b7_text", "b7_chart", "b8_pdf", "b9_check", "b10_export"]
 STEPS_MIWIZ = ["b10_deck", "b11_miwiz"]       # giai đoạn cuối, chỉ với thư mục đề mặc định
 STEPS_SOM = ["b7_audio", "b7_text", "b7_chart"]      # --som: không tốn tiền API, an toàn khi đề còn có thể đổi
 SCRIPT = {"b7_audio": "b7_make_audio.py", "b7_text": "b7_make_text_images.py", "b7_chart": "b7_make_chart_images.py",
@@ -108,9 +108,9 @@ def moi_truong_miwiz(env=None, env_file=ENV_MIWIZ):
 def thong_bao_miwiz(ma, ok, rec=None, loi=""):
     """Nội dung Telegram (tiếng Việt, ngắn): kết quả số hóa Miwiz của một đề."""
     if not ok:
-        return f"{ma}: số hóa Miwiz LỖI, đề đã xuất ouput/ nhưng chưa lên Miwiz (script đã tự dọn phần dở).\n{loi.strip()[-700:]}"
+        return f"{ma}: số hóa Miwiz LỖI, chưa xác nhận hoàn tất. Xem log để biết trạng thái dữ liệu và kết quả dọn phần dở.\n{loi.strip()[-700:]}"
     rec = rec or {}
-    dong = [f"{ma}: đã lên Miwiz (Công khai), kiểm từng thẻ đạt."]
+    dong = [f"{ma}: đã lên Miwiz (Công khai), kiểm từng thẻ và thumbnail đạt."]
     for k, u in (rec.get("url") or {}).items():
         dong.append(f"Bài {k}: {u}")
     if rec.get("so_the"):
@@ -122,17 +122,29 @@ def thong_bao_miwiz(ma, ok, rec=None, loi=""):
 
 def gui_telegram(ma, noi_dung, ok):
     """Gửi một chiều. Lỗi (ví dụ sandbox không có Keychain) chỉ in ghi chú."""
+    if ok and os.environ.get("TOPIK_BATCH_RUN_ID"):
+        print("[telegram] kết quả đề lưu trong nhật ký; phiên theo lịch gửi một kết quả cuối cả lô")
+        return False
     muc = "2" if "-T2-" in ma else "1"
+    ev = "complete" if ok else "failed"
     try:
-        r = subprocess.run([sys.executable, TELEGRAM, "send", "--level", muc, "--event", "complete" if ok else "failed"],
+        r = subprocess.run([sys.executable, TELEGRAM, "send", "--level", muc, "--event", ev],
                            input=noi_dung, capture_output=True, text=True, timeout=60)
     except (OSError, subprocess.TimeoutExpired) as e:
-        print(f"[telegram] chưa gửi được ({type(e).__name__})")
-        return False
-    if r.returncode == 0:
+        print(f"[telegram] chưa gửi trực tiếp được ({type(e).__name__}); xếp vào hộp thư")
+        r = None
+    if r is not None and r.returncode == 0:
         print("[telegram] " + (r.stdout.strip().splitlines() or ["đã gửi"])[-1])
         return True
-    print("[telegram] chưa gửi được: " + ((r.stderr or r.stdout).strip().splitlines() or ["không rõ lý do"])[-1])
+    if r is not None:
+        print("[telegram] chưa gửi trực tiếp được: " + ((r.stderr or r.stdout).strip().splitlines() or ["không rõ lý do"])[-1])
+    # Sandbox không có Keychain: xếp hàng, tiến trình nền trên Mac (launchd) sẽ gửi. CHƯA phải đã gửi.
+    try:
+        q = subprocess.run([sys.executable, TELEGRAM, "enqueue", "--level", muc, "--event", ev],
+                           input=noi_dung, capture_output=True, text=True, timeout=30)
+        print("[telegram] " + ((q.stdout or q.stderr).strip().splitlines() or ["đã xếp hàng"])[-1] + " (chờ Mac gửi, chưa gửi)")
+    except (OSError, subprocess.TimeoutExpired):
+        print("[telegram] không xếp hàng được")
     return False
 
 
@@ -180,6 +192,15 @@ def giai_doan_miwiz(ma, d, st, sp, lam_lai):
                 rec = json.load(open(os.path.join(STATE_API, ma + ".json"), encoding="utf-8"))
             except (OSError, ValueError):
                 pass
+            expected = {'bai'} if '-T1-' in ma else {'nv', 'doc'}
+            deck_keys = {'nghe', 'doc'} if '-T1-' in ma else {'nghe', 'doc', 'viet'}
+            if (not rec.get('thumbnail2_verified') or set(rec.get('thumbnails') or {}) != expected
+                    or not rec.get('deck_thumbnails_verified') or set(rec.get('deck_thumbnails') or {}) != deck_keys):
+                st[buoc]['trang_thai'] = 'loi'
+                st[buoc]['ghi_chu'] = 'Thiếu biên nhận thumbnail, chưa báo hoàn tất'
+                json.dump(st, open(sp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                print(st[buoc]['ghi_chu'])
+                return False
             gui_telegram(ma, thong_bao_miwiz(ma, True, rec), True)
     return True
 

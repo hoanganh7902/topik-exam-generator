@@ -6,8 +6,8 @@
 Ghi HAI bộ thẻ (người dùng chốt 2026-12-02: mỗi kỹ năng một bộ, như hai phần thi riêng của đề thật):
   ouput/<mã đề>/bo-the-nghe.json (câu Nghe 1-30) và bo-the-doc.json (câu Đọc 31-70), đầu vào của skill/miwiz/api/day-de-len-miwiz.py.
 Quy tắc:
-  - tên bộ thẻ = tiêu đề bài học (b10_lesson_title.py) có chèn Nghe hoặc Đọc ngay sau số đề, trước tiêu đề PDF:
-    "[Mã đề] Đề tham khảo số N - Nghe - <tiêu đề trong PDF>" (người dùng chốt 2026-12-02)
+  - tên bộ thẻ độc lập với tiêu đề bài học, có số đề và kỹ năng Việt–Hàn, không có mã đề:
+    "Luyện nghe TOPIK I số N - TOPIK I 듣기" (quy tắc 2026-12-12)
   - mọi câu là trắc nghiệm 4 phương án -> thẻ loại 2 "Trắc nghiệm"; câu chọn tranh (khối [HÌNH] loại A, 4 tranh) -> thẻ loại 8 "Trắc nghiệm hình ảnh"
     với 4 ảnh làm 4 đáp án, đúng thứ tự ①②③④
   - câu Nghe: đính kèm audio của câu (ouput/<mã>/voice/1-NN.mp3); câu thứ hai của nhóm dùng chung đoạn nghe (26, 28, 30...) đính kèm
@@ -25,6 +25,7 @@ sys.path.insert(0, HERE)
 import b8_build_pdf as B  # noqa: E402
 import b10_lesson_title as TT  # noqa: E402
 import t2num as T2  # noqa: E402
+from exam_naming import deck_title
 
 CIRC = "①②③④"
 
@@ -96,6 +97,7 @@ def hinh_thanh_chu(raw, n):
         if block["chuoi"]:
             out.append("(" + " | ".join(block["chuoi"]) + ")")
         out += [" | ".join(row) for row in block["rows"]]
+        out += [layer["text"] for layer in block.get("layers", [])]
         out.append("")
     return "\n".join(out).strip()
 
@@ -204,9 +206,9 @@ def main():
         if not part:
             continue
         title = titles[key]
-        m = re.match(r"^(\[.+?\] Đề tham khảo số \d+) - (.+)$", title)
-        name = f"{m.group(1)} - {ten} - {m.group(2)}" if m else f"{title} - {ten}"
-        deck = {"deckName": name, "ma_de": a.ma_de, "ky_nang": key, "cau_dau": part[0]["cau"], "cards": [{k: v for k, v in c.items() if k != "_k"} for c in part]}
+        name = deck_title(a.ma_de, key)
+        pdf_title = title.split(' - ', 1)[1].strip()
+        deck = {"deckName": name, "pdf_title": pdf_title, "ma_de": a.ma_de, "ky_nang": key, "cau_dau": part[0]["cau"], "cards": [{k: v for k, v in c.items() if k != "_k"} for c in part]}
         json.dump(deck, open(os.path.join(out_dir, f"bo-the-{key}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"  {deck['deckName']}: {len(part)} thẻ ({sum(c['type'] == 8 for c in part)} hình ảnh, {sum('audio' in c for c in part)} audio, "
               f"{sum('image' in c for c in part)} ảnh trong câu hỏi) -> bo-the-{key}.json")

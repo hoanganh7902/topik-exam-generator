@@ -7,15 +7,14 @@
 
 chuan-bi: chạy tầng 1 (b5_run_evals.py), xác định câu MỚI hoặc ĐÃ SỬA cần test (câu đã pass và không đổi thì không test lại),
   dựng bản mù và gói duyệt, rồi ghi lời giao việc ĐÃ ĐIỀN BIẾN từ file vai trong skill/evals/vai/ vào exams/pbt/<mã>/vong1/luot/:
-    giai-mu.md  doc.md  duyet-A.md  duyet-B.md        (đợt 1: giao bốn vai, tối đa 2 agent cùng lúc)
+    giai-mu.md  doc.md  duyet-A.md                    (đợt 1: giao ba vai, tối đa 2 agent cùng lúc; MỘT người duyệt bản ngữ, không bản B, không phân xử từ 2026-12-15)
   Lượt cũ trong vong1/luot/ được chuyển vào vong1/da-xu-ly/luot-<giờ>/.
 gom: gộp kết quả trong vong1/luot/ (giai.json, doc.json, a.json, b.json; c.json nếu có) vào tầng 2, tầng 3, rồi chạy
-  b5_run_evals.py --chi-tong-hop. Nếu còn việc phải quyết thì ghi lời giao việc đợt 2:
-    phan-xu.md (bất đồng giữa hai người duyệt, CẢNH BÁO còn mở)
-  rồi chạy lại gom sau khi có c.json. (Câu giải mù lệch đáp án khai báo là CHẶN A3 và vào phiếu sửa; không còn người giải thứ hai.) Gom chạy lại nhiều lần được (nhớ phần đã gộp ở luot/trang-thai-luot.json).
+  b5_run_evals.py --chi-tong-hop. CẢNH BÁO mục cứng còn mở chưa ai quyết tự tính là CHẶN (không còn người phân xử).
+  (Câu giải mù lệch đáp án khai báo là CHẶN A3 và vào phiếu sửa; không còn người giải thứ hai.) Gom chạy lại nhiều lần được (nhớ phần đã gộp ở luot/trang-thai-luot.json).
 Vai và quy tắc: skill/evals/vai/00-dieu-phoi.md, quy-tac-chung.md.
 """
-import argparse, datetime, json, os, re, shutil, subprocess, sys
+import argparse, datetime, json, os, re, shutil, subprocess, sys, uuid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -83,6 +82,25 @@ def load_state(vd):
     return st
 
 
+def invalidate_blind_review(vd):
+    """Invalidate compromised tier-2 evidence, preserving independent native reviews."""
+    st = load_state(vd)
+    audit = os.path.join(vd, "da-xu-ly", "blind-invalid-" + uuid.uuid4().hex)
+    os.makedirs(audit)
+    save_json(os.path.join(audit, "previous-state.json"), st)
+    for name in ("ban-mu.md", "luot/giai.json", "luot/giai-mu.md"):
+        source = os.path.join(vd, name)
+        if os.path.isfile(source):
+            shutil.copyfile(source, os.path.join(audit, os.path.basename(name)))
+    for rec in st["cau"].values():
+        rec["pass"]["2"] = False
+    save_json(os.path.join(audit, "reason.json"), {
+        "reason": "Blind input leaked answer explanations; full independent solve and content check required",
+        "questions": sorted(map(int, st["cau"]))})
+    save_json(os.path.join(vd, "trang-thai.json"), st)
+    return audit
+
+
 def open_warnings(d):
     """CẢNH BÁO còn mở chưa có quyết định (cùng quy tắc với b5_make_review_pack.py)."""
     vd = os.path.join(d, "vong1")
@@ -134,8 +152,17 @@ FOOT = ("\n\n---\n### Nếu ứng dụng của bạn không có công cụ đọ
         "người dùng sẽ lưu vào đường dẫn kết quả ghi ở trên. Vẫn tuân thủ mọi điều cấm về việc xem tài liệu khác.\n")
 
 
-def tu_chua(d, luot, noi_tuyen):
-    """Làm mỗi lời giao việc trong luot/ dùng được ở ứng dụng bất kỳ: thêm chân hướng dẫn, và (khi --noi-tuyen) đính nội dung cần đọc."""
+GON_GIAI_MU = ("\n\n> CHẾ ĐỘ GỌN (giảm số lượt gọi, 2026-12-15): bản đề mù đã được đính nguyên văn ở phụ lục cuối lời giao việc này. "
+               "KHÔNG dùng Read/Grep/Glob và KHÔNG mở bất kỳ file nào khác. Giải xong thì ghi kết quả bằng đúng MỘT lần Write rồi trả lời cuối.\n")
+GON_DOC = ("\n\n> CHẾ ĐỘ GỌN (giảm số lượt gọi, 2026-12-15): nội dung đề cần đọc đã được đính nguyên văn ở phụ lục cuối lời giao việc này; "
+           "KHÔNG đọc lại bằng Read/Grep/Glob. Chỉ mở thêm các file mà lời giao việc yêu cầu và chưa đính (design-guide; gói duyệt chỉ SAU khi đã viết "
+           "xong nhận xét đọc mù, giữ nguyên thứ tự này). Ghi kết quả bằng đúng MỘT lần Write rồi trả lời cuối.\n")
+
+
+def tu_chua(d, luot, noi_tuyen, gon=False):
+    """Làm mỗi lời giao việc trong luot/ dùng được ở ứng dụng bất kỳ: thêm chân hướng dẫn, và (khi --noi-tuyen) đính nội dung cần đọc.
+    gon (mặc định bật ở dòng lệnh): đính sẵn bản mù (giải mù) hoặc đề/bản trích (đọc nội dung, duyệt) để tác nhân khỏi phải đọc từng file;
+    KHÔNG đính gói duyệt (giữ nguyên thứ tự đọc mù trước), không đổi nội dung vai."""
     raw = ""
     try:
         raw = open(os.path.join(d, "de-nhap.md"), encoding="utf-8").read().split(BD)[0]
@@ -164,6 +191,16 @@ def tu_chua(d, luot, noi_tuyen):
                 t += "\n## Phụ lục 1: bản nháp đề, đọc mù (file de-nhap.md)\n\n" + raw
                 t += ("\n## Phụ lục 2: gói duyệt (file goi-duyet-ban-ngu.md); CHỈ mở sau khi đã viết xong nhận xét đọc mù\n\n"
                       + doc(os.path.join(d, "goi-duyet-ban-ngu.md")))
+        elif gon:
+            if name.startswith("giai-mu"):
+                ban_mu = doc(os.path.join(d, "vong1", "ban-mu.md"))
+                if ban_mu:
+                    t += GON_GIAI_MU + "\n## Phụ lục: bản đề mù (file vong1/ban-mu.md)\n\n" + ban_mu
+            elif name.startswith(("doc", "duyet")):
+                trich = os.path.join(luot, "de-trich.md")
+                nguon, nhan = (doc(trich), "vong1/luot/de-trich.md") if os.path.exists(trich) else (raw, "de-nhap.md, phần trước kịch bản tự sinh")
+                if nguon:
+                    t += GON_DOC + f"\n## Phụ lục: nội dung đề đã đính sẵn (file {nhan})\n\n" + nguon
         open(fp, "w", encoding="utf-8").write(t + "\n" + CHAN_TRANG + "\n")
 
 
@@ -210,19 +247,26 @@ def chuan_bi(a):
     luot = os.path.join(vd, "luot")
     extra = ["--so-de", a.root]
 
+    if getattr(a, "giai_lai_tat_ca", False):
+        print("Đã vô hiệu kết quả giải mù:", invalidate_blind_review(vd))
+        a.bo_qua_chua_gom = True
+
     # không để mất kết quả agent chưa gom: lượt cũ còn file kết quả mà chưa gom đủ thì dừng
     ts_cu = load_json(os.path.join(luot, "trang-thai-luot.json"), None)
     if os.path.isdir(luot) and ts_cu is not None and not a.bo_qua_chua_gom:
         co_kq = [f for f in ("giai.json", "doc.json", "a.json", "b.json", "c.json") if os.path.exists(os.path.join(luot, f))]
         if co_kq and not (ts_cu.get("tang2") and ts_cu.get("tang3")):
             sys.exit(f"Lượt trước còn kết quả chưa gom hết ({', '.join(co_kq)}). Chạy: python3 skill/scripts/b5_round.py gom {a.ma_de}"
-                     " (nếu còn 'Đợt 2' thì giao phan-xu.md rồi gom lại). Muốn bỏ lượt cũ thì thêm --bo-qua-chua-gom.")
+                     ". Muốn bỏ lượt cũ thì thêm --bo-qua-chua-gom.")
     rc, out = run("b5_run_evals.py", [a.ma_de] + extra)
     print("Tầng 1:", (out.splitlines() or ["(không có đầu ra)"])[-1])
     if not os.path.exists(os.path.join(vd, "trang-thai.json")):
         sys.exit("Tầng 1 không chạy được:\n" + out[-600:])
     st = load_state(vd)
     s2 = sorted(int(n) for n, r in st["cau"].items() if not r["pass"]["2"])
+    # Writing is deliberately absent from ban-mu.md; never ask the blind solver
+    # to invent answers to unseen 51–54. The content reader still checks them.
+    s2_giai = [n for n in s2 if not ("-T2-" in a.ma_de and 51 <= n <= 54)]
     s3 = sorted(int(n) for n, r in st["cau"].items() if not r["pass"]["3"])
     if not s2 and not s3:
         print("Không có câu nào cần test lại ở tầng 2, 3.", conclusion(d))
@@ -234,7 +278,7 @@ def chuan_bi(a):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.move(luot, dst)
     os.makedirs(luot)
-    save_json(os.path.join(luot, "trang-thai-luot.json"), {"tang2": False, "tang3": False, "cbm": False})
+    save_json(os.path.join(luot, "trang-thai-luot.json"), {"tang2": not s2, "tang3": not s3, "cbm": False})
 
     if s2:
         rc, out = run("b5_make_blind_copy.py", [a.ma_de, "--cau", ",".join(map(str, s2))] + extra)
@@ -250,39 +294,36 @@ def chuan_bi(a):
     base = dict(MA_DE=a.ma_de, THU_MUC_DU_AN=a.thu_muc, **L)
     # Chia việc duyệt (2026-12-02): lượt lớn (từ 20 câu) thì bản A duyệt phần Nghe (câu 1–30), bản B duyệt phần Đọc (31–70),
     # mỗi bản quyết CẢNH BÁO của câu mình duyệt (cấp đề: bản A); lượt sửa nhỏ thì cả hai cùng duyệt như trước.
-    chia = len(s3) >= 20 and not a.khong_chia
-    cut = 54 if "-T2-" in a.ma_de else 30           # TOPIK II (số phẳng): Nghe + Viết 1-54 cho bản A, Đọc 55-104 cho bản B
-    s3a = [n for n in s3 if n <= cut] if chia else list(s3)
-    s3b = [n for n in s3 if n > cut] if chia else list(s3)
-    save_json(os.path.join(luot, "chia.json"), {"chia": chia, "A": s3a, "B": s3b})
-    if chia:
-        print(f"(Chia duyệt: bản A duyệt {len(s3a)} câu Nghe, bản B duyệt {len(s3b)} câu Đọc)")
+    # Từ 2026-12-15 (mặc định): MỘT người duyệt bản ngữ duyệt mọi câu cần duyệt, một lần; không có bản B và không còn phân xử.
+    # Từ 2026-12-15 vai đọc nội dung đã gộp vào người duyệt: người duyệt kiêm chuyên gia thẩm định nên duyệt cả câu cần tầng 2
+    # (trước đây do vai đọc nội dung kiểm) lẫn câu cần tầng 3.
+    s3a = sorted(set(s2) | set(s3))
+    save_json(os.path.join(luot, "chia.json"), {"chia": True, "A": s3a, "B": [], "mot_nguoi": True})
+    print(f"(Một người duyệt kiêm chuyên gia thẩm định duyệt {len(s3a)} câu, một lần; không có bản B, vai đọc nội dung và phân xử)")
     jobs = [
-        ("giai-mu.md", "02-giai-mu.md", dict(CAU_GIAI=fmt(s2), KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/giai.json"), "giai.json"),
-        ("doc.md", "03-doc-noi-dung.md", dict(CAU_DOC=fmt(s2), KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/doc.json"), "doc.json"),
+        ("giai-mu.md", "02-giai-mu.md", dict(CAU_GIAI=fmt(s2_giai), KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/giai.json"), "giai.json"),
         ("duyet-A.md", "04-duyet-ban-ngu.md", dict(CAU_DUYET=fmt(s3a), GHI_CHU_MU=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/mu-A.md",
                                                   KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/a.json"), "a.json"),
-        ("duyet-B.md", "04-duyet-ban-ngu.md", dict(CAU_DUYET=fmt(s3b), GHI_CHU_MU=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/mu-B.md",
-                                                  KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/b.json"), "b.json"),
     ]
-    print(f"\nĐợt 1: giao {len(jobs)} agent (mô hình khác nhau), TỐI ĐA 2 agent cùng lúc (giải mù + đọc, rồi duyệt A + duyệt B; xem soan-song-song.md mục 5), mỗi agent nhận đúng một file, không thêm bớt:")
+    print(f"\nĐợt 1: giao tối đa {len(jobs)} agent (giải mù và duyệt bản ngữ kiêm thẩm định; hai mô hình khác nhau), cả hai độc lập nên chạy cùng lúc (tối đa 2 agent; xem soan-song-song.md mục 5), mỗi agent nhận đúng một file, không thêm bớt:")
     for out_name, role, kw, res in jobs:
-        if (role.startswith("02") or role.startswith("03")) and not s2:
+        if role.startswith("02") and s2 and not s2_giai:
+            save_json(os.path.join(luot, "giai.json"), {"giai": [], "ghi_chu": "Chỉ kiểm Viết: không có câu trắc nghiệm trong bản mù; người duyệt kiêm thẩm định vẫn bắt buộc."})
             continue
-        if role.startswith("04") and not s3:
+        if role.startswith("02") and not s2:
             continue
-        if role.startswith("04") and chia and ((out_name == "duyet-A.md" and not s3a) or (out_name == "duyet-B.md" and not s3b)):
+        if role.startswith("04") and not s3a:
             continue
         text = fill(role_body(role), **base, **kw)
-        if trich and (role.startswith("03") or role.startswith("04")):
+        if trich and role.startswith("04"):
             text = text.replace(f"exams/pbt/{a.ma_de}/de-nhap.md", f"exams/pbt/{a.ma_de}/vong1/luot/de-trich.md")
             text = ("> LƯỢT SỬA: file `vong1/luot/de-trich.md` chỉ chứa các nhóm câu cần kiểm (kèm đoạn dùng chung). "
                     "Đọc file này thay cho `de-nhap.md` đầy đủ và không mở `de-nhap.md`; các câu ngoài danh sách đã pass, không bàn lại.\n\n") + text
         open(os.path.join(luot, out_name), "w", encoding="utf-8").write(text)
         print(f"  - vong1/luot/{out_name}  ->  kết quả: vong1/luot/{res}")
-    tu_chua(d, luot, a.noi_tuyen)
+    tu_chua(d, luot, a.noi_tuyen, getattr(a, "gon", False))
     print(f"\nCâu test tầng 2: {fmt(s2)}\nCâu test tầng 3: {fmt(s3)}")
-    print(f"Khi cả bốn đã ghi kết quả: python3 skill/scripts/b5_round.py gom {a.ma_de}")
+    print(f"Khi các agent đã ghi kết quả: python3 skill/scripts/b5_round.py gom {a.ma_de}")
 
 
 # ---------------------------------------------------------------- gom
@@ -296,6 +337,9 @@ def gom(a):
     extra = ["--so-de", a.root]
     sp = os.path.join(luot, "trang-thai-luot.json")
     ts = load_json(sp, {"tang2": False, "tang3": False, "cbm": False})
+    if getattr(a, "lai_gom", False):
+        # Reapply corrected reviewer files through the normal merger, never by editing state.
+        ts.update(tang2=False, tang3=False, cbm=False)
     f = lambda n: os.path.join(luot, n)
     has = lambda n: os.path.exists(f(n))
     base = dict(MA_DE=a.ma_de, THU_MUC_DU_AN=a.thu_muc, **L)
@@ -309,7 +353,11 @@ def gom(a):
                 dq.add(f"{x.get('ma_muc')}|{x.get('cau')}")
     ts["da_quyet"] = sorted(dq)
 
-    # tầng 2
+    # tầng 2: người duyệt kiêm thẩm định thay vai đọc nội dung (gộp 2026-12-15). Lỗi của người đó nằm ở tầng 3 (a.json);
+    # tầng 2 chỉ cần biết những câu nào người đó đã đọc, nên dựng doc.json với da_kiem của a.json và không lặp lỗi.
+    if has("a.json") and (not has("doc.json") or str(load_json(f("doc.json"), {}).get("ghi_chu", "")).startswith("dựng từ a.json")):
+        save_json(f("doc.json"), {"da_kiem": load_json(f("a.json"), {}).get("da_kiem", []), "loi": [], "quyet_dinh": [],
+                                   "ghi_chu": "dựng từ a.json: người duyệt kiêm chuyên gia thẩm định (không còn vai đọc nội dung)"})
     if not ts["tang2"]:
         if has("giai.json") and has("doc.json"):
             args = [a.ma_de, "--doc", f("doc.json"), "--giai", f("giai.json")] + extra
@@ -338,9 +386,6 @@ def gom(a):
             if rc == 0:
                 ts["tang3"] = True
                 tin.append("Tầng 3: " + out.splitlines()[-1])
-            elif rc == 3:
-                tin.append("Tầng 3: hai người duyệt bất đồng, cần người phân xử.")
-                wave2.append("phan-xu.md")
             else:
                 sys.exit("Gộp tầng 3 lỗi:\n" + out)
         else:
@@ -349,8 +394,14 @@ def gom(a):
 
     rc, out = run("b5_run_evals.py", [a.ma_de, "--chi-tong-hop"] + extra)
 
-    # CẢNH BÁO còn mở: áp quyết định của người phân xử (nếu có), chỉ cho mục thật sự còn mở
+    # CẢNH BÁO còn mở chưa ai quyết: không còn người phân xử (gỡ 2026-12-15), mục cứng tính là CHẶN, mục mềm ghi nhận GHI CHÚ
     open_w = open_warnings(d)
+    mot = True
+    if mot and open_w and ts["tang2"] and ts["tang3"] and not ts["cbm"] and not has("c.json"):
+        # Không còn phân xử (2026-12-15): CẢNH BÁO còn mở chưa ai quyết thì mục cứng tính là CHẶN (vào phiếu sửa),
+        # mục mềm ghi nhận GHI CHÚ; dùng lại đường áp quyết định bên dưới.
+        save_json(f("c.json"), {"canh_bao_mo": [dict(ma_muc=i["ma_muc"], cau=i["cau"], quyet_dinh="sửa", ly_do=i.get("mo_ta", ""),
+                                                      sua=i.get("sua") or i.get("mo_ta", "")) for i in open_w]})
     if open_w and has("c.json") and not ts["cbm"]:
         c = load_json(f("c.json"), {})
         mo = {(i["ma_muc"], i["cau"]) for i in open_w}
@@ -367,7 +418,8 @@ def gom(a):
                             "mo_ta": "[mềm] phân xử đề nghị sửa: " + x.get("ly_do", ""), "sua": x.get("sua", x.get("ly_do", ""))})
             else:
                 loi.append({"ma_muc": x["ma_muc"], "cau": x.get("cau"), "muc": "CHẶN",
-                            "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: " + x.get("ly_do", ""), "sua": x.get("sua", x.get("ly_do", ""))})
+                            "mo_ta": ("CẢNH BÁO mục cứng chưa ai quyết, tính là CHẶN (không còn phân xử): " if mot else "người phân xử yêu cầu sửa CẢNH BÁO: ") + x.get("ly_do", ""),
+                            "sua": x.get("sua", x.get("ly_do", ""))})
         if qd or loi:
             if os.path.exists(os.path.join(vd, "tang3.json")):
                 sys.exit("vong1/tang3.json chưa được áp dụng; chạy lại gom")
@@ -389,34 +441,10 @@ def gom(a):
     chan_cau = {x.get("cau") for t in ("1", "2", "3") for x in st_["loi"].get(t, []) if x.get("muc") == "CHẶN" and x.get("cau") is not None}
     chan_cau |= {x.get("cau") for x in load_json(os.path.join(vd, "tang1.json"), []) if x.get("muc") == "CHẶN" and x.get("cau") is not None}
     open_w = [i for i in open_w if i["cau"] not in chan_cau]
-    if open_w and ts.get("pxu", 0) >= 3:
-        tin.append("Đã phân xử 3 lần mà vẫn còn CẢNH BÁO chưa quyết: dừng và báo người dùng.")
-    elif ("phan-xu.md" in wave2) or (open_w and ts["tang2"] and ts["tang3"] and not ts["cbm"]):
-        lines = [f"- [{i['muc']}] {i['ma_muc']} câu {i['cau'] if i['cau'] is not None else 'đề'}: {i['mo_ta']}" for i in open_w] or ["(không có)"]
-        open(f("phan-xu.md"), "w", encoding="utf-8").write(
-            fill(role_body("05-phan-xu.md"), **base,
-                 BAT_DONG=(f"`{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/nguoi-duyet-ao/bat-dong.json`" if os.path.exists(bat_dong) and not ts["tang3"] else "không có"),
-                 CANH_BAO_MO="\n".join(lines), KET_QUA_JSON=f"{a.thu_muc}/exams/pbt/{a.ma_de}/vong1/luot/c.json"))
-        if "phan-xu.md" not in wave2:
-            wave2.append("phan-xu.md")
-
-    tu_chua(d, luot, a.noi_tuyen)
+    tu_chua(d, luot, a.noi_tuyen, getattr(a, "gon", False))
     print("\n".join(tin))
     print(conclusion(d))
-    if wave2:
-        print("\nĐợt 2: giao (tối đa 2 agent cùng lúc):")
-        for w in wave2:
-            print("  - vong1/luot/" + w)
-        print(f"Rồi chạy lại: python3 skill/scripts/b5_round.py gom {a.ma_de}")
-        # đợt 2 chỉ còn phân xử nhưng đã có lỗi CHẶN cần sửa: dựng sẵn lời giao việc sửa lỗi để sửa song song (2026-12-04)
-        chan_s, canh_s = phieu_sua(d)
-        if chan_s and all(w.startswith("phan-xu") for w in wave2):
-            ok_s = da_chap_nhan(d)
-            txt_s = lambda xs: "\n".join("- " + x for x in xs) if xs else "(không có)"
-            open(f("sua-loi.md"), "w", encoding="utf-8").write(
-                fill(role_body("07-sua-loi.md"), **base, CHAN=txt_s(chan_s), CANH_BAO=txt_s(canh_s), KHONG_SUA=txt_s(ok_s[:30]) if ok_s else "(không có)"))
-            print(f"Đã có {len(chan_s)} lỗi CHẶN: lời giao việc sửa lỗi dựng sẵn ở vong1/luot/sua-loi.md (vai 07), có thể giao ngay, không cần chờ phân xử.")
-    elif "ĐẠT EVALS VÒNG 1" in conclusion(d) and "CHƯA ĐẠT" not in conclusion(d):
+    if "ĐẠT EVALS VÒNG 1" in conclusion(d) and "CHƯA ĐẠT" not in conclusion(d):
         print("Đạt evals vòng 1: sang bước 7 (tạo audio, ảnh), không cần người dùng duyệt.")
     else:
         chan, canh = phieu_sua(d)
@@ -432,12 +460,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("lenh", choices=["chuan-bi", "gom"])
     ap.add_argument("ma_de")
+    ap.add_argument("--lai-gom", action="store_true", help="gom lại tệp reviewer đã đính chính, giữ nguyên lượt và bản nháp")
+    ap.add_argument("--giai-lai-tat-ca", action="store_true", help="vô hiệu bằng chứng tầng 2 bị lộ đáp án và giải mù toàn đề lại")
     ap.add_argument("--so-de", default=None)
     ap.add_argument("--khong-chia", action="store_true", help="cả hai bản duyệt cùng đọc mọi câu (mặc định: lượt từ 20 câu thì chia Nghe/Đọc)")
     ap.add_argument("--bo-qua-chua-gom", action="store_true", help="chuan-bi dù lượt trước chưa gom hết kết quả (sẽ bỏ kết quả đó)")
     ap.add_argument("--noi-tuyen", action="store_true", help="đính nội dung cần đọc vào lời giao việc, để dùng ở ứng dụng không có công cụ đọc/ghi file")
+    ap.add_argument("--khong-gon", action="store_true", help="tắt chế độ gọn (mặc định bật từ 2026-12-15): không đính sẵn bản mù/đề vào lời giao việc, tác nhân tự đọc từng file")
     ap.add_argument("--thu-muc", default=THU_MUC_MAC_DINH, help="đường dẫn thư mục dự án mà agent dùng để đọc/ghi file")
     a = ap.parse_args()
+    a.gon = not a.khong_gon
     a.root = os.path.normpath(a.so_de or os.path.join(ROOT, "exams", "pbt"))
     (chuan_bi if a.lenh == "chuan-bi" else gom)(a)
     try:  # ghi giờ để đo thời gian từng lượt; lỗi ghi log không được làm hỏng lượt evals

@@ -93,6 +93,28 @@ Lớp chữ (code ghép):
 
 
 class TestSimilar(unittest.TestCase):
+    def test_writing_prompts_and_samples_are_compared_without_fake_choices(self):
+        import b5_check_similar as S
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, "de-nhap.md")
+            source = ("## Nhóm 53\n### câu 53 (30점; tự luận)\n"
+                      "[VIẾT | câu 53 | điểm 30]\nCâu lệnh: 이 내용을 200~300자의 글로 쓰시오.\n"
+                      "Tài liệu:\n연령별 의자 위치를 조사하였다.\nĐáp án mẫu:\n나무 그늘을 선호했다.\n"
+                      "Lỗi thường gặp: 숫자를 잘못 읽지 않는다.\nÝ chính:\n- 다른 설명\n"
+                      "## Nhóm 54\n### câu 54 (50점; tự luận)\n"
+                      "[VIẾT | câu 54 | điểm 50]\nVăn bản:\n물건을 오래 보관하는 이유는 무엇인가?\n"
+                      "Đáp án mẫu:\n기억을 남길 수 있다.\n"
+                      "## Nhóm 55\n### câu 55 (2점; vừa)\n미완성 객관식\n")
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write(source)
+            questions = S.parse_exam(directory)
+            self.assertEqual(set(questions), {53, 54})
+            self.assertIn("연령별 의자 위치", questions[53]["noi_dung"])
+            self.assertNotIn("200~300", questions[53]["noi_dung"])
+            self.assertNotIn("나무 그늘", questions[53]["noi_dung"])
+            self.assertEqual(questions[53]["dap_an"], "나무 그늘을 선호했다.")
+            self.assertEqual(questions[54]["dap_an"], "기억을 남길 수 있다.")
+
     def parse(self, text):
         with tempfile.TemporaryDirectory() as t:
             write(os.path.join(t, "de-nhap.md"), text)
@@ -266,6 +288,23 @@ class TestBoKiDapAnMau(unittest.TestCase):
         text = "## Nhóm 1–2\n\n**Câu lệnh:** 다음을 듣고 물음에 답하십시오.\n\n<보기>\n가 : x\n나 : y\n\n### câu 1 (4점; dễ; đáp án ①)\n\n```\n[VOICE | câu 1]\n남자 : 안녕하세요.\n```\n"
         groups, loi = GS.parse_nghe(text)
         self.assertTrue(any("không có đáp án mẫu" in x for x in loi), loi)
+
+    def test_separate_answer_marker_fills_actual_spoken_response(self):
+        for marker, expected in (("①", "네, 수업이 있어요."), ("❸", "학교 앞이에요.")):
+            voice, answer = GS.parse_boki("남자 : 오늘 수업이 있어요?\n여자 : ____\n"
+                                         "① 네, 수업이 있어요. ② 내일 샀어요. ③ 학교 앞이에요. ④ 책을 읽어요.\n정답: " + marker)
+            self.assertEqual(voice[-1], ("nu", expected))
+            self.assertIn(answer, (1, 3))
+
+    def test_inline_nonfirst_correct_option_fills_response(self):
+        voice, answer = GS.parse_boki("가 : 어디예요?\n나 : ____\n①책　❷학교예요.　③오늘　④내일")
+        self.assertEqual(answer, 2)
+        self.assertEqual(voice[-1], ("nu", "학교예요."))
+
+    def test_missing_selected_response_blocks_script_generation(self):
+        text = "## Nhóm 1–2\n**Câu lệnh:** 다음을 듣고 물음에 답하십시오.\n<보기>\n남자 : 어디예요?\n여자 : ____\n정답: ②\n### câu 1 (4점; dễ; đáp án ①)\n"
+        _, errors = GS.parse_nghe(text)
+        self.assertTrue(any("thiếu văn bản đáp án đọc" in error for error in errors), errors)
 
 
 class TestKiemTaiLieu(unittest.TestCase):

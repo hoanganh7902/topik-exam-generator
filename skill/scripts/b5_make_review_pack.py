@@ -72,6 +72,9 @@ def main():
     doc_ky = [int(x) for x in a.doc_ky.split(",") if x.strip().isdigit()]
     ver = version_code(text)
     n_cau = len(st["cau"])
+    t2 = "-T2-" in a.ma_de
+    cap = "3–6" if t2 else "1–2"
+    tran = 6 if t2 else 2
 
     L = [f"# Gói duyệt cho người bản ngữ: {a.ma_de}", "",
          f"- Đề: {'TOPIK II' if '-T2-' in a.ma_de else 'TOPIK I'} (PBT), {n_cau} câu. Bản nháp đầy đủ: `exams/pbt/{a.ma_de}/de-nhap.md`.",
@@ -85,18 +88,18 @@ def main():
          "1. **Quyết định từng CẢNH BÁO** ở mục 3: ghi `chấp nhận — lý do` hoặc `sửa — nội dung cần sửa`.",
          "2. **Đọc toàn đề** (`de-nhap.md`) theo bảng kiểm ở mục 2 và ghi lỗi bạn thấy thêm vào mục 4.",
          "3. **Kết luận** ở mục 5 (chữ ký không bắt buộc).", "",
-         "Bạn không cần kiểm các việc máy đã kiểm: số câu, điểm, đáp án khớp khung, từ vượt trần cấp 2, độ dài, phân bố đáp án.", "",
+         f"Bạn không cần kiểm các việc máy đã kiểm: số câu, điểm, đáp án khớp khung, từ vượt trần cấp {tran}, độ dài, phân bố đáp án.", "",
          "## 2. Bảng kiểm khi đọc toàn đề", "",
          "| # | Hỏi | Chú ý đặc biệt |", "|---|---|---|",
          "| 1 | Tiếng Hàn có **tự nhiên** như người bản ngữ nói hoặc viết ở tình huống đó không? | hội thoại phần Nghe, tin nhắn, thông báo |",
          "| 2 | **Mức lịch sự và xưng hô** có nhất quán trong cùng một văn bản hoặc hội thoại không? | câu 해요체 lẫn 합쇼체 |",
          "| 3 | Có câu nào **dạy cách nói sai** hoặc khẩu ngữ lệch chuẩn mà người học dễ bắt chước không? | |",
-         "| 4 | Ngữ pháp và từ vựng có hợp **cấp 1–2** không? | máy chỉ lọc mẫu đã biết; bạn nhìn bằng kinh nghiệm dạy |",
+         f"| 4 | Ngữ pháp và từ vựng có hợp **cấp {cap}** không? | máy chỉ lọc mẫu đã biết; bạn nhìn bằng kinh nghiệm dạy |",
          "| 5 | **Đáp án có duy nhất** không, các phương án sai có sai rõ không? | câu điền liên từ, vĩ tố, sắp xếp câu |",
          "| 6 | Có **định kiến** (giới, tuổi, nghề, vùng miền) hoặc tên, địa danh, thương hiệu thật không? | vai nam nữ, nghề nghiệp trong hội thoại |",
          "| 7 | Nội dung có **phù hợp mọi lứa tuổi**, trung lập, không phản cảm không? | |",
          "| 8 | Phần Nghe: lời đọc (trong khối `[VOICE]`) có **dễ nghe nhầm** hai nghĩa hoặc đáp án thứ hai khi chỉ nghe không? | số, giờ, giá, từ gần âm |",
-         "| 9 | Mức khó **dễ, vừa, khó** của từng câu có hợp lý với người học cấp 1–2 không? | |", ""]
+         f"| 9 | Mức khó **dễ, vừa, khó** của từng câu có hợp lý với người học cấp {cap} không? | |", ""]
     if doc_ky:
         L += [f"Các câu mô hình giải độc lập thấy chắc ở mức vừa, nên đọc kỹ thêm: **{', '.join(map(str, sorted(doc_ky)))}**.", ""]
 
@@ -107,9 +110,12 @@ def main():
     else:
         L += ["| STT | Câu | Mã mục | Vấn đề | Gợi ý của hệ thống | Quyết định |", "|---|---|---|---|---|---|"]
         for k, i in enumerate(canh, 1):
+            suggestion = i.get("sua") or ""
+            if t2 and i["ma_muc"] == "B5":
+                suggestion = "Xét mẫu trong ngữ cảnh TOPIK II cấp 3–6; ngoài bảng giáo trình chỉ là cảnh báo. Sửa khi sai ngữ pháp hoặc vượt trần cấp 6; không áp danh sách chặn TOPIK I."
             L.append("| {} | {} | {} | {} | {} | |".format(
                 k, i["cau"] if i["cau"] is not None else "đề", i["ma_muc"],
-                i["mo_ta"].replace("|", "/").replace("\n", " "), (i.get("sua") or "").replace("|", "/").replace("\n", " ")))
+                i["mo_ta"].replace("|", "/").replace("\n", " "), suggestion.replace("|", "/").replace("\n", " ")))
         L += ["", "### Trích các câu liên quan", ""]
         seen = set()
         for i in canh:

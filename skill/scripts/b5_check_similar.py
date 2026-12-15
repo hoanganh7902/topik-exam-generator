@@ -90,6 +90,18 @@ def parse_exam(dirpath):
                         break
             da = DAP_AN.search(m.group(2))
             if not da:
+                # T2 Viết có đáp án mẫu, không có phương án trắc nghiệm trong tiêu đề.
+                # Vẫn so đề bài và đáp án thật; không giả một lựa chọn ① để lọt parser.
+                if not re.search(r"^\[VIẾT\s*\|\s*câu\s*" + re.escape(m.group(1)) + r"\s*\|", body, re.M):
+                    continue
+                prompt, separator, sample = body.partition("Đáp án mẫu:")
+                if not separator:
+                    sample = ""
+                sample = re.split(r"^Lỗi thường gặp:|^Ý chính|^Barem", sample, maxsplit=1, flags=re.M)[0]
+                prompt = re.sub(r"^Câu lệnh:.*$", "", prompt, flags=re.M)
+                prompt = re.sub(r"\[(?:VIẾT|HÌNH)[^\]]*\]|```", " ", prompt)
+                out[int(m.group(1))] = {"noi_dung": prompt.strip(), "dap_an": sample.strip(),
+                                       "goc": os.path.basename(f)}
                 continue
             body = re.sub(r"^Nhiễu:.*$", "", body, flags=re.M)
             body = re.sub(r"\[VOICE[^\]]*\]|```|\[HÌNH[^\]]*\]", " ", body)

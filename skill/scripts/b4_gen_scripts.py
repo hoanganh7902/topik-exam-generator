@@ -86,7 +86,7 @@ def parse_boki(block):
     """block: các dòng giữa <보기> và '### câu'. Trả (dòng đọc [(vai,txt)], số đáp án mẫu hoặc None)."""
     lines = [l.strip() for l in block.splitlines() if l.strip()]
     dap = None
-    opt = ""
+    options = {}
     for l in lines:
         # Hai cách ghi đáp án mẫu của <보기>: dấu ❶ ngay đầu dòng phương án (cũ), hoặc dòng riêng "정답: ❶" / "정답: ①" (các đề từ T1-0050).
         # Bản cũ chỉ hiểu cách thứ nhất nên cách thứ hai ra "정답은 None번입니다" trong kịch bản (2026-12-10).
@@ -94,10 +94,13 @@ def parse_boki(block):
         if mm:
             dap = ("❶❷❸❹".index(mm.group(1)) if mm.group(1) in "❶❷❸❹" else "①②③④".index(mm.group(1))) + 1
             continue
-        if l[0] in "❶❷❸❹":
-            dap = "❶❷❸❹".index(l[0]) + 1
-            m = re.match(r"❶\s*(.*?)(?=\s*[②③④]|$)", l) if l[0] == "❶" else None
-            opt = m.group(1).strip() if m else ""
+        for marker, value in re.findall(r"([①②③④❶❷❸❹])\s*([^①②③④❶❷❸❹]*)", l):
+            position = ("❶❷❸❹".index(marker) if marker in "❶❷❸❹" else NUM.index(marker)) + 1
+            if value.strip():
+                options[position] = value.strip()
+            if marker in "❶❷❸❹":
+                dap = position
+    opt = options.get(dap, "")
     voice = []
     for l in lines:
         m = re.match(r"(남자|여자|가|나)\s*:\s*(.*)$", l)
@@ -125,10 +128,15 @@ def parse_nghe(text):
         gioi_thieu = gm.group(1).strip() if gm else ""
         boki, dap = None, None
         bm = re.search(r"<보기>\n(.*?)(?=\n###|\n```)", sec, re.S)
-        if bm:
+        first_question = re.search(r"^###\s+câu\s+\d+", sec, re.M)
+        # A listening example belongs to the group introduction. A <보기>
+        # inside a reading insertion question is the sentence to insert.
+        if bm and (first_question is None or bm.start() < first_question.start()):
             boki, dap = parse_boki(bm.group(1))
             if dap is None:   # không có đáp án mẫu thì lời dẫn thành "정답은 None번입니다": báo lỗi thay vì sinh kịch bản sai
                 loi.append(f"nhóm {a}–{b}: <보기> không có đáp án mẫu (cần dòng '정답: ❶' hoặc dấu ❶ ở phương án)")
+            elif any(not text.strip() for _, text in boki):
+                loi.append(f"nhóm {a}–{b}: <보기> thiếu văn bản đáp án đọc, không được sinh lượt thoại rỗng")
         voices = {}
         for vm in VOICE.finditer(sec):
             s = int(vm.group(1))

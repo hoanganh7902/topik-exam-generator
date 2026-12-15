@@ -29,7 +29,8 @@ Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). **Các quy tắc n
 | `skill/SKILL.md` | Quy trình tạo đề (Phần A xây dựng, Phần B mỗi lần tạo đề) và nguyên tắc vận hành |
 | `skill/scripts/` | `a*` xây kho dữ liệu và design-guide; `b1` đến `b4` cấp mã, khung, bản nháp; `b5_*` evals; `b7_*` audio và hình; `b8_build_pdf.py`; `b9_check_media.py`; `b10_*` xuất file cuối và tiêu đề bài học |
 | `skill/evals/` | Đặc tả evals vòng 1, vòng 2, TOPIK II; `vai/` là hướng dẫn từng vai (dùng lại cho mọi đề) |
-| `skill/agents/vai.json`, `.claude/agents/` | Nguồn trung lập của các vai agent và bản định nghĩa cho Claude (sinh bằng `b5_export_agents.py`) |
+| `AGENTS.md`, `skill/agents/` | Hướng dẫn chung, nguồn vai trung lập, profile model Claude/Codex/generic và cách tích hợp host |
+| `.claude/agents/` | Bản sinh từ vai/profile; A/B riêng, model phân xử chưa khai báo ghi `.unconfigured` |
 | `skill/miwiz/` | Số hóa lên Miwiz: **`api/` (cách chính từ 2026-12-10: script API, tài liệu API, xem CLAUDE.md mục 3a)**; cách tạo bộ thẻ và đẩy bài học PDF, script Playwright (`automation/`, dự phòng), tài liệu tham khảo |
 | `standard/` | Bản chuẩn cấu trúc PBT và quy chuẩn media |
 | `design-guide/pbt/` | Hướng dẫn thiết kế câu hỏi chung và từng phần |
@@ -37,6 +38,10 @@ Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). **Các quy tắc n
 | `exams/pbt/<mã đề>/` | Dữ liệu làm việc của từng đề: khung, bản nháp, báo cáo evals, `audio/`, `images/`, `pdf/` |
 | `ouput/<mã đề>/` | **File cuối để xem** của từng mã đề (không đưa lên git) |
 | `tests/` | Kiểm thử các script (`python3 tests/run_tests.py`) |
+
+## Tiêu đề và giá Miwiz
+
+Quy tắc hiện hành: [Tiêu đề và giá TOPIK](skill/miwiz/quy-tac-tieu-de-va-gia.md). Không có mã đề trong tiêu đề công khai; bài giữ tiêu đề tiếng Hàn PDF, bộ thẻ có số đề và kỹ năng Việt–Hàn. Đề 1–20 miễn phí, từ 21 giá 5 MiCoin/bài.
 
 ## Bắt đầu sử dụng
 

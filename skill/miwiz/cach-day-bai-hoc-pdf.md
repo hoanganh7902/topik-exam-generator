@@ -18,7 +18,7 @@ Trang tạo bài học (`https://miwiz.net/create-lesson`) có liên kết **"Th
 
 - **Nội dung bài học = chỉ `de-thi.pdf`** (nút "Thay thế nội dung bằng PDF").
 - **`dap-an.pdf` và `script-nghe.pdf` = "Tài liệu đính kèm"** của bài (mục "Thêm file (n/10)", tối đa 10 tệp, nhận mọi loại tệp, thêm được nhiều tệp một lần). Audio và ảnh không đưa lên Miwiz trong cấu trúc này.
-- **Tiêu đề:** `[Mã đề] Đề tham khảo số N - <tiêu đề lấy trong đề thi PDF>`, ví dụ `[PBT-T1-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK I`. Sinh bằng `python3 skill/scripts/b10_lesson_title.py <mã đề>` (N là số thứ tự trong mã đề, tiêu đề là dòng chữ đầu trang 1 của PDF). Cách hiểu "số N" là số thứ tự của mã đề do mình suy ra; nếu bạn muốn đánh số khác thì đổi trong script.
+- **Tiêu đề và giá:** áp dụng [quy tắc hiện hành](quy-tac-tieu-de-va-gia.md). `Đề luyện thi TOPIK I/II số N - <tiêu đề tiếng Hàn trong PDF>`; T2 thêm kỹ năng ở cuối. Không có mã đề trong tên. Đề 1–20 miễn phí, từ 21 giá 5 MiCoin/bài.
 - Mặc định "Chỉ mình tôi". Lĩnh vực và Chủ đề do người dùng chọn.
 
 Các file cần nằm sẵn ở `ouput/<mã đề>/` (xuất bằng `python3 skill/scripts/b10_export_output.py <mã đề>`).

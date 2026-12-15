@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "codex": {
+      "adapter": "codex",
+      "reasoning_effort": "high",
+      "roles": {
+        "dieu-phoi": "gpt-6.1-sol",
+        "soan": "gpt-6.1-sol",
+        "giai-mu": "gpt-5.6-sol",
+        "duyet-A": "gpt-6.1-sol",
+        "sua-loi": "gpt-6.1-sol"
+      }
+    },
+    "claude-code": {
+      "adapter": "claude-code",
+      "roles": {
+        "dieu-phoi": "opus",
+        "soan": "sonnet",
+        "giai-mu": "sonnet",
+        "duyet-A": "opus",
+        "sua-loi": "sonnet"
+      }
+    },
+    "generic": {
+      "adapter": "generic",
+      "roles": {
+        "dieu-phoi": null,
+        "soan": null,
+        "giai-mu": null,
+        "duyet-A": null,
+        "sua-loi": null
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Authorized by the user for all TOPIK scheduled runs in this project.
+# The runner validates exam IDs and builds fixed status messages; no arbitrary shell/body.
+prefix_rule(
+    pattern = ["/usr/bin/python3", "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py", ["doctor", "media", "publish", "verify", "notify", "part-check", "agents", "agent-task", "agent-dispatch", "check", "scripts", "grammar", "extra", "similar", "topics", "review-pack", "audit", "evals", "test", "deck-thumbnails", "lesson-prices"]],
+    decision = "allow",
+    justification = "User-authorized TOPIK generation/public Miwiz upload and status-only Telegram notifications for scheduled runs in this project. Includes the runner's fixed local check/evals/agent-payload subcommands (they run fixed scripts with validated exam/run IDs); telegram-status is not included.",
+    match = [
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py doctor",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py publish PBT-T1-0055",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py publish PBT-T2-0044",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py notify 1 start run-1 PBT-T1-0055",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0074 nghe-a --cau 1-4",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py evals chuan-bi PBT-T2-0074",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py agent-task t2_20261215T0600VN PBT-T2-0074 giai-mu",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py check PBT-T2-0074 --cau 1-4",
+    ],
+    not_match = [
+        "/usr/bin/python3 -c print(1)",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py shell",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/api/day-de-len-miwiz.py nap PBT-T1-0055",
+    ],
+)

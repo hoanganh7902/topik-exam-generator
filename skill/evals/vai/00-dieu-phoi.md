@@ -10,19 +10,26 @@ Mọi vai chạy **cùng một đợt**, không nối tiếp từng tầng. Mỗ
 |---|---|---|---|
 | `01-kiem-script.md` | Kiểm script | máy | mọi kiểm đo được (tầng 1) |
 | `02-giai-mu.md` | Giải mù | mô hình A | giải đề như thí sinh, chỉ thấy bản mù |
-| `03-doc-noi-dung.md` | Đọc nội dung | mô hình B | kiểm các mục [M] của evals-vong1.md |
-| `04-duyet-ban-ngu.md` | Duyệt bản ngữ (chạy hai bản A, B) | mô hình C, D | đóng vai giáo viên bản ngữ, đọc mù rồi đọc gói duyệt |
-| `05-phan-xu.md` | Phân xử | mô hình E | quyết bất đồng, câu lệch đáp án và CẢNH BÁO còn mở |
+| `03-doc-noi-dung.md` | Đọc nội dung (**đã gộp vào vai 04 từ 2026-12-15**; tệp giữ làm lưu trữ, không còn giao) | không còn | kiểm các mục [M] của evals-vong1.md |
+| `04-duyet-ban-ngu.md` | Duyệt bản ngữ kiêm chuyên gia thẩm định đề (**một người, một lần** từ 2026-12-15) | mô hình C | đóng vai giáo viên bản ngữ kiêm chuyên gia thẩm định: đọc mù, làm bảng kiểm [M] và bảng kiểm bản ngữ, rồi đọc gói duyệt; duyệt mọi câu |
+| `05-phan-xu.md` | Phân xử (**đã gỡ 2026-12-15**; tệp giữ làm lưu trữ, không còn giao) | không còn | quyết bất đồng, câu lệch đáp án và CẢNH BÁO còn mở |
 | `06-tong-hop.md` | Tổng hợp | máy | một báo cáo duy nhất và cổng SẴN SÀNG |
 | `07-sua-loi.md` | Sửa lỗi | mô hình soạn đề | sửa đúng các câu trong phiếu sửa (bước 4) |
 
-**Chia việc duyệt:** lượt từ 20 câu trở lên, bản A duyệt Nghe và bản B duyệt Đọc (`vong1/luot/chia.json`); lượt nhỏ cả hai cùng duyệt. Người phân xử chỉ xét mục cứng; mục mềm do hai người bất đồng hoặc một người nêu thì tự ghi nhận GHI CHÚ.
+**Một người duyệt (mặc định từ 2026-12-15):** lượt đầu giao hai agent: giải mù, và một người duyệt bản ngữ kiêm chuyên gia thẩm định (file `duyet-A.md`, duyệt mọi câu; đã gộp vai đọc nội dung). Người duyệt viết `a.json`; máy tự dựng `doc.json` từ `da_kiem` của `a.json` để tầng 2 biết các câu đã được đọc. Không có bản B và không còn phân xử: lỗi người duyệt nêu được nhận thẳng, CẢNH BÁO mục cứng người duyệt cho `sửa` hoặc chưa ai quyết là CHẶN (vào phiếu sửa), mục mềm ghi nhận GHI CHÚ. Lượt sửa: chỉ duyệt lại nhóm câu đã sửa (một người duyệt). 
 
-Các mô hình A đến E nên khác nhau. Người giải mù không được thấy kết quả của ai.
+**Chia việc duyệt (đã bỏ):** trước đây lượt từ 20 câu trở lên, bản A duyệt Nghe và bản B duyệt Đọc (`vong1/luot/chia.json`); lượt nhỏ cả hai cùng duyệt. Người phân xử chỉ xét mục cứng; mục mềm do hai người bất đồng hoặc một người nêu thì tự ghi nhận GHI CHÚ.
+
+Giải mù và duyệt bản ngữ dùng hai model thực khác nhau (kiểm ở preflight). Người giải mù không được thấy kết quả của ai.
 
 ## Agent chạy các vai
 
-Nội dung vai nằm ở các file trong thư mục này (bản gốc duy nhất, thuần Markdown, dùng được trên nền tảng khác). Cấu hình chạy nằm ở `.claude/agents/` (sinh từ `skill/agents/vai.json` bằng `b5_export_agents.py claude-code`, không sửa tay): `evals-giai-mu`, `evals-doc-noi-dung`, `evals-duyet-ban-ngu` (dùng hai lần, đổi mô hình cho bản B), `evals-phan-xu`, `evals-sua-loi`. Khi giao việc: gọi agent tương ứng và chỉ nói tên file lời giao việc trong `vong1/luot/`. Vai 01 và 06 là script nên không có agent.
+**Hiện hành 2026-12-11:** model và cách gọi theo `skill/agents/nen-tang.md`.
+`vai.json` tách duyệt A/B thành hai vai riêng để ánh xạ đúng model. Định nghĩa
+Claude dưới đây là một bản xuất; không bắt ứng dụng khác có Sonnet/Opus/fable.
+Chạy preflight trước cấp mã; dùng payload thật, giữ phiên độc lập và receipt.
+
+Nội dung vai nằm ở các file trong thư mục này (bản gốc duy nhất, thuần Markdown, dùng được trên nền tảng khác). Cấu hình chạy nằm ở `.claude/agents/` (sinh từ `skill/agents/vai.json` bằng `b5_export_agents.py claude-code`, không sửa tay): `evals-giai-mu`, `evals-doc-noi-dung`, `evals-duyet-a`, `evals-duyet-b` (model riêng theo profile), `evals-phan-xu`, `evals-sua-loi`. Khi giao việc: gọi agent tương ứng và chỉ nói tên file lời giao việc trong `vong1/luot/`. Vai 01 và 06 là script nên không có agent.
 
 ## Dùng ở ứng dụng khác
 

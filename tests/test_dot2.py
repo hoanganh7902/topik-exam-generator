@@ -142,6 +142,28 @@ class TestCheckPartDeSongSong(unittest.TestCase):
 
 
 class TestPipelineSomVaHash(unittest.TestCase):
+    def test_ad_background_is_available_when_text_composition_runs(self):
+        from unittest.mock import patch
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(self._de(tmp, dat=True, texts="[HÌNH | câu 59 | loại B | tệp 59_1.png | 1654x886 px]\n"))
+            background = directory / "images/_background/59_1.png"
+            composed = directory / "images/59_1.png"
+            def stage(step, *args):
+                if step == "b7_scene":
+                    background.parent.mkdir(parents=True)
+                    background.write_bytes(b"synthetic background")
+                if step == "b7_text":
+                    self.assertTrue(background.exists(), "Nền minh họa phải tạo trước khi ghép chữ")
+                    composed.write_bytes(background.read_bytes() + b" + exact text")
+                if step == "b8_pdf":
+                    self.assertTrue(composed.exists(), "PDF phải dùng ảnh đã ghép xong")
+                return "xong", "synthetic stage"
+            with patch.object(pipeline.sys, "argv", ["pipeline", "PBT-T1-0098", "--so-de", tmp]), \
+                 patch.object(pipeline, "chay_buoc", side_effect=stage):
+                pipeline.main()
+            self.assertEqual(composed.read_bytes(), b"synthetic background + exact text")
+
     def _de(self, tmp, ma="PBT-T1-0098", dat=False, texts="# x\n"):
         d = os.path.join(tmp, ma); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "de-nhap.md"), "w", encoding="utf-8").write(texts)
@@ -226,8 +248,8 @@ class TestLessonTitleKhongCoPdftotext(unittest.TestCase):
             json.dump({"deckName": "[PBT-T2-0098] Đề tham khảo số 98 - Đọc - 한국어능력시험 TOPIK II 읽기"}, open(os.path.join(od, "bo-the-doc.json"), "w", encoding="utf-8"))
             with mock.patch.object(lt.subprocess, "run", side_effect=FileNotFoundError):
                 nv = lt.title_of("PBT-T2-0098", root, "nghe-viet"); dc = lt.title_of("PBT-T2-0098", root, "doc")
-        self.assertEqual(nv, "[PBT-T2-0098] Đề tham khảo số 98 - 한국어능력시험 TOPIK II 듣기 · 쓰기 - Nghe + Viết")
-        self.assertEqual(dc, "[PBT-T2-0098] Đề tham khảo số 98 - 한국어능력시험 TOPIK II 읽기 - Đọc")
+        self.assertEqual(nv, "Đề luyện thi TOPIK II số 98 - 한국어능력시험 TOPIK II 듣기 · 쓰기 - Nghe + Viết")
+        self.assertEqual(dc, "Đề luyện thi TOPIK II số 98 - 한국어능력시험 TOPIK II 읽기 - Đọc")
 
 
 class TestPipeline(unittest.TestCase):
@@ -288,9 +310,9 @@ class TestPipelineMiwiz(unittest.TestCase):
 
     def test_gui_telegram_loi_khong_nem_ngoai_le(self):
         class R: returncode = 1; stdout = ""; stderr = "Lỗi: Chưa đọc được token trong Keychain."
-        with mock.patch.object(pipeline.subprocess, "run", return_value=R):
+        with mock.patch.dict(os.environ, {"TOPIK_SCHEDULED_RUN": "1", "TOPIK_BATCH_RUN_ID": ""}), mock.patch.object(pipeline.subprocess, "run", return_value=R):
             self.assertFalse(pipeline.gui_telegram("PBT-T1-0001", "x", True))
-        with mock.patch.object(pipeline.subprocess, "run", side_effect=OSError("khong co")):
+        with mock.patch.dict(os.environ, {"TOPIK_SCHEDULED_RUN": "1"}), mock.patch.object(pipeline.subprocess, "run", side_effect=OSError("khong co")):
             self.assertFalse(pipeline.gui_telegram("PBT-T1-0001", "x", False))
 
     def test_gui_telegram_chon_muc_theo_loai_de(self):
@@ -298,11 +320,27 @@ class TestPipelineMiwiz(unittest.TestCase):
         class R: returncode = 0; stdout = "Đã gửi, message_id=1"; stderr = ""
         def fake(cmd, **kw):
             seen.append((cmd, kw.get("input"))); return R
-        with mock.patch.object(pipeline.subprocess, "run", side_effect=fake):
+        with mock.patch.dict(os.environ, {"TOPIK_SCHEDULED_RUN": "1", "TOPIK_BATCH_RUN_ID": ""}), mock.patch.object(pipeline.subprocess, "run", side_effect=fake):
             pipeline.gui_telegram("PBT-T2-0001", "nd", True); pipeline.gui_telegram("PBT-T1-0001", "nd", False)
         self.assertEqual(seen[0][0][-4:], ["--level", "2", "--event", "complete"])
         self.assertEqual(seen[1][0][-4:], ["--level", "1", "--event", "failed"])
         self.assertEqual(seen[0][1], "nd")
+
+    def test_phien_thu_cong_van_gui_va_xep_hang_khi_khong_gui_duoc(self):
+        calls = []
+        class R: returncode = 1; stdout = ""; stderr = "Lỗi: Keychain"
+        class Q: returncode = 0; stdout = "Đã xếp hàng: x"; stderr = ""
+        def fake(cmd, **kw):
+            calls.append(cmd[2]); return R if cmd[2] == "send" else Q
+        with mock.patch.dict(os.environ, {"TOPIK_SCHEDULED_RUN": "0", "TOPIK_BATCH_RUN_ID": ""}), mock.patch.object(pipeline.subprocess, "run", side_effect=fake):
+            self.assertFalse(pipeline.gui_telegram("PBT-T1-0001", "x", True))
+        self.assertEqual(calls, ["send", "enqueue"])
+
+    def test_khong_gui_tien_do_tung_de_trong_lo(self):
+        with mock.patch.object(pipeline.subprocess, "run") as run:
+            with mock.patch.dict(os.environ, {"TOPIK_SCHEDULED_RUN": "1", "TOPIK_BATCH_RUN_ID": "lo-1"}):
+                self.assertFalse(pipeline.gui_telegram("PBT-T1-0001", "x", True))
+            run.assert_not_called()
 
     def test_de_da_len_miwiz_ma_de_doi_thi_dung_khong_nap_lai(self):
         with tempfile.TemporaryDirectory() as t:
@@ -334,6 +372,26 @@ class TestPipelineMiwiz(unittest.TestCase):
                  mock.patch.object(pipeline.subprocess, "run", side_effect=lambda *a, **k: calls.append(a)):
                 ok = pipeline.giai_doan_miwiz("PBT-T1-0097", d, st, os.path.join(d, "s.json"), False)
             self.assertFalse(ok); self.assertEqual(calls, []); self.assertEqual(st["b11_miwiz"]["trang_thai"], "thieu-khoa")
+
+    def test_chi_gui_link_cuoi_khi_co_thumbnail_verified(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = os.path.join(t, 'exam'); os.makedirs(d)
+            open(os.path.join(d, 'de-nhap.md'), 'w').write('synthetic')
+            open(os.path.join(d, 'khung.tsv'), 'w').write('')
+            class R: returncode = 0; stdout = 'synthetic upload'; stderr = ''
+            for ready, deck_ready in ((False, True), (True, False), (True, True)):
+                receipt = {'thumbnail2_verified': ready, 'thumbnails': {'bai': 'thumb'}, 'url': {'bai': 'url'},
+                           'deck_thumbnails_verified': deck_ready, 'deck_thumbnails': {'nghe': 'n', 'doc': 'd'}}
+                with open(os.path.join(t, 'PBT-T1-0097.json'), 'w') as f:
+                    json.dump(receipt, f)
+                st = {'b10_deck': {'trang_thai': 'xong', 'hash': pipeline.dau_van_tay(d)}}
+                with mock.patch.object(pipeline, 'STATE_API', t), \
+                     mock.patch.object(pipeline, 'moi_truong_miwiz', return_value={'DOTENV_CONFIG_PATH': '/unused'}), \
+                     mock.patch.object(pipeline.subprocess, 'run', return_value=R), \
+                     mock.patch.object(pipeline, 'gui_telegram') as notify:
+                    result = pipeline.giai_doan_miwiz('PBT-T1-0097', d, st, os.path.join(t, 'state.json'), False)
+                    self.assertEqual(result, ready and deck_ready)
+                    self.assertEqual(notify.call_count, int(ready and deck_ready))
 
     def test_loi_nap_gui_telegram_loi_va_dung(self):
         with tempfile.TemporaryDirectory() as t:

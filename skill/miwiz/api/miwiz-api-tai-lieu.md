@@ -625,3 +625,7 @@ python3 -m unittest discover -s . -p test\_miwiz\_content\_api.py -v
 Chưa chạy thành công chuỗi CRUD/upload có xác thực và chưa nạp 70/104 thẻ thật. Phiên web trong Chrome chưa được dùng làm token của tiến trình kiểm thử. Không có thao tác ghi nào lên Production hoặc Dev trong lần đối chiếu này. Các ví dụ nội dung/ID là minh hoạ, không phải response ghi thực tế. Khi chạy bằng token tài khoản test, bổ sung kết quả từng bước vào báo cáo riêng thay vì đổi nhãn thành “đã kiểm thử” chỉ vì có mã nguồn.
 
 Nguồn: miwiz-api commit 95e82200, src/modules/{auth,lesson,deck,uploads}; istudy-api, routes/controllers/services của upload, topic, field, lession, deck, flashcard; web, src/api/upload-file, src/api/topic, api-routes-collection.ts và type-field.tsx.
+
+## Thumbnail bài học — xác minh ngày 2026-12-11
+
+Miwiz web hiện chỉ dùng `thumbnail2` cho ảnh bài học; `thumbnail` là trường cũ, có URL trong đó chưa chứng minh ảnh hiển thị. Khi tạo/sửa bài, gửi `thumbnail2: URL` (đồng thời giữ `thumbnail: URL` để tương thích). GET có thể trả `thumbnail2` dạng chuỗi/mảng/đối tượng tệp; chuẩn hóa bằng `lesson_thumbnail_src` trước đối chiếu. Đã kiểm trực tiếp trên web bài T1-0001 và T2-0001: ảnh xanh/vàng hiển thị.

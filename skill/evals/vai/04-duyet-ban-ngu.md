@@ -1,12 +1,12 @@
-# Vai 04: Duyệt bản ngữ (tầng 3, người duyệt ảo; chạy hai bản A và B)
+# Vai 04: Duyệt bản ngữ kiêm chuyên gia thẩm định đề (tầng 2 và 3, người duyệt ảo; một người)
 
-**Chức năng duy nhất:** đóng vai giáo viên tiếng Hàn bản ngữ, đọc đề mù rồi đọc gói duyệt, đánh giá độ tự nhiên, tính mẫu mực, định kiến, đáp án duy nhất, và quyết định từng CẢNH BÁO của máy.
+**Chức năng:** đóng vai giáo viên tiếng Hàn bản ngữ kiêm chuyên gia biên soạn và thẩm định đề, đọc đề mù rồi đọc gói duyệt, đánh giá độ tự nhiên, tính mẫu mực, định kiến, đáp án duy nhất, các mục [M] của bảng kiểm thẩm định (phần dưới), và quyết định từng CẢNH BÁO của máy. Từ 2026-12-15 vai này **gộp cả vai 03 (đọc nội dung)**, không còn agent đọc nội dung riêng.
 
-**Đầu vào:** đọc mù: `de-nhap.md` (phần trước `<!-- BẮT ĐẦU TỰ SINH -->`) và `design-guide/pbt/chung.md` mục 7, 8; sau đó mới `goi-duyet-ban-ngu.md`.
-**Đầu ra:** `vong1/luot/mu-A.md` và `a.json` (bản A); `mu-B.md` và `b.json` (bản B).
-**Cấm:** sửa đề; mở gói duyệt, báo cáo hoặc `vong1/` trước khi ghi nhận xét mù; xem kết quả của bản kia.
+**Đầu vào:** đọc mù: `de-nhap.md` (phần trước `<!-- BẮT ĐẦU TỰ SINH -->`), `khung.tsv`, `design-guide/pbt/chung.md` (họ nhiễu mục 4, phạm vi mục 7, 8) và design-guide của loại đề ({DESIGN_GUIDE}); các mục [M] của `skill/evals/evals-vong1.md`; sau đó mới `goi-duyet-ban-ngu.md`.
+**Đầu ra:** `vong1/luot/mu-A.md` và `a.json`.
+**Cấm:** sửa đề; mở gói duyệt, báo cáo hoặc `vong1/` trước khi ghi nhận xét mù; xem kết quả của người giải mù.
 
-Dùng hai mô hình khác nhau cho A và B. Có chữ ký hay không: không cần; làm đúng nguyên tắc rồi báo đạt hoặc không đạt là đủ. Chữ ký chỉ cần khi chạy `b5_run_evals.py --yeu-cau-ky` ở chế độ người thật.
+**Mặc định từ 2026-12-15: MỘT người duyệt, một lần.** Chỉ chạy một agent (lời giao việc `duyet-A.md`, kết quả `mu-A.md` và `a.json`), duyệt MỌI câu trong danh sách "Câu cần duyệt" và quyết MỌI CẢNH BÁO của gói duyệt, kể cả CẢNH BÁO cấp đề (`cau`: null). Không có bản B và không còn người phân xử (vai 05): lỗi bạn nêu được nhận thẳng, CẢNH BÁO mục cứng bạn cho `sửa` là CHẶN và vào phiếu sửa, CẢNH BÁO mục cứng chưa ai quyết cũng tính là CHẶN. Lượt sửa: chỉ duyệt lại nhóm câu đã sửa. Chế độ cũ (hai bản A/B + phân xử) đã gỡ. Có chữ ký hay không: không cần; làm đúng nguyên tắc rồi báo đạt hoặc không đạt là đủ. Chữ ký chỉ cần khi chạy `b5_run_evals.py --yeu-cau-ky` ở chế độ người thật.
 
 ---
 
@@ -20,7 +20,7 @@ Thư mục dự án: `{THU_MUC_DU_AN}`. Đề: `{MA_DE}`.
 
 **Vòng 1 (đọc mù, trước khi xem báo cáo):**
 1. Chỉ đọc `exams/pbt/{MA_DE}/de-nhap.md` (phần từ đầu đến trước dòng `<!-- BẮT ĐẦU TỰ SINH -->`) và quy tắc đạo đức/phạm vi ở `design-guide/pbt/chung.md` mục 7 và 8. **Chưa được mở** `goi-duyet-ban-ngu.md`, `bao-cao-*.md` hay thư mục `vong1/`.
-2. Đọc các câu trong danh sách bên dưới (cả đoạn dùng chung của nhóm) theo "Bảng kiểm". Ghi nhận xét thô (câu nào gượng, câu nào đáng ngờ và vì sao) vào file `{GHI_CHU_MU}` bằng công cụ Write. Phải ghi file này TRƯỚC khi sang vòng 2.
+2. Đọc các câu trong danh sách bên dưới (cả đoạn dùng chung của nhóm) theo cả hai bảng kiểm (thẩm định đề và bản ngữ). Ghi nhận xét thô (câu nào gượng, câu nào đáng ngờ và vì sao) vào file `{GHI_CHU_MU}` bằng công cụ Write. Phải ghi file này TRƯỚC khi sang vòng 2.
 
 **Vòng 2 (có thông tin):**
 3. Bây giờ mới đọc `exams/pbt/{MA_DE}/goi-duyet-ban-ngu.md`. Với **mỗi CẢNH BÁO** trong bảng mục 3 của gói: đọc đoạn trích, quyết định `chấp nhận` (kèm lý do cụ thể) hoặc `sửa` (kèm nội dung cần sửa cụ thể).
@@ -30,7 +30,11 @@ Thư mục dự án: `{THU_MUC_DU_AN}`. Đề: `{MA_DE}`.
 
 {CAU_DUYET}
 
-### Bảng kiểm (áp dụng cho mọi câu)
+### Bảng kiểm thẩm định đề (gộp từ vai đọc nội dung; được xem đáp án khai báo và nhãn nhiễu)
+
+Ngoài bảng kiểm bản ngữ bên dưới, làm các mục có chữ **M** ở cột "Cách" của `skill/evals/evals-vong1.md` (A2, A4, A5, A6, A9, A10, B5, B6, B7, C1–C5, D3, D5, D7, E1, E2, E4, F1–F4, F6–F9, G3, G7–G9, H2–H4, H7); không làm các mục chỉ ghi [S] (script đã kiểm). Kiểm kỹ nhất: đáp án đúng duy nhất (A2, A4), ngữ pháp và chính tả (A5), mỗi nhãn nhiễu đúng định nghĩa họ nhiễu (A4), nhiễu cùng cơ chế hoặc quá lộ (D5), đáp án lộ qua câu khác trong nhóm (D7), từ dễ nghe nhầm ở câu Nghe (G7), số giờ giá đọc khớp số in (G3), phần mô tả hình (H2–H4), định kiến và thông tin thật (F). Lỗi tự phát hiện ghi vào `loi` như mọi lỗi khác; **phải có phán quyết rõ cho từng mục CHẶN của từng câu** (không bỏ mục nào). Câu ở danh sách "Câu cần duyệt" là câu cần kiểm cả tầng thẩm định lẫn tầng bản ngữ; `da_kiem` phải đủ các câu đã đọc.
+
+### Bảng kiểm bản ngữ (áp dụng cho mọi câu)
 
 1. Tiếng Hàn có **tự nhiên** như người bản ngữ nói hoặc viết ở tình huống đó không?
 2. **Mức lịch sự và xưng hô** nhất quán trong cùng một văn bản hoặc hội thoại?

@@ -133,6 +133,9 @@ class TestVerifyDeck(unittest.TestCase):
     def test_audio_sai_dung_luong(self):
         self.assertTrue(any("dung lượng" in e for e in self.run_v(self.remote(), {"https://u/1.mp3": 9})))
 
+    def test_khong_doc_duoc_dung_luong_khong_duoc_coi_la_dat(self):
+        self.assertTrue(any("không xác minh" in e for e in self.run_v(self.remote())))
+
     def test_id_trung(self):
         r = self.remote()
         r[1]["id"] = r[0]["id"]
@@ -159,7 +162,7 @@ class TestPlan(unittest.TestCase):
         self.deck("nghe", "[PBT-T1-0028] Đề tham khảo số 28 - Nghe - 한국어능력시험 TOPIK I")
         pl = day.plan("PBT-T1-0028", self.d)
         self.assertEqual(len(pl), 1)
-        self.assertEqual(pl[0]["title"], "[PBT-T1-0028] Đề tham khảo số 28 - 한국어능력시험 TOPIK I")
+        self.assertEqual(pl[0]["title"], "Đề luyện thi TOPIK I số 28 - 한국어능력시험 TOPIK I")
         self.assertEqual(pl[0]["attach"], ["dap-an.pdf", "script-nghe.pdf"])
         self.assertEqual(pl[0]["topic"], "TOPIK 1")
 
@@ -168,8 +171,8 @@ class TestPlan(unittest.TestCase):
         self.deck("doc", "[PBT-T2-0027] Đề tham khảo số 27 - Đọc - 한국어능력시험 TOPIK II 읽기")
         pl = day.plan("PBT-T2-0027", self.d)
         self.assertEqual([p["title"] for p in pl], [
-            "[PBT-T2-0027] Đề tham khảo số 27 - 한국어능력시험 TOPIK II 듣기 · 쓰기 - Nghe + Viết",
-            "[PBT-T2-0027] Đề tham khảo số 27 - 한국어능력시험 TOPIK II 읽기 - Đọc"])
+            "Đề luyện thi TOPIK II số 27 - 한국어능력시험 TOPIK II 듣기 · 쓰기 - Nghe + Viết",
+            "Đề luyện thi TOPIK II số 27 - 한국어능력시험 TOPIK II 읽기 - Đọc"])
         self.assertEqual([p["topic"] for p in pl], ["TOPIK 2 - NGHE - VIẾT", "TOPIK 2 - ĐỌC"])
         self.assertEqual(pl[1]["attach"], ["dap-an-doc.pdf"])
 
@@ -189,6 +192,19 @@ class TestPlan(unittest.TestCase):
 
 
 class TestChongTrung(unittest.TestCase):
+    def test_new_names_still_block_duplicate_upload(self):
+        from exam_naming import deck_title
+        with tempfile.TemporaryDirectory() as tmp:
+            for key in ('nghe', 'doc'):
+                with open(os.path.join(tmp, f'bo-the-{key}.json'), 'w') as f:
+                    json.dump({'cards': []}, f)
+            class C:
+                def my_decks(self):
+                    return [{'title': deck_title('PBT-T1-0030', 'nghe'), 'id': 1}]
+            with mock.patch.object(day, 'exam_dir', return_value=tmp), mock.patch.object(day, 'plan', return_value=[]):
+                with self.assertRaisesRegex(miwiz_api.ApiError, 'ĐÃ có'):
+                    day.cmd_nap_mot(C(), 'PBT-T1-0030', False)
+
     def test_dung_khi_da_co_bo_the_tren_miwiz(self):
         class C:
             def my_decks(self):
@@ -213,7 +229,86 @@ class TestChongTrung(unittest.TestCase):
             self.assertIn("b10_build_deck.py", str(cm.exception))
 
 
+class TestTrialCleanup(unittest.TestCase):
+    def test_chi_bao_dien_tap_dat_khi_xoa_ban_thu_thanh_cong(self):
+        card = {"cau": 1, "type": 2, "question": "Q", "answers": [{"text": "A", "correct": True}]}
+
+        class C:
+            def __init__(self, fail, missing_thumbnail=False):
+                self.fail = fail
+                self.missing_thumbnail = missing_thumbnail
+                self._up_cache = {}
+
+            def my_decks(self):
+                return []
+
+            def upload(self, path):
+                self.sizes = getattr(self, 'sizes', {})
+                self.sizes['https://files/' + os.path.basename(path)] = os.path.getsize(path)
+                return "https://files/" + os.path.basename(path)
+
+            def head_size(self, url):
+                return self.sizes[url]
+
+            def ok(self, method, path, body=None, what=""):
+                if path == "/api/v2/lessons":
+                    self.l = dict(body)
+                    return {"data": {"lesson_id": 1}}
+                if path == "/api/v2/decks":
+                    self.deck_body = dict(body)
+                    return {"data": {"deck": {"id": 2}}}
+                if path == '/api/deck/2':
+                    return {'data': {'deck': self.deck_body}}
+                if path.endswith("/cards"):
+                    self.p = body
+                    return {"data": {"flashcard": {"id": 3}}}
+                if path.endswith("/decks"):
+                    return {"data": {"decks": [{"id": 2}]}}
+                raise AssertionError(path)
+
+            def deck_cards(self, deck):
+                return remote_from([self.p])
+
+            def lesson(self, lid):
+                result = dict(self.l)
+                if self.missing_thumbnail:
+                    result.pop('thumbnail2', None)
+                return result
+
+            def call(self, method, path, retries=0):
+                return 200, {"success": True, "data": {"deleted": not self.fail}}
+
+        pl = [{"id": "bai", "title": "test", "pdf": "de-thi.pdf", "attach": ["dap-an.pdf", "script-nghe.pdf"],
+               "decks": [("nghe", 1)], "topic": "TOPIK 1", "desc": "test"}]
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("de-thi.pdf", "dap-an.pdf", "script-nghe.pdf"):
+                mkfile(tmp, name)
+            for kind in ("nghe", "doc"):
+                with open(os.path.join(tmp, f"bo-the-{kind}.json"), "w") as stream:
+                    json.dump({"deckName": kind, "cards": [card]}, stream)
+            state = os.path.join(tmp, "state")
+            with mock.patch.object(day, "exam_dir", return_value=tmp), mock.patch.object(day, "plan", return_value=pl), \
+                 mock.patch.object(day, "STATE", state):
+                with self.assertRaisesRegex(miwiz_api.ApiError, "CHƯA xóa"):
+                    day.cmd_nap_mot(C(True), "PBT-T1-9999", True)
+                self.assertFalse(os.path.exists(os.path.join(state, "PBT-T1-9999-thu.json")))
+                rec = day.cmd_nap_mot(C(False), "PBT-T1-9999", True)
+                self.assertTrue(rec["cleanup_verified"])
+                self.assertEqual(rec["so_the"], {"nghe": 1})
+                self.assertTrue(os.path.isfile(os.path.join(state, "PBT-T1-9999-thu.json")))
+                with self.assertRaisesRegex(miwiz_api.ApiError, 'thumbnail'):
+                    day.cmd_nap_mot(C(False, missing_thumbnail=True), 'PBT-T1-9999', True)
+
+
 class TestClient(unittest.TestCase):
+    def test_post_tao_noi_dung_khong_tu_gui_lai_khi_timeout(self):
+        c = miwiz_api.Client()
+        c.token = "test"
+        with mock.patch.object(miwiz_api.urllib.request, "urlopen", side_effect=TimeoutError) as op:
+            with self.assertRaises(miwiz_api.ApiError):
+                c.ok("POST", "/api/v2/lessons", {"name": "test"})
+        self.assertEqual(op.call_count, 1)
+
     def test_creds_chi_lay_hai_khoa_tu_tep(self):
         with tempfile.TemporaryDirectory() as tmp:
             p = os.path.join(tmp, ".env")
@@ -255,6 +350,25 @@ class TestClient(unittest.TestCase):
             self.assertEqual(seen["h"]["user-agent"], miwiz_api.UA)
             c.call("POST", "/api/v2/decks", {"a": 1})
             self.assertEqual(seen["h"]["content-type"], "application/json")
+
+
+class TestUniqueUploadTargets(unittest.TestCase):
+    def test_duplicate_signed_url_is_never_uploaded_twice(self):
+        client = miwiz_api.Client()
+        def policy(name):
+            return {"get_url": "https://storage.invalid/" + name,
+                    "url": "https://upload.invalid/", "fields": {"key": name}}
+        response = mock.MagicMock()
+        response.__enter__.return_value.status = 204
+        with tempfile.TemporaryDirectory() as directory:
+            first = mkfile(directory, "a.png", b"first")
+            second = mkfile(directory, "b.png", b"second")
+            with mock.patch.object(client, "ok", side_effect=[policy("one"), policy("one"), policy("two")]) as signed, mock.patch("urllib.request.urlopen", return_value=response) as upload, mock.patch("time.sleep"):
+                self.assertEqual(client.upload(first), "https://storage.invalid/one")
+                self.assertEqual(client.upload(second), "https://storage.invalid/two")
+                self.assertEqual(signed.call_count, 3)
+                self.assertEqual(upload.call_count, 2)
+                self.assertIn(b'name="key"\r\n\r\ntwo', upload.call_args.args[0].data)
 
 
 if __name__ == "__main__":

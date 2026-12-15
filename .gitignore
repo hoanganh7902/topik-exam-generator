@@ -32,3 +32,7 @@ skill/miwiz/automation/data/decks/*.approved
 ouput/
 exams/pbt/*/vong2/miwiz-anh/
 skill/.pylibs/
+
+# log chạy của các phiên tạo đề ở thư mục gốc (không phải mã nguồn)
+automation/outputs/
+.runtime/

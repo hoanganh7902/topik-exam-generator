@@ -74,7 +74,7 @@ MUC = {
 
 # ---------------------------------------------------------------- tiện ích
 def classify(t):
-    if "chưa có câu" in t or "ngoài khung" in t or "không có trong khung" in t:
+    if "chưa có câu" in t or "ngoài khung" in t or "không có trong khung" in t or "thứ tự câu" in t or "nằm ngoài nhóm" in t:
         return "I1"
     if "mẫu vượt cấp 2" in t or "xuất hiện đầu ở quyển" in t:
         return "B5"
@@ -145,10 +145,18 @@ def hash_cau(text):
         if not cm:
             continue
         head = sec[: cm[0].start()]
+        shared_media = ""
+        if len(cm) == 2 and int(gm.group(2) or gm.group(1)) == int(gm.group(1)) + 1:
+            first_body = sec[cm[0].start():cm[1].start()]
+            last_body = sec[cm[1].start():]
+            for block, kind in re.findall(r"(?ms)^```[^\n]*\n(\[(VOICE|HÌNH) \|[^\n]*\n.*?)(?=^```)", first_body):
+                if not re.search(r"\[" + kind + r" \|", last_body):
+                    shared_media += "\n" + block
         for j, c in enumerate(cm):
             end = cm[j + 1].start() if j + 1 < len(cm) else len(sec)
             body = re.split(r"^---\s*$", sec[c.start():end], maxsplit=1, flags=re.M)[0]
-            out[int(c.group(1))] = hashlib.sha1((head + "\n@@\n" + body).encode("utf-8")).hexdigest()
+            inherited = shared_media if j else ""
+            out[int(c.group(1))] = hashlib.sha1((head + inherited + "\n@@\n" + body).encode("utf-8")).hexdigest()
     return out
 
 
@@ -460,11 +468,17 @@ def main():
         for x in st["loi"][str(t)]:
             x.setdefault("sua", MUC.get(x.get("ma_muc", "X"), MUC["X"])[1])
         items += st["loi"][str(t)]
+        # Cache a clean, actually reviewed question independently of failures elsewhere.
+        # The whole-exam gate below still blocks publication until every question passes.
+        for n in checked:
+            if str(n) not in st["cau"]:
+                continue
+            previous_ok = all(st["cau"][str(n)]["pass"][str(p)] for p in range(1, t))
+            prior_blocked = any(x.get("muc") == "CHẶN" and x.get("cau") in (None, n)
+                                and x.get("tang", 1) < t for x in items)
+            bad = any(x.get("cau") in (None, n) and x["muc"] == "CHẶN" for x in st["loi"][str(t)])
+            st["cau"][str(n)]["pass"][str(t)] = previous_ok and not prior_blocked and not bad
         if gate_ok:
-            for n in checked:
-                if str(n) in st["cau"]:
-                    bad = [x for x in st["loi"][str(t)] if x.get("cau") == n and x["muc"] == "CHẶN"]
-                    st["cau"][str(n)]["pass"][str(t)] = not bad
             chan_t = [x for x in st["loi"][str(t)] if x["muc"] == "CHẶN"]
             scope["tang"][t] = sorted(n for n in hashes if not st["cau"][str(n)]["pass"][str(t)])
             gate_ok = gate_ok and not chan_t and not scope["tang"][t]

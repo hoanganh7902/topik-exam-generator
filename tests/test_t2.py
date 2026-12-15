@@ -259,10 +259,10 @@ class TestDeckT2(unittest.TestCase):
             self.assertEqual(viet["cards"][0]["type"], 1)
             self.assertIn("Đáp án mẫu", viet["cards"][0]["back"])
             self.assertIn("ý một", viet["cards"][0]["back"])
-            self.assertIn("- Nghe -", nghe["deckName"])
-            self.assertIn("- Viết -", viet["deckName"])
+            self.assertEqual(nghe["deckName"], "Luyện nghe TOPIK II số 9999 - TOPIK II 듣기")
+            self.assertEqual(viet["deckName"], "Luyện viết TOPIK II số 9999 - TOPIK II 쓰기")
             self.assertIn("읽기", doc["deckName"])
-            self.assertIn("듣기 · 쓰기", nghe["deckName"])
+            self.assertIn("듣기 · 쓰기", nghe["pdf_title"])
 
 
 class TestEvalsChuanBiT2(unittest.TestCase):
@@ -278,6 +278,14 @@ class TestEvalsChuanBiT2(unittest.TestCase):
             self.assertIn("### câu 4 ", mu)
             self.assertIn("### câu 55 ", mu)
             self.assertNotIn("### câu 53", mu)           # Viết không có phương án: không đưa vào bản mù
+            with open(os.path.join(d, "vong1", "luot", "giai-mu.md"), encoding="utf-8") as fh:
+                job = fh.read()
+            self.assertIn("\n4, 55\n", job)
+            self.assertNotIn("\n4, 53, 55\n", job)
+            with open(os.path.join(d, "goi-duyet-ban-ngu.md"), encoding="utf-8") as fh:
+                pack = fh.read()
+            self.assertIn("cấp 3–6", pack)
+            self.assertNotIn("cấp 1–2", pack)
 
 
 class TestB9T2(unittest.TestCase):

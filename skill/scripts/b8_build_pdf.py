@@ -22,11 +22,11 @@ import t2num as T  # noqa: E402
 BD = "<!-- BẮT ĐẦU TỰ SINH -->"
 NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$")
 PHAN = re.compile(r"^#\s+PHẦN\s+(NGHE|VIẾT|ĐỌC)\b", re.I)
-VIET_LABEL = re.compile(r"^(Văn bản|Tài liệu|Đề)\s*:\s*")
+VIET_LABEL = re.compile(r"^(?:Văn bản(?:\s*/\s*Tài liệu\s*/\s*Đề)?|Tài liệu|Đề)\s*:\s*")
 CAU = re.compile(r"^###\s+câu\s+(\d+)\s*\(([^)]*)\)")
 HINH = re.compile(r"^\[HÌNH \| câu (\d+) \| loại ([A-E]) \| tệp ([^\s|]+) \| (\d+)x(\d+) px\]")
 OPT = re.compile(r"([①②③④❶❷❸❹])\s*(.*?)(?=\s*[①②③④❶❷❸❹]|\s*$)")
-SKIP = ("Nhiễu", "[VIẾT", "**Câu giới thiệu",  "Ghi chú", "Đáp án đúng", "Chiến lược", "Mỗi câu:", "Mỗi nhóm", "Trạng thái", "Phạm trù", "Hình dùng chung")
+SKIP = ("Giải thích", "**Giải thích", "Nhiễu", "Loại chỗ trống:", "[VIẾT", "**Câu giới thiệu",  "Ghi chú", "Đáp án đúng", "Chiến lược", "Mỗi câu:", "Mỗi nhóm", "Trạng thái", "Phạm trù", "Hình dùng chung")
 CIRC = "①②③④"
 SCALE_TRANH, SCALE_VAN_BAN = 1.0, 1.25     # 300 ppi nhân hệ số: tranh theo media-standard 2.6, hình chữ phóng nhẹ cho dễ đọc
 RENDERER_TEXT = "Ý chính Viết Barem mức A-F × 채점 기준 등급 내용 및 과제 수행 글의 전개 언어 사용 문맥 맞춤법 격식 각 문항 빈칸 한 문장"
@@ -36,6 +36,11 @@ RENDERER_TEXT = "Ý chính Viết Barem mức A-F × 채점 기준 등급 내용
 def parse(text, loai="T1"):
     if BD in text:
         text = text.split(BD)[0]
+    if loai == "T2":
+        # A writing block can include its model response inside one code fence.
+        # Feed those lines through the same section parser as unfenced writing;
+        # image/voice fences keep their own handling below.
+        text = re.sub(r"(?ms)^```[^\n]*\n(\[VIẾT[^\n]*\n.*?)^```[ \t]*$", r"\1", text)
     lines = text.split("\n")
     groups, g, c, fence, fbuf = [], None, None, None, []
     mode = None          # None | 'boki' | 'passage'
@@ -44,9 +49,10 @@ def parse(text, loai="T1"):
     vsec = None          # phần Viết: None (đề) | 'mau' | 'loi' | 'y'
     for raw in lines:
         l = raw.rstrip()
-        pm = PHAN.match(l) if loai == "T2" else None
+        pm = PHAN.match(l) if fence is None else None
         if pm:
-            part = T.part_of(pm.group(1)); g = None; c = None; mode = None; fence = None
+            part = T.part_of(pm.group(1)) if loai == "T2" else None
+            g = None; c = None; mode = None; unfenced_image = False; vsec = None
             continue
         m = NHOM.match(l)
         if m:
@@ -104,6 +110,8 @@ def parse(text, loai="T1"):
                 continue
             unfenced_image = False
         if part == "viet" and c is not None and s:
+            if s.startswith(("Ghi chú", "Barem:", "Giải thích", "**Giải thích")):
+                continue
             if s.startswith("Đáp án mẫu:"):
                 vsec = "mau"; continue
             if s.startswith("Lỗi thường gặp:"):
@@ -116,12 +124,15 @@ def parse(text, loai="T1"):
                 c["y"].append(s.lstrip("-•· ").strip()); continue
             if vsec == "loi":
                 continue
-            if s.startswith("Câu lệnh:"):
+            command_label = next((label for label in ("Câu lệnh:", "**Câu lệnh:**") if s.startswith(label)), None)
+            if command_label:
                 if not g["lenh"]:
-                    c["lenh"] = s[len("Câu lệnh:"):].strip()      # đã có câu lệnh của nhóm thì không in lại
+                    c["lenh"] = s[len(command_label):].strip()      # đã có câu lệnh của nhóm thì không in lại
                 continue
             s = VIET_LABEL.sub("", s)
-            if s.startswith("(xem hình"):
+            if not s:
+                continue
+            if re.match(r"\(?(?:xem )?(?:hai )?hình\b", s, re.I):
                 continue        # ghi chú soạn: hình thật được in từ khối [HÌNH]
             if not s.startswith("---") and not s.startswith("<!--") and not s.startswith("["):
                 c["stem"].append(s)
@@ -256,8 +267,16 @@ def setup_fonts(chars):
 # ---------------------------------------------------------------- dựng PDF
 def esc(s):
     s = xesc(s)
+    s = re.sub(r"\*\*([^*\n]+)\*\*", r"<b>\1</b>", s)
+    # Các agent cũng đánh dấu phần gạch chân bằng cặp __ trong bản nháp Markdown.
+    # Không đụng chuỗi ____ dành cho lượt trả lời còn trống.
+    s = re.sub(r"__([^_\n]+)__", r"<u>\1</u>", s)
     for t in ("u", "b"):
         s = s.replace(f"&lt;{t}&gt;", f"<{t}>").replace(f"&lt;/{t}&gt;", f"</{t}>")
+    # Preserve the writing field's width and keep its marker/parentheses on one
+    # line even with the CJK line-breaking style used by the exam paragraphs.
+    s = re.sub(r"([㉠㉡]?)\(([ \t]{3,})\)",
+               lambda m: "<nobr>" + m.group(1) + "(" + "&nbsp;" * len(m.group(2)) + ")</nobr>", s)
     return s
 
 
@@ -292,8 +311,10 @@ def build(groups, khung, d, out_dir, ma_de, loai="T1"):
         if not imgs:
             return []
         if imgs[0]["loai"] == "A" or (len(imgs) == 4 and all(im["loai"] == "E" for im in imgs)):
-            cells = [[Paragraph(CIRC[i], body), img(im, SCALE_TRANH)] for i, im in enumerate(imgs)]
-            cw = imgs[0]["w"] / 300 * 72 * SCALE_TRANH + 14
+            # Large source charts must fit the same two-column area as scenes.
+            scale = min(SCALE_TRANH, (tw / 2 - 14) / (max(im["w"] for im in imgs) / 300 * 72))
+            cells = [[Paragraph(CIRC[i], body), img(im, scale)] for i, im in enumerate(imgs)]
+            cw = max(im["w"] for im in imgs) / 300 * 72 * scale + 14
             rows = []
             for i in range(0, len(cells), 2):
                 pair = cells[i:i + 2]

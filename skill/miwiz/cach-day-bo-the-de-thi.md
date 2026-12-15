@@ -4,7 +4,7 @@
 
 Đã chạy thật ngày 2026-12-02 cho `PBT-T1-0001`: **hai bộ thẻ**, Nghe (30 thẻ) và Đọc (40 thẻ), cùng gắn vào một bài học. Quy định số hóa (người dùng chốt):
 
-- **Tách hai bộ, mỗi kỹ năng một bộ** (như hai phần thi riêng của đề thật; học viên xem điểm Nghe và Đọc riêng). **Tên bộ thẻ = tiêu đề bài học có chèn Nghe hoặc Đọc ngay sau số đề, trước tiêu đề PDF**: `[Mã đề] Đề tham khảo số N - Nghe - <tiêu đề trong PDF>` và `... - Đọc - ...`. Tiêu đề bài học giữ nguyên `[Mã đề] Đề tham khảo số N - <tiêu đề trong PDF>` (sinh bằng `b10_lesson_title.py`).
+- **Tách hai bộ Nghe, Đọc với TOPIK I; ba bộ Nghe, Viết, Đọc với TOPIK II.** Tên theo [quy tắc hiện hành](quy-tac-tieu-de-va-gia.md): `Luyện {kỹ năng} TOPIK I/II số N - TOPIK I/II {듣기|읽기|쓰기}`. Không có mã đề hoặc số lượng câu trong tên.
 - **Mỗi câu của đề là một thẻ.** Phần câu hỏi chỉ có đề: câu lệnh nhóm, `<보기>` (chỉ phần tình huống, **bỏ dòng phương án mẫu ❶②③④** vì đó là đáp án), đoạn văn dùng chung và câu hỏi. **Phương án chỉ nằm ở các ô đáp án**, không lặp trong câu hỏi.
 - **Loại thẻ đúng như đề:** câu 4 phương án chữ là **"2. Trắc nghiệm"**; câu chọn tranh (Nghe 15, 16) là **"8. Trắc nghiệm hình ảnh"** với 4 ảnh làm 4 đáp án đúng thứ tự ①②③④.
 - **Câu Nghe có audio** đính kèm vào câu hỏi (`voice/1-NN.mp3`; câu thứ hai của nhóm dùng chung đoạn nghe, như 26, 28, 30, dùng audio của câu đầu nhóm vì tệp riêng chỉ có số câu và quãng nghỉ). **Câu có hình** (40, 41, 42, 63, 64) đính kèm ảnh vào câu hỏi; ảnh dùng chung câu 63–64 gắn cho cả hai.
@@ -21,7 +21,7 @@
    ```
    Thử trước: `ONLY_CARDS=1,15,40 DECK_NAME_OVERRIDE="[THỬ] ..."` rồi xóa bằng `delete-test-items.spec.ts`. Bộ Nghe khoảng 4–5 phút, bộ Đọc khoảng 2–3 phút. Lần chạy bị ngắt: `DECK_URL=<link bộ thẻ>` và `START_CAU=<số câu>` để làm tiếp. Mỗi lệnh trong sandbox bị giới hạn thời gian 10 phút, nên bộ dài có thể phải chia lô.
 4. Gắn từng bộ vào bài học: `LESSON_URL=<link bài> LESSON_DECK_NAME="<tên bộ thẻ>" npx playwright test tests/lesson-create.spec.ts` (chạy hai lần, mỗi bộ một lần). **Sau khi gắn, luôn chạy `lesson-visibility.spec.ts` với `VISIBILITY=rieng-tu`** (hoặc `cong-khai` nếu muốn công khai): các lần lưu ở trang sửa đã từng làm bài tự chuyển sang "Công khai" (xảy ra 2026-12-02), và script này đặt lại rồi in chế độ hiện tại.
-5. `lesson-pdf-create.spec.ts` kiểm tiêu đề đúng cấu trúc, tệp thuộc đúng mã đề, và (khi có `DECK_JSON`) tên bộ thẻ là tiêu đề bài hoặc tiêu đề có chèn Nghe/Đọc sau số đề.
+5. Công cụ API sinh và kiểm tên theo `quy-tac-tieu-de-va-gia.md`; không dùng quy tắc cũ chèn kỹ năng vào tên bài. Các spec Playwright cũ dưới đây chỉ là ghi chép lịch sử, không dùng để đăng hiện tại.
 6. Đổi tên bộ thẻ đã có: `deck-rename.spec.ts` (`DECK_URL`, `NEW_NAME`, `OLD_PREFIX`). Kiểm từng thẻ so với JSON: `deck-exam-verify.spec.ts` (`DECK_URL`, `DECK_JSON`).
 
 ## Sửa câu hỏi của thẻ đã tạo
@@ -40,11 +40,11 @@ Khi `bo-the-nghe.json` hoặc `bo-the-doc.json` được sinh lại và câu h�
 
 ## TOPIK II (làm 2026-12-03, chưa thử trên Miwiz)
 
-`python3 skill/scripts/b10_build_deck.py PBT-T2-xxxx` ghi **ba bộ**: `bo-the-nghe.json` (Nghe 1–50, thẻ loại 2 hoặc 8, audio `voice/2-NN.mp3`), `bo-the-doc.json` (Đọc 1–50) và `bo-the-viet.json` (Viết 51–54). Tên bộ: `[Mã đề] Đề tham khảo số N - Nghe|Đọc|Viết - <tiêu đề PDF>`. Trong JSON, `cau` là số câu thật trên đề (Nghe và Đọc đều 1–50); khóa nội bộ chỉ dùng trong script (`t2num.py`).
+`python3 skill/scripts/b10_build_deck.py PBT-T2-xxxx` ghi **ba bộ**: `bo-the-nghe.json` (Nghe 1–50, thẻ loại 2 hoặc 8, audio `voice/2-NN.mp3`), `bo-the-doc.json` (Đọc 1–50) và `bo-the-viet.json` (Viết 51–54). Tên bộ theo `quy-tac-tieu-de-va-gia.md`, không có mã đề hoặc số lượng câu. Trong JSON, `cau` là số câu thật trên đề (Nghe và Đọc đều 1–50); khóa nội bộ chỉ dùng trong script (`t2num.py`).
 
 **Bộ Viết (người dùng chốt 2026-12-03):** chỉ thẻ **loại 1 "Nhớ–Quên"**: mặt trước `front` là đề (câu lệnh, văn bản hoặc đề bài; có hình thì ghi "xem hình trong đề PDF"), mặt sau `back` là đáp án mẫu kèm "Ý chính" gạch đầu dòng. Loại 1 không đính kèm ảnh. Tạo bằng `flashcard-create.spec.ts` (không dùng `deck-exam-create.spec.ts`, vốn chỉ làm loại 2 và 8): chép JSON sang `automation/data/decks/` rồi `DECK_FILE=<tên>.json npm run create-deck` (xem `cach-day-len-miwiz.md`; trường `front`, `back`, `note`). Cần đổi tên trường nếu spec đọc `deckName` khác; chạy thử 3 thẻ trước.
 
-**Chưa kiểm:** `deck-exam-create.spec.ts` và `deck-exam-verify.spec.ts` chưa chạy với bộ T2 (đề T2 đầu tiên chưa có); TOPIK II đẩy thành HAI bài như đề thật (người dùng chốt 2026-12-03): bài "Nghe + Viết" (nội dung `de-thi-nghe-viet.pdf`; đính kèm `dap-an-nghe-viet.pdf`, `script-nghe.pdf`; gắn bộ Nghe và bộ Viết) và bài "Đọc" (nội dung `de-thi-doc.pdf`; đính kèm `dap-an-doc.pdf`; gắn bộ Đọc). Tiêu đề bài: `b10_lesson_title.py <mã đề> --phan nghe-viet|doc`; tên bộ thẻ lấy theo tiêu đề của bài chứa nó. Chưa chạy các spec lesson-*.ts với T2.
+**Chưa kiểm:** `deck-exam-create.spec.ts` và `deck-exam-verify.spec.ts` chưa chạy với bộ T2 (đề T2 đầu tiên chưa có); TOPIK II đẩy thành HAI bài như đề thật (người dùng chốt 2026-12-03): bài "Nghe + Viết" (nội dung `de-thi-nghe-viet.pdf`; đính kèm `dap-an-nghe-viet.pdf`, `script-nghe.pdf`; gắn bộ Nghe và bộ Viết) và bài "Đọc" (nội dung `de-thi-doc.pdf`; đính kèm `dap-an-doc.pdf`; gắn bộ Đọc). Tiêu đề bài: `b10_lesson_title.py <mã đề> --phan nghe-viet|doc`; tên bộ thẻ theo quy tắc riêng của cấp TOPIK và kỹ năng trong `quy-tac-tieu-de-va-gia.md`. Chưa chạy các spec lesson-*.ts với T2.
 
 **Thư mục file cuối (người dùng tách 2026-12-03):** `ouput/Topik1/<mã đề>/` và `ouput/Topik2/<mã đề>/` (b10_export_output, b10_build_deck, b9 dùng sẵn; đường dẫn trong lệnh Playwright ở trên đổi `ouput/<mã đề>` thành `ouput/Topik2/<mã đề>`).
 

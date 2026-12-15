@@ -162,6 +162,30 @@ def parse_cau(text, loai="T1"):
     return out
 
 
+def layout_errors(text, wanted=None):
+    """Check the source sequence before dictionaries hide ordering or duplicate IDs."""
+    group, previous, seen, errors = None, None, set(), []
+    tokens = sorted([(m.start(), 'group', m) for m in NHOM.finditer(text)] +
+                    [(m.start(), 'question', m) for m in CAU.finditer(text)])
+    for _, kind, match in tokens:
+        if kind == 'group':
+            group = (int(match[1]), int(match[2] or match[1]))
+            continue
+        n = int(match[1])
+        selected = wanted is None or wanted[0] <= n <= wanted[1]
+        if selected:
+            if n in seen:
+                errors.append(f'câu {n}: trùng số câu trong thứ tự câu của bản nháp')
+            if previous is not None and n <= previous:
+                errors.append(f'câu {n}: sai thứ tự câu, xuất hiện sau câu {previous}; chuyển về đúng vị trí tăng dần')
+            if group is None or not group[0] <= n <= group[1]:
+                label = f'{group[0]}–{group[1]}' if group else 'chưa khai báo'
+                errors.append(f'câu {n}: nằm ngoài nhóm {label}; chuyển toàn bộ câu về đúng nhóm và thứ tự câu')
+        seen.add(n)
+        previous = n
+    return errors
+
+
 def parse_voice_groups(text, loai="T1"):
     if loai == "T2":
         res = {}
@@ -220,7 +244,7 @@ def main():
         if not cau:
             sys.exit(f"Không thấy câu nào trong khoảng {a.cau} của de-nhap.md")
     lim = load_limits(loai)
-    loi, ghi = [], []
+    loi, ghi = layout_errors(text, lo_hi), []
 
     t2 = loai == "T2"
     lab = lambda n: T.label(n, loai)  # noqa: E731

@@ -25,7 +25,8 @@ import time
 from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from miwiz_api import ApiError, Client  # noqa: E402
+from exam_naming import deck_identity, deck_title, lesson_title, lesson_price, effective_price, PRICING_ENABLED, pdf_title_from_deck
+from miwiz_api import ApiError, Client, lesson_thumbnail_src  # noqa: E402
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
 OUT = os.path.join(ROOT, "ouput")
@@ -53,18 +54,16 @@ def load_deck(d, key):
 
 def plan(ma, d):
     """Danh sách bài cần tạo; mỗi bài: tiêu đề, PDF, đính kèm, các bộ thẻ, chủ đề, mô tả."""
-    num = int(ma.rsplit("-", 1)[1])
-    base = f"[{ma}] Đề tham khảo số {num} - "
     if "-T1-" in ma:
-        pdf_title = load_deck(d, "nghe")["deckName"].rsplit(" - ", 1)[-1].strip()
-        return [dict(id="bai", title=base + pdf_title, pdf="de-thi.pdf", attach=["dap-an.pdf", "script-nghe.pdf"],
+        pdf_title = pdf_title_from_deck(load_deck(d, "nghe"))
+        return [dict(id="bai", title=lesson_title(ma, pdf_title), pdf="de-thi.pdf", attach=["dap-an.pdf", "script-nghe.pdf"],
                      decks=[("nghe", 30), ("doc", 40)], topic="TOPIK 1", desc=DESC["t1"])]
-    t_nv = load_deck(d, "nghe")["deckName"].rsplit(" - ", 1)[-1].strip()
-    t_doc = load_deck(d, "doc")["deckName"].rsplit(" - ", 1)[-1].strip()
+    t_nv = pdf_title_from_deck(load_deck(d, "nghe"))
+    t_doc = pdf_title_from_deck(load_deck(d, "doc"))
     return [
-        dict(id="nv", title=base + t_nv + " - Nghe + Viết", pdf="de-thi-nghe-viet.pdf", attach=["dap-an-nghe-viet.pdf", "script-nghe.pdf"],
+        dict(id="nv", title=lesson_title(ma, t_nv, 'nv'), pdf="de-thi-nghe-viet.pdf", attach=["dap-an-nghe-viet.pdf", "script-nghe.pdf"],
              decks=[("nghe", 50), ("viet", 4)], topic="TOPIK 2 - NGHE - VIẾT", desc=DESC["nv"]),
-        dict(id="doc", title=base + t_doc + " - Đọc", pdf="de-thi-doc.pdf", attach=["dap-an-doc.pdf"],
+        dict(id="doc", title=lesson_title(ma, t_doc, 'doc'), pdf="de-thi-doc.pdf", attach=["dap-an-doc.pdf"],
              decks=[("doc", 50)], topic="TOPIK 2 - ĐỌC", desc=DESC["doc"]),
     ]
 
@@ -74,11 +73,11 @@ def cmd_hien_trang(c, codes, check_lessons):
     decks = c.my_decks()
     by = defaultdict(list)
     for dk in decks:
-        m = re.match(r"\[(PBT-T\d-\d+)\]", dk["title"])
-        if not m:
+        identity = deck_identity(dk["title"])
+        if not identity:
             continue
-        k = next((v for v in ("Nghe", "Đọc", "Viết") if f" - {v} - " in dk["title"]), "?")
-        by[m.group(1)].append(dict(id=dk["id"], kind=k, n=dk["flashcard_count"], lesson=dk["lesson_id"], pub=dk["is_public"]))
+        k = KIND_VI[identity[1]]
+        by[identity[0]].append(dict(id=dk["id"], kind=k, n=dk["flashcard_count"], lesson=dk["lesson_id"], pub=dk["is_public"]))
     if not codes:
         codes = sorted({os.path.basename(p) for p in glob.glob(os.path.join(OUT, "Topik*", "PBT-*"))} | set(by))
     lessons = {}
@@ -193,7 +192,9 @@ def verify_deck(c, deck_id, cards, pays, d):
         url = fobj.get("original_url") or fobj.get("url")
         if url not in sizes:
             sizes[url] = c.head_size(url)
-        if sizes[url] is not None and sizes[url] != local:
+        if sizes[url] is None:
+            errs.append(f"{label}: không xác minh được dung lượng tệp trên kho")
+        elif sizes[url] != local:
             errs.append(f"{label}: dung lượng {sizes[url]} khác bản gốc {local}")
 
     for i, (g, p, card) in enumerate(zip(got, pays, cards), 1):
@@ -237,10 +238,10 @@ def rollback(c, made):
 
     def dele(path):
         try:
-            s, _ = c.call("DELETE", path, retries=2)
+            s, result = c.call("DELETE", path, retries=2)
         except ApiError:
-            s = 0
-        if s != 200:
+            s, result = 0, {}
+        if s != 200 or result.get("success") is False or (result.get("data") or {}).get("deleted") is False:
             fail.append(f"{path} (HTTP {s})")
 
     # xóa bộ thẻ và bài là xóa logic và đủ để ẩn thẻ; vẫn xóa từng thẻ trước cho sạch
@@ -254,6 +255,7 @@ def rollback(c, made):
         log(f"CHƯA XÓA ĐƯỢC {len(fail)} mục, cần dọn tay: " + "; ".join(fail[:10]))
     else:
         log("đã dọn sạch")
+    return fail
 
 
 def cmd_nap_mot(c, ma, thu):
@@ -277,7 +279,7 @@ def cmd_nap_mot(c, ma, thu):
                 for rel in media_of(card):
                     if not os.path.isfile(os.path.join(d, rel)):
                         raise ApiError(f"thiếu tệp {rel} (câu {card.get('cau')})")
-    existing = [x["title"] for x in c.my_decks() if x["title"].startswith(f"{pre}[{ma}]")]
+    existing = [x["title"] for x in c.my_decks() if ((identity := deck_identity(x["title"][len(pre):] if pre and x["title"].startswith(pre) else x["title"])) and identity[0] == ma)]
     if existing:
         raise ApiError(f"{ma} ĐÃ có {len(existing)} bộ thẻ trên Miwiz (không tạo lần hai): {existing[:3]}. Xóa bộ/bài dở rồi chạy lại, hoặc dùng hien-trang để xem.")
 
@@ -293,11 +295,26 @@ def cmd_nap_mot(c, ma, thu):
     t0 = time.time()
     tm = {}
     try:
+        # Bước 10a: mẫu cố định, sinh một ảnh cho mỗi bài trước khi tạo bài.
+        from render_exam_thumbnails import render
+        from render_deck_thumbnails import render_deck, verify_deck_thumbnail
+        thumbnails = {}
+        deck_thumbnails = {}
+        for ls in pl:
+            kind = 't1' if ls['id'] == 'bai' else ls['id']
+            path = render({'code': ma, 'level': 1 if '-T1-' in ma else 2, 'kind': kind}, d)
+            thumbnails[ls['id']] = os.path.basename(path)
+            for key, _ in ls['decks']:
+                deck_thumbnails[key] = os.path.basename(render_deck(ma, key, d))
         topics = {} if thu else c.topics()
         # 1) upload mọi tệp (song song 4), kiểm dung lượng trên kho
         t = time.time()
         jobs = {}
+        for filename in deck_thumbnails.values():
+            jobs[filename] = os.path.join(d, filename)
         for ls in pl:
+            thumb = thumbnails[ls['id']]
+            jobs[thumb] = os.path.join(d, thumb)
             for f in [ls["pdf"]] + ls["attach"]:
                 jobs[f] = os.path.join(d, f)
             for key, _ in ls["decks"]:
@@ -311,7 +328,7 @@ def cmd_nap_mot(c, ma, thu):
             for attempt in (1, 2):
                 u = c.upload(path)
                 sz = c.head_size(u)
-                if sz is None or sz == os.path.getsize(path):
+                if sz == os.path.getsize(path):
                     return rel, u
                 c._up_cache.pop((os.path.abspath(path), os.path.getsize(path)), None)
             raise ApiError(f"upload {rel}: dung lượng trên kho {sz} khác bản gốc {os.path.getsize(path)}")
@@ -326,6 +343,9 @@ def cmd_nap_mot(c, ma, thu):
         lesson_ids = {}
         for ls in pl:
             body = {"name": pre + ls["title"], "audience": "only_me" if thu else "public", "type": "file",
+                    "price": 0 if thu else effective_price(ma),
+                    "thumbnail": urls[thumbnails[ls['id']]],
+                    "thumbnail2": urls[thumbnails[ls['id']]],
                     "content": urls[ls["pdf"]], "file_name": ls["pdf"], "visualization": ls["desc"],
                     "attachments": [{"file_name": f, "file_type": "pdf", "file_path": urls[f], "size": os.path.getsize(os.path.join(d, f))} for f in ls["attach"]]}
             if not thu:
@@ -346,7 +366,8 @@ def cmd_nap_mot(c, ma, thu):
             for key, n in ls["decks"]:
                 dj = load_deck(d, key)
                 t = time.time()
-                r = c.ok("POST", "/api/v2/decks", {"title": pre + dj["deckName"], "lesson_id": lesson_ids[ls["id"]], "is_public": not thu, "price": 0}, f"tạo bộ {key}")
+                r = c.ok("POST", "/api/v2/decks", {"title": pre + deck_title(ma, key), "lesson_id": lesson_ids[ls["id"]], "is_public": not thu, "price": 0,
+                         "thumbnail": urls[deck_thumbnails[key]]}, f"tạo bộ {key}")
                 deck = r["data"]["deck"]["id"]
                 made["decks"].append(deck)
                 deck_ids[key] = deck
@@ -360,6 +381,7 @@ def cmd_nap_mot(c, ma, thu):
                 tm[f"kiểm {key}"] = round(time.time() - t, 1)
                 if errs:
                     raise ApiError(f"kiểm bộ {key} (deck {deck}) có {len(errs)} lỗi: " + "; ".join(errs[:8]))
+                verify_deck_thumbnail(c, deck, urls[deck_thumbnails[key]], os.path.join(d, deck_thumbnails[key]))
                 log(f"{ma}: bộ {key} deck {deck}: {len(pays)} thẻ, kiểm từng thẻ ĐẠT (tạo {tm[f'tạo {key}']}s, kiểm {tm[f'kiểm {key}']}s)")
 
         # 4) T2: liên kết hai bài hai chiều
@@ -378,7 +400,7 @@ def cmd_nap_mot(c, ma, thu):
                 # Đã thấy Miwiz đọc lại bài thiếu tệp đính kèm (2 lần trong 5 lần nạp, không tái hiện khi thử riêng): có thể độ trễ ghi.
                 # Chờ và đọc lại tới 4 lần (mỗi lần 8 giây); lần thứ 2 ghi lại danh sách bằng PATCH; còn sai thì báo lỗi bên dưới.
                 for k in range(4):
-                    log(f"{ma}: bài {lid} đang có {[x['file_name'] for x in L.get('attachments') or []]}, cần {ls['attach']}; chờ 8 giây (lần {k + 1}/4)")
+                    log(f"{ma}: bài {lid} đang có {[x['file_name'] for x in (L or {}).get('attachments') or []]}, cần {ls['attach']}; chờ 8 giây (lần {k + 1}/4)")
                     time.sleep(8)
                     if k == 1:
                         c.ok("PATCH", f"/api/v2/lessons/{lid}", {"attachments": want_att}, "ghi lại tệp đính kèm")
@@ -392,15 +414,28 @@ def cmd_nap_mot(c, ma, thu):
             else:
                 if L["audience"] != ("only_me" if thu else "public"):
                     errs.append(f"audience {L['audience']}")
+                if (thu or PRICING_ENABLED) and float(L.get('price') or 0) != (0 if thu else lesson_price(ma)):
+                    errs.append('giá bài khác quy tắc 1–20 miễn phí, 21+ 5 MiCoin')
                 if not thu and L.get("topic_id") != topics[ls["topic"]]:
                     errs.append("chủ đề sai")
                 if L.get("content") != urls[ls["pdf"]]:
                     errs.append("nội dung PDF khác")
+                if L.get('thumbnail') != urls[thumbnails[ls['id']]]:
+                    errs.append('thumbnail khác mẫu đã tải')
+                if lesson_thumbnail_src(L.get('thumbnail2')) != urls[thumbnails[ls['id']]]:
+                    errs.append('thumbnail2 hiển thị khác mẫu đã tải')
+                elif c.head_size(urls[thumbnails[ls['id']]]) != os.path.getsize(os.path.join(d, thumbnails[ls['id']])):
+                    errs.append('dung lượng thumbnail khác bản xuất')
                 if [x["file_name"] for x in L.get("attachments") or []] != ls["attach"]:
                     errs.append(f"đính kèm {[(x['file_name'], x['file_path'][-18:]) for x in L.get('attachments') or []]}, cần {[(f, urls[f][-18:]) for f in ls['attach']]}")
                 for x in L.get("attachments") or []:
+                    if x["file_name"] not in ls["attach"]:
+                        errs.append(f"đính kèm không đúng kế hoạch: {x['file_name']}")
+                        continue
+                    if x["file_path"] != urls[x["file_name"]]:
+                        errs.append(f"đính kèm {x['file_name']}: URL khác tệp đã tải")
                     sz = c.head_size(x["file_path"])
-                    if sz is not None and sz != os.path.getsize(os.path.join(d, x["file_name"])):
+                    if sz is None or sz != os.path.getsize(os.path.join(d, x["file_name"])):
                         errs.append(f"đính kèm {x['file_name']}: dung lượng {sz}")
                 if len(pl) == 2 and [x for x in (L.get("relates") or []) if x != (lesson_ids["doc"] if ls["id"] == "nv" else lesson_ids["nv"])]:
                     errs.append(f"liên kết {L.get('relates')}")
@@ -415,18 +450,28 @@ def cmd_nap_mot(c, ma, thu):
                 raise ApiError(f"kiểm bài {ls['id']} ({lid}): " + "; ".join(errs))
             share[ls["id"]] = (L or {}).get("share_url") or f"https://miwiz.net/lesson/{lid}"
             log(f"{ma}: bài {ls['id']} ({lid}) kiểm ĐẠT")
-    except BaseException:
-        rollback(c, made)
+    except BaseException as original:
+        remaining = rollback(c, made)
+        if remaining:
+            raise ApiError(f"{original}; CHƯA dọn sạch phần lần này tạo: {remaining}") from original
         raise
     finally:
         os.path.exists(lock) and os.remove(lock)
 
     tm["tổng"] = round(time.time() - t0, 1)
     if thu:
-        rollback(c, made)
+        remaining = rollback(c, made)
+        if remaining:
+            raise ApiError(f"DIỄN TẬP chưa hoàn tất: CHƯA xóa được bản thử: {remaining}")
         log(f"{ma}: DIỄN TẬP ĐẠT, đã xóa hết bản thử. Thời gian: {tm}")
-        return {"ma": ma, "thu": True, "tm": tm}
+        rec = {"ma": ma, "thu": True, "tm": tm, "cleanup_verified": True,
+               "so_the": {k: len(load_deck(d, k)["cards"]) for k in deck_ids}}
+        with open(os.path.join(STATE, f"{ma}-thu.json"), "w", encoding="utf-8") as stream:
+            json.dump(rec, stream, ensure_ascii=False, indent=2)
+        return rec
     rec = {"ma": ma, "xong": time.strftime("%F %T"), "bai": lesson_ids, "bo_the": deck_ids, "thoi_gian": tm,
+           "thumbnails": {k: urls[v] for k, v in thumbnails.items()}, "thumbnail_verified": True, "thumbnail2_verified": True,
+           "deck_thumbnails": {k: urls[v] for k, v in deck_thumbnails.items()}, "deck_thumbnails_verified": True,
            "url": share, "so_the": {k: len(load_deck(d, k)["cards"]) for k in deck_ids}}
     json.dump(rec, open(os.path.join(STATE, f"{ma}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     log(f"{ma}: XONG. Thời gian: {tm}")

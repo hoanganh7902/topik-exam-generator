@@ -1,19 +1,13 @@
 #!/usr/bin/env python3
-"""In tiêu đề bài học Miwiz của một đề theo quy tắc người dùng chốt 2026-12-02:
-
-    [Mã đề] Đề tham khảo số N - <tiêu đề lấy trong đề thi PDF>
-
-  python3 skill/scripts/b10_lesson_title.py <mã đề> [--so-de <thư mục exams/pbt>]
-
-Ví dụ: PBT-T1-0001 -> "[PBT-T1-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK I" (TOPIK I không hậu tố); T2: "... - Nghe + Viết" hoặc "... - Đọc" (kỹ năng ở cuối).
-N là số thứ tự trong mã đề (bỏ số 0 đầu). Tiêu đề lấy từ dòng chữ đầu tiên của trang 1 trong pdf/de-thi.pdf (cần pdftotext).
-Dùng: LESSON_TITLE="$(python3 skill/scripts/b10_lesson_title.py PBT-T1-0001)" khi chạy lesson-pdf-create.spec.ts.
-"""
+"""Generate public lesson titles without codes; preserve the Korean PDF heading."""
 import argparse, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 
+
+sys.path.insert(0, os.path.join(ROOT, 'skill', 'miwiz', 'api'))
+from exam_naming import lesson_title, pdf_title_from_deck
 
 PDF_PHAN = {"nghe-viet": "de-thi-nghe-viet.pdf", "doc": "de-thi-doc.pdf"}   # TOPIK II: hai bài như đề thật
 
@@ -30,10 +24,10 @@ def _tieu_de_tu_bo_the(ma_de, root, phan=None):
     ten = "doc" if phan == "doc" else "nghe"
     for f in sorted(glob.glob(os.path.join(ouput, "Topik*", ma_de, f"bo-the-{ten}.json"))):
         try:
-            name = json.load(open(f, encoding="utf-8"))["deckName"]
+            data = json.load(open(f, encoding="utf-8"))
         except Exception:
             continue
-        return name.rsplit(" - ", 1)[-1].strip()
+        return pdf_title_from_deck(data)
     return ""
 
 
@@ -60,9 +54,12 @@ def title_of(ma_de, root, phan=None, ky_nang=True):
         first = next((l.strip() for l in p.stdout.splitlines() if l.strip()), "")
     if not first:
         sys.exit("Không đọc được tiêu đề ở trang 1 của de-thi.pdf")
-    base = f"[{ma_de}] Đề tham khảo số {int(m.group(2))} - {first}"
-    # TOPIK I: KHÔNG có hậu tố (người dùng nhắc lại 2026-12-04); chỉ TOPIK II có hậu tố kỹ năng ở cuối. ky_nang=False: bỏ hậu tố (b10_build_deck dùng để đặt tên bộ thẻ)
-    return f"{base} - {KY_NANG[phan]}" if (ky_nang and m.group(1) == "PBT-T2") else base
+    kind = ('doc' if phan == 'doc' else 'nv') if m.group(1) == 'PBT-T2' else None
+    result = lesson_title(ma_de, first, kind)
+    if not ky_nang and kind:
+        result = result.rsplit(' - ', 1)[0]
+    return result
+
 
 
 if __name__ == "__main__":

@@ -14,6 +14,11 @@
 
 Các vai mô hình dùng các mô hình hoặc phiên khác nhau.
 
+Model chọn theo profile nền tảng (`skill/agents/nen-tang.md`, 2026-12-11).
+Mỗi vai có phiên riêng; hai bản duyệt A/B khác model thực và phân xử khác cả
+hai. Đổi reasoning hoặc route không phải đổi model. Không tự thay model trái
+cấu hình; thiếu model/năng lực thì phát hiện ở preflight trước khi bắt đầu lô.
+
 ## 2. Nguyên tắc
 
 1. **Làm đúng nguyên tắc, báo kết quả, không cần chữ ký** (chữ ký chỉ bắt buộc khi chạy `b5_run_evals.py --yeu-cau-ky` ở chế độ người thật).

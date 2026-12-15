@@ -20,6 +20,18 @@ UA = "miwiz-exam-uploader/1.0"
 CT = {"mp3": "audio/mpeg", "png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg", "webp": "image/webp", "pdf": "application/pdf"}
 
 
+def lesson_thumbnail_src(value):
+    """Match the web thumbnail2 contract: string, array, or file object."""
+    if isinstance(value, str):
+        return value.strip()
+    if isinstance(value, list):
+        return next((src for item in value if (src := lesson_thumbnail_src(item))), '')
+    if isinstance(value, dict):
+        return next((src for key in ('file_path', 'url', 'path', 'src')
+                     if (src := lesson_thumbnail_src(value.get(key)))), '')
+    return ''
+
+
 class ApiError(RuntimeError):
     pass
 
@@ -29,6 +41,7 @@ class Client:
         self.base = BASES[env]
         self.token = None
         self._up_cache = {}
+        self._upload_targets = set()
         self._lock = threading.Lock()
 
     # ---- đăng nhập
@@ -109,7 +122,15 @@ class Client:
             if key in self._up_cache:
                 return self._up_cache[key]
         ext = path.rsplit(".", 1)[-1].lower()
-        pol = self.ok("POST", "/api/upload/signed-url", {"file_extension": ext, "content_type": CT[ext]}, f"signed-url {os.path.basename(path)}", retries=2)
+        for attempt in range(8):
+            pol = self.ok("POST", "/api/upload/signed-url", {"file_extension": ext, "content_type": CT[ext]}, f"signed-url {os.path.basename(path)}", retries=2)
+            with self._lock:
+                if pol["get_url"] not in self._upload_targets:
+                    self._upload_targets.add(pol["get_url"])
+                    break
+            time.sleep(0.1)
+        else:
+            raise ApiError("Dịch vụ cấp trùng URL upload; dừng để tránh ghi đè tệp")
         b = uuid.uuid4().hex
         parts = [f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode() for k, v in pol["fields"].items()]
         parts.append(f'--{b}\r\nContent-Disposition: form-data; name="file"; filename="{os.path.basename(path)}"\r\nContent-Type: {CT[ext]}\r\n\r\n'.encode())
@@ -123,6 +144,8 @@ class Client:
                     raise ApiError(f"upload GCS HTTP {r.status}")
         except urllib.error.HTTPError as e:
             raise ApiError(f"upload GCS {os.path.basename(path)} HTTP {e.code}: {e.read().decode(errors='replace')[:200]}")
+        except (urllib.error.URLError, TimeoutError, OSError):
+            raise ApiError(f"upload GCS {os.path.basename(path)}: lỗi mạng hoặc hết thời gian chờ") from None
         with self._lock:
             self._up_cache[key] = pol["get_url"]
         return pol["get_url"]

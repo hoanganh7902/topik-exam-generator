@@ -18,7 +18,7 @@ ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 BD = "<!-- BẮT ĐẦU TỰ SINH -->"
 NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$")
 CAU = re.compile(r"^###\s+câu\s+(\d+)\s*\(([^;)]*)[^)]*\)\s*$")
-BO = re.compile(r"^(Nhiễu|Đáp án đúng|Chiến lược nhiễu|Ghi chú\s*:)")
+BO = re.compile(r"^\s*(?:\*\*)?(Nhiễu|Đáp án đúng|Chiến lược nhiễu|Giải thích|Ghi chú\s*:)", re.I)
 
 
 def parse_cau(s):
@@ -91,7 +91,7 @@ def main():
         out.extend(buf)
     res = re.sub(r"\n{3,}", "\n\n", "\n".join(out)).rstrip() + "\n"
     # kiểm không còn rò rỉ
-    for pat in (r"đáp án\s*[①②③④]", r"Nhiễu\s*:", r"Chiến lược nhiễu", r"Đáp án đúng"):
+    for pat in (r"đáp án\s*[①②③④]", r"Nhiễu\s*:", r"Chiến lược nhiễu", r"Đáp án đúng", r"(?im)^\s*(?:\*\*)?Giải thích"):
         if re.search(pat, res):
             print(f"Còn rò rỉ ({pat}) trong bản mù, không ghi."); sys.exit(2)
     vd = os.path.join(d, "vong1")

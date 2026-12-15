@@ -57,6 +57,50 @@ def store_token(account, token):
         raise RuntimeError("Chưa lưu được token vào Keychain.")
 
 
+OUTBOX = CONFIG.parent / "outbox"
+LABELS = {"start": "BẮT ĐẦU", "progress": "TIẾN ĐỘ", "complete": "HOÀN TẤT", "failed": "CẦN XỬ LÝ"}
+
+
+def enqueue(level, event, body, outbox=None):
+    """Xếp tin vào hộp thư (không cần Keychain, chạy được trong sandbox). Tiến trình nền trên Mac gửi sau bằng flush."""
+    outbox = Path(outbox) if outbox else OUTBOX
+    outbox.mkdir(parents=True, exist_ok=True)
+    path = outbox / ("%s-%s.json" % (time.strftime("%Y%m%d-%H%M%S"), secrets.token_hex(3)))
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps({"level": level, "event": event, "body": body}, ensure_ascii=False))
+    tmp.rename(path)
+    return path
+
+
+def flush(outbox=None, send_fn=None):
+    """Gửi mọi tin trong hộp thư; gửi được thì chuyển sang sent/, lỗi thì để nguyên để lần sau gửi lại."""
+    outbox = Path(outbox) if outbox else OUTBOX
+    files = sorted(outbox.glob("*.json")) if outbox.exists() else []
+    if not files:
+        print("Hộp thư trống.")
+        return 0
+    if send_fn is None:
+        value = config()
+        token = read_token(value["bot_username"])
+        send_fn = lambda text: api(token, "sendMessage", chat_id=value["chat_id"], text=text)
+    (outbox / "sent").mkdir(exist_ok=True)
+    sent = 0
+    for f in files:
+        try:
+            m = json.loads(f.read_text())
+            text = "TOPIK %s — %s\n%s" % (m["level"], LABELS[m["event"]], m["body"])
+            if len(text.encode("utf-16-le")) // 2 > 4096:
+                text = text[:3900] + "\n…(rút gọn)"
+            result = send_fn(text)
+        except (RuntimeError, ValueError, KeyError, OSError) as exc:
+            print("Chưa gửi được %s: %s" % (f.name, exc))
+            continue
+        f.rename(outbox / "sent" / f.name)
+        sent += 1
+        print("Đã gửi %s, message_id=%s" % (f.name, result.get("message_id") if isinstance(result, dict) else result))
+    return sent
+
+
 def paired_chat(updates, phrase):
     for update in updates:
         message = update.get("message", {})
@@ -121,12 +165,23 @@ def main():
     start = sub.add_parser("setup")
     start.add_argument("--bot", default="miwiz_topik_notify_bot")
     sub.add_parser("status")
+    sub.add_parser("flush")
+    enq = sub.add_parser("enqueue")
+    enq.add_argument("--level", choices=["1", "2"], required=True)
+    enq.add_argument("--event", choices=["start", "progress", "complete", "failed"], required=True)
     send = sub.add_parser("send")
     send.add_argument("--level", choices=["1", "2"], required=True)
     send.add_argument("--event", choices=["start", "progress", "complete", "failed"], required=True)
     args = parser.parse_args()
     if args.command == "setup":
         setup(args.bot)
+    elif args.command == "enqueue":
+        body = sys.stdin.read().strip()
+        if not body:
+            raise RuntimeError("Thiếu nội dung thông báo từ stdin.")
+        print("Đã xếp hàng: " + str(enqueue(args.level, args.event, body)))
+    elif args.command == "flush":
+        flush()
     elif args.command == "status":
         value = config()
         read_token(value["bot_username"])
