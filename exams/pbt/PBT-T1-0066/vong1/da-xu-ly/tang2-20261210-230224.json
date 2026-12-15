@@ -1,0 +1,47 @@
+{
+ "da_kiem": [
+  3,
+  6,
+  7,
+  16,
+  31,
+  47,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 31,
+   "muc": "CHẶN",
+   "mo_ta": "Trong câu \"꽃을 코 앞에 놓으면 알 수 있습니다\", danh từ ghép 코앞 (ngay trước mũi) bị tách thành \"코 앞\", sai khoảng cách chính tả.",
+   "sua": "Sửa thành \"꽃을 코앞에 놓으면 알 수 있습니다\"."
+  },
+  {
+   "ma_muc": "A9",
+   "cau": 58,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Ở câu (나), \"접시가 가득 차면 그것을 뜨거운 물에 넣어 익혔습니다\" khiến 그것 trỏ tự nhiên về danh từ gần nhất 접시 (cái đĩa), tạo tình huống đem đĩa vào nước nóng để nấu.",
+   "sua": "Làm rõ vật được nấu, ví dụ: \"접시가 가득 차면 접시에 놓은 반죽을 뜨거운 물에 넣어 익혔습니다\"."
+  }
+ ],
+ "quyet_dinh": []
+}

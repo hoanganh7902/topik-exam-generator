@@ -1,0 +1,182 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 27,
+   "muc": "CHẶN",
+   "mo_ta": "Lời thoại câu 27–28 (nhóm 27–28), lượt nam: \"한 달 후에는 친구들 앞에서 노래도 칠 수 있었어요.\" Collocation sai: 노래를 치다 không tồn tại (hát là 부르다; 치다 đi với 기타). Câu dạy cách nói sai rõ ràng, và còn làm mờ ý \"học đàn guitar\" mà câu 28 ② dựa vào.",
+   "sua": "Đổi thành \"한 달 후에는 친구들 앞에서 기타도 칠 수 있었어요.\" hoặc \"기타를 치면서 노래도 할 수 있었어요.\" Sau khi sửa chạy lại b4_gen_scripts.py để cập nhật kịch bản tự sinh."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 26,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lời thông báo câu 25–26: \"주민들이 쓴 책과 옷, 그릇을 싸게 팔 수 있습니다.\" Khi chỉ nghe, \"쓴 책\" dễ hiểu là \"sách do cư dân viết\" (쓰다 = viết, và ngay sau đó có \"이름을 써 주십시오\") chứ không phải \"sách đã dùng\". Câu 26 ④ \"새 책만 팔 수 있습니다\" dựa vào nghĩa \"đồ đã dùng\", nên nghĩa bị lệch (G7).",
+   "sua": "Đổi thành \"주민들이 쓰던 책과 옷, 그릇\" (hoặc \"집에서 쓰던 책과 옷, 그릇\"); cập nhật Nhiễu ④ cho khớp."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 37,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "\"아기가 아픕니다. 그래서 엄마가 ( ) 옆에 있습니다.\" ④ 아직: \"엄마가 아직 옆에 있습니다\" (mẹ vẫn còn ở bên) đúng ngữ pháp và hợp nghĩa gần như ③ 계속; phần Nhiễu mô tả 아직 là \"chỉ việc chưa xong\" chưa chính xác. Có nguy cơ hai đáp án bảo vệ được.",
+   "sua": "Thay ④ 아직 bằng từ hẳn không hợp, ví dụ 처음 hoặc 보통; hoặc thêm manh mối thời gian vào câu để loại 아직."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 67,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "\"샤워를 할 때 비누를 ㉠ 물을 잠깐 잠그면 좋습니다.\" ④ 바르면 cho \"비누를 바르면 물을 잠깐 잠그면 좋습니다\": hơi vụng vì lặp -면 nhưng không sai ngữ pháp và nghĩa gần như ③ 바를 때. Nhiễu ghi \"sai ngữ pháp\" là quá mạnh; người bản ngữ có thể chấp nhận ④.",
+   "sua": "Thay ④ bằng dạng chắc chắn sai trong vị trí này, ví dụ 바른 hoặc 바르는 (\"비누를 바르는 물을 ...\"), hoặc đổi câu thành \"비누를 ㉠ 물을 잠깐 잠그면\" với ④ 바르기."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 19,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đáp án ① \"남자는 큰 가구가 두 개 있습니다\" diễn đạt lại \"침대하고 책상만 있어요\"; gọi 책상 là \"큰 가구\" hơi suy diễn. Các phương án khác sai rõ nên vẫn duy nhất.",
+   "sua": "Có thể đổi thành \"남자는 가구가 두 개만 있습니다.\" để bớt suy diễn."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 20,
+   "muc": "GHI CHÚ",
+   "mo_ta": "③ \"남자는 드라마를 좋아하지 않습니다\" gán nhãn C1 (đảo chủ thể) nhưng thực chất là thông tin không được nhắc tới; người nam chỉ nói \"좋아요\" khi đồng ý ý kiến xem phim. Vẫn không gây hai đáp án.",
+   "sua": "Sửa nhãn Nhiễu ③ thành C4 (không được nhắc tới)."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 32,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án \"이름\" xuất hiện làm nhiễu ở cả ba câu 31, 32, 33 (cùng nhóm 31–33); thí sinh có thể loại nhanh nhờ quy luật lặp.",
+   "sua": "Đổi \"이름\" ở một hoặc hai câu sang phạm trù khác (ví dụ 나이, 색깔, 날씨 tùy câu)."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 36,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"저는 한국 친구를 ( ) 한국어를 공부합니다.\" ② 만나면 cho \"한국 친구를 만나면 한국어를 공부합니다\" (thói quen) tuy gượng nhưng vẫn nói được; ④ vẫn rõ là tốt nhất.",
+   "sua": "Không bắt buộc; nếu muốn chắc có thể thêm 앞으로/매일 vào vế sau để cố định nghĩa mục đích."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 43,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Văn bản dùng quá khứ \"어머니께서는 제 긴 머리를 더 좋아하셨습니다\" còn đáp án ② \"짧은 머리보다 긴 머리를 더 좋아하십니다\" dùng hiện tại; lệch thì nhẹ nhưng thí sinh có thể phân vân.",
+   "sua": "Đổi ② thành \"어머니는 짧은 머리보다 긴 머리를 더 좋아하셨습니다.\""
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 45,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"형은 요즘 한 달 전부터 그림을 배웁니다.\" 요즘 và 한 달 전부터 đi cùng nhau nghe thừa, hơi gượng.",
+   "sua": "Đổi thành \"형은 한 달 전부터 그림을 배웁니다.\""
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 51,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"다 읽은 책은 잊지 말고 책꽂이에 세워서 놓습니다.\" Dùng \"잊지 말고\" (cầu khiến) trong câu trần thuật -습니다 nghe gượng.",
+   "sua": "Đổi thành \"다 읽은 책은 책꽂이에 세워서 놓습니다.\" hoặc \"... 놓아야 합니다.\""
+  },
+  {
+   "ma_muc": "A9",
+   "cau": 57,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Mạch (라) \"그래서 가게에 전화를 했습니다\" rồi (가) \"주인은 미안한 얼굴로 빵을 하나 더 주셨습니다\": gọi điện thoại mà lại thấy \"얼굴\" và được đưa thêm bánh là không hợp logic. Đáp án vẫn duy nhất.",
+   "sua": "Đổi (라) thành \"그래서 다시 가게에 갔습니다.\" và cập nhật Nhiễu nếu cần."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 61,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Văn bản có sẵn \"선생님을 ㉠ 걱정했는데\" (tân ngữ 을), nên ①②③ (\"선생님을 빨리 끝나서\", \"선생님을 선생님에게 가르쳐서\", \"선생님을 혼자 연습해서\") đều sai ngữ pháp rõ, thí sinh loại bằng hình thức mà không cần hiểu.",
+   "sua": "Bỏ 을 trong văn bản (\"선생님이 ㉠ 걱정했는데\" không hợp) hoặc viết lại: \"운동을 잘 못해서 ㉠ 걱정했는데\" để ba nhiễu cùng đúng hình thức."
+  },
+  {
+   "ma_muc": "H2",
+   "cau": 63,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Nhiễu ④ ghi E5 \"ý có thể suy ra từ địa chỉ\" nhưng hình tin nhắn không có địa chỉ, chỉ có \"제 집에서\". Nhãn mô tả không khớp lớp chữ.",
+   "sua": "Sửa mô tả Nhiễu ④ thành \"ý không có trong tin nhắn, chỉ liên quan tới nơi chốn\" hoặc thêm một dòng địa điểm vào hình."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 12,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Câu 11 (시험) và 12 (숙제) cùng thuộc phạm trù học đường, nhiễu của hai câu cũng cùng nhóm (방학, 수업, 학교); khung yêu cầu mỗi câu một phạm trù khác nhau.",
+   "sua": "Nếu có lượt sửa thì đổi chủ đề câu 12 sang phạm trù khác (ví dụ 음식, 가족)."
+  }
+ ],
+ "quyet_dinh": []
+}

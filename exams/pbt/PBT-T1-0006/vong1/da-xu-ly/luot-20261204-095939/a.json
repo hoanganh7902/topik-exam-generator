@@ -1,0 +1,15 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+  "loi": [
+    {"ma_muc":"A2","cau":19,"muc":"CẢNH BÁO","mo_ta":"Hội thoại có \"방에 불이 안 들어와요\" còn phương án ③ là \"방에 물이 나오지 않습니다\". 불/물 là cặp âm gần nhau; khi chỉ nghe, người học dễ nghe 불 thành 물 thì ③ cũng có vẻ đúng, tạo đáp án thứ hai.","sua":"Đổi ③ sang nội dung không đối âm với 불, ví dụ \"방에 창문이 없습니다\" hoặc \"방에 전화가 안 됩니다\"."},
+    {"ma_muc":"A8","cau":27,"muc":"CẢNH BÁO","mo_ta":"Lời nam: \"한국에서도 생일에 국수를 먹어요. 한국 국수는 맵지 않아요.\" Món sinh nhật điển hình của Hàn Quốc là 미역국, không phải 국수; \"한국 국수는 맵지 않아요\" là khái quát sai (비빔국수, 쫄면 cay). Người học dễ nhớ sai dữ kiện văn hóa. Câu 28 ② dựa vào cùng chi tiết.","sua":"Sửa lời nam thành dữ kiện đúng, ví dụ \"그래요? 한국에서는 생일에 미역국을 먹어요. 미역국은 맵지 않아요.\" (nữ: \"정말요? 제 고향 국수는 조금 매워요.\"), rồi chỉnh câu 28 ② cho khớp (vd. \"한국 생일 음식은 고향 국수보다 맵습니다\")."},
+    {"ma_muc":"A2","cau":26,"muc":"GHI CHÚ","mo_ta":"Phương án ④ \"물은 아침 열한 시부터 쓸 수 없습니다\": thực tế từ 11 giờ vẫn không dùng được nước (nằm trong 9–13), nên người đọc kỹ có thể thấy đúng một phần. Đáp án ① vẫn rõ nhất.","sua":"Đổi giờ sang giá trị ngoài khoảng cấm, vd. \"아침 여덟 시부터\"."},
+    {"ma_muc":"A2","cau":19,"muc":"GHI CHÚ","mo_ta":"Phương án ① \"여자는 오후에 수업이 없습니다\" chỉ mâu thuẫn với \"세 시에 수업이 끝나요\" ở mức suy ra.","sua":"Đổi thành \"여자는 오늘 수업이 없습니다\" cho mâu thuẫn trực tiếp."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"D5","cau":11,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. Ba nhiễu ② 시간, ③ 계절, ④ 옷 đều khác nghĩa rõ với \"날씨\" (từ \"날씨\" nói thẳng trong lời), không có phương án thứ hai bảo vệ được; câu loại \"nói về điều gì\" cấp A1 khó đa dạng hơn."},
+    {"ma_muc":"J1","cau":11,"quyet_dinh":"chấp nhận","ly_do":"So với câu 11 của PBT-T1-0001: chỉ giống ở đáp án chủ đề \"날씨\"; tình huống và thông tin khác (hỏi trời mưa hay thông tin nắng/ấm). Dạng câu chủ đề thời tiết là mẫu chuẩn của nhóm này, tổng số cặp cùng ý còn xa giới hạn 14."},
+    {"ma_muc":"J1","cau":11,"quyet_dinh":"chấp nhận","ly_do":"So với câu 14 của PBT-T1-0002: lời thoại khác (một bên nói nắng ấm, bên kia nói ngày mai mưa), chỉ trùng chủ đề \"날씨\". Điểm giống chủ yếu do đáp án trùng; không phải cùng tình huống nên không cần viết lại."}
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

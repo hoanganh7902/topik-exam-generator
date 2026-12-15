@@ -1,0 +1,47 @@
+{
+ "da_kiem": [
+  10,
+  15,
+  25,
+  26,
+  55,
+  63,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 10,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng lý do với mục trên; phải đổi tình huống và đáp án đúng, không chỉ đổi cách diễn đạt (điểm 0.69 với PBT-T1-0002 câu 7 xử lý chung khi viết lại). / Cùng một hướng sửa với mục trước: viết lại tình huống và đáp án để không trùng đề PBT-T1-0002, không chỉ đổi cách diễn đạt.",
+   "sua": "Cùng lý do với mục trên; phải đổi tình huống và đáp án đúng, không chỉ đổi cách diễn đạt (điểm 0.69 với PBT-T1-0002 câu 7 xử lý chung khi viết lại). / Cùng một hướng sửa với mục trước: viết lại tình huống và đáp án để không trùng đề PBT-T1-0002, không chỉ đổi cách diễn đạt."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 25,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: '받아 두시기' dùng mẫu -아/어 두다 (quyển 3), vượt cấp 2; thay bằng '물을 미리 받으세요' hoặc 'ㅂ니다/세요' đơn giản. / '받아 두시기' dùng -아/어 두다 vượt cấp 2; thay bằng '물은 미리 받으시기 바랍니다' hoặc bỏ hẳn câu này (nội dung đã đủ ở câu '미리 쓰시기 바랍니다').",
+   "sua": "'받아 두시기' dùng mẫu -아/어 두다 (quyển 3), vượt cấp 2; thay bằng '물을 미리 받으세요' hoặc 'ㅂ니다/세요' đơn giản. / '받아 두시기' dùng -아/어 두다 vượt cấp 2; thay bằng '물은 미리 받으시기 바랍니다' hoặc bỏ hẳn câu này (nội dung đã đủ ở câu '미리 쓰시기 바랍니다')."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 26,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng lời đọc dùng chung với câu 25; sửa lời đọc một lần là xử lý cả hai, phương án câu 26 không phụ thuộc mẫu này nên giữ nguyên. / Cùng lời đọc chung với câu 25; sửa một lần ở lời đọc 25–26 là xử lý cả hai. Phương án câu 26 không dùng mẫu này nên không cần đổi.",
+   "sua": "Cùng lời đọc dùng chung với câu 25; sửa lời đọc một lần là xử lý cả hai, phương án câu 26 không phụ thuộc mẫu này nên giữ nguyên. / Cùng lời đọc chung với câu 25; sửa một lần ở lời đọc 25–26 là xử lý cả hai. Phương án câu 26 không dùng mẫu này nên không cần đổi."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 25,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lời đọc 25–26 có '물은 미리 받아 두시기 바랍니다' (mẫu -아/어 두다, quyển 3, vượt cấp 2). Ngoài ra '화장실 물도 나오지 않으니 미리 쓰시기 바랍니다' lủng củng và lặp ý với câu sau ('미리 쓰다' dễ hiểu nhầm). [A và B cùng nêu]",
+   "sua": "Bỏ hai câu 미리 ... 바랍니다, thay bằng một câu đơn cấp 1–2, ví dụ '그 시간에는 화장실 물도 나오지 않습니다. 물을 미리 받으세요.'; giữ nguyên đáp án câu 25 và 26."
+  }
+ ],
+ "quyet_dinh": [],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-07",
+  "ket_luan": "không đạt"
+ }
+}

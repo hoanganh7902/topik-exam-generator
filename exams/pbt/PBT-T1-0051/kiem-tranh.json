@@ -1,0 +1,19 @@
+{
+  "reviewed": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png"
+  ],
+  "result": "đạt",
+  "notes": "15=2 viết bảng;16=3 đặt sách dưới bàn cạnh cặp. Đã sửa15_2 bỏ chữ đọc được, giữ nét phấn và hành động viết.",
+  "image_edit": {
+    "tool": "image_gen built-in",
+    "file": "exams/pbt/PBT-T1-0051/images/15_2.png",
+    "prompt": "Replace readable Korean name with three illegible white chalk squiggles; preserve man writing, pose, classroom, colors and framing."
+  }
+}

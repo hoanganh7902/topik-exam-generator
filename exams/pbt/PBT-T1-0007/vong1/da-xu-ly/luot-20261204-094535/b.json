@@ -1,0 +1,16 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A3","cau":35,"muc":"CẢNH BÁO","mo_ta":"Câu '한국어 수업은 월요일( ) 금요일까지 있습니다.': phương án ① '에서' cũng ghép được với '까지' ('월요일에서 금요일까지' dùng được trong văn viết), nên có nguy cơ hai đáp án (① và ② 부터).","sua":"Đổi nhiễu ① '에서' thành trợ từ không đi với 까지, ví dụ '에' hoặc '도', giữ nguyên ② 부터 là đáp án."},
+  {"ma_muc":"A7","cau":58,"muc":"GHI CHÚ","mo_ta":"(라) '이야기를 하는 동안 내릴 곳을 지나갔습니다' không nói nói chuyện với ai trên xe buýt (bạn hẹn nằm ở điểm đến), hơi gượng. Thứ tự đáp án vẫn duy nhất.","sua":"Có thể thêm chủ thể, ví dụ '친구와 전화로 이야기를 하는 동안'."},
+  {"ma_muc":"A7","cau":66,"muc":"GHI CHÚ","mo_ta":"Đoạn dùng chung 65–66: '눈을 쉬어야 합니다' hơi gượng (tự nhiên hơn '눈을 쉬게 해야'); phương án ④ '볼 수 있습니다' (khả năng) lệch nhẹ so với '보면 좋습니다' (lời khuyên), nhưng đáp án vẫn duy nhất.","sua":"Không bắt buộc; có thể đổi ④ thành '눈이 피곤하면 먼 곳의 건물을 보는 것이 좋습니다'."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Đây là dạng 'nội dung nói về cái gì' với khuôn cố định; hai câu cùng đáp án '집' nhưng chi tiết khác hẳn (방이 두 개, 부엌 / 크지 않습니다), nội dung giống chỉ 0.26. Không đến mức cùng ý."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Cùng đáp án '값' nhưng chi tiết khác (한 개에 천 원, 두 개는 이천 원 / 사과, 빵), nội dung giống chỉ 0.33; trong khuôn câu 31–33 phạm trù hẹp nên khó tránh trùng đáp án."},
+  {"ma_muc":"J1","cau":41,"quyet_dinh":"chấp nhận","ly_do":"Cùng dạng bảng thông tin nhưng đáp án khác hoàn toàn (đáp án 0.00), chỉ trùng khuôn trình bày, không cùng ý."},
+  {"ma_muc":"J1","cau":53,"quyet_dinh":"chấp nhận","ly_do":"Chỉ trùng đáp án '그런데' (liên từ tương phản) ở dạng câu cố định; tình huống (mèo và sữa) khác hẳn các đoạn kia (bà, du lịch), nội dung giống chỉ 0.18–0.19."},
+  {"ma_muc":"J1","cau":53,"quyet_dinh":"chấp nhận","ly_do":"Như trên: khác tình huống và thông tin, chỉ trùng đáp án liên từ."},
+  {"ma_muc":"J1","cau":53,"quyet_dinh":"chấp nhận","ly_do":"Như trên: khác tình huống và thông tin, chỉ trùng đáp án liên từ."},
+  {"ma_muc":"D5","cau":68,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm (D5). Ba nhiễu đều trái rõ với đoạn ở ba chỗ khác nhau (세게 잡기, 빨리 쓰기, 줄 없는 공책) nên sai xác định; không có phương án thứ hai bảo vệ được."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

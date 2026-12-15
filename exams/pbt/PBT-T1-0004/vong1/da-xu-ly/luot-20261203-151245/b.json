@@ -1,0 +1,10 @@
+{"da_kiem": [2, 10, 15, 20, 27, 28, 31, 37, 53, 54, 65, 66],
+ "loi": [
+  {"ma_muc":"H2","cau":15,"muc":"CẢNH BÁO","mo_ta":"Tranh ④: chàng trai đã đi giày, ô xanh navy vẫn cắm trong giá phía sau. Lời thoại \"신발도 신었고 우산도 있어요\" có thể bị hiểu là \"ô có ở đó\", nên ④ hơi gần ①. Ngoài ra chi tiết giày hay tất ở ảnh 715x475 px dễ mờ, mà đó là chi tiết phân biệt ① với ②③.","sua":"Ở tranh ④ bỏ hẳn chiếc ô khỏi khung hình (giá cắm ô trống hoặc không thấy), chỉ để cặp đen. Ở tranh ①②③ vẽ giày và tất rõ, to, tương phản với sàn."},
+  {"ma_muc":"B1","cau":65,"muc":"CẢNH BÁO","mo_ta":"Đoạn dùng chung 65-66 có từ ngoài trần cấp 2 theo vocab_final.tsv: 숨 (cấp 4, \"숨을 쉬면 됩니다\") và 스트레칭 (cấp 4, lặp nhiều lần). Còn có mẫu \"-(으)ㄹ 필요는 없습니다\" hơi cao so với A1-A2, nhưng 필요 có trong kho cấp 1.","sua":"Thay \"천천히 숨을 쉬면 됩니다\" bằng \"천천히 걸으면 됩니다\" hoặc bỏ cụm này. Nếu giữ 스트레칭 làm chủ đề thì ghi rõ vào báo cáo từ ngoài giáo trình; không để từ này nằm ở phương án đáp án (hiện không nằm)."},
+  {"ma_muc":"A7","cau":27,"muc":"GHI CHÚ","mo_ta":"Lời nữ \"저도 다음 달에 생각해 볼게요\" hơi gượng; tự nhiên hơn là \"저도 다음에 생각해 볼게요\" hoặc \"저도 한번 생각해 볼게요\".","sua":"Đổi thành \"저도 한번 생각해 볼게요.\" (mục mềm, không bắt buộc)."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":37,"quyet_dinh":"sửa","ly_do":"Khung \"내일 시험이 있습니다. 그래서 열심히 공부합니다\" là tình huống rất điển hình, dễ trùng cùng ý với câu 35 của PBT-T1-0002 (điểm giống 0.52). Sửa: đổi tình huống, thông tin và đáp án, ví dụ \"버스가 안 옵니다. 그래서 택시를 타고 ( ) 갑니다.\" với ① 아까 ② 가끔 ③ 별로 ④ 빨리 (đáp án ④ 빨리; 아까 sai thì, 별로 cần phủ định, 가끔 mâu thuẫn với 그래서). Giữ loại chỗ trống là trạng từ, 3 điểm, đáp án ④; phải kiểm lại là không có phương án thứ hai bảo vệ được."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

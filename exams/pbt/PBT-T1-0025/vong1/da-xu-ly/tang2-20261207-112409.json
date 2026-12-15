@@ -1,0 +1,39 @@
+{
+ "da_kiem": [
+  4,
+  5,
+  9,
+  15,
+  27,
+  28,
+  34,
+  35,
+  42,
+  49,
+  50
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 42,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Dòng trong hình \"사람 수 : 2명\" trong thông báo cuộc thi nấu ăn có thể hiểu là số người mỗi đội (hai người một đội) hoặc tổng số người tham gia. Phương án ② \"모두 두 명이 합니다\" chỉ đúng với cách hiểu thứ hai, và \"모두\" khiến người đọc nghĩ cả cuộc thi chỉ có hai người (khó tin). Nếu hiểu là mỗi đội hai người thì ② cũng có thể bị coi là sai, tức có thêm một đáp án \"không đúng\" ngoài ①.",
+   "sua": "Đổi dòng hình thành \"한 팀 : 2명\" và phương án ② thành \"한 팀에 두 명이 합니다.\" (hoặc đổi dòng hình thành \"참가 : 20명\" và ② thành \"모두 스무 명이 합니다.\"). Giữ nguyên ① là đáp án sai (kết thúc 낮 12시, không phải 오후 한 시)."
+  },
+  {
+   "ma_muc": "B7",
+   "cau": 9,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đáp án ② 시청 dựa vào \"주소를 바꾸러 왔어요\". Ở Hàn thực tế việc đổi địa chỉ làm ở 주민센터, không phải 시청, nên người học chưa biết thủ tục hành chính Hàn có thể phân vân. Tuy vậy các phương án còn lại (병원, 공원, 극장) đều vô lý nên đáp án vẫn duy nhất.",
+   "sua": "Không bắt buộc. Nếu muốn chắc hơn, thêm \"서류\" hoặc \"신고서를 쓰세요\" vào lời nữ để chỉ rõ nơi làm giấy tờ hành chính."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 50,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ③ \"저는 작년부터 친구들과 같이 쳤습니다\" bị loại nhờ \"작년까지는 공이 오면 잘 치지 못했습니다\" và \"올해는 ... 친구들과 같이 칠 수 있습니다\". Đây là suy luận gián tiếp, bài không nói thẳng năm ngoái có chơi cùng bạn hay không. Người đọc chặt chẽ có thể cho là \"không xác định\" chứ chưa chắc \"sai\". Đáp án ① vẫn rõ nên không gây hai đáp án.",
+   "sua": "Có thể đổi ③ thành \"저는 작년에 친구들과 같이 대회에 나갔습니다.\" (trái với \"처음 나갔습니다\") để sai rõ hơn."
+  }
+ ],
+ "quyet_dinh": []
+}

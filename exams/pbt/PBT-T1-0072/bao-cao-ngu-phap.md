@@ -1,0 +1,19 @@
+# Báo cáo ngữ pháp: PBT-T1-0072
+
+Số câu kiểm: 70.
+
+## CHẶN (mẫu trong danh sách chặn tay)
+
+(không có)
+
+## CẢNH BÁO (mẫu chưa được dạy ở cấp 1–2)
+
+- câu 18: mẫu '은데요' xuất hiện đầu ở quyển 3 (> 2): …의자도 가져가고 싶은데요.…
+- câu 29: mẫu '나요' xuất hiện đầu ở quyển 3 (> 2): …버스에 실을 수 있나요?…
+- câu 30: mẫu '나요' xuất hiện đầu ở quyển 3 (> 2): …버스에 실을 수 있나요?…
+- câu 52: mẫu 'ᆫ지' xuất hiện đầu ở quyển 3 (> 2): …무엇에 대한 내용인지 맞는 것을 고르십시오.…
+- câu 63: mẫu '었+는지' xuất hiện đầu ở quyển 3 (> 2): …왜 윗글을 썼는지 맞는 것을 고르십시오.…
+
+## Ghi chú (mẫu không thấy trong giáo trình)
+
+- câu 59: mẫu 'ᆫ+쪽' không thấy trong giáo trình: …그래서 긴 쪽을 한 번 더 잘랐습니다.…

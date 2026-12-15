@@ -1,0 +1,398 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "loi": [
+    {
+      "ma_muc": "F2",
+      "cau": 8,
+      "muc": "CHẶN",
+      "mo_ta": "Lời nghe dùng địa danh có thật «서울까지». Quy tắc chung mục 8 và F2 cấm địa danh thật.",
+      "sua": "Thay 서울 bằng tên địa điểm hư cấu, vẫn giữ dấu hiệu 비행기 để xác định 공항."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 31,
+      "muc": "CHẶN",
+      "mo_ta": "«봄에는 따뜻합니다. 겨울에는 춥습니다.» nói về cả mùa và thời tiết theo mùa; ② 날씨 cũng bao quát cả hai câu, bên cạnh đáp án khai báo ④ 계절.",
+      "sua": "Thay nhiễu 날씨 bằng phạm trù không cùng đúng, hoặc viết nội dung nhận diện mùa không mô tả thời tiết."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 36,
+      "muc": "CHẶN",
+      "mo_ta": "«연필이 없습니다. 친구( ) 빌립니다.» ngoài ④ 에게서 còn có thể điền ③ 하고: «친구하고 빌립니다» nghĩa là cùng bạn mượn bút từ một người khác. Không có dữ kiện buộc bạn là người cho mượn.",
+      "sua": "Đổi nhiễu 하고 sang trợ từ không tạo cách hiểu cùng nhau mượn, giữ đáp án 에게서."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 51,
+      "muc": "CHẶN",
+      "mo_ta": "Sau quy định «이 주일 안에 돌려줘야 합니다», câu «더 읽고 싶으면 전화로 일주일을 늘릴 수 있습니다» vừa có thể nối bằng ① 그러나 (ngoại lệ) vừa bằng ③ 그리고 (thêm thông tin gia hạn). Câu sau «다음에 빌릴 사람이 없어야 합니다» không loại cách nối bổ sung.",
+      "sua": "Thay 그리고 bằng liên từ không phù hợp hoặc làm quan hệ đối lập bắt buộc bằng cấu trúc câu rõ hơn."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 53,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn chung 53–54 sai trợ từ: «친구이 저를 보고» và «친구과 아이들도 나왔습니다». 친구 kết thúc bằng nguyên âm nên không dùng 이, 과.",
+      "sua": "Sửa thành «친구가 저를 보고», «친구와 아이들도 나왔습니다»."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 54,
+      "muc": "CHẶN",
+      "mo_ta": "Phương án ② «친구은 처음부터» và đáp án ③ «저는 친구과 함께» sai trợ từ sau 친구. Đoạn chung cũng có «친구이», «친구과».",
+      "sua": "Sửa thành «친구는», «저는 친구와 함께»; sửa cả các trợ từ sai ở đoạn chung như phiếu câu 53."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "muc": "CHẶN",
+      "mo_ta": "Nhiễu ② «쉬더라도» kiểm cấu trúc nhượng bộ -더라도 thuộc trình độ trung cấp, vượt giới hạn ngữ pháp cấp 1–2 kể cả khi nằm ở phương án sai.",
+      "sua": "Thay bằng một dạng nối của 쉬다 thuộc cấp 1–2, kiểm lại tính duy nhất của 쉬었다가."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "muc": "CHẶN",
+      "mo_ta": "Đáp án ① «마치자» dùng vĩ tố nối -자 diễn tả sự việc tiếp nối ngay, là cấu trúc trung cấp, vượt phạm vi ngữ pháp cấp 1–2 của đề.",
+      "sua": "Dùng dạng nối sơ cấp như «마친 후에», điều chỉnh các phương án nếu cần để giữ một đáp án."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 1,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «책을 샀어요» gắn A3 nhưng không có đảo chiều khẳng định/phủ định; ① «아홉 시예요» gắn A1 nhưng thực chất sai loại thông tin.",
+      "sua": "③ A6; ① A2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 2,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «가방을 열어요» gắn A3 nhưng không có phủ định; ④ «어제 샀어요» gắn A1 dù câu hỏi không có vị ngữ 샀어요 để lặp rồi đổi.",
+      "sua": "③ A6; ④ A2 (trả thời gian thay cho xác định chiếc túi)."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 3,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «역이 멀어요» gắn A3 dù không đảo khẳng định/phủ định; ④ «기차가 빨라요» gắn A1 nhưng không phải lặp rồi đổi vị ngữ của câu hỏi.",
+      "sua": "③ A6; ④ A6 hoặc A2 tùy cách mô tả cơ chế."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 4,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «밥이 맛있어요» gắn A3 dù không có đảo chiều phủ định; ① «친구가 왔어요» không thực hiện cơ chế A1.",
+      "sua": "③ A2; ① A6."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 5,
+      "muc": "GHI CHÚ",
+      "mo_ta": "«반갑습니다», «축하합니다», «어서 오세요» gắn A1/A3/A1 nhưng đều sai chức năng đáp lời xin lỗi, không phải đảo phủ định hay lặp vị ngữ.",
+      "sua": "Gắn A4; nếu cần đa dạng chiến lược thì thay nhiễu, không đổi nhãn để đủ hình thức."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 6,
+      "muc": "GHI CHÚ",
+      "mo_ta": "«잘 먹어라», «어서 오렴», «잘 자거라» là các lời xã giao sai tình huống, không phải cơ chế A1/A3/A1 khai báo.",
+      "sua": "Gắn A4 theo nghĩa; đa dạng hóa nhiễu nếu cần."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 7,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «도서관» gắn B3 nhưng là một địa điểm khác, không rộng/hẹp hơn 우체국.",
+      "sua": "Gắn B1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 8,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «약국» gắn B2 dù hội thoại không nhắc thuốc; ③ «꽃집» gắn B3 dù không có quan hệ rộng/hẹp với 공항.",
+      "sua": "Gắn B1 cho hai phương án này."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 9,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «병원» gắn B2 dù không lấy một từ phụ của đoạn «머리를… 의자에 앉으세요».",
+      "sua": "Gắn B1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 10,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «식당» gắn B3 dù là địa điểm khác chứ không phải phạm trù rộng/hẹp của 기차역.",
+      "sua": "Gắn B1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 11,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «주소» gắn B3 nhưng không rộng/hẹp hơn 교통.",
+      "sua": "Gắn B1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 12,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «날씨» gắn B2 dù không có từ phụ về thời tiết; ③ «음식» không rộng/hẹp hơn 일과 như B3.",
+      "sua": "Gắn B1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 14,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «나이» gắn B3 nhưng không phải phạm trù rộng/hẹp của 가족.",
+      "sua": "Gắn B1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 15,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② đổi chiều chuyển vở nhưng gắn J2 (sai địa điểm); ③ đổi vở thành cốc nhưng gắn J3 (sai đối tượng/số người). Cả bốn tranh vẫn cùng phòng và người.",
+      "sua": "② J1; ③ J4; đồng bộ dòng chiến lược trong các khối hình."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 16,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ đổi trải áo thành gấp áo nhưng gắn J3, trong khi nhân vật và áo không đổi.",
+      "sua": "Gắn J1; đồng bộ các khối mô tả hình."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 17,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «내일 신발을 사러 옵니다» gắn C1 nhưng sai thời gian/quyết định đến, không đảo nam thành nữ; ② «파란 신발» là màu không được nói, không phải chi tiết có thật gán sai nhân vật (C2).",
+      "sua": "① C3 hoặc C5; ② C4/C5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 18,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «지금 교실 벽에 걸려 있습니다» gắn C1 nhưng đổi dự định thành hiện trạng; ③ «여자가 사진을 크게» gắn C3 nhưng cơ chế trực tiếp là đảo nam thành nữ.",
+      "sua": "① C5; ③ C1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 19,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «내일 아침에… 가져갑니다» gắn C1 nhưng đổi hôm nay chiều thành sáng mai; ② «무거운 책» không phải chi tiết có thật của đoạn để gán C2.",
+      "sua": "① C5; ② C5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 20,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «열 명» gắn C1 nhưng đổi số lượng; ② «회의실에 놓습니다» gắn C2 nhưng đổi nơi mang tài liệu đến.",
+      "sua": "① C5; ② C5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 21,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «집에서 저녁» gắn C1 dù không đảo chủ thể; ② «여자는 케이크» gắn C2 nhưng trực tiếp đảo người chuẩn bị bánh.",
+      "sua": "① C3/C5; ② C1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 22,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «새로 사야 합니다» và ④ «옷을 빌리면» gắn D1 (chi tiết đúng nhưng không phải ý chính) trong khi không ý nào là chi tiết đúng được đoạn nêu.",
+      "sua": "Gắn D5 hoặc sửa nội dung nhiễu theo đúng chiến lược định dùng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 23,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «전화로 표를 사면 값이 더 쌉니다» gắn D2 nhưng nam chỉ nói mua vé qua điện thoại, không nói rẻ hơn.",
+      "sua": "Gắn D5: suy ra giá rẻ từ chi tiết điện thoại."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 24,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «부엌이 넓은 집으로 이사해야» và ④ «집에서 요리하는 것이 더 좋습니다» gắn D1 dù không phải các chi tiết đúng trong đoạn.",
+      "sua": "Gắn D5 hoặc sửa nội dung nhiễu."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 25,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «수업 시간을 바꾸어» gắn E2 dù không nhân vật khác có mục đích này; ③ «새 문을 만들려고» gắn E3 dù không phải hệ quả của thông báo dùng cửa nhỏ có sẵn.",
+      "sua": "Gắn E1 cho các mục đích khác nội dung này."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 26,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «오늘 저녁부터» và ④ «내일 아침에 시작» gắn C1 dù chỉ đổi thời gian, không đổi chủ thể.",
+      "sua": "Gắn C5; ② cũng là đổi thời gian C5 thay vì C2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 27,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «가방에 도시락을 넣는 순서» gắn B3 dù không phải quan hệ phạm trù rộng/hẹp của 물건; là một khía cạnh khác của chi tiết bỏ hộp vào túi.",
+      "sua": "Gắn B4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 28,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «내일 저녁에 동생을 만납니다» gắn C2 dù không gán chi tiết cho nhân vật/sự kiện khác, mà đổi 오늘 thành 내일.",
+      "sua": "Gắn C5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 29,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «가족들과 함께 새 사진을 찍으려고» gắn E2 dù không có nhân vật khác đến chụp ảnh mới.",
+      "sua": "Gắn E1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 30,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «내일… 받을 수 있습니다» gắn C2 dù đổi ba ngày thành ngày mai, không phải gán sai nhân vật/sự kiện.",
+      "sua": "Gắn C5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 33,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «값» gắn B4 dù văn bản chỉ nói mắt đau, không có chi tiết về giá.",
+      "sua": "Gắn B1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 35,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «닫습니다» gắn F6 nhưng không đối nghĩa với 씻습니다.",
+      "sua": "Gắn F1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 38,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «다시» gắn F5 nhưng từ này không có trong đoạn «계단이 높습니다».",
+      "sua": "Gắn F1 nếu giữ phương án."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 40,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Các nhãn I2/I1/I3 được gắn cho ba mệnh đề khớp với thông báo, trong khi họ I định nghĩa cơ chế tạo phương án SAI; phương án sai ④ đổi giờ lại không được ghi I1.",
+      "sua": "Ghi chiến lược I1 cho phương án sai ④; chỉ mô tả ba phương án còn lại là khớp."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 41,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ba mệnh đề đúng được gắn I3/I4/I3; phương án sai ③ đổi ngày mở cửa không được gắn I1.",
+      "sua": "Ghi I1 cho phương án sai ③, không dùng nhãn chiến lược sai cho câu khớp."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 42,
+      "muc": "GHI CHÚ",
+      "mo_ta": "②/③/④ là mệnh đề đúng nhưng bị gắn I1/I4/I1; cơ chế sai thật ở ① là đổi điều kiện tự mang khăn thành được nhận khăn.",
+      "sua": "Ghi I4 cho ① và mô tả các mục còn lại là khớp."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 47,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «창문을 더 크게» gắn D4 nhưng không phải quá rộng/hẹp của ý muốn ngủ yên; đó là suy sai từ từ khóa 창문.",
+      "sua": "Gắn D5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 48,
+      "muc": "GHI CHÚ",
+      "mo_ta": "④ «같은 색 모자만» gắn D4 trong khi trực tiếp trái «색을 바꾸면 다른 모자».",
+      "sua": "Gắn D3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 63,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «처음 모집하려고» gắn E5 (ý có trong nội dung, chi tiết phụ) nhưng thông báo không nói tuyển người lần đầu.",
+      "sua": "Gắn E1."
+    }
+  ]
+}

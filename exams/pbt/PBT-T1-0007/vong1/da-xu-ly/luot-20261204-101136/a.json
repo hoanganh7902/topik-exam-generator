@@ -1,0 +1,9 @@
+{"da_kiem": [13, 14, 25, 28, 30, 43, 45, 46, 54, 60, 65, 66, 68],
+ "loi": [],
+ "quyet_dinh": [
+  {"ma_muc": "J1", "cau": 13, "quyet_dinh": "chấp nhận", "ly_do": "Chỉ một đề trùng (điểm 0.58, mức thấp). Dạng câu 11-14 'nói về điều gì' là khuôn cố định của TOPIK I, phạm trù 직업 với 선생님/의사 là tình huống rất phổ thông; hội thoại khác về chi tiết (học校/병원 là nơi làm việc), phương án nhiễu hợp lý. Không có hai đáp án cùng đúng."},
+  {"ma_muc": "J1", "cau": 14, "quyet_dinh": "sửa", "ly_do": "Cùng phạm trù 가족 bị nghi trùng ý với ba đề khác (0001, 0008, 0009; điểm 0.61-0.64) nên người học luyện nhiều đề sẽ gặp lại cùng đáp án. Sửa: đổi phạm trù và nội dung hội thoại, ví dụ 여자: 저는 김밥을 좋아해요. / 남자: 저는 라면을 자주 먹어요. với đáp án ④ 음식 và các nhiễu ① 이름 ② 취미 ③ 김밥 (hoặc 요일), giữ đáp án ④ để không đổi phân bố."},
+  {"ma_muc": "J1", "cau": 14, "quyet_dinh": "sửa", "ly_do": "Cùng một sửa đổi như mục J1 câu 14 trước (trùng với câu 13 đề 0008): đổi sang phạm trù khác (음식) giải quyết đồng thời cả ba cảnh báo trùng ý của câu 14."},
+  {"ma_muc": "J1", "cau": 14, "quyet_dinh": "sửa", "ly_do": "Cùng một sửa đổi như trên (trùng với câu 12 đề 0009): đổi phạm trù và nội dung hội thoại câu 14 như đã nêu; sau khi sửa nên chạy lại b5_check_similar để chắc không còn trùng với đề khác."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

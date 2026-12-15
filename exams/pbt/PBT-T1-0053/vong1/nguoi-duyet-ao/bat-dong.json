@@ -1,0 +1,132 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "A2",
+  "cau": 9,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "A2",
+   "cau": 9,
+   "muc": "CHẶN",
+   "mo_ta": "Chỉ hỏi ai vẽ tranh và trả lời học sinh ở đây vẽ; 식당/은행 cũng có thể treo tranh học sinh. Không có dấu hiệu triển lãm để loại các nơi khác.",
+   "sua": "Thêm 여기 전시된 그림들은 모두 학생들이 그렸어요. 입장권을 보여 주세요 để xác định nơi triển lãm."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "F2",
+  "cau": 12,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "F2",
+   "cau": 12,
+   "muc": "CHẶN",
+   "mo_ta": "서울 và 부산 là địa danh thật.",
+   "sua": "여기에서 고향까지 기차로 얼마나 걸려요?"
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B5",
+  "cau": 18,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "B5",
+   "cau": 18,
+   "muc": "CHẶN",
+   "mo_ta": "맞거든요 dùng -거든요 giải thích quyển3.",
+   "sua": "제 머리에는 딱 맞아요."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B5",
+  "cau": 19,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "B5",
+   "cau": 19,
+   "muc": "CHẶN",
+   "mo_ta": "가져갈 테니 dùng -(으)ㄹ 테니 quyển4.",
+   "sua": "물도 제가 가져갈 거예요. 걱정하지 마세요."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B5",
+  "cau": 21,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "B5",
+   "cau": 21,
+   "muc": "CHẶN",
+   "mo_ta": "타던 dùng hồi tưởng định ngữ -던 quyển3.",
+   "sua": "언니가 준 큰 자전거를 타려고요; sửa phương án① tương ứng thành 언니가 준 자전거."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B5",
+  "cau": 29,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "B5",
+   "cau": 29,
+   "muc": "CHẶN",
+   "mo_ta": "쓰던 기타 dùng -던 quyển3.",
+   "sua": "동생의 기타로 저도 배우고 싶어요."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B5",
+  "cau": 30,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "B5",
+   "cau": 30,
+   "muc": "CHẶN",
+   "mo_ta": "Đoạn chung 쓰던 기타 dùng -던 quyển3.",
+   "sua": "동생의 기타로 저도 배우고 싶어요."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "F2",
+  "cau": 31,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "F2",
+   "cau": 31,
+   "muc": "CHẶN",
+   "mo_ta": "보기 dùng địa danh thật 서울 부산, bị cấm mục8.",
+   "sua": "Dùng 도시/시골."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A2",
+  "cau": 59,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A2",
+   "cau": 59,
+   "muc": "CHẶN",
+   "mo_ta": "Câu chèn gia đình hôm nay có hẹn khác cũng đặt được tại ㉡, trước giải thích nhầm lịch.",
+   "sua": "Viết câu chèn có dấu nối chỉ phù hợp sau câu nhầm lịch."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A8",
+  "cau": 59,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A8",
+   "cau": 59,
+   "muc": "CHẶN",
+   "mo_ta": "Tôi ghi hẹn 내일 mà lại chờ hôm nay, cuối cùng gặp ngày mai; chiều sai ngày không khớp.",
+   "sua": "제가 약속을 오늘로 잘못 적었습니다 (hẹn đúng ngày mai)."
+  }
+ }
+]

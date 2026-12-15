@@ -1,0 +1,84 @@
+{
+  "exam": "PBT-T1-0069",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-10 17:39:44 UTC",
+  "reviewer": "Codex primary; actual view_image of all12 final images and all21 final rendered pages",
+  "image_files": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40_table.png",
+    "41_table.png",
+    "42_table.png",
+    "63_table.png"
+  ],
+  "pdf_pages": {
+    "de-thi.pdf": [
+      "rendered/de-thi-01.png",
+      "rendered/de-thi-02.png",
+      "rendered/de-thi-03.png",
+      "rendered/de-thi-04.png",
+      "rendered/de-thi-05.png",
+      "rendered/de-thi-06.png",
+      "rendered/de-thi-07.png",
+      "rendered/de-thi-08.png",
+      "rendered/de-thi-09.png",
+      "rendered/de-thi-10.png",
+      "rendered/de-thi-11.png",
+      "rendered/de-thi-12.png",
+      "rendered/de-thi-13.png",
+      "rendered/de-thi-14.png",
+      "rendered/de-thi-15.png",
+      "rendered/de-thi-16.png"
+    ],
+    "dap-an.pdf": [
+      "rendered/dap-an-1.png"
+    ],
+    "script-nghe.pdf": [
+      "rendered/script-nghe-1.png",
+      "rendered/script-nghe-2.png",
+      "rendered/script-nghe-3.png",
+      "rendered/script-nghe-4.png"
+    ]
+  },
+  "checks": {
+    "images15": "R2 clarified sole plate in15_1scene after unwanted secondplate persisted inassetretry. Full4freshrolespassed. Final15_1exactlyoneplateandemptyleft hand,15_2cups,15_3takingplatesaway,15_4twoplatessidebyside. Sameblue-shirtblack-trouserman. Only4matches.",
+    "images16": "All4sameyellowshirtblacktrousers. Only3seatedbydoorputtingshoeonrightfootleftalreadyshod;1standing,2socks,4leftshoeoffandotherfootunshod. Noambiguity.",
+    "text_images": "All4layerscompared: fish6000/meat8000phoneonly09–11; playground3/15open07–20ballloan/nofood; clothes10/3Saturdayhallfrontmax3washed; deskfloor3MonWed17–19signupnotebookbydoor. Alllegible.",
+    "pdf": "All21finalpagesactuallyviewed:70questionscomplete,glyphs/options/images/tablesreadable,nocropping/overlap/author-noteleakage.",
+    "answers": "M10checks70answers/pointsand one-pageanswerstablevisuallyreadable.",
+    "script": "All4pagesviewed;15two plates together,16sit/rightshoe/leftalreadyshod;allgroupspresent.",
+    "export": "3exportPDFsbyte-identicaltoreviewedsource."
+  },
+  "notes": [
+    "Some paired reading questions continue nextpage; clear numbering and preceding passage retained, no contentloss.",
+    "R1native67styleflagindependentlyarbitratedasnonblocking, finalscope15all4rolespassed."
+  ],
+  "audio_limitations": "M1/M2/M3machineevidenceonly,nofullhumanlisteningorASRclaimed.",
+  "hashes": {
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/de-nhap.md": "bec1763dadc2737a2ae55bbe32dd3c6d70f52034f6eacb053d02c2770a2b9b22",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/15_1.png": "8a2627371b6ba0bd40bdc4fd7125dfdc64dddbeb3406b23de88647b232a452d9",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/15_2.png": "620f4140f107009eb061325ad4f92ac8cad9503fc0f15765ec22c3c10f957839",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/15_3.png": "c20b001bea38729f682c22b5e67449829f99d1c0a0f973d1ff27910b65123dc9",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/15_4.png": "aa791ab6de4faea9776f18bede8f988e8e307f21840072de70d2c07cb7cf97ad",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/16_1.png": "2da0d869b7cae31b8d0d809c754d6351064290f64081006d09092355c9117992",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/16_2.png": "9864f9c18fcf4713675224416418905180c5387f954b6437966727e58e26acc3",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/16_3.png": "7ace835b7e88dd5faf74f88a2f895ad65d05caf3be8cd2bc03bf1907159bbda9",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/16_4.png": "14abdc87c2cc65e942b6401743ec5b03a5ac896c88ae0395556e29f19753ae5a",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/40_table.png": "25db7fbd971da1f35c4aa7f07e0015db48d49a8940563cd6d52acf75c155e3ea",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/41_table.png": "c2bb77427de0f7745b40c108be82b4886aadb0ccd7efeba53aac5ae1d0294d3a",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/42_table.png": "2e6741eeaeb3bc0e206be8ef4877ffc0861725dc2de24de4d1e13cfb4ef94117",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/images/63_table.png": "021bff94580c99bb482e2c6d045956e0f9a534dc44811eec720fc09222a776cc",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/pdf/dap-an.pdf": "03ad825607f479a7e27905d45c0ecdec5c254ca803c2d9da07184ba0f72bf926",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/pdf/de-thi.pdf": "34ad05014b7b83a3a2cb0308a6d7859960af085d26d84d7c269b1eb918506765",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0069/pdf/script-nghe.pdf": "1eb6c06db8a8c2fc51c6cf488c0ca69f793f8d4a8b8e00ece7f2584361b263d6",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0069/dap-an.pdf": "03ad825607f479a7e27905d45c0ecdec5c254ca803c2d9da07184ba0f72bf926",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0069/de-thi.pdf": "34ad05014b7b83a3a2cb0308a6d7859960af085d26d84d7c269b1eb918506765",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0069/script-nghe.pdf": "1eb6c06db8a8c2fc51c6cf488c0ca69f793f8d4a8b8e00ece7f2584361b263d6"
+  }
+}

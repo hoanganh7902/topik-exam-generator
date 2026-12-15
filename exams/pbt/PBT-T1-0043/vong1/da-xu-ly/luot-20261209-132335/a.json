@@ -1,0 +1,19 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"A7","cau":14,"muc":"GHI CHÚ","mo_ta":"Lời thoại có \"머리는 짧아요\" (tóc không phải bộ phận của 얼굴) nhưng đáp án 얼굴 vẫn là lựa chọn hợp nhất trong 4 phương án; không có đáp án thứ hai.","sua":"Không bắt buộc. Nếu sửa, đổi \"머리는 짧아요\" thành một đặc điểm khuôn mặt khác (ví dụ 눈썹이 짙어요)."},
+  {"ma_muc":"A7","cau":17,"muc":"GHI CHÚ","mo_ta":"\"바람이 빠졌어요. 바퀴를 바꿔야 해요.\" hơi gượng: xì hơi thì thường vá hoặc bơm, không thay cả bánh. Không ảnh hưởng đáp án ② (만 원).","sua":"Không bắt buộc. Có thể đổi thành \"바퀴가 망가졌어요. 바퀴를 바꿔야 해요.\""}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":9,"quyet_dinh":"sửa","ly_do":"Hai manh mối quyết định gần như nguyên văn đề PBT-T1-0010 câu 10 (\"영화가 곧 시작해요. 휴대 전화를 꺼 주세요.\" cùng đáp án 극장); chỉ khác thêm câu mở đầu. Cần đổi tình huống.","sua":"Đổi nơi chốn và manh mối, ví dụ đáp án 병원 hoặc 우체국: 여자 : 이 편지를 일본에 보내고 싶어요. 남자 : 네, 이 상자에 넣고 이름을 쓰세요. (sửa phương án cho khớp, giữ một đáp án duy nhất và cùng độ khó)."},
+  {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.58, nội dung chỉ 0.17: chỉ trùng đáp án 도서관, lời thoại khác (làm thẻ + ghi tên vs xuất trình thẻ sinh viên); địa điểm thư viện là loại câu cơ bản, giới hạn cùng ý của đề chưa vượt."},
+  {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Như trên (0001): nội dung 0.16, chỉ trùng đáp án; thông tin cần nghe khác nhau (mượn một tuần/đưa thẻ vs làm thẻ mới)."},
+  {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Nội dung 0.20, lời thoại khác (đọc hai tuần vs làm thẻ và ghi tên); chỉ chung bối cảnh mượn sách."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.59, nội dung 0.18: câu cũ ra ngày dạng tháng-ngày, câu này chỉ có \"오 일/십 일\"; khác thông tin."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.70 nhưng nội dung 0.40: đề cũ là hỏi ngày hôm nay (십일월 이십일 일), câu này là hai số ngày khác nhau; khác khuôn hỏi đáp."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Đề PBT-T1-0010 câu 12 cùng chủ đề 생일 + \"오 일\" + đáp án 날짜 (\"생일이 언제예요? 오월 오 일이에요.\"), chung chi tiết cụ thể nên thành cùng ý.","sua":"Đổi phạm trù của câu 12, ví dụ đáp án 요일 hoặc 가격: 여자 : 이 가방은 얼마예요? 남자 : 삼만 원이에요. (giữ phương án đúng duy nhất, đổi cả nhiễu cho khớp)."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.58, nội dung 0.16 với PBT-T1-0010 câu 11: chỉ chung đáp án 취미 và khuôn \"저는 ...을 좋아해요\"; chi tiết khác."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"sửa","ly_do":"PBT-T1-0016 câu 12: cùng khuôn hai người nêu sở thích (\"저는 그림을 좋아해요\" / \"노래하는 것을 좋아해요\" vs \"수영을 좋아해요\" / \"영화를 보는 것을 좋아해요\"), cùng đáp án 취미, điểm 0.69; đây là cặp gần nhất trong nhóm 취미 (đã có 4 đề trước dùng 취미).","sua":"Đổi phạm trù của câu 13 sang chủ đề chưa dùng, ví dụ 계절 hoặc 가족: 여자 : 저는 봄이 제일 좋아요. 남자 : 저는 눈이 오는 겨울이 좋아요. (đáp án 계절; chỉnh phương án cho khớp)."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"PBT-T1-0017 câu 14: điểm 0.50, đáp án khác (그 đề là 운동, đề này 취미); không cùng ý."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"PBT-T1-0033 câu 14: nội dung 0.19, chỉ chung đáp án 취미; hoạt động làm đồ thủ công khác hẳn. Nếu câu 13 đã đổi theo mục trên thì cặp này tự hết."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

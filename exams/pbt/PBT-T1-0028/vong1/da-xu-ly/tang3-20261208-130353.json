@@ -1,0 +1,48 @@
+{
+ "da_kiem": [],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 10,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Ở cửa hàng đồ cổ/đồ gốm vẫn có thể cấm chụp ảnh và hỏi đồ gốm cũ ở đâu, nên ④ 가게 bảo vệ được và đáp án không duy nhất.",
+   "sua": "Đổi phương án ④ 가게 thành một nơi rõ ràng sai, ví dụ ④ 병원; sửa dòng Nhiễu của ④ thành B3 và rà lại chỗ trùng \"가게\" ở câu 31."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 19,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: \"내일까지 ... 다 했어요?\" gượng, dạy cách nói không chuẩn (ngoại lệ CHẶN A5).",
+   "sua": "Đổi câu đầu của hội thoại thành \"민호 씨, 숙제 다 했어요? 내일까지 내야 해요.\"; giữ nguyên các lượt sau và đáp án ③. Cập nhật script VOICE tương ứng."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 49,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Trích dẫn trực tiếp \"어떻게 해 드릴까요 하고 물으셨습니다\" không có ngoặc kép hay dấu hỏi, dùng \"하고\" trần; dễ dạy cách trích dẫn sai.",
+   "sua": "Đổi thành: 미용실 아주머니께서 \"어떻게 해 드릴까요?\" 하고 물으셨습니다. (hoặc \"어떻게 해 드릴까요?\"라고 물으셨습니다). Đáp án ② không đổi."
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 59,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Mốc thời gian đoạn 59–60 mâu thuẫn: đi vào \"어제\" nhưng thư viện nghỉ \"오늘\" (và có thể quay lại ngay hôm nay).",
+   "sua": "Đổi \"저는 어제 오후에\" thành \"저는 오늘 오후에\" ở đầu đoạn; giữ \"오늘은 쉬는 날이었습니다\" và \"내일 아침에\". Câu chèn và đáp án ① không đổi."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đoạn nói đi trả sách và câu 59 chèn \"책을 빌린 지 일주일이 지났기 때문입니다\" làm \"저는 도서관에서 책을 빌렸습니다\" thành đúng theo đoạn, nên ① thành đáp án thứ hai (cứng, A2/D7).",
+   "sua": "Đổi phương án ① thành \"저는 도서관에 책을 빌리러 갔습니다.\" (sai rõ: đi để trả). Nhiễu ① giữ C3. Đáp án ② không đổi."
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Đáp án ② \"오늘 쉬는 날\" kế thừa lỗi mốc thời gian của đoạn dùng chung.",
+   "sua": "Không cần sửa riêng ở câu 60: sau khi đổi \"어제 오후에\" thành \"오늘 오후에\" ở đoạn văn thì ② nhất quán."
+  }
+ ],
+ "quyet_dinh": []
+}

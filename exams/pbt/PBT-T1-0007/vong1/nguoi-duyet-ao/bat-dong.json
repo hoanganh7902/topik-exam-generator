@@ -1,0 +1,32 @@
+[
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "A3",
+  "cau": 13,
+  "A": {
+   "ma_muc": "A3",
+   "cau": 13,
+   "quyet_dinh": "sửa",
+   "ly_do": "Phương án ① 장소 có căn cứ thật trong lời nghe (학교, 병원), người học cấp 1-2 dễ do dự; nên bỏ chi tiết nơi chốn hoặc thay phương án nhiễu ① bằng phạm trù không được gợi (ví dụ 나이)."
+  },
+  "B": {
+   "ma_muc": "A3",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Cả hai người đều mở đầu bằng nghề (선생님이에요, 의사예요), còn 학교, 병원 chỉ là nơi làm việc đi kèm nghề, nên phạm trù bao quát cả hai lượt thoại là 직업. 장소 chỉ là chi tiết phụ (đúng chiến lược B2), không thể bảo vệ làm đáp án thứ hai."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A3",
+  "cau": 13,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "A3",
+   "cau": 13,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Mỗi người nêu cả nghề (선생님, 의사) lẫn nơi làm việc (학교에서, 병원에서), nên ① 장소 bảo vệ được phần nào; hai nhóm từ cùng khái quát được (nghề: 선생님/의사; nơi: 학교/병원).",
+   "sua": "Bỏ nơi chốn khỏi lời nghe, chỉ giữ nghề, ví dụ: 여자 : 저는 선생님이에요. 한국어를 가르쳐요. / 남자 : 저는 의사예요. 아픈 사람을 봐요. (hoặc đổi ① 장소 sang phương án không bị lời nghe gợi, ví dụ ① 나이)."
+  }
+ }
+]

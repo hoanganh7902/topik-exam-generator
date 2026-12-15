@@ -1,0 +1,27 @@
+{
+ "da_kiem": [
+  7
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 7,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đối chiếu đề 0011 câu 7 (컵라면 + 밤에도 문을 열어서 좋아요 -> 편의점): cùng đáp án và cùng chi tiết then chốt 밤에도 문을 열어요. Cần viết lại với tình huống và đáp án khác. / Đã đối chiếu: câu 7 của PBT-T1-0011 cũng đáp án 편의점 với manh mối 밤에도 문을 열어, mua đồ ăn thức uống, trả tiền. Trùng tình huống, địa điểm và manh mối; cần đổi địa điểm đáp án và thông tin cần tìm, không chỉ đổi cách diễn đạt.",
+   "sua": "Đối chiếu đề 0011 câu 7 (컵라면 + 밤에도 문을 열어서 좋아요 -> 편의점): cùng đáp án và cùng chi tiết then chốt 밤에도 문을 열어요. Cần viết lại với tình huống và đáp án khác. / Đã đối chiếu: câu 7 của PBT-T1-0011 cũng đáp án 편의점 với manh mối 밤에도 문을 열어, mua đồ ăn thức uống, trả tiền. Trùng tình huống, địa điểm và manh mối; cần đổi địa điểm đáp án và thông tin cần tìm, không chỉ đổi cách diễn đạt."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 7,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 7 cùng ý với câu 7 của PBT-T1-0011: cùng đáp án 편의점 và cùng chi tiết gợi 밤에도 문을 열어(요) + mua đồ uống/ăn. Tiếng Hàn tự nhiên, đáp án duy nhất, không lỗi khác. [A và B cùng nêu]",
+   "sua": "Đổi địa điểm và chi tiết gợi, ví dụ đáp án khác (약국, 세탁소, 우체국...) hoặc ít nhất bỏ chi tiết '밤에도 문을 열어요' và đổi đáp án đúng."
+  }
+ ],
+ "quyet_dinh": [],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-07",
+  "ket_luan": "không đạt"
+ }
+}

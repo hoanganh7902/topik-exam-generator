@@ -1,0 +1,21 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+  "loi": [
+    {"ma_muc":"A5","cau":15,"muc":"CHẶN","mo_ta":"Lời thoại '의자 아래에 아래에 있는 책' lặp hai lần 아래에, là lỗi văn bản cần sửa trước khi tổng hợp audio.","sua":"Bỏ một 아래에; điều chỉnh độ dài bằng nội dung tự nhiên nếu cần."},
+    {"ma_muc":"H2","cau":15,"muc":"CHẶN","mo_ta":"Dòng phương án '① ②　② ③　③ ①　④ ④' đặt thêm các số vòng tròn làm nội dung phương án, gây hai hệ đánh số trái với các khối hình 15_1…15_4.","sua":"Để mỗi phương án tương ứng đúng một khối hình theo thứ tự ①–④; bỏ các số vòng tròn làm nội dung đáp án."},
+    {"ma_muc":"H2","cau":16,"muc":"CHẶN","mo_ta":"Dòng phương án cũng có '① ②　② ③　③ ①　④ ④', không phải bốn hình được gắn nhãn nhất quán.","sua":"Dùng bốn khối hình với nhãn ①–④ và bỏ số nội dung sai."},
+    {"ma_muc":"A10","cau":19,"muc":"CHẶN","mo_ta":"Đáp án ② nói '여자는 작은 상자부터 차에 실을 겁니다' nhưng lời thoại không nhắc xe, người nam nói sẽ mang các hộp nhỏ còn nữ nói sẽ mở cửa. Không đủ căn cứ cho chủ thể nữ và hành động chất lên xe.","sua":"Viết phương án đúng theo hành động được nêu của nam hoặc bổ sung rõ dữ kiện trong hội thoại; giữ đáp án vị trí ②."},
+    {"ma_muc":"A5","cau":24,"muc":"CHẶN","mo_ta":"Phương án ③ '다른 사람에게 기타 소리를 들어야 합니다' dùng 에게 với nghe âm thanh sai quan hệ trong câu này.","sua":"Dùng một phương án sai về nghĩa nhưng đúng ngữ pháp, ví dụ '다른 사람에게 기타를 가르쳐야 합니다'."},
+    {"ma_muc":"F2","cau":33,"muc":"CHẶN","mo_ta":"Nội dung dùng địa danh có thật 중국 và 일본, trái danh mục cấm địa danh thật của chung.md mục 8.","sua":"Diễn đạt chủ đề quốc gia bằng 외국/같은 나라 hoặc thông tin không nêu tên nước thật; giữ căn cứ cho đáp án 나라."},
+    {"ma_muc":"A10","cau":45,"muc":"CHẶN","mo_ta":"Đáp án nói '어제 밤에' nhưng văn bản chỉ ghi 아홉 시/여덟 시, không nêu sáng/tối; có cách hiểu hợp lý là 8–9 giờ sáng.","sua":"Nêu rõ 오후 여덟 시 và 밤 아홉 시, hoặc bỏ đòi hỏi suy ra thời điểm 밤 trong phương án đúng."},
+    {"ma_muc":"F2","cau":47,"muc":"CHẶN","mo_ta":"Dùng địa danh có thật 서울 trong đoạn và phương án ①, trái chung.md mục 8.","sua":"Dùng 이 도시/다른 도시 hoặc nơi hư cấu không phải địa danh thật."},
+    {"ma_muc":"A8","cau":57,"muc":"CHẶN","mo_ta":"(나) nói sáng nay đã đặt giấy trên bàn, nhưng kết cục (라) giải thích giấy ở túi vì tối hôm qua đã cho vào túi. Cùng tờ giấy không thể vừa ở bàn sáng nay vừa đã ở túi từ hôm trước theo giải thích hiện tại.","sua":"Đổi mốc thời gian của việc đặt giấy trên bàn thành hôm trước, hoặc đổi việc bỏ túi thành sáng nay; duy trì thứ tự duy nhất 나-가-다-라."},
+    {"ma_muc":"A2","cau":65,"muc":"CHẶN","mo_ta":"Phương án ② và ③ đều là 그리고. Đáp án khai báo ② nên có hai phương án cùng đúng hoàn toàn.","sua":"Thay ③ bằng phương án khác không hợp quan hệ bổ sung của đoạn, kiểm lại tính duy nhất."},
+    {"ma_muc":"A5","cau":69,"muc":"CHẶN","mo_ta":"Đoạn dùng '어린 동생가', sai trợ từ chủ ngữ sau phụ âm.","sua":"Đổi thành 어린 동생이."},
+    {"ma_muc":"A5","cau":70,"muc":"CHẶN","mo_ta":"Phương án ④ dùng '어린 동생는', sai trợ từ sau phụ âm.","sua":"Đổi thành 어린 동생은, giữ nội dung sai của phương án."},
+    {"ma_muc":"A7","cau":22,"muc":"GHI CHÚ","mo_ta":"Đáp án '약속 장소를 나가기 전에 찾아보는' dễ gây đọc lướt thành rời địa điểm hẹn; ý định là tìm đường trước khi ra khỏi nhà.","sua":"Cân nhắc '나가기 전에 약속 장소를 찾아보는 것이 좋습니다'."},
+    {"ma_muc":"A7","cau":49,"muc":"GHI CHÚ","mo_ta":"'불 위에 넣기 전에' diễn đạt việc làm bánh không tự nhiên; chưa rõ là lò nướng hay đặt trên lửa.","sua":"Có thể dùng 굽기 전에 hoặc 오븐에 넣기 전에 nếu từ vựng hợp trần."},
+    {"ma_muc":"A9","cau":58,"muc":"GHI CHÚ","mo_ta":"Để cả chai nước trong 주머니 có thể hiểu túi lớn nhưng hơi bất thường so với bối cảnh giấy ghi giờ xe.","sua":"Cân nhắc 가방 cho rõ, nếu không tạo lỗi độ dài/trần từ."},
+    {"ma_muc":"A4","cau":null,"muc":"GHI CHÚ","mo_ta":"Các dòng Nhiễu chỉ mô tả chung, chưa gắn cơ chế cụ thể với từng phương án. Đây là góp ý mềm; không dùng làm lý do chặn nội dung.","sua":"Khi sửa câu lỗi, ghi lý do cụ thể và nhãn nhiễu cho từng phương án sai."}
+  ]
+}

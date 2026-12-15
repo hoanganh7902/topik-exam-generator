@@ -1,0 +1,1 @@
+Đọc mù 1–30: C14 부산 địa danh thật. C15 아니요 phủ định đề nghị viết bảng rồi lại yêu cầu viết bảng: không nhất quán nhưng vẫn chọn được tranh ②; ghi chú mềm. C17 đáp án 직접 써서 mâu thuẫn/inference không đủ: hội thoại cho phép in máy tính, không yêu cầu tự viết tay. C22 -자고 và -게 trong lời nói cần cân nhắc phạm vi. Hình16 rõ. Không thấy lỗi cứng khác.

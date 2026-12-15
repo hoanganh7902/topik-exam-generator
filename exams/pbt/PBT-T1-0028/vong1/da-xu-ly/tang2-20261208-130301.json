@@ -1,0 +1,161 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A8",
+   "cau": 59,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Mốc thời gian trong đoạn dùng chung 59–60 tự mâu thuẫn: mở đầu \"저는 어제 오후에 ... 도서관에 책을 돌려주러 갔습니다\" nhưng sau đó \"문 앞의 글을 보니 오늘은 쉬는 날이었습니다\". Người viết đi vào hôm qua nên ngày nghỉ là hôm qua, không phải \"오늘\"; trong khi cuối đoạn lại \"내일 아침에 다시 가려고 합니다\". Người học dễ hiểu sai mốc thời gian.",
+   "sua": "Đổi \"오늘은 쉬는 날이었습니다\" thành \"그날은 쉬는 날이었습니다\" (hoặc \"어제는 쉬는 날이었습니다\")."
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 60,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án đáp án ② \"도서관은 오늘 쉬는 날이었습니다\" kế thừa lỗi mốc thời gian của đoạn văn (thư viện đóng cửa vào ngày \"어제\" nhưng ghi \"오늘\").",
+   "sua": "Sửa cùng với đoạn văn: ② \"도서관은 그날 쉬는 날이었습니다\" (hoặc \"어제 도서관은 쉬었습니다\")."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 60,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ① \"저는 도서관에서 책을 빌렸습니다\" bảo vệ được là đúng: đoạn văn nói \"책을 돌려주러 갔습니다\" nên sách đã mượn từ trước, và nếu câu 59 chèn \"책을 빌린 지 일주일이 지났기 때문입니다\" thì ý \"đã mượn sách\" càng rõ (đồng thời D7: nội dung câu 59 làm ① gần đúng). Nhãn nhiễu ghi C3 nhưng thực chất chỉ là lệch trọng tâm (trả sách, không phải mượn lần này).",
+   "sua": "Đổi ① thành phương án sai rõ ràng, ví dụ \"저는 도서관에서 책을 새로 빌렸습니다\" hoặc \"저는 도서관에서 책을 읽었습니다\"."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 10,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đáp án ① 박물관, nhưng ④ 가게 cũng bảo vệ được: \"여기에서는 사진을 찍으면 안 돼요\" và \"옛날 그릇은 어디에 있어요?\" có thể xảy ra ở một cửa hàng đồ cổ/đồ gốm; \"가게\" quá chung nên không loại trừ được. Trùng thêm \"가게\" làm nhiễu ở câu 31.",
+   "sua": "Thay ④ 가게 bằng địa điểm rõ ràng không bán/trưng bày đồ cổ, ví dụ ④ 식당 hoặc ④ 병원."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 19,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu hỏi \"민호 씨, 내일까지 숙제를 다 했어요?\" dùng \"내일까지\" (hạn chót tương lai) với thì quá khứ \"했어요\", nghe gượng và dễ dạy người học cách nói không chuẩn (nghĩa muốn nói là \"bài tập phải nộp đến ngày mai\").",
+   "sua": "Đổi thành \"민호 씨, 내일까지 내는 숙제를 다 했어요?\" hoặc đơn giản \"민호 씨, 숙제를 다 했어요?\"."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 49,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "\"미용실 아주머니께서 어떻게 해 드릴까요 하고 물으셨습니다\": trích dẫn trực tiếp không có dấu ngoặc kép/dấu hỏi và dùng \"하고\" trần, văn viết thiếu chuẩn; người học dễ bắt chước cách trích dẫn này.",
+   "sua": "Dùng gián tiếp: \"미용실 아주머니께서 머리를 어떻게 하고 싶은지 물으셨습니다.\" (vẫn giữ nguyên ý cho chỗ trống ㉠)."
+  },
+  {
+   "ma_muc": "A6",
+   "cau": 53,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"의사 선생님이 약을 주셔서 곧 나을 수 있기 때문입니다\": chủ thể hồi phục là 할머니 nhưng \"나을 수 있기\" không có kính ngữ, trong khi cả đoạn dùng kính ngữ cho bà (\"웃으셨습니다\", \"아프셔서\").",
+   "sua": "Đổi \"곧 나으실 수 있기 때문입니다\"."
+  },
+  {
+   "ma_muc": "G7",
+   "cau": 21,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"이 책을 이 주일 동안 빌릴 수 있어요?\": \"이 주일\" (2 tuần) nghe giống \"이 (này) 주일\" và đứng ngay sau \"이 책을\", dễ nghe lẫn; thêm nhiều con số liên tiếp (이 주일, 삼 일, 삼 일, 오백 원) làm nặng trí nhớ (G8) cho cấp 1–2.",
+   "sua": "Dùng \"일주일 동안\" / \"십 일 동안\" thay cho \"이 주일\" trong lời hỏi và phương án ①."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 36,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"어제 저는 극장에 ( ). 영화를 봤습니다.\" đáp án \"왔습니다\": người kể ở chỗ khác kể lại chuyện hôm qua thì tự nhiên là \"갔습니다\"; \"왔습니다\" nghe như người nói đang ở/gần rạp.",
+   "sua": "Đổi động từ gốc sang 가다: ① 갑니다 ② 갔습니다 ③ 갈 겁니다 ④ 가세요 (đáp án ②)."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 14,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Nhiễu ③ \"장소\" khá gần đáp án vì cả hai lời đều có địa điểm (백화점, 시장) đối lập nhau; câu 11 cũng dùng \"장소\" làm nhiễu cùng cơ chế. Vẫn có đáp án đúng duy nhất (쇼핑) nên chỉ ghi chú.",
+   "sua": "Giữ nguyên hoặc đổi ③ ở một trong hai câu để không lặp nhiễu \"장소\"."
+  },
+  {
+   "ma_muc": "C5",
+   "cau": 64,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án sai ② \"공원 안에서 만납니다\" chỉ lệch tinh vi so với \"마을 공원 입구\"; thí sinh cấp thấp có thể coi \"입구\" thuộc công viên.",
+   "sua": "Nếu muốn rõ hơn đổi ② thành \"공원 앞 식당에서 만납니다\"."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 53,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Motif lặp trong đề: bị đau chân/đi bệnh viện ở câu 5 (다리를 다쳤어요), 29–30 (발이 아파서), 53–54 (할머니 다리가 아프셔서 병원); bữa sáng ở câu 22 và 65–66; thư viện/sách ở câu 4, 21, 59–60. Không tạo hai đáp án nhưng trùng khuôn tình huống.",
+   "sua": "Nếu có lượt sửa khác, đổi một trong các cụm cùng motif (ví dụ câu 53–54 sang tình huống khác)."
+  }
+ ],
+ "quyet_dinh": []
+}

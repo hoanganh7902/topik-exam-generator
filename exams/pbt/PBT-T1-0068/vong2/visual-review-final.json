@@ -1,0 +1,81 @@
+{
+  "exam": "PBT-T1-0068",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-10 17:17:38 UTC",
+  "reviewer": "Codex primary; actual view_image on all12 images and all20 final rendered pages",
+  "image_files": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40_ve.png",
+    "41_bang.png",
+    "42_lich.png",
+    "63_tin.png"
+  ],
+  "pdf_pages": {
+    "de-thi.pdf": [
+      "rendered/de-thi-01.png",
+      "rendered/de-thi-02.png",
+      "rendered/de-thi-03.png",
+      "rendered/de-thi-04.png",
+      "rendered/de-thi-05.png",
+      "rendered/de-thi-06.png",
+      "rendered/de-thi-07.png",
+      "rendered/de-thi-08.png",
+      "rendered/de-thi-09.png",
+      "rendered/de-thi-10.png",
+      "rendered/de-thi-11.png",
+      "rendered/de-thi-12.png",
+      "rendered/de-thi-13.png",
+      "rendered/de-thi-14.png",
+      "rendered/de-thi-15.png"
+    ],
+    "dap-an.pdf": [
+      "rendered/dap-an-1.png"
+    ],
+    "script-nghe.pdf": [
+      "rendered/script-nghe-1.png",
+      "rendered/script-nghe-2.png",
+      "rendered/script-nghe-3.png",
+      "rendered/script-nghe-4.png"
+    ]
+  },
+  "checks": {
+    "images15": "R3 regenerated all4 after full4 fresh evals. Same navy shirt and beige trousers. Only4 towels on chair;1on table,2underchair,3undertable.",
+    "images16": "All4 viewed, same man lightshirt/woman darkshirt. Only3 man sweeping and woman bagging leaves.1reversed,2manwatering,4womanwatering.",
+    "text_images": "All4 compared with exact text: movie8/17Sat21–22schoolyard3000chairfree; towel2000/5000gift2/name1000; busweekday08/14/18Saturday10/16Sundayoff/free; emailclass2nextTuesdayemptycleanmilk/juicecontaineroneperstudentpaper/gluesupplied. No missing/cropped glyphs.",
+    "pdf": "All20 final pages viewed:15exam,1answers,4script. Questions1–70, glyphs/options/tables/images readable. No author metadata leakage, overlap or cropping.",
+    "answers": "M10 machine checks70answers and points; one-page answer table visually readable.",
+    "export": "All3 exports byte-identical to viewed sourcePDFs."
+  },
+  "notes": [
+    "Some grouped questions continue onto following page. Numbering and passage preserved with no content loss; existing template."
+  ],
+  "audio_limitations": "M1/M2/M3 machine evidence only; no claim of full human listening or ASR.",
+  "hashes": {
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/de-nhap.md": "86ba4a95c142a6e190089fc005eaabcbe41ede4305992bf818cc88617a2a5b18",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/15_1.png": "b3acc5dabe057c8e3a9352329cc9dd8d07f3ccf359fe4da131067c0a5b3a3021",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/15_2.png": "ba95be7d73d6ba4748b97237083b8cf2a9210052bb5b523f77fab59adde7b045",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/15_3.png": "44a7371938835bdde4fb2fd88ee0e0174497a469ea5efd56730554f115efcdb8",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/15_4.png": "c6d33210891cb25bce99200ad10f254fc56cf78ae37359657d56aa2bd6327dfb",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/16_1.png": "0c3249f4262d172e7682141eb834b3b15916dfe0a6b9786fb2bebfeb3b76d46b",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/16_2.png": "6467f24415a407480b8a6c0659ac53e10669a303aeb2957f79dcf148c061a5e6",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/16_3.png": "55c1776a8e26ba294acf08e4b98334a7d2062a502b8546b0cecb27f540269e13",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/16_4.png": "976b0ae99be5c5faa9831c0337325ac59a4a4e3bbc1f1a658091994453184da3",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/40_ve.png": "c2564c1a8fb96bf10ced2db8c6a2e5b8f05f55d095b7e280178e6c8707abd25b",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/41_bang.png": "a1b3da20931ff6bbd9db3f2259e4043a90d31b3ce1015f152d1e0784acb4f15c",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/42_lich.png": "58aa586c10cefcea0666a05b4668bbaed3026f77b9f749c3b3f7760aa1cd5c79",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/images/63_tin.png": "d6f2a963472f3cafb069f21e2b2a735cfbb83d56a26bb2336cd1c1001a6d7e26",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/pdf/dap-an.pdf": "83e707fba99972adeb7576f4eb37b0a01322952299ae90662e2d073864b657db",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/pdf/de-thi.pdf": "ff2fd601cb7c92cac181c7b414cf4225581e23abf520c9d0d7caddf7fa0abf1d",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0068/pdf/script-nghe.pdf": "72005f70aeead275453c21c06d02e49656d3bac186b537757ebdf2501a5c70b9",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0068/dap-an.pdf": "83e707fba99972adeb7576f4eb37b0a01322952299ae90662e2d073864b657db",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0068/de-thi.pdf": "ff2fd601cb7c92cac181c7b414cf4225581e23abf520c9d0d7caddf7fa0abf1d",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0068/script-nghe.pdf": "72005f70aeead275453c21c06d02e49656d3bac186b537757ebdf2501a5c70b9"
+  }
+}

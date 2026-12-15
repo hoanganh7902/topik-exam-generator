@@ -1,0 +1,1 @@
+Đã đọc mù 31–70 và đoạn chung. Câu 63 phương án đúng 시작함을 알리려고 dùng danh từ hóa động từ -ㅁ kèm tân ngữ, văn viết trang trọng vượt phạm vi ngữ pháp sơ cấp 1–2; nên đổi 다음 주 화요일 수업 시간을 알려 주려고. Chưa phát hiện lỗi cứng khác. Không nhắc lại soft.

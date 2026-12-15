@@ -1,0 +1,1 @@
+Đã đọc mù câu 31–70 và đoạn chung. Điểm cần sửa cứng ở đoạn 53–54: 저는 ... 선물을 사지 못했습니다. 퇴근 후에는 가게 문을 닫았습니다. Chủ ngữ bị lược tiếp tục là 저는, đóng cửa cửa hàng không diễn đạt trạng thái cửa hàng đã đóng khiến không mua được. Cần 가게 문이 닫혀 있었습니다. Các câu khác chưa thấy lỗi cứng chắc chắn; không nêu lại soft.

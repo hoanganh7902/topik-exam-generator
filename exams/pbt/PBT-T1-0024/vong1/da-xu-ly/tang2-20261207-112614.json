@@ -1,0 +1,36 @@
+{
+ "da_kiem": [
+  22,
+  34,
+  35,
+  45,
+  53,
+  57,
+  58,
+  65
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 35,
+   "muc": "CHẶN",
+   "mo_ta": "Câu hỏi in \"그래서 ( )을 켭니다\" nhưng đáp án đúng ④ 선풍기 kết thúc bằng nguyên âm (기) nên phải đi với 를: \"선풍기을\" sai chính tả/ngữ pháp. Ngoài ra ③ 난로 cũng kết thúc bằng nguyên âm nên \"난로을\" sai; chỉ ① 빵, ② 돈 hợp với \"을\", nên trợ từ vừa làm sai đáp án đúng vừa lộ ngược.",
+   "sua": "Bỏ trợ từ khỏi chỗ trống, ví dụ \"오늘은 아주 덥습니다. 그래서 ( ) 켭니다.\" hoặc đổi thành \"( )을/를\"; hoặc đổi đáp án đúng sang danh từ có patchim (ví dụ 에어컨 nếu trong trần từ vựng) và các nhiễu cũng có patchim để cùng hợp với \"을\"."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 58,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ④ (나)-(가)-(라)-(다) có thể bảo vệ được: (나) \"처음으로 김밥을 만들었습니다\" -> (가) \"그래서 어머니께 전화해서 만드는 방법을 물었습니다\" (vừa làm vừa gọi hỏi) -> (라) \"그런데 모양이 이상해서 가족이 웃었습니다\" -> (다) \"어머니가 알려 주셔서 지금은 예쁘게 만들 수 있습니다\". \"그래서\" của (가) không bắt buộc phải sau (라) vì (나) cũng có thể là nguyên nhân hỏi cách làm.",
+   "sua": "Làm (가) gắn chặt với sự cố ở (라), ví dụ \"그래서 다음에는 어머니께 전화해서 만드는 방법을 물었습니다\" hoặc \"그래서 어머니께 전화해서 다시 만드는 방법을 물었습니다\"; như vậy (가) không thể đứng ngay sau (나)."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 65,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đoạn dùng chung 65-66 có \"천천히 보기 어렵기 때문에\" (-기 때문에), mẫu không có trong vocab/grammar_patterns.tsv và thường xếp ở cấp 3. Không ảnh hưởng đáp án câu 65 nhưng là chỗ ngữ pháp sát/ vượt trần cấp 2.",
+   "sua": "Có thể đổi thành \"사람이 많은 시간에는 천천히 보기 어려워서 일찍 가는 것이 좋습니다\"."
+  }
+ ],
+ "quyet_dinh": []
+}

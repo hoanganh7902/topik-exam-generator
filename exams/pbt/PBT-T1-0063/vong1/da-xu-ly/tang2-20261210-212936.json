@@ -1,0 +1,77 @@
+{
+ "da_kiem": [
+  2,
+  34,
+  35,
+  39,
+  41,
+  42,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  58,
+  63
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 51,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Chỗ trống ㉠ đứng ngay sau câu \"방에는 침대와 책상이 있습니다.\", còn nguyên nhân thật của \"그래서\" nằm ở câu đầu \"제 방은 작아서 물건을 많이 둘 수 없습니다.\" cách hai câu. Đứng sát câu 침대와 책상, \"③ 그리고 저는 물건을 사기 전에 먼저 천천히 생각합니다\" đọc được như thêm ý cùng cấp và \"② 그런데 저는 ...\" đọc được như chuyển ý về thói quen của người viết; hai phương án này bảo vệ được, nên đáp án ④ không thật duy nhất.",
+   "sua": "Đổi thứ tự để câu nguyên nhân sát chỗ trống: \"방에는 침대와 책상이 있습니다. 제 방은 작아서 물건을 많이 둘 수 없습니다. ㉠ 저는 물건을 사기 전에 ...\"."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 53,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ① \"혼자 방에서\" ghép vào \"저는 할머니와 같이 점심을 먹고 혼자 방에서 시간을 보냈습니다\" vẫn đúng ngữ pháp và hợp lý (ăn trưa cùng bà xong rồi ở một mình trong phòng). Nhãn nhiễu F7 viết \"mâu thuẫn với 할머니와\" nhưng \"할머니와\" chỉ bổ nghĩa cho việc ăn trưa, không loại trừ ①. Đáp án ③ chỉ được chọn nhờ gợi ý \"오래된 사진이 많았습니다\", nên ① không sai xác định.",
+   "sua": "Thay ① bằng phương án sai xác định, ví dụ \"버스를 타고 집으로 오면서\" (mâu thuẫn với câu sau \"집에 올 때\" và với việc còn ở nhà bà), hoặc thêm vào đoạn một câu cho thấy cả chuyến không ở một mình."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 52,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đáp án ① \"물건을 많이 사지 않는 방법\" chỉ phủ nửa đoạn (còn ý \"새 물건을 사면 오래된 물건을 하나 버립니다\" và kết quả \"방이 항상 깨끗합니다\"); ② \"방을 청소하는 방법\" bị loại vì đoạn không nói cách dọn, nhưng người đọc yếu có thể nghiêng về ② do \"깨끗합니다\". Vẫn chọn được ① là phương án gần nhất, chỉ ghi nhận.",
+   "sua": "Nếu muốn chắc hơn, đổi ① thành \"방을 깨끗하게 하는 물건 정리 방법\" hoặc giữ nguyên."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 63,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Lớp chữ của thông báo: \"장소: 집 근처 도서관 2층\" không rõ \"집\" của ai (thông báo công khai không có chủ nhà), và \"한국어를 처음 배우는 사람을 기다립니다.\" hơi gượng (thường là \"환영합니다\" hoặc \"모십니다\").",
+   "sua": "Đổi thành \"장소: 시립 도서관 2층\" hoặc \"장소: 도서관 2층\" (kèm sửa phương án ② của câu 64 cho khớp) và \"한국어를 처음 배우는 사람을 환영합니다.\"."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 63,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Khung gắn nhãn \"khó\" nhưng thông báo ghi thẳng \"새 학생을 찾습니다\" và phương án ② \"토요일 수업을 들을 학생을 찾으려고\" lặp lại từ khóa trực tiếp, nên mức khó thực nghiêng về dễ. Không nên làm khó hơn nếu có nguy cơ tạo hai đáp án.",
+   "sua": "Không cần sửa; ghi nhận lệch nhãn."
+  },
+  {
+   "ma_muc": "A6",
+   "cau": 54,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Trong cùng đoạn dùng lẫn \"할머니가 문 앞에서 기다리셨습니다\" và \"할머니께서 용돈도 주셨습니다\" (가 và 께서 cho cùng chủ thể); phần đoạn thuộc nhóm 53–54.",
+   "sua": "Thống nhất một kiểu, ví dụ đổi \"할머니가\" thành \"할머니께서\"."
+  },
+  {
+   "ma_muc": "A6",
+   "cau": 34,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"선생님( ) 질문했습니다\" đáp án \"한테\"; với 선생님 chuẩn kính ngữ là \"께\". Chấp nhận được ở cấp 1–2 và các phương án còn lại đều sai rõ, nên chỉ ghi nhận.",
+   "sua": "Có thể đổi chủ ngữ phụ thành \"친구( ) 질문했습니다\" để \"한테\" tự nhiên tuyệt đối."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 51,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải chắc chắn thấp; người giải thấy có phương án thứ hai cũng đúng được. Câu trước chỉ nói phòng có giường và bàn, nên mối quan hệ với ㉠ không rõ. Chọn ④ 그래서 (phòng nhỏ nên suy nghĩ trước khi mua) nhưng ② 그런데 hoặc ③ 그리고 cũng bảo vệ được.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  }
+ ],
+ "quyet_dinh": []
+}

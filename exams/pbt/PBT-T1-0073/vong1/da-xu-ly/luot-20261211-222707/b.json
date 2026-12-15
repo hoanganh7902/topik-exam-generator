@@ -1,0 +1,79 @@
+{
+  "da_kiem": [32, 39, 45, 49, 50, 51, 55, 56, 57, 59, 60, 61, 62, 65, 66, 67, 68, 69, 70],
+  "loi": [],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 39,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hai câu cùng dùng kết hợp sơ cấp '방이 어둡다/불을 켜다', nhưng đây là tình huống và kết hợp từ rất cơ bản, khó tránh hoàn toàn; báo cáo chỉ có một cặp nghi ngờ với đề 0068, nằm dưới ngưỡng J1 và không làm đề này sai hay mơ hồ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn cố định '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.', không phải nội dung câu hỏi hay đoạn văn sao chép từ giáo trình."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng chỉ là câu lệnh chuẩn cố định của dạng điền chỗ trống; nội dung tìm sách trong thư viện không được chứng minh là chép nguyên văn."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đề này nói về chọn món khi nhiều người cùng gọi thức ăn, còn đề 0050 nói về dán vải vào cửa; tình huống, thông tin và mục đích hoàn toàn khác nhau, chỉ trùng đáp án ngữ pháp '있으면' và câu lệnh chuẩn nên không phải cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị báo trùng là câu lệnh chuẩn cố định của đề, không phải văn bản nội dung có bản quyền."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ '모두' không tự làm lộ đáp án vì chính đoạn văn cũng dùng '한 사람이 모두 고르면'; phương án ③ là nhiễu gần, đảo đánh giá của câu nguồn từ không nên thành nên, nên vẫn có chức năng phân biệt người đọc hiểu nội dung."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng câu, còn đoạn văn và các phương án là nội dung riêng."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.' là khuôn chuẩn của đề và phải giữ nguyên; cảnh báo không chỉ ra nội dung đoạn văn bị sao chép."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Phương án ③ dùng '모두' cùng với một khẳng định tuyệt đối, trong khi câu ① cũng có '언제나'; hai dấu hiệu tuyệt đối trong cùng câu khiến người làm dễ loại nhiễu bằng mẹo. Nên đổi ③ thành một chi tiết sai nhưng có vẻ hợp lý, chẳng hạn '문이 여러 개면 가장 큰 문에서 만나면 됩니다.'"
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Nên bỏ '언제나' ở phương án ① để tránh dấu hiệu loại đáp án, có thể sửa thành '처음 오는 사람에게 주소만 보내면 쉽게 찾을 수 있습니다.'; phương án vẫn sai rõ vì đoạn yêu cầu gửi cả ảnh cửa vào."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng là câu lệnh chuẩn cố định, không phải nội dung về việc mượn kính lúp ở thư viện."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh điền ㉠ là khuôn chuẩn của đề; không có căn cứ cho rằng đoạn hội thoại về khách gọi món bị chép từ giáo trình."
+    }
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

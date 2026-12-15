@@ -1,0 +1,20 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A5","cau":40,"muc":"CẢNH BÁO","mo_ta":"Tên lớp yoga \"처음 반\" và \"보통 반\" không phải cách gọi thật của lớp học (người Hàn nói 초급 반, 중급 반, 아침 반, 어른 반...); người học có thể bắt chước cách nói không tồn tại.","sua":"Đổi sang tên lớp tự nhiên trong trần từ vựng, ví dụ \"어른 반\" (thứ ba), \"학생 반\" (thứ năm), giữ \"가족 반\" (thứ bảy); sửa lớp chữ [2] và [3] của khối [HÌNH], các phương án ①②③④ không đổi vì không nhắc tên lớp ở dòng 1 và 2."},
+  {"ma_muc":"B1","cau":65,"muc":"CẢNH BÁO","mo_ta":"Đoạn 65–66 dùng từ có vẻ vượt cấp 1–2: \"겹쳐서\" (câu 1), \"오히려\" và \"젖어서\" (câu 5). Dồn nhiều từ trung cấp trong một đoạn ngắn.","sua":"Thay \"겹쳐서 입는 것이\" bằng \"여러 개 입는 것이\"; thay \"옷이 젖어서 오히려 더 춥게 느낄 수 있기 때문입니다\" bằng \"옷이 젖어서 더 추울 수 있습니다\"; giữ nguyên các phương án."},
+  {"ma_muc":"B1","cau":67,"muc":"GHI CHÚ","mo_ta":"\"옷을 말아서\" (말다) và \"접지\" ở phương án ② có thể hơi vượt cấp 2.","sua":"Nếu có từ đơn giản hơn thì đổi \"말아서\" thành \"작게 접어서\" và sửa phương án ② tương ứng; không bắt buộc."},
+  {"ma_muc":"A3","cau":69,"muc":"CẢNH BÁO","mo_ta":"Chỗ trống ㉠: ngoài ② \"그런데\", phương án ③ \"그리고\" cũng có thể bảo vệ được (nối hai sự kiện kế tiếp: không cười được, rồi mọi người cười), nên có nguy cơ hai đáp án; ④ \"그러니까\" cũng gượng.","sua":"Thay ③ \"그리고\" bằng \"그러면\" (hoặc \"그러므로\" không dùng ở cấp này) để chắc chắn sai; đáp án ② giữ nguyên."},
+  {"ma_muc":"A6","cau":63,"muc":"GHI CHÚ","mo_ta":"Tin nhắn trộn 반말 (\"민수야\", \"같아\", \"해\", \"미안해\") với \"같이 가요\" ở dòng cuối: xưng hô không nhất quán.","sua":"Đổi thành \"다음 주 토요일에 같이 가자.\" (nếu giữ nguyên thì chỉ là ghi chú)."},
+  {"ma_muc":"A9","cau":46,"muc":"GHI CHÚ","mo_ta":"Phương án ② \"매일 피아노를 연습하고 있습니다\" đúng với bài nhưng là chi tiết; ④ là ý chính. Chấp nhận được.","sua":"Không bắt buộc."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"sửa","ly_do":"Giống 0.81 với câu 31 của PBT-T1-0004 và 0.71 với câu 33 của PBT-T1-0008: đều là câu \"phạm trù từ hai ví dụ\" với bộ phương án gần như cùng khuôn. Sửa: đổi hai ví dụ sang phạm trù khác hẳn, ví dụ \"저는 수영을 좋아합니다. 친구는 축구를 좋아합니다.\" đáp án ① 운동, phương án sai 음식, 요일, 가게 giữ hoặc đổi."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"sửa","ly_do":"Cùng mục sửa với dòng 32/0.81: đổi phạm trù và ví dụ để không còn trùng 0004 và 0008 (đổi cả thông tin cần tìm và đáp án đúng)."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.45 với PBT-T1-0017 thấp, câu phạm trù đơn giản nên trùng khuôn nhẹ là khó tránh; sẽ được giải quyết cùng lần sửa câu 32 ở trên."},
+  {"ma_muc":"D5","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu cùng chiến lược B1 nhưng đều sai rõ (이름, 요일, 나라 không liên quan tới \"살\"), không có phương án thứ hai bảo vệ được."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Giống 0.68 với câu 31 của PBT-T1-0002 (câu hỏi tuổi bằng \"살\"). Sửa: đổi thông tin cần tìm sang phạm trù khác, ví dụ \"저는 사과를 샀습니다. 동생은 귤을 샀습니다.\" nhưng phải kiểm lại không trùng câu 32 đã đổi; hoặc dùng phạm trù \"생일/날짜\"."},
+  {"ma_muc":"J1","cau":37,"quyet_dinh":"chấp nhận","ly_do":"0.61 là mức trung bình, câu điền trạng từ 일찍/늦게 là khuôn rất cơ bản của TOPIK I; chỗ trống và nội dung nhỏ, không phải cùng tình huống; chấp nhận được."},
+  {"ma_muc":"B5","cau":69,"quyet_dinh":"sửa","ly_do":"\"이야기를 하자\" dùng vĩ tố -자 (khi vừa... thì) vượt cấp 2. Sửa: \"( ㉠ ) 사진을 찍는 아저씨가 재미있는 이야기를 해서 모두 크게 웃었습니다.\" hoặc tách: \"...이야기를 했습니다. 그래서 모두 크게 웃었습니다.\" (khi tách câu thì ㉠ vẫn là 그런데, đáp án không đổi)."},
+  {"ma_muc":"B5","cau":70,"quyet_dinh":"sửa","ly_do":"Cùng đoạn dùng chung với câu 69: cùng câu có \"하자\"; sửa một lần ở đoạn văn như trên, phương án câu 70 không bị ảnh hưởng."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

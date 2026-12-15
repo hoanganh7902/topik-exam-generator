@@ -1,0 +1,30 @@
+{
+ "da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A10","cau":51,"muc":"CẢNH BÁO","mo_ta":"㉠ đứng sau \"방에는 침대와 책상이 있습니다.\"; câu nguyên nhân thật (제 방은 작아서) cách một câu. Đọc \"방에는 침대와 책상이 있습니다. 그리고 저는 물건을 사기 전에 먼저 천천히 생각합니다.\" rất tự nhiên, nên ③ 그리고 bảo vệ được cạnh ④ 그래서 (nguy cơ hai đáp án).","sua":"Đưa ㉠ lên ngay sau câu \"제 방은 작아서 물건을 많이 둘 수 없습니다.\" (bỏ hoặc dời câu về 침대와 책상), để quan hệ nguyên nhân – kết quả nằm sát liền kề và 그리고 hết bảo vệ được."},
+  {"ma_muc":"A10","cau":66,"muc":"CẢNH BÁO","mo_ta":"Phương án ② \"영화를 볼 때는 이야기해도 됩니다\": bài chỉ cấm \"큰 소리로 이야기하지 않습니다\", không cấm nói nhỏ nên ② không sai xác định được tuyệt đối.","sua":"Sửa ② thành \"영화를 볼 때는 큰 소리로 이야기해도 됩니다\" (trái hẳn bài) hoặc \"영화를 볼 때는 옆 사람과 큰 소리로 이야기해도 됩니다\"."},
+  {"ma_muc":"A7","cau":59,"muc":"GHI CHÚ","mo_ta":"\"십 분쯤 지나서 저기에서 아이의 어머니가 급하게 오셨습니다\": \"저기에서\" trong văn viết không có người chỉ tay thì gượng.","sua":"Đổi thành \"저쪽에서\" hoặc bỏ \"저기에서\"."},
+  {"ma_muc":"A7","cau":63,"muc":"GHI CHÚ","mo_ta":"Hình thông báo: \"장소: 집 근처 도서관 2층\": thông báo công khai nói \"집 근처\" (nhà ai?) hơi gượng.","sua":"Đổi thành \"장소: 시립 도서관 2층\" hoặc \"우리 동네 도서관 2층\" (đồng bộ chữ trong hình và đề nếu có nhắc)."},
+  {"ma_muc":"A7","cau":65,"muc":"GHI CHÚ","mo_ta":"\"음식을 ㉠ ... 조용히 먹어야 합니다\": đáp án 먹을 때는 lặp 먹 hai lần liền, văn hơi gượng.","sua":"Có thể đổi vế sau thành \"조용히 해야 합니다\" nếu sửa; không bắt buộc."},
+  {"ma_muc":"A6","cau":34,"muc":"GHI CHÚ","mo_ta":"\"선생님( ) 질문했습니다\" đáp án 한테: với 선생님 chuẩn dạy 께, người học dễ bắt chước thiếu kính ngữ.","sua":"Đổi đối tượng thành người ngang hàng (친구) hoặc chấp nhận."},
+  {"ma_muc":"G9","cau":64,"muc":"GHI CHÚ","mo_ta":"Đáp án ③ dài hơn hẳn ba phương án nhiễu nên có thể đoán qua độ dài.","sua":"Rút ngắn ③ hoặc kéo dài các nhiễu."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J3","cau":49,"quyet_dinh":"chấp nhận","ly_do":"Là câu lệnh chuẩn của dạng điền chỗ trống, phải giữ nguyên văn theo chuẩn đề (chung.md mục 7); không phải nội dung sao chép."},
+  {"ma_muc":"J1","cau":51,"quyet_dinh":"sửa","ly_do":"Dạng điền liên từ trên đoạn tương tự câu 51 các đề trước; viết lại bằng tình huống khác khi sửa luôn lỗi 그래서/그리고 (xem lỗi A10 câu 51)."},
+  {"ma_muc":"J1","cau":51,"quyet_dinh":"sửa","ly_do":"Như trên (PBT-T1-0055): đổi tình huống và thông tin, không chỉ đổi cách diễn đạt."},
+  {"ma_muc":"J1","cau":51,"quyet_dinh":"sửa","ly_do":"Như trên (PBT-T1-0056): đổi tình huống và thông tin."},
+  {"ma_muc":"J1","cau":51,"quyet_dinh":"sửa","ly_do":"Như trên (PBT-T1-0059): đổi tình huống và thông tin."},
+  {"ma_muc":"J3","cau":51,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn giữ nguyên văn của dạng điền chỗ trống."},
+  {"ma_muc":"J3","cau":53,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn giữ nguyên văn."},
+  {"ma_muc":"J1","cau":55,"quyet_dinh":"sửa","ly_do":"Trùng khuôn với câu 55 của PBT-T1-0033 (điền 그러나 chỗ chuyển ngược); đổi chủ đề đoạn và/hoặc loại liên từ đáp án."},
+  {"ma_muc":"J3","cau":55,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn giữ nguyên văn."},
+  {"ma_muc":"D6","cau":56,"quyet_dinh":"sửa","ly_do":"Từ tuyệt đối \"모두\" ở ③ báo hiệu phương án sai; sửa ③ thành \"과일은 버려야 합니다\"."},
+  {"ma_muc":"J3","cau":59,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn giữ nguyên văn."},
+  {"ma_muc":"J3","cau":61,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn giữ nguyên văn."},
+  {"ma_muc":"J3","cau":65,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn giữ nguyên văn."},
+  {"ma_muc":"J3","cau":67,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn giữ nguyên văn."},
+  {"ma_muc":"J3","cau":69,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn giữ nguyên văn."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"
+}

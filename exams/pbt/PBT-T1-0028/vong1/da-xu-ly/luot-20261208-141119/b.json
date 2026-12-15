@@ -1,0 +1,13 @@
+{"da_kiem": [10, 11, 12, 13, 14, 19, 49, 50, 59, 60],
+ "loi": [
+  {"ma_muc": "A10", "cau": 13, "muc": "CẢNH BÁO", "mo_ta": "Hội thoại có \"토요일에 제 생일 파티를 해요\" và lời hỏi \"몇 시에 가면 돼요?\"; người học có thể bảo vệ phương án ① 시간 vì chủ thể hỏi giờ, trong khi đáp án đúng là ④ 생일. Có nguy cơ hai đáp án.", "sua": "Bỏ lời hỏi giờ ở câu nam, ví dụ \"그래요? 선물은 뭐가 좋아요?\" hoặc \"그래요? 축하해요. 어디에서 해요?\" (đổi nhiễu ① nếu cần) để chỉ còn chủ đề sinh nhật."},
+  {"ma_muc": "A10", "cau": 50, "muc": "CẢNH BÁO", "mo_ta": "Phương án ③ \"머리를 길게 잘랐습니다\" chỉ bị loại nhờ chỗ trống ㉠ (đáp án câu 49) và \"시원해 보였습니다\"; đoạn văn khi đọc riêng không nêu rõ độ dài tóc nên ③ khó loại xác định, đồng thời câu 50 phụ thuộc đáp án câu 49.", "sua": "Đổi nhiễu ③ thành thứ có căn cứ rõ trong đoạn, ví dụ \"저는 미용실에서 머리를 염색했습니다.\" hoặc \"어머니께서 오늘도 제 머리를 잘라 주셨습니다.\""}
+ ],
+ "quyet_dinh": [
+  {"ma_muc": "J1", "cau": 10, "quyet_dinh": "chấp nhận", "ly_do": "Độ giống chỉ 0.60 với một đề, và tình huống bảo tàng không được chạm vào tranh là bối cảnh phổ biến, bắt buộc của dạng câu 'Đây là đâu?' ở cấp 1-2; đáp án 박물관 và lời thoại cụ thể (hỏi ai vẽ) khác nhau. Không tạo hai đáp án."},
+  {"ma_muc": "J1", "cau": 11, "quyet_dinh": "sửa", "ly_do": "Câu 11 bị báo trùng ý với bốn đề khác nhau (PBT-T1-0003, 0004, 0017, 0037; điểm 0.61-0.65): sửa. Đổi chủ đề đáp án sang phạm trù khác, ví dụ nữ \"저는 매일 아침에 빵을 먹어요.\" nam \"그래요? 저는 밥을 먹어요.\" với đáp án 음식 (nhiễu 날씨, 가족, 요일), không dùng thể thao/ngày trong tuần."},
+  {"ma_muc": "J1", "cau": 11, "quyet_dinh": "sửa", "ly_do": "Trùng ý với câu 13 của PBT-T1-0004 (0.65, cao nhất); cùng hướng sửa như trên: đổi chủ đề và đáp án, không chỉ đổi cách diễn đạt."},
+  {"ma_muc": "J1", "cau": 11, "quyet_dinh": "sửa", "ly_do": "Trùng ý với câu 14 của PBT-T1-0017; cùng hướng sửa: đổi phạm trù đáp án sang món ăn hoặc sở thích khác."},
+  {"ma_muc": "J1", "cau": 11, "quyet_dinh": "sửa", "ly_do": "Trùng ý với câu 11 của PBT-T1-0037; cùng hướng sửa: đổi phạm trù đáp án."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

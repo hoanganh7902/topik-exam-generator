@@ -1,0 +1,80 @@
+{
+  "exam": "PBT-T1-0072",
+  "status": "PASS",
+  "reviewed_at": "2026-12-11T15:16:00Z",
+  "reviewer": "root actual image inspection",
+  "images_viewed": 12,
+  "pdf_pages_viewed": 21,
+  "pdf_pages": {
+    "de_thi": 16,
+    "dap_an": 1,
+    "script_nghe": 4
+  },
+  "checks": [
+    "All final12images viewed, including regenerated15_4 with exactly one short shirt hung and longcoat boxed",
+    "All21 finalPDFpages rendered110dpi and viewed; readable Korean, no clipping/overlap or author explanations",
+    "Exported3PDF SHA256 matches reviewedsource"
+  ],
+  "decisions": [
+    {
+      "item": "15",
+      "decision": "Clothing placement correctly distinguishes choices; only③hangs longcoat and boxes shortshirt. Same two people and white/blue female, blue/black male outfits. Displayed garment colours are not specified by script, so colour differences do not change measured long/short and location distinctions."
+    },
+    {
+      "item": "16",
+      "decision": "Bag/apples,basket/apples,washing/apples,basket/oranges clearly distinct; only②matches; seller gray/brownapron and customer paleyellow/black remain consistent."
+    },
+    {
+      "item": "40/41/42/63",
+      "decision": "All layers legible and match reviewed draft; text wraps within frames."
+    },
+    {
+      "item": "U1",
+      "decision": "Pending publication and full runner verify"
+    }
+  ],
+  "limits": [
+    "Audio machinechecked only; nofullhumanlisteningclaim"
+  ],
+  "sha256": {
+    "exams/pbt/PBT-T1-0072/images/15_1.png": "1907b599b34cb273c173b56c7b6cd3d4bd98fc76ba2c4b48af2e22cd696f7e2b",
+    "exams/pbt/PBT-T1-0072/images/15_2.png": "2fe00e4bcf68f7afd64ff5cdd231ec48f74a158e4efeac9c76e3e398c072fcf6",
+    "exams/pbt/PBT-T1-0072/images/15_3.png": "a2643520752bf00af9287806c4b2fe9f89061873750bd71fc9815d702a1ad6be",
+    "exams/pbt/PBT-T1-0072/images/15_4.png": "6381a06c2d132f3441e90a01902afd5e9a0c6eff07ed2c23cfc02f703c6c0a23",
+    "exams/pbt/PBT-T1-0072/images/16_1.png": "4a686be458db65f6fb1730e8f352bf44160212a1ae0804b7a1c86b0434774359",
+    "exams/pbt/PBT-T1-0072/images/16_2.png": "e9408af5da33343d5beb20d09ee704ad6c971d66d489aadb9d2fb7c4c31d95b4",
+    "exams/pbt/PBT-T1-0072/images/16_3.png": "c65231858f6b11160b21ffcb132504481a51e64118760984c53a338271c7f66a",
+    "exams/pbt/PBT-T1-0072/images/16_4.png": "deece722789438fa6ec625e13cb8b4f14938d06f2a1aef2904229caa54dc6f12",
+    "exams/pbt/PBT-T1-0072/images/40_info.png": "c623141678a7deded83355fd8e63a23e37031eec8f0214ee0980f2c66c9070c2",
+    "exams/pbt/PBT-T1-0072/images/41_ticket.png": "e556f86ca9cc06fd62a853189314366186898695fc74d707ee12b004ba4cda35",
+    "exams/pbt/PBT-T1-0072/images/42_message.png": "7780919c49192018843b9e2c4c86e2ce8aa89c25ab356e889319f18703be82d4",
+    "exams/pbt/PBT-T1-0072/images/63_notice.png": "ab072f446782ca5fe4610e6bb13f1620d8675b386d4fbda5e50bdec12706567b",
+    "exams/pbt/PBT-T1-0072/pdf/dap-an.pdf": "9d6539c393c0f223d3e6890afee2faa1c73d157de5c88a7142ca0358f9aed66d",
+    "exams/pbt/PBT-T1-0072/pdf/de-thi.pdf": "7043e617ac2d7f2578fda84f5769801a1207b8246da69c4d3c0b11e64a4eb4e0",
+    "exams/pbt/PBT-T1-0072/pdf/script-nghe.pdf": "d3e7a9ab0e698a823251a05808cfae39774a04c11bac24ad781cac7a3a13867b",
+    "exams/pbt/PBT-T1-0072/vong2/proof/dap-an-1.png": "98f0dacfca9aaae59eccb004e6636efb6bc463ef31b8a9a51a761ca51d6eaf78",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-01.png": "30493d6a7cb295af7cbcc57c8a99b708ca847a3c5aded9b07f91faaf1e68e8f8",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-02.png": "3642e857ffb8763cd0f82ac1cbe6125c33b75e4a5da5d60e4f89b95c070edf50",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-03.png": "337e0f5783af9eab44b472f04eefa3f0f4885b5cc5667de16fe80429c39614c7",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-04.png": "93706e168c4c2779c1af4e92887d58d9b14278903caa9b630f9772cd46b3b017",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-05.png": "bbcdf20d8b7cddd4b0cbf41405f4860b3b026fb4d9eb2f178aed52c27729ccf9",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-06.png": "4a07ea29ce2c3c93e466a6db24c2f54e56779efaa033a2b8b00f55de81bf45bf",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-07.png": "10b75cc4e7da933ad5f6170bd8ea566d228512dfe88df85fb42a157fe2f5b4f4",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-08.png": "1f731c63262e5cacc3238c491f6869e8dd187458278b57618a2e5c76ef4b23a7",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-09.png": "468c3a95ea808b93aba44c4b4f8f4528f0e886a08ac2e78362e53fa8f02a5533",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-10.png": "9807ad8ccfc4b50949a5b83d5b8fa4bfaddfe92d5718460366cc21ab21c1697c",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-11.png": "a91f7d1548b15f0ce5c02b4f140136993dd5198ca30d68faa9aabf0df06117b4",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-12.png": "a0c44bf4e387ba8e6952b98367452595006c89c33e9b70e5a098a83b9590b055",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-13.png": "9fc756999858ea0dddff0e1c90c67ad07e9fdd541f243267a18d0c21f2f32d9b",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-14.png": "c5f3b3f4ed5cf2bd2d17c6308da9548f395945c7c8825f58e8fea27c61cc94b3",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-15.png": "78575b273bd4dec955fe30eb9f9d200cf93f8177d6635d23561acd09f5340572",
+    "exams/pbt/PBT-T1-0072/vong2/proof/de-thi-16.png": "12780c93fbbc5694b4be095f4ce45c16efa2e9fd0c3a33ac19fc9eece8bde0cc",
+    "exams/pbt/PBT-T1-0072/vong2/proof/script-nghe-1.png": "93b461333fb69093e4e5c6126d6a59ddb303e7fbd5d5348b86465be30f0ab717",
+    "exams/pbt/PBT-T1-0072/vong2/proof/script-nghe-2.png": "22f161b89b7561ad2607f666e3f569f7ebc76644015c8954a3497fd856cde608",
+    "exams/pbt/PBT-T1-0072/vong2/proof/script-nghe-3.png": "eb6800208414b2b45f956b8e0fca067b1c6de81c701de17c33e864d21d81c254",
+    "exams/pbt/PBT-T1-0072/vong2/proof/script-nghe-4.png": "b77f0b0135a1dabc28eba45634993d27b831a11b880920a0b4fe9b79a3396229",
+    "ouput/Topik1/PBT-T1-0072/dap-an.pdf": "9d6539c393c0f223d3e6890afee2faa1c73d157de5c88a7142ca0358f9aed66d",
+    "ouput/Topik1/PBT-T1-0072/de-thi.pdf": "7043e617ac2d7f2578fda84f5769801a1207b8246da69c4d3c0b11e64a4eb4e0",
+    "ouput/Topik1/PBT-T1-0072/script-nghe.pdf": "d3e7a9ab0e698a823251a05808cfae39774a04c11bac24ad781cac7a3a13867b"
+  }
+}

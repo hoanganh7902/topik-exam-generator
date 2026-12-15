@@ -1,0 +1,68 @@
+{
+ "da_kiem": [
+  5,
+  12,
+  13,
+  25,
+  26,
+  33,
+  49,
+  56,
+  57
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng lời \"머리가 아파요\" và cùng đáp án 건강 với câu 14 của đề 0019 (điểm 0.60); nên đổi tình huống và đáp án. / Điểm giống 0.60 với câu 14 của PBT-T1-0019 trong câu rất ngắn; sửa rẻ: đổi tình huống sức khỏe, ví dụ 남자 : 저는 배가 아파요. / 여자 : 그럼 약을 먹고 쉬세요. (đáp án vẫn 건강, hoặc đổi hẳn phạm trù và đáp án).",
+   "sua": "Cùng lời \"머리가 아파요\" và cùng đáp án 건강 với câu 14 của đề 0019 (điểm 0.60); nên đổi tình huống và đáp án. / Điểm giống 0.60 với câu 14 của PBT-T1-0019 trong câu rất ngắn; sửa rẻ: đổi tình huống sức khỏe, ví dụ 남자 : 저는 배가 아파요. / 여자 : 그럼 약을 먹고 쉬세요. (đáp án vẫn 건강, hoặc đổi hẳn phạm trù và đáp án)."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 25,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: phân xử: Đáp án \"물을 쓸 수 없는 시간을 알려 주려고\" trùng nguyên văn với câu 25 của PBT-T1-0006, cùng tình huống thông báo cắt nước; trùng đáp án và ý giữa hai đề nên cần đổi nội dung. (A: sửa; B: chấp nhận)",
+   "sua": "phân xử: Đáp án \"물을 쓸 수 없는 시간을 알려 주려고\" trùng nguyên văn với câu 25 của PBT-T1-0006, cùng tình huống thông báo cắt nước; trùng đáp án và ý giữa hai đề nên cần đổi nội dung. (A: sửa; B: chấp nhận)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Cùng tình huống và cùng đáp án 건강 với câu 14 của PBT-T1-0019; cả hai đều có lời \"머리가 아파요\". [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi tình huống sang phạm trù khác (ví dụ hai người nói về môn thể thao yêu thích -> 운동) và đổi đáp án đúng, bỏ \"머리가 아파요\"."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 25,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Thông báo cắt nước của chung cư, đáp án \"물을 쓸 수 없는 시간을 알려 주려고\" trùng hệt câu 25 của PBT-T1-0006. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi nội dung thông báo (ví dụ báo giờ thang máy ngừng chạy hoặc giờ dọn rác) và viết lại đáp án và nhiễu; sửa câu 26 theo."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D5",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] D5 là mục mềm; ba nhiễu 이름/요일/학교 đều sai rõ, không có đáp án thứ hai. / D5 là mục mềm; ba nhiễu đều sai rõ (이름, 요일, 학교 không liên quan đến 머리가 아파요/감기), không tạo đáp án thứ hai."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] D5 là mục mềm; ba nhiễu 날씨/가족/장소 sai rõ so với giờ dậy và việc buổi sáng. / D5 là mục mềm; ba nhiễu 날씨, 가족, 장소 đều sai rõ với hội thoại giờ dậy và ăn sáng."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 25,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: Kịch bản trong de-nhap.md viết liền \"말씀드립니다\" và \"말씀드리겠습니다\", đúng chính tả; không có lỗi cần sửa. (A: chấp nhận; B: sửa)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-07",
+  "ket_luan": "không đạt"
+ }
+}

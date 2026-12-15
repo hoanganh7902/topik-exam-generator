@@ -1,0 +1,39 @@
+{
+ "da_kiem": [
+  13,
+  14,
+  25,
+  28,
+  30,
+  43,
+  45,
+  46,
+  54,
+  60,
+  65,
+  66,
+  68
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 14,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng một sửa đổi như trên (trùng với câu 12 đề 0009): đổi phạm trù và nội dung hội thoại câu 14 như đã nêu; sau khi sửa nên chạy lại b5_check_similar để chắc không còn trùng với đề khác. / Cùng lý do với mục trùng 0009 câu 12 (0.64, cao nhất): ba đề cùng ý là quá nhiều.",
+   "sua": "Cùng một sửa đổi như trên (trùng với câu 12 đề 0009): đổi phạm trù và nội dung hội thoại câu 14 như đã nêu; sau khi sửa nên chạy lại b5_check_similar để chắc không còn trùng với đề khác. / Cùng lý do với mục trùng 0009 câu 12 (0.64, cao nhất): ba đề cùng ý là quá nhiều."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J1",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ một đề trùng (điểm 0.58, mức thấp). Dạng câu 11-14 'nói về điều gì' là khuôn cố định của TOPIK I, phạm trù 직업 với 선생님/의사 là tình huống rất phổ thông; hội thoại khác về chi tiết (học校/병원 là nơi làm việc), phương án nhiễu hợp lý. Không có hai đáp án cùng đúng. / Nhóm 11-14 có số phạm trù hữu hạn (직업, 가족, 색깔, 취미...) nên trùng phạm trù giữa các đề là khó tránh; điểm giống 0.58 ở mức vừa, chi tiết hội thoại (선생님/학교, 의사/병원) là tình huống cụ thể, và chỉ trùng với một đề. Đáp án duy nhất, nhiễu sai rõ."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-04",
+  "ket_luan": "không đạt"
+ }
+}

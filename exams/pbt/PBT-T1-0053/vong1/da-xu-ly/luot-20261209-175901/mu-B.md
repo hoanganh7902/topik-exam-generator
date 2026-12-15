@@ -1,0 +1,1 @@
+Đã đọc 31–70. 보기 31–33 dùng 서울 부산 thật thuộc nội dung cấm. C53 퇴근 후에는 가게 문을 닫았습니다 chủ thể tôi đóng cửa hàng, không phải cửa đã đóng. C59 viết hẹn 내일 nhưng lại chờ hôm nay: sai chiều ngày hẹn; câu chèn có thể tại ㉡ hoặc ㉢. Các câu khác chưa thấy lỗi cứng, ngữ pháp trích dẫn dài cần đối chiếu trần.

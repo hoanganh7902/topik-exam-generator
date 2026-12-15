@@ -1,0 +1,52 @@
+# Báo cáo cấu trúc: PBT-T1-0039
+
+Số câu đọc được: 70/70.
+
+## Lỗi
+
+(không có)
+
+## Ghi chú
+
+- câu 5: mức khó khung 'vừa', độ dài 18 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 43: mức khó khung 'vừa', độ dài 51 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 48: mức khó khung 'dễ', độ dài 46 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 51: mức khó khung 'vừa', độ dài 103 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 53: mức khó khung 'khó', độ dài 121 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 55: mức khó khung 'khó', độ dài 126 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 57: mức khó khung 'dễ', độ dài 76 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 58: mức khó khung 'dễ', độ dài 78 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 59: mức khó khung 'khó', độ dài 137 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 67: mức khó khung 'khó', độ dài 132 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 8: 1/1 từ vượt trần cho phép: 저쪽(ngoài kho)
+- câu 18: 2/3 từ vượt trần cho phép: 각자(cấp 4), 우리(cấp 3)
+- câu 19: 1/3 từ vượt trần cho phép: 저쪽(ngoài kho)
+- câu 20: 1/3 từ vượt trần cho phép: 대신(cấp 3)
+- câu 21: 1/3 từ vượt trần cho phép: 치수(cấp 3)
+- câu 22: 1/3 từ vượt trần cho phép: 마음대로(cấp 3)
+- câu 23: 2/3 từ vượt trần cho phép: 넘기다(cấp 5), 종이(cấp 3)
+- câu 24: 1/3 từ vượt trần cho phép: 미리(cấp 3)
+- câu 25: 5/5 từ vượt trần cho phép: 딩동댕(ngoài kho), 미리(cấp 3), 상관없이(cấp 3), 시민(cấp 4), 참가비(cấp 3)
+- câu 26: 5/5 từ vượt trần cho phép: 딩동댕(ngoài kho), 미리(cấp 3), 상관없이(cấp 3), 시민(cấp 4), 참가비(cấp 3)
+- câu 29: 2/4 từ vượt trần cho phép: 어르신(cấp 5), 종이(cấp 3)
+- câu 30: 2/4 từ vượt trần cho phép: 어르신(cấp 5), 종이(cấp 3)
+- câu 43: 1/1 từ vượt trần cho phép: 바닥(cấp 4)
+- câu 45: 1/1 từ vượt trần cho phép: 우리(cấp 3)
+- câu 51: 3/3 từ vượt trần cho phép: 비누(cấp 3), 손등(ngoài kho), 손바닥(ngoài kho)
+- câu 52: 3/3 từ vượt trần cho phép: 비누(cấp 3), 손등(ngoài kho), 손바닥(ngoài kho)
+- câu 53: 1/2 từ vượt trần cho phép: 이곳(ngoài kho)
+- câu 54: 1/2 từ vượt trần cho phép: 이곳(ngoài kho)
+- câu 55: 1/3 từ vượt trần cho phép: 늘리다(cấp 4)
+- câu 56: 1/3 từ vượt trần cho phép: 늘리다(cấp 4)
+- câu 57: 1/4 từ vượt trần cho phép: 젖다(cấp 3)
+- câu 58: 2/4 từ vượt trần cho phép: 숨(cấp 4), 약하다(cấp 3)
+- câu 59: 2/3 từ vượt trần cho phép: 색종이(ngoài kho), 안다(cấp 4)
+- câu 60: 1/3 từ vượt trần cho phép: 색종이(ngoài kho)
+- câu 61: 1/6 từ vượt trần cho phép: 반죽(cấp 3)
+- câu 62: 1/6 từ vượt trần cho phép: 반죽(cấp 3)
+- câu 65: 5/5 từ vượt trần cho phép: 검다(cấp 4), 껍질(cấp 3), 두다(cấp 3), 얼리다(cấp 4), 익다(cấp 3)
+- câu 66: 5/5 từ vượt trần cho phép: 검다(cấp 4), 껍질(cấp 3), 두다(cấp 3), 얼리다(cấp 4), 익다(cấp 3)
+- câu 67: 2/4 từ vượt trần cho phép: 우리(cấp 3), 위아래(cấp 5)
+- câu 68: 2/4 từ vượt trần cho phép: 우리(cấp 3), 위아래(cấp 5)
+- câu 69: 1/4 từ vượt trần cho phép: 마음먹다(cấp 5)
+- câu 70: 1/4 từ vượt trần cho phép: 마음먹다(cấp 5)

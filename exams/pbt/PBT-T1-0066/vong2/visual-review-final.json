@@ -1,0 +1,83 @@
+{
+  "exam": "PBT-T1-0066",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-10 16:48:43 UTC",
+  "reviewer": "Codex primary agent; actual view_image calls on all final images and rendered pages",
+  "image_files": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40_menu.png",
+    "41_lesson.png",
+    "42_message.png",
+    "63_club.png"
+  ],
+  "pdf_pages": {
+    "de-thi.pdf": [
+      "rendered/de-thi-01.png",
+      "rendered/de-thi-02.png",
+      "rendered/de-thi-03.png",
+      "rendered/de-thi-04.png",
+      "rendered/de-thi-05.png",
+      "rendered/de-thi-06.png",
+      "rendered/de-thi-07.png",
+      "rendered/de-thi-08.png",
+      "rendered/de-thi-09.png",
+      "rendered/de-thi-10.png",
+      "rendered/de-thi-11.png",
+      "rendered/de-thi-12.png",
+      "rendered/de-thi-13.png",
+      "rendered/de-thi-14.png",
+      "rendered/de-thi-15.png",
+      "rendered/de-thi-16.png"
+    ],
+    "dap-an.pdf": [
+      "rendered/dap-an-1.png"
+    ],
+    "script-nghe.pdf": [
+      "rendered/script-nghe-1.png",
+      "rendered/script-nghe-2.png",
+      "rendered/script-nghe-3.png",
+      "rendered/script-nghe-4.png"
+    ]
+  },
+  "checks": {
+    "images15": "Only option1 has woman drawing tree; flowers/cleaning/man drawing excluded.",
+    "images16": "R3 voice explicitly excludes chair. Option1 bag on floor by door; option2 on chair; option3 shoes with bag on shoulder; option4 cleaning bag. Exactly option1 matches.",
+    "text_images": "All four images viewed and compared against each Korean text layer, dates, times and prices; legible, no clipping.",
+    "pdf": "All21 pages viewed, Korean glyphs/numbers/options clear, complete questions1–70, tables/images readable, no editorial-note leakage, no overlap or cropped content.",
+    "answer_pdf": "All70 answers/points verified by M10 and visually legible in one-page table.",
+    "script_pdf": "All4 pages viewed; question16 includes 의자 위 말고 문 옆에 놓아 주세요.",
+    "export": "All3 exported PDFs byte-identical to visually checked source PDFs."
+  },
+  "notes": [
+    "Some paired reading questions continue onto following page; clear numbering and preceding passage retained. No content loss; existing project template retained."
+  ],
+  "audio_limitations": "M1/M2/M3 machine evidence only, in bao-cao-vong2.md. No claim of complete listening by ear or ASR.",
+  "hashes": {
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/pdf/dap-an.pdf": "4f4321c5567f032d60fa063d5bf63e98aaf8deb4881c575d1884a6203a11f59a",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/pdf/de-thi.pdf": "cef5b44996bf728ed77943df9d5163a907d50259c2f6be6a5748178e952f28b6",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/pdf/script-nghe.pdf": "7dccae4a27c0fcfbe462115886e7aa09d3d23f42264db139c83879055c449e06",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/15_1.png": "a667b019d8af77f4e2e3d75b64a60c93040355369f0de918357ff3745059ddb8",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/15_2.png": "dc028a107660de91cdd76e8de7fbcbbe0c0043e17d2b91d714b1df8fabc1b15e",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/15_3.png": "5942e2154a2e076cd7cd3b8bee4e2aad76844b6d786eae8e6231ebb3cf202b23",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/15_4.png": "1caf68fd3564c05b0b9c66911de44aeed2e2b3eeca7bf2874102131395aca668",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/16_1.png": "01de6c69e05373871fc6623834573de26dc530270b43a8559519856f75174c92",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/16_2.png": "386a4e66b8a08a61bdec73e4f59b6ffa5cd6dd448d8fa19224fee3dd94315750",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/16_3.png": "1babde12c60f1a52349cca9491803927c45683316e99602b619ba8dcf767c40a",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/16_4.png": "4ceec13842968fc8dda67d63d124f0cf58f98b9f53266c629dcce803f9a59f99",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/40_menu.png": "f393002984a71d4dbf7f7d896e57220bb87070323103a82392bff64052839a9a",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/41_lesson.png": "180fa1deaf457cf789445e56cb9d131a1c72a986fd0a9427296073e4333d63ed",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/42_message.png": "cbc13fc132e5b9bc352b9066a56f7d2d480576f0529218122cc3b61612e4286f",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/images/63_club.png": "2bbc148116904e296050aa70e49bf5967e6430b5a206daccc2b701f51800cbdf",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0066/de-nhap.md": "03eadbbae9928b39fe1bc16ef4a8b8b986ca37193592afc00b69897443c01f07",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0066/dap-an.pdf": "4f4321c5567f032d60fa063d5bf63e98aaf8deb4881c575d1884a6203a11f59a",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0066/de-thi.pdf": "cef5b44996bf728ed77943df9d5163a907d50259c2f6be6a5748178e952f28b6",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0066/script-nghe.pdf": "7dccae4a27c0fcfbe462115886e7aa09d3d23f42264db139c83879055c449e06"
+  }
+}

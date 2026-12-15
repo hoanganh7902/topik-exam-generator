@@ -1,0 +1,17 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A3","cau":57,"muc":"CHẶN","mo_ta":"Hai đáp án cùng bảo vệ được. Đáp án ③ là (나)-(가)-(다)-(라), nhưng ④ (나)-(가)-(라)-(다) cũng tự nhiên: '새를 보면 하루가 기분 좋게 시작됩니다. 그래서 저는 아침마다 창문을 열고 새를 봅니다.' (라) là lý do còn (다) là kết quả; quan hệ này còn rõ hơn '새가 살고 있습니다. 그래서 새를 봅니다' của ③.","sua":"Sửa (라) để nó chỉ có thể đứng sau (다), ví dụ (라) '오늘 아침에도 새를 보니 기분이 좋았습니다.' (có mốc 'ngày hôm nay' sau thói quen ở (다)). Khi đó ④ bị loại vì (다) '그래서 ... 아침마다 ... 봅니다' không thể đứng sau (라)."},
+  {"ma_muc":"A3","cau":47,"muc":"CẢNH BÁO","mo_ta":"Câu 'cho biết ý chính': đáp án ③ '지도를 보고 가려고 합니다' nhưng ④ '가게를 찾는 것이 어렵습니다' cũng diễn đạt được ý chung của đoạn (không rành đường, lo lắng, từng không tìm ra cửa hàng). Người học có thể bảo vệ ④ là ý chính.","sua":"Đổi ④ thành ý rõ ràng không phải ý chính và không đúng với đoạn, ví dụ '저는 가게에서 일하고 싶습니다.' hoặc '저는 지도 없이 가는 것이 좋습니다.'"},
+  {"ma_muc":"A8","cau":69,"muc":"CẢNH BÁO","mo_ta":"Dữ kiện không khớp trong đoạn dùng chung 69-70: '오늘부터 매달 이만 원씩 모으기로 했습니다' nhưng '매일 저녁에 오백 원씩' chỉ được khoảng 15.000 won mỗi tháng.","sua":"Đổi '매달 이만 원씩' thành '매달 만 오천 원씩' (hoặc đổi '오백 원' thành '칠백 원'), để số tiền mỗi tháng khớp nhau."},
+  {"ma_muc":"A3","cau":55,"muc":"CẢNH BÁO","mo_ta":"Đáp án ③ '얇은 옷을 여러 개': quần áo đếm bằng 벌 (chính đề dùng '두세 벌' ở câu 67). Người học có thể bắt chước cách đếm lệch.","sua":"Đổi thành '얇은 옷을 여러 벌' và sửa các phương án khác tương ứng (giữ nguyên cấu trúc 'N을 + số lượng')."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":31,"quyet_dinh":"sửa","ly_do":"Mẫu 'gia đình' (아버지, 어머니, 동생) giống câu 32 của PBT-T1-0003 đến 0.85 và câu 31 của PBT-T1-0001 0.64; đổi sang phạm trù khác, ví dụ: '저는 월요일에 학교에 갑니다. 토요일에는 쉽니다.' với đáp án 요일 (nhiễu: 나라, 이름, 가게...), hoặc tên phạm trù và nội dung khác hẳn."},
+  {"ma_muc":"J1","cau":31,"quyet_dinh":"sửa","ly_do":"Cùng câu 31 như mục trên (trùng cả PBT-T1-0001 và PBT-T1-0003); một lần đổi phạm trù và nội dung là giải quyết cả hai."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống chỉ 0.60; câu điền trợ từ 에서 gần như luôn có mẫu 'nơi + 에서 + động từ', câu văn và ngữ cảnh (날씨가 좋습니다, 공원, 책을 읽었습니다) khác nên không phải cùng ý."},
+  {"ma_muc":"J1","cau":37,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.48 thấp; câu điền trạng từ '늦게' dựa vào 일이 많았다, tình huống khác với câu 38 của 0009."},
+  {"ma_muc":"J1","cau":52,"quyet_dinh":"sửa","ly_do":"0.68 với câu 52 của PBT-T1-0008 là mức cao; đổi chủ đề đoạn (không dùng 'cách ngủ ngon') sang chủ đề khác, ví dụ cách giữ sức khỏe khác hoặc cách học, và đổi đáp án đúng tương ứng."},
+  {"ma_muc":"J1","cau":63,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.48 thấp; tin nhắn thông báo đổi giờ tập là khuôn thường gặp, nội dung cụ thể (농구 4시→5시, 운동화) khác."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.58 vừa phải; câu điền liên từ '또' là dạng cố định của câu hỏi, đoạn về cách tự giới thiệu có nội dung riêng."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

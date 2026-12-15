@@ -1,0 +1,68 @@
+{
+ "som-b7_audio": {
+  "trang_thai": "xong",
+  "ghi_chu": "Tổng 37.8 phút; báo cáo: /Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0037/audio/bao-cao-audio.md",
+  "giay": 32,
+  "hash": "ce92cda89503970e"
+ },
+ "som-b7_text": {
+  "trang_thai": "xong",
+  "ghi_chu": "  câu 63 loại D: 63_notice.png 1090x620 (6/6 lớp chữ đã vẽ)",
+  "giay": 0,
+  "hash": "ce92cda89503970e"
+ },
+ "som-b7_chart": {
+  "trang_thai": "xong",
+  "ghi_chu": "Không có khối [HÌNH] loại E (đề này không dùng đồ thị).",
+  "giay": 0,
+  "hash": "ce92cda89503970e"
+ },
+ "som-b7_scene": {
+  "trang_thai": "loi",
+  "ghi_chu": "Tạo 8 tranh AI vào /Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0037/images\n  15_1.png: LỖI 429 Client Error: Too Many Requests for url: https://ai.sgroupvietnam.com/v1/images/generations\n  15_2.png: LỖI 429 Client Error: Too Many Requests for url: https://ai.sgroupvietnam.com/v1/images/generations\n  15_3.png: OK\n  15_4.png: OK\n  16_1.png: OK\n  16_2.png: OK\n  16_3.png: LỖI 429 Client Error: Too Many Requests for url: https://ai.sgroupvietnam.com/v1/images/generations\n  16_4.png: LỖI 429 Client Error: Too Many Requests for url: https://ai.sgroupvietnam.com/v1/images/generations\n/private/tmp/topik-mac-libs/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+  "giay": 83,
+  "hash": "ce92cda89503970e"
+ },
+ "b7_audio": {
+  "trang_thai": "xong",
+  "ghi_chu": "Tổng 37.8 phút; báo cáo: /Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0037/audio/bao-cao-audio.md",
+  "giay": 0,
+  "hash": "ce92cda89503970e"
+ },
+ "b7_text": {
+  "trang_thai": "xong",
+  "ghi_chu": "  câu 63 loại D: 63_notice.png 1090x620 (6/6 lớp chữ đã vẽ)",
+  "giay": 0,
+  "hash": "ce92cda89503970e"
+ },
+ "b7_chart": {
+  "trang_thai": "xong",
+  "ghi_chu": "Không có khối [HÌNH] loại E (đề này không dùng đồ thị).",
+  "giay": 0,
+  "hash": "ce92cda89503970e"
+ },
+ "b7_scene": {
+  "trang_thai": "xong",
+  "ghi_chu": "  warnings.warn(",
+  "giay": 0,
+  "hash": "ce92cda89503970e"
+ },
+ "b8_pdf": {
+  "trang_thai": "xong",
+  "ghi_chu": "Đã dựng: dap-an.pdf, script-nghe.pdf, de-thi.pdf",
+  "giay": 3,
+  "hash": "ce92cda89503970e"
+ },
+ "b9_check": {
+  "trang_thai": "xong",
+  "ghi_chu": "Vòng 2 phần máy: ĐẠT | CHẶN 0 | CẢNH BÁO 1  ->  /Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0037/bao-cao-vong2.md",
+  "giay": 7,
+  "hash": "ce92cda89503970e"
+ },
+ "b10_export": {
+  "trang_thai": "xong",
+  "ghi_chu": "Đã xuất PBT-T1-0037 vào /Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0037: 3 PDF, 12 ảnh, 31 voice (45.7 MB)",
+  "giay": 0,
+  "hash": "ce92cda89503970e"
+ }
+}

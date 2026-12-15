@@ -1,0 +1,182 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 21,
+   "muc": "CHẶN",
+   "mo_ta": "Phương án ① \"여자는 이 학교 학생입니다\" không chắc là sai. Người nữ hỏi \"삼 학년 이 반 교실이 어디예요?\" và nói \"오늘 처음 학교에 와서 잘 몰라요\": rất có thể là học sinh mới (chuyển trường) tìm lớp của mình, nên ① bảo vệ được. Nhiễu ghi \"trái nội dung, mới đến lần đầu\" nhưng lời thoại không nói cô không phải học sinh.",
+   "sua": "Làm rõ thân phận người nữ là khách (ví dụ \"오늘 친구를 만나러 처음 학교에 와서 잘 몰라요\") hoặc đổi phương án ① thành ý sai rõ ràng (ví dụ \"여자는 이 학교에 자주 옵니다\")."
+  },
+  {
+   "ma_muc": "G7",
+   "cau": 21,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Khi nghe, \"이 층 계단 옆이에요\" dễ bị hiểu là \"이 (này) + 층 계단\" (cầu thang tầng này) thay vì \"tầng 2\", trùng âm với \"삼 학년 이 반\" ngay trước đó. Khi hiểu là \"tầng này\", phương án ④ \"삼 층\" không còn bị loại chắc chắn.",
+   "sua": "Dùng số tầng không trùng âm với 이 (ví dụ \"사 층 계단 옆\", phương án ② và ④ đổi theo)."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 35,
+   "muc": "CHẶN",
+   "mo_ta": "\"약속 시간을 모릅니다. 그래서 ( )를 봅니다.\": đồng hồ chỉ cho biết giờ hiện tại, không cho biết GIỜ HẸN. Phương án ③ 편지 (thư/tin ghi giờ hẹn) hợp lý hơn hoặc ít nhất bảo vệ được ngang ④ 시계. Đáp án khai báo ④ không đúng duy nhất và logic nội tại yếu (A8).",
+   "sua": "Đổi câu dẫn thành \"지금 몇 시인지 모릅니다. 그래서 ( )를 봅니다.\" (giữ đáp án 시계), hoặc bỏ \"약속\"."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 37,
+   "muc": "CHẶN",
+   "mo_ta": "\"저는 친구와 ( ) 점심을 먹습니다.\": phương án ④ 일찍 cho câu \"저는 친구와 일찍 점심을 먹습니다\" hoàn toàn đúng ngữ pháp và tự nhiên, nên cùng ③ 함께 đều đúng. Nhiễu ghi \"không liên quan đến 친구와\" nhưng trạng từ thời gian có thể đứng ở bất kỳ câu nào.",
+   "sua": "Thay ④ 일찍 bằng một từ thật sự không hợp (ví dụ 별로 hoặc 전혀) hoặc thêm dữ kiện làm 일찍 vô lý; kiểm lại ② 아직 vẫn sai rõ."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 55,
+   "muc": "CHẶN",
+   "mo_ta": "Câu trước ㉠ là \"일찍 일어나려면 먼저 저녁에 일찍 자야 합니다.\" và câu sau \"㉠ 자기 전에 휴대 전화를 보지 않는 것이 좋습니다.\". Phương án ② \"그래서\" rất tự nhiên (cần ngủ sớm nên đừng dùng điện thoại trước khi ngủ), ngang với ③ 그리고. Nhiễu ghi \"câu trước không phải nguyên nhân\" là không đứng vững.",
+   "sua": "Sửa ngữ cảnh để câu trước chỉ là một lời khuyên song song (ví dụ \"저녁에는 커피를 마시지 않는 것이 좋습니다. ㉠ 자기 전에 휴대 전화를 보지 않는 것도 좋습니다.\") rồi chuyển câu về 휴대 전화 thành vế sau; hoặc đổi nhiễu ② thành liên từ rõ ràng sai."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 4,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu hỏi \"약국이 어디에 있어요?\" với ④ \"버스로 십 분 걸려요\": đáp theo khoảng cách/thời gian đi là cách trả lời hỏi vị trí bảo vệ được ở mức nhất định, nên ④ có thể bị coi là đáp án thứ hai.",
+   "sua": "Đổi ④ thành đáp án rõ ràng sai chức năng (ví dụ \"네, 내일 열어요\" hoặc \"십 분 후에 가요\") để chỉ còn ② trả lời đúng \"ở đâu\"."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 7,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Ở Hàn Quốc, 약국 cũng bán mỹ phẩm và kem; \"이 화장품은 얼마예요? 만 원이에요. 크림도 하나 드릴게요.\" khó loại hẳn ① 약국 (và phần nào ② 미용실). Nhiễu ① khẳng định \"không bán 화장품\" là không chắc.",
+   "sua": "Thêm từ khóa chỉ riêng cửa hàng mỹ phẩm (ví dụ \"이 색깔 립스틱 있어요?\") hoặc đổi ① 약국 thành địa điểm không bán mỹ phẩm (ví dụ 서점)."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 53,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "㉠ \"아이의 손을 잡고 ㉠ 입구까지 갔습니다\": đoạn văn không nói người viết cùng tìm mẹ trên đường; ① \"같이 엄마를 찾으면서\" chỉ là suy diễn, trong khi ④ \"아이에게 과자를 사 주면서\" cũng không mâu thuẫn trực tiếp với văn bản (nó chỉ bị loại nhờ câu 54 ④ \"không được nhắc tới\", tức dùng câu khác để loại, D7).",
+   "sua": "Thêm vào đoạn văn một câu căn cứ (ví dụ \"아이는 엄마를 잃어버렸다고 말했습니다. 저는 아이와 같이 엄마를 찾기로 했습니다.\") và đổi ④ thành phương án mâu thuẫn rõ với văn bản (ví dụ \"아이를 두고 혼자 가면서\")."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 67,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "㉠ nằm sau \"한 번에 많이 마시는 것은 좋지 않습니다.\" và trước câu nêu cách uống chia nhỏ. ② 그래서 là đáp án dự kiến nhưng ④ 그리고 (thêm một lời khuyên) vẫn bảo vệ được ở mức yếu.",
+   "sua": "Làm câu ㉠ phụ thuộc rõ vào câu trước (ví dụ thêm \"그러니까\" ý nhân quả trong chính câu: \"㉠ 물은 아침, 점심, 저녁에 나누어 마셔야 합니다\"), hoặc thay ④ bằng liên từ sai rõ như 그러면."
+  },
+  {
+   "ma_muc": "F8",
+   "cau": 15,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Mô tả tranh: người nữ chủ nhà mặc tạp dề màu vàng đứng trong nhà, người nam là khách. Hơi rập khuôn giới (nữ gắn với việc nhà), mức nhẹ.",
+   "sua": "Có thể đổi thành áo thường/cardigan thay tạp dề, hoặc cho người nam là chủ nhà."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 70,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Câu cuối đoạn \"저는 가끔은 전기가 나가는 것도 아주 좋았습니다.\": thì quá khứ đi với \"가끔은\" (nhận xét chung) hơi gượng.",
+   "sua": "Đổi thành \"저는 가끔은 전기가 나가는 것도 좋다고 생각했습니다.\" hoặc \"…좋을 것 같습니다.\""
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 38,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Câu 35 (đáp án 시계) và câu 38 (\"시계가 고장 났습니다\") dùng chung từ khóa 시계; thêm 시계 ở nhiễu câu 2. Ngoài ra 39 (우표, 우체국) và 43 (우체국, 편지) cùng chủ đề bưu điện; 35 ③ là 편지.",
+   "sua": "Nếu sửa câu 35 thì đổi luôn chủ đề đồ vật (không dùng 시계), và đổi một trong 39 hoặc 43 sang địa điểm khác."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 13,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. Chủ đề chính là thuốc (1); phương án 4 (건강) cũng bảo vệ được phần nào.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 14,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. Chọn 카드 (4); phương án 1 (쇼핑) cũng có thể bảo vệ vì có tính tiền.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 55,
+   "muc": "CHẶN",
+   "mo_ta": "giải mù độc lập chọn 4, khác đáp án khai báo 3. Chọn 그러면 (4); phương án 3 (그리고) cũng nối được câu.",
+   "sua": "xem lại căn cứ: nếu đáp án khai báo sai thì sửa đáp án; nếu đúng mà người giải hiểu khác thì làm phương án người giải chọn sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  }
+ ],
+ "quyet_dinh": []
+}

@@ -1,0 +1,162 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "F2",
+   "cau": 42,
+   "muc": "CHẶN",
+   "mo_ta": "Lớp chữ của đơn đăng ký ghi '이름 : 이민호' và phương án ① ghi '이민호 씨가 신청했습니다'. 이민호 trùng nguyên họ tên của diễn viên nổi tiếng, trái quy tắc không dùng tên người nổi tiếng dù nội dung không nói về diễn viên. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi tên trên hình sang một tên hư cấu không trùng người nổi tiếng, chẳng hạn '강가람', đồng thời đổi phương án ① thành '강가람 씨가 신청했습니다'."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đối chiếu nghi trùng 0005 câu 9: 열차, 삼 번 chỉ nơi lên tàu, đáp án 기차역 duy nhất. Điểm tương đồng tự động chưa chứng minh trùng tình huống/dữ kiện; không yêu cầu đổi chỉ vì cùng dạng chủ đề cơ bản. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đối chiếu nghi trùng 0028 câu 11: hai lời kể hoạt động thể thao phù hợp dạng hỏi chủ đề. Điểm tương đồng tự động chưa chứng minh trùng tình huống/dữ kiện; không yêu cầu đổi chỉ vì cùng dạng chủ đề cơ bản. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đối chiếu nghi trùng 0019 câu 14: 머리 아프다, 목 아프다, 기침 xác định 건강. Điểm tương đồng tự động chưa chứng minh trùng tình huống/dữ kiện; không yêu cầu đổi chỉ vì cùng dạng chủ đề cơ bản. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đối chiếu nghi trùng 0036 câu 13: so sánh hai giá quần áo cho đáp án 가격 duy nhất. Điểm tương đồng tự động chưa chứng minh trùng tình huống/dữ kiện; không yêu cầu đổi chỉ vì cùng dạng chủ đề cơ bản. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đối chiếu nghi trùng 0013 câu 14: cả hai người 기뻐요 vì việc thuận lợi và thi tốt nên 기분 là ý chung. Điểm tương đồng tự động chưa chứng minh trùng tình huống/dữ kiện; không yêu cầu đổi chỉ vì cùng dạng chủ đề cơ bản. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Lời đọc hiện tại đã là 교복을 받아서 싸게 팔아요, không còn 판대요. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Lời đọc hiện tại dùng 공연이 시작하면 밖에서 잠깐 기다려야 해요, không còn 기다렸다가; vẫn bác rõ phương án vào ngay. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '표를 잃어버려서' dùng động từ cố định 잃어버리다 (đánh mất), không đòi người học phân tích mẫu bổ trợ -어 버리다 cấp 3; ngữ cảnh và đáp án vẫn rõ. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 56,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phương án ② '겨울에는 창문을 항상 엽니다' trái trực tiếp với lời khuyên '창문을 잘 닫아야 합니다'; từ 항상 không phải căn cứ duy nhất để loại, và ③–④ cũng sai theo chi tiết riêng của đoạn. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu này sắp xếp việc nhận email du lịch, mở để kiểm tra ngày, phát hiện tên người khác và gọi xác minh đặt chỗ. Câu 57 đề 0033 là tìm hộp dưới bàn, lau/mở hộp, thấy chìa khóa rồi mở ngăn kéo. Chỉ cùng thứ tự nhãn (나)-(라)-(가)-(다), không cùng tình huống hoặc thông tin cần hiểu. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phương án ① '새 음식을 항상 앞에 넣어야 합니다' sai do đảo vị trí cũ/mới: bài yêu cầu '먼저 산 것을 앞에 놓고 새로 산 것은 뒤에 넣습니다'. Bỏ 항상 vẫn sai rõ; đáp án ② dựa đúng chi tiết trước/sau. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 68,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phương án ① '언제나 그대로 놓고 갑니다' trái lời khuyên đem đến '가까운 경찰서나 안내실에 맡기는 것이 좋습니다' và lập luận không nên cứ để đó rồi đi. Ba nhiễu đều sai theo nội dung, không thể loại chỉ nhờ từ 언제나 để suy ra đáp án ②. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-08",
+  "ket_luan": "không đạt"
+ }
+}

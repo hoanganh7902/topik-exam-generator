@@ -1,0 +1,54 @@
+== PBT-T1-0053 nghe: thẻ 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20
+
+Running 1 test using 1 worker
+
+(node:22249) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Đăng nhập thành công
+✓ Bộ thẻ "[PBT-T1-0053] Đề tham khảo số 53 - Nghe - 한국어능력시험 TOPIK I" | URL: https://miwiz.net/flashcard/deck/29769
+  ✓ Câu 1 (loại 2, audio)
+  ✓ Câu 2 (loại 2, audio)
+  ✓ Câu 3 (loại 2, audio)
+  ✓ Câu 4 (loại 2, audio)
+  ✓ Câu 5 (loại 2, audio)
+  ✓ Câu 6 (loại 2, audio)
+  ✓ Câu 7 (loại 2, audio)
+  ✓ Câu 8 (loại 2, audio)
+  ✓ Câu 9 (loại 2, audio)
+  ✓ Câu 10 (loại 2, audio)
+  ✓ Câu 11 (loại 2, audio)
+  ✓ Câu 12 (loại 2, audio)
+  ✓ Câu 13 (loại 2, audio)
+  ✓ Câu 14 (loại 2, audio)
+  ✓ Câu 15 (loại 8, audio)
+  ✓ Câu 16 (loại 8, audio)
+  ✓ Câu 17 (loại 2, audio)
+  ✓ Câu 18 (loại 2, audio)
+  ✓ Câu 19 (loại 2, audio)
+  ✓ Câu 20 (loại 2, audio)
+✅ HOÀN THÀNH: 20 thẻ | https://miwiz.net/flashcard/deck/29769
+  ✓  1 [chromium] › tests/deck-exam-create.spec.ts:96:1 › Tạo bộ thẻ đề thi: [PBT-T1-0053] Đề tham khảo số 53 - Nghe - 한국어능력시험 TOPIK I (3.3m)
+
+  1 passed (3.3m)
+== PBT-T1-0053 nghe: thẻ 21,22,23,24,25,26,27,28,29,30
+
+Running 1 test using 1 worker
+
+(node:23849) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Đăng nhập thành công
+  ✓ Câu 21 (loại 2, audio)
+  ✓ Câu 22 (loại 2, audio)
+  ✓ Câu 23 (loại 2, audio)
+  ✓ Câu 24 (loại 2, audio)
+  ✓ Câu 25 (loại 2, audio)
+  ✓ Câu 26 (loại 2, audio)
+  ✓ Câu 27 (loại 2, audio)
+  ✓ Câu 28 (loại 2, audio)
+  ✓ Câu 29 (loại 2, audio)
+  ✓ Câu 30 (loại 2, audio)
+✅ HOÀN THÀNH: 10 thẻ | https://miwiz.net/flashcard/deck/29769
+  ✓  1 [chromium] › tests/deck-exam-create.spec.ts:96:1 › Tạo bộ thẻ đề thi: [PBT-T1-0053] Đề tham khảo số 53 - Nghe - 한국어능력시험 TOPIK I (1.5m)
+
+  1 passed (1.5m)
+URL nghe: https://miwiz.net/flashcard/deck/29769

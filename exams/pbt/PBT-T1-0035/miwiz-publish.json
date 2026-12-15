@@ -1,0 +1,24 @@
+{
+  "exam": "PBT-T1-0035",
+  "lesson_url": "https://miwiz.net/pbt-t1-0035-de-tham-khao-so-35-hangugeoneungryeogsiheom-topik-i-56402",
+  "public": true,
+  "decks": {
+    "nghe": "https://miwiz.net/flashcard/deck/29684",
+    "doc": "https://miwiz.net/flashcard/deck/29683"
+  },
+  "verified_cards": {
+    "nghe": 30,
+    "doc": 40
+  },
+  "warnings": [
+    {
+      "ma": "U1",
+      "muc": "CẢNH BÁO",
+      "mo_ta": "[PBT-T1-0035] Đề tham khảo số 35 - Đọc - 한국어능력시험 TOPIK I: câu 68: đáp án lọt vào câu hỏi: 우산은 사람들이 다니는 길에 놓지 않습니다.",
+      "review": "accepted_false_positive",
+      "reason": "Phương án trùng nội dung câu trong đoạn đọc hướng dẫn để kiểm chi tiết; không phải đáp án hay danh sách phương án bị chèn ngoài đoạn."
+    }
+  ],
+  "machine_media_pass": true,
+  "human_audio_listening": false
+}

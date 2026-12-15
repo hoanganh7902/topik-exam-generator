@@ -1,0 +1,1 @@
+Đã đọc 31–70. C39 물을 닫습니다 sai kết hợp, cần 수도꼭지를 잠급니다. C55/56 메모을/메모은 sai trợ từ. C59 thiếu ㉣ và đáp án phải ㉢; 친구들는 sai trợ từ, đồng thời từ hai người chuyển số nhiều. C60 친구들는 sai. C65 놓아서 cũng đúng quan hệ nguyên nhân. C57 책의 마지막 날 khó hiểu nhưng là góp ý mềm. C58 có thể 가 là kết quả cuối; kiểm thứ tự. Các câu khác chưa thấy lỗi cứng.

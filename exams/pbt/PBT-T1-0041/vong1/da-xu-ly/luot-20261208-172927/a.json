@@ -1,0 +1,19 @@
+{"da_kiem": [8, 9, 12, 13, 14, 15, 20, 23, 45, 49, 50, 58, 59, 60],
+ "loi": [
+  {"ma_muc": "J1", "cau": 9, "muc": "CẢNH BÁO", "mo_ta": "Câu 9 ('이 바지를 빨아 주세요. 언제 찾을 수 있어요?' -> 세탁소) gần như trùng câu 7 của PBT-T1-0021 ('이 바지를 빨아 주세요. 목요일에 찾으러 오세요') và cùng ý với câu 8 PBT-T1-0003, câu 9 PBT-T1-0018, câu 9 PBT-T1-0038; bốn đề cũ cùng mẫu giặt quần, đáp án 세탁소.", "sua": "Đổi tình huống và từ khóa nhận biết sang địa điểm khác chưa dùng nhiều (ví dụ 미용실: '머리를 짧게 자르고 싶어요. 얼마나 걸려요?' hoặc 안경점), đổi đáp án đúng và 3 nhiễu tương ứng."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc": "D5", "cau": 8, "quyet_dinh": "chấp nhận", "ly_do": "D5 là mục mềm; câu 7-10 hỏi địa điểm, nhiễu cùng loại B3 vẫn sai rõ (우체국, 공원, 서점 không bán xăng)."},
+  {"ma_muc": "J1", "cau": 8, "quyet_dinh": "chấp nhận", "ly_do": "Chỉ giống ở đáp án 주유소 và từ 기름; lời thoại và tình huống khác (đỗ xe, hỏi lượng đổ), điểm nội dung chỉ 0.21; địa điểm là loại câu hữu hạn ở TOPIK I."},
+  {"ma_muc": "J1", "cau": 9, "quyet_dinh": "sửa", "ly_do": "Cùng tình huống giặt quần, gần như trùng nguyên văn câu 7 PBT-T1-0021; xuất hiện ở bốn đề cũ. Cần đổi địa điểm hoặc tình huống như đã nêu ở mục lỗi."},
+  {"ma_muc": "J1", "cau": 9, "quyet_dinh": "sửa", "ly_do": "Cùng mẫu với câu 8 PBT-T1-0003 (바지 빨아 주세요 -> 세탁소); xử lý chung bằng việc viết lại câu 9."},
+  {"ma_muc": "J1", "cau": 9, "quyet_dinh": "sửa", "ly_do": "Cùng mẫu với câu 9 PBT-T1-0018 (세탁 맡기기 -> 세탁소); xử lý chung bằng việc viết lại câu 9."},
+  {"ma_muc": "J1", "cau": 9, "quyet_dinh": "sửa", "ly_do": "Cùng mẫu với câu 9 PBT-T1-0038; xử lý chung bằng việc viết lại câu 9."},
+  {"ma_muc": "J1", "cau": 12, "quyet_dinh": "chấp nhận", "ly_do": "Đề cũ (câu 11 PBT-T1-0003) hỏi hôm nay là thứ mấy, câu này nói lịch học theo thứ; chỉ chung phạm trù 요일, điểm nội dung 0.17."},
+  {"ma_muc": "J1", "cau": 12, "quyet_dinh": "chấp nhận", "ly_do": "Phạm trù 요일 lặp lại với câu 14 PBT-T1-0035 nhưng lời thoại khác; câu phạm trù của TOPIK I có ít chủ đề nên lặp phạm trù là khó tránh, nội dung khác."},
+  {"ma_muc": "D5", "cau": 13, "quyet_dinh": "chấp nhận", "ly_do": "D5 là mục mềm; nhiễu 방학, 날씨, 시간 đều sai rõ so với hỏi đường."},
+  {"ma_muc": "D5", "cau": 14, "quyet_dinh": "chấp nhận", "ly_do": "D5 là mục mềm; nhiễu 운동, 직업, 가족 sai rõ, đáp án 음식 duy nhất."},
+  {"ma_muc": "J1", "cau": 14, "quyet_dinh": "chấp nhận", "ly_do": "Cùng phạm trù 음식 với câu 11 PBT-T1-0002 nhưng nội dung khác (khẩu vị cay/ngọt vs món cụ thể), điểm nội dung 0.18."},
+  {"ma_muc": "J1", "cau": 14, "quyet_dinh": "chấp nhận", "ly_do": "Câu 14 PBT-T1-0009 cùng khuôn 'tôi thích X / tôi ăn Y' nhưng khác từ khóa (매운/단 vs 김밥/라면); chấp nhận được, điểm nội dung 0.33."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

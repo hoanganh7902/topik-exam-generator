@@ -1,0 +1,46 @@
+{
+ "da_kiem": [
+  10,
+  19,
+  23,
+  27,
+  28,
+  31,
+  35,
+  51,
+  52,
+  57,
+  62,
+  65,
+  66
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 10,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng lý do với mục J1 trên (trùng ý với câu 7 PBT-T1-0015); một lần viết lại câu 10 xử lý cả hai, đồng thời giải quyết A3 của ① 시장 ở trên. / Cùng lý do với mục trên, trùng ý với câu 7 của PBT-T1-0015 (điểm 0.69); viết lại câu 10 bằng tình huống khác hẳn một lần là xử lý được cả hai cảnh báo và cả nghi ngờ A3 của 시장.",
+   "sua": "Cùng lý do với mục J1 trên (trùng ý với câu 7 PBT-T1-0015); một lần viết lại câu 10 xử lý cả hai, đồng thời giải quyết A3 của ① 시장 ở trên. / Cùng lý do với mục trên, trùng ý với câu 7 của PBT-T1-0015 (điểm 0.69); viết lại câu 10 bằng tình huống khác hẳn một lần là xử lý được cả hai cảnh báo và cả nghi ngờ A3 của 시장."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 10,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Hội thoại chỉ có '이 꽃 주세요' nên ① 시장 cũng bán hoa được (chính nhãn nhiễu ghi 'cũng có thể bán hoa'); ③ 꽃집 là đáp án hợp lý nhất nhưng ① bảo vệ được phần nào. [A và B cùng nêu]",
+   "sua": "Khi viết lại câu 10 (xem quyết định J1), chọn tình huống mà chỉ một nơi hợp lý, hoặc thay phương án ① 시장 bằng nơi không bán hàng hóa liên quan."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "A3",
+   "cau": 33,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nội dung chỉ nói viết thư và gửi ở bưu điện; không có từ nào về quà tặng, nên ① 선물 không có căn cứ trong đoạn. Từ khóa 편지 lặp lại, chủ đề là thư; đáp án ② duy nhất. / Đoạn văn lặp trực tiếp 편지 (편지를 씁니다), chủ đề rõ là thư; 선물 không có căn cứ nào trong văn bản (không có 주다, 생일...), nên không bảo vệ được là đáp án thứ hai."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-04",
+  "ket_luan": "không đạt"
+ }
+}

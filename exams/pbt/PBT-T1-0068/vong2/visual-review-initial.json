@@ -1,0 +1,11 @@
+{
+  "exam": "PBT-T1-0068",
+  "status": "FAIL",
+  "reviewer": "Codex primary; actual view_image of all8 scene images",
+  "checked_at": "2026-12-11T00:07:16+07:00",
+  "viewed_images": ["15_1.png", "15_2.png", "15_3.png", "15_4.png", "16_1.png", "16_2.png", "16_3.png", "16_4.png"],
+  "issues": ["Question15: images1/2 pink shirt while3/4 navy shirt; image1 dark trousers while2/3/4 beige. Same clothing required across four pictures."],
+  "passing_checks": ["Question16: same man light shirt and woman dark shirt; only option3 matches man collecting leaves and woman putting them into bag. Other options reverse roles or water tree."],
+  "pdf_review": "not started",
+  "action": "Finalcontentrepair3 clarifies exact shared navy shirt and beige trousers in q15 image script; all4 independent roles must recheck15 before regenerated media and full final visual proof."
+}

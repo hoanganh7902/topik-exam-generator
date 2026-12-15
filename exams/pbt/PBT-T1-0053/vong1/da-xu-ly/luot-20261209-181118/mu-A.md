@@ -1,0 +1,1 @@
+Đọc mù 1–30: C18 đáp án ④ 여자가 만든 모자를 쓸 것입니다 là mệnh đề chỉ người đội không có chủ ngữ tường minh nhưng chủ ngữ nữ suy ra được, không sai rõ. C21 타던 là hồi tưởng hành động cũ, cần chú ý phạm vi cấp 2; không xác định vượt cấp chỉ từ dạng từ. C15 brief nhân vật ghi nam nhưng cảnh và chi tiết có nữ nhất quán cả bốn, có thể dựng được. Không thấy lỗi cứng mới chắc chắn.

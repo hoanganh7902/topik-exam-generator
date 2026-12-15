@@ -1,0 +1,356 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "loi": [
+    {
+      "ma_muc": "A2",
+      "cau": 34,
+      "muc": "CHẶN",
+      "mo_ta": "Ngoài ② 교환합니다, ① 신습니다 cũng bảo vệ được: «신발이 작습니다. 큰 것으로 신습니다.» có nghĩa đôi giày nhỏ nên mang loại lớn. Đoạn không nói đang ở cửa hàng hay bắt buộc đổi trả; lý do «không thay đôi nhỏ bằng đôi lớn» chưa loại được ①.",
+      "sua": "Thay nhiễu ① bằng động từ không thể điền hợp nghĩa vào «큰 것으로», hoặc thêm dữ kiện buộc thực hiện đổi hàng; giữ ② là đáp án duy nhất."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 50,
+      "muc": "CHẶN",
+      "mo_ta": "③ «친구 아들가 옷을 주었습니다» và đáp án ④ «친구 아들는 받은 옷을 입었습니다» dùng sai trợ từ sau phụ âm ㄹ của 아들.",
+      "sua": "Sửa ③ thành «친구 아들이 옷을 주었습니다.» và ④ thành «친구 아들은 받은 옷을 입었습니다.»; kiểm lại tính duy nhất sau sửa."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 15,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② ghi J4 (sai đồ vật), nhưng cả hai tranh đều có cùng áo dài, áo ngắn, hộp và thanh treo; chỉ khác thao tác bỏ/treo.",
+      "sua": "Đổi ② sang J1; nếu cần nhiễu J4 thì thay thật sự một đồ vật trong mô tả, không chỉ đổi nơi đặt áo."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 17,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «오늘 물건을 사러 갑니다» đổi ngày mai thành hôm nay nhưng ghi C2; đó là đổi thời gian C5.",
+      "sua": "Ghi ③ C5; giữ các nhãn khác nếu đúng cơ chế của từng phần."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 18,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «두 개» đổi số lượng nhưng ghi C2; ④ «다음 주에 의자를 안 씁니다» trái lời vẫn phải dùng nhưng ghi C4 (không được nhắc).",
+      "sua": "Đổi ③ sang C5 và ④ sang C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 19,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «하루 세 번», ④ «내일부터» lần lượt đổi số lần và ngày bắt đầu nhưng đều ghi C2.",
+      "sua": "Đổi hai nhãn này sang C5 (đổi số liệu/thời gian)."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 20,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «혼자만 나올 수 있습니다» đảo quy định ít nhất hai người nhưng ghi C4; ④ thêm việc dạy hát nhưng phần thêm ghi C5.",
+      "sua": "Ghi ② C3; mô tả phần việc dạy hát không có trong đoạn bằng C4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 21,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «주말에 산 입구까지 갑니다» trái lời không tới cửa núi nhưng ghi C4; ④ đổi nơi gặp từ cửa núi sang bến cuối nhưng ghi C2.",
+      "sua": "Đổi ② sang C3 và ④ sang C5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 22,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «비슷한 사진도 인터넷에 올려야 합니다» trái quan điểm nữ nhưng ghi D1 (chi tiết đúng không phải ý chính).",
+      "sua": "Ghi ③ D3; ② khuyên chụp nhiều là suy sai từ số ảnh nên có thể ghi D5 thay vì D2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 23,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «손님에게 같은 그릇을 줘야 합니다» thể hiện ý nam, nhưng ghi D3 (trái quan điểm) thay vì nhãn dành cho ý nhân vật khác.",
+      "sua": "Ghi ① D2; ③ đặt đồ ăn ngoài là suy diễn không có trong thoại, cần mô tả đúng cơ chế thay vì ghi D2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 24,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «직접 운전해야 합니다» trái quan điểm nữ nhưng ghi D1; ② tự đổi giờ không phải ý một người nói khác nhưng ghi D2; ③ tìm đường trước không phải một phát biểu của nam.",
+      "sua": "Ghi ① D3; diễn giải ②③ theo D5 nếu giữ các nhiễu suy từ từ khóa 시간/길."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 25,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① ghi E2 nhưng không có nhân vật khác muốn dạy vẽ; ④ tìm nhân viên không phải mục đích gần nghĩa khác loại văn bản E4.",
+      "sua": "Với các nhiễu hiện có, ghi E1 cho mục đích khác nội dung; muốn giữ E2/E4 thì phải tạo đúng cơ chế tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 26,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «사람마다» thay «가족마다» là đổi đơn vị/đối tượng nhưng ghi C2; ④ bắt buộc mang tranh hôm nay trái quyền để lại nhưng ghi C5.",
+      "sua": "Đổi ② sang C5 và ④ sang C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 29,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① sửa hành lý không phải mục đích của nhân vật khác E2; ③ mua vé không phải hệ quả E3; ④ dạy cách dùng là việc của nam chứ không phải mục đích nữ.",
+      "sua": "Ghi ①③ E1 (mục đích khác); ghi ④ E2 (mục đích/hành động của người khác)."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 30,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① thuê ghế nhẹ nhất trái lựa chọn ghế thoải mái nhưng ghi C4; ④ quá to không lên xe được trái lời gấp nhỏ hơn túi nhưng ghi C2.",
+      "sua": "Đổi ①④ sang C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 43,
+      "muc": "GHI CHÚ",
+      "mo_ta": "④ «집에서 노래하는 것을 싫어합니다» được giải thích là suy diễn nhưng ghi C5 (đổi số liệu/thời gian/địa điểm/đối tượng), không phải nhãn suy diễn.",
+      "sua": "Ghi C7 cho suy diễn không được hỗ trợ về việc thích hát ở nhà; không coi «자주 부릅니다» là chứng cứ tuyệt đối về mọi địa điểm."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 44,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① đổi buổi tối thành sáng ghi C2; ② miễn phí thành phải trả tiền ghi C4; ③ đổi sáng nay thành tối qua ghi C3.",
+      "sua": "Ghi ①③ C5 và ② C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 45,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ «오늘 아침에 고장이 났습니다» được mô tả là đổi thời điểm nhưng ghi C2.",
+      "sua": "Nếu giữ cách giải thích đổi thời điểm, dùng C5; lưu ý đoạn chỉ nêu thời điểm sửa, không trực tiếp nêu thời điểm hỏng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 46,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② muốn học việc từ anh không phải ý của người khác nhưng ghi D2; ③ muốn đi nước ngoài không phải chi tiết đúng của đoạn nhưng ghi D1.",
+      "sua": "Thiết kế lại nhiễu theo đúng họ D, hoặc mô tả rõ suy diễn sai từ từ khóa 멀리/일 và dùng D5 khi phù hợp."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 47,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ muốn mua bàn mới không phải ý của nhân vật khác nhưng ghi D2; ④ tặng hoa bạn không phải quan điểm đối lập nhưng ghi D3.",
+      "sua": "Nếu giữ nội dung, giải thích hai phương án theo D5 (dùng từ khóa để suy ra mong muốn không có)."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 48,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① muốn đồ rẻ thật nhiều trái quan điểm chọn đồ bền nhưng ghi D1; ② chọn nhanh trái việc suy nghĩ lâu nhưng ghi D2.",
+      "sua": "Đổi ①② sang D3; ④ đổi đồ thường xuyên cũng đối lập ưu tiên dùng lâu, nên D3 rõ hơn D4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 49,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «듣지만» sai quan hệ đối lập nhưng ghi F1; ③ «들으려고» bị loại vì quan hệ mục đích không khớp chứ không sai hình thái F2.",
+      "sua": "Ghi ②③ F3 nếu giữ lập luận hiện tại; ④ F3 có thể giữ."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 50,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① thêm đi mua áo mới nhưng ghi C5; ② trái lời giữ áo nhưng ghi C4.",
+      "sua": "Ghi ① C4 (không được nhắc) và ② C3 (trái nội dung)."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 51,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «하지만» bị loại vì quan hệ đối lập không khớp nhưng ghi F1; ③ «그러면» được giải thích «không phải lựa chọn» và ghi F2, trong khi đây là liên từ điều kiện/kết quả chứ không phải hình thái sai.",
+      "sua": "Ghi ②③ F3 và giải thích đúng quan hệ logic không phù hợp; không mô tả 그러면 là từ chỉ lựa chọn."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 53,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «가게에서 바로 나가자» và ③ «주인의 말을 못 듣자» đều đúng dạng nối nhưng không khớp mạch kể; nhãn F2/F1 hiện tại không phản ánh quan hệ logic đó.",
+      "sua": "Ghi cơ chế F3 hoặc F7 tương ứng với mệnh đề mâu thuẫn phần sau, không gọi ① là lỗi hình thức."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 54,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① đổi chủ nhật thành sáng ngày thường nhưng ghi C2.",
+      "sua": "Ghi ① C5; ②③ C3 có thể giữ vì trái thông tin lần đầu/dự định."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 55,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① «그리지만» sai quan hệ đối lập nhưng ghi F1; ③ «그리기 전에» bị loại theo quan hệ thời gian chứ không vì dạng chia sai F2.",
+      "sua": "Đổi nhãn ①③ sang F3 nếu giữ cách lý giải hiện tại."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 56,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① bắt buộc vẽ như ảnh ghi C4, ② cấm viết chữ ghi C5: cả hai đều trái phát biểu trực tiếp trong đoạn.",
+      "sua": "Ghi ①② C3; ③ đổi quy định số lượng có thể dùng C5 thay vì C2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 57,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Dòng giải thích dùng «tiền ngữ 그 화분» nhưng câu (가) thực tế là «그런데 이름이 없어 어떤 꽃이 필지 몰랐습니다», không chứa 그 화분. Nhãn G2 cho ① cũng không đúng định nghĩa đặt câu có liên từ/đại từ ở đầu.",
+      "sua": "Bỏ viện dẫn cụm không có; giải thích dựa trên 그런데, việc nhận chậu trước khi nở và cuộc gọi trước câu (라); gán nhãn theo mạch thời gian thực tế."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 58,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② bắt đầu bằng (나), nhưng ghi G2 (đặt câu có liên từ/đại từ ở đầu); ③ bắt đầu bằng (라), nhưng ghi G1 trong khi không phải đổi một cặp liền kề của đáp án.",
+      "sua": "Mô tả ② bằng G4/G3 theo mạch trả chìa trước xác minh; ③ theo mạch thời gian sai; tránh viện dẫn nhãn không đúng định nghĩa."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 60,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② đổi mong muốn tóc ngắn thành tóc dài ghi C4 (không nhắc); ③ nói lần đầu hai bên bằng nhau ghi C2 dù trái lời một bên dài.",
+      "sua": "Đổi ②③ sang C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 62,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① đổi hai ô thành một ô ghi C2; ③ đổi hôm sau thành một tuần sau ghi C3; ④ trái cảm giác khó nói chuyện ban đầu ghi C4.",
+      "sua": "Đổi ①③ sang C5 và ④ sang C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 63,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① tìm người chụp ảnh ghi E2 nhưng không phải mục đích của nhân vật khác; ④ mời gia đình tới sự kiện ghi E4 nhưng không gần nghĩa với thu ảnh làm sách.",
+      "sua": "Ghi E1 cho mục đích khác nếu giữ nội dung, hoặc thay nội dung nhiễu để đúng E2/E4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 64,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① đổi một ảnh thành hai ảnh ghi C2; ④ bắt buộc ghi tên trái thông báo không cần ghi nhưng ghi C4.",
+      "sua": "Đổi ① sang C5 và ④ sang C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 65,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② «쓰고 싶지만» sai quan hệ đối lập nhưng ghi F3 phù hợp; riêng ③ «쓰기도 전에» bị loại vì quan hệ thời gian, không phải lỗi hình thức F2.",
+      "sua": "Đổi ③ sang F3; rà ④ theo cùng tiêu chí quan hệ nguyên nhân thay vì gán cơ học F1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 66,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② cho ăn tùy ý và ④ không cần ghi ngày đều trái lời khuyên/quy định nhưng ghi C4; ③ cùng hộp là cùng chủ được mô tả là suy diễn nhưng ghi C5.",
+      "sua": "Đổi ②④ sang C3 và ③ sang C7."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 67,
+      "muc": "GHI CHÚ",
+      "mo_ta": "①③ đều chỉ thời điểm trước khi dán nhưng ghi F1/F2 dù lý do loại là quan hệ thời gian không khớp kết quả nhận kính.",
+      "sua": "Ghi F3 cho lỗi logic này; nếu muốn nhiều cơ chế nhiễu thì đổi một phương án, không chỉ đổi nhãn."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 68,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① dán to một chỗ trái khuyến nghị nhiều chỗ ghi C2; ② chim luôn thấy kính trái nội dung ghi C4.",
+      "sua": "Đổi ①② sang C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 69,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① 그래서 và ③ 그리고 bị loại vì quan hệ liên kết không phù hợp, nhưng ghi F1/F2; không có lỗi hình thức trong 그리고.",
+      "sua": "Ghi F3 cho cơ chế liên kết; nếu cần nhiều họ nhiễu thì thay nội dung chứ không đổi tên nhãn tùy ý."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 70,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① đổi địa điểm từ cùng một nhà thành mỗi năm nhà khác ghi C2; ② cây nhỏ dần trái cây lớn lên ghi C4.",
+      "sua": "Đổi ① sang C5 và ② sang C3."
+    }
+  ]
+}

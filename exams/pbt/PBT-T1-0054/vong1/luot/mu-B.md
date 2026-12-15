@@ -1,0 +1,1 @@
+Đọc mù lượt sửa câu8,63 và nhóm chung trong de-trich. Câu8 mượn sách bằng thẻ hội viên xác định 도서관, không có nhiễu thứ hai theo ngữ cảnh sơ cấp. Câu63 thông báo đổi giờ học thứ ba tuần tới nên② duy nhất; lớp không đổi, các ngày khác không đổi. Không phát hiện lỗi cứng mới.

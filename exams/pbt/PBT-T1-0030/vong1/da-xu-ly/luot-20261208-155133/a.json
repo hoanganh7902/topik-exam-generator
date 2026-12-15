@@ -1,0 +1,15 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"B1","cau":17,"muc":"CẢNH BÁO","mo_ta":"Nam nói \"손님이 오시기 때문이에요\": mẫu -기 때문이에요 thường xếp cấp 3, nghi vượt cấp 1-2. Thêm nữa 삼 번/사 번 và 열 시/열한 시 gần âm nhau nên dễ nghe nhầm khi chỉ nghe.","sua":"Đổi sang mẫu cấp 2, ví dụ \"손님이 오시니까 사 번 회의실로 바뀌었어요\" hoặc \"손님이 오셔서 사 번 회의실로 바뀌었어요\"."},
+  {"ma_muc":"A7","cau":27,"muc":"GHI CHÚ","mo_ta":"Nữ hỏi \"친구 생일이 다음 주예요?\" rồi tự nói tiếp \"그럼 비행기가 좋겠어요\" mà không chờ nam trả lời, hội thoại gượng.","sua":"Bỏ câu hỏi, ví dụ \"친구 생일이 다음 주면 비행기가 좋겠어요.\"."},
+  {"ma_muc":"A7","cau":25,"muc":"GHI CHÚ","mo_ta":"\"기계 고장으로\" dùng cho tàu điện ngầm không tự nhiên; \"기계가 고쳐지면\" cũng vậy.","sua":"Đổi thành \"고장으로\" và \"고쳐지면\"."},
+  {"ma_muc":"A7","cau":6,"muc":"GHI CHÚ","mo_ta":"Đáp án ④ \"네, 지금 바로 해 드릴게요\" mơ hồ khi đáp lời nhờ khiêng đồ.","sua":"Đổi thành \"네, 지금 바로 옮겨 드릴게요.\"."},
+  {"ma_muc":"A7","cau":23,"muc":"GHI CHÚ","mo_ta":"\"잘 지키지 않아요\" và \"더 잘 지킬 거예요\" thiếu tân ngữ của 지키다.","sua":"Thêm tân ngữ, ví dụ \"천천히 가는 것을 잘 지키지 않아요\"."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":7,"quyet_dinh":"sửa","ly_do":"Đã đối chiếu: PBT-T1-0014 câu 10 dùng đúng \"의사 선생님을 만나고 싶어요\" và PBT-T1-0036 câu 9 cũng đáp 병원 qua \"의사 선생님\" + \"이쪽에서 기다리세요\". Cùng tình huống, cùng manh mối và cùng đáp án.","sua":"Đổi địa điểm đáp án và manh mối, ví dụ đáp án 우체국 với lời thoại \"이 편지를 일본에 보내고 싶어요\" / \"네, 이쪽에서 무게를 재 주세요\", rồi chỉnh phương án nhiễu cho khớp."},
+  {"ma_muc":"J1","cau":7,"quyet_dinh":"sửa","ly_do":"Cùng cảnh báo với dòng trên (so với PBT-T1-0036 câu 9): hai đề đều là bệnh viện với manh mối \"의사 선생님\" cộng \"이쪽에서 기다리세요\".","sua":"Sửa như dòng trên, đổi hẳn địa điểm và manh mối."},
+  {"ma_muc":"J1","cau":10,"quyet_dinh":"sửa","ly_do":"PBT-T1-0031 câu 7 cũng là hỏi tầng bán đồ (\"아이 신발은 몇 층에 있어요?\" / \"사 층이에요\") để suy ra cửa hàng nhiều tầng. Cùng tình huống và cùng cách suy luận, chỉ đổi mặt hàng và số tầng.","sua":"Đổi địa điểm và manh mối, ví dụ đáp án 은행 với \"번호표를 뽑고 기다리세요\" hoặc 도서관 với \"책을 빌리고 싶어요\", rồi chỉnh phương án nhiễu."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"PBT-T1-0023 câu 11 cùng nhóm chủ đề du lịch/휴가 với manh mối \"비행기\"; câu này cũng đáp 여행 với \"비행기 표\". Ý khá gần dù lời khác.","sua":"Đổi chủ đề đáp án sang phạm trù khác chưa dùng, ví dụ 요리 với \"계란을 삶았어요\" / \"저는 국을 끓였어요\", rồi chỉnh phương án nhiễu (bỏ 장소 nếu không còn chi tiết nơi chốn)."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

@@ -1,0 +1,1 @@
+Đã đọc mù câu 31–70 và toàn bộ đoạn chung. Không phát hiện lỗi cứng chắc chắn về đáp án, ngữ pháp hay dữ kiện. Câu 69 놓아도 phù hợp ý vượt nỗi sợ buông tay; không tự động coi vĩ tố khác là đáp án đồng hạng khi quan hệ ý kém phù hợp. Không nêu lại góp ý mềm.

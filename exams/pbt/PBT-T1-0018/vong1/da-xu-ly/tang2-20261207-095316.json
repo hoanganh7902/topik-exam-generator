@@ -1,0 +1,175 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A8",
+   "cau": 34,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Logic nội tại: \"우산이 없습니다. 제가 친구( ) 우산을 줍니다.\" Câu đầu nói (người nói) không có ô, câu sau lại đưa ô cho bạn: mâu thuẫn; người học dễ hiểu \"우산이 없다\" là của người nói. Đáp án 에게 vẫn xác định được.",
+   "sua": "Bỏ câu đầu hoặc đổi thành tình huống rõ chủ ngữ, ví dụ \"오늘은 비가 옵니다. 제가 친구( ) 우산을 줍니다.\""
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 45,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu cuối \"그래서 따뜻한 차를 만들어 주었습니다.\" lược chủ ngữ, ngay sau câu có chủ đề \"동생은 ...\". Phương án ② \"동생이 저에게 차를 만들어 주었습니다\" có thể bị hiểu là khớp (chủ đề 동생 kéo sang câu sau); đáp án ③ chỉ suy ra bằng logic (em bị đau họng nên mình pha trà).",
+   "sua": "Thêm chủ ngữ ở câu cuối: \"그래서 저는 따뜻한 차를 만들어 주었습니다.\""
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 50,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ② của câu 50 \"불을 켜도 길이 무서웠습니다\" chứa nguyên từ \"무서웠습니다\" là đáp án của câu 49, nên người làm bài nhìn câu 50 là suy ra được đáp án câu 49 (D7).",
+   "sua": "Đổi nhiễu ② của câu 50 sang ý khác không dùng \"무서웠\", ví dụ \"불을 켜서 길이 밝아졌지만 혼자 타는 것은 힘듭니다\" hoặc \"자전거에 불이 없어서 길이 어두웠습니다\"."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 53,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Chỗ trống ㉠ giữa \"바다가 파랗게 보였습니다. ( ㉠ ) 점심을 먹을 때 갑자기 비가 왔습니다.\" Phương án ② \"그리고\" vẫn đặt được (liệt kê/nối tiếp), chỉ \"갑자기\" gợi đối lập, nên có thể bảo vệ như đáp án thứ hai.",
+   "sua": "Thay ② \"그리고\" bằng liên từ không đặt được ở đây, ví dụ \"그러니까\" hoặc \"그래도\" (kiểm lại không tạo đáp án thứ hai)."
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 56,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đáp án ② \"날씨가 추워지면 해의 빛이 적어집니다\" tạo quan hệ nhân quả sai thực tế (lạnh làm ánh nắng ít đi). Đoạn văn chỉ nói song song \"날씨가 추워지고 해의 빛이 적어집니다\". Đáp án đúng nên là câu không dạy sai kiến thức. Ghi chú thêm (câu 55-56): \"잎 안에 있는 노란색과 빨간색이 보이기 시작합니다\" hơi đơn giản hóa (màu đỏ phần lớn được tạo ra vào mùa thu).",
+   "sua": "Đổi ② thành \"가을에는 해의 빛이 적어집니다.\" (bám đúng câu 4) và sửa đoạn văn chỉ nói màu vàng: \"그때 잎 안에 있는 노란색이 보이기 시작합니다.\" nếu cần."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 57,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "(가) \"아버지와 자전거를 배웠습니다\": với 배우다 phải dùng người dạy là \"께/에게\"; \"와\" nghĩa là học cùng với bố, không khớp (라) \"아버지께서 뒤에서 잡아 주셔서\" (bố dạy). Dạy người học cách diễn đạt dễ hiểu sai.",
+   "sua": "Sửa (가): \"열 살 때 저는 아버지께 자전거를 배웠습니다.\" (kiểm lại thứ tự vẫn xác định được)."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 8,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Hội thoại \"저는 매일 여기에서 운동해요. / 저도요. 기계가 많아서 좋아요.\": phương án ① 공원 vẫn bảo vệ được vì công viên ở Hàn có nhiều dụng cụ tập (운동 기구), từ khóa duy nhất là \"기계\" không loại hẳn được công viên.",
+   "sua": "Thêm chi tiết trong nhà vào hội thoại, ví dụ \"비가 와도 운동할 수 있어서 좋아요\", hoặc thay nhiễu ① 공원 bằng địa điểm khác."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 10,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"이 물이 깊어요? ... 천천히 들어가세요\": ③ 목욕탕 cũng đặt được (nước nóng, bồn sâu), dù \"깊어요\" nghiêng về 수영장.",
+   "sua": "Có thể thêm \"수영 모자를 쓰세요\" hoặc thay nhiễu ③ 목욕탕 bằng nơi chắc chắn sai."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 14,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"저는 매일 저녁에 걸어요. / 저는 아침에 달려요.\": ① 취미 là khái niệm chồng với 운동, hội thoại không có từ nào loại trừ 취미.",
+   "sua": "Thay ① 취미 bằng phạm trù xa hơn (ví dụ 날씨 đã dùng, có thể dùng 시간/장소)."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 38,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Nhãn nhiễu ② \"tha động từ, sai hình thức\" không chính xác: 내리다 cũng là tự động từ (\"십 층에서 내립니다\"); sai ở nghĩa (đi xuống, không đi với 계단으로 lên 십 층). Ngoài ra \"엘리베이터가 고장입니다\" nghe kém tự nhiên hơn \"고장 났습니다\".",
+   "sua": "Sửa nhãn thành F1/F6 (nghĩa ngược) và cân nhắc \"엘리베이터가 고장 났습니다\" nếu còn trong trần ngữ pháp."
+  },
+  {
+   "ma_muc": "H4",
+   "cau": 16,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Tranh 16_4 mô tả \"물병과 모자는 보이지 않는다\": nếu đồ đã nằm trong ba lô đeo trên lưng thì người xem có thể hiểu là đã đóng gói xong (cả nước và mũ), mơ hồ so với tranh đáp án.",
+   "sua": "Mô tả rõ ba lô xẹp/trống hoặc để nước và mũ nằm ở chỗ khác, chỉ đổi hành động (đi giày)."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 6,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Nhiễu ② \"천만에요\" và ③ \"잘 다녀오세요\" của câu 6 trùng hệt nhiễu ②③ của câu 5 (cùng nhóm 5-6, cùng cơ chế A4), người làm bài loại được theo mẹo.",
+   "sua": "Đổi một trong hai nhiễu của câu 6 sang câu khác (ví dụ \"어서 오세요\")."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 63,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Câu 63 (thông báo dọn bờ biển: 9 giờ sáng, găng tay có sẵn, ăn trưa cùng, đăng ký) và câu 25-26 (thông báo dọn công viên: 9 giờ sáng, găng tay do công viên chuẩn bị, ăn trưa cùng, đăng ký) gần như cùng mô-típ và cùng đáp án \"tìm người cùng dọn dẹp\".",
+   "sua": "Đổi mục đích của một trong hai (ví dụ câu 63 thành thông báo họp mặt khác)."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 1,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Từ khóa 자전거 lặp ở câu 1, 15, 39, 49-50, 57; nhóm phạm trù trùng giữa Nghe và Đọc (11 직업 / 31 직업; 13 교통 / 33 교통); câu 1 và 4 cùng khuôn \"이 N은 언제 V어요?\" với nhiễu \"어제 ...\" giống nhau.",
+   "sua": "Nếu có lượt sửa, đổi vật/đề tài ở một số câu để giảm lặp."
+  }
+ ],
+ "quyet_dinh": []
+}

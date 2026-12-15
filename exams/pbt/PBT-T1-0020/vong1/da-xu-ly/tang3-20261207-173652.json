@@ -1,0 +1,29 @@
+{
+ "da_kiem": [
+  12,
+  25,
+  26
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Nội dung 'nhà có hai phòng, nhà to và sạch' với đáp án 집 là tình huống rất phổ biến, điểm giống 0.66 với câu 14 đề PBT-T1-0005 nên đáng ngại trùng ý. Sửa: đổi sang phạm trù và thông tin khác, ví dụ hội thoại về 가족 hoặc 취미 với chi tiết khác hẳn (cùng 해요체, vẫn dễ), kèm nhiễu mới và cập nhật 'Phạm trù'; nếu muốn giữ chủ đề nhà thì đổi thông tin cần nghe (ví dụ nói về 이사/위치) và đáp án đúng khác 집. / Hội thoại 'phòng/nhà rộng sạch' → đáp án 집 là mẫu rất chung, dễ trùng ý với câu 14 của PBT-T1-0005; nên đổi tình huống và đáp án đúng. Đề xuất: đổi nội dung thành chủ đề khác, ví dụ nam: '저는 토요일에 수영을 해요.' nữ: '저는 일요일에 축구를 해요.' với đáp án ④ 운동 (giữ vị trí ④; nhiễu dùng chiến lược khác nhau, ví dụ ① 날씨, ② 요일 (chi tiết phụ), ③ 이름), và sửa nhãn Nhiễu/Phạm trù cho khớp.",
+   "sua": "Nội dung 'nhà có hai phòng, nhà to và sạch' với đáp án 집 là tình huống rất phổ biến, điểm giống 0.66 với câu 14 đề PBT-T1-0005 nên đáng ngại trùng ý. Sửa: đổi sang phạm trù và thông tin khác, ví dụ hội thoại về 가족 hoặc 취미 với chi tiết khác hẳn (cùng 해요체, vẫn dễ), kèm nhiễu mới và cập nhật 'Phạm trù'; nếu muốn giữ chủ đề nhà thì đổi thông tin cần nghe (ví dụ nói về 이사/위치) và đáp án đúng khác 집. / Hội thoại 'phòng/nhà rộng sạch' → đáp án 집 là mẫu rất chung, dễ trùng ý với câu 14 của PBT-T1-0005; nên đổi tình huống và đáp án đúng. Đề xuất: đổi nội dung thành chủ đề khác, ví dụ nam: '저는 토요일에 수영을 해요.' nữ: '저는 일요일에 축구를 해요.' với đáp án ④ 운동 (giữ vị trí ④; nhiễu dùng chiến lược khác nhau, ví dụ ① 날씨, ② 요일 (chi tiết phụ), ③ 이름), và sửa nhãn Nhiễu/Phạm trù cho khớp."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D5",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mục mềm (chất lượng nhiễu), chỉ ghi nhận. Ba nhiễu 이름/요일/학교 đều sai rõ so với nội dung nói về nhà (방, 크고 깨끗해요), không có phương án thứ hai bảo vệ được. / D5 là mục mềm; ba nhiễu 이름/요일/학교 đều là phạm trù sai rõ, không phương án nào bảo vệ được cho nội dung 'nhà'. Câu mức dễ nên dùng cùng chiến lược là chấp nhận được."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-07",
+  "ket_luan": "không đạt"
+ }
+}

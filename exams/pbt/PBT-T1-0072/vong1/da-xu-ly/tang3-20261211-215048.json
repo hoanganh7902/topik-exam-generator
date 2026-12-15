@@ -1,0 +1,27 @@
+{
+ "da_kiem": [
+  52,
+  53,
+  54
+ ],
+ "loi": [],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B5",
+   "cau": 52,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi bị bắt là '내용인지' trong câu lệnh cố định '무엇에 대한 내용인지 맞는 것을 고르십시오.', không phải cấu trúc được đưa thêm vào đoạn đọc hay đáp án. Câu lệnh chuẩn phải giữ nguyên theo design-guide; nội dung thực tế chỉ yêu cầu hiểu cách chọn chỗ ngồi với các cấu trúc sơ cấp. Không có căn cứ yêu cầu sửa câu lệnh này. / 무엇에 대한 내용인지 맞는 것을 고르십시오. là câu lệnh cố định của dạng bài TOPIK, phải giữ nguyên văn; mẫu -ㄴ지 nằm trong phần hướng dẫn chứ không phải ngữ liệu người học cần dùng để giải câu."
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phần trùng được chỉ ra chỉ là câu lệnh khuôn '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.', dùng để yêu cầu chọn từ điền chỗ trống. Đây không phải đoạn kể chuyện, dữ kiện hay phương án nội dung chép giáo trình. Riêng cảnh báo này không cho thấy sao chép nội dung bài và không cần đổi câu lệnh chuẩn. / ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. là câu lệnh chuẩn cố định của dạng điền chỗ trống, không phải nội dung tình huống chép lại từ giáo trình; việc trùng câu lệnh không làm trùng câu hỏi."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-11",
+  "ket_luan": "đạt"
+ }
+}

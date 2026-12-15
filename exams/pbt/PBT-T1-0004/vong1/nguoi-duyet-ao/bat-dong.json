@@ -1,0 +1,28 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "H2",
+  "cau": 15,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "H2",
+   "cau": 15,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Tranh ④: chàng trai đã đi giày, ô xanh navy vẫn cắm trong giá phía sau. Lời thoại \"신발도 신었고 우산도 있어요\" có thể bị hiểu là \"ô có ở đó\", nên ④ hơi gần ①. Ngoài ra chi tiết giày hay tất ở ảnh 715x475 px dễ mờ, mà đó là chi tiết phân biệt ① với ②③.",
+   "sua": "Ở tranh ④ bỏ hẳn chiếc ô khỏi khung hình (giá cắm ô trống hoặc không thấy), chỉ để cặp đen. Ở tranh ①②③ vẽ giày và tất rõ, to, tương phản với sàn."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B1",
+  "cau": 65,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "B1",
+   "cau": 65,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đoạn dùng chung 65-66 có từ ngoài trần cấp 2 theo vocab_final.tsv: 숨 (cấp 4, \"숨을 쉬면 됩니다\") và 스트레칭 (cấp 4, lặp nhiều lần). Còn có mẫu \"-(으)ㄹ 필요는 없습니다\" hơi cao so với A1-A2, nhưng 필요 có trong kho cấp 1.",
+   "sua": "Thay \"천천히 숨을 쉬면 됩니다\" bằng \"천천히 걸으면 됩니다\" hoặc bỏ cụm này. Nếu giữ 스트레칭 làm chủ đề thì ghi rõ vào báo cáo từ ngoài giáo trình; không để từ này nằm ở phương án đáp án (hiện không nằm)."
+  }
+ }
+]

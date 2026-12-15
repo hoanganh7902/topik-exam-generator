@@ -1,0 +1,38 @@
+{
+ "da_kiem": [
+  11,
+  14,
+  31,
+  32,
+  33,
+  39,
+  49,
+  50
+ ],
+ "loi": [],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J1",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: Hai người nói nơi làm việc (학교/병원) rồi chọn 직업 là khuôn tự nhiên của dạng câu phạm trù ở A1, chỉ giống khuôn chứ không cùng thông tin cụ thể với 0002/0007 (câu này là 가르쳐요 + 일해요 ở hai nơi khác nhau). Đáp án duy nhất, các nhiễu sai xác định được. Mục J không thuộc nhóm cứng nên không có cơ sở chặn, viết lại còn có nguy cơ gây hai đáp án. (A: sửa; B: chấp nhận)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: Hai món ăn (김밥, 라면) -> 음식 là khuôn thường gặp của dạng câu phạm trù ở A1. Trùng tên món với 0002 là giống bề mặt, không làm đáp án sai hay không duy nhất (식당/가게/건강 sai rõ). Không thuộc mục cứng nên chỉ là ghi chú. (A: sửa; B: chấp nhận)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 31,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mục mềm; ba nhiễu 학교, 음악, 여행 đều sai rõ so với 수영, 축구, không có phương án thứ hai bảo vệ được. / Mục mềm (chất lượng nhiễu). Ba nhiễu 학교, 음악, 여행 đều không được nhắc và đều sai rõ; ② 음악 và ④ 여행 không bảo vệ được là phạm trù của 수영, 축구. Không có nguy cơ đáp án thứ hai."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-04",
+  "ket_luan": "đạt"
+ }
+}

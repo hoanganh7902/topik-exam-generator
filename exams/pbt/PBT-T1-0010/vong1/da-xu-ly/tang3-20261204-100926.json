@@ -1,0 +1,42 @@
+{
+ "da_kiem": [
+  5,
+  8,
+  18,
+  27,
+  28,
+  29,
+  30,
+  31,
+  65,
+  66
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 31,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng lý do với dòng trước: trùng với câu 33 của PBT-T1-0008 (cùng cụm 저는 김밥을 좋아합니다, 자주 먹습니다, cùng đáp án 음식). Đổi chủ đề và đáp án như đã nêu. / Điểm giống 0.80 với câu 33 của PBT-T1-0008 và 0.67 với câu 31 của PBT-T1-0004: cùng khuôn hai món ăn -> 음식. Cần đổi tình huống, thông tin và đáp án đúng, ví dụ nội dung về thể thao hoặc quần áo với phạm trù đáp án khác 음식.",
+   "sua": "Cùng lý do với dòng trước: trùng với câu 33 của PBT-T1-0008 (cùng cụm 저는 김밥을 좋아합니다, 자주 먹습니다, cùng đáp án 음식). Đổi chủ đề và đáp án như đã nêu. / Điểm giống 0.80 với câu 33 của PBT-T1-0008 và 0.67 với câu 31 của PBT-T1-0004: cùng khuôn hai món ăn -> 음식. Cần đổi tình huống, thông tin và đáp án đúng, ví dụ nội dung về thể thao hoặc quần áo với phạm trù đáp án khác 음식."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J1",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: Tình huống rút tiền ở ngân hàng là cảnh cơ bản của dạng hỏi địa điểm ở cấp 1–2; lời thoại (오늘 돈을 찾고 싶어요 / 여기에 이름을 써 주세요) và nhiễu (옷 가게, 병원, 식당) của đề này khác câu 9 của PBT-T1-0002, đáp án 은행 duy nhất và rõ. Trùng khuôn chỉ là mục mềm (J4), không chặn; trần từ vựng khiến địa điểm có thể đổi rất hạn chế. (A: sửa; B: chấp nhận)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ giống ở khuôn câu điền liên từ với đáp án 또 và ba nhiễu liên từ; đoạn văn khác hẳn (tự giới thiệu và tiết kiệm điện), vị trí chỗ trống và nội dung nối khác. Đây là dạng câu cố định của đề, điểm giống 0.58 thấp, không phải cùng ý. / Điểm giống chỉ 0.58 (thấp); đoạn văn tự giới thiệu và chỗ trống liên từ 또 khác nội dung với đề PBT-T1-0008, chỉ giống ở dạng câu điền liên từ vốn cố định của đề."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-04",
+  "ket_luan": "không đạt"
+ }
+}

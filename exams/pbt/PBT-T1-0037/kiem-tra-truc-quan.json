@@ -1,0 +1,55 @@
+{
+  "exam_id": "PBT-T1-0037",
+  "rendered_pages": {
+    "total": 20,
+    "reviewed": 20,
+    "de-thi.pdf": 15,
+    "dap-an.pdf": 1,
+    "script-nghe.pdf": 4,
+    "contact_sheets_reviewed": [
+      "sheet-0.jpg",
+      "sheet-1.jpg",
+      "sheet-2.jpg",
+      "sheet-3.jpg",
+      "sheet-4.jpg"
+    ],
+    "method": "Xem từng ảnh bằng tools.view_image; đủ toàn bộ 20 trang. Chữ Hàn đọc được, không thấy cắt chữ, chồng chữ hoặc nội dung vượt lề. Đủ câu 1–70, đáp án 1–70, script 1–30; đoạn đọc chung 59–60 đầy đủ tại đề trang 12. Không thấy nhãn [tranh] hoặc nhãn giữ chỗ trong đề."
+  },
+  "scene_images": {
+    "reviewed": 8,
+    "sheets": [
+      "scene-15.jpg",
+      "scene-16.jpg"
+    ],
+    "question_15": {
+      "matching_options": [
+        3
+      ],
+      "result": "Đúng duy nhất ③: nữ áo trắng đặt chậu hoa cạnh cầu thang, nam áo xanh đứng xem. ① nam bê hoa lên cầu thang; ② nam đặt hoa; ④ nam đặt hộp. Đối chiếu lời nghe và đặc tả de-nhap.md đạt."
+    },
+    "question_16": {
+      "matching_options": [
+        4
+      ],
+      "result": "Đúng duy nhất ④: nữ ngồi ăn, nam đứng ăn. ① nữ đứng/nam ngồi; ② cả hai ngồi; ③ cả hai đứng. Đối chiếu lời nghe và đặc tả de-nhap.md đạt."
+    }
+  },
+  "issues": [
+    {
+      "file": "pdf/script-nghe.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "questions": [
+        26,
+        28,
+        30
+      ],
+      "severity": "GHI CHÚ",
+      "reason": "Có dòng '(đoạn nghe nằm ở tệp của câu đầu nhóm)' dưới câu 26/28 ở trang 3 và câu 30 ở trang 4. Đây là chỉ dẫn có chủ đích để người học dùng audio chung cho cặp 25–26/27–28/29–30, phù hợp script chứa đoạn thoại tại câu đầu nhóm. Không phải ghi chú soạn bị lọt, không gây sai nội dung hoặc mất khả năng dùng đề; không chặn phát hành.",
+      "blocking": false
+    }
+  ],
+  "conclusion": "ĐẠT kiểm tra trực quan: đã xem đủ 20 trang PDF và 8 tranh AI. Không thấy lỗi chữ Hàn, cắt/đè/ngoài lề; đủ số câu, đáp án, script và đoạn chung 59–60. Mỗi câu 15/16 có đúng một tranh khớp. Chỉ dẫn audio chung trong script là ghi chú hữu ích cho người học, không chặn. Không sửa PDF/MD; không kiểm nghe audio."
+}

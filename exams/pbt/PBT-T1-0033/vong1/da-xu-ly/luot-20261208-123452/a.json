@@ -1,0 +1,68 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "loi": [],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B5",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo 1: bản hiện tại đã thay '배운 걸 같이 하면' bằng '학교에서 배운 방법으로 같이 고치면 좋겠어요'; không còn mẫu bị cảnh báo, quan hệ phương tiện rõ."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo 2: bản hiện tại là '필요한 것을 먼저 가져올까요?'; đã bỏ 가져다 드리다, câu hỏi đề nghị với -(으)ㄹ까요 phù hợp sơ cấp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo 3: bản hiện tại dùng '낮은 것으로 바꿀 수 있어요?'; đã bỏ -나요, hỏi khả năng đổi hàng rõ ràng."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo 4: bản hiện tại dùng '가져오셨어요?'; không còn tổ hợp -셨나요, kính ngữ quá khứ ở đây đúng và phù hợp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo 5: bản hiện tại là '밝은 불과 어두운 불을 고를 수 있어요'; đã bỏ -게 하다, diễn đạt lựa chọn hai mức sáng rõ, không tạo đáp án thứ hai."
+    }
+  ],
+  "ket_luan": "đạt"
+}

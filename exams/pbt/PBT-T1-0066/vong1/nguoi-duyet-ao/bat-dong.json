@@ -1,0 +1,28 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 44,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 44,
+   "muc": "CHẶN",
+   "mo_ta": "Câu `동생은 지난달부터 동물 병원에서 일을 배웁니다.` dùng `지난달부터` để chỉ việc bắt đầu từ tháng trước và vẫn đang tiếp diễn, nhưng lại kết thúc bằng hiện tại đơn `배웁니다`; trong ngữ cảnh này cách nói không tự nhiên và dễ dạy sai cách diễn đạt hành động tiếp diễn.",
+   "sua": "Sửa thành `동생은 지난달부터 동물 병원에서 일을 배우고 있습니다.`"
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 57,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 57,
+   "muc": "CHẶN",
+   "mo_ta": "Câu `(다) 친구에게 \"우산을 못 찾았어요.\" 했습니다.` nối trực tiếp một câu trích dẫn với `했습니다`, thiếu dấu hiệu trích dẫn hoặc động từ nói phù hợp; đây là mẫu không nên dạy cho người học cấp 1–2.",
+   "sua": "Sửa thành `(다) 친구에게 \"우산을 못 찾았어요.\" 하고 말했습니다.`"
+  }
+ }
+]

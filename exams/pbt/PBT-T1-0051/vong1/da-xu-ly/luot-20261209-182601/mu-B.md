@@ -1,0 +1,1 @@
+Đọc mù đủ câu31–70. Câu51 좋지만 cũng có thể chỉ hai cách ăn khác nhau; câu67 않지만 chấp nhận được như tương phản không dùng nguyên liệu đắt nhưng vẫn đẹp. Cần loại hai nhiễu này. Câu69 놓아서 diễn đạt bỏ tay ra rồi nổi, kém tự nhiên hơn 놓아도 nhưng còn hiểu được; cần cân nhắc. Không thấy lỗi cứng khác.

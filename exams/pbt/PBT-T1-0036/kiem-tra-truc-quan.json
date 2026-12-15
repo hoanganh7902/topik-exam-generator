@@ -1,0 +1,43 @@
+{
+  "exam_id": "PBT-T1-0036",
+  "rendered_pages": {
+    "review_method": "Đã mở từng ảnh bằng tools.view_image và hiển thị image(...), đọc trực quan toàn bộ 5 sheet.",
+    "expected": 20,
+    "reviewed": 20,
+    "sheets": [
+      {"file": "/private/tmp/topik-runtime/review36/sheet-0.jpg", "pages": ["dap-an.pdf:1", "de-thi.pdf:1", "de-thi.pdf:2", "de-thi.pdf:3"], "result": "PASS"},
+      {"file": "/private/tmp/topik-runtime/review36/sheet-1.jpg", "pages": ["de-thi.pdf:4", "de-thi.pdf:5", "de-thi.pdf:6", "de-thi.pdf:7"], "result": "PASS"},
+      {"file": "/private/tmp/topik-runtime/review36/sheet-2.jpg", "pages": ["de-thi.pdf:8", "de-thi.pdf:9", "de-thi.pdf:10", "de-thi.pdf:11"], "result": "PASS"},
+      {"file": "/private/tmp/topik-runtime/review36/sheet-3.jpg", "pages": ["de-thi.pdf:12", "de-thi.pdf:13", "de-thi.pdf:14", "de-thi.pdf:15"], "result": "PASS"},
+      {"file": "/private/tmp/topik-runtime/review36/sheet-4.jpg", "pages": ["script-nghe.pdf:1", "script-nghe.pdf:2", "script-nghe.pdf:3", "script-nghe.pdf:4"], "result": "PASS"}
+    ],
+    "checks": {
+      "korean_readable": true,
+      "no_clipping_overlap_or_margin_overflow_observed": true,
+      "questions_1_to_70_present": true,
+      "answer_key_1_to_70_present": true,
+      "listening_script_1_to_30_present_including_shared_groups": true,
+      "shared_passage_59_60_complete": true,
+      "no_leaked_image_placeholder_distractor_notes_or_authoring_notes_observed": true
+    },
+    "details": "Đề 15 trang, đáp án 1 trang, script 4 trang. Đoạn chung 59–60 trên trang đề 12 đầy đủ từ phần tự sửa xe, sách hướng dẫn bằng hình tới câu kết tự sửa việc đơn giản. Một số nhóm nối sang trang sau (27–28, 51–52, 69–70) nhưng không mất câu hoặc lựa chọn."
+  },
+  "scene_images": {
+    "expected": 8,
+    "reviewed": 8,
+    "reference": "exams/pbt/PBT-T1-0036/de-nhap.md, lời nghe và đặc tả câu 15–16",
+    "scenes": [
+      {"file": "/private/tmp/topik-runtime/review36/scene-15.jpg", "question": 15, "options_reviewed": [1, 2, 3, 4], "correct_option": 3, "unique_match": true, "result": "PASS", "reason": "Lời nghe yêu cầu rửa cốc lớn. Chỉ ③ vẽ nữ rửa cốc lớn có quai dưới vòi. ① lau đĩa cạnh cốc; ② uống từ cốc; ④ rửa đĩa. Phân biệt vật thể và hành động rõ cả trong trang đề 3."},
+      {"file": "/private/tmp/topik-runtime/review36/scene-16.jpg", "question": 16, "options_reviewed": [1, 2, 3, 4], "correct_option": 2, "unique_match": true, "result": "PASS", "reason": "Lời nghe yêu cầu cho chó nước vào bát nhỏ. Chỉ ② vẽ nam rót nước từ bình vào bát. ① đổ thức ăn khô; ③ chải lông; ④ đưa chó vào lồng. Hành động rõ cả trong trang đề 4."}
+    ]
+  },
+  "issues": [
+    {"severity": "GHI CHÚ", "blocking": false, "file": "exams/pbt/PBT-T1-0036/pdf/script-nghe.pdf", "pages": [3, 4], "questions": [26, 28, 30], "reason": "Dòng '(đoạn nghe nằm ở tệp của câu đầu nhóm)' xuất hiện đúng ở câu sau của các nhóm 25–26, 27–28, 29–30. Đây là chỉ dẫn audio chung có chủ đích; đoạn nghe đầy đủ nằm ở câu 25, 27, 29."}
+  ],
+  "conclusion": {
+    "status": "PASS",
+    "all_requested_pages_and_scenes_reviewed": true,
+    "blocking_issues": 0,
+    "summary": "Đã xem đủ 20 trang của 3 PDF và 8 tranh AI. Không phát hiện lỗi trực quan chặn duyệt. Chỉ một tranh khớp lời nghe ở mỗi câu 15, 16. Không nghe audio và không sửa nội dung nguồn/PDF/scripts."
+  }
+}

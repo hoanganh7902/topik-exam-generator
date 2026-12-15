@@ -1,0 +1,68 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "loi": [],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với 0002: gửi tiền vào tài khoản khác mở sổ mới; chỉ chung địa điểm 은행."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với 0010: nộp tiền khác rút tiền 돈을 찾다; không cùng thông tin giao dịch."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với 0028: nộp tiền vào tài khoản khác mở sổ và trình 신분증; cùng 은행 không đủ kết luận cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với 0037: nộp tiền khác đổi sang đô la và trình hộ chiếu; chỉ chung ngân hàng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với 0052: nộp tiền khác hỏi thủ tục mở sổ; không trùng tình huống cụ thể."
+    }
+  ],
+  "ket_luan": "đạt"
+}

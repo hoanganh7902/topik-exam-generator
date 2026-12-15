@@ -1,0 +1,29 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A1","cau":40,"muc":"CẢNH BÁO","mo_ta":"Tên lớp yoga \"처음 반\" và \"보통 반\" không phải cách gọi tự nhiên trong tiếng Hàn (người bản ngữ nói 초급 반, 중급 반 hoặc 아침 반, 저녁 반). Người học có thể bắt chước.","sua":"Đổi dòng 2 và 3 thành \"화요일 오전 7시 : 초급 반\" và \"목요일 오후 7시 : 중급 반\"; giữ \"가족 반\". Không đổi đáp án ④."},
+  {"ma_muc":"B1","cau":49,"muc":"CẢNH BÁO","mo_ta":"Đoạn văn dùng \"얼굴이 낯설었습니다\" (낯설다), từ vượt cấp 1-2 (A1-A2). Nhiễu ① cũng dựa vào từ này.","sua":"Đổi thành \"거울을 보니까 다른 사람 같았습니다.\" và sửa chú thích nhiễu ① cho khớp. Đáp án ③ vẫn đúng."},
+  {"ma_muc":"B1","cau":65,"muc":"CẢNH BÁO","mo_ta":"Đoạn 65-66 dùng 겹쳐서 (겹치다), 젖어서 (젖다) và 오히려, đều vượt cấp 1-2 (A1-A2). Câu 66 không dựa vào các từ này.","sua":"Câu 1: \"겨울에는 옷을 여러 개 입는 것이 좋습니다.\" Câu 5: \"땀이 나면 몸이 더 춥게 느껴질 수 있기 때문입니다.\" Giữ nguyên câu 2 và 3 để ③ của câu 66 vẫn đúng."},
+  {"ma_muc":"A6","cau":63,"muc":"GHI CHÚ","mo_ta":"Tin nhắn trộn 반말 (\"갈 것 같아\", \"가야 해\", \"미안해\") với \"같이 가요\" ở dòng cuối.","sua":"Đổi dòng cuối thành \"다음 주 토요일에 같이 가자.\" Không ảnh hưởng đáp án."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D5","cau":31,"quyet_dinh":"chấp nhận","ly_do":"Câu hỏi phạm trù cấp A1: ba nhiễu cùng là danh mục chung (시간, 이름, 나라) đều sai rõ so với 형, 누나. Một chiến lược B1 ở đây ổn."},
+  {"ma_muc":"J1","cau":31,"quyet_dinh":"chấp nhận","ly_do":"Dạng \"형, 누나 -> 가족\" là dạng quen thuộc của loại câu 31-33. Chủ đề gia đình có hạn ở cấp 1. Điểm giống 0.65 với một đề, câu đáp án và dữ kiện khác nhau."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.76 với câu 33 của PBT-T1-0002 và 0.70 với câu 32 của PBT-T1-0016, cùng chủ đề thời tiết. Có hai đề trùng nên dễ bị coi là lặp.","sua":"Đổi sang phạm trù khác, ví dụ \"저는 김치를 좋아합니다. 동생은 비빔밥을 좋아합니다.\" Đáp án ① 음식, nhiễu ② 요일 ③ 시간 ④ 계절. Giữ đáp án ①."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"sửa","ly_do":"Cùng mục trên: trùng ý với câu 32 của PBT-T1-0016 (0.70) và câu 33 của PBT-T1-0002, giải cùng một lần bằng việc đổi chủ đề.","sua":"Dùng cách sửa ở mục trên (đổi sang chủ đề món ăn)."},
+  {"ma_muc":"D5","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Câu phạm trù cấp A1, ba nhiễu (나이, 요일, 나라) đều sai rõ so với \"이름\". Không có nhiễu thứ hai bảo vệ được."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Trùng ý với bốn đề khác (0017 0.66, 0019 0.68, 0036 0.59 và đề trước nữa), cùng khuôn \"제 이름은 ... 동생 이름은 ...\". Số đề trùng nhiều nhất trong nhóm.","sua":"Đổi chủ đề thành tuổi: \"저는 스무 살입니다. 동생은 열여덟 살입니다.\" Phương án: ① 요일 ② 나라 ③ 나이 ④ 고향. Đáp án vẫn ở ③."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Cùng mục trên.","sua":"Cùng cách sửa (đổi sang chủ đề tuổi)."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Cùng mục trên.","sua":"Cùng cách sửa (đổi sang chủ đề tuổi)."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Câu trợ từ thời điểm 에 là dạng bắt buộc của TOPIK I, ngữ liệu rất hẹp ở A1 nên giống nhau là khó tránh. Điểm giống 0.67 và nhân vật, thông tin (giờ dậy, trường xa) khác."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Cùng lý do với mục trên (đề 0008, 0.67)."},
+  {"ma_muc":"J1","cau":35,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.69 với một đề; ngữ cảnh (bạn chuyển nhà, mua quà) dễ thấy ở cấp A1 và đáp án đúng duy nhất. Chỉ một đề trùng."},
+  {"ma_muc":"J1","cau":37,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.74 với câu 37 của PBT-T1-0004, kèm 0.58 với hai đề khác (0008, 0024). Ba đề cùng chứa khuôn \"곧 시작하다, 그래서 빨리 가다\".","sua":"Đổi tình huống và đáp án trạng từ, ví dụ \"저는 한국어를 ( ) 공부합니다. 그래서 말을 잘합니다.\" Đáp án ② 열심히; nhiễu ① 가끔 ③ 천천히 ④ 아직. Giữ ② làm đáp án."},
+  {"ma_muc":"J1","cau":37,"quyet_dinh":"sửa","ly_do":"Cùng mục trên (đề 0008, 0.58).","sua":"Cùng cách sửa."},
+  {"ma_muc":"J1","cau":37,"quyet_dinh":"sửa","ly_do":"Cùng mục trên (đề 0024, 0.58).","sua":"Cùng cách sửa."},
+  {"ma_muc":"J1","cau":39,"quyet_dinh":"chấp nhận","ly_do":"Khuôn \"월요일부터 토요일까지\" là cặp trợ từ cơ bản của A1. Điểm giống 0.63 với một đề, đáp án và nhiễu đều sai rõ."},
+  {"ma_muc":"J1","cau":42,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống chỉ 0.48, thấp nhất trong bảng. Câu 42 là vé hòa nhạc với giá, khác hẳn đề kia."},
+  {"ma_muc":"D5","cau":56,"quyet_dinh":"chấp nhận","ly_do":"Câu 56 là câu nội dung giống/khác. Ba nhiễu cùng C3 (trái nội dung) nhưng mỗi nhiễu sai rõ ở một chi tiết khác nhau, không có phương án thứ hai bảo vệ được."},
+  {"ma_muc":"D5","cau":60,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu C3 đều trái rõ với bài (축제에 가지 못했습니다, 박수를 쳐 주지 않았습니다, 노래를 하지 않을 겁니다). Đáp án ③ duy nhất."},
+  {"ma_muc":"D5","cau":63,"quyet_dinh":"chấp nhận","ly_do":"Câu mục đích ở 63: ba nhiễu E1 (병원에 같이, 표를 사려고, 길을 물어보려고) đều sai rõ. ① 약속을 바꾸려고 là đáp án duy nhất."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

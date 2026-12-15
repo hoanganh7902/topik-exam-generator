@@ -1,0 +1,50 @@
+# Báo cáo cấu trúc: PBT-T1-0044
+
+Số câu đọc được: 70/70.
+
+## Lỗi
+
+(không có)
+
+## Ghi chú
+
+- câu 13: mức khó khung 'vừa', độ dài 19 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 19: mức khó khung 'vừa', độ dài 87 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 53: mức khó khung 'khó', độ dài 119 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 55: mức khó khung 'vừa', độ dài 96 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 58: mức khó khung 'vừa', độ dài 84 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 59: mức khó khung 'khó', độ dài 125 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 61: mức khó khung 'vừa', độ dài 107 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 67: mức khó khung 'khó', độ dài 125 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 69: mức khó khung 'khó', độ dài 141 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 9: 1/1 từ vượt trần cho phép: 모래(cấp 6)
+- câu 17: 2/3 từ vượt trần cho phép: 햇빛(cấp 3), 화분(cấp 5)
+- câu 18: 2/3 từ vượt trần cho phép: 맡기다(cấp 3), 화면(cấp 3)
+- câu 20: 1/3 từ vượt trần cho phép: 옮기다(cấp 3)
+- câu 22: 1/3 từ vượt trần cho phép: 그만두다(cấp 4)
+- câu 23: 1/3 từ vượt trần cho phép: 자세히(cấp 3)
+- câu 24: 1/3 từ vượt trần cho phép: 엘리베이터(cấp 3)
+- câu 25: 3/5 từ vượt trần cho phép: 동네(cấp 3), 쓰이다(cấp 3), 일부(cấp 3)
+- câu 26: 3/5 từ vượt trần cho phép: 동네(cấp 3), 쓰이다(cấp 3), 일부(cấp 3)
+- câu 29: 1/4 từ vượt trần cho phép: 다만(cấp 3)
+- câu 30: 1/4 từ vượt trần cho phép: 다만(cấp 3)
+- câu 38: 1/1 từ vượt trần cho phép: 돌려주다(cấp 3)
+- câu 42: 1/2 từ vượt trần cho phép: 우리(cấp 3)
+- câu 45: 1/1 từ vượt trần cho phép: 우리(cấp 3)
+- câu 49: 1/2 từ vượt trần cho phép: 딱딱(cấp 3)
+- câu 50: 1/2 từ vượt trần cho phép: 딱딱(cấp 3)
+- câu 55: 1/3 từ vượt trần cho phép: 비누(cấp 3)
+- câu 56: 1/3 từ vượt trần cho phép: 비누(cấp 3)
+- câu 57: 1/4 từ vượt trần cho phép: 테이프(cấp 4)
+- câu 58: 1/4 từ vượt trần cho phép: 우리(cấp 3)
+- câu 59: 1/3 từ vượt trần cho phép: 한참(cấp 3)
+- câu 60: 1/3 từ vượt trần cho phép: 한참(cấp 3)
+- câu 61: 5/6 từ vượt trần cho phép: 고민(cấp 3), 기뻐하다(cấp 3), 스카프(cấp 4), 월급(cấp 3), 한참(cấp 3)
+- câu 62: 5/6 từ vượt trần cho phép: 고민(cấp 3), 기뻐하다(cấp 3), 스카프(cấp 4), 월급(cấp 3), 한참(cấp 3)
+- câu 63: 1/1 từ vượt trần cho phép: 우리(cấp 3)
+- câu 65: 1/5 từ vượt trần cho phép: 우리(cấp 3)
+- câu 66: 1/5 từ vượt trần cho phép: 우리(cấp 3)
+- câu 67: 1/4 từ vượt trần cho phép: 미리(cấp 3)
+- câu 68: 1/4 từ vượt trần cho phép: 미리(cấp 3)
+- câu 69: 2/4 từ vượt trần cho phép: 동전(cấp 3), 생각나다(cấp 3)
+- câu 70: 2/4 từ vượt trần cho phép: 동전(cấp 3), 생각나다(cấp 3)

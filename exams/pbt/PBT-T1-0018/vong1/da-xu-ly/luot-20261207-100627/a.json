@@ -1,0 +1,33 @@
+{
+ "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"A2","cau":8,"muc":"CẢNH BÁO","mo_ta":"'저도요. 기계가 많아서 좋아요' sau '매일 여기에서 운동해요': công viên ở Hàn cũng có máy tập ngoài trời nên ① 공원 bảo vệ được như đáp án thứ hai.","sua":"Đổi lời nữ thành chi tiết chỉ hợp phòng tập trong nhà, ví dụ '저도요. 비가 와도 운동할 수 있어서 좋아요.'"},
+  {"ma_muc":"A2","cau":10,"muc":"CẢNH BÁO","mo_ta":"'이 물이 깊어요? ... 천천히 들어가세요': ③ 목욕탕 (bồn tắm nước nóng) cũng hợp với '물', '깊어요', '들어가세요'.","sua":"Thêm chi tiết chỉ có ở hồ bơi, ví dụ nam: '여기에서 수영해도 돼요?' nữ: '네, 안 깊어요. 천천히 들어가세요.'"},
+  {"ma_muc":"B5","cau":22,"muc":"CẢNH BÁO","mo_ta":"'몰라서 못 했을 거예요' dùng -았/었을 거예요 (suy đoán quá khứ), nặng hơn A2; '아직 몰라서' cũng hơi gượng (thiếu '잘').","sua":"Đổi thành '그 사람도 아직 잘 몰라요. 우리가 먼저 인사하면 어때요?'"},
+  {"ma_muc":"B5","cau":23,"muc":"CẢNH BÁO","mo_ta":"'예쁘기는 한데' (-기는 하다) vượt cấp 1-2; lượt cuối của nữ quá dài (3 câu) so với mức TOPIK I.","sua":"Đổi thành '예쁜데 비싸네요.' và rút lượt cuối còn 2 câu, giữ ý 'chưa hỏng thì dùng tiếp'."},
+  {"ma_muc":"B5","cau":24,"muc":"CẢNH BÁO","mo_ta":"'부담스러울 수도 있어요' (부담스럽다, -ㄹ 수도 있다) vượt cấp 1-2; lượt cuối của nữ dài 4 câu.","sua":"Đổi thành '값이 비싸면 친구가 미안해할 거예요' hoặc '값이 비싸면 친구가 좋아하지 않을 수 있어요' ở mức cấp 2, và rút lượt cuối."},
+  {"ma_muc":"B5","cau":29,"muc":"CẢNH BÁO","mo_ta":"'방은 크기에 따라 값이 달라요' dùng -에 따라 (cấp cao hơn A2); câu 30 còn '이 방이 마음에 들면' gượng vì chưa xem phòng nào.","sua":"Đổi thành '방이 크면 값이 비싸요.' và '방이 마음에 들면 바로 이야기하고 싶어요.'"}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"sửa","ly_do":"청소 xuất hiện ở đáp án đúng câu 25 và câu 63 với cùng ý 'tìm người cùng dọn dẹp' (hầu như trùng chữ). Cần đổi mục đích của câu 63 (ví dụ bài đăng tìm người cùng đi chợ/nấu ăn) để còn nhiều nhất 2 câu."},
+  {"ma_muc":"D6","cau":null,"quyet_dinh":"sửa","ly_do":"Đáp án đúng dài nhất ở 45% câu là lộ rõ; ở phần Nghe thấy rõ ở câu 20 (③ dài nhất), 17, 26. Kéo dài vài phương án sai cho cân hoặc rút đáp án đúng."},
+  {"ma_muc":"D5","cau":6,"quyet_dinh":"chấp nhận","ly_do":"D5 là mục mềm; ba phương án sai đều sai rõ (lời cảm ơn, lời tiễn, lời chúc không khớp lời đề nghị giúp), không có đáp án thứ hai."},
+  {"ma_muc":"J1","cau":7,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.58, nội dung chỉ 0.15; bãi đỗ xe với tình huống/hội thoại khác, điểm cao chủ yếu vì cùng dạng 'địa điểm'."},
+  {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Nội dung chỉ 0.21 và 0.17 so với 0003 và 0021; chi tiết 세탁 khác tình huống đề cũ, chỉ trùng loại đáp án."},
+  {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Nội dung chỉ 0.15; hồ bơi với chi tiết khác (nước sâu), chỉ trùng loại 'địa điểm'. (Câu này có lỗi A2 riêng đã ghi.)"},
+  {"ma_muc":"J1","cau":11,"quyet_dinh":"sửa","ly_do":"Ba đề cũ (0002, 0007, 0009) và 0019 đều có 'nữ dạy học ở trường' hay 'làm ở trường/bệnh viện' với đáp án 직업; trùng ý lặp nhiều đề. Đổi nghề (ví dụ 'tôi nấu ăn ở nhà hàng' và 'tôi bán hoa') và bỏ 'trường'."},
+  {"ma_muc":"J1","cau":11,"quyet_dinh":"sửa","ly_do":"Cùng câu 11, xử lý chung: đổi nghề và tình huống như trên."},
+  {"ma_muc":"J1","cau":11,"quyet_dinh":"sửa","ly_do":"Cùng câu 11, xử lý chung: đổi nghề và tình huống như trên."},
+  {"ma_muc":"J1","cau":11,"quyet_dinh":"sửa","ly_do":"Cùng câu 11, xử lý chung: đổi nghề và tình huống như trên."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Điểm 0.75, nội dung 0.50 với 0007: cùng hỏi/nói thích màu xanh/đỏ. Đổi phạm trù (ví dụ 모양, 계절 hoặc 음식 ưa thích) hoặc đổi hẳn tình huống mua đồ có màu."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Cùng câu 12, xử lý chung với mục trên."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Cùng câu 12, xử lý chung với mục trên."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Nội dung 0.28/0.23/0.23, chỉ trùng loại 'giao thông'; hội thoại khác nhau, phạm trù hẹp nên khó tránh."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Như trên."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Như trên."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Nội dung 0.15-0.28, cùng phạm trù 'vận động' nhưng chi tiết khác; chấp nhận được."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Như trên."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Như trên."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"
+}

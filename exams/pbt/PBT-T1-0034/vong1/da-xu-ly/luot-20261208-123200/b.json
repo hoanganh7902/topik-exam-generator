@@ -1,0 +1,83 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A2",
+      "cau": 40,
+      "muc": "CHẶN",
+      "mo_ta": "Bảng ghi 이용 시간 06:00~22:00 nhưng đồng thời ghi 밤에는 주차할 수 없습니다. Khoảng 20:00–22:00 vừa là ban đêm theo cách hiểu thông thường vừa thuộc giờ sử dụng, nên ④ 밤에도 차를 세울 수 있습니다 không chắc là phát biểu sai duy nhất như đáp án khai báo.",
+      "sua": "Nêu mốc cấm đỗ chính xác, chẳng hạn 22:00~06:00에는 주차할 수 없습니다, và sửa ④ thành 22시 이후에도 차를 세울 수 있습니다; giữ ①–③ đúng theo bảng."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 44,
+      "muc": "CHẶN",
+      "mo_ta": "Người kể chỉ nói với em 내일은 네가 사 줘, không có câu nào cho biết em đồng ý. Đáp án ① 동생이 내일 우유를 살 겁니다 khẳng định một việc chưa được xác lập từ đoạn.",
+      "sua": "Sau lời nhờ thêm 동생은 알겠다고 했습니다, hoặc đổi ① thành 저는 동생에게 내일 우유를 사 달라고 했습니다 (nếu phạm vi ngữ pháp cho phép thì mới dùng lời gián tiếp)."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 51,
+      "muc": "CHẶN",
+      "mo_ta": "Sau 하지만 집에 가져와서 바로 먹지 않으면 맛이 나빠질 수 있습니다, cả ② 그래서 và ④ 그러니까 đều nối hợp lý với 먹을 만큼만 사면 좋습니다. Câu điền liên từ có hai đáp án có thể bảo vệ.",
+      "sua": "Thay ④ 그러니까 bằng một liên từ đối lập không hợp ngữ cảnh, chẳng hạn 그렇지만, rồi kiểm lại các phương án còn lại."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 53,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm 그때 같이 일하는 형이 멀리 보이는 \"산을 보세요.\" 하고 말했습니다 để 멀리 보이는 đứng ngoài lời dẫn, không gắn được với danh từ 산 bên trong câu trích; đây là cấu trúc tiếng Hàn sai/gượng rõ.",
+      "sua": "Đổi thành 그때 같이 일하는 형이 말했습니다. \"저기 산을 보세요.\" để lời dẫn tự đủ nghĩa; giữ mạch câu sau về 산."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 59,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Sau câu chèn 저는 그 이야기를 친구 어머니께 말씀드렸습니다, câu 그 소리를 듣고 친구 어머니가... dùng 소리 để trỏ về lời kể về cảm giác cô đơn, hơi kém tự nhiên so với 그 말을 듣고; đáp án chèn vẫn rõ.",
+      "sua": "Đổi 그 소리를 듣고 thành 그 말을 듣고 hoặc 제 이야기를 듣고 trong đoạn chung câu 59–60."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 60,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Đoạn chung câu 59–60 có 그 소리를 듣고 trỏ về lời kể chuyện cô đơn; 그 말을 듣고 tự nhiên hơn, nhưng không làm sai đáp án ① của câu này.",
+      "sua": "Đổi thành 그 말을 듣고 hoặc 제 이야기를 듣고 trong đoạn chung."
+    }
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"J1","cau":31,"quyet_dinh":"chấp nhận","ly_do":"Đoạn 형은 요리사, 누나는 간호사 kiểm đúng chủ đề 직업; điểm giống 0.65 với đề khác chỉ là cảnh báo định lượng, chưa nêu trùng tình huống hay câu chữ cụ thể. Chủ đề nghề người thân là ngữ liệu căn bản, không có căn cứ bắt buộc viết lại riêng câu này."},
+    {"ma_muc":"J1","cau":31,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.61 với câu 32 đề khác chưa chứng minh trùng ý cụ thể; câu hiện tại hỏi phân loại nghề qua hai người thân, dữ kiện và đáp án tự nhất quán. Không có bằng chứng đủ mạnh để yêu cầu đổi."},
+    {"ma_muc":"J1","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Cấu trúc 물을 한 잔 마십니다 kiểm danh từ đơn vị 잔, là khuôn từ vựng rất cơ bản; điểm giống 0.54 không đủ cho thấy sao chép tình huống và phương án, nên giữ câu."},
+    {"ma_muc":"B5","cau":43,"quyet_dinh":"sửa","ly_do":"보관하고 계셨습니다 là kính ngữ tiếp diễn gắn 고 계시, gói xác nhận ngoài trần quyển 2. Đổi thành 과일 가게 아주머니가 제 모자를 가지고 있었습니다; vẫn giữ được đáp án ④ về việc đưa bánh."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"쓰던 trong 아버지가 어렸을 때 쓰던 작은 신발 dùng định ngữ hồi tưởng ngoài cấp 2. Đổi câu thành 안에는 아버지의 옛날 작은 신발이 있었습니다; câu 49 vẫn hỏi liên từ 그래서."},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Câu 50 dùng chung đoạn có 쓰던 ngoài cấp 2. Đổi thành 안에는 아버지의 옛날 작은 신발이 있었습니다, giữ dữ kiện thấy đôi giày để ① đúng."},
+    {"ma_muc":"B5","cau":51,"quyet_dinh":"sửa","ly_do":"먹을 만큼만 là mẫu -(으)ㄹ 만큼 ngoài trần. Đổi thành 조금만 사면 좋습니다; kiểm lại liên từ và ④ vì hiện cả 그래서/그러니까 có thể đúng."},
+    {"ma_muc":"B5","cau":51,"quyet_dinh":"sửa","ly_do":"가족이 몇 명인지 là nghi vấn gián tiếp ngoài trần. Đổi thành 생선을 사기 전에 가족 수를 생각해 봅니다 hoặc 가족이 몇 명입니까? 먼저 생각해 봅니다; giữ ý mua theo số người ăn."},
+    {"ma_muc":"B5","cau":52,"quyet_dinh":"sửa","ly_do":"Đoạn chung chứa 먹을 만큼만 ngoài cấp 2. Đổi thành 조금만 사면 좋습니다; ④ vẫn khái quát lời khuyên khi mua và ăn cá."},
+    {"ma_muc":"B5","cau":52,"quyet_dinh":"sửa","ly_do":"Đoạn chung chứa 가족이 몇 명인지, nghi vấn gián tiếp ngoài cấp 2. Đổi thành 가족 수를 생각해 봅니다 hoặc tách thành hai câu đơn hỏi số người; giữ ý mua lượng cá vừa đủ."},
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"일을 하다가 힘들 때마다 dùng -다가 vượt trần. Đổi thành 요즘은 일이 힘들면 그 산을 봅니다; câu ㉠ vẫn nối bằng 그래서 và giữ ý nhìn núi khi mệt."},
+    {"ma_muc":"J1","cau":53,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.57 với đề khác chưa chỉ ra câu chữ hoặc chuỗi sự kiện trùng; đoạn hiện tại có kinh nghiệm làm trên thuyền, nhìn núi rồi chia sẻ cách làm. Chưa đủ chứng cứ sửa vì giống ý."},
+    {"ma_muc":"J1","cau":53,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.58 với đề khác là tín hiệu yếu; tình huống riêng ở đây là người làm trên thuyền được đồng nghiệp khuyên nhìn núi. Chưa có đối chiếu cụ thể cho thấy cần viết lại."},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Câu 54 dùng chung 일을 하다가 힘들 때마다, có -다가 ngoài cấp 2. Đổi thành 일이 힘들면 그 산을 봅니다; đáp án ① vẫn khớp."},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Phương án sai ④ 형은 제가 일을 못하게 했습니다 chứa cấu trúc sai khiến -게 하 vượt cấp. Đổi thành 형은 저에게 일을 하지 말라고 했습니다 vẫn có gián tiếp ngoài cấp; nên dùng 형은 제 일을 싫어했습니다 làm nhiễu sai rõ và vừa trình độ."},
+    {"ma_muc":"B5","cau":57,"quyet_dinh":"sửa","ly_do":"(나) 친구에게 책을 돌려 달라는 전화를 받았습니다 dùng -어 달다 trong lời gián tiếp vượt cấp. Đổi thành 어제 친구에게 전화가 왔습니다. 친구가 자기 책을 다시 받고 싶어 했습니다; vẫn là sự kiện đầu để nối (가)."},
+    {"ma_muc":"B5","cau":57,"quyet_dinh":"sửa","ly_do":"Cùng cụm 돌려 달라는 전화를 받았습니다 còn có định ngữ lời dẫn -라는 ngoài cấp 2. Tách thành câu đơn 어제 친구에게 전화가 왔습니다. 친구는 책을 다시 받고 싶다고... cũng gián tiếp, nên viết 친구는 자기 책이 필요했습니다 để giữ mạch không dùng -라는."},
+    {"ma_muc":"B5","cau":57,"quyet_dinh":"sửa","ly_do":"(라) 자리가 있는지 물었습니다 dùng nghi vấn gián tiếp ngoài cấp. Đổi thành 나오는 길에 친구와 만날 찻집에 전화했습니다. \"자리 있어요?\" 하고 물었습니다; vẫn đứng sau (가) và trước (다)."},
+    {"ma_muc":"B5","cau":58,"quyet_dinh":"sửa","ly_do":"(다) 물이 부족한 줄 알고 diễn đạt điều tưởng nhầm bằng -(으)ㄴ 줄 ngoài cấp. Đổi thành 저는 물이 부족하다고 생각했습니다. 그래서 매일 물을 주었습니다, hoặc câu đơn 저는 물이 부족한 것 같아서 매일 물을 주었습니다 nếu mẫu này trong trần; ưu tiên câu đầu."},
+    {"ma_muc":"B5","cau":58,"quyet_dinh":"sửa","ly_do":"(라) 제가 키우던 나무 dùng -던 ngoài cấp. Đổi thành 지난주에 우리 집 나무의 잎이 아래로 내려가 있는 것을 봤습니다; vẫn nêu sự kiện quan sát đầu tiên."},
+    {"ma_muc":"B5","cau":59,"quyet_dinh":"sửa","ly_do":"집에 와서 같이 먹자고 하셨습니다 dùng lời rủ gián tiếp -자고 ngoài cấp. Đổi thành 친구 어머니가 말씀하셨습니다. \"우리 집에 와서 같이 먹어요.\"; đồng thời đổi 그 소리를 듣고 thành 그 말을 듣고 để trỏ đúng lời kể."},
+    {"ma_muc":"B5","cau":60,"quyet_dinh":"sửa","ly_do":"Đoạn chung câu 60 có 같이 먹자고 하셨습니다 ngoài cấp 2. Chuyển thành lời nói trực tiếp \"우리 집에 와서 같이 먹어요.\" 하고 말씀하셨습니다; giữ sự kiện hai người ăn tối cuối tuần và sửa 그 소리를 thành 그 말을."},
+    {"ma_muc":"J1","cau":60,"quyet_dinh":"sửa","ly_do":"Điểm giống 1.00 với câu 60 đề ngay trước là tín hiệu trùng ý rất mạnh. Viết lại tình huống và thông tin kiểm tra ở đoạn 59–60, chẳng hạn chuyện người kể mời người hàng xóm ăn tối vào một ngày cụ thể, rồi hỏi ai đến nhà và ngày nào; giữ câu chèn có một vị trí duy nhất."},
+    {"ma_muc":"B5","cau":65,"quyet_dinh":"sửa","ly_do":"Trong 가구가 집 문을 지나갈 수 있는지, mẫu được gói đánh dấu ngoài trần và còn ghép nghi vấn gián tiếp. Đổi thành 가구를 사기 전에 집 문을 잘 봐야 합니다. 큰 가구는 좁은 문으로 들어가지 못합니다 để diễn đạt bằng câu đơn."},
+    {"ma_muc":"B5","cau":65,"quyet_dinh":"sửa","ly_do":"Cụm 지나갈 수 있는지 chứa -는지 ngoài cấp 2. Thay bằng 가구를 사기 전에 집 문의 크기를 알아봐야 합니다; câu tiếp giải thích cửa hẹp nên đồ không vào được."},
+    {"ma_muc":"B5","cau":65,"quyet_dinh":"sửa","ly_do":"Nhiễu ① 먼저 사 놓으면 có -어 놓다 ngoài cấp. Thay ① bằng 물건을 먼저 사면; vẫn trái ý cần kiểm cửa trước khi mua."},
+    {"ma_muc":"B5","cau":65,"quyet_dinh":"sửa","ly_do":"Nhiễu ② 문의 크기를 잊어버리면 có -어 버리 ngoài cấp. Thay ② bằng 문의 크기를 모르면; ý nhiễu vẫn sai so với chuẩn bị kỹ."},
+    {"ma_muc":"B5","cau":66,"quyet_dinh":"sửa","ly_do":"Đoạn chung mở bằng 지나갈 수 있는지, gồm mẫu -ㄹ 수 있다 được đánh dấu ngoài trần. Tách thành câu đơn 가구를 사기 전에 집 문의 크기를 알아봐야 합니다. 문이 좁으면 큰 가구는 들어가지 못합니다; ② vẫn hợp đoạn."},
+    {"ma_muc":"B5","cau":66,"quyet_dinh":"sửa","ly_do":"Cụm 지나갈 수 있는지 dùng -는지 ngoài cấp 2. Đổi sang 집 문의 크기를 알아봐야 합니다 để bỏ nghi vấn gián tiếp mà vẫn giữ căn cứ cho đáp án ②."},
+    {"ma_muc":"D6","cau":66,"quyet_dinh":"chấp nhận","ly_do":"③ 큰 물건은 모두 계단으로 주차해야 합니다 sai vì không thể 주차 đồ đạc trên cầu thang; từ 모두 không phải yếu tố duy nhất giúp loại nó. ① và ④ cũng trái việc đo cửa trước khi mua, nên riêng từ tuyệt đối không lộ ②."},
+    {"ma_muc":"B5","cau":68,"quyet_dinh":"sửa","ly_do":"Nhiễu ① 신문은 읽자마자 버리는 것이 좋습니다 dùng -자마자 ngoài cấp. Đổi thành 신문은 다 읽으면 바로 버리는 것이 좋습니다; vẫn trái nội dung tái sử dụng."},
+    {"ma_muc":"B5","cau":69,"quyet_dinh":"sửa","ly_do":"Đoạn chung 아주머니는 무거운 쌀 봉지를 들고 계셨습니다 dùng kính ngữ tiếp diễn 고 계시 ngoài cấp. Đổi thành 아주머니는 무거운 쌀 봉지를 들고 있었습니다; giữ sự kiện người kể giúp bà."},
+    {"ma_muc":"B5","cau":70,"quyet_dinh":"sửa","ly_do":"Câu 70 cùng đọc đoạn chứa 들고 계셨습니다, mẫu 고 계시 vượt trần. Đổi thành 들고 있었습니다; suy luận ③ về niềm vui khi giúp người vẫn giữ nguyên."}
+  ],
+  "ket_luan": "không đạt"
+}

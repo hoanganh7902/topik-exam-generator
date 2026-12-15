@@ -1,0 +1,22 @@
+# Nhận xét thô vòng 1 (đọc mù) - bản B, câu 31-70
+
+- Câu 31-39: ổn. Câu 34 gắn nhãn khó nhưng thực tế dễ (GHI CHÚ). Câu 38 note nhắc "조심해서" nhưng văn bản là "조심하십시오" (chỉ lệch ghi chú).
+- Câu 40: tên lớp "처음 반", "보통 반" không phải cách gọi thật (thường là 초급 반, 어른 반, 아침 반...). Gượng, có thể dạy cách nói sai. Nghi CẢNH BÁO A5.
+- Câu 41, 42: ổn, đáp án duy nhất (giá khớp).
+- Câu 43-45: ổn.
+- Câu 46: phương án ② (매일 연습하고 있습니다) cũng đúng với bài nhưng là chi tiết; ④ là ý chính. GHI CHÚ.
+- Câu 47, 48: ổn; 48 phương án ③ đúng nhưng là chi tiết (D1 chấp nhận được).
+- Câu 49-50: ổn.
+- Câu 51-52: ổn.
+- Câu 53-54: ổn (ghi chú nhiễu nhắc "câu 5" lệch số, không ảnh hưởng).
+- Câu 55-56: ổn; 55 ④ "친구에게 전화하고" hơi lẫn nhưng sai vì dùng điện thoại, chấp nhận.
+- Câu 57, 58: thứ tự duy nhất, ổn.
+- Câu 59-60: ổn, vị trí ㉢ duy nhất.
+- Câu 61-62: ổn.
+- Câu 63: tin nhắn trộn 반말 ("민수야", "같아", "해") với "같이 가요" cuối: xưng hô không nhất quán (nên "같이 가자"). Mục mềm A6, GHI CHÚ. 
+- Câu 64: ổn.
+- Câu 65-66: từ vựng có thể vượt cấp: "겹쳐서", "오히려", "젖어서". Nghi CẢNH BÁO B1. Đáp án 65 duy nhất.
+- Câu 67-68: "말아서", "접지" có thể vượt cấp (nhẹ). 67 đáp án duy nhất. 68 ② đối lập với 말아서 chấp nhận được.
+- Câu 69: ㉠ đáp án 그런데, nhưng ③ 그리고 có thể bảo vệ được (nối hai sự kiện kế tiếp), nghi hai đáp án. CẢNH BÁO A3/A10.
+- Câu 70: ổn.
+- Không thấy tên thật, thương hiệu, nội dung cấm, định kiến.

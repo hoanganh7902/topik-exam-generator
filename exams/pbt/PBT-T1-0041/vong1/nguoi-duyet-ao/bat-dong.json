@@ -1,0 +1,51 @@
+[
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "J1",
+  "cau": 12,
+  "A": {
+   "ma_muc": "J1",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Phạm trù 요일 lặp lại với câu 14 PBT-T1-0035 nhưng lời thoại khác; câu phạm trù của TOPIK I có ít chủ đề nên lặp phạm trù là khó tránh, nội dung khác."
+  },
+  "B": {
+   "ma_muc": "J1",
+   "cau": 12,
+   "quyet_dinh": "sửa",
+   "ly_do": "Cùng lý do với mục trước (câu 12 trùng đề 0035 điểm 0.67), gộp một lần sửa.",
+   "sua": "Như trên."
+  }
+ },
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "J1",
+  "cau": 14,
+  "A": {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Câu 14 PBT-T1-0009 cùng khuôn 'tôi thích X / tôi ăn Y' nhưng khác từ khóa (매운/단 vs 김밥/라면); chấp nhận được, điểm nội dung 0.33."
+  },
+  "B": {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "sửa",
+   "ly_do": "Cùng lý do với mục trước (câu 14 trùng đề 0009 điểm 0.67), gộp một lần sửa.",
+   "sua": "Như trên."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "J1",
+  "cau": 9,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "J1",
+   "cau": 9,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 9 ('이 바지를 빨아 주세요. 언제 찾을 수 있어요?' -> 세탁소) gần như trùng câu 7 của PBT-T1-0021 ('이 바지를 빨아 주세요. 목요일에 찾으러 오세요') và cùng ý với câu 8 PBT-T1-0003, câu 9 PBT-T1-0018, câu 9 PBT-T1-0038; bốn đề cũ cùng mẫu giặt quần, đáp án 세탁소.",
+   "sua": "Đổi tình huống và từ khóa nhận biết sang địa điểm khác chưa dùng nhiều (ví dụ 미용실: '머리를 짧게 자르고 싶어요. 얼마나 걸려요?' hoặc 안경점), đổi đáp án đúng và 3 nhiễu tương ứng."
+  }
+ }
+]

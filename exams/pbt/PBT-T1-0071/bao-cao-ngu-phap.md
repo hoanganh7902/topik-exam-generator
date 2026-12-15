@@ -1,0 +1,19 @@
+# Báo cáo ngữ pháp: PBT-T1-0071
+
+Số câu kiểm: 70.
+
+## CHẶN (mẫu trong danh sách chặn tay)
+
+(không có)
+
+## CẢNH BÁO (mẫu chưa được dạy ở cấp 1–2)
+
+- câu 57: mẫu '라' xuất hiện đầu ở quyển 3 (> 2): …가–라–다–나…
+- câu 58: mẫu '라' xuất hiện đầu ở quyển 3 (> 2): …나–가–다–라…
+
+## Ghi chú (mẫu không thấy trong giáo trình)
+
+- câu 20: mẫu '려+하' không thấy trong giáo trình: …여자는 배달 시간을 바꾸려 합니다.…
+- câu 48: mẫu '은+등' không thấy trong giáo trình: …저는 밤에 작은 등을 쓰는 것이 좋습니다.…
+- câu 63: mẫu '시+ᆯ+분' không thấy trong giáo trình: …\n빌려주실 분은 이번 주 금요일까지 마을 사무실로 가…
+- câu 64: mẫu '시+ᆯ+분' không thấy trong giáo trình: …\n빌려주실 분은 이번 주 금요일까지 마을 사무실로 가…

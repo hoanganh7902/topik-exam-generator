@@ -1,0 +1,17 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A10","cau":49,"muc":"CẢNH BÁO","mo_ta":"Câu 49: '매일 아침 물을 ( ) 토마토를 봅니다'. Phương án ① 주면 ('mỗi lần tưới thì thấy cà chua', thói quen) vẫn có thể bảo vệ được như đáp án thứ hai yếu bên cạnh ③ 주고.","sua":"Thay ① 주면 bằng vĩ tố nối rõ ràng sai ở chỗ này (ví dụ 주니까 hoặc 주는데) và sửa nhãn nhiễu cho đúng, hoặc đổi ngữ cảnh thành câu mà chỉ '-고' tự nhiên."},
+  {"ma_muc":"A7","cau":67,"muc":"GHI CHÚ","mo_ta":"Đoạn 67-68: '공연 중에 전화가 오면 다른 사람이 잘 볼 수 없기 때문입니다' lệch logic (chuông điện thoại làm người khác không nghe được, không phải không xem được).","sua":"Đổi thành '다른 사람이 공연을 잘 들을 수 없기 때문입니다'. Mục mềm, không bắt buộc."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Câu 31-33 phạm trù 'món ăn' đã trùng đáp án 음식 với ba đề cũ (0004, 0006, 0008) với cùng khuôn 'X를 먹습니다. Y도 먹습니다'. Đổi sang phạm trù khác, ví dụ 교통: '저는 버스를 탑니다. 지하철도 탑니다.' đáp án 교통, nhiễu 나라, 요일, 직업."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Cùng mục trên (trùng với câu 33 đề 0006): xử lý chung bằng cách đổi phạm trù sang 교통."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Cùng mục trên (trùng với câu 33 đề 0008): xử lý chung bằng cách đổi phạm trù sang 교통."},
+  {"ma_muc":"J1","cau":41,"quyet_dinh":"chấp nhận","ly_do":"Chỉ trùng khuôn bảng thông tin 'câu không đúng'; nội dung khác hẳn (thư viện đồ chơi, điểm nội dung 0.11), thông tin cần tìm và đáp án sai khác nhau."},
+  {"ma_muc":"J1","cau":41,"quyet_dinh":"chấp nhận","ly_do":"Như trên: trùng dạng bảng (nội dung 0.21), không cùng tình huống hay cùng thông tin cần tìm."},
+  {"ma_muc":"J1","cau":53,"quyet_dinh":"chấp nhận","ly_do":"Trùng ở dạng bài điền liên từ 그런데 (nội dung 0.20); tình huống khác (hái dâu và học nấu ăn ở nhà bà), dạng câu này hạn chế đáp án nên chấp nhận được."},
+  {"ma_muc":"J1","cau":53,"quyet_dinh":"chấp nhận","ly_do":"Như trên: trùng khuôn '처음에는... 그런데...' (nội dung 0.17), nội dung khác nhau; nếu sửa chỉ nên đổi nếu còn thời gian."},
+  {"ma_muc":"D5","cau":57,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; sắp xếp 4 câu có ba nhiễu cùng một kiểu đảo là bình thường. Sẽ được chỉnh cùng lúc viết lại J1."},
+  {"ma_muc":"J1","cau":57,"quyet_dinh":"sửa","ly_do":"Cùng khuôn với đề 0004: (나) mở đầu - (가) 먼저 - (라) 그다음에 - (다) kết, cùng đáp án (나)-(가)-(라)-(다). Đổi tình huống và thứ tự (ví dụ mở đầu bằng (다), kết bằng (가)) và dùng liên từ khác (그래서, 그런데), đồng thời dùng nhiễu G1 và G3."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

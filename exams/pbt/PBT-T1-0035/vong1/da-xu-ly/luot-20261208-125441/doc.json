@@ -1,0 +1,167 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "loi": [
+    {
+      "ma_muc": "A2",
+      "cau": 9,
+      "muc": "CHẶN",
+      "mo_ta": "Lời thoại chỉ có “저 장미 열 송이 주세요” và “선물하실 거면 예쁘게 해 드릴게요”. Ngoài ② 꽃집, ③ 시장 cũng có thể là nơi bán hoa và gói hoa tặng; không có chi tiết loại trừ quầy hoa ở chợ.",
+      "sua": "Đổi nhiễu 시장 thành địa điểm không bán hoa, giữ nguyên đáp án ②."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 13,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Cả hai lượt đều nói về tuổi của “오빠”, “언니”, “제 누나”. ④ 나이 là trọng tâm nhưng ① 가족 cũng bao quát cả hai lượt, nên nhiễu là chủ đề rộng vẫn bảo vệ được.",
+      "sua": "Thay 가족 bằng phạm trù không bao quát nội dung hoặc đổi người được so tuổi thành người ngoài gia đình."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 14,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "“화요일하고 목요일에 운동해요 / 수요일하고 금요일에 해요” đồng thời nói về ④ 요일 và ③ 운동. 운동 không phải chi tiết ngoài hội thoại mà là hoạt động chung của cả hai lượt, gây cạnh tranh giữa hai chủ đề.",
+      "sua": "Thay nhiễu 운동 bằng phạm trù không bao quát hai lượt thoại."
+    },
+    {
+      "ma_muc": "H2",
+      "cau": 15,
+      "muc": "CHẶN",
+      "mo_ta": "Nữ hỏi “신발을 문 옆에 놓을까요?”, nam đáp “아니요, 의자 밑에 놓아 주세요”: nam yêu cầu nữ đặt giày dưới ghế. Mô tả ③ “nữ đặt giày dưới ghế” khớp, trong khi đáp án khai báo ② mô tả “nam đặt giày dưới ghế”, đảo người thực hiện.",
+      "sua": "Giữ đáp án ② bằng cách đổi người thực hiện trong mô tả tranh ② thành nữ, và tranh ③ thành nam; kiểm lại nhãn nhiễu tương ứng."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 37,
+      "muc": "CHẶN",
+      "mo_ta": "“아무도 못 봤습니다. 교실에 ( ) 왔습니다.” không cung cấp quan hệ suy ra ④ 처음. Người đến lớp ① 가끔, ② 자주 hoặc ③ 매일 vẫn có thể không thấy ai trong lần đang kể; cả bốn câu điền đều đúng ngữ pháp và có cách hiểu hợp lý.",
+      "sua": "Đổi câu dẫn thành dữ kiện xác định đây là lần đầu đến lớp, chẳng hạn “이 교실은 오늘 처음 봅니다.”, rồi kiểm lại độ duy nhất."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 38,
+      "muc": "CHẶN",
+      "mo_ta": "Với “소리가 너무 작습니다. ( ) 들리지 않습니다.”, ngoài ④ 잘, ② 정말 tạo câu hoàn toàn đúng “정말 들리지 않습니다” (thật sự không nghe thấy). ③ 참 cũng có thể nhấn mạnh việc không nghe được. Câu dẫn không loại trừ các cách nói này.",
+      "sua": "Thay các trạng từ thật sự dùng được trước 들리지 않습니다 bằng nhiễu sai nghĩa rõ; không dựa vào tính quen thuộc hơn của 잘 để chấm duy nhất."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 43,
+      "muc": "CHẶN",
+      "mo_ta": "“비옷과 장화를 신고” dùng chung 신다 cho cả 비옷; 비옷 phải đi với 입다, còn 장화 đi với 신다. Câu mẫu hiện dạy sai kết hợp danh từ–động từ.",
+      "sua": "Sửa thành “비옷을 입고 장화를 신고”."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn dùng chung có “처음 만난 사람인데도 오래된 친구처럼 편했습니다”. Cấu trúc -(으)ㄴ/는데도 được evals-vong1.md B5 nêu đích danh là cấu trúc cấp 3 trở lên, ngoài trần TOPIK I cấp 1–2.",
+      "sua": "Diễn đạt quan hệ tương phản bằng cấu trúc cấp 1–2, chẳng hạn “처음 만난 사람이지만 오래된 친구처럼 편했습니다”."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn dùng chung có “처음 만난 사람인데도 오래된 친구처럼 편했습니다”. Cấu trúc -(으)ㄴ/는데도 được evals-vong1.md B5 nêu đích danh là cấu trúc cấp 3 trở lên, ngoài trần TOPIK I cấp 1–2.",
+      "sua": "Diễn đạt quan hệ tương phản bằng cấu trúc cấp 1–2, chẳng hạn “처음 만난 사람이지만 오래된 친구처럼 편했습니다”."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 24,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Lời nữ “작은 물건도 새롭게 보이더라고요” dùng đuôi hồi tưởng -더라고요; bảng ngữ pháp nội bộ vocab/grammar_patterns.tsv ghi mẫu 더라고요 bắt đầu ở cấp 4. Đây là cấu trúc đáng kiểm lại so với trần cấp 1–2, không chỉ vấn đề văn phong.",
+      "sua": "Đổi sang cách kể đơn giản như “작은 물건도 새롭게 보였어요” để tránh cấu trúc hồi tưởng vượt phạm vi; kiểm lại độ dài sau sửa."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 59,
+      "muc": "CHẶN",
+      "mo_ta": "Câu chèn “저는 아버지가 그 신발을 편하게 자주 신으시면 좋겠다고 생각했습니다” không chỉ hợp ㉡: tại ㉠, mạch “mua giày → mong bố đi thường xuyên → bố cất giày → 그래서 rủ bố đi bộ” cũng trôi chảy và đủ tiền ngữ 그 신발. Vì vậy ① ㉠ vẫn bảo vệ được bên cạnh ② ㉡.",
+      "sua": "Thêm liên kết buộc câu chèn đứng sau việc bố không đi giày, chẳng hạn mở câu chèn bằng “하지만 저는”, rồi kiểm lại cả bốn vị trí."
+    },
+    {
+      "ma_muc": "A9",
+      "cau": 58,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Sau việc người kể tìm ảnh trường mẹ từng học và bạn nói “할머니도 이 학교에 다녔어”, kết luận “그래서 두 분이 친구였을까 생각하며 웃었습니다” nhảy từ cùng trường sang mẹ của mình có thể là bạn của bà của bạn. Không bất khả thi nhưng chênh thế hệ làm suy luận trong mạch sắp xếp gượng và chưa có dữ kiện cùng thời.",
+      "sua": "Cho bạn nói về 어머니 thay vì 할머니, hoặc thêm dữ kiện hai người cùng thời đi học nếu muốn giữ ý suy đoán bạn bè."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 1,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhãn nhiễu sai nghĩa có tính hệ thống trong toàn đề, không chỉ hình thức dòng Nhiễu. Ví dụ câu 1: ④ “책상 위에 있습니다” đáp nơi chốn cho “누구 것입니까” phải là A2, không phải A1; câu 2: ② “학교에서 읽습니다” cũng là A2, không phải A3 (đảo khẳng định/phủ định). Câu 35: các trợ từ sai bị gán F1/F3 dù đây là F2 (sai hình thức). Câu 40–42 lại gán nhãn I cho cả những phương án đúng, trong khi thư viện I mô tả cách tạo phương án sai. Các mô tả chung “khác chi tiết hoặc quan hệ của văn bản” không thay thế định nghĩa từng nhãn.",
+      "sua": "Rà nghĩa nhãn trên toàn đề theo chung.md mục 4; phân loại theo cơ chế sai thật, ví dụ A2 cho sai loại thông tin, F2 cho trợ từ sai, C5 cho đổi số liệu. Với họ I, ghi cơ chế của phương án không khớp cần chọn thay vì áp nhãn nhiễu sai cho các phương án khớp."
+    }
+  ]
+}

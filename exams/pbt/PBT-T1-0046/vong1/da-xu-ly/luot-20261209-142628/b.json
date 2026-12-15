@@ -1,0 +1,17 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"F","cau":53,"muc":"CẢNH BÁO","mo_ta":"Đoạn thư dùng địa danh thật \"설악산\" (\"저는 지금 가족과 같이 설악산에 와 있습니다\"), trái danh mục cấm mục 8 (không dùng địa danh có thật).","sua":"Đổi \"설악산\" thành \"산\" (\"가족과 같이 산에 와 있습니다\"), giữ nguyên các câu còn lại."},
+  {"ma_muc":"A3","cau":39,"muc":"CẢNH BÁO","mo_ta":"\"저는 어젯밤에 늦게 ( ) 아침에 피곤합니다\": ② 자면 (\"늦게 자면 아침에 피곤합니다\") đọc theo nghĩa thói quen vẫn tự nhiên nên có nguy cơ thành đáp án thứ hai dù có \"어젯밤\".","sua":"Thêm dấu hiệu việc đã xảy ra một lần, ví dụ \"어젯밤에 늦게 ( ) 오늘 아침에 피곤합니다\", hoặc đổi vế sau thành \"오늘 아침에 피곤했습니다\" để loại ② và ③."},
+  {"ma_muc":"B1","cau":67,"muc":"CẢNH BÁO","mo_ta":"Đoạn 67-68 dùng \"시들다/시들기\" bốn lần, từ này có vẻ vượt cấp 1-2 và cần để hiểu lý do chọn \"바로\".","sua":"Đổi thành từ đơn giản hơn, ví dụ \"꽃이 죽기 시작하면\" hoặc \"꽃이 나빠지기 시작하면\" (sửa cả câu 2 và 5 của đoạn)."},
+  {"ma_muc":"A7","cau":33,"muc":"GHI CHÚ","mo_ta":"\"옷을 물에 씻습니다\" không tự nhiên (tự nhiên là \"옷을 빨아요\").","sua":"Có thể đổi thành \"저는 옷을 빱니다\" nếu từ nằm trong trần; không bắt buộc."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D5","cau":31,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm, hình thức đã do script lo. Về nghĩa ①②③ đều sai rõ so với \"내일/모레\" và hai việc sắp làm, đáp án ④ duy nhất."},
+  {"ma_muc":"D5","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. Câu có từ khóa trực tiếp \"층\", ①③④ sai xác định, không có đáp án thứ hai."},
+  {"ma_muc":"D5","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. ①②④ sai rõ so với việc giặt đồ; đáp án ③ duy nhất."},
+  {"ma_muc":"D6","cau":37,"quyet_dinh":"chấp nhận","ly_do":"\"모두\" là trạng từ chứ không phải từ tuyệt đối làm lộ đáp án; sai vì không hợp \"영화를 봅니다\" và \"한 달에 한 번쯤\", ngoài ra ③ \"아직\" và ④ \"너무\" cũng sai ngữ nghĩa. Đáp án \"가끔\" duy nhất."},
+  {"ma_muc":"D5","cau":46,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. Ba nhiễu (창문 닦기, 저녁 일찍, 사진) đều không có trong bài, sai xác định; ③ khớp câu cuối."},
+  {"ma_muc":"D5","cau":66,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. ①②④ đều trái rõ với văn bản (오른쪽, 오른쪽 위, 봉투 필요 없음); không có đáp án thứ hai."},
+  {"ma_muc":"D5","cau":70,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. ①③④ trái rõ câu 7, 3, 8; ② duy nhất."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

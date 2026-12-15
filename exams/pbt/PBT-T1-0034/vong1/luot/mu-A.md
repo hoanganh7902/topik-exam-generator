@@ -1,0 +1,2 @@
+# Đọc mù A — câu 1–30
+Đã kiểm tra lời nghe, phương án và mô tả hình 15–16. Các đáp án 1–30 có căn cứ duy nhất. Câu 12 dùng nam hỏi «누나가 몇 살이에요?» và nữ trả lời có thể hiểu hỏi chị của người nam; không buộc hiểu nữ gọi chị là 누나, nên không kết lỗi ngữ pháp. Câu 20 «창문 옆에서 안경을 잊어버렸습니다» hiểu quên kính ở chỗ ngồi cạnh cửa sổ, phù hợp lời thoại. Chưa thấy lỗi cứng mới. Hình 15–16 chỉ xác nhận được theo đặc tả, không xác nhận ảnh thành phẩm.

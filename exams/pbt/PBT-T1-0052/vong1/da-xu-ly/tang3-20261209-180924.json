@@ -1,0 +1,156 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "B5",
+   "cau": 17,
+   "muc": "CHẶN",
+   "mo_ta": "싸더라고요 dùng -더라고요 hồi tưởng và thuật lại phát hiện trực tiếp; đây là mẫu trung cấp, vượt phạm vi A1–A2. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi 네, 물건이 아주 싸더라고요. thành 네, 물건이 아주 쌌어요."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D6",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 trong nhiễu vứt hết trái cây trái ngược rõ với đề nghị bán rẻ; từ tuyệt đối không tạo đáp án kép hay sai dữ kiện. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nội dung hiện tại nói thay đổi thói quen đọc sách sau lời khuyên; giống dạng điền 그래서 không đủ chứng minh cùng ý. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh điền chỗ trống tiêu chuẩn, không phải nội dung chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh điền chỗ trống tiêu chuẩn, không phải nội dung chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 오늘이라 là N이다 + -(이)라(서) chỉ nguyên nhân, không phải mệnh lệnh -라; ngữ cảnh hạn trả sách rõ, không có mẫu nâng cao. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 59,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 그러자 là từ nối sự việc sửa chiều dài gỗ rồi giá đứng vững, không phải đuôi đề nghị -자. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 60,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 그러자 là từ nối sự việc sửa chiều dài gỗ rồi giá đứng vững, không phải đuôi đề nghị -자. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 61,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh điền chỗ trống tiêu chuẩn, không phải nội dung chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh điền chỗ trống tiêu chuẩn, không phải nội dung chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh điền chỗ trống tiêu chuẩn, không phải nội dung chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 69,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh điền chỗ trống tiêu chuẩn, không phải nội dung chép giáo trình. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-09",
+  "ket_luan": "không đạt"
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+  "loi": [
+    {"ma_muc":"A2","cau":9,"muc":"CẢNH BÁO","mo_ta":"Hội thoại 'bạn cùng lớp đá bóng, cùng cổ vũ': phương án ② 공원 cũng bảo vệ được (đá bóng ở công viên rồi cổ vũ), đáp án ③ 운동장 chỉ hợp hơn một chút.","sua":"Đổi phương án ② 공원 thành nơi không chơi thể thao được (ví dụ 은행 hoặc 도서관) và sửa nhãn nhiễu B3; hoặc thêm chi tiết 'trường' vào lời thoại (예: '우리 학교 반 친구들이 축구를 해요')."},
+    {"ma_muc":"A2","cau":28,"muc":"CẢNH BÁO","mo_ta":"Phương án ① '남자는 우산을 가져갈 겁니다': người nam không bao giờ nói bỏ ô (chỉ nghe người nữ khuyên 비옷), nên nhãn 'C3' không dựa trên lời nói rõ ràng; người nghe có thể coi ① là chưa kết luận được.","sua":"Thêm vào lượt nam thứ ba: '그래요? 그럼 우산은 안 가져갈게요. 사진을 많이 찍을 거라서 휴대 전화 충전기도 꼭 넣어야겠어요.' để ① sai rõ."},
+    {"ma_muc":"A5","cau":4,"muc":"CẢNH BÁO","mo_ta":"Phương án ④ '네, 운동 했어요' viết cách chữ ('운동 했어요'), lỗi chính tả và dạy viết sai.","sua":"Sửa thành '네, 운동했어요.'"}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"sửa","ly_do":"음식 là từ khóa của câu 13 (đáp án), 55 (đáp án ② và đoạn) và 56 (đáp án ④) vượt ngưỡng 2. Sửa: ở câu 56 ④ diễn đạt lại thành '매운 것을 못 먹으면 주문할 때 직원에게 말해야 합니다' (bỏ chữ 음식), giữ nguyên nghĩa."},
+    {"ma_muc":"J1","cau":1,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.53 với 0001 câu 2, thấp; câu hỏi 'mua sách ở đâu' đáp '학교 앞에서' là tình huống phổ thông, thông tin cần nghe và đáp án khác (không cùng đáp án đúng). Chấp nhận."},
+    {"ma_muc":"J1","cau":1,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.53 với 0004 câu 1, thấp; cùng loại câu hỏi đáp ngắn nên giống khung, không cùng thông tin cần nghe. Chấp nhận."},
+    {"ma_muc":"J1","cau":3,"quyet_dinh":"chấp nhận","ly_do":"Hỏi tuổi em ('몇 살이에요?' đáp 'N살') là câu hỏi đáp A1 tối thiểu, chỉ giống ở khuôn câu; đề cần có dạng này, điểm 0.69 vẫn dưới ngưỡng 1.0 và đáp án (열 살) khác. Chấp nhận."},
+    {"ma_muc":"D5","cau":5,"quyet_dinh":"chấp nhận","ly_do":"Cả ba nhiễu đều là lời chào/chúc không hợp việc nhận quà, sai rõ và không có phương án hai bảo vệ được; D5 là mục mềm, chỉ ghi chú."},
+    {"ma_muc":"J1","cau":5,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.75 với 0001 câu 5, cao, cùng tình huống nhận quà và cùng đáp án 'cảm ơn'. Sửa: đổi tình huống và đáp án đúng, ví dụ nam: '제가 가방을 들어 드릴까요?' đáp án ④ '고마워요. 부탁해요.' và đổi nhiễu cho khớp."},
+    {"ma_muc":"D5","cau":6,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu (축하, 오랜만이에요, 잘 다녀오세요) sai rõ với lời nhờ mở cửa; D5 mục mềm."},
+    {"ma_muc":"J1","cau":7,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.71 với 0002 câu 7; cùng ý (cắt tóc, 미용실). Sửa: thay hội thoại sang địa điểm khác chưa dùng, ví dụ '여자: 이 약은 하루에 몇 번 먹어요? 남자: 하루에 세 번 드세요.' đáp án 약국 và sửa phương án."},
+    {"ma_muc":"J1","cau":7,"quyet_dinh":"sửa","ly_do":"Điểm giống 1.00 với 0016 câu 10: trùng hoàn toàn cùng tình huống và đáp án. Sửa cùng mục trên (đổi địa điểm đáp án)."},
+    {"ma_muc":"D5","cau":8,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu (극장, 집, 공원) sai rõ với hội thoại mua táo; D5 mục mềm."},
+    {"ma_muc":"J1","cau":8,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.61 với 0003 câu 7, thấp; chợ là địa điểm phổ biến nhưng chi tiết (사과 한 봉지, 이천 원) khác. Chấp nhận."},
+    {"ma_muc":"J1","cau":8,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.60 với 0004 câu 9, thấp; chấp nhận như mục trên."},
+    {"ma_muc":"D5","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Nhãn nhiễu chỉ B1; D5 mục mềm (nhưng ghi riêng lỗi A2 ở câu 9 về phương án ② 공원)."},
+    {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.61 với 0015 câu 7 (cửa hàng bán hoa), thấp; chi tiết 장미 열 송이, 포장 khác. Chấp nhận."},
+    {"ma_muc":"D5","cau":11,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu (이름, 나이, 고향) sai rõ với nội dung về thứ trong tuần; D5 mục mềm."},
+    {"ma_muc":"J1","cau":11,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.58 với 0003 câu 11, thấp, chủ đề 'thứ trong tuần' là khuôn nhóm 11–14 nên giống khuôn là bình thường. Chấp nhận."},
+    {"ma_muc":"D5","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu (직업, 이름, 날짜) sai rõ; D5 mục mềm."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Điểm 0.67 với 0007 câu 11 và còn trùng thêm 0010 và 0016 (cùng ý 'hỏi sở thích → 취미'): ba đề khác cùng nhắm vào một ý, nên cộng dồn đáng kể. Sửa: đổi sang phạm trù khác như '운동', '계절' hoặc '가족' (ví dụ: 'Tôi có ba người, bố mẹ và em' → 가족) và sửa đáp án, nhiễu."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Điểm 0.60 với 0010 câu 11: gộp cùng xử lý với mục trên (đổi phạm trù)."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Điểm 0.64 với 0016 câu 12: gộp cùng xử lý với mục trên (đổi phạm trù)."},
+    {"ma_muc":"J1","cau":14,"quyet_dinh":"sửa","ly_do":"Điểm 0.70 với 0001 câu 13 và 0.75 với 0010 câu 12: cùng ý hỏi ngày sinh. Sửa: đổi chủ đề đáp án sang '날씨' hoặc '시간' (ví dụ: '지금 몇 시예요? — 세 시 십 분이에요.') và sửa phương án nhiễu."},
+    {"ma_muc":"J1","cau":14,"quyet_dinh":"sửa","ly_do":"Điểm 0.75 với 0010 câu 12: gộp cùng xử lý với mục trên."},
+    {"ma_muc":"D5","cau":17,"quyet_dinh":"chấp nhận","ly_do":"Cả ba nhiễu C5 đổi thông tin khác nhau (ngày, giờ, nơi), mỗi phương án sai rõ; D5 mục mềm."},
+    {"ma_muc":"B5","cau":24,"quyet_dinh":"sửa","ly_do":"'어디에 썼는지 모르겠어요' dùng '-는지' gián tiếp, vượt cấp 2 (quyển 3). Sửa lượt nam: '이번 달에 돈을 받았는데 벌써 거의 없어요. 돈을 어디에 썼어요? 저도 기억이 안 나요.' hoặc '이번 달에 돈을 받았는데 벌써 거의 없어요. 정말 큰일이에요.'"},
+    {"ma_muc":"B5","cau":27,"quyet_dinh":"sửa","ly_do":"'뭘 넣어야 할지 모르겠어요' dùng '-ㄹ지' gián tiếp vượt cấp 2. Sửa lượt nam đầu: '다음 주에 바닷가 마을에 여행을 가요. 가방에 뭘 넣어요? 잘 모르겠어요.'"},
+    {"ma_muc":"B5","cau":28,"quyet_dinh":"sửa","ly_do":"Cùng đoạn hội thoại với câu 27, cùng lỗi '-ㄹ지': sửa chung như câu 27 (đổi lượt nam đầu sang câu trực tiếp)."},
+    {"ma_muc":"J1","cau":29,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.50 với 0005 câu 29, thấp; tình huống mất đồ ở sân bay hơi quen nhưng chi tiết (túi đen, búp bê, ví) khác. Chấp nhận."}
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

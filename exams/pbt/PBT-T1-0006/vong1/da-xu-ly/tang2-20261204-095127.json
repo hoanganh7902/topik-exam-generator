@@ -1,0 +1,78 @@
+{
+ "da_kiem": [
+  4,
+  7,
+  11,
+  18,
+  22,
+  25,
+  26,
+  30,
+  36,
+  38,
+  53,
+  54,
+  58,
+  63,
+  64
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 53,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Chỗ trống ㉠ nằm giữa \"지난 주말에는 날씨가 아주 좋았습니다. ( ㉠ ) 저는 혼자 기차를 타고 바다에 갔습니다.\" Phương án ② 그리고 cũng nối được hai câu này một cách tự nhiên (liệt kê: thời tiết tốt, và đi biển), người bản ngữ khó loại hẳn. Quan hệ nguyên nhân – kết quả của 그래서 chỉ là mức \"hợp hơn\", chưa đủ để ② sai xác định được. Nhãn \"② F3\" cũng chưa đúng với thực tế.",
+   "sua": "Đổi phương án ② 그리고 thành liên từ sai rõ (ví dụ 그렇지만 hoặc 그러면), hoặc làm câu trước thể hiện nhân quả rõ hơn (ví dụ \"날씨가 아주 좋아서 집에 있기 싫었습니다. ( ㉠ ) ...\"). Giữ ④ 그래서 làm đáp án."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 25,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ① \"기숙사 청소를 부탁하려고\" được gắn nhãn E3 (hệ quả/nguyên nhân thay vì mục đích), nhưng nội dung phương án là một mục đích khác (E1: cùng chủ đề, khác nội dung), không phải hệ quả. Lời đọc có \"잘 부탁드립니다\" nên ① có chút sức hút, nhưng người nghe vẫn loại được vì không ai nhờ học sinh dọn.",
+   "sua": "Đổi nhãn ① thành E1 (hoặc E2). Không cần sửa nội dung."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 26,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ③ \"학생들이 직접 청소를 합니다\" được gắn C2 (gán sai nhân vật), nhưng lời đọc không nói ai dọn (\"기숙사 건물을 청소합니다\") nên thực chất là C4 (không được nhắc). Không ảnh hưởng đáp án.",
+   "sua": "Đổi nhãn ③ thành C4."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 11,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ③ 계절 ghi \"B1 (cùng nhóm thời tiết, quá rộng)\": phần ghi chú \"quá rộng\" là B3, không phải B1. Nội dung vẫn sai xác định (câu hỏi là 날씨, không hỏi mùa).",
+   "sua": "Đổi nhãn ③ thành B3."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 4,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ① \"네, 만나고 싶어요\" gắn nhãn A2 (sai loại thông tin). Thực chất là đáp có/không cho câu hỏi \"누구를\" (A3 theo định nghĩa chung.md: sai chiều khẳng định/phủ định) hoặc A2 theo cách dùng ở câu 1; không ảnh hưởng đáp án (① vẫn sai rõ).",
+   "sua": "Giữ A2 nếu coi \"đáp có/không cho câu hỏi người\" là A2 như câu 1; hoặc ghi rõ để nhất quán."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 7,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đáp án phụ thuộc vào \"기구가 많아요\" để loại ② 수영장 và ① 학원 (cả hai đều có thể \"운동하고 싶은데 한 달에 오만 원\"). Hiện đủ để loại, nhưng nếu người nghe không bắt được \"기구\" thì ① ② vẫn bảo vệ được. Còn đáp án ③ 체육관 hợp lý, không phải lỗi.",
+   "sua": "Có thể đổi \"기구가 많아요\" thành \"운동 기구가 많아요\" để rõ hơn; không bắt buộc."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 25,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. Phương án 3 (chuẩn bị nước uống) cũng được nhắc trong bài, nhưng mục đích chính là báo thời gian không có nước.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 53,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. Chọn 그래서 (thời tiết đẹp nên đi biển); phương án 2 그리고 cũng chấp nhận được.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  }
+ ],
+ "quyet_dinh": []
+}

@@ -1,0 +1,682 @@
+[
+ {
+  "ma_muc": "B3",
+  "cau": null,
+  "muc": "GHI CHÚ",
+  "mo_ta": "11 từ ngoài kho giáo trình: 그림책 (câu 25,26; KRDICT 중급); 사진관 (câu 9; KRDICT 중급); 쓸쓸 (câu 59,60; KRDICT không có); 윗 (câu 63,64; KRDICT không có); 윗글 (câu 50,54,56,60,62,66,68,70; KRDICT không có); 음악실 (câu 63,64; KRDICT không có); 이거 (câu 8; KRDICT 초급); 이곳 (câu 29; KRDICT 초급); 이야기책 (câu 25,26; KRDICT 중급); 저희 (câu 5; KRDICT 초급); 주인아저씨 (câu 59,60; KRDICT 중급)",
+  "tang": 1,
+  "sua": "Chỉ để biết: ghi vào báo cáo từ ngoài giáo trình."
+ },
+ {
+  "ma_muc": "D4",
+  "cau": null,
+  "muc": "GHI CHÚ",
+  "mo_ta": "điểm kỳ vọng của thí sinh ngưỡng cấp 1 = 96 (ngưỡng 80 ± 15); đây là ước lượng theo giả định (evals-vong1.md D.1, D9)",
+  "tang": 1,
+  "sua": "Cân lại phân bố mức khó dễ/vừa/khó nếu lệch quá nhiều."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 25,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 25: mức khó khung 'vừa', độ dài 124 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 45,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 45: mức khó khung 'dễ', độ dài 47 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 49,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 49: mức khó khung 'vừa', độ dài 110 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 57,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 57: mức khó khung 'vừa', độ dài 94 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 65,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 65: mức khó khung 'vừa', độ dài 145 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 67,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 67: mức khó khung 'vừa', độ dài 141 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 69,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 69: mức khó khung 'vừa', độ dài 150 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 5,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 5: 1/1 từ vượt trần cho phép: 저희(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 8,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 8: 1/1 từ vượt trần cho phép: 이거(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 12,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 12: 1/1 từ vượt trần cho phép: 사흘(cấp 4)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 19,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 19: 1/3 từ vượt trần cho phép: 익다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 23,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 23: 1/3 từ vượt trần cho phép: 우리(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 24,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 24: 3/3 từ vượt trần cho phép: 두다(cấp 3), 없애다(cấp 3), 잃다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 25,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 25: 3/5 từ vượt trần cho phép: 여러분(cấp 3), 주민(cấp 4), 찢어지다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 26,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 26: 3/5 từ vượt trần cho phép: 여러분(cấp 3), 주민(cấp 4), 찢어지다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 27,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 27: 2/3 từ vượt trần cho phép: 키우다(cấp 3), 화분(cấp 5)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 28,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 28: 2/3 từ vượt trần cho phép: 키우다(cấp 3), 화분(cấp 5)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 29,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 29: 1/4 từ vượt trần cho phép: 서랍(cấp 4)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 30,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 30: 1/4 từ vượt trần cho phép: 서랍(cấp 4)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 37,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 37: 1/1 từ vượt trần cho phép: 들리다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 39,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 39: 1/1 từ vượt trần cho phép: 종이(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 41,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 41: 1/2 từ vượt trần cho phép: 성인(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 44,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 44: 1/1 từ vượt trần cho phép: 기뻐하다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 47,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 47: 1/1 từ vượt trần cho phép: 자신(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 48,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 48: 1/1 từ vượt trần cho phép: 풍경(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 49,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 49: 1/2 từ vượt trần cho phép: 똑같다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 50,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 50: 2/2 từ vượt trần cho phép: 똑같다(cấp 3), 윗글(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 51,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 51: 3/3 từ vượt trần cho phép: 마르다(cấp 3), 솔(cấp 3), 털다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 52,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 52: 3/3 từ vượt trần cho phép: 마르다(cấp 3), 솔(cấp 3), 털다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 53,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 53: 1/2 từ vượt trần cho phép: 쓰이다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 54,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 54: 2/2 từ vượt trần cho phép: 쓰이다(cấp 3), 윗글(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 55,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 55: 2/3 từ vượt trần cho phép: 막다(cấp 4), 햇빛(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 56,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 56: 3/3 từ vượt trần cho phép: 막다(cấp 4), 윗글(ngoài kho), 햇빛(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 57,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 57: 3/4 từ vượt trần cho phép: 두다(cấp 3), 뛰어가다(cấp 3), 자기(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 58,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 58: 4/4 từ vượt trần cho phép: 가득(cấp 3), 밀가루(cấp 3), 반죽(cấp 3), 익다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 59,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 59: 3/3 từ vượt trần cho phép: 문장(cấp 3), 쓸쓸(ngoài kho), 안부(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 60,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 60: 2/3 từ vượt trần cho phép: 쓸쓸(ngoài kho), 윗글(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 61,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 61: 3/6 từ vượt trần cho phép: 놓이다(cấp 4), 맡다(cấp 3), 움직이다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 62,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 62: 4/6 từ vượt trần cho phép: 놓이다(cấp 4), 맡다(cấp 3), 움직이다(cấp 3), 윗글(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 63,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 63: 1/1 từ vượt trần cho phép: 윗(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 64,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 64: 1/1 từ vượt trần cho phép: 윗(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 65,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 65: 4/5 từ vượt trần cho phép: 녹음(cấp 5), 목소리(cấp 3), 문장(cấp 3), 실수(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 66,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 66: 5/5 từ vượt trần cho phép: 녹음(cấp 5), 목소리(cấp 3), 문장(cấp 3), 실수(cấp 3), 윗글(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 68,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 68: 1/4 từ vượt trần cho phép: 윗글(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 69,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 69: 2/4 từ vượt trần cho phép: 동전(cấp 3), 떨어지다(cấp 3)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 70,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 70: 3/4 từ vượt trần cho phép: 동전(cấp 3), 떨어지다(cấp 3), 윗글(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 8,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 8: mẫu 'ᆫ+거' xuất hiện đầu ở quyển 3 (> 2): …큰 걸 써 보세요.…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 17,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 17: mẫu 'ᆫ가요' xuất hiện đầu ở quyển 3 (> 2): …그럼 이 셔츠인가요?…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 29,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 29: mẫu '어+놓' xuất hiện đầu ở quyển 3 (> 2): …찾은 물건은 이 서랍에 모아 놓습니다.…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 29,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 29: mẫu '나요' xuất hiện đầu ở quyển 3 (> 2): …파란색은 두 권인데 이 중에 손님 것이 있나요?…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 30,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 30: mẫu '어+놓' xuất hiện đầu ở quyển 3 (> 2): …찾은 물건은 이 서랍에 모아 놓습니다.…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 30,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 30: mẫu '나요' xuất hiện đầu ở quyển 3 (> 2): …파란색은 두 권인데 이 중에 손님 것이 있나요?…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 52,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 52: mẫu 'ᆫ지' xuất hiện đầu ở quyển 3 (> 2): …무엇에 대한 내용인지 맞는 것을 고르십시오.…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 57,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 57: mẫu '라' xuất hiện đầu ở quyển 3 (> 2): …나–가–라–다…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 58,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 58: mẫu '라' xuất hiện đầu ở quyển 3 (> 2): …다–나–가–라…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 63,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 63: mẫu '었+는지' xuất hiện đầu ở quyển 3 (> 2): …왜 윗글을 썼는지 맞는 것을 고르십시오.…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 69,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 69: mẫu 'ᆫ가' xuất hiện đầu ở quyển 3 (> 2): …일을 마치고 돌아오는 길에는 저도 누군가를 도와주고 싶…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 70,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 70: mẫu 'ᆫ가' xuất hiện đầu ở quyển 3 (> 2): …일을 마치고 돌아오는 길에는 저도 누군가를 도와주고 싶…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 7,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 10 của đề PBT-T1-0001 (điểm giống 0.74); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 7,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 8 của đề PBT-T1-0009 (điểm giống 0.59); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 13,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 14 của đề PBT-T1-0025 (điểm giống 0.58); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 7,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 9 của đề PBT-T1-0028 (điểm giống 0.67); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 6,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 6 của đề PBT-T1-0034 (điểm giống 0.63); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 7,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 7 của đề PBT-T1-0034 (điểm giống 0.70); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 7,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 10 của đề PBT-T1-0035 (điểm giống 0.58); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 9,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 7 của đề PBT-T1-0042 (điểm giống 0.59); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 7,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 7 của đề PBT-T1-0049 (điểm giống 0.70); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 7,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 10 của đề PBT-T1-0050 (điểm giống 0.65); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 3,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 3 của đề PBT-T1-0053 (điểm giống 0.85); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 7,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 7 của đề PBT-T1-0056 (điểm giống 0.78); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "J1",
+  "cau": 51,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "nghi cùng ý với câu 51 của đề PBT-T1-0058 (điểm giống 0.58); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+  "tang": 1,
+  "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt)."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 66,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "từ tuyệt đối '모두' ở phương án ②",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 26,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 28,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 30,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 49,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 51,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 53,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 55,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 61,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 65,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 67,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 69,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ }
+]

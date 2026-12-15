@@ -1,0 +1,1 @@
+Đọc mù 1–30: C25 diễn đạt nước nóng toàn khách sạn rồi ngoại lệ tầng một rõ ngay sau, vẫn hiểu hạn chế ở phòng; không làm sai đáp án C25–26. C3 공항은 dùng chủ đề thay 공항까지 hơi khẩu ngữ nhưng không sai ngữ pháp rõ. Không phát hiện lỗi cứng mới; đáp án đơn nhất, tên 김수미 là tên hư cấu thông dụng không kèm định danh thật.

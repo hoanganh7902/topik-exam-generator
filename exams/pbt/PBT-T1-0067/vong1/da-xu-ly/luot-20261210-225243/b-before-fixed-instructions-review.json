@@ -1,0 +1,96 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 36,
+      "muc": "CHẶN",
+      "mo_ta": "Câu dẫn `다음 주가 시험입니다` gượng và không phải cách diễn đạt chuẩn nên dạy cho người học sơ cấp.",
+      "sua": "Đổi thành `다음 주에 시험이 있습니다. 오늘부터 ( ).`"
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 48,
+      "muc": "CHẶN",
+      "mo_ta": "`불을 조금 어둡게 합니다` và `하루 종일 쓰던 눈이 편해집니다` đều không tự nhiên; đặc biệt không nói `쓰던 눈` để chỉ đôi mắt mệt do dùng cả ngày.",
+      "sua": "Viết lại bằng mẫu cấp 1–2, chẳng hạn `저는 저녁에 불을 약하게 켭니다. 그러면 피곤한 눈이 편해집니다.`; điều chỉnh phương án nếu cần nhưng giữ đáp án duy nhất."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 51,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm đáp án `두꺼운 옷은 얇은 옷과 하나씩 같이 놓으십시오` rất gượng và ý nghĩa không rõ; `하나씩 같이` không diễn đạt cách để khoảng trống cho gió đi qua.",
+      "sua": "Viết lại câu và bộ lựa chọn để diễn đạt rõ việc để khoảng cách giữa quần áo, ví dụ `두꺼운 옷과 얇은 옷을 ( ㉠ ) 놓으십시오` với đáp án tự nhiên như `사이를 두고`."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 52,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn văn nói về cách phơi/làm khô quần áo trong nhà, nhưng đáp án ① `집에서 빨래를 하는 방법` thường có nghĩa rộng là cách giặt/làm việc giặt đồ, không khớp chính xác nội dung.",
+      "sua": "Đổi ① thành `집 안에서 빨래를 말리는 방법`."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 53,
+      "muc": "CHẶN",
+      "mo_ta": "Phương án ③ `빌리고도만` là tổ hợp hình thái sai, khiến nhiễu bị loại chỉ bằng lỗi ngữ pháp.",
+      "sua": "Thay ③ bằng một hình thức có tồn tại và hợp cú pháp nhưng sai trong ngữ cảnh; đồng thời bảo đảm chỉ ① hoàn thành câu đúng."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 67,
+      "muc": "CHẶN",
+      "mo_ta": "Phương án ④ `물어서도 안 되고` không thể nối trực tiếp tự nhiên với mệnh đề kết quả `그 친구가 불편할 수 있습니다`; nhiễu lộ qua cấu trúc sai.",
+      "sua": "Thay ④ bằng một vĩ tố có hình thức hợp lệ nhưng không phù hợp quan hệ nguyên nhân–điều kiện của câu; giữ ① là đáp án duy nhất."
+    }
+  ],
+  "quyet_dinh": [
+    {"ma_muc": "J1", "cau": 36, "quyet_dinh": "chấp nhận", "ly_do": "Tình huống chuẩn bị học vì tuần sau thi là ngữ cảnh đời thường phổ biến; mức giống ý thấp không tự nó tạo lỗi chất lượng trong câu hiện tại."},
+    {"ma_muc": "J1", "cau": 37, "quyet_dinh": "chấp nhận", "ly_do": "Bật đèn khi phòng tối là kết hợp từ cơ bản bắt buộc ở trình độ sơ cấp; nghi giống ý không làm câu sai hoặc mất tính duy nhất."},
+    {"ma_muc": "B5", "cau": 44, "quyet_dinh": "sửa", "ly_do": "`데려다주다` vượt cấp 2 dù nằm trong phương án sai; đổi phương án ② sang cách cấp 1–2 như `저는 동생과 역까지 갔습니다` và giữ nó sai rõ."},
+    {"ma_muc": "B5", "cau": 48, "quyet_dinh": "sửa", "ly_do": "Mẫu `-게 하다` vượt trần và câu `불을 어둡게 합니다` còn gượng; đổi sang `불을 약하게 켭니다`."},
+    {"ma_muc": "B5", "cau": 48, "quyet_dinh": "sửa", "ly_do": "`-던` vượt cấp 2 và `하루 종일 쓰던 눈` không tự nhiên; đổi sang câu đơn với `피곤한 눈`."},
+    {"ma_muc": "B5", "cau": 49, "quyet_dinh": "sửa", "ly_do": "`-아/어 놓다` vượt cấp 2; đổi `상자 안에 넣어 놓았습니다` thành `상자 안에 두었습니다`."},
+    {"ma_muc": "B5", "cau": 49, "quyet_dinh": "sửa", "ly_do": "`-(이)라는 것` vượt cấp 2; viết lại mệnh đề sau chỗ trống bằng câu trực tiếp cấp 1–2, ví dụ `친구에게 물어보니 꽃의 씨였습니다`."},
+    {"ma_muc": "J3", "cau": 49, "quyet_dinh": "chấp nhận", "ly_do": "Đây là câu lệnh chuẩn cố định của dạng điền chỗ trống TOPIK, không phải nội dung câu hỏi cần diễn đạt lại."},
+    {"ma_muc": "B5", "cau": 50, "quyet_dinh": "sửa", "ly_do": "Câu 50 dùng chung đoạn có `-아/어 놓다` vượt cấp 2; đổi thành `상자 안에 두었습니다`."},
+    {"ma_muc": "B5", "cau": 50, "quyet_dinh": "sửa", "ly_do": "Câu 50 dùng chung đoạn có `-(이)라는 것` vượt cấp 2; viết lại đoạn bằng cấu trúc cấp 1–2."},
+    {"ma_muc": "B5", "cau": 51, "quyet_dinh": "sửa", "ly_do": "`열어 놓는 것` vượt cấp 2; đổi thành `창문을 잠깐 여는 것도 도움이 됩니다`."},
+    {"ma_muc": "J3", "cau": 51, "quyet_dinh": "chấp nhận", "ly_do": "Câu lệnh là công thức chuẩn của dạng bài TOPIK và phải được giữ ổn định."},
+    {"ma_muc": "B5", "cau": 52, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `열어 놓는 것` vượt cấp 2; đổi thành `창문을 잠깐 여는 것도 도움이 됩니다`."},
+    {"ma_muc": "B5", "cau": 52, "quyet_dinh": "sửa", "ly_do": "Câu lệnh `무엇에 대한 내용인지` chứa `-는지` vượt cấp 2; dùng câu lệnh chuẩn đơn giản `무엇에 대한 내용입니까?`."},
+    {"ma_muc": "B5", "cau": 53, "quyet_dinh": "sửa", "ly_do": "`듣다가` vượt cấp 2; tách thành câu cấp 1–2, ví dụ `친구는 눈을 감고 조용히 들었습니다. 그리고 ... 말했습니다`."},
+    {"ma_muc": "J3", "cau": 53, "quyet_dinh": "chấp nhận", "ly_do": "Đây là câu lệnh chuẩn của dạng chọn từ điền chỗ trống, không phải phần nội dung để tạo khác biệt."},
+    {"ma_muc": "B5", "cau": 54, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `-다가` vượt cấp 2; tách thành hai câu nối bằng `그리고`."},
+    {"ma_muc": "B5", "cau": 55, "quyet_dinh": "sửa", "ly_do": "`-(으)려면` vượt cấp 2; đổi mở đầu thành `손으로 쓴 편지를 오래 가지고 있고 싶으면 ...`."},
+    {"ma_muc": "J3", "cau": 55, "quyet_dinh": "chấp nhận", "ly_do": "Câu lệnh chuẩn TOPIK được phép lặp giữa các đề và không ảnh hưởng đáp án."},
+    {"ma_muc": "B5", "cau": 56, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `-(으)려면` vượt cấp 2; thay bằng cấu trúc `-고 싶으면`."},
+    {"ma_muc": "B5", "cau": 58, "quyet_dinh": "sửa", "ly_do": "`데려다주다` vượt cấp 2; viết lại (나) bằng động từ cơ bản, ví dụ `그분은 저와 함께 정류장까지 가 주셨습니다`, rồi kiểm lại thứ tự duy nhất."},
+    {"ma_muc": "B5", "cau": 58, "quyet_dinh": "sửa", "ly_do": "`고마웠던 일` dùng `-던` vượt cấp 2; đổi thành `그날 고마운 일을` hoặc một câu cấp 1–2 tương đương."},
+    {"ma_muc": "B5", "cau": 61, "quyet_dinh": "sửa", "ly_do": "`고맙다는 인사` chứa lời nói gián tiếp vượt cấp 2; đổi thành câu trực tiếp `할머니는 \"고마워요\"라고 하시고 ...` hoặc tách câu cấp 1–2."},
+    {"ma_muc": "B5", "cau": 61, "quyet_dinh": "sửa", "ly_do": "`-다가` là chính mục tiêu của câu nhưng vượt cấp 2; cần thay cả chỗ trống và bộ phương án bằng mẫu cấp 1–2 rồi kiểm lại đáp án duy nhất."},
+    {"ma_muc": "J3", "cau": 61, "quyet_dinh": "chấp nhận", "ly_do": "Câu lệnh chuẩn của dạng điền ngữ pháp không phải nội dung sao chép cần viết lại."},
+    {"ma_muc": "B5", "cau": 62, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `고맙다는` vượt cấp 2; thay bằng lời trực tiếp hoặc câu đơn cấp 1–2."},
+    {"ma_muc": "B5", "cau": 63, "quyet_dinh": "sửa", "ly_do": "Câu lệnh `왜 ... 썼는지` dùng `-는지` vượt cấp 2; đổi sang câu lệnh chuẩn đơn giản như `왜 윗글을 썼습니까?`."},
+    {"ma_muc": "B5", "cau": 63, "quyet_dinh": "sửa", "ly_do": "Phương án ② có `-(으)ㄹ지` vượt cấp 2; thay bằng một mục đích sai rõ dùng cấu trúc cấp 1–2."},
+    {"ma_muc": "B5", "cau": 63, "quyet_dinh": "sửa", "ly_do": "Phương án ③ có `-아/어 달라고` vượt cấp 2; thay bằng một phương án sai rõ với mẫu cấp 1–2."},
+    {"ma_muc": "B5", "cau": 65, "quyet_dinh": "sửa", "ly_do": "Phương án ① `고르느라고` vượt cấp 2; thay bằng một nhiễu có hình thức cấp 1–2 nhưng không phù hợp câu."},
+    {"ma_muc": "J3", "cau": 65, "quyet_dinh": "chấp nhận", "ly_do": "Câu lệnh điền chỗ trống là công thức chuẩn của bài thi, không cần tạo biến thể."},
+    {"ma_muc": "B5", "cau": 66, "quyet_dinh": "sửa", "ly_do": "Phương án đúng `기억하게 합니다` dùng `-게 하다` vượt cấp 2; đổi thành diễn đạt trực tiếp như `작은 돌을 보면 여행이 생각납니다`."},
+    {"ma_muc": "B5", "cau": 67, "quyet_dinh": "sửa", "ly_do": "`얼마씩 낼지` dùng `-(으)ㄹ지` vượt cấp 2; viết lại bằng câu hỏi trực tiếp hoặc câu đơn cấp 1–2."},
+    {"ma_muc": "B5", "cau": 67, "quyet_dinh": "sửa", "ly_do": "`낼 수 있는 만큼` vượt cấp 2; thay bằng diễn đạt đơn giản, ví dụ `각자 돈이 있는 사람은 더 내고 없는 사람은 적게 내도 됩니다`, rồi kiểm lại nghĩa."},
+    {"ma_muc": "B5", "cau": 67, "quyet_dinh": "sửa", "ly_do": "`누가 얼마를 냈는지는` dùng `-는지` vượt cấp 2; đổi thành câu đơn như `누가 얼마를 냈는지 말하지 않아도 됩니다` vẫn còn vượt, vì vậy nên viết trực tiếp `낸 돈은 선물을 받는 사람에게 말하지 않아도 됩니다`."},
+    {"ma_muc": "J3", "cau": 67, "quyet_dinh": "chấp nhận", "ly_do": "Đây là câu lệnh cố định của dạng bài, không phải phần nội dung cần khác giáo trình."},
+    {"ma_muc": "B5", "cau": 68, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `얼마씩 낼지` vượt cấp 2; viết lại bằng cấu trúc cấp 1–2."},
+    {"ma_muc": "B5", "cau": 68, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `낼 수 있는 만큼` vượt cấp 2; thay bằng diễn đạt đơn giản và giữ dữ kiện cho đáp án ④."},
+    {"ma_muc": "B5", "cau": 68, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `누가 얼마를 냈는지는` vượt cấp 2; viết lại thành câu trực tiếp đơn giản."},
+    {"ma_muc": "B5", "cau": 69, "quyet_dinh": "sửa", "ly_do": "`무슨 일이 있는지` dùng `-는지` vượt cấp 2; đổi sang diễn đạt cấp 1–2, chẳng hạn `소리를 듣고 여러 가지 일을 상상하는 것을 좋아했습니다`."},
+    {"ma_muc": "B5", "cau": 69, "quyet_dinh": "sửa", "ly_do": "`하던 일을` dùng `-던` vượt cấp 2; viết lại mệnh đề bằng câu đơn, đồng thời thiết kế lại chỗ trống để chỉ dùng mẫu cấp 1–2."},
+    {"ma_muc": "B5", "cau": 69, "quyet_dinh": "sửa", "ly_do": "`시간이 얼마나 지났는지 압니다` dùng `-는지` vượt cấp 2; đổi thành `이제는 소리만 들어도 시간을 압니다` hoặc câu cấp 1–2 tương đương."},
+    {"ma_muc": "J3", "cau": 69, "quyet_dinh": "chấp nhận", "ly_do": "Câu lệnh chuẩn của dạng điền chỗ trống được giữ nguyên giữa các đề."},
+    {"ma_muc": "B5", "cau": 70, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `무슨 일이 있는지` vượt cấp 2; đổi sang câu đơn cấp 1–2."},
+    {"ma_muc": "B5", "cau": 70, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `하던 일을` với `-던` vượt cấp 2; viết lại bằng cấu trúc cấp 1–2."},
+    {"ma_muc": "B5", "cau": 70, "quyet_dinh": "sửa", "ly_do": "Đoạn dùng chung có `시간이 얼마나 지났는지` vượt cấp 2; đổi thành cách nói trực tiếp cấp 1–2."}
+  ],
+  "ket_luan": "không đạt"
+}

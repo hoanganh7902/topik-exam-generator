@@ -1,0 +1,99 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 69,
+      "muc": "CHẶN",
+      "mo_ta": "Câu dẫn lời `친구가 와서 \"잠깐 쉬어요.\" 했습니다.` thiếu `라고`, nên cấu trúc trích dẫn trực tiếp sai ngữ pháp và có thể dạy người học cách nói sai.",
+      "sua": "Sửa thành `친구가 와서 \"잠깐 쉬어요.\"라고 했습니다.` hoặc một cấu trúc dẫn lời trực tiếp chuẩn tương đương."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Điểm giống 0.55 chưa đủ cho thấy trùng câu; hai câu ngắn về mưa và gió là ngữ liệu cơ bản bắt buộc của dạng nhận biết chủ đề 날씨, không có chi tiết riêng đáng ngờ trong đoạn hiện tại."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 35,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đối chiếu có điểm giống 0.53, nhưng quan hệ `다리가 아프다` và `의자에 앉다` là kết hợp đời sống rất cơ bản; mức này chưa chứng minh nội dung hiện tại sao chép câu kia."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 35,
+      "quyet_dinh": "sửa",
+      "ly_do": "Điểm giống 1.00 cho thấy câu hiện tại trùng hoàn toàn với câu 38 của PBT-T1-0011, vượt quá sự giống nhau tự nhiên của cùng dạng bài. Cần đổi cả tình huống, động từ cần điền và đáp án đúng, không chỉ thay một từ bề mặt."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 36,
+      "quyet_dinh": "sửa",
+      "ly_do": "Điểm giống 0.71 cùng đúng quan hệ trực tiếp `비가 오다`–`우산을 쓰다` cho thấy ý câu quá gần câu đã có. Cần đổi sang tình huống và đồ vật/hành động khác, đồng thời giữ một đáp án duy nhất ở cấp 1–2."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 42,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Dòng Nhiễu chỉ giải thích rằng ① là mệnh đề sai cần chọn trong dạng `맞지 않는 것`; nó không tạo đáp án thứ hai. Nội dung hình xác nhận rõ ②, ③, ④ đúng và chỉ ① sai."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`㉠에 들어갈 말로 가장 알맞은 것을 고르십시오` là câu lệnh chuẩn cố định của dạng điền chỗ trống, không phải nội dung ngữ liệu được chép; đoạn về trồng và chia cà chua là nội dung riêng."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng là câu lệnh chuẩn của dạng bài; đoạn hướng dẫn tìm và giao sách trong thư viện cùng các phương án là nội dung riêng, nên không cần diễn đạt lại câu lệnh."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị báo chỉ là câu lệnh chuẩn; văn bản về chọn đường đi xe đạp cạnh sông và dữ kiện đáp án không phải nội dung chép từ câu lệnh giáo trình."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh điền ㉠ cần giữ theo khuôn TOPIK; nội dung kiểm tra tủ lạnh và viết danh sách mua sắm là ngữ liệu riêng, nên việc trùng câu lệnh không phải lỗi sao chép."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`라` ở đây chỉ xuất hiện trong nhãn thứ tự `(라)` và chuỗi phương án như `나-다-가-라`, không phải mẫu ngữ pháp trong câu tiếng Hàn. Vì vậy không có ngữ pháp vượt cấp 2."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cụm bị báo là câu lệnh chuẩn của dạng điền chỗ trống; đoạn sắp xếp ảnh cũ và ghi ngày là nội dung riêng, không cần thay câu lệnh."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh chuẩn không phải nội dung kiểm tra bị sao chép; đoạn hướng dẫn thử giày và đi thử có ngữ cảnh, dữ kiện và phương án riêng."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng chỉ là chỉ dẫn làm bài cố định. Đoạn về ghi tên và ngày trên hộp thức ăn trong tủ lạnh chung là nội dung riêng và đáp án được xác định từ đoạn."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo J3 chỉ liên quan câu lệnh điền ㉠ chuẩn, không liên quan nội dung câu chuyện. Câu lệnh này được phép giữ nguyên; lỗi ngữ pháp dẫn lời trong đoạn được ghi riêng ở A5."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

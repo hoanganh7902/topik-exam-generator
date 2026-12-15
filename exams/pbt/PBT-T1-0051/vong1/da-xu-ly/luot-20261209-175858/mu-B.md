@@ -1,0 +1,1 @@
+Đã đọc 31–70. C51 좋지만 cũng hợp nghĩa hai lựa chọn ăn; C58 그 말을 không có lời nói ở 가. C65 때도 cũng phù hợp lời khuyên cho trường hợp tập lâu. C69 놓아서 cũng diễn đạt bỏ tay để nổi. C62 nhầm hỏi giảm giá với hỏi giá. C36 mua giày cũng có thể nhưng 신습니다 phù hợp nhất, không chặn. Các câu khác không thấy lỗi cứng.

@@ -1,0 +1,472 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "loi": [
+    {
+      "ma_muc": "F2",
+      "cau": 12,
+      "muc": "CHẶN",
+      "mo_ta": "서울 và 부산 là địa danh thật.",
+      "sua": "여기에서 고향까지 기차로 얼마나 걸려요?"
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 9,
+      "muc": "CHẶN",
+      "mo_ta": "Chỉ hỏi ai vẽ tranh và trả lời học sinh ở đây vẽ; 식당/은행 cũng có thể treo tranh học sinh. Không có dấu hiệu triển lãm để loại các nơi khác.",
+      "sua": "Thêm 여기 전시된 그림들은 모두 학생들이 그렸어요. 입장권을 보여 주세요 để xác định nơi triển lãm."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 18,
+      "muc": "CHẶN",
+      "mo_ta": "맞거든요 dùng -거든요 giải thích quyển3.",
+      "sua": "제 머리에는 딱 맞아요."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 19,
+      "muc": "CHẶN",
+      "mo_ta": "가져갈 테니 dùng -(으)ㄹ 테니 quyển4.",
+      "sua": "물도 제가 가져갈 거예요. 걱정하지 마세요."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 21,
+      "muc": "CHẶN",
+      "mo_ta": "타던 dùng hồi tưởng định ngữ -던 quyển3.",
+      "sua": "언니가 준 큰 자전거를 타려고요; sửa phương án① tương ứng thành 언니가 준 자전거."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 29,
+      "muc": "CHẶN",
+      "mo_ta": "쓰던 기타 dùng -던 quyển3.",
+      "sua": "동생의 기타로 저도 배우고 싶어요."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn chung 쓰던 기타 dùng -던 quyển3.",
+      "sua": "동생의 기타로 저도 배우고 싶어요."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ 방법 là từ thông dụng dùng trong các ngữ cảnh độc lập; đếm lặp từ bề mặt không chứng minh lộ đáp án giữa các câu. Chấp nhận về nội dung; giới hạn máy là ghi nhận kỹ thuật."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ 시간 là từ thông dụng dùng trong các ngữ cảnh độc lập; đếm lặp từ bề mặt không chứng minh lộ đáp án giữa các câu. Chấp nhận về nội dung; giới hạn máy là ghi nhận kỹ thuật."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 2,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 4 của đề PBT-T1-0038 (điểm giống 0.60); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 5,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 6 của đề PBT-T1-0004 (điểm giống 0.53); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 5,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 5 của đề PBT-T1-0016 (điểm giống 0.59); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 5,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 6 của đề PBT-T1-0041 (điểm giống 0.61); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 6,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 5 của đề PBT-T1-0005 (điểm giống 0.63); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 6,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 6 của đề PBT-T1-0016 (điểm giống 0.51); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 8 của đề PBT-T1-0029 (điểm giống 0.59); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu ᆫ+거 ở đây là định ngữ quá khứ kết hợp 것 dạng khẩu ngữ 거; số quyển đầu tiên của chuỗi không đồng nghĩa mẫu cơ bản này vượt TOPIK I. Trích đoạn đang xét riêng: câu 9: mẫu 'ᆫ+거' xuất hiện đầu ở quyển 3 (> 2): …이 그림은 누가 그린 거예요?…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 8 của đề PBT-T1-0026 (điểm giống 0.58); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 10,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 8 của đề PBT-T1-0021 (điểm giống 0.60); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 13 của đề PBT-T1-0020 (điểm giống 0.66); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 12 của đề PBT-T1-0049 (điểm giống 0.71); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "F2",
+      "cau": 12,
+      "quyet_dinh": "sửa",
+      "ly_do": "서울 và 부산 là địa danh thật. Cần sửa: 여기에서 고향까지 기차로 얼마나 걸려요?"
+    },
+    {
+      "ma_muc": "F2",
+      "cau": 12,
+      "quyet_dinh": "sửa",
+      "ly_do": "서울 và 부산 là địa danh thật. Cần sửa: 여기에서 고향까지 기차로 얼마나 걸려요?"
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 13 của đề PBT-T1-0006 (điểm giống 0.61); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 18,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu 거든요 trong trích đoạn là cấu trúc thực, không phải lỗi tách từ. 맞거든요 dùng -거든요 giải thích quyển3. Sửa: 제 머리에는 딱 맞아요. Trích đoạn đang xét riêng: câu 18: mẫu '거든요' xuất hiện đầu ở quyển 3 (> 2): …제 머리에는 딱 맞거든요.…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 19,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu ᆯ+터 trong trích đoạn là cấu trúc thực, không phải lỗi tách từ. 가져갈 테니 dùng -(으)ㄹ 테니 quyển4. Sửa: 물도 제가 가져갈 거예요. 걱정하지 마세요. Trích đoạn đang xét riêng: câu 19: mẫu 'ᆯ+터' xuất hiện đầu ở quyển 4 (> 2): …물도 제가 가져갈 테니 걱정하지 마세요.…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 21,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu 던 trong trích đoạn là cấu trúc thực, không phải lỗi tách từ. 타던 dùng hồi tưởng định ngữ -던 quyển3. Sửa: 언니가 준 큰 자전거를 타려고요; sửa phương án① tương ứng thành 언니가 준 자전거. Trích đoạn đang xét riêng: câu 21: mẫu '던' xuất hiện đầu ở quyển 3 (> 2): …그래서 언니가 타던 큰 자전거를 타려고요.…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 21,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu 자 ở đây là đề nghị thân mật giữa cha và con; số quyển đầu tiên của chuỗi không đồng nghĩa mẫu cơ bản này vượt TOPIK I. Trích đoạn đang xét riêng: câu 21: mẫu '자' xuất hiện đầu ở quyển 3 (> 2): …그럼 토요일 오전에 공원에서 타자.…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 23,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ tuyệt đối trong nhiễu diễn đạt ý bị văn bản bác bỏ; không tạo đáp án thứ hai hay tự tiết lộ đáp án khi chưa nghe."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu 시+는+분 ở đây là định ngữ -는 kết hợp kính ngữ -시- và danh từ 분; số quyển đầu tiên của chuỗi không đồng nghĩa mẫu cơ bản này vượt TOPIK I. Trích đoạn đang xét riêng: câu 25: mẫu '시+는+분' xuất hiện đầu ở quyển 3 (> 2): …참가를 원하시는 분은 아침 아홉 시까지 공원 입구로 오…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "G3",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Không có số 오십시 trong voice. Máy ghép nhầm ranh giới của 오십시오 (đuôi mệnh lệnh kính trọng). Giờ thực tế viết thuần Hàn đúng."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu 시+는+분 ở đây là định ngữ -는 kết hợp kính ngữ -시- và danh từ 분; số quyển đầu tiên của chuỗi không đồng nghĩa mẫu cơ bản này vượt TOPIK I. Trích đoạn đang xét riêng: câu 26: mẫu '시+는+분' xuất hiện đầu ở quyển 3 (> 2): …참가를 원하시는 분은 아침 아홉 시까지 공원 입구로 오…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0033 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0034 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0035 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0036 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0037 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0039 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0049 (điểm giống 0.87); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0050 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0051 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 26 của đề PBT-T1-0052 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trích đoạn câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'. Đây là câu lệnh thi chuẩn bắt buộc giữ nguyên theo mục A11; không phải chép nội dung bài hay tình huống. Không yêu cầu sửa câu lệnh."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0033 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0034 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0035 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0036 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0037 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0039 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0049 (điểm giống 0.87); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0050 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0051 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 28 của đề PBT-T1-0052 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trích đoạn câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'. Đây là câu lệnh thi chuẩn bắt buộc giữ nguyên theo mục A11; không phải chép nội dung bài hay tình huống. Không yêu cầu sửa câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 29,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu 던 trong trích đoạn là cấu trúc thực, không phải lỗi tách từ. 쓰던 기타 dùng -던 quyển3. Sửa: 동생의 기타로 저도 배우고 싶어요. Trích đoạn đang xét riêng: câu 29: mẫu '던' xuất hiện đầu ở quyển 3 (> 2): …동생이 쓰던 기타로 저도 배우고 싶어요.…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 29,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu 시+는+분 ở đây là định ngữ -는 kết hợp kính ngữ -시- và danh từ 분; số quyển đầu tiên của chuỗi không đồng nghĩa mẫu cơ bản này vượt TOPIK I. Trích đoạn đang xét riêng: câu 29: mẫu '시+는+분' xuất hiện đầu ở quyển 3 (> 2): …처음 배우시는 분들이 많으니까 어렵지 않을 거예요.…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 29,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu 나요 ở đây là cách hỏi mềm -나요; số quyển đầu tiên của chuỗi không đồng nghĩa mẫu cơ bản này vượt TOPIK I. Trích đoạn đang xét riêng: câu 29: mẫu '나요' xuất hiện đầu ở quyển 3 (> 2): …토요일에는 아침에만 시간이 있는데 오전 수업도 있나요?…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu 던 trong trích đoạn là cấu trúc thực, không phải lỗi tách từ. Đoạn chung 쓰던 기타 dùng -던 quyển3. Sửa: 동생의 기타로 저도 배우고 싶어요. Trích đoạn đang xét riêng: câu 30: mẫu '던' xuất hiện đầu ở quyển 3 (> 2): …동생이 쓰던 기타로 저도 배우고 싶어요.…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu 시+는+분 ở đây là định ngữ -는 kết hợp kính ngữ -시- và danh từ 분; số quyển đầu tiên của chuỗi không đồng nghĩa mẫu cơ bản này vượt TOPIK I. Trích đoạn đang xét riêng: câu 30: mẫu '시+는+분' xuất hiện đầu ở quyển 3 (> 2): …처음 배우시는 분들이 많으니까 어렵지 않을 거예요.…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu 나요 ở đây là cách hỏi mềm -나요; số quyển đầu tiên của chuỗi không đồng nghĩa mẫu cơ bản này vượt TOPIK I. Trích đoạn đang xét riêng: câu 30: mẫu '나요' xuất hiện đầu ở quyển 3 (> 2): …토요일에는 아침에만 시간이 있는데 오전 수업도 있나요?…. Quyết định chỉ áp dụng mẫu được nêu ở dòng này, không áp dụng các cảnh báo B5 khác cùng số câu."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0033 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0034 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0035 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0036 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0037 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0039 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0049 (điểm giống 0.87); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0050 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0051 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét cảnh báo cụ thể: nghi cùng ý với câu 30 của đề PBT-T1-0052 (điểm giống 1.00); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2. Điểm giống đơn lẻ không chứng minh cùng cả tình huống, thông tin cần tìm và đáp án, cũng không chứng minh vượt 20% với một đề. Với câu26/28/30, câu lệnh chung không phải nội dung trùng. Chấp nhận trong phạm vi bằng chứng gói cung cấp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trích đoạn câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'. Đây là câu lệnh thi chuẩn bắt buộc giữ nguyên theo mục A11; không phải chép nội dung bài hay tình huống. Không yêu cầu sửa câu lệnh."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

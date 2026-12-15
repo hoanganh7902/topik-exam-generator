@@ -1,0 +1,24 @@
+{
+  "da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+  "loi": [
+    {"ma_muc":"A3","cau":31,"muc":"CẢNH BÁO","mo_ta":"사과는 빨간색입니다. 바나나는 노란색입니다. Đáp ③ 색, nhưng ① 과일 cũng bảo vệ được: hai câu đều nói về hai loại quả, và <보기> mẫu của chính nhóm này (사과입니다. 바나나입니다. → 과일) khiến người học dễ chọn ①. Nguy cơ hai đáp án.","sua":"Viết lại câu 31 bằng nội dung không gợi tên một phạm trù khác, ví dụ 가방은 파란색입니다. 모자는 하얀색입니다. (đáp 색), hoặc bỏ 과일 khỏi phương án."},
+    {"ma_muc":"A3","cau":65,"muc":"CẢNH BÁO","mo_ta":"Chỗ trống ㉠ giữa '메모를 하려면 ... 잘 들어야 합니다.' và '너무 많이 쓰려고 하면 말을 잘 듣지 못합니다.': đáp ② 하지만, nhưng ④ 그리고 vẫn đọc được như nối thêm một ý liên quan. Có thể bảo vệ hai đáp án.","sua":"Đổi phương án ④ 그리고 sang liên từ sai rõ hơn (ví dụ 그러니까), hoặc sửa câu sau ㉠ cho đối lập không thể nhầm, ví dụ '( ㉠ ) 너무 많이 쓰면 오히려 말을 잘 듣지 못합니다.'; nên làm cùng lúc với việc đổi nội dung câu để xử lý cảnh báo cùng ý."},
+    {"ma_muc":"A5","cau":67,"muc":"CẢNH BÁO","mo_ta":"Đoạn dùng chung 67-68: '값이 많이 들기 때문에': 값 không đi tự nhiên với 들다 (tự nhiên: 돈이 많이 들다 / 값이 비싸다 / 값이 많이 나오다); người học dễ bắt chước.","sua":"Đổi thành '소포가 무거우면 돈이 많이 들기 때문에 필요한 물건만 넣는 것이 좋습니다.'"},
+    {"ma_muc":"A5","cau":68,"muc":"CẢNH BÁO","mo_ta":"Đáp án ④ '소포가 무거우면 값이 더 많이 듭니다.': cùng cách nói gượng '값이 들다'.","sua":"Đổi thành '소포가 무거우면 돈이 더 많이 듭니다.' (khớp với đoạn đã sửa)."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"J1","cau":31,"quyet_dinh":"sửa","ly_do":"Kết hợp với lỗi A3 của chính câu 31 (과일 là đáp án thứ hai): viết lại nội dung câu bằng đồ vật và màu khác, không nhắc loại quả."},
+    {"ma_muc":"J1","cau":31,"quyet_dinh":"sửa","ly_do":"Như trên: câu 31 sẽ được viết lại nên cùng giải quyết cảnh báo cùng ý với PBT-T1-0029."},
+    {"ma_muc":"J1","cau":31,"quyet_dinh":"sửa","ly_do":"Như trên: câu 31 sẽ được viết lại nên cùng giải quyết cảnh báo cùng ý với PBT-T1-0035."},
+    {"ma_muc":"D5","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm: cả ba nhiễu (나라, 요일, 값) sai rõ về nghĩa so với '형, 누나' → gia đình, không có phương án thứ hai bảo vệ được; một chiến lược B1 không ảnh hưởng đến việc giải."},
+    {"ma_muc":"J1","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Câu điền trợ từ 에서 (0.58): dạng câu trợ từ ở cấp 1-2 có kho tình huống hẹp nên trùng nhẹ là khó tránh; tình huống 문구점 + 공책 + 오백 원 cụ thể khác, không cùng thông tin cần tìm."},
+    {"ma_muc":"J1","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Như trên (0.60): điểm giống thấp, cùng dạng trợ từ nhưng khác tình huống và đáp án."},
+    {"ma_muc":"J1","cau":37,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.65 với câu 37 của PBT-T1-0019, tình huống '사람이 많다 → 정말' rất quen; đổi tình huống và từ chỗ trống (ví dụ trạng từ mức độ với vị trí khác như 공원/버스 và từ khóa khác)."},
+    {"ma_muc":"J1","cau":38,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.66 với câu 37 của PBT-T1-0022, cùng kiểu 'vật nặng → 천천히'; đổi tình huống (ví dụ trời mưa/đường trơn → 천천히 cũng nên tránh; chọn tình huống khác hẳn) và đáp án."},
+    {"ma_muc":"J1","cau":41,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.58 (thấp): dạng bảng lịch họp có khung chung, nhưng dữ kiện (ngày, giờ, nơi) và phương án sai khác; không cùng thông tin cần đọc."},
+    {"ma_muc":"J1","cau":65,"quyet_dinh":"sửa","ly_do":"Kết hợp với lỗi A3 của câu 65 (그리고 có thể bảo vệ); cùng đợt viết lại, đổi chủ đề đoạn (không dùng lại 메모/회의) để hết trùng ý với PBT-T1-0002."},
+    {"ma_muc":"J1","cau":65,"quyet_dinh":"sửa","ly_do":"Như trên: đoạn 65-66 viết lại giải quyết cảnh báo cùng ý với PBT-T1-0004."},
+    {"ma_muc":"J1","cau":65,"quyet_dinh":"sửa","ly_do":"Như trên: ba đề cùng bị gọi tên nên đổi chủ đề đoạn mới giải quyết được cả ba, đồng thời cùng ý với PBT-T1-0025."}
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

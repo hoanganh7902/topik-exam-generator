@@ -1,0 +1,52 @@
+{
+ "da_kiem": [
+  8,
+  15,
+  21,
+  41,
+  42,
+  49,
+  50,
+  53,
+  54,
+  57
+ ],
+ "loi": [
+  {
+   "ma_muc": "H4",
+   "cau": 15,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Mô tả cảnh chung (tranh ①, dùng lại cho cả bốn tranh) ghi \"giỏ bánh mì nhỏ đặt trên quầy\", nhưng tranh ③ yêu cầu \"không có bánh mì\" và tranh ④ yêu cầu \"quầy tính tiền trống\". Mô hình vẽ có thể vẽ bánh mì trong giỏ ở ③ (khi đó ③ có thẻ + sữa + bánh mì, gần như khớp lời đọc) hoặc vẽ giỏ trên quầy ở ④, làm hai tranh sai thành mơ hồ.",
+   "sua": "Bỏ \"giỏ bánh mì nhỏ đặt trên quầy\" khỏi mô tả cảnh chung; đặt giỏ bánh mì ở kệ phía sau (không nằm trên quầy), và ghi rõ ở ③ \"không có bánh mì ở bất kỳ chỗ nào trên quầy\"."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 57,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ④ (나)-(가)-(다)-(라) đọc được khá trôi: \"어제 새 자전거를 샀습니다. 그래서 오늘 아침에 자전거를 가지고 공원에 갔습니다. 그런데 어제는 시간이 없어서 그 자전거를 탈 수 없었습니다. 공원에서 한 시간 동안 …\". \"그래서\" của (가) có thể hiểu là kết quả của việc mua xe (nhân quả hợp lý), và (다) đọc như lời giải thích hồi tưởng. Người giỏi có thể bảo vệ ④ nên đáp án ① chưa chắc duy nhất.",
+   "sua": "Làm (가) chỉ nối được sau (다): ví dụ (가) \"그래서 오늘 아침에 일찍 일어나서 그 자전거를 가지고 공원에 갔습니다\" và (다) \"그런데 어제는 시간이 없어서 그 자전거를 한 번도 탈 수 없었습니다\" (\"한 번도\" khiến (다) bắt buộc đứng ngay sau (나) và trước (가)); hoặc đổi (가) bỏ \"그래서\", dùng \"오늘 아침에는 시간이 있어서\"."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 50,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Cả bốn phương án câu 49 đều chứa \"드리-\" sau \"제가 자리를\", nên người đọc biết ngay người kể nhường chỗ, và phương án ④ của câu 50 \"저는 할머니께 자리를 드렸습니다\" gần như lộ qua chỗ trống câu 49. Mức nhẹ (khuôn đoạn có chỗ trống rồi hỏi nội dung vốn có chồng lấn này), không làm sai đáp án.",
+   "sua": "Không bắt buộc. Nếu muốn giảm: để ④ câu 50 là chi tiết khác (ví dụ \"할머니께서 저를 보고 웃으셨습니다\" thay cho nhân vật nhường chỗ), hoặc đổi chỗ trống ㉠ sang phần không chứa động từ 드리다."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 53,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ② \"그리고\" (nối liệt kê) có thể được người đọc ít chắc chắn chấp nhận: \"조금 멉니다. 그리고 가는 길이 즐겁습니다\" nghe hơi lạ nhưng không sai ngữ pháp; đáp án ③ \"하지만\" vẫn là phương án tự nhiên nhất nên chưa tới mức hai đáp án.",
+   "sua": "Giữ nguyên; nếu muốn chắc hơn, thêm tín hiệu đối lập ở câu trước, ví dụ \"조금 멀어서 힘듭니다\"."
+  },
+  {
+   "ma_muc": "A10",
+   "cau": 42,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Dòng \"책 : 5권까지 (14일)\" không có động từ nên phương án ③ \"책은 다섯 권까지 빌릴 수 있습니다\" đòi người đọc tự suy ra \"mượn sách\" từ nhãn \"책\" trong bảng \"도서관 이용 안내\". Suy luận hợp lý, nhưng nhãn hơi mơ hồ (đọc, mượn, hay mua).",
+   "sua": "Đổi nhãn thành \"빌리는 책 : 5권까지 (14일)\" (빌리다 đã dùng ở câu 63) để căn cứ rõ."
+  }
+ ],
+ "quyet_dinh": []
+}

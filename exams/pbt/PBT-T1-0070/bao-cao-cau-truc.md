@@ -1,0 +1,52 @@
+# Báo cáo cấu trúc: PBT-T1-0070
+
+Số câu đọc được: 70/70.
+
+## Lỗi
+
+(không có)
+
+## Ghi chú
+
+- câu 13: mức khó khung 'dễ', độ dài 22 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 59: mức khó khung 'vừa', độ dài 117 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 6: 1/1 từ vượt trần cho phép: 방금(cấp 4)
+- câu 7: 1/1 từ vượt trần cho phép: 세면대(cấp 3)
+- câu 8: 1/1 từ vượt trần cho phép: 무대(cấp 5)
+- câu 9: 1/1 từ vượt trần cho phép: 반대쪽(ngoài kho)
+- câu 10: 1/1 từ vượt trần cho phép: 강물(cấp 4)
+- câu 17: 1/3 từ vượt trần cho phép: 옮기다(cấp 3)
+- câu 21: 2/3 từ vượt trần cho phép: 내려놓다(ngoài kho), 젖다(cấp 3)
+- câu 22: 2/3 từ vượt trần cho phép: 결정(cấp 3), 어떡하다(cấp 3)
+- câu 23: 1/3 từ vượt trần cho phép: 종이(cấp 3)
+- câu 24: 2/3 từ vượt trần cho phép: 대신(cấp 3), 종이컵(cấp 4)
+- câu 27: 1/3 từ vượt trần cho phép: 돌보다(cấp 4)
+- câu 28: 1/3 từ vượt trần cho phép: 돌보다(cấp 4)
+- câu 29: 3/4 từ vượt trần cho phép: 떨어지다(cấp 3), 바닥(cấp 4), 움직이다(cấp 3)
+- câu 30: 3/4 từ vượt trần cho phép: 떨어지다(cấp 3), 바닥(cấp 4), 움직이다(cấp 3)
+- câu 35: 1/1 từ vượt trần cho phép: 들리다(cấp 3)
+- câu 39: 1/1 từ vượt trần cho phép: 닫히다(cấp 4)
+- câu 40: 2/2 từ vượt trần cho phép: 별빛(ngoài kho), 시간표(cấp 5)
+- câu 41: 1/2 từ vượt trần cho phép: 별(cấp 3)
+- câu 45: 1/1 từ vượt trần cho phép: 대신(cấp 3)
+- câu 47: 1/1 từ vượt trần cho phép: 창밖(ngoài kho)
+- câu 48: 1/1 từ vượt trần cho phép: 답(cấp 3)
+- câu 49: 1/2 từ vượt trần cho phép: 꺼내다(cấp 3)
+- câu 50: 1/2 từ vượt trần cho phép: 꺼내다(cấp 3)
+- câu 51: 2/3 từ vượt trần cho phép: 식다(cấp 4), 식히다(cấp 4)
+- câu 52: 2/3 từ vượt trần cho phép: 식다(cấp 4), 식히다(cấp 4)
+- câu 53: 1/2 từ vượt trần cho phép: 검다(cấp 4)
+- câu 54: 1/2 từ vượt trần cho phép: 검다(cấp 4)
+- câu 55: 3/3 từ vượt trần cho phép: 구석(cấp 3), 줄이다(cấp 3), 흔들다(cấp 3)
+- câu 56: 3/3 từ vượt trần cho phép: 구석(cấp 3), 줄이다(cấp 3), 흔들다(cấp 3)
+- câu 57: 3/4 từ vượt trần cho phép: 비밀(cấp 3), 외우다(cấp 3), 종이(cấp 3)
+- câu 59: 1/3 từ vượt trần cho phép: 지저분(cấp 4)
+- câu 60: 1/3 từ vượt trần cho phép: 지저분(cấp 4)
+- câu 61: 5/6 từ vượt trần cho phép: 길어지다(cấp 6), 대답(cấp 3), 목소리(cấp 3), 시절(cấp 3), 여쭈다(cấp 3)
+- câu 62: 5/6 từ vượt trần cho phép: 길어지다(cấp 6), 대답(cấp 3), 목소리(cấp 3), 시절(cấp 3), 여쭈다(cấp 3)
+- câu 65: 5/5 từ vượt trần cho phép: 계란(cấp 3), 껍질(cấp 3), 섞다(cấp 3), 실수(cấp 3), 줄이다(cấp 3)
+- câu 66: 5/5 từ vượt trần cho phép: 계란(cấp 3), 껍질(cấp 3), 섞다(cấp 3), 실수(cấp 3), 줄이다(cấp 3)
+- câu 67: 3/4 từ vượt trần cho phép: 마르다(cấp 3), 젖다(cấp 3), 햇볕(cấp 3)
+- câu 68: 3/4 từ vượt trần cho phép: 마르다(cấp 3), 젖다(cấp 3), 햇볕(cấp 3)
+- câu 69: 1/4 từ vượt trần cho phép: 감자(cấp 3)
+- câu 70: 1/4 từ vượt trần cho phép: 감자(cấp 3)

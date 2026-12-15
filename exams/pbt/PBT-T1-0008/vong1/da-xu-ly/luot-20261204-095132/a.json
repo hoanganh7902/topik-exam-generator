@@ -1,0 +1,25 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"A5","cau":25,"muc":"CẢNH BÁO","mo_ta":"Lời thông báo viết \"우리 아파트 앞 마당에서\": \"앞마당\" là một từ ghép, viết cách là sai chính tả (ảnh hưởng bản in script và bản đọc TTS).","sua":"Sửa thành \"우리 아파트 앞마당에서\" trong [VOICE | câu 25–26]."},
+  {"ma_muc":"A8","cau":29,"muc":"CẢNH BÁO","mo_ta":"Nhân viên nói \"편하게 웃으면 돼요\" khi chụp ảnh hộ chiếu: quy định ảnh hộ chiếu Hàn Quốc yêu cầu vẻ mặt tự nhiên, miệng khép, không cười; dạy sai dữ kiện đời sống. Cũng gượng: \"머리는 뒤로 해 주세요\" (tự nhiên hơn: 머리를 뒤로 넘겨 주세요).","sua":"Đổi thành \"앞을 보고 편하게 계시면 돼요\" (hoặc \"앞을 보세요\") và \"머리는 뒤로 넘겨 주세요\". Không đổi đáp án câu 29-30."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":2,"quyet_dinh":"sửa","ly_do":"Câu hỏi \"오늘 점심에 뭘 먹었어요?\" trùng nguyên văn câu 1 đề PBT-T1-0003 (nội dung 1.00), chỉ khác món ăn. Đổi hẳn thông tin cần hỏi, ví dụ: \"어제 저녁에 누구를 만났어요?\" -> \"친구를 만났어요.\" và viết lại ba nhiễu tương ứng."},
+  {"ma_muc":"J1","cau":7,"quyet_dinh":"sửa","ly_do":"Gần như cùng hội thoại với câu 8 đề PBT-T1-0003 (\"빨아 주세요\" + \"찾으러 오세요\" -> 세탁소). Đổi địa điểm đáp án sang nơi khác chưa dùng (ví dụ 미용실: \"머리를 짧게 잘라 주세요\") hoặc đổi hẳn tình huống."},
+  {"ma_muc":"J1","cau":8,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 8 đề PBT-T1-0001: nội dung chỉ giống 0.21, hội thoại khác (thời hạn mượn + thẻ vs. thẻ sinh viên); trùng chủ yếu ở đáp án 도서관, vốn bị giới hạn bởi tập địa điểm cấp 1-2."},
+  {"ma_muc":"J1","cau":8,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 7 đề PBT-T1-0009: nội dung giống 0.31, điểm cao chủ yếu do cùng đáp án địa điểm; thông tin cần nghe khác nhau."},
+  {"ma_muc":"J1","cau":9,"quyet_dinh":"sửa","ly_do":"Cặp với câu 10 đề PBT-T1-0001: cùng tình huống (gửi đồ, \"보내고 싶어요\" + \"여기에 주소를 써 주세요\") cùng đáp án 우체국, nội dung 0.50. Đổi tình huống sang nơi khác (ví dụ 은행 hoặc 공항) hoặc đổi hẳn thông tin cần nghe."},
+  {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 8 đề PBT-T1-0009: nội dung giống 0.37, trùng chủ yếu ở đáp án địa điểm; nếu câu 9 đã viết lại theo mục trên thì cặp này tự hết."},
+  {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 8 đề PBT-T1-0010: nội dung giống 0.29, hội thoại khác; nếu câu 9 đã viết lại thì cặp này tự hết."},
+  {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 7 đề PBT-T1-0001: nội dung 0.32; một bên hỏi giá thuốc, bên kia xin thuốc cảm; chỉ chung \"하루에 세 번 드세요\" và đáp án 약국."},
+  {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 9 đề PBT-T1-0009: nội dung giống 0.27, thông tin cần nghe khác."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Cặp với câu 14 đề PBT-T1-0001: cùng câu hỏi \"취미가 뭐예요?\" và cùng đáp án 취미, chỉ đổi \"노래를 불러요\" thành \"그림을 그려요\". Đổi thông tin cần nghe (ví dụ nói về 이름, 고향 hoặc 직업 bằng một cặp hội thoại khác) và viết lại nhiễu."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 11 đề PBT-T1-0007: nội dung 0.26, điểm cao chủ yếu do cùng đáp án; nếu câu 12 đã viết lại theo mục trên thì cặp này tự hết."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 12 đề PBT-T1-0001: nội dung 0.39, số anh chị em khác nhau; trùng chủ yếu ở đáp án 가족, tập phạm trù ở cấp này hẹp."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 14 đề PBT-T1-0007: nội dung 0.36, hội thoại khác, chỉ chung đáp án."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Cặp với câu 12 đề PBT-T1-0009: nội dung 0.17, gần như chỉ trùng đáp án."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"sửa","ly_do":"Cặp với câu 13 đề PBT-T1-0003: cùng khung \"일주일에 두 번 + môn thể thao\" của một người và người kia nói hoạt động khác. Viết lại bằng chủ đề/đáp án khác (ví dụ phạm trù 계절 hoặc 장소 với hội thoại mới); một lần viết lại cũng xử lý hai cặp dưới đây."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"sửa","ly_do":"Cặp với câu 13 đề PBT-T1-0004 (0.71): cùng đáp án 운동 và cấu trúc hội thoại hai người kể môn thể thao; xử lý cùng lần viết lại câu 14."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"sửa","ly_do":"Cặp với câu 14 đề PBT-T1-0009 (0.63): lại là đáp án 운동 ở cùng vị trí câu; câu 14 xuất hiện trùng với ba đề khác nên nên đổi phạm trù đáp án khi viết lại."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

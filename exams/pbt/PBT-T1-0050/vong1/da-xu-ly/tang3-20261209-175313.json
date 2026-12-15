@@ -1,0 +1,511 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "muc": "GHI CHÚ",
+   "mo_ta": "[mềm] người duyệt đề nghị sửa: Từ khóa 방법 xuất hiện ở ba đáp án 29, 50, 52, vượt mức hai theo B4. Đổi đáp án ③ câu 29 thành 꽃을 잘 키우고 싶어서; ý định học trồng hoa vẫn rõ, giảm một lần 방법 ở đáp án. (A)",
+   "sua": "Từ khóa 방법 xuất hiện ở ba đáp án 29, 50, 52, vượt mức hai theo B4. Đổi đáp án ③ câu 29 thành 꽃을 잘 키우고 싶어서; ý định học trồng hoa vẫn rõ, giảm một lần 방법 ở đáp án. (A)"
+  },
+  {
+   "ma_muc": "F2",
+   "cau": 9,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: 제주도 là địa danh có thật, trái chung.md mục 8. Thay lời nữ bằng 다른 나라에 가는 비행기는 어디에서 타요?; giữ đáp án 공항. (A)",
+   "sua": "제주도 là địa danh có thật, trái chung.md mục 8. Thay lời nữ bằng 다른 나라에 가는 비행기는 어디에서 타요?; giữ đáp án 공항. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 31,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: PBT-T1-0021 câu 33: Cùng liệt kê giá hai vật để chọn 값, chỉ đổi vật và số. (B)",
+   "sua": "PBT-T1-0021 câu 33: Cùng liệt kê giá hai vật để chọn 값, chỉ đổi vật và số. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 32,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: PBT-T1-0022 câu 33: Cùng mô tả nhà nhỏ có hai phòng để chọn 집. (B)",
+   "sua": "PBT-T1-0022 câu 33: Cùng mô tả nhà nhỏ có hai phòng để chọn 집. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 38,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: PBT-T1-0043 câu 38: Cùng đi bộ nhiều hôm qua dẫn tới chân đau, cùng chỗ trống 아픕니다. (B)",
+   "sua": "PBT-T1-0043 câu 38: Cùng đi bộ nhiều hôm qua dẫn tới chân đau, cùng chỗ trống 아픕니다. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 46,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 필요 없는 물건으로 쓸 만한 것을 만드는 일이 참 좋습; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 쓸 만한 → 다시 쓸 수 있는. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 필요 없는 물건으로 쓸 만한 것을 만드는 일이 참 좋습; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 쓸 만한 → 다시 쓸 수 있는. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 49,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 알려 주신 대로 못을 박으니 의자가 튼튼해졌습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 알려 주신 대로 못을 박으니 → 방법을 듣고 못을 박아서. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 알려 주신 대로 못을 박으니 의자가 튼튼해졌습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 알려 주신 대로 못을 박으니 → 방법을 듣고 못을 박아서. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 50,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 알려 주신 대로 못을 박으니 의자가 튼튼해졌습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 알려 주신 대로 못을 박으니 → 방법을 듣고 못을 박아서. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 알려 주신 대로 못을 박으니 의자가 튼튼해졌습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 알려 주신 대로 못을 박으니 → 방법을 듣고 못을 박아서. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 51,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉠ 잎이 길어지면 필요한 만큼 잘라 음식에 넣을 수 있; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 필요한 만큼 → 조금. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉠ 잎이 길어지면 필요한 만큼 잘라 음식에 넣을 수 있; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 필요한 만큼 → 조금. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 53,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 아주머니는 꽃이 많다며 제게 하나를 주셨습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 많다며 제게 하나를 주셨습니다 → 많아서 제게 하나를 주셨습니다. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 아주머니는 꽃이 많다며 제게 하나를 주셨습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 많다며 제게 하나를 주셨습니다 → 많아서 제게 하나를 주셨습니다. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 54,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 아주머니는 꽃이 많다며 제게 하나를 주셨습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 많다며 제게 하나를 주셨습니다 → 많아서 제게 하나를 주셨습니다. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 아주머니는 꽃이 많다며 제게 하나를 주셨습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 많다며 제게 하나를 주셨습니다 → 많아서 제게 하나를 주셨습니다. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 55,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 천이 소리를 작게 해 줍니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 작게 해 줍니다 → 줄입니다. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 천이 소리를 작게 해 줍니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 작게 해 줍니다 → 줄입니다. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 56,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 천이 소리를 작게 해 줍니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 작게 해 줍니다 → 줄입니다. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 천이 소리를 작게 해 줍니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 작게 해 줍니다 → 줄입니다. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 58,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: (다) 씻은 돌의 물기를 없애려고 해에 놓아두었습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 놓아두었습니다 → 놓았습니다. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: (다) 씻은 돌의 물기를 없애려고 해에 놓아두었습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 놓아두었습니다 → 놓았습니다. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉡ 안경을 찾다가 약속 시간에 늦은 날도 있었습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 찾다가 약속 시간에 늦은 → 찾아서 약속 시간에 늦은. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉡ 안경을 찾다가 약속 시간에 늦은 날도 있었습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 찾다가 약속 시간에 늦은 → 찾아서 약속 시간에 늦은. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 65,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 이렇게 하면 같은 모양의 기계 줄이라도 쉽게 알 수 있; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 기계 줄이라도 → 기계 줄도. (B)",
+   "sua": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 이렇게 하면 같은 모양의 기계 줄이라도 쉽게 알 수 있; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 기계 줄이라도 → 기계 줄도. (B)"
+  },
+  {
+   "ma_muc": "F2",
+   "cau": 9,
+   "muc": "CHẶN",
+   "mo_ta": "제주도 là địa danh thật, trái danh mục cấm tại chung.md mục 8. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành 다른 나라에 가는 비행기는 어디에서 타요?"
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 20,
+   "muc": "CHẶN",
+   "mo_ta": "Đáp án ② 남자는 여자가 책상을 다른 방에 놓을 겁니다. gắn hai chủ ngữ mà không có cấu trúc kết nối; không diễn đạt được việc nam giúp nữ chuyển bàn. [A nêu, người phân xử đồng ý]",
+   "sua": "Thay ② bằng 남자는 여자와 함께 책상을 다른 방으로 옮길 겁니다."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 23,
+   "muc": "CHẶN",
+   "mo_ta": "② 회의할 때 쓰지 않은 곳에만 써야 합니다. có nghĩa viết vào chỗ chưa dùng, phù hợp mặt sau trống mà nữ yêu cầu. Vì vậy ② và ③ đều bảo vệ được; lý giải nhiễu đã diễn dịch sai ② thành chỉ dùng giấy mới. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi ② thành 회의할 때는 새 종이만 써야 합니다."
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 25,
+   "muc": "CHẶN",
+   "mo_ta": "Đoạn nghe chung 25–26 có 뒤쪽 문으로 오시도록 미리 말씀해 주십시오.; cấu trúc -도록 là mẫu vượt cấp được evals-vong1.md mục B5 nêu rõ, dù bảng cảnh báo chưa nêu. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi hai câu cuối thành: 손님에게도 미리 말씀해 주십시오. “정문을 청소하니까 뒤쪽 문으로 오십시오.” 감사합니다."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 39,
+   "muc": "CHẶN",
+   "mo_ta": "못을 넣습니다 sai kết hợp từ đóng đinh treo tranh. [B nêu, người phân xử đồng ý]",
+   "sua": "못을 박습니다."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 40,
+   "muc": "CHẶN",
+   "mo_ta": "내는 돈는 sai trợ từ. [B nêu, người phân xử đồng ý]",
+   "sua": "돈은"
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 51,
+   "muc": "CHẶN",
+   "mo_ta": "그래서 cũng nối được kết quả lá mọc nhanh rồi đủ dài để cắt. [B nêu, người phân xử đồng ý]",
+   "sua": "Thay ② bằng liên từ sai rõ."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 58,
+   "muc": "CHẶN",
+   "mo_ta": "해에 놓아두었습니다 sai kết hợp chỉ nơi có nắng. [B nêu, người phân xử đồng ý]",
+   "sua": "햇볕이 드는 곳에 놓았습니다."
+  },
+  {
+   "ma_muc": "A10",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "책상 앞에 không xác nhận 책상에 ở ②. [B nêu, người phân xử đồng ý]",
+   "sua": "② 책상 앞에 물건 이름을 써 붙여 주었습니다."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 61,
+   "muc": "CHẶN",
+   "mo_ta": "② và ③ trùng 그래서. [B nêu, người phân xử đồng ý]",
+   "sua": "Thay ③."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[mục mềm, ghi nhận không chặn; nên sửa nếu tiện] Từ khóa 방법 xuất hiện ở ba đáp án 29, 50, 52, vượt mức hai theo B4. Đổi đáp án ③ câu 29 thành 꽃을 잘 키우고 싶어서; ý định học trồng hoa vẫn rõ, giảm một lần 방법 ở đáp án. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 1,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0034. Cùng kiểu hỏi sở hữu và có cặp gần nguyên văn, nhưng J1 cho phép tối đa 14 câu so với mỗi đề. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 2,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0030. Cùng hỏi địa điểm hẹn, nhưng mốc thời gian và địa điểm đáp khác. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 5,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0036. Cùng đáp lời cảm ơn 아니에요, nhưng việc cho mượn ô khác việc giúp mang hành lý. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 7,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0049. Cùng tiệm tóc nhưng thông tin tai nhìn thấy khác lời yêu cầu cắt chung hoặc dài tới vai. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0034. Cùng mượn sách ở thư viện nhưng đề này hỏi gia hạn một tuần thay vì lần mượn đầu hoặc hạn mượn. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0049. Cùng sân bay nhưng hỏi chỗ lên máy bay khác hỏi giờ khởi hành. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 10,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0049. Có cặp gần ý gửi thư quốc tế, có cặp chỉ cùng bưu điện nhưng hỏi gửi đồ hoặc thời gian nhận. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0049. Cùng chủ đề nghề nghiệp, nhưng việc làm quần áo khác dạy học, làm máy tính hoặc nơi làm việc. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0036. Cùng thời tiết nhưng mùa đông nói chung khác thời tiết hôm nay. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0034. Cùng sở thích nhưng leo núi khác câu cá, vẽ hay hát. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp trong bao-cao-cung-y.md với PBT-T1-0036. Có cặp cùng đi học bằng xe buýt, có cặp khác điểm đến và phương tiện. Báo cáo không có đề đối chiếu nào vượt 14 cặp nghi ngờ; không yêu cầu viết lại chỉ vì cùng chức năng sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 버리는 것이 좋겠습니다 sai vì người nữ muốn ăn bánh còn lại tại nhà; 모두 không tự quyết định đúng sai và không làm một đáp án khác bảo vệ được. Chấp nhận nhiễu này. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đối chiếu PBT-T1-0049: máy so trùng câu lệnh 들은 내용과 같은 것을 고르십시오.; đáp án và nội dung cần tìm khác nhau. Không đủ căn cứ xác định cùng ý. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn bắt buộc giữ nguyên theo nhóm; trùng câu lệnh không phải sao chép nội dung giáo trình. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 27,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Trích dẫn là 아니라 trong N이/가 아니라 N이에요, diễn đạt phủ định đối chiếu sơ cấp; không phải vĩ tố 라 dùng trích dẫn hoặc mệnh lệnh. Hội thoại rõ nghĩa, không có căn cứ coi riêng chuỗi 라 là vượt cấp. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Trích dẫn là 아니라 trong N이/가 아니라 N이에요, diễn đạt phủ định đối chiếu sơ cấp; không phải vĩ tố 라 dùng trích dẫn hoặc mệnh lệnh. Hội thoại rõ nghĩa, không có căn cứ coi riêng chuỗi 라 là vượt cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đối chiếu PBT-T1-0049: máy so trùng câu lệnh 들은 내용과 같은 것을 고르십시오.; đáp án và nội dung cần tìm khác nhau. Không đủ căn cứ xác định cùng ý. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn bắt buộc giữ nguyên theo nhóm; trùng câu lệnh không phải sao chép nội dung giáo trình. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đối chiếu PBT-T1-0049: máy so trùng câu lệnh 들은 내용과 같은 것을 고르십시오.; đáp án và nội dung cần tìm khác nhau. Không đủ căn cứ xác định cùng ý. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn bắt buộc giữ nguyên theo nhóm; trùng câu lệnh không phải sao chép nội dung giáo trình. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 33,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] PBT-T1-0016 câu 32: Tuyết và lạnh khác mưa/gió; chỉ cùng khuôn chủ đề sơ cấp. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 51,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 52,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ xuất hiện trong câu lệnh chuẩn; không phải ngữ pháp đo hay nội dung khiến người học phải giải thêm. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] PBT-T1-0028 câu 53: Nhận hoa và hướng dẫn chăm hoa khác kết bạn và đi khám bệnh; chỉ cùng 하지만. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 56,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Từ tuyệt đối nằm trong mệnh đề có thể đối chiếu và bác bỏ bằng văn bản; không tự tạo đáp án thứ hai. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Báo giả trong ngữ cảnh: Đây là động từ mang đồ di chuyển/đuôi lý do (이)라 hoặc từ nối cố định 그러자/그렇다고; không phải mẫu ngữ pháp trung cấp mà scanner gán. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 61,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 63,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ xuất hiện trong câu lệnh chuẩn; không phải ngữ pháp đo hay nội dung khiến người học phải giải thêm. (B)"
+  },
+  {
+   "ma_muc": "B8",
+   "cau": 63,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Văn bản ghi 오후 세 시; không có 오십시. Máy ghép nhầm ký tự qua ranh giới từ. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Báo giả trong ngữ cảnh: Đây là động từ mang đồ di chuyển/đuôi lý do (이)라 hoặc từ nối cố định 그러자/그렇다고; không phải mẫu ngữ pháp trung cấp mà scanner gán. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Báo giả trong ngữ cảnh: Đây là động từ mang đồ di chuyển/đuôi lý do (이)라 hoặc từ nối cố định 그러자/그렇다고; không phải mẫu ngữ pháp trung cấp mà scanner gán. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Từ tuyệt đối nằm trong mệnh đề có thể đối chiếu và bác bỏ bằng văn bản; không tự tạo đáp án thứ hai. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 68,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Báo giả trong ngữ cảnh: Đây là động từ mang đồ di chuyển/đuôi lý do (이)라 hoặc từ nối cố định 그러자/그렇다고; không phải mẫu ngữ pháp trung cấp mà scanner gán. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 68,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Từ tuyệt đối nằm trong mệnh đề có thể đối chiếu và bác bỏ bằng văn bản; không tự tạo đáp án thứ hai. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 69,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-09",
+  "ket_luan": "không đạt"
+ }
+}

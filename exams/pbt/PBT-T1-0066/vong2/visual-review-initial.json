@@ -1,0 +1,9 @@
+{
+  "exam": "PBT-T1-0066", "status": "FAIL",
+  "checked_images": ["15_1.png", "15_2.png", "15_3.png", "15_4.png", "16_1.png", "16_2.png", "16_3.png", "16_4.png"],
+  "images15": "PASS: only woman drawing a tree matches; distractors show flowers, wiping table, or man drawing.",
+  "finding": {"code": "M7/H2", "question": 16, "severity": "BLOCK", "evidence": ["images/16_1.png", "images/16_2.png"], "detail": "Both floor bag and chair bag are immediately beside the door, so voice 문 옆에 놓아 주세요 does not uniquely exclude option2. No publish permitted.", "repair": "Exclude chair explicitly using grade1–2 language, preserve option1, rerun all four isolated eval roles before media."},
+  "other_scenes": "16_3 shows shoes on floor and bag on shoulder;16_4 wiping bag on table. No text/logos in eight scenes.",
+  "pdf_review": "not completed; machine M9 separately blocks Vietnamese authoring metadata",
+  "checked_at": "2026-12-10T23:22:11+07:00"
+}

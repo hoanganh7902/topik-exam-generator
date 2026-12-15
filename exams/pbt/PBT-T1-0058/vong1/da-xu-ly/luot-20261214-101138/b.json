@@ -1,0 +1,76 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 51, 52, 55, 56, 57, 59, 60, 61, 62, 64, 65, 66, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A7",
+      "cau": 61,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Câu '어릴 때 작은 아이가 어른이 되어서 선생님은 놀라셨습니다.' gượng vì '어릴 때 작은 아이' không chỉ rõ đứa trẻ ngày trước chính là người kể.",
+      "sua": "Có thể diễn đạt tự nhiên hơn theo hướng '어릴 때 작은 아이였던 제가 어른이 되어서 선생님은 놀라셨습니다.'"
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 69,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Cụm '그 뒤로 그 사진을 제 책상 위에 놓았습니다' hơi kém tự nhiên vì '그 뒤로' thường gợi trạng thái hoặc hành động kéo dài từ đó về sau, còn '놓았습니다' là hành động hoàn tất một lần.",
+      "sua": "Nếu chỉnh văn phong, dùng '그 후에 그 사진을 제 책상 위에 놓았습니다' hoặc '그 뒤로는 그 사진을 제 책상 위에 놓아두었습니다.'"
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "D5",
+      "cau": 40,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Dòng ghi chú nêu đúng rằng ② sai so với vé (6 giờ thay vì 5 giờ), đồng thời xác nhận ①, ③, ④ khớp dữ kiện; cách ghi này không làm thay đổi tính duy nhất của đáp án. Đây là vấn đề hình thức nhãn nhiễu đã thuộc phần máy kiểm."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Rửa tay là chủ đề sinh hoạt phổ biến ở TOPIK I; đoạn hiện tại có mạch riêng gồm lý do, thời điểm rửa, cách rửa và lau tay. Điểm giống 0,58 chưa đủ cho thấy câu chép lại hoặc trùng tình huống cụ thể."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cụm '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오' là câu lệnh chuẩn của dạng bài, không phải nội dung tình huống có thể xem là sao chép; giữ nguyên giúp người học nhận đúng dạng câu TOPIK."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu '-인지' chỉ xuất hiện trong câu lệnh quen thuộc '무엇에 대한 내용인지 맞는 것을 고르십시오', không nằm trong văn bản đo năng lực hay phương án cần phân tích. Người học TOPIK I có thể nhận diện câu lệnh cố định này mà không phải vận dụng mẫu để giải."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn của dạng điền vào ㉠, không phải nội dung câu hỏi bị chép từ một tình huống cụ thể; không cần diễn đạt lại."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'라' trong trích đoạn cảnh báo là nhãn thứ tự '(라)' và ký hiệu trong các phương án '나-가-다-라', không phải mẫu ngữ pháp '-라'; vì vậy không có cấu trúc vượt cấp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh điền vào ㉠ là công thức chuẩn của dạng bài TOPIK, không chứa nội dung tình huống riêng để coi là sao chép. Điểm gượng trong văn bản câu 61 đã được ghi riêng ở A7."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오' là chỉ dẫn chuẩn, cần giữ nhất quán với dạng bài và không phải phần nội dung sáng tác."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị phát hiện là câu lệnh chuẩn của dạng điền liên kết, không phải tình huống hay văn bản bị sao chép. Vấn đề độ tự nhiên của '그 뒤로' đã được ghi riêng ở A7."
+    }
+  ],
+  "ket_luan": "đạt"
+}

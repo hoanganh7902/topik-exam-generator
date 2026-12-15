@@ -1,0 +1,45 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "F2",
+      "cau": 42,
+      "muc": "CHẶN",
+      "mo_ta": "Lớp chữ của đơn đăng ký ghi '이름 : 이민호' và phương án ① ghi '이민호 씨가 신청했습니다'. 이민호 trùng nguyên họ tên của diễn viên nổi tiếng, trái quy tắc không dùng tên người nổi tiếng dù nội dung không nói về diễn viên.",
+      "sua": "Đổi tên trên hình sang một tên hư cấu không trùng người nổi tiếng, chẳng hạn '강가람', đồng thời đổi phương án ① thành '강가람 씨가 신청했습니다'."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'표를 잃어버려서' dùng động từ cố định 잃어버리다 (đánh mất), không đòi người học phân tích mẫu bổ trợ -어 버리다 cấp 3; ngữ cảnh và đáp án vẫn rõ."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ② '겨울에는 창문을 항상 엽니다' trái trực tiếp với lời khuyên '창문을 잘 닫아야 합니다'; từ 항상 không phải căn cứ duy nhất để loại, và ③–④ cũng sai theo chi tiết riêng của đoạn."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 58,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu này sắp xếp việc nhận email du lịch, mở để kiểm tra ngày, phát hiện tên người khác và gọi xác minh đặt chỗ. Câu 57 đề 0033 là tìm hộp dưới bàn, lau/mở hộp, thấy chìa khóa rồi mở ngăn kéo. Chỉ cùng thứ tự nhãn (나)-(라)-(가)-(다), không cùng tình huống hoặc thông tin cần hiểu."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ① '새 음식을 항상 앞에 넣어야 합니다' sai do đảo vị trí cũ/mới: bài yêu cầu '먼저 산 것을 앞에 놓고 새로 산 것은 뒤에 넣습니다'. Bỏ 항상 vẫn sai rõ; đáp án ② dựa đúng chi tiết trước/sau."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ① '언제나 그대로 놓고 갑니다' trái lời khuyên đem đến '가까운 경찰서나 안내실에 맡기는 것이 좋습니다' và lập luận không nên cứ để đó rồi đi. Ba nhiễu đều sai theo nội dung, không thể loại chỉ nhờ từ 언제나 để suy ra đáp án ②."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

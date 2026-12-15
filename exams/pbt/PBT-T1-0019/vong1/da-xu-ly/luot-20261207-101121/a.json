@@ -1,0 +1,10 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"J1","cau":3,"muc":"CẢNH BÁO","mo_ta":"Câu 3 trùng nguyên văn lời thoại và đáp án đúng với câu 1 của PBT-T1-0002: '이 가방은 누구 거예요?' (đáp án '제 동생 거예요'), chỉ đổi thứ tự phương án và nhiễu.","sua":"Đổi tình huống, ví dụ '이 우산은 누구 거예요?' hoặc hỏi thông tin khác (nơi chốn/số lượng), và đổi đáp án đúng để không trùng đề cũ."},
+  {"ma_muc":"B4","cau":15,"muc":"GHI CHÚ","mo_ta":"Lời thoại '이 모자를 쓰세요' nhưng mô tả tranh vẽ mũ kiểu mũ bảo hiểm; nếu AI vẽ mũ bảo hiểm người học có thể phân vân với 모자.","sua":"Mô tả tranh là mũ lưỡi trai/mũ thường rõ ràng, hoặc đổi lời thoại thành '헬멧' nếu thuộc trần từ."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":3,"quyet_dinh":"sửa","ly_do":"Câu 3 giống hệt câu 1 của PBT-T1-0002 (cùng câu hỏi '이 가방은 누구 거예요?', cùng đáp án '제 동생 거예요'), đã kiểm bằng tìm chuỗi trong de-nhap.md của hai đề. Cần đổi tình huống và đáp án đúng, không chỉ đổi cách diễn đạt."},
+  {"ma_muc":"J1","cau":3,"quyet_dinh":"sửa","ly_do":"Mục trùng với PBT-T1-0010 câu 2 (điểm 0.53) thấp hơn nhiều, nhưng việc viết lại câu 3 theo mục trên cũng xử lý luôn mục này; yêu cầu bảo đảm tình huống mới không trùng PBT-T1-0010."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

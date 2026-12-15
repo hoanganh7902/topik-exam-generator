@@ -1,0 +1,325 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 40,
+      "muc": "CHẶN",
+      "mo_ta": "Lớp chữ có `학교 여러 물건실` rất gượng và `여러 물건는 학생증으로 빌립니다` sai tiểu từ, cách gọi đồ vật cũng không tự nhiên.",
+      "sua": "Đổi thành tên phòng và câu đúng ngữ pháp, ví dụ `학교 물품 대여실`, `물건은 학생증으로 빌립니다` (hoặc cách diễn đạt A1–A2 tương đương)."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 42,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm vị trí `찾은 곳 : 2층 길` không phải cách gọi tự nhiên cho hành lang trong tòa nhà.",
+      "sua": "Đổi `2층 길` thành `2층 복도` và giữ phương án liên quan nhất quán."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 47,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Phương án ③ `방의 물건을 적게 쓰고 싶습니다` thiên về dùng đồ ít đi, chưa diễn đạt sát ý chỉ giữ những đồ thật cần thiết.",
+      "sua": "Nên đổi thành `방에 물건을 적게 두고 살고 싶습니다`."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 53,
+      "muc": "CHẶN",
+      "mo_ta": "Câu `친구는 \"저도 처음에는 잘 못했어요.\" 말했습니다` thiếu tiểu từ trích dẫn `라고`.",
+      "sua": "Sửa thành `친구는 \"저도 처음에는 잘 못했어요.\"라고 말했습니다`."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 58,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Câu `그 천을 두 장으로 만든 후에 바늘로 연결했습니다` diễn đạt thao tác chồng hai lớp và khâu rất gượng.",
+      "sua": "Nên viết lại tự nhiên, ví dụ `그 천을 두 장 겹친 후에 바늘로 꿰맸습니다`, đồng thời kiểm tra lại trần từ vựng."
+    },
+    {
+      "ma_muc": "A3",
+      "cau": 59,
+      "muc": "CHẶN",
+      "mo_ta": "Đáp án khai báo ② (㉠) sai. Câu chèn mở đầu bằng `이제는` phải theo sau câu `전에는 높은 장에서 컵을 가져와야 해서 불편하셨습니다`, tức vị trí ㉢ = phương án ③.",
+      "sua": "Đổi đáp án đúng của câu 59 thành ③ và chạy lại kiểm phân bố đáp án."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 59,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Trong câu chèn, `손을 많이 들지 않아도` dễ mang nghĩa giơ tay nhiều lần, không tự nhiên khi nói lấy cốc ở chỗ cao.",
+      "sua": "Đổi thành `팔을 높이 들지 않아도`."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 61,
+      "muc": "CHẶN",
+      "mo_ta": "Câu `동생이 \"사람이 없는 방에도 불이 켜져 있어요.\" 말했습니다` thiếu `라고`.",
+      "sua": "Sửa thành `동생이 \"사람이 없는 방에도 불이 켜져 있어요.\"라고 말했습니다`."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 63,
+      "muc": "CHẶN",
+      "mo_ta": "Thông báo có các câu sai/gượng rõ: `이름이나 반이 잘못 있으면` và `안내실로 알려 주세요`.",
+      "sua": "Sửa thành `이름이나 반이 잘못되어 있으면` (hoặc `이름이나 반 정보가 잘못되어 있으면`) và `안내실에 알려 주세요`; tiêu đề chung nên dùng `학생들에게` hoặc `학생 여러분께`."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 69,
+      "muc": "CHẶN",
+      "mo_ta": "Phương án ③ và ④ đều là `그래도`, nên có hai phương án giống hệt và cùng đúng.",
+      "sua": "Giữ một phương án `그래도` làm đáp án đúng và thay phương án còn lại bằng liên từ sai rõ, rồi kiểm lại đáp án."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 69,
+      "muc": "CHẶN",
+      "mo_ta": "Câu `주인은 \"고치는 돈이 새 시계보다 더 들어요.\" 했습니다` thiếu `라고`.",
+      "sua": "Sửa thành `주인은 \"고치는 돈이 새 시계보다 더 들어요.\"라고 했습니다` hoặc viết lại bằng cấu trúc cấp 1–2."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 33,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu hai ngày liên tiếp để hỏi chủ đề `날짜` là ngữ liệu sơ cấp rất phổ biến; câu hiện tại ngắn, độc lập và không có dấu hiệu chép cách diễn đạt đặc thù."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 47,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ `모두` nằm trong phương án sai ④ và đối lập trực tiếp với `꼭 필요한 물건만`; nó không làm lộ đáp án nếu người học không hiểu ý chính."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu hồi tưởng `-던` trong `어릴 때 입던 옷` vượt cấp 2; đổi thành cấu trúc đơn giản như `제가 어릴 때 입은 옷이었습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu `-었더니` vượt cấp 2; tách thành `할머니께 사진을 보내 드렸습니다. 할머니는 아주 좋아하셨습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Điểm giống 0,58 chỉ cho thấy cùng chủ đề tái sử dụng đồ cũ; chi tiết áo của tuổi thơ, làm túi và gửi ảnh cho bà tạo tình huống riêng, không ảnh hưởng tính độc lập của câu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 50 dùng chung đoạn có `-던`, vượt cấp 2; đổi thành `제가 어릴 때 입은 옷이었습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 50 dùng chung đoạn có `-었더니`, vượt cấp 2; tách thành hai câu đơn cấp 1–2."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 51,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu `-다가` trong `일을 하다가` vượt cấp 2; đổi thành `일을 하면 새 옷이 더러워질 수 있기 때문입니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 51,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu duy trì trạng thái `-어 놓다` vượt cấp 2; đổi `방에 걸어 놓습니다` thành `방에 겁니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 52 dùng chung đoạn có `-다가`, vượt cấp 2; đổi sang câu điều kiện `일을 하면...`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 52 dùng chung đoạn có `-어 놓다`, vượt cấp 2; đổi `걸어 놓습니다` thành `겁니다`."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`모두` trong phương án ③ là nội dung sai xác định được so với việc người kể vẫn đọc sách; không tạo mẹo đủ để chọn đáp án ② khi không hiểu sự thay đổi hành vi."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ③ sai vì văn bản chỉ nói người bạn cũng từng chưa giỏi lúc đầu, không hề so sánh với người kể; `항상` không phải dấu hiệu duy nhất làm phương án sai."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc `-지 않게 해야 하다` có `-게 하다` vượt cấp 2; đổi thành `물에 젖으면 안 됩니다` hoặc câu đơn tương đương."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 56 dùng chung đoạn có `-지 않게 해야 하다`, vượt cấp 2; đổi thành `물에 젖으면 안 됩니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu nghi vấn gián tiếp `-었는지` vượt cấp 2; có thể đổi thành `상자 안의 물건이 궁금해서 깨끗하게 닦고 상자를 열어 보았습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc nguyên nhân danh từ `물건이라` vượt cấp 2; tách thành câu đơn, ví dụ `이 물건은 제가 처음 만들었습니다. 모양이 예쁘지 않아서 걱정했습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu trích dẫn gián tiếp `-다고` vượt cấp 2; viết trực tiếp thành `이제는 팔을 높이 들지 않아도 컵을 쉽게 가져올 수 있었습니다. 아버지는 좋아하셨습니다`, đồng thời đặt câu ở vị trí ㉢."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 60,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 60 dùng chung đoạn có `물건이라`, vượt cấp 2; tách thành hai câu đơn như đề xuất ở câu 59."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu danh hóa lời kết luận `-다는 것을 알았습니다` vượt cấp 2; đổi thành hai câu đơn như `습관을 함께 바꾸면 도움이 됩니다. 우리는 이것을 알았습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 62 dùng chung đoạn có `-다는 것을 알았습니다`, vượt cấp 2; đổi thành hai câu đơn cấp 1–2."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu duy trì trạng thái `정해 두다` vượt cấp 2; đổi thành `물건의 자리를 정하는 것이 좋습니다` hoặc `물건의 자리를 정해야 합니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu nghi vấn gián tiếp `무엇이 있는지` vượt cấp 2; đổi thành `사진을 보면 상자 안의 물건을 알 수 있습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu `-고 난 뒤` vượt cấp 2; đổi thành `물건을 쓴 후에는 정한 자리에 다시 놓아야 합니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Điểm giống 0,58 ở chủ đề sắp xếp đồ dùng chung chưa đủ cho thấy cùng một câu; đoạn này có chi tiết riêng về gom theo loại, dán ảnh và người đọc chữ chưa tốt."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Điểm giống 0,58 phản ánh chủ đề đời sống phổ biến; chuỗi lý do và cách dùng ảnh của đoạn hiện tại tạo nhiệm vụ đọc độc lập, nên không cần viết lại chỉ vì cảnh báo tương đồng."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 66 dùng chung đoạn có `정해 두다`, vượt cấp 2; đổi thành cấu trúc đơn `정해야 합니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 66 dùng chung đoạn có `무엇이 있는지`, vượt cấp 2; đổi thành câu trần thuật trực tiếp về đồ trong hộp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 66 dùng chung đoạn có `-고 난 뒤`, vượt cấp 2; đổi thành `물건을 쓴 후에는...`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu `-다가` trong `만들다가` vượt cấp 2; đổi thành `만들 때 생각과 다르면 재료를 버릴 수도 있습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu nghi vấn gián tiếp `무엇을 붙일 것인지` vượt cấp 2; đổi thành câu trực tiếp như `그림에는 붙일 곳과 물건이 잘 보이면 됩니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu `없는지도` vượt cấp 2; tách thành `친구에게 그 그림을 보여 줄 수 있습니다. 그리고 불편한 점을 물어볼 수 있습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 68 dùng chung đoạn có `만들다가`, vượt cấp 2; đổi sang `만들 때...` và câu điều kiện đơn giản."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 68 dùng chung đoạn có `무엇을 붙일 것인지`, vượt cấp 2; đổi thành câu trần thuật trực tiếp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 68 dùng chung đoạn có `없는지도`, vượt cấp 2; tách thành hai câu đơn."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`반드시` ở phương án ① đối lập trực tiếp với câu `잘 그릴 필요는 없습니다`; đây là chi tiết hiểu nội dung, không tạo đáp án thứ hai hay làm lộ đáp án ③."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu hồi tưởng kính ngữ `쓰시던` vượt cấp 2; đổi thành `할아버지가 전에 쓰신 시계` hoặc `할아버지의 시계`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu yêu cầu gián tiếp `고쳐 달라고 부탁했습니다` vượt cấp 2; đổi thành câu trực tiếp cấp 1–2, ví dụ `저는 주인에게 \"고쳐 주세요.\"라고 말했습니다`, đồng thời sửa cấu trúc trích dẫn trong đoạn."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 70 dùng chung đoạn có `쓰시던`, vượt cấp 2; đổi thành `전에 쓰신` hoặc cách diễn đạt đơn giản tương đương."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 70 dùng chung đoạn có `고쳐 달라고 부탁했습니다`, vượt cấp 2; đổi sang lời trực tiếp/câu đơn cấp 1–2."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

@@ -1,0 +1,402 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "loi": [
+    {
+      "ma_muc": "F2",
+      "cau": 8,
+      "muc": "CHẶN",
+      "mo_ta": "Lời nghe dùng địa danh thật 서울 trong 서울까지 가는 비행기는 몇 시에 떠나요?, trái mục 8 của chung.md.",
+      "sua": "Đổi thành 다른 나라로 가는 비행기는 몇 시에 떠나요?; giữ câu trả lời và phương án."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 22,
+      "muc": "CHẶN",
+      "mo_ta": "다른 사람이 입던 옷인데 dùng định ngữ hồi tưởng -던 thuộc trung cấp, không cần thiết cho tình huống quần áo đã sử dụng.",
+      "sua": "Đổi 입던 thành 입은: 다른 사람이 입은 옷인데 괜찮을까요?"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 6,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Nhiễu 잘 먹어라 / 어서 오렴 / 잘 자거라 đúng trong lời cha nói với con, nhưng các đuôi mệnh lệnh này vượt vốn sơ cấp thông dụng và không cần thiết.",
+      "sua": "Dùng ① 잘 먹어. ③ 어서 와. ④ 잘 자.; giữ ② 잘 다녀와."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 1: 사진 xuất hiện ở những nhiệm vụ khác nhau: treo/phóng ảnh lớp, nhận và gửi ảnh gia đình, mong muốn chụp động vật, tìm lại ảnh thất lạc. Lặp danh từ chủ đề không đồng nghĩa lặp từ khóa quyết định đáp án hay lộ đáp án; không cần đổi chỉ vì đếm từ."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 6,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mục 2: Đổi ① 잘 먹어라 thành 잘 먹어, ③ 어서 오렴 thành 어서 와, ④ 잘 자거라 thành 잘 자. Các đuôi mệnh lệnh này đúng tiếng Hàn nhưng ngoài vốn sơ cấp thông dụng; dùng 해체 đơn giản vẫn giữ nguyên đáp án ②."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 7,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 3: Đối chiếu PBT-T1-0001 câu 10: có chung chủ đề gửi bưu phẩm ở bưu điện. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 7,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 4: Đối chiếu PBT-T1-0009 câu 8: có chung chủ đề gửi bưu phẩm ở bưu điện. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 7,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 5: Đối chiếu PBT-T1-0028 câu 9: có chung chủ đề gửi bưu phẩm ở bưu điện. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 7,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 6: Đối chiếu PBT-T1-0034 câu 7: có chung chủ đề gửi bưu phẩm ở bưu điện. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 7,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 7: Đối chiếu PBT-T1-0035 câu 10: có chung chủ đề gửi bưu phẩm ở bưu điện. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "F2",
+      "cau": 8,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mục 8: Thay 서울까지 가는 비행기는 몇 시에 떠나요? bằng 다른 나라로 가는 비행기는 몇 시에 떠나요? 서울 là địa danh thật bị cấm theo mục 8; thay tên chung vẫn giữ đáp án 공항."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 9: Đối chiếu PBT-T1-0002 câu 7: có chung chủ đề cắt tóc ở tiệm. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 10: Đối chiếu PBT-T1-0016 câu 10: có chung chủ đề cắt tóc ở tiệm. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 11: Đối chiếu PBT-T1-0036 câu 8: có chung chủ đề cắt tóc ở tiệm. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 10,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 12: Đối chiếu PBT-T1-0005 câu 9: có chung chủ đề lên tàu tại ga. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 10,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 13: Đối chiếu PBT-T1-0037 câu 9: có chung chủ đề lên tàu tại ga. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 14: Đối chiếu PBT-T1-0004 câu 12: có chung chủ đề phương tiện đi lại. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 15: Đối chiếu PBT-T1-0018 câu 13: có chung chủ đề phương tiện đi lại. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 16: Đối chiếu PBT-T1-0021 câu 12: có chung chủ đề phương tiện đi lại. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 17: Đối chiếu PBT-T1-0033 câu 13: có chung chủ đề phương tiện đi lại. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 18: Đối chiếu PBT-T1-0036 câu 12: có chung chủ đề phương tiện đi lại. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 12,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 19: Đối chiếu PBT-T1-0020 câu 13: có chung chủ đề sinh hoạt buổi sáng. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 20: Đối chiếu PBT-T1-0002 câu 13: có chung chủ đề nghề nghiệp. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 21: Đối chiếu PBT-T1-0030 câu 14: có chung chủ đề nghề nghiệp. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 22: Đối chiếu PBT-T1-0001 câu 12: có chung chủ đề thành viên gia đình. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 23: Đối chiếu PBT-T1-0008 câu 13: có chung chủ đề thành viên gia đình. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 24: Đối chiếu PBT-T1-0009 câu 12: có chung chủ đề thành viên gia đình. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 25: Đối chiếu PBT-T1-0016 câu 11: có chung chủ đề thành viên gia đình. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 26: Đối chiếu PBT-T1-0017 câu 11: có chung chủ đề thành viên gia đình. Một số cặp cùng ý ở mức tình huống, nhưng toàn bộ số cặp nghi ngờ với từng đề cũ đều dưới 14/70; J1 cho phép tối đa 20%, không cấm từng cặp riêng. Không cần sửa vì cảnh báo này."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 27: 있나요 là câu hỏi lịch sự thông dụng, hiểu được ở cuối sơ cấp; không đòi phân tích ngữ pháp trung cấp để chọn câu người nam mua giày trắng."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 19,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 28: 무겁나요 là câu hỏi lịch sự đơn giản về trọng lượng, dùng được ở sơ cấp; không làm tăng độ khó hay tạo đáp án khác."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 20,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 29: 가져다주세요 là cách yêu cầu mang đồ tới phòng quen thuộc. Ở đây 가져다주다 biểu thị chuyển đồ cụ thể, không cần dạy riêng mẫu trung cấp trừu tượng."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 22,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mục 30: Đổi 다른 사람이 입던 옷인데 괜찮을까요? thành 다른 사람이 입은 옷인데 괜찮을까요? -던 biểu thị hồi tưởng hành động chưa hoàn tất/lặp lại thuộc trung cấp; -은 đủ diễn tả quần áo đã qua sử dụng."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 31: 열어 놓겠습니다 biểu thị để cửa mở, trạng thái kết quả cụ thể quen thuộc ở cuối sơ cấp; thông báo nêu giờ đóng và đường đi rõ, không cần suy luận ngữ pháp trung cấp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 32: Đoạn chung dùng 열어 놓겠습니다 theo nghĩa cụ thể để cửa mở; đáp án chỉ cần hiểu 오늘 và 운동장 옆 작은 문, không vượt năng lực cấp 2."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 33: Đối chiếu PBT-T1-0033 câu 26: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi lối ra cạnh sân trường trong ngày thi công. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 34: Đối chiếu PBT-T1-0034 câu 26: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi lối ra cạnh sân trường trong ngày thi công. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 35: Đối chiếu PBT-T1-0035 câu 26: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi lối ra cạnh sân trường trong ngày thi công. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 36: Đối chiếu PBT-T1-0036 câu 26: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi lối ra cạnh sân trường trong ngày thi công. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 37: Đối chiếu PBT-T1-0037 câu 26: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi lối ra cạnh sân trường trong ngày thi công. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 38: Đối chiếu PBT-T1-0039 câu 26: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi lối ra cạnh sân trường trong ngày thi công. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 39: 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn bắt buộc, không phải nội dung sáng tác có bản quyền. Giữ nguyên theo quy tắc câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 27,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 40: 어디에서 파는지 물어보다 là hỏi nơi bán, chức năng quen thuộc cuối sơ cấp; không có lồng ghép phức tạp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 27,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 41: 음식을 담아 가지고 다니는 물건 có 가지고 다니다 theo nghĩa mang đồ ăn theo người; 가지다 là động từ từ vựng ở đây, không phải nối nguyên nhân -아/어 가지고. Chấp nhận."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 42: 어디에서 파는지 물어보다 diễn tả hỏi nơi bán quen thuộc cuối sơ cấp, kết quả 내일 알려 드릴게요 đủ rõ cho đáp án ④."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 43: Đối chiếu PBT-T1-0033 câu 28: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi tìm nơi bán hộp cơm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 44: Đối chiếu PBT-T1-0034 câu 28: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi tìm nơi bán hộp cơm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 45: Đối chiếu PBT-T1-0035 câu 28: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi tìm nơi bán hộp cơm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 46: Đối chiếu PBT-T1-0036 câu 28: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi tìm nơi bán hộp cơm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 47: Đối chiếu PBT-T1-0037 câu 28: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi tìm nơi bán hộp cơm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 48: Đối chiếu PBT-T1-0039 câu 28: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi tìm nơi bán hộp cơm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 49: 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn bắt buộc, không phải nội dung sáng tác có bản quyền. Giữ nguyên theo quy tắc câu lệnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 50: 모두 ở ③ phân biệt lấy cả hai ảnh ngay với lấy ảnh gốc và gửi bản thêm sau ba ngày. Là chi tiết lượng cần nghe để kiểm tra, không tạo mẹo chắc chắn đoán đúng chỉ từ từ tuyệt đối."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 51: Đối chiếu PBT-T1-0033 câu 30: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi gửi bản ảnh làm thêm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 52: Đối chiếu PBT-T1-0034 câu 30: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi gửi bản ảnh làm thêm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 53: Đối chiếu PBT-T1-0035 câu 30: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi gửi bản ảnh làm thêm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 54: Đối chiếu PBT-T1-0036 câu 30: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi gửi bản ảnh làm thêm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 55: Đối chiếu PBT-T1-0037 câu 30: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi gửi bản ảnh làm thêm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 56: Đối chiếu PBT-T1-0039 câu 30: điểm giống đến từ câu lệnh chung, còn thông tin đáp án khác hẳn. Đề này hỏi gửi bản ảnh làm thêm. Không đủ căn cứ coi là cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 57: 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn bắt buộc, không phải nội dung sáng tác có bản quyền. Giữ nguyên theo quy tắc câu lệnh."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

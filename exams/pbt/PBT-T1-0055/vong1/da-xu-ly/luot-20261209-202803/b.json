@@ -1,0 +1,692 @@
+{
+  "da_kiem": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 54,
+      "muc": "CHẶN",
+      "mo_ta": "Phương án đúng ② viết `다시 다시 물에 넣으셨습니다`, lặp từ rõ ràng.",
+      "sua": "Bỏ một `다시`: `아버지는 어린 물고기를 다시 물에 넣으셨습니다`."
+    },
+    {
+      "ma_muc": "A11",
+      "cau": 59,
+      "muc": "CHẶN",
+      "mo_ta": "Đầu đoạn in hai ký hiệu giống nhau `㉠ ㉠`, nên vị trí ㉠ không còn duy nhất trong dạng chèn câu.",
+      "sua": "Xóa ký hiệu ㉠ thừa và giữ đúng một mốc cho mỗi vị trí ㉠–㉣."
+    },
+    {
+      "ma_muc": "A3",
+      "cau": 60,
+      "muc": "CHẶN",
+      "mo_ta": "Đáp án khai báo ① nói `문 소리를 듣고`, nhưng đoạn cho biết người kể ấn `작은 단추`, âm thanh phát ra và `그 단추 덕분에` chủ biết có khách. `문 소리` không được xác lập.",
+      "sua": "Sửa đáp án theo đúng dữ kiện, ví dụ `주인은 단추를 눌렀을 때 난 소리를 듣고 손님이 온 것을 압니다`, đồng thời làm rõ nút là chuông cửa."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 63,
+      "muc": "CHẶN",
+      "mo_ta": "Tiêu đề trong hình `집 꽃 바꾸는 날` ghép `집 꽃` không tự nhiên và không phải cụm danh từ chuẩn trong ngữ cảnh.",
+      "sua": "Đổi thành tiêu đề tự nhiên như `집에 있는 꽃 바꾸는 날` hoặc `화분 바꾸는 날` và đồng bộ cách gọi 꽃/식물."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 64,
+      "muc": "CHẶN",
+      "mo_ta": "Phương án ④ viết sai trợ từ `돈를`.",
+      "sua": "Sửa thành `돈을 내고 식물 기르는 법을 배웁니다`."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 65,
+      "muc": "CHẶN",
+      "mo_ta": "Câu cuối đoạn chung `처음 요리하는 사람도 편하게 만들 수 있습니다` dùng `만들다` thiếu đối tượng và sai ý muốn nói “có thể nấu ăn thuận tiện”.",
+      "sua": "Sửa thành `이렇게 하면 처음 요리하는 사람도 편하게 요리할 수 있습니다`."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cả hai đều nêu tuổi của người kể và anh/chị/em rồi hỏi chủ đề `나이`, nên đây là một cặp cùng ý thật. Tuy nhiên báo cáo của PBT-T1-0002 sau khi đọc ngữ nghĩa chỉ có khoảng 2 cặp cùng ý, không vượt ngưỡng 14/70; vì vậy J1 không buộc viết lại câu này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cả hai đều nêu tuổi của người kể và anh/chị/em rồi hỏi chủ đề `나이`, nên đây là một cặp cùng ý thật. Tuy nhiên báo cáo của PBT-T1-0056 sau khi đọc ngữ nghĩa chỉ có khoảng 3 cặp cùng ý, không vượt ngưỡng 14/70; vì vậy J1 không buộc viết lại câu này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cả hai đều nêu món ăn yêu thích rồi hỏi chủ đề `음식`, nên đây là một cặp cùng ý thật. Tuy nhiên báo cáo của PBT-T1-0008 sau khi đọc ngữ nghĩa chỉ có khoảng 1 cặp cùng ý, không vượt ngưỡng 14/70; vì vậy J1 không buộc viết lại câu này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cả hai đều nêu món ăn yêu thích rồi hỏi chủ đề `음식`, nên đây là một cặp cùng ý thật. Tuy nhiên báo cáo của PBT-T1-0042 sau khi đọc ngữ nghĩa chỉ có khoảng 2 cặp cùng ý, không vượt ngưỡng 14/70; vì vậy J1 không buộc viết lại câu này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cặp 0035 chỉ cùng mở đầu “수업이 끝났습니다”; câu cũ hỏi hướng đi `집으로`, câu hiện tại hỏi trợ từ xuất phát `에서`. Điểm máy 0.71 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0035 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cặp với 0054 gần như cùng câu `수업이 끝났습니다 ... 교실( ) 나갑니다` và cùng đáp án `에서`, nên đây là một cặp cùng ý thật. Tuy nhiên báo cáo của PBT-T1-0054 sau khi đọc ngữ nghĩa chỉ có khoảng 1 cặp cùng ý, không vượt ngưỡng 14/70; vì vậy J1 không buộc viết lại câu này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 35,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cả hai đều dùng tuyết làm đường trơn và cùng đáp án `미끄럽습니다`, nên đây là một cặp cùng ý thật. Tuy nhiên báo cáo của PBT-T1-0042 sau khi đọc ngữ nghĩa chỉ có khoảng 2 cặp cùng ý, không vượt ngưỡng 14/70; vì vậy J1 không buộc viết lại câu này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 36,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cả hai đều nói mắt nhìn kém nên đeo kính và cùng đáp án `안경`, nên đây là một cặp cùng ý thật. Tuy nhiên báo cáo của PBT-T1-0020 sau khi đọc ngữ nghĩa chỉ có khoảng 1 cặp cùng ý, không vượt ngưỡng 14/70; vì vậy J1 không buộc viết lại câu này."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 44,
+      "quyet_dinh": "sửa",
+      "ly_do": "Phương án ④ dùng gián tiếp `주웠다고` vượt phạm vi; đổi thành câu đơn `저는 지갑을 주워서 학교에 알렸습니다` để giữ nguyên ý đúng."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 45,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu `읽으며` vượt phạm vi cấp 1–2; đổi câu đoạn văn thành `어머니는 밝은 방에서 책을 읽고 좋아하십니다` hoặc tách thành hai câu đơn."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đoạn 0049 cũng kể cây vàng lá vì tưới quá nhiều rồi đổi cách tưới, nên đây là một cặp cùng ý thật. Tuy nhiên báo cáo của PBT-T1-0049 sau khi đọc ngữ nghĩa chỉ có khoảng 3 cặp cùng ý, không vượt ngưỡng 14/70; vì vậy J1 không buộc viết lại câu này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Các cặp còn lại chỉ trùng câu lệnh hoặc liên từ `그래서`; đoạn cũ lần lượt nói hát, làm bánh hoặc ăn một mình, không phải cây bị tưới quá nhiều. Điểm máy 0.58 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0054 chỉ có khoảng 1 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Các cặp còn lại chỉ trùng câu lệnh hoặc liên từ `그래서`; đoạn cũ lần lượt nói hát, làm bánh hoặc ăn một mình, không phải cây bị tưới quá nhiều. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Các cặp còn lại chỉ trùng câu lệnh hoặc liên từ `그래서`; đoạn cũ lần lượt nói hát, làm bánh hoặc ăn một mình, không phải cây bị tưới quá nhiều. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị nêu ở câu 49 là câu lệnh chuẩn của dạng TOPIK, không phải nội dung bài học hay tình huống sáng tác; việc lặp câu lệnh không tạo sao chép nội dung câu hỏi."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "quyet_dinh": "sửa",
+      "ly_do": "Phương án ② có `필요하다고 설명했습니다`; đây vừa là mẫu gián tiếp vượt phạm vi vừa không cần thiết cho nhiễu. Đổi thành câu đơn sai rõ như `할머니는 식물에 물을 많이 주셨습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu 50 của 0049 hỏi lại đúng đoạn cây bị tưới quá nhiều và việc đổi cách tưới, nên đây là một cặp cùng ý thật. Tuy nhiên báo cáo của PBT-T1-0049 sau khi đọc ngữ nghĩa chỉ có khoảng 3 cặp cùng ý, không vượt ngưỡng 14/70; vì vậy J1 không buộc viết lại câu này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Các cặp còn lại chỉ trùng câu lệnh `윗글의 내용과 같은 것을`; đáp án và đoạn chung nói về bánh trái cây hoặc ăn một mình, không phải cách tưới cây. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Các cặp còn lại chỉ trùng câu lệnh `윗글의 내용과 같은 것을`; đáp án và đoạn chung nói về bánh trái cây hoặc ăn một mình, không phải cách tưới cây. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo chỉ bắt câu lệnh cố định hoặc liên từ; các đoạn cũ nói quần áo lao động, quýt, mượn sách, tưới hoa hoặc gương, khác hoàn toàn hiện tượng nước đọng ngoài cốc. Điểm máy 0.58 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0033 chỉ có khoảng 2 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo chỉ bắt câu lệnh cố định hoặc liên từ; các đoạn cũ nói quần áo lao động, quýt, mượn sách, tưới hoa hoặc gương, khác hoàn toàn hiện tượng nước đọng ngoài cốc. Điểm máy 0.58 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0042 chỉ có khoảng 2 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo chỉ bắt câu lệnh cố định hoặc liên từ; các đoạn cũ nói quần áo lao động, quýt, mượn sách, tưới hoa hoặc gương, khác hoàn toàn hiện tượng nước đọng ngoài cốc. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo chỉ bắt câu lệnh cố định hoặc liên từ; các đoạn cũ nói quần áo lao động, quýt, mượn sách, tưới hoa hoặc gương, khác hoàn toàn hiện tượng nước đọng ngoài cốc. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo chỉ bắt câu lệnh cố định hoặc liên từ; các đoạn cũ nói quần áo lao động, quýt, mượn sách, tưới hoa hoặc gương, khác hoàn toàn hiện tượng nước đọng ngoài cốc. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị nêu ở câu 51 là câu lệnh chuẩn của dạng TOPIK, không phải nội dung bài học hay tình huống sáng tác; việc lặp câu lệnh không tạo sao chép nội dung câu hỏi."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc của cặp câu 51–52 theo design-guide/pbt/topik1-doc.md (`무엇에 대한 내용인지 맞는 것을 고르십시오`). B5 phải xét ngữ pháp trong nội dung được đo, không loại mẫu cố định của đề; vì vậy không yêu cầu đổi câu lệnh."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh dạng hỏi chủ đề giống nhau nhưng các chủ đề cũ là mượn sách, tưới cây hoặc gương; không cùng thông tin về nước đọng ngoài cốc. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh dạng hỏi chủ đề giống nhau nhưng các chủ đề cũ là mượn sách, tưới cây hoặc gương; không cùng thông tin về nước đọng ngoài cốc. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh dạng hỏi chủ đề giống nhau nhưng các chủ đề cũ là mượn sách, tưới cây hoặc gương; không cùng thông tin về nước đọng ngoài cốc. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "`왜 그런지 궁금했습니다` dùng -는지 vượt phạm vi; đổi thành `저는 그 이유가 궁금했습니다`."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ `모두` nằm trong một phương án sai và sai trực tiếp so với đoạn; người làm vẫn phải đọc dữ kiện mới loại được, nên không làm lộ đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói dọn rác, sổ tay hoặc túi của cha, không cùng tình huống thả cá nhỏ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói dọn rác, sổ tay hoặc túi của cha, không cùng tình huống thả cá nhỏ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói dọn rác, sổ tay hoặc túi của cha, không cùng tình huống thả cá nhỏ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị nêu ở câu 53 là câu lệnh chuẩn của dạng TOPIK, không phải nội dung bài học hay tình huống sáng tác; việc lặp câu lệnh không tạo sao chép nội dung câu hỏi."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung vẫn có `왜 그런지`; đổi thành `저는 그 이유가 궁금했습니다` để cả câu 53 và 54 không đo mẫu ngoài cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói dọn đường, xem sổ tay hoặc dùng túi của cha, không cùng dữ kiện thả cá. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói dọn đường, xem sổ tay hoặc dùng túi của cha, không cùng dữ kiện thả cá. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói dọn đường, xem sổ tay hoặc dùng túi của cha, không cùng dữ kiện thả cá. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói tập thể dục, thông gió hoặc bảo quản cá, không cùng nội dung giặt đồ. Điểm máy 0.58 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0024 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói tập thể dục, thông gió hoặc bảo quản cá, không cùng nội dung giặt đồ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói tập thể dục, thông gió hoặc bảo quản cá, không cùng nội dung giặt đồ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói tập thể dục, thông gió hoặc bảo quản cá, không cùng nội dung giặt đồ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị nêu ở câu 55 là câu lệnh chuẩn của dạng TOPIK, không phải nội dung bài học hay tình huống sáng tác; việc lặp câu lệnh không tạo sao chép nội dung câu hỏi."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói đi bộ, thông gió hoặc bảo quản cá, không cùng dữ kiện giặt đồ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói đi bộ, thông gió hoặc bảo quản cá, không cùng dữ kiện giặt đồ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói đi bộ, thông gió hoặc bảo quản cá, không cùng dữ kiện giặt đồ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi `가–다–나–라` chỉ là tên bốn mệnh đề trong phương án sắp xếp; ký tự `라` không phải đuôi ngữ pháp được người học phải hiểu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 58,
+      "quyet_dinh": "sửa",
+      "ly_do": "`쓰게 하고` là sai khiến vượt phạm vi; đổi mệnh đề thành `선생님께서는 그 말을 보여 주고 다시 설명해 주셨습니다`, rồi giữ việc người học ghi vào điện thoại ở câu sau."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 58,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`라` trong chuỗi `가–다–라–나` chỉ là nhãn mệnh đề của phương án sắp xếp, không phải mẫu ngữ pháp ngoài cấp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu nối `누르자` vượt phạm vi; đổi câu chèn thành `그 단추를 누른 후에 가게 안에서 큰 소리가 났습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đoạn cũ nói làm bát, bản đồ, truyện tranh hoặc thư viện, không cùng tình huống nút chuông cửa. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0034 chỉ có khoảng 1 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đoạn cũ nói làm bát, bản đồ, truyện tranh hoặc thư viện, không cùng tình huống nút chuông cửa. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đoạn cũ nói làm bát, bản đồ, truyện tranh hoặc thư viện, không cùng tình huống nút chuông cửa. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đoạn cũ nói làm bát, bản đồ, truyện tranh hoặc thư viện, không cùng tình huống nút chuông cửa. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "`타 보니` dùng mẫu -다 보니 vượt phạm vi; đổi thành `그런데 자전거를 탔을 때 의자가 너무 높았습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói thư, học hát hoặc chọn quần áo, không cùng tình huống chỉnh yên xe. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói thư, học hát hoặc chọn quần áo, không cùng tình huống chỉnh yên xe. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói thư, học hát hoặc chọn quần áo, không cùng tình huống chỉnh yên xe. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị nêu ở câu 61 là câu lệnh chuẩn của dạng TOPIK, không phải nội dung bài học hay tình huống sáng tác; việc lặp câu lệnh không tạo sao chép nội dung câu hỏi."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung vẫn có `타 보니`; đổi thành `그런데 자전거를 탔을 때 의자가 너무 높았습니다` để câu 62 không dựa vào mẫu ngoài cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói ảnh trong thư, học hát hoặc quần áo của em, không cùng dữ kiện chỉnh yên xe. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói ảnh trong thư, học hát hoặc quần áo của em, không cùng dữ kiện chỉnh yên xe. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói ảnh trong thư, học hát hoặc quần áo của em, không cùng dữ kiện chỉnh yên xe. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc của câu 63 theo design-guide/pbt/topik1-doc.md (`왜 윗글을 썼는지 맞는 것을 고르십시오`); biến thể `왜 이 글을 썼는지` vẫn giữ đúng mẫu hỏi lý do. B5 không áp dụng để thay câu lệnh chuẩn, nên không yêu cầu sửa."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói đọc bản đồ, làm khô giày hoặc phơi quần áo, không cùng việc chuẩn bị nấu ăn. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói đọc bản đồ, làm khô giày hoặc phơi quần áo, không cùng việc chuẩn bị nấu ăn. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói đọc bản đồ, làm khô giày hoặc phơi quần áo, không cùng việc chuẩn bị nấu ăn. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị nêu ở câu 65 là câu lệnh chuẩn của dạng TOPIK, không phải nội dung bài học hay tình huống sáng tác; việc lặp câu lệnh không tạo sao chép nội dung câu hỏi."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói bản đồ, làm khô giày hoặc phơi quần áo, không cùng dữ kiện nấu ăn. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói bản đồ, làm khô giày hoặc phơi quần áo, không cùng dữ kiện nấu ăn. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói bản đồ, làm khô giày hoặc phơi quần áo, không cùng dữ kiện nấu ăn. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "`어떤 이야기인지` dùng -는지 vượt phạm vi; đổi câu thành `제목만 읽어도 내용을 대강 알 수 있습니다`."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ `모두` nằm trong một phương án sai và sai trực tiếp so với đoạn; người làm vẫn phải đọc dữ kiện mới loại được, nên không làm lộ đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói cất đồ, chỗ ngồi công cộng hoặc bảng học, không cùng cách chọn bài báo. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói cất đồ, chỗ ngồi công cộng hoặc bảng học, không cùng cách chọn bài báo. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói cất đồ, chỗ ngồi công cộng hoặc bảng học, không cùng cách chọn bài báo. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị nêu ở câu 67 là câu lệnh chuẩn của dạng TOPIK, không phải nội dung bài học hay tình huống sáng tác; việc lặp câu lệnh không tạo sao chép nội dung câu hỏi."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung vẫn có `어떤 이야기인지`; đổi thành `제목만 읽어도 내용을 대강 알 수 있습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói cất đồ, chỗ ngồi hoặc bảng học, không cùng việc đọc báo. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói cất đồ, chỗ ngồi hoặc bảng học, không cùng việc đọc báo. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh hỏi nội dung; các đáp án cũ nói cất đồ, chỗ ngồi hoặc bảng học, không cùng việc đọc báo. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung câu 69 có `자주 입었던` vượt phạm vi; đổi thành `어릴 때 자주 입은 노란 옷`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung câu 69 có `이야기를 듣다 보니` vượt phạm vi; đổi thành `이야기를 듣고`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung câu 69 có `넣어 두었습니다` vượt phạm vi; đổi thành `따로 넣었습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Phương án ① câu 69 dùng cấu trúc trích dẫn `버려야 한다는`; nên đổi cả chỗ trống sang mẫu `...고 싶은 마음` và viết nhiễu bằng dạng `버리고 싶은`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "`생각하게 하는` vượt phạm vi; khi đổi chỗ trống sang `마음이 생겼습니다`, dùng đáp án `그 옷을 소중히 하고 싶은`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đáp án câu 69 dùng danh hóa trích dẫn `소중하다는 생각`, vượt phạm vi; đổi chỗ trống thành `마음이 생겼습니다` và đáp án thành `그 옷을 소중히 하고 싶은`."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ `모두` nằm trong một phương án sai và sai trực tiếp so với đoạn; người làm vẫn phải đọc dữ kiện mới loại được, nên không làm lộ đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói ca hát, lời khen hoặc chăm cây, không cùng kỷ niệm về áo cũ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói ca hát, lời khen hoặc chăm cây, không cùng kỷ niệm về áo cũ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh điền chỗ trống; các đoạn cũ nói ca hát, lời khen hoặc chăm cây, không cùng kỷ niệm về áo cũ. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị nêu ở câu 69 là câu lệnh chuẩn của dạng TOPIK, không phải nội dung bài học hay tình huống sáng tác; việc lặp câu lệnh không tạo sao chép nội dung câu hỏi."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung câu 70 có `자주 입었던` vượt phạm vi; đổi thành `어릴 때 자주 입은 노란 옷`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung câu 70 có `이야기를 듣다 보니` vượt phạm vi; đổi thành `이야기를 듣고`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung câu 70 có `넣어 두었습니다` vượt phạm vi; đổi thành `따로 넣었습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đáp án `어릴 때를 생각하게 합니다` dùng -게 하다 vượt phạm vi; đổi thành `그 옷을 보면 어릴 때가 생각납니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh suy luận; các đáp án cũ nói đi hát, tác dụng lời khen hoặc tình bạn nhờ cây, không cùng ý nghĩa của áo kỷ niệm. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0049 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh suy luận; các đáp án cũ nói đi hát, tác dụng lời khen hoặc tình bạn nhờ cây, không cùng ý nghĩa của áo kỷ niệm. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0056 chỉ có khoảng 3 cặp cùng ý thật, dưới ngưỡng 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ trùng câu lệnh suy luận; các đáp án cũ nói đi hát, tác dụng lời khen hoặc tình bạn nhờ cây, không cùng ý nghĩa của áo kỷ niệm. Điểm máy 1.00 đến từ phần câu lệnh cố định/khung dạng câu, không chứng minh cùng tình huống, thông tin và đáp án. PBT-T1-0057 chỉ có khoảng 0 cặp cùng ý thật, dưới ngưỡng 14/70."
+    }
+  ],
+  "ket_luan": "không đạt",
+  "hieu_chinh": "Rà lại ngày 2026-12-09: đã đọc từng cặp J1 trong bao-cao-cung-y.md và đoạn chung thật của PBT-T1-0049, PBT-T1-0056, PBT-T1-0057. Lần trước đã suy sai rằng điểm 1.00 đồng nghĩa trùng nguyên mục; thực tế nhiều điểm 1.00 chỉ lấy câu lệnh cố định và bỏ đoạn dùng chung. Tất cả J1 được đổi sang chấp nhận vì từng đề đối chiếu đều có không quá 14/70 cặp cùng ý thật. Sau khi đối chiếu lại design-guide/pbt/topik1-doc.md, hai B5 ở câu 52 và 63 cũng được đổi sang chấp nhận vì đó là câu lệnh chuẩn bắt buộc, không phải ngữ pháp trong nội dung được đo. Các quyết định khác và danh sách lỗi tự phát hiện được giữ nguyên."
+}

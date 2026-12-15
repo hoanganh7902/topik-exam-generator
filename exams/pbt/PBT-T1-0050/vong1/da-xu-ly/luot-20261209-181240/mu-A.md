@@ -1,0 +1,1 @@
+Đã đọc mù câu 1–30. C20: phương án ② 남자는 여자가 책상을 다른 방에 놓을 겁니다 sai cấu trúc hai chủ ngữ, không khớp ý cùng chuyển bàn. C23: ② 쓰지 않은 곳에만 써야 합니다 cũng phù hợp đề nghị viết mặt sau còn trống, đáng ngờ đáp án kép. C26: 정문 đóng 9–11, phương án ④ khái quát 오전 nhưng hiểu trong giờ thông báo được; cân nhắc độ chính xác. Các câu khác không thấy lỗi cứng mới.

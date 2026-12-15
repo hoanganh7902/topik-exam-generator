@@ -1,0 +1,15 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A3","cau":34,"muc":"CẢNH BÁO","mo_ta":"\"저는 공원( ) 갔습니다. 강아지와 걸었습니다.\" phương án ④ \"도\" cũng tạo câu đúng (\"저는 공원도 갔습니다\"), nên ② \"에\" không còn là đáp án duy nhất tuyệt đối.","sua":"Đổi ④ \"도\" sang trợ từ không ghép được với 갔습니다 trong ngữ cảnh này, ví dụ ④ \"께\" hoặc \"의\"; hoặc thêm vế trước làm rõ ý (ví dụ \"어제 저는 공원( ) 갔습니다\" vẫn giữ 에). Cũng giải quyết cảnh báo J1 của câu này."},
+  {"ma_muc":"A3","cau":49,"muc":"CHẶN","mo_ta":"㉠ trong \"매일 저녁에 한 줄씩 ( ㉠ ) 할머니께 보여 드렸습니다\": ① \"만들면\" đọc được là thói quen quá khứ (\"mỗi tối làm xong một hàng thì đem cho bà xem\") và hợp ngữ cảnh \"매일 저녁에\", cạnh tranh với ④ \"만들고\". Đáp án không duy nhất.","sua":"Đổi ① \"만들면\" sang dạng không đọc được như thói quen, ví dụ ① \"만들거나\"; hoặc bỏ \"매일 저녁에 한 줄씩\" khỏi câu (thành một hành động đơn lẻ) để -(으)면 không còn nghĩa thói quen."},
+  {"ma_muc":"A5","cau":61,"muc":"CẢNH BÁO","mo_ta":"\"교실에 들어가니 조용히 앉아 있었습니다.\" thiếu chủ ngữ của \"앉아 있었습니다\"; -(으)니 cần chủ ngữ khác chủ ngữ \"들어가니\" nên người học dễ hiểu là người kể ngồi, đọc gượng.","sua":"Thêm chủ ngữ: \"교실에 들어가니 아이들이 조용히 앉아 있었습니다.\""},
+  {"ma_muc":"A3","cau":70,"muc":"CẢNH BÁO","mo_ta":"Phần 69–70 chỉ nói người kể không bắt được cá (\"저는 기분이 나빴습니다\"), không nói ông bắt được hay không; ③ \"할아버지께서는 물고기를 많이 잡으셨습니다\" không bị bài văn bác bỏ rõ (ông có thể bắt nhiều rồi cười người kể), còn đáp án ① \"기분이 좋으셨습니다\" chỉ suy từ \"웃으셨습니다\". Nhãn nhiễu ghi \"trái với câu 5\" nhưng câu 5 chỉ nói về 저.","sua":"Sửa đoạn văn thành \"할아버지와 저는 물고기를 한 마리도 잡지 못했습니다. 저는 기분이 나빴습니다.\" để ③ sai rõ, và ① thành \"할아버지께서는 물고기를 못 잡았지만 기분이 좋으셨습니다\"."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"sửa","ly_do":"Dạng điền trợ từ 에 với 갔습니다 rất phổ biến và còn có lỗi hai đáp án (\"도\"); sửa ④ và đổi câu (ví dụ đổi tình huống/địa điểm khác, đề xuất \"저는 도서관( ) 갔습니다\" kèm vế sau khác) để vừa hết trùng ý vừa sạch nhiễu."},
+  {"ma_muc":"J1","cau":42,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.55, thấp; câu là đọc bảng lịch với nội dung riêng (그림 대회, 한국어 시험, 노래 대회, 방학 시작, các thứ Tư) và chiến lược nhiễu I1 chỉ là dạng chuẩn của loại câu, không phải cùng ý."},
+  {"ma_muc":"J1","cau":53,"quyet_dinh":"sửa","ly_do":"Điểm 0.58 cùng số câu với đề 0012 và truyện hàng xóm cho quả hồng lại lặp 감/할머니 đã có ở câu 47 trong chính đề này; đổi vật được tặng (ví dụ bánh, quýt) hoặc người tặng và diễn biến, giữ liên từ đối lập 그러나."},
+  {"ma_muc":"J1","cau":57,"quyet_dinh":"sửa","ly_do":"Thứ tự nấu mì là chủ đề sắp xếp rất hay lặp, điểm 0.58 với 0031; đổi quy trình sang việc khác (ví dụ rửa xe đạp, trồng hoa, gửi thư) với dấu hiệu thứ tự riêng, vẫn một hoán vị đúng."},
+  {"ma_muc":"D5","cau":70,"quyet_dinh":"sửa","ly_do":"Cả ba nhiễu đều C3. Đổi ③ sang C2 (gán sai chủ thể: người kể bắt nhiều cá) hoặc ④ sang C7, kết hợp lỗi A3 đã nêu cho câu này, và sửa nhãn \"Nhiễu:\" cho đúng."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

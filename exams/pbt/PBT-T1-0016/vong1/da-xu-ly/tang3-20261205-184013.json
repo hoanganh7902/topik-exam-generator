@@ -1,0 +1,232 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 2,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng câu 2 ở dòng trên (0010 câu 2, 0.64): đổi tình huống và đáp án như đã nêu, một lần sửa xử lý cả hai. (A)",
+   "sua": "Cùng câu 2 ở dòng trên (0010 câu 2, 0.64): đổi tình huống và đáp án như đã nêu, một lần sửa xử lý cả hai. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 14,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: 0.71 với 0009 câu 11: xử lý cùng lần sửa câu 14, đổi sang phạm trù khác hẳn. (A)",
+   "sua": "0.71 với 0009 câu 11: xử lý cùng lần sửa câu 14, đổi sang phạm trù khác hẳn. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 31,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Điểm giống 0.76 với câu 31 của PBT-T1-0002, cùng khuôn 'tuổi qua 살'. Đổi phạm trù và thông tin: ví dụ nội dung về 'số điện thoại' hoặc 'sở thích', đổi đáp án tương ứng. (B)",
+   "sua": "Điểm giống 0.76 với câu 31 của PBT-T1-0002, cùng khuôn 'tuổi qua 살'. Đổi phạm trù và thông tin: ví dụ nội dung về 'số điện thoại' hoặc 'sở thích', đổi đáp án tương ứng. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 34,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Điểm giống 0.85 với câu 39 của PBT-T1-0009, rất gần cùng ý (trợ từ 에 chỉ nơi tồn tại). Đổi sang trợ từ/tình huống khác, ví dụ 을/를 hoặc 에게 với câu khác. (B)",
+   "sua": "Điểm giống 0.85 với câu 39 của PBT-T1-0009, rất gần cùng ý (trợ từ 에 chỉ nơi tồn tại). Đổi sang trợ từ/tình huống khác, ví dụ 을/를 hoặc 에게 với câu khác. (B)"
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 10,
+   "muc": "CHẶN",
+   "mo_ta": "Lời thoại [VOICE] \"팔 시 영화 표 두 장 주세요\" đọc giờ bằng số Hán-Hàn (팔 시). Giờ trong tiếng Hàn phải dùng số thuần Hàn (여덟 시); \"팔 시\" là sai và dạy người học nói sai. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành \"여덟 시 영화 표 두 장 주세요.\" (giữ nguyên phần còn lại, đáp án ① 영화관 không đổi)."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '시간' là từ phạm trù/từ cơ bản; ở câu 33 nó là tên phạm trù đáp án chứ không phải từ khóa trong văn bản, nên không lộ đáp án qua trùng từ. Chấp nhận được. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 1,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm giống 0.57 với 0003 câu 1; hỏi 'ăn gì hôm qua' là tình huống rất cơ bản, mức giống vừa phải, đáp án và thông tin cần nghe có thể khác nhau. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 5,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.52 với 0004 câu 6: tình huống 'được mời ăn rồi đáp 잘 먹겠습니다' là mẫu giao tiếp chuẩn, giống nhẹ. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 6,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.52 với 0005 câu 5: lời xin lỗi đáp 괜찮아요 là mẫu chuẩn, giống nhẹ; chi tiết 삼십 분 늦었어요 khác. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.58 với 0012 câu 7: cùng địa điểm lớp học là địa điểm hiển nhiên của cấp 1-2, nội dung hội thoại (숙제 십 쪽) khác. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 10,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.65 với 0002 câu 8: mua vé xem phim ở rạp là tình huống phổ biến, chi tiết số ghế và đồ uống khác. Câu này sửa lỗi A5 giờ nên sẽ được xem lại. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.70 với 0009 câu 12: cùng phạm trù gia đình nhưng lời thoại khác (네 명, 부모님과 동생); giống ở mức chủ đề, chấp nhận. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.60 với 0010 câu 11: giống ở mức chủ đề, chấp nhận. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.59 với 0010 câu 12: hỏi ngày bắt đầu kỳ nghỉ; chi tiết 십이월 이십 일 khác, giống nhẹ. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 15,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.50 với 0009 câu 15: điểm dưới ngưỡng đáng ngại, giống nhẹ. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm 0.68 nhưng khác ngữ liệu và thông tin (바람, 춥습니다 → 날씨); loại câu 31–33 vốn lặp một vài phạm trù nên trùng khuôn ở mức này là mềm. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 33,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm 0.68, phạm trù 시간 qua giờ bắt đầu/kết thúc buổi học, là khuôn phổ biến của loại câu này; mềm. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm 0.59 thấp; khuôn so sánh với 보다 là điểm ngữ pháp bắt buộc nên trùng nhẹ chấp nhận được. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm 0.66, bảng hướng dẫn thư viện là khuôn quen thuộc; nội dung chi tiết (giờ, ngày nghỉ, số sách) khác, mềm. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm 0.48 thấp, chủ đề học vẽ khác biệt. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm 0.50 thấp, chủ đề nhớ cha mẹ chung nhưng nội dung và đáp án khác. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm 0.58, chủ đề ngày đầu đi làm khác nội dung câu 58 của PBT-T1-0009; sắp xếp câu có khuôn chung nên trùng nhẹ chấp nhận được. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 63,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm 0.46 thấp, tin nhắn thông báo đổi địa điểm là khuôn chung nhưng chi tiết khác. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Ba nhiễu cùng C3 nhưng đều sai xác định được (매일 물을 많이 vs 일주일에 두 번쯤; 큰 식물 vs 작은 식물; 어두워 vs 예뻐 보이고); mục mềm, không tạo đáp án thứ hai. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-05",
+  "ket_luan": "không đạt"
+ }
+}

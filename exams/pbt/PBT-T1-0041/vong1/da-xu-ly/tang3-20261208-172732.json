@@ -1,0 +1,77 @@
+{
+ "da_kiem": [
+  8,
+  9,
+  12,
+  13,
+  14,
+  15,
+  20,
+  23,
+  45,
+  49,
+  50,
+  58,
+  59,
+  60
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng mẫu với câu 9 PBT-T1-0038; xử lý chung bằng việc viết lại câu 9. / Cùng lý do, xử lý gộp.",
+   "sua": "Cùng mẫu với câu 9 PBT-T1-0038; xử lý chung bằng việc viết lại câu 9. / Cùng lý do, xử lý gộp."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 9 ('이 바지를 빨아 주세요. 언제 찾을 수 있어요?' -> 세탁소) gần như trùng câu 7 của PBT-T1-0021 ('이 바지를 빨아 주세요. 목요일에 찾으러 오세요') và cùng ý với câu 8 PBT-T1-0003, câu 9 PBT-T1-0018, câu 9 PBT-T1-0038; bốn đề cũ cùng mẫu giặt quần, đáp án 세탁소. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi tình huống và từ khóa nhận biết sang địa điểm khác chưa dùng nhiều (ví dụ 미용실: '머리를 짧게 자르고 싶어요. 얼마나 걸려요?' hoặc 안경점), đổi đáp án đúng và 3 nhiễu tương ứng."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D5",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] D5 là mục mềm; câu 7-10 hỏi địa điểm, nhiễu cùng loại B3 vẫn sai rõ (우체국, 공원, 서점 không bán xăng). / D5 là mục mềm, không chặn; ba nhiễu 우체국/공원/서점 đều sai rõ so với việc đổ xăng, không có phương án thứ hai bảo vệ được."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ giống ở đáp án 주유소 và từ 기름; lời thoại và tình huống khác (đỗ xe, hỏi lượng đổ), điểm nội dung chỉ 0.21; địa điểm là loại câu hữu hạn ở TOPIK I. / Chỉ một đề nghi trùng với điểm 0.60, mức thấp; tình huống đổ xăng ở trạm xăng là bối cảnh đời sống phổ biến, lời thoại khác, đáp án 주유소 không đủ để coi là cùng ý."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: Câu phạm trù 요일 của TOPIK I có rất ít chủ đề nên lặp phạm trù khó tránh; lời thoại (화요일 요리, 목요일 영어) và từ khóa khác câu 14 đề 0035, đáp án 요일 không lộ qua chuỗi nào trùng nguyên văn. (A: chấp nhận; B: sửa)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] D5 là mục mềm; nhiễu 방학, 날씨, 시간 đều sai rõ so với hỏi đường. / D5 là mục mềm; ba nhiễu 방학/날씨/시간 đều sai rõ so với chỉ đường, không tạo đáp án thứ hai."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] D5 là mục mềm; nhiễu 운동, 직업, 가족 sai rõ, đáp án 음식 duy nhất. / D5 là mục mềm; nhiễu 운동/직업/가족 sai rõ so với món ăn."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: Phạm trù 음식 lặp nhưng từ khóa (매운/단) khác đề 0009; khuôn 'tôi thích X, tôi thích Y' là khuôn chung của dạng câu phạm trù, không phải trùng tình huống. (A: chấp nhận; B: sửa)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-08",
+  "ket_luan": "không đạt"
+ }
+}

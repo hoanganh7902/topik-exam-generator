@@ -1,0 +1,17 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"F","cau":17,"muc":"CHẶN","mo_ta":"Tên \"이지아\" (\"오늘부터 일하게 된 이지아예요\") trùng tên một nữ diễn viên Hàn Quốc nổi tiếng thật; mục 8 cấm tên người nổi tiếng.","sua":"Đổi sang tên hư cấu thông dụng, ví dụ \"한수미\" hoặc \"김서현\", ở cả khối [VOICE] và mọi chỗ khác nhắc tên (kịch bản voice tự sinh sẽ cập nhật khi chạy lại b4)."},
+  {"ma_muc":"B1","cau":22,"muc":"CHẶN","mo_ta":"Từ 아깝다 (\"걷는 시간이 아깝지 않아요?\" và phương án ④ \"걷는 시간이 아까워요\") không có trong kho từ vựng cấp 1-2 (vocab_final.tsv không có mục này) và nằm ngay ở phương án đáp án, trái mục 3 (từ ngoài trần không được nằm ở phương án).","sua":"Thay bằng từ trong kho: lượt nam \"걷는 시간이 필요 없어요. 저는 그냥 자리에 앉아 있어요.\" (hoặc \"걷는 건 힘들지 않아요?\") và phương án ④ \"걷는 것은 힘들어요.\"; giữ nguyên ý nhiễu D2 là ý của người nam."},
+  {"ma_muc":"B1","cau":24,"muc":"CẢNH BÁO","mo_ta":"\"창피하지 않았어요?\" và \"조금요\": 창피하다 là cấp 3 trong kho (vocab_final.tsv), vượt trần cấp 2; là từ then chốt của lượt thoại dù không ở phương án.","sua":"Đổi thành \"부끄럽지 않았어요?\" nếu 부끄럽다 trong kho, hoặc \"기분이 안 좋지 않았어요?\"/\"걱정되지 않았어요?\"; kiểm lại bằng script từ vượt trần."},
+  {"ma_muc":"A7","cau":20,"muc":"GHI CHÚ","mo_ta":"\"선생님이 천천히 가르쳐 주세요\" dùng 주세요 như câu kể, người học dễ hiểu là lời nhờ/mệnh lệnh.","sua":"Nên \"선생님이 천천히 가르쳐 줘요\" hoặc \"가르쳐 주실 거예요\"."},
+  {"ma_muc":"A7","cau":25,"muc":"GHI CHÚ","mo_ta":"\"안내 앞으로 오시면\" gượng (thường \"안내 데스크/안내 창구\"); \"이백삼 번 비행기\" ít tự nhiên.","sua":"Không bắt buộc; nếu sửa: \"안내 데스크로 오시면\" (nếu 데스크 trong kho) hoặc \"안내하는 곳으로\"."},
+  {"ma_muc":"A9","cau":14,"muc":"GHI CHÚ","mo_ta":"Chỉ nghe thì \"오늘 밖에\" đồng âm với \"오늘밖에\"; ngữ cảnh 비/추워요 vẫn giải được nên không gây đáp án thứ hai.","sua":"Không bắt buộc; nếu viết lại câu 14 thì tránh \"밖에\"."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":8,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.69 với câu 7 của PBT-T1-0002 và 0.77 với câu 10 của PBT-T1-0016: cùng khuôn \"muốn làm tóc/ngồi ghế\" -> 미용실. Đề xuất: đổi địa điểm và gợi ý, ví dụ hội thoại ở 세탁소 (\"이 옷을 맡기고 싶어요. 내일 찾을 수 있어요?\") hoặc 우체국, đáp án và nhiễu viết lại; sửa một lần giải quyết cả hai CẢNH BÁO."},
+  {"ma_muc":"J1","cau":8,"quyet_dinh":"sửa","ly_do":"Mục trùng với PBT-T1-0016 câu 10 (0.77, cao nhất); cùng xử lý bằng cách đổi tình huống như dòng trên."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.75 với câu 11 của PBT-T1-0001 (hội thoại thời tiết ngắn, đáp án 날씨). Đổi phạm trù khác (ví dụ 요일, 약속, 취미) hoặc đổi hẳn dữ kiện hội thoại, không chỉ đổi từ."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.58 với câu 13 của PBT-T1-0017: thấp, chỉ cùng phạm trù ngắn thường gặp; sẽ không còn vấn đề nếu câu 14 được viết lại theo dòng trước."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.61 với câu 12 của PBT-T1-0019: thấp, phạm trù thời tiết thông dụng; được giải quyết cùng lúc nếu viết lại câu 14."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

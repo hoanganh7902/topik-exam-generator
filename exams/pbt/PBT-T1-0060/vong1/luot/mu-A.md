@@ -1,0 +1,1 @@
+Câu 24 (đọc mù): hội thoại tự nhiên, lịch sự nhất quán (-아요/-어요), từ vựng cấp 1-2. Ý chính của người nữ: chuẩn bị trước theo thời tiết. Đáp án ② duy nhất; ① sai rõ, ③ ④ là chi tiết phụ/quá hẹp, không bảo vệ được. Không lỗi cứng, không định kiến, không thương hiệu.

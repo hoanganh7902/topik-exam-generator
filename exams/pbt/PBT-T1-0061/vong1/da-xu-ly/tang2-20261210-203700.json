@@ -1,0 +1,168 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 4,
+   "muc": "CHẶN",
+   "mo_ta": "Người trả lời trong kịch bản là 남자 (여자: 누가 이 케이크를 만들었어요? / 남자: ____) nhưng đáp án ③ là \"제 언니가 만들었어요\". Nam giới gọi chị gái là 누나, không dùng 언니; câu dạy cách xưng hô sai rõ ràng.",
+   "sua": "Đổi ③ thành \"제 누나가 만들었어요\" (hoặc \"제 친구가 만들었어요\"), giữ nguyên các phương án còn lại."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 47,
+   "muc": "CHẶN",
+   "mo_ta": "Phương án ① \"저는 한국말을 배우지 않고 싶습니다\" sai ngữ pháp: \"-지 않고 싶다\" không tồn tại, dạng đúng là \"배우고 싶지 않습니다\". Tiếng Hàn sai nằm trong phương án nhiễu.",
+   "sua": "Đổi ① thành \"저는 한국말을 배우고 싶지 않습니다\" hoặc \"저는 한국말 공부를 그만하고 싶습니다\"."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 31,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đoạn \"여기에서 빵을 팝니다. 일곱 시에 문을 엽니다.\" có câu thứ hai nói rõ về giờ mở cửa, nên ② 시간 bảo vệ được là chủ đề của một nửa đoạn văn; 가게 và 시간 đều có căn cứ.",
+   "sua": "Bỏ yếu tố giờ giấc khỏi câu hai, ví dụ \"여기에서 빵을 팝니다. 케이크도 있습니다.\" (③ 이름 và ① 요일 vẫn không có trong đoạn); hoặc đổi ② thành phạm trù không xuất hiện (가격)."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 36,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"어제 저녁을 안 먹었습니다. 그래서 오늘 아침에 ( ).\" ① 피곤했습니다 và ② 아팠습니다 vẫn có thể là hệ quả của việc bỏ bữa; chỉ ③ 배고팠습니다 là hệ quả trực tiếp nhất, nên chưa chặt tuyệt đối.",
+   "sua": "Nếu muốn chặt hơn: \"어제 저녁을 안 먹었습니다. 그래서 오늘 아침에 밥을 많이 ( ).\" hoặc giữ nguyên vì ③ vẫn rõ nhất."
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 25,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Thông báo nói \"비가 오면 소풍은 다음 날로 바뀝니다\" rồi lại \"비가 올 수 있으니까 우산도 준비하세요\": nếu mưa thì dã ngoại dời lại, nên việc bảo mang ô hơi mâu thuẫn về logic (liên quan câu 25–26).",
+   "sua": "Đổi câu thành \"소풍 가는 길에 비가 올 수 있으니까 우산도 준비하세요\" hoặc bỏ câu mang ô và đổi ④ của câu 25 tương ứng."
+  },
+  {
+   "ma_muc": "F",
+   "cau": 32,
+   "muc": "GHI CHÚ",
+   "mo_ta": "\"교실에서는 신발을 벗습니다\" không phải quy tắc chung của lớp học ở Hàn Quốc (thường chỉ ở một số học viện/nhà trẻ), có thể làm người học hiểu sai thông tin thật.",
+   "sua": "Đổi thành quy tắc phổ biến, ví dụ \"도서관에서는 조용히 합니다. 휴대 전화는 끕니다.\"."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 55,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Câu 49, 55, 67 dùng cùng một bộ nhiễu liên kết (-지만 / -거나 / -(으)려고) quanh đáp án -(으)면 / -(으)니까; thí sinh có thể loại theo công thức mà không cần đọc nghĩa (xem thêm câu 67).",
+   "sua": "Đổi một trong ba câu (ví dụ 55 hoặc 67) sang họ nhiễu khác như trạng từ hoặc danh từ để tránh lặp cơ chế."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 67,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Trùng cơ chế nhiễu với câu 55 và 49: \"닫지만 / 닫거나 / 닫으려고\" cùng ba loại lỗi liên kết.",
+   "sua": "Thay ít nhất một phương án bằng nhiễu khác họ (ví dụ trợ từ hoặc phó từ)."
+  },
+  {
+   "ma_muc": "H4",
+   "cau": 15,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Tranh ① (xóa bảng bằng bàn xóa) và tranh ③ (viết bằng phấn) rất giống nhau về tư thế và vị trí; mô tả tranh ③ vừa \"viết chữ lên bảng\" vừa \"không có chữ rõ nghĩa trên bảng\", dễ khiến AI vẽ mơ hồ.",
+   "sua": "Ghi rõ ở ③ phấn trắng nổi bật và vài nét chữ không đọc được trên bảng; ở ① bàn xóa lớn và vệt phấn mờ trên bảng, để hai tranh phân biệt ngay."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 70,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ① \"저는 한국에 온 지 오래되었습니다\" không bị bài khẳng định hay phủ định rõ (bài chỉ nói \"처음 왔을 때\" và \"지난달에\"); nhãn nhiễu ghi là suy diễn sai nhưng người đọc có thể cho là suy ra được.",
+   "sua": "Đổi ① thành câu mâu thuẫn rõ với bài, ví dụ \"저는 지난달에 한국에 처음 왔습니다\"."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 11,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. Phương án 1 (미용실) cũng bảo vệ được vì là nơi được nhắc trong lời thoại; chủ đề chính là 머리.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 20,
+   "muc": "CHẶN",
+   "mo_ta": "giải mù độc lập chọn 4, khác đáp án khai báo 3.",
+   "sua": "xem lại căn cứ: nếu đáp án khai báo sai thì sửa đáp án; nếu đúng mà người giải hiểu khác thì làm phương án người giải chọn sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 37,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải chắc chắn thấp; người giải thấy có phương án thứ hai cũng đúng được; người giải thấy câu mơ hồ. Bus sắp đến nên đi bộ nhanh (4) hợp lý, nhưng 천천히 (1) cũng có thể bảo vệ được; quan hệ nhân quả mơ hồ.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  }
+ ],
+ "quyet_dinh": []
+}

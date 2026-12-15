@@ -1,0 +1,1 @@
+Đọc mù câu1–30. Các đoạn nghe cho đáp án duy nhất, hình15 xác định giữ bóng hai tay, hình16 đặt chậu dưới cửa sổ. Câu18 phương án④lược chủ ngữ nhưng hiểu nữ sẽ đội chiếc mũ mình làm, không sai ngữ pháp. Câu22 있기 아쉬워요 lược trợ từ trong khẩu ngữ, không dạy mẫu sai rõ. Không phát hiện lỗi cứng mới hoặc vượt cấp chắc chắn.

@@ -1,0 +1,85 @@
+{
+  "da_kiem": [42, 47, 48, 49, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn `㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.` mà design-guide yêu cầu giữ nguyên cho dạng câu 49–56, 61–62, 65–70; nội dung ảnh của bà, chữ sau ảnh và các phương án không chép giáo trình."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị bắt là câu lệnh chuẩn bắt buộc của dạng điền ㉠, không phải nội dung tự soạn; tình huống hộp cơm và cuộc trò chuyện với tiền bối là nội dung riêng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hai câu chỉ cùng đáp án liên từ `그래서` và cùng khuôn điền ㉠. Nội dung đề này nói về dọn ghế trong phòng dùng chung để học nhảy, còn câu cũ nói về các ưu điểm của thư viện và thói quen đến đọc sách; tình huống, thông tin cần nối và ý nghĩa toàn đoạn khác nhau (điểm nội dung chỉ 0.17), nên không phải cặp cùng ý theo tiêu chí J1."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng nguyên văn là câu lệnh chuẩn `㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.` được design-guide quy định giữ nguyên; đoạn về chuyển ghế và học nhảy không phải nội dung giáo trình bị chép."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Bộ dò đã tách nhầm `누군가` thành mẫu `-ㄴ가`. Ở đây `누군가` là đại từ bất định nghĩa là 'ai đó', còn cấu trúc cần làm là `찾지 못하면`, thuộc phạm vi cấp 1–2; không có ngữ pháp nghi vấn `-ㄴ가`."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn bắt buộc cho dạng điền ㉠; đoạn kể việc chỉ đường và các phương án là nội dung riêng, không có bằng chứng chép nội dung giáo trình."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo đến từ đoạn dùng chung và là lỗi tách hình thái của `누군가`, một đại từ bất định, không phải vĩ tố `-ㄴ가`. Cấu trúc thực tế của đoạn và câu hỏi nội dung phù hợp cấp 1–2."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`왜 윗글을 썼는지 맞는 것을 고르십시오.` là câu lệnh chuẩn của riêng câu 63, được design-guide ghi rõ phải giữ nguyên. Mẫu `-는지` nằm trong chỉ dẫn cố định của bài thi, không phải cấu trúc được dùng để tạo độ khó trong văn bản hay phương án."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`모두` nằm trong phương án nhiễu ② `요리할 때 모두 먹으면`, không nằm trong đáp án đúng. Phương án này sai vì không giải thích được các câu tiếp theo về ghi, dán, xóa và viết ngày; từ tuyệt đối không làm lộ ④ bằng hình thức và không tạo đáp án thứ hai."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng là câu lệnh chuẩn của dạng điền ㉠ mà design-guide yêu cầu giữ nguyên. Nội dung mẹo ghi thực phẩm lên giấy dán cửa tủ lạnh và các phương án không phải chuỗi bị báo chép."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng chỉ là câu lệnh chuẩn bắt buộc `㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.`; đoạn về cách chủ cửa hàng đối xử với khách và các phương án là nội dung tự soạn."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`언제나` nằm trong phương án nhiễu ①, kết hợp với `가장 싼 가게만` để tạo phép khái quát quá mức. Đoạn chỉ nói khách có thể quay lại dù hơi đắt vì sự thân thiện, nên ① sai theo nội dung; từ tuyệt đối không nằm ở đáp án ③ và không làm đáp án đúng khác biệt bất thường."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu bị trùng là chỉ dẫn chuẩn bắt buộc của dạng điền ㉠. Câu chuyện người con hứa đi nhà tắm cùng cha và các phương án không trùng nội dung giáo trình được nêu trong cảnh báo."
+    }
+  ],
+  "ket_luan": "đạt"
+}

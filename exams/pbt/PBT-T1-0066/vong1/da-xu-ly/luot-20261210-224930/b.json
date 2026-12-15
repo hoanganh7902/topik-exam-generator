@@ -1,0 +1,138 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 31,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm '꽃에서 좋은 것이 납니다' rất gượng; '좋은 것' không kết hợp tự nhiên với '나다' để chỉ mùi thơm và dễ dạy người học cách nói sai.",
+      "sua": "Đổi câu mô tả để không dùng đáp án nhưng vẫn tự nhiên, ví dụ '코로 느낄 수 있습니다. 꽃 가까이에 가면 알 수 있습니다.'"
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 39,
+      "muc": "CHẶN",
+      "mo_ta": "Sau '종이가 두 장입니다', câu '풀로 둘을 붙입니다' dùng '둘을' để chỉ hai tờ giấy rất gượng và không mẫu mực.",
+      "sua": "Đổi thành '풀로 두 장을 붙입니다.' hoặc '풀로 두 종이를 붙입니다.'"
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 44,
+      "muc": "CHẶN",
+      "mo_ta": "Câu '동생은 지난달부터 동물 병원에서 일을 배웁니다' không hợp thì-thể với '지난달부터' khi diễn tả việc đang tiếp diễn từ tháng trước.",
+      "sua": "Đổi thành '동생은 지난달부터 동물 병원에서 일을 배우고 있습니다.'"
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 51,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Cụm '따뜻한 물보다 시원한 물' hơi gượng khi nói nhiệt độ nước dùng để giặt giày; '시원한 물' thường diễn tả cảm giác dễ chịu hơn là nước mát dùng để giặt.",
+      "sua": "Có thể đổi '시원한 물' thành '찬물' nếu từ vựng cho phép."
+    },
+    {
+      "ma_muc": "A6",
+      "cau": 65,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Đoạn thuyết minh chủ yếu dùng '-습니다' nhưng câu hoàn chỉnh ở chỗ trống kết thúc bằng mệnh lệnh '보세요', tạo chuyển giọng nhẹ.",
+      "sua": "Nếu chỉnh văn phong, thống nhất toàn đoạn theo lối thuyết minh hoặc lối khuyên bảo."
+    }
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"B5","cau":47,"quyet_dinh":"sửa","ly_do":"Mẫu '-(으)ㄹ까 봐' trong '틀릴까 봐' vượt cấp 1–2; cần diễn đạt lại bằng câu đơn hoặc '-아/어서'."},
+
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"Mẫu '-(으)ㄴ 줄 알고' là cấu trúc vượt cấp 2; cần tách thành câu đơn, ví dụ nói người viết nghĩ đó là ảnh của mình."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"Mẫu hỏi gián tiếp '-었는지' trong '언제 찍었는지 물었습니다' vượt cấp 2; cần đổi sang lời thoại trực tiếp hoặc câu đơn."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"Đuôi thân mật '-야' trong lời '이건 아버지야' bị cảnh báo vượt cấp và không cần thiết; nên đổi cấu trúc lời thoại sang mẫu cấp 1–2."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"Cấu trúc '-(으)ㄹ 뿐 아니라' trong '얼굴뿐 아니라' vượt cấp 2; cần thay bằng hai câu nối '-고'."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"Phương án '보다가' dùng '-다가' vượt cấp 2; phương án nhiễu cũng phải nằm trong phạm vi cấp 1–2."},
+    {"ma_muc":"J3","cau":49,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng là câu lệnh chuẩn của dạng đề TOPIK, không phải nội dung sáng tạo chép từ giáo trình; câu lệnh phải giữ nguyên theo thiết kế đề."},
+
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có mẫu '-(으)ㄴ 줄 알고' vượt cấp 2; cần tách thành câu đơn."},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có mẫu hỏi gián tiếp '-었는지' vượt cấp 2; cần đổi sang lời thoại trực tiếp hoặc câu đơn."},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có đuôi '-야' bị cảnh báo vượt cấp; nên đổi sang cách nói thuộc cấp 1–2."},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có cấu trúc '-(으)ㄹ 뿐 아니라' vượt cấp 2; cần thay bằng liên kết '-고'."},
+
+    {"ma_muc":"B5","cau":51,"quyet_dinh":"sửa","ly_do":"Mẫu '-(으)려면' trong '오래 신으려면' được xếp từ quyển 3; cần thay bằng điều kiện '-(으)면' đơn giản."},
+    {"ma_muc":"B5","cau":51,"quyet_dinh":"sửa","ly_do":"Cấu trúc bổ trợ '-어 내다' trong '털어 냅니다' vượt cấp 2 theo gói; có thể thay bằng '흙을 먼저 털어 줍니다/흙을 없앱니다' với từ cấp phù hợp."},
+    {"ma_muc":"J1","cau":51,"quyet_dinh":"chấp nhận","ly_do":"Đề này nói cách giặt giày, đề PBT-T1-0058 nói rửa tay; tình huống, thông tin và đối tượng khác nhau, chỉ cùng đáp án liên từ '그러므로', nên không phải cùng ý."},
+    {"ma_muc":"J3","cau":51,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống TOPIK, không phải nội dung câu chép từ giáo trình."},
+
+    {"ma_muc":"B5","cau":52,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-(으)려면' vượt cấp 2; cần thay bằng '-(으)면'."},
+    {"ma_muc":"B5","cau":52,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-어 내다' trong '털어 냅니다' vượt cấp 2 theo gói; cần dùng diễn đạt đơn giản hơn."},
+    {"ma_muc":"B5","cau":52,"quyet_dinh":"chấp nhận","ly_do":"'무엇에 대한 내용인지 맞는 것을 고르십시오' là câu lệnh chuẩn bắt buộc giữ nguyên cho riêng câu 52 theo design-guide/pbt/topik1-doc.md; cảnh báo B5 này không được dùng để đổi câu lệnh. Hai cảnh báo B5 khác của câu 52 thuộc đoạn văn dùng chung ('-(으)려면', '-어 내다') vẫn cần sửa riêng."},
+
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"Mẫu dẫn gián tiếp '-다는' trong '가져가도 된다는 글' vượt cấp 2; nên chuyển nội dung dòng chữ thành lời trích trực tiếp."},
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"Mẫu hồi tưởng '-었던' trong '모았던 저는' vượt cấp 2; cần tách thành '어릴 때 우표를 모았습니다. 저는…'."},
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"Mẫu '-는 줄 모르다' vượt cấp 2; cần diễn đạt thời gian trôi nhanh bằng câu đơn cấp 1–2."},
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"Mẫu dẫn gián tiếp '-겠다고' vượt cấp 2; nên đổi thành lời viết trực tiếp hoặc hai câu đơn."},
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"Mẫu hồi tưởng '-던' trong '잊고 있던 꿈' vượt cấp 2; cần đổi sang diễn đạt đơn giản hơn."},
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"Phương án '보다가는' chứa '-다가' vượt cấp 2; cần thay phương án nhiễu bằng cấu trúc cấp 1–2."},
+    {"ma_muc":"J3","cau":53,"quyet_dinh":"chấp nhận","ly_do":"Phần trùng là câu lệnh chuẩn của đề TOPIK và phải giữ nguyên, không phải nội dung văn bản chép từ giáo trình."},
+
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có mẫu dẫn gián tiếp '-다는' vượt cấp 2; cần chuyển sang lời trực tiếp."},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có mẫu hồi tưởng '-었던' vượt cấp 2; cần tách thành câu đơn."},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-는 줄 모르다' vượt cấp 2; cần diễn đạt bằng mẫu cấp 1–2."},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-겠다고' vượt cấp 2; cần đổi sang lời viết trực tiếp hoặc câu đơn."},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-던' trong '잊고 있던 꿈' vượt cấp 2; cần đổi sang diễn đạt đơn giản."},
+
+    {"ma_muc":"B5","cau":55,"quyet_dinh":"sửa","ly_do":"Cấu trúc '아름답게 하다' bị nhận diện là '-게 하다' trên cấp 2; có thể đổi thành '길이 아름다워집니다' để giữ nghĩa ở cấp 1–2."},
+    {"ma_muc":"B5","cau":55,"quyet_dinh":"sửa","ly_do":"Mẫu '-(으)ㄹ 뿐 아니라' vượt cấp 2; cần thay bằng hai mệnh đề nối '-고' hoặc hai câu đơn."},
+    {"ma_muc":"B5","cau":55,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi '라' chỉ là một phần của '아니라', không phải một mẫu ngữ pháp '-라' độc lập; đây là báo giả của bộ tách mẫu."},
+    {"ma_muc":"J3","cau":55,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng đề, không phải nội dung văn bản có bản quyền."},
+
+    {"ma_muc":"B5","cau":56,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '아름답게 하다', bị xếp là cấu trúc trên cấp 2; nên đổi thành '아름다워집니다'."},
+    {"ma_muc":"B5","cau":56,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-(으)ㄹ 뿐 아니라' vượt cấp 2; cần thay bằng '-고' hoặc câu đơn."},
+    {"ma_muc":"B5","cau":56,"quyet_dinh":"chấp nhận","ly_do":"'라' nằm trong từ nối '아니라', không phải mẫu '-라' riêng; cảnh báo này là tách sai."},
+
+    {"ma_muc":"B5","cau":57,"quyet_dinh":"chấp nhận","ly_do":"'라' ở đây là nhãn câu (라) trong thứ tự sắp xếp, không phải ngữ pháp vượt cấp."},
+
+    {"ma_muc":"B5","cau":58,"quyet_dinh":"sửa","ly_do":"Mẫu nối thời gian '-자' trong '반죽이 되자' vượt cấp 2; cần đổi sang '-고 나서' nếu được phép hoặc hai câu đơn cấp 1–2."},
+    {"ma_muc":"B5","cau":58,"quyet_dinh":"sửa","ly_do":"Mẫu '-(으)며' trong '물을 부으며' vượt cấp 2; đổi sang '-면서' nếu thuộc cấp hoặc tách thành hai hành động đơn giản."},
+    {"ma_muc":"B5","cau":58,"quyet_dinh":"chấp nhận","ly_do":"'라' trong chuỗi đáp án '다–나–가–라' là nhãn câu, không phải vĩ tố ngữ pháp."},
+
+    {"ma_muc":"B5","cau":59,"quyet_dinh":"sửa","ly_do":"Mẫu nghi vấn gián tiếp '-는지' trong '왜 … 안 보이는지 궁금했습니다' vượt cấp 2; cần chuyển thành câu hỏi trực tiếp hoặc câu đơn."},
+    {"ma_muc":"B5","cau":59,"quyet_dinh":"sửa","ly_do":"Mẫu hồi tưởng '-던' trong '인사만 하던 사이' vượt cấp 2; cần diễn đạt lại bằng hai câu đơn."},
+
+    {"ma_muc":"B5","cau":60,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có nghi vấn gián tiếp '-는지' vượt cấp 2; cần đổi sang mẫu cấp 1–2."},
+    {"ma_muc":"B5","cau":60,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-던' trong '인사만 하던 사이' vượt cấp 2; cần diễn đạt lại."},
+    {"ma_muc":"B5","cau":60,"quyet_dinh":"sửa","ly_do":"Phương án đúng dùng kính ngữ tiếp diễn '-고 계시다', được gói xếp từ quyển 3; có thể đổi thành '아저씨는 집에서 쉽니다' để giữ nghĩa cấp 1–2."},
+
+    {"ma_muc":"B5","cau":61,"quyet_dinh":"sửa","ly_do":"Mẫu '-자' trong '친구가 떠나자' vượt cấp 2; cần thay bằng '-고 나서' nếu phù hợp hoặc tách câu."},
+    {"ma_muc":"B5","cau":61,"quyet_dinh":"sửa","ly_do":"Mẫu nghi vấn gián tiếp '-(으)ㄹ지' trong '어떻게 할지 물었습니다' vượt cấp 2; cần chuyển thành lời thoại trực tiếp."},
+    {"ma_muc":"B5","cau":61,"quyet_dinh":"sửa","ly_do":"Đáp án '보고 나서' dùng '-고 나서' bị xếp trên cấp 2; cần thay cấu trúc chỗ trống bằng mẫu cấp 1–2 mà vẫn duy nhất."},
+    {"ma_muc":"J3","cau":61,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng là câu lệnh chuẩn của dạng điền chỗ trống TOPIK, không phải nội dung câu chép từ giáo trình."},
+
+    {"ma_muc":"B5","cau":62,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-자' trong '친구가 떠나자' vượt cấp 2; cần thay bằng cấu trúc đơn giản."},
+    {"ma_muc":"B5","cau":62,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có nghi vấn gián tiếp '-(으)ㄹ지' vượt cấp 2; cần chuyển thành lời thoại trực tiếp."},
+
+    {"ma_muc":"B5","cau":63,"quyet_dinh":"chấp nhận","ly_do":"'왜 윗글을 썼는지 맞는 것을 고르십시오' là câu lệnh chuẩn bắt buộc giữ nguyên cho câu 63 theo design-guide/pbt/topik1-doc.md; mẫu '-었는지' nằm trong câu lệnh cố định nên không yêu cầu sửa nội dung đề."},
+
+    {"ma_muc":"B5","cau":65,"quyet_dinh":"sửa","ly_do":"Mẫu '-(으)ㄴ지' trong '자연스러운지 알기 어렵습니다' vượt cấp 2; cần diễn đạt thành hai câu đơn."},
+    {"ma_muc":"B5","cau":65,"quyet_dinh":"sửa","ly_do":"Mẫu hồi tưởng '-었던' trong '몰랐던 실수' vượt cấp 2; cần đổi thành diễn đạt cấp 1–2."},
+    {"ma_muc":"B5","cau":65,"quyet_dinh":"sửa","ly_do":"Phương án nhiễu '꺼 놓으세요' dùng '-어 놓다' vượt cấp 2; cần thay bằng phương án nhiễu dùng cấu trúc cơ bản."},
+    {"ma_muc":"J3","cau":65,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống, không phải nội dung chép từ giáo trình."},
+
+    {"ma_muc":"B5","cau":66,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-(으)ㄴ지' vượt cấp 2; cần tách thành câu đơn."},
+    {"ma_muc":"B5","cau":66,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có '-었던' trong '몰랐던 실수' vượt cấp 2; cần đổi sang mẫu cấp 1–2."},
+    {"ma_muc":"D6","cau":66,"quyet_dinh":"chấp nhận","ly_do":"'모두' làm phương án ② sai rõ vì bài chỉ nói có thể tìm được những lỗi trước đó không biết, không nói biết tất cả lỗi; đây là một nhiễu tuyệt đối hóa hợp lệ và không tạo đáp án thứ hai."},
+
+    {"ma_muc":"B5","cau":67,"quyet_dinh":"sửa","ly_do":"Mẫu giả định quá khứ '-었다면' trong '읽지 못했다면' vượt cấp 2; cần thay bằng '-지 못하면' hoặc cấu trúc điều kiện cơ bản."},
+    {"ma_muc":"B5","cau":67,"quyet_dinh":"chấp nhận","ly_do":"'-을 수 있다' là mẫu khả năng cơ bản thường dùng ở cấp 1–2; việc gói gắn quyển 5 là báo giả của dữ liệu tách mẫu."},
+    {"ma_muc":"B5","cau":67,"quyet_dinh":"sửa","ly_do":"Mẫu nghi vấn gián tiếp '-는지' trong '바꿀 수 있는지 물어보면' vượt cấp 2; cần chuyển thành lời hỏi trực tiếp."},
+    {"ma_muc":"B5","cau":67,"quyet_dinh":"sửa","ly_do":"Phương án '가지고 있다가' chứa '-다가' vượt cấp 2; cần thay phương án nhiễu bằng cấu trúc cấp 1–2."},
+    {"ma_muc":"B5","cau":67,"quyet_dinh":"sửa","ly_do":"Phương án '잘라 놓고' dùng '-어 놓다' vượt cấp 2; cần thay phương án nhiễu bằng cấu trúc cơ bản."},
+    {"ma_muc":"J3","cau":67,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng là câu lệnh chuẩn của dạng điền chỗ trống TOPIK, không phải nội dung văn bản có bản quyền."},
+
+    {"ma_muc":"B5","cau":68,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có giả định quá khứ '-었다면' vượt cấp 2; cần thay bằng điều kiện cơ bản."},
+    {"ma_muc":"B5","cau":68,"quyet_dinh":"chấp nhận","ly_do":"Mẫu khả năng '-을 수 있다' thuộc ngữ pháp cơ bản cấp 1–2; cảnh báo quyển 5 không phản ánh đúng mức thực tế."},
+    {"ma_muc":"B5","cau":68,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có nghi vấn gián tiếp '-는지' vượt cấp 2; cần chuyển thành câu hỏi trực tiếp."},
+
+    {"ma_muc":"B5","cau":69,"quyet_dinh":"sửa","ly_do":"Mẫu hồi tưởng '-던' trong '손에 있던 동전' vượt cấp 2 theo gói; có thể đổi thành '손에 동전이 있었는데 그 동전이 떨어졌습니다'."},
+    {"ma_muc":"B5","cau":69,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi 'ㄴ가' nằm trong đại từ '누군가', không phải vĩ tố nghi vấn '-ㄴ가'; đây là báo giả của bộ tách mẫu."},
+    {"ma_muc":"J3","cau":69,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống, không phải nội dung câu chép từ giáo trình."},
+
+    {"ma_muc":"B5","cau":70,"quyet_dinh":"sửa","ly_do":"Đoạn dùng chung có mẫu hồi tưởng '-던' trong '손에 있던 동전' vượt cấp 2; cần đổi sang câu đơn cấp 1–2."},
+    {"ma_muc":"B5","cau":70,"quyet_dinh":"chấp nhận","ly_do":"'ㄴ가' là một phần của đại từ '누군가', không phải mẫu ngữ pháp độc lập; cảnh báo này là tách sai."}
+  ],
+  "ket_luan": "không đạt"
+}

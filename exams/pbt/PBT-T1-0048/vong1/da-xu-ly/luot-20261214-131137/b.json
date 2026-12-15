@@ -1,0 +1,102 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 45,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm “저는 방을 닦습니다” dùng 닦다 với đối tượng 방 một cách gượng rõ và dễ dạy người học kết hợp từ sai khi muốn nói dọn phòng.",
+      "sua": "Đổi thành “저는 방을 청소합니다”; nếu muốn giữ 닦다 thì phải nêu vật được lau, chẳng hạn “저는 방바닥을 닦습니다”."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 55,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Quan hệ nghĩa trong “가방과 신발이 비에 맞을 수 있으니까 작은 가방을 더 가지고 다니면 편합니다” chưa rõ: mang thêm một túi nhỏ không trực tiếp giải quyết việc túi và giày bị ướt.",
+      "sua": "Nêu rõ đó là túi dùng để đựng đồ ướt, hoặc thay bằng lời khuyên có quan hệ trực tiếp với việc tránh/đựng đồ bị ướt."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 65,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Sau “고양이마다 필요한 시간이 다르니까”, cụm “다른 집과 비교하지 마세요” bỏ lửng đối tượng so sánh nên kém chính xác; mạch đang so thời gian thích nghi của các con mèo chứ không trực tiếp so hai ngôi nhà.",
+      "sua": "Đổi thành “다른 고양이와 비교하지 마세요” hoặc “다른 집의 고양이와 비교하지 마세요”."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 69,
+      "muc": "GHI CHÚ",
+      "mo_ta": "“단추가 없는 옷/셔츠” thường được hiểu là kiểu áo vốn không có cúc, trong khi mạch sau nói cúc bị rơi/mất rồi được khâu lại; cách nói hiện tại dễ gây hiểu sai tình trạng của áo.",
+      "sua": "Đổi thành “단추가 떨어진 옷” và “좋아하는 셔츠도 단추가 하나 떨어졌습니다”; đồng thời “친구 아버지가” nên dùng “친구 아버지께서” cho tự nhiên hơn."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "D5",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba phương án 나이, 시간, 값 đều sai rõ về phạm trù; việc cùng thuộc chiến lược B1 không tạo đáp án thứ hai và đây là mục mềm về chất lượng nhiễu."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 40,
+      "quyet_dinh": "sửa",
+      "ly_do": "Bảng thư viện lặp gần như toàn bộ bốn dữ kiện của câu 42 đề PBT-T1-0016: giờ 9–18, nghỉ thứ Hai, tối đa 3 quyển và thời hạn 7 ngày. Chỉ đổi phương án sai được hỏi chưa tạo nội dung mới; cần đổi tình huống hoặc thay đáng kể tập dữ kiện và thông tin được kiểm tra."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hai câu chỉ dùng chung khuôn điền liên từ đối lập và đáp án “하지만”; tình huống, nhân vật, sự việc và thông tin đều khác (đi xe đạp đi làm so với nuôi chó và dậy sớm), nên không phải cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 52,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn hiện tại và câu 52 đề PBT-T1-0028 cùng nói cách xếp hành lý, cùng nêu chỉ ghi đồ cần thiết, hành lý nhiều làm nặng và khó đi, cùng kết luận 여행이 편해집니다, đồng thời có cùng đáp án “여행 가방을 싸는 방법”. Cần đổi chủ đề hoặc đổi toàn bộ tình huống, thông tin và đáp án khái quát."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "“라” bị nhận nhầm từ nhãn thứ tự (라), không phải mẫu ngữ pháp trong nội dung. Các câu dùng cấu trúc cấp 1–2 và không có ngữ pháp vượt cấp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 58,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "“라” là nhãn đoạn (라) trong phương án sắp xếp, không phải mẫu ngữ pháp. Nội dung câu dùng cấu trúc đơn giản phù hợp cấp 1–2."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn cố định “㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.”, không phải nội dung sáng tạo hay đoạn văn chép từ giáo trình."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu -는지 chỉ nằm trong câu lệnh quen thuộc “왜 윗글을 썼는지 … 고르십시오”, không phải ngữ pháp được đo trong văn bản hay phương án; nội dung cần đọc và đáp án vẫn ở cấp 1–2."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng chỉ là câu lệnh chuẩn của dạng điền chỗ trống, không phải đoạn văn hay tình huống được chép từ nguồn có bản quyền."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng là câu lệnh cố định của dạng bài, không phải nội dung câu hỏi hoặc văn bản nguồn."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị báo là câu lệnh chuẩn dùng chung cho dạng điền chỗ trống; đoạn văn về khâu cúc không phải nội dung chép nguyên văn được nêu trong cảnh báo."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

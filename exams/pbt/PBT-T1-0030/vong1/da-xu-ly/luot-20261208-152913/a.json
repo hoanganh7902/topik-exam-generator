@@ -1,0 +1,14 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"A10","cau":7,"muc":"CẢNH BÁO","mo_ta":"Lời thoại \"오늘 오후에 회의가 있어요? / 네, 세 시예요. 일이 많아요.\" không có manh mối riêng của công ty: ở ① 은행 cũng có họp và \"일이 많아요\". Dòng Nhiễu nói \"같이 일하는\" nhưng lời thoại không có cụm này, nên người nghe có thể bảo vệ cả ① 은행 và ② 회사.","sua":"Thêm manh mối chỉ công ty, ví dụ nam: \"네, 세 시예요. 사장님도 오세요.\" hoặc đổi phương án ① 은행 thành nơi không có họp công việc (ví dụ 병원)."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D8","cau":null,"quyet_dinh":"chấp nhận","ly_do":"Vượt ngưỡng chỉ 2 điểm phần trăm (6/14 = 42% so với 40%); 6 câu vị ngữ (36, 38, 49, 55, 61, 67) kiểm các ý khác nhau (đi đường, thì, chỗ trống sau \"거기에서\", điều kiện, nội dung ngược nghĩa, cụm bị động), còn lại có trợ từ, trạng từ, liên từ, vĩ tố nối. Sửa chỉ để đủ số tròn có nguy cơ tạo hai đáp án."},
+  {"ma_muc":"J1","cau":7,"quyet_dinh":"sửa","ly_do":"Tình huống \"họp chiều nay, ba giờ, nhiều việc\" trùng ý với câu 9 của PBT-T1-0012; đồng thời câu có nguy cơ hai đáp án (은행 cũng có họp). Sửa: đổi tình huống sang hội thoại có manh mối riêng của công ty (ví dụ nữ: \"사장님은 지금 어디에 계세요?\" nam: \"회의실에 계세요. 손님이 오셔서 일이 많아요.\") và giữ đáp án ② 회사."},
+  {"ma_muc":"J1","cau":10,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.72 với câu 9 của PBT-T1-0011 (mua giày, thử cỡ lớn hơn), mức giống cao nhất trong gói. Sửa: đổi mặt hàng và nơi chốn, ví dụ ở 병원 (nữ: \"어제부터 머리가 아파요.\" nam: \"이쪽에 앉으세요. 약을 드릴게요.\") với đáp án 병원, các phương án nhiễu 식당, 공원, 약국 loại bỏ chỗ nhập nhằng."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Câu 12 (chủ đề 운동, \"주말에 뭐 해요? / 축구를 해요\") bị bắt trùng ý với câu 13 của 0003, câu 13 của 0004, câu 14 của 0017 và câu 11 của 0037 (bốn mục cùng câu); chủ đề thể thao/cuối tuần đã dùng nhiều. Sửa một lần cho cả bốn mục: đổi sang phạm trù chưa dùng, ví dụ 날씨 (nữ: \"오늘 어때요?\" nam: \"비가 와요. 우산이 필요해요.\") đáp án ① 날씨, các phương án nhiễu 요일, 이름, 장소 giữ cấu trúc B2/B3/B4."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Cùng một nội dung với mục trùng câu 13 của PBT-T1-0003: xử lý bằng cùng cách sửa (đổi phạm trù sang 날씨 hoặc 음식), không cần sửa thêm riêng."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Cùng một nội dung với mục trùng câu 13 của PBT-T1-0004 (điểm 0.61): xử lý bằng cùng cách sửa (đổi phạm trù), kiểm lại không trùng với câu 11, 13, 14 trong đề."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Cùng một nội dung với mục trùng câu 14 của PBT-T1-0017 và câu 11 của PBT-T1-0037: sửa một lần bằng cách đổi phạm trù khỏi 운동 như trên."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

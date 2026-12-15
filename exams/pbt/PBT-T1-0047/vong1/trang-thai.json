@@ -1,0 +1,928 @@
+{
+ "cau": {
+  "1": {
+   "hash": "cb2b725f67a9c76eb6aac8ec05b49c3838f611e9",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "2": {
+   "hash": "e86e6d4e687a5a4a0627c8c023e90460783259f7",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "3": {
+   "hash": "e6a84785768b6eb31672c314b4c66f5b8edb9dd2",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "4": {
+   "hash": "b0b03ec86807db52556a53d8a9800b38e9a2f08f",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "5": {
+   "hash": "632d2f725586ba5439b717bd92e6294cb967ae0d",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "6": {
+   "hash": "c1b022688013c7367b366d93c1af90121182e7e0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "7": {
+   "hash": "b0538d6e752e61c83a32e26112644743bdca4eaa",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "8": {
+   "hash": "b6f1a2e12952913bab58531e99dc110c13a9ec74",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "9": {
+   "hash": "5adb26a2f667ec4a6cad12cd36bd1168dc79f5f7",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "10": {
+   "hash": "5355805000d76510342f429f87d8e333d8a9c41b",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "11": {
+   "hash": "97bf5a3140e31b3ab8f18e6b805cf9ff5e7f6928",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "12": {
+   "hash": "cf7e13439c0b9ce0b89b23d7874d569c8838fbf8",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "13": {
+   "hash": "1b973ab665614ea054c0949513210052342e6951",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "14": {
+   "hash": "b563f2ccb28f2e0cff2099c1fe1138ab35cfa141",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "15": {
+   "hash": "144bf17e7d816ec1f60dfbe8ad5e164c977ce17e",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "16": {
+   "hash": "bc5a51fc10d8e44b061c72d8044ab1d1d0a6d321",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "17": {
+   "hash": "d07c3032d1b64e3f89958150341c8f1d6581a180",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "18": {
+   "hash": "768c12657683f1986238448307e7f0614150bc65",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "19": {
+   "hash": "2c299f5750ca0fdf21b4b25e60b87922f0407bf9",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "20": {
+   "hash": "2330fb0569bd577a81aabd42837250455a97d034",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "21": {
+   "hash": "8406504a5831387ed8a6ec1209df15041c487827",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "22": {
+   "hash": "dd68fcde6052c0834acf1025b74e8ec8599045a4",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "23": {
+   "hash": "f04a9bc7759253500eac51463f58e1a6fadc96e5",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "24": {
+   "hash": "946c67e537962d6f2e05f4fcd8d96d85837a80ed",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "25": {
+   "hash": "a4c7891818359accfdd2c08005fd383debd0dff1",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "26": {
+   "hash": "5972a241173f8661cbb942387b9db372e8bce9fe",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "27": {
+   "hash": "44e3a95236f5478bf8a5f33dc29088af31f99590",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "28": {
+   "hash": "42642456e858702fd1d8c67cece288a146dd80cb",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "29": {
+   "hash": "6c8e1aba135420ef622627ea751cdaa7ef416e0c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "30": {
+   "hash": "ebac36159e59cc7cbc6536738603427534182180",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "31": {
+   "hash": "6fcc2a789b6ba90551cebdce62f6382d8ee29773",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "32": {
+   "hash": "a44178c83c19a3f229c448eca43e473819919a80",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "33": {
+   "hash": "72139e5a50e90adb26aba284eb8034b3c03a97c1",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "34": {
+   "hash": "ed42700864e17b0aacc696b4d6eb1039963e8a49",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "35": {
+   "hash": "cd09e089d498988b194e7282779a6a10248e13d1",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "36": {
+   "hash": "cfe5c8c6b855b2e068af18efde9dc53e4ca0a06d",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "37": {
+   "hash": "9f7f74b87c83d81adde96166a907d71ed248ec56",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "38": {
+   "hash": "1ddf1ed030cbcb697c61e60d815c003206e7c5b7",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "39": {
+   "hash": "0faa6b81154e6a0f3fbe01ba764b177c6f5fa5aa",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "40": {
+   "hash": "2b7558ee6313b0a5af93e115666bd3388c9ce6c4",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "41": {
+   "hash": "ea147cd024e7ad9600435a2fd3787bd7dd890eea",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "42": {
+   "hash": "d01148d93166a4e4155f5c9f9a0b26b545361d88",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "43": {
+   "hash": "3391d5ee6d03827dedb20823c71361903b3d7033",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "44": {
+   "hash": "d588d251b9d437b8e1230a02f2fd58f0446e35b9",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "45": {
+   "hash": "b2bf14b32afd01150c79502cd8f6f0096d9bc39c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "46": {
+   "hash": "86308057350264d046e84a1056765eebd83c5d71",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "47": {
+   "hash": "942f2b2efbe03eee439cf33f75ceeec992c019b0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "48": {
+   "hash": "603d1390c89d1cb06165c0954ea302307d69e1ca",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "49": {
+   "hash": "3a54812511769d738fa4d6002197df77fc8a9de9",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "50": {
+   "hash": "07b47debd92f6a22cdf47febab4d1425e0eb58eb",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "51": {
+   "hash": "e215352daa05ba04b40780eb2f42cce5c30b2f8e",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "52": {
+   "hash": "2bac26e0cd3bcfb6c1dca29969f357b195926f70",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "53": {
+   "hash": "99873b1e0df5ac675fc2aed8e4c40edd537f6a74",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "54": {
+   "hash": "ef8f1e2465f164305de81493f7e0893ba5ce74f9",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "55": {
+   "hash": "0874c96980d0ae8360333d5e98dd1cbb2959759a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "56": {
+   "hash": "e4e48dbc82316e9cf8e4b809db2096629fe8d381",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "57": {
+   "hash": "0b937d8c0f684796b1a221b0b99df7012a62009d",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "58": {
+   "hash": "c3bae4706c1057102e096a7c9e6464ce7a9be7b0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "59": {
+   "hash": "269e3c370510ef18ecb2ddb7ce69eae86a3b5f06",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "60": {
+   "hash": "d8816a6d252dda00f4a192e4a9200b26728cf498",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "61": {
+   "hash": "cf0534bc72eccadb243e55b3e4f49016461f0800",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "62": {
+   "hash": "5311429318d7a1b00cbe8c0968e31cd27f449a2b",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "63": {
+   "hash": "9ec4a45619206c07a9ef15a3e3fc0b6b64fb21b2",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "64": {
+   "hash": "be05bebf935f60d31f1e5a46ff589b593afa35d4",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "65": {
+   "hash": "ce7929e0eef4ada1ce97f48dd3caa9ad55c83689",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "66": {
+   "hash": "950eaa5c6f7e757b4783dd7b689d32bb848cdcec",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "67": {
+   "hash": "678bef64650134d62df13cb3636c94c49d08d75b",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "68": {
+   "hash": "46744a5d1e06f23a0fb2e14a50694d105a7a4bf3",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "69": {
+   "hash": "edc21906520be28fcf3a13eb569dcb3485135b0b",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "70": {
+   "hash": "40b0acbe3f8aaea181302615c94ae9428e987b98",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  }
+ },
+ "loi": {
+  "2": [
+   {
+    "ma_muc": "A10",
+    "cau": 47,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Đáp án ④ \"어릴 때 할머니와 지낸 것이 좋았습니다\" là suy ra (chữ \"좋았습니다\" không có trong đoạn), không có phương án nào khác bảo vệ được nên chỉ ghi nhận.",
+    "sua": "Có thể thêm \"그때가 그립습니다\" vào câu cuối để căn cứ rõ hơn.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A7",
+    "cau": 67,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Đoạn 67–68 mở đầu \"방 안의 공기도 자주 바꿔 주어야 합니다\" với trợ từ \"도\" ngụ ý có ý trước đó mà đoạn không có (có vẻ nối từ đoạn dọn phòng 51–52).",
+    "sua": "Bỏ \"도\" hoặc thêm câu mở: \"방 공기를 자주 바꿔 주어야 합니다.\"",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "J4",
+    "cau": 67,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Chủ đề phòng ốc/dọn phòng lặp ở ba nơi: câu 35 (방을 청소했습니다), nhóm 51–52 (방 청소 순서), nhóm 67–68 (방 공기, 창문).",
+    "sua": "Đổi chủ đề một trong các nhóm (ví dụ 67–68 sang chủ đề khác) nếu còn lượt sửa.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "J4",
+    "cau": 69,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Câu 69 dùng cùng khuôn \"cùng gốc từ, 4 vĩ tố nối\" như câu 35 và câu 49 (ba câu cùng kiểu điền vĩ tố nối trong một đề).",
+    "sua": "Không bắt buộc; nếu cần cân bằng loại chỗ trống (D8), đổi câu 69 sang loại cụm vị ngữ hoặc trạng từ.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A2",
+    "cau": 58,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "Phương án ① (나)-(가)-(라)-(다) còn bảo vệ được một phần: (가) \"그리고 그날부터 아침마다 물을 주었습니다\" đặt ngay sau (나) \"꽃집에서 작은 화분을 하나 샀습니다\" vẫn đọc được như \"từ ngày mua, mỗi sáng tưới nước\", rồi (라) \"집에 와서 ... 창문 옆에 놓았습니다\" kể lại việc về nhà đặt chậu. Chỉ có tín hiệu \"집에 와서\" phải đứng trước việc tưới hằng sáng ở nhà mới loại được ①, người học yếu có thể thấy ① vẫn xuôi.",
+    "sua": "Làm (가) bám chặt vào (라): ví dụ (가) \"그리고 그 자리에서 아침마다 물을 주었습니다\" hoặc \"그리고 아침마다 그 화분에 물을 주었습니다\" để \"그 자리/그 화분\" buộc phải đứng sau (라). Hoặc thêm vào (라) một chi tiết mà (가) cần tham chiếu.",
+    "tang": 2,
+    "trang_thai": "chấp nhận"
+   }
+  ],
+  "3": [],
+  "1": [
+   {
+    "ma_muc": "D3",
+    "cau": 17,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 17: mức khó khung 'khó', độ dài 74 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 46,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 46: mức khó khung 'vừa', độ dài 52 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 49,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 49: 1/2 từ vượt trần cho phép: 우리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 50,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 50: 1/2 từ vượt trần cho phép: 우리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 51,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 51: 3/3 từ vượt trần cho phép: 떨어지다(cấp 3), 먼지(cấp 4), 바닥(cấp 4)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 52,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 52: 3/3 từ vượt trần cho phép: 떨어지다(cấp 3), 먼지(cấp 4), 바닥(cấp 4)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 53,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 53: 1/2 từ vượt trần cho phép: 우리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 54,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 54: 1/2 từ vượt trần cho phép: 우리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 57,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 57: 2/4 từ vượt trần cho phép: 걸어오다(cấp 4), 다행히(cấp 4)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 61,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 61: 1/6 từ vượt trần cho phép: 초등학교(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 62,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 62: 1/6 từ vượt trần cho phép: 초등학교(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 3,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 3 của đề PBT-T1-0003 (điểm giống 0.50); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt).",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 14,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 13 của đề PBT-T1-0014 (điểm giống 0.64); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt).",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 40,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 42 của đề PBT-T1-0024 (điểm giống 0.56); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt).",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 57,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 58 của đề PBT-T1-0040 (điểm giống 0.58); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt).",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "F2",
+    "cau": 1,
+    "muc": "GHI CHÚ",
+    "mo_ta": "địa danh thật '한국' trong: ❶ 민수예요.　② 학생이에요.　③ 한국 사람이에요.　④ 스무 살이에요.",
+    "tang": 1,
+    "sua": "Dùng tên chung (도시, 나라, 공원) nếu không cần thiết."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 38,
+    "muc": "GHI CHÚ",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (F1); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 39,
+    "muc": "GHI CHÚ",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (F2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 56,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 66,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 25,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 25: 2/5 từ vượt trần cho phép: 사고팔다(ngoài kho), 여러분(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 26,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 26: 2/5 từ vượt trần cho phép: 사고팔다(ngoài kho), 여러분(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 27,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 27: 2/3 từ vượt trần cho phép: 대부분(cấp 3), 코스(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 28,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 28: 2/3 từ vượt trần cho phép: 대부분(cấp 3), 코스(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 5,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 5: mức khó khung 'vừa', độ dài 12 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 69,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 69: mức khó khung 'dễ', độ dài 147 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 9,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 9: 1/1 từ vượt trần cho phép: 무대(cấp 5)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 44,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 44: mức khó khung 'vừa', độ dài 56 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 18,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 18: 1/3 từ vượt trần cho phép: 맡기다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 22,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 22: 2/3 từ vượt trần cho phép: 월급(cấp 3), 저금(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 58,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 58: 2/4 từ vượt trần cho phép: 햇빛(cấp 3), 화분(cấp 5)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "F3",
+    "cau": 63,
+    "muc": "GHI CHÚ",
+    "mo_ta": "mẫu thông tin cá nhân '031-000-5678' (trông hư cấu)",
+    "tang": 1,
+    "sua": "Dùng dãy số rõ ràng hư cấu (010-1234-5678) hoặc bỏ."
+   }
+  ]
+ },
+ "qd": {
+  "J1|3": {
+   "ma_muc": "J1",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm giống chỉ 0.50; câu hỏi 'Ông ấy thích áo này không?' là mẫu hỏi đáp rất phổ biến ở bậc A1, khác nhau ở chủ đề/đáp án đúng (색이 예뻐요), không phải cùng ý bài. (A)"
+  },
+  "J1|14": {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Dạng 'phạm trù' có số chủ đề đơn giản hữu hạn ở cấp 1; trùng 0.64 với câu 13 đề 0014 chỉ ở chủ đề hoa, hội thoại và nhiễu khác nhau, không phải câu giống nhau. (A)"
+  },
+  "J1|40": {
+   "ma_muc": "J1",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Vé xem kịch là dạng thông báo/vé rất chung, chi tiết (작은 집, 5월 4일, 4시 20분, 8,000원) khác; điểm giống 0.56 chỉ ở khung, phương án sai (thứ Bảy) có chi tiết riêng. (B)"
+  },
+  "D5|56": {
+   "ma_muc": "D5",
+   "cau": 56,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mục mềm; ba nhiễu đều sai rõ và xác định được (phòng sáng, uống cà phê, ăn tối muộn); không có phương án thứ hai bảo vệ được. (B)"
+  },
+  "J1|57": {
+   "ma_muc": "J1",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu sắp xếp dùng chuỗi chuẩn 그런데/그래서/다행히 với tình huống đi xe đạp bị ngã; chỉ 0.58 so với một đề, nội dung cụ thể khác nên chấp nhận được. (B)"
+  },
+  "D5|66": {
+   "ma_muc": "D5",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mục mềm; ba nhiễu trái trực tiếp với đoạn (빵 두 개, 작게, 반으로 자르면) và sai rõ. (B)"
+  },
+  "A2|58": {
+   "ma_muc": "A2",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[phân xử] Phương án ① (나)-(가)-(라)-(다) có mâu thuẫn logic rõ: (가) tưới nước mỗi sáng 'từ ngày đó' ở nhà, trong khi (라) '집에 와서' mới là lúc mang chậu về, tức tưới trước khi chậu về nhà. Tín hiệu '집에 와서' là manh mối thời gian ngữ pháp chuẩn của bài sắp xếp, người học cấp 1–2 làm được. ① là nhiễu G1 (đảo hai câu giữa) hợp lệ, chỉ đúng một đáp án ④ nên không cần sửa."
+  }
+ },
+ "ky": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-09",
+  "ket_luan": "đạt",
+  "hash": "1a8fe57245cff9cf83de417e0e4504f320261cb6"
+ }
+}

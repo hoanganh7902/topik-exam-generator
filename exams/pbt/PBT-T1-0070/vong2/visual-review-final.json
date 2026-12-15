@@ -1,0 +1,84 @@
+{
+  "exam": "PBT-T1-0070",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-10 17:37:05 UTC",
+  "reviewer": "Codex primary; actual view_image on all12 final images and all21 rendered PDF pages",
+  "image_files": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40.png",
+    "41.png",
+    "42.png",
+    "63.png"
+  ],
+  "pdf_pages": {
+    "de-thi.pdf": [
+      "rendered/de-thi-01.png",
+      "rendered/de-thi-02.png",
+      "rendered/de-thi-03.png",
+      "rendered/de-thi-04.png",
+      "rendered/de-thi-05.png",
+      "rendered/de-thi-06.png",
+      "rendered/de-thi-07.png",
+      "rendered/de-thi-08.png",
+      "rendered/de-thi-09.png",
+      "rendered/de-thi-10.png",
+      "rendered/de-thi-11.png",
+      "rendered/de-thi-12.png",
+      "rendered/de-thi-13.png",
+      "rendered/de-thi-14.png",
+      "rendered/de-thi-15.png",
+      "rendered/de-thi-16.png"
+    ],
+    "dap-an.pdf": [
+      "rendered/dap-an-1.png"
+    ],
+    "script-nghe.pdf": [
+      "rendered/script-nghe-1.png",
+      "rendered/script-nghe-2.png",
+      "rendered/script-nghe-3.png",
+      "rendered/script-nghe-4.png"
+    ]
+  },
+  "checks": {
+    "images15": "All4consistent gray-shirtman/white-shirtblack-trouserwoman. Only4closedboxundertable.1ontable2onchair3openboxontable.",
+    "images16": "All4samewhiteshirtman/blackshirtwoman. Only1smallapplepiecesonsmallplate;2wholeapple,3largeplate,4washingwholeapple. Both plate sizes visible forcomparison.",
+    "text_images": "All4 exactlayerscompared: fictionalferry08:30/17:20fares6000/3000; puppetticket7/18Sunday14:00floor2seat5fee8000; elementaryonlylibraryWednesday16:00floor3booksprovidedphoneapply; drama borrowedlargecaseanycoloroldokayFridaydeadlinecleanreturn. Alllegible.",
+    "pdf": "All21pagesviewed. Questions1–70complete, glyphs/numbers/options/imagesreadable,nooverlap/cropping/author-metadata leakage.",
+    "answer_pdf": "M10 machine70answers/pointscheckand onepagetablevisuallyreadable.",
+    "script_pdf": "All4pagesviewed, corrected13greetingmarkedquote,15boxundertable,16smallplate. Shared26/28/30pointtofirstquestionasdesigned.",
+    "export": "All3exportPDFsbyte-identicaltoviewedsource."
+  },
+  "notes": [
+    "Some textimagespreservelargeblankarea from specifieddimensions; complete readable text.",
+    "Some paired reading questions continue nextpage; passage/numberingpreserved,nocontentloss."
+  ],
+  "audio_limitations": "MachineM1/M2/M3evidenceonly; no claimoffullhumanlisteningorASR.",
+  "hashes": {
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/de-nhap.md": "d570fa56201517bdcc207d7fd2cef2f4ac8b345a788d161ca05820b501d1212c",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/15_1.png": "c578d652aec2c3be9d7d9366e7adb2f87dd866303749209b680f757a615ea9e8",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/15_2.png": "13a9206e0d3f1559795ac9086c1ef882c13c1d0c15e1496788a7c03e6d706656",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/15_3.png": "18069b81ba17ab40d6a06bac5c4cd730f77b0721ea4f821765356f4997b128f0",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/15_4.png": "0bf8ddd16262bfff6ca7f9cfd944686ccd007dda44065d88a5fef113c37d28ec",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/16_1.png": "dce967f566ae46a5de8cf0865d2681463e8e978316b01821a82e5395201557f9",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/16_2.png": "09e26c2600623fd778488d27e3380f4534df3714aa86766ce8c90d4eefa62a9b",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/16_3.png": "812408712d63f0c757743f5f1ad2ae5a8426a749e467ce75a4df5912e9c567d3",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/16_4.png": "508632ee30321b9df107cc6e8931cc09bdc6ef60673c471859cf23f0cc128f8f",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/40.png": "736d36ab4848f804a02b9de14c2cadb047c2eaaf1e2579d764a25de817171f38",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/41.png": "e758004c1ac8b0e5e9069ce485c186f32d7c483cdfe210c31d14667ba199ca94",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/42.png": "e0664575510f6bcbc4a585337e701b9fe056469c2c4af1a9ee17c2f0c27e6fe2",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/images/63.png": "d065c5ba3dd87b21c271c6c546b572fcfeb23d001d44c2d5c2606664637c9c14",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/pdf/dap-an.pdf": "801ab40dd07911e01172c8b139fe440f7ed3377cb8661ea53fe85f4d44ca2938",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/pdf/de-thi.pdf": "6b820b3907f5244ca724f407e7e2b5cfbd4248c5b345ef5ca0c372bf8ef0bcb1",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0070/pdf/script-nghe.pdf": "9f73185b7066cae5f860733f74a51135e6344e19e171778b0ca3b893f5c70069",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0070/dap-an.pdf": "801ab40dd07911e01172c8b139fe440f7ed3377cb8661ea53fe85f4d44ca2938",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0070/de-thi.pdf": "6b820b3907f5244ca724f407e7e2b5cfbd4248c5b345ef5ca0c372bf8ef0bcb1",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0070/script-nghe.pdf": "9f73185b7066cae5f860733f74a51135e6344e19e171778b0ca3b893f5c70069"
+  }
+}

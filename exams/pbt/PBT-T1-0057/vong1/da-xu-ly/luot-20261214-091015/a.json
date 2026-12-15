@@ -1,0 +1,594 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "loi": [
+    {
+      "ma_muc": "B5",
+      "cau": 22,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "무슨 생각을 하는지 nhúng nghi vấn vào bổ ngữ, cần giảm độ phức tạp để giữ trần sơ cấp.",
+      "sua": "Đổi câu cuối thành 아이의 이야기를 끝까지 듣는 게 중요해요."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 27,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn chung 27–28 dùng 음악회를 한대요, dạng gián tiếp rút gọn 한다고 해요, vượt trần ngữ pháp được yêu cầu.",
+      "sua": "이번 금요일에 강 옆 공원에서 작은 음악회가 있어요. 같이 가 볼래요?"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 28,
+      "muc": "CHẶN",
+      "mo_ta": "Câu 28 dùng chung đoạn 27–28 có 한대요, cần bỏ dẫn lời gián tiếp.",
+      "sua": "Thay 음악회를 한대요 bằng 음악회가 있어요 trong đoạn chung."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mục 1: 그래서 là chính đáp án cần điền ở ba câu 38, 49, 61, vượt giới hạn hai lần. Cần đổi một câu điền liên từ sang quan hệ khác và bảo đảm duy nhất đáp án; không chỉ thay từ ở phương án."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 2: 시간 chỉ là danh từ chung trong các mệnh đề đáp án. Câu 25 đo mục đích thông báo đổi giờ mở cửa, 26 đo giờ đóng cửa giữ nguyên, 47 đo sở thích nghỉ nhìn trời. Không cùng một từ khóa quyết định đáp án cho ba nội dung."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 3: 23/50 tương đương 46%, vẫn có đa số 27 câu đáp án không dài nhất. Đây không phải quy luật chọn đáp án chắc chắn; câu Nghe 1–30 đều cần nghe nội dung để chọn đúng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 2,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 4: Cùng hỏi giá nhưng đồ vật và giá khác (가방/이만 원 so với 신발/삼만 오천 원). Chưa cùng cả tình huống, thông tin, đáp án; dù tính một cặp cũng không vượt 14/70 với đề cũ."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 6,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 5: Phản hồi 아니에요. 괜찮아요 là công thức giao tiếp cơ bản; cặp cảm ơn khác chức năng với xin lỗi. Cặp đến trễ ở 0016 có cùng ý nhưng chỉ một cặp, không vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 6,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 6: Phản hồi 아니에요. 괜찮아요 là công thức giao tiếp cơ bản; cặp cảm ơn khác chức năng với xin lỗi. Cặp đến trễ ở 0016 có cùng ý nhưng chỉ một cặp, không vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 6,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 7: Phản hồi 아니에요. 괜찮아요 là công thức giao tiếp cơ bản; cặp cảm ơn khác chức năng với xin lỗi. Cặp đến trễ ở 0016 có cùng ý nhưng chỉ một cặp, không vượt 14/70."
+    },
+    {
+      "ma_muc": "A10",
+      "cau": 7,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mục 8: Lời thoại chỉ nhận xét nhìn rõ chữ và kính hợp mặt, chưa có hành động dịch vụ cửa hàng. ④ 도서관 vẫn có thể bảo vệ được nếu hai người đang đọc sách. Đổi lượt nữ thành 네, 이 안경을 사시겠어요? để có dấu hiệu mua kính."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 7,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 9: Cặp thử kính/nhìn rõ chữ ở 0052 thực sự gần ý, nhưng báo cáo hiện hành chỉ có hai cặp nghi ngờ với đề này, dưới giới hạn 14/70. Vấn đề thiếu căn cứ nơi chốn được yêu cầu sửa riêng ở A10, không bỏ qua."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 10: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 10,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 11: 열도 나나요? là câu hỏi lịch sự thông dụng với 나다, trực tiếp hỏi có sốt không. Đuôi nghi vấn -나요 không làm thay đổi quan hệ mệnh đề, người học sơ cấp hiểu được từ nội dung cảm lạnh và thuốc; nhãn quyển 3 không đủ kết luận vượt cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 10,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 12: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "F2",
+      "cau": 11,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mục 13: 중국 là quốc gia thật, dù chỉ nằm trong 보기 của nhóm 11–14. Quy định mục 8 không miễn ví dụ khỏi danh mục cấm. Có thể đổi 저는 중국에서 왔어요 thành 저는 다른 나라에서 왔어요, giữ đáp án chủ đề 나라."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 14: Hỏi hôm nay thứ mấy có gần ý với 0022, nhưng báo cáo hiện hành chỉ một cặp với đề này, không vượt 14/70. Không biến việc trùng chủ đề sơ cấp thành lệnh sửa từng câu tự động."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 15: Hỏi hôm nay thứ mấy có gần ý với 0022, nhưng báo cáo hiện hành chỉ một cặp với đề này, không vượt 14/70. Không biến việc trùng chủ đề sơ cấp thành lệnh sửa từng câu tự động."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 12,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 16: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 12,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 17: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 18: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 19: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 20: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 21: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 22: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 23: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 24: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 25: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 26: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 27: Cảnh báo dựa độ giống từ/cùng nhãn chủ đề không chứng minh cùng tình huống, thông tin và đáp án. Báo cáo cùng ý hiện hành không còn cặp này với đề được nêu, không có bằng chứng vượt giới hạn 14/70 của J1."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 28: 다 되었나요? là câu hỏi lịch sự trực tiếp xem sửa xong chưa; 되었 là quá khứ của 되다, không phải cấu trúc gián tiếp. Câu phù hợp giao tiếp sơ cấp, không suy vượt cấp chỉ từ thứ tự xuất hiện giáo trình."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 22,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mục 29: 무슨 생각을 하는지 nhúng câu nghi vấn vào bổ ngữ, tăng yêu cầu xử lý ở đoạn nghe về lời nói của trẻ. Để giữ chắc trần sơ cấp, đổi thành 아이의 이야기를 끝까지 듣는 게 중요해요; giữ ý chính ③."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 23,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 30: 곳이라 là dạng lược 서 của 곳이라서, nêu nguyên nhân vì nơi lần đầu đến. Không phải mệnh lệnh gián tiếp -(으)라; cấu trúc nguyên nhân N이라서 quen thuộc sơ cấp và câu sau giải thích rõ không biết đường."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 23,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 31: 항상 làm ① quá khái quát nhưng đoạn nghe không hề ủng hộ giữ cùng địa điểm. ③ được suy trực tiếp từ việc đi sớm vì không biết đường. Chỉ là chất lượng nhiễu mềm, không tạo đáp án thứ hai."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 24,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 32: 산 건데요 là 산 것인데요: bổ nghĩa quá khứ + 것 + 인데요 để giải thích đã bỏ tiền mua. Không phải suy đoán -(으)ㄴ 것 같다; các thành phần và tình huống đều hiểu được ở sơ cấp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 24,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 33: 누군가 ở đây là đại từ bất định chỉ một người nào đó, không phải đuôi nghi vấn -(으)ㄴ가. Cả mệnh đề 누군가 잘 쓰면 좋지요 chỉ có điều kiện -(으)면; máy khớp nhầm mảnh từ."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 24,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 34: 모두 ở ④ diễn đạt vứt hết đồ, trái ý nữ cho người cần. Không ảnh hưởng tính duy nhất của ②; nhược điểm nhiễu nếu có chỉ là ghi chú."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 35: 이용하시는 분들 là kết hợp kính ngữ -시-, bổ nghĩa hiện tại -는 và danh từ kính trọng 분. Không có ngữ pháp mới vượt cấp khi ghép các thành phần sơ cấp trong thông báo nơi công cộng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 36: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 37: 이용하시는 분들께 dùng kính ngữ và bổ nghĩa hiện tại thông dụng trong thông báo; không phải mẫu nâng cao riêng. Nội dung giờ mở/đóng được nêu trực tiếp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 38: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 39: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 40: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 41: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 42: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 43: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 44: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 45: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 46: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 47: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 48: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 49: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 50: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 51: 들은 내용과 같은 것을 고르십시오 là câu lệnh chuẩn bắt buộc, không phải đoạn văn nội dung sao chép giáo trình. Giữ câu lệnh theo quy định."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 27,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mục 52: 음악회를 한대요 là lời nói gián tiếp rút gọn 한다고 해요, đúng cảnh báo cấu trúc gián tiếp vượt trần. Đổi thành 이번 금요일에 강 옆 공원에서 작은 음악회가 있어요. Nội dung/đáp án 27 giữ nguyên."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 27,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 53: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 28,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mục 54: Đoạn chung 27–28 có 한대요, gián tiếp rút gọn 한다고 해요. Đổi thành 작은 음악회가 있어요 để bỏ cấu trúc này; không đổi giờ hẹn hoặc việc nữ chuẩn bị nước."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 55: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 56: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 57: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 58: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 59: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 60: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 61: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 62: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 63: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 64: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 65: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 66: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 67: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 68: Câu lệnh 들은 내용과 같은 것을 고르십시오 là công thức thi chuẩn phải giữ nguyên, không là nội dung có bản quyền cần viết lại."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 29,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 69: 빌릴 수 있나요? là câu hỏi lịch sự trực tiếp với -(으)ㄹ 수 있다; hiểu ở sơ cấp về khả năng thuê xe, không phải dẫn lời gián tiếp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 29,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 70: 찾는 분 gồm bổ nghĩa -는 + danh từ 분 chỉ khách, là kết hợp sơ cấp thông dụng. Nghĩa rõ: cuối tuần nhiều người đến thuê."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 29,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 71: 얼마인가요 là nghi vấn lịch sự với 이다, không phải đuôi suy đoán động từ -(으)ㄴ가. Hỏi giá trong dịch vụ là chức năng giao tiếp sơ cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 29,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 72: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 73: 빌릴 수 있나요? trực tiếp hỏi thuê được không, dùng -(으)ㄹ 수 있다 và nghi vấn lịch sự; không có mệnh đề phức vượt sơ cấp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 74: 찾는 분 là bổ nghĩa hiện tại đơn giản với danh từ kính trọng 분, không phải mẫu ngữ pháp nâng cao độc lập. Nội dung phần thuê xe rõ ràng."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 75: 얼마인가요 là hỏi giá lịch sự với danh từ nghi vấn 얼마; không phải -(으)ㄴ가 suy đoán mà máy gán từ mảnh chữ."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 76: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 77: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 78: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 79: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 80: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 81: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 82: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 83: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 84: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 85: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 86: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 87: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 88: Báo cáo cùng ý hiện hành đã không còn cặp Nghe này với đề được nêu. Nội dung đầy đủ là đổi giờ phòng tập (25–26), hẹn nghe nhạc và chuẩn bị nước (27–28), thuê hai xe đạp (29–30); chỉ trùng câu lệnh không chứng minh trùng tình huống/thông tin/đáp án hoặc vượt 14/70."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mục 89: 들은 내용과 같은 것을 고르십시오 là câu lệnh chuẩn của bài nghe, không phải sao chép tình huống hoặc văn bản nguồn."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

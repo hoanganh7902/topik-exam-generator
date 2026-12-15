@@ -1,0 +1,52 @@
+{
+  "reviewed_at": "2026-12-10T03:04:20.060685+00:00",
+  "reviewer": "root",
+  "pages_reviewed": 21,
+  "result": "PASS layout after section-header parser fix",
+  "notes": [
+    "No leaked PHAN authoring section marker; all70questions present.",
+    "Last question uses a mostly empty final page; no text clipping.",
+    "Visual check does not certify human listening of audio."
+  ],
+  "pdfs": [
+    {
+      "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0055/pdf/dap-an.pdf",
+      "sha256": "204821214c2ad5a437f9eaf8d9546d52b73e40d41b1651678b85206c308bed0e",
+      "pages": [
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/dap-an/page-1.png"
+      ]
+    },
+    {
+      "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0055/pdf/de-thi.pdf",
+      "sha256": "0c437df292ff0cdb66990d4f2472a0454b750ac2f0891f2922105f30f7cf9fff",
+      "pages": [
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-01.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-02.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-03.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-04.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-05.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-06.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-07.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-08.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-09.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-10.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-11.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-12.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-13.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-14.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-15.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/de-thi/page-16.png"
+      ]
+    },
+    {
+      "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0055/pdf/script-nghe.pdf",
+      "sha256": "51aae526d6c01cf2fc46e0b09aa1357bcb4d9ffa1088ee4f9d1acfe1efd47ea1",
+      "pages": [
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/script-nghe/page-1.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/script-nghe/page-2.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/script-nghe/page-3.png",
+        "/private/tmp/topik-pdf-review/PBT-T1-0055/repaired/script-nghe/page-4.png"
+      ]
+    }
+  ]
+}

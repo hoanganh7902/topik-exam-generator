@@ -1,0 +1,18 @@
+{
+ "da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A3","cau":51,"muc":"CẢNH BÁO","mo_ta":"㉠ \"자주 입는 옷은 ( ) 놓는 것이 좋습니다\": đoạn văn chỉ nói \"찾기 쉽습니다\" và \"고르는 시간이 짧아집니다\", không nói gì về việc với tay tới. Phương án ① \"옷장 가장 위 높은 곳에\" không bị đoạn văn loại rõ (chỗ cao vẫn có thể dễ thấy), nên có nguy cơ hai đáp án. Đáp án ② \"손이 잘 닿는 앞에\" cũng gượng (\"닿다\" vượt cấp, \"앞에\" nên là \"앞쪽에\") và không suy ra được từ đoạn.","sua":"Thêm vào đoạn một câu làm căn cứ, ví dụ \"자주 입는 옷은 바로 꺼낼 수 있어야 편합니다\", và đổi ② thành \"눈에 잘 보이는 앞쪽에\"; đổi ① thành phương án sai rõ ràng, ví dụ \"옷장 안쪽 깊은 곳에\" hoặc \"가장 아래 어두운 곳에\"."},
+  {"ma_muc":"A3","cau":69,"muc":"CẢNH BÁO","mo_ta":"㉠ \"딸이 기뻐하는 모습을 ( ) 저도 기뻤습니다\": ① \"보면\" với vế sau quá khứ vẫn đọc được như thói quen trong quá khứ (\"보면 기뻤습니다\"), nên có nguy cơ đáp án thứ hai; ③ \"보니\" (-(으)니, phát hiện) là mẫu trên A2.","sua":"Thay ① \"보면\" bằng phương án sai rõ như \"보러\" hoặc \"보려면\"; nếu muốn tránh mẫu -(으)니 thì đổi đáp án sang \"보고\" và bỏ \"보고\" khỏi các phương án sai."},
+  {"ma_muc":"A5","cau":53,"muc":"CẢNH BÁO","mo_ta":"Đoạn dùng chung 53–54: \"사과 나무\" viết cách; chuẩn chính tả là danh từ ghép \"사과나무\" (xuất hiện ở câu \"삼촌은 시골에서 사과 나무를 키우고 삽니다\"). Người học dễ bắt chước viết sai.","sua":"Sửa thành \"사과나무\"; cân nhắc đổi \"사과나무를 키우고 삽니다\" thành \"사과나무를 키우며 삽니다\" hoặc \"사과 농사를 합니다\" cho tự nhiên."},
+  {"ma_muc":"B1","cau":59,"muc":"CẢNH BÁO","mo_ta":"Đoạn dùng chung 59–60 dùng \"보름쯤 지나니까\" (câu 60 ② lặp \"보름쯤 후에\"); \"보름\" vượt cấp 1–2 (A1–A2), cũng như \"-(으)니까\" ở nghĩa phát hiện.","sua":"Đổi \"보름쯤\" thành \"이 주일쯤\" hoặc \"며칠 후\" cả ở đoạn và ở câu 60 ②, và \"지나니까\" thành \"지나서\"."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D5","cau":31,"quyet_dinh":"chấp nhận","ly_do":"D5 là mục mềm. Ba nhiễu 공원/시장/은행 cùng nhóm địa điểm nhưng đều sai xác định được so với \"침대, 옷장, 책상\"; không có phương án thứ hai bảo vệ được."},
+  {"ma_muc":"D5","cau":33,"quyet_dinh":"chấp nhận","ly_do":"D5 là mục mềm. 가족/나라/나이 đều sai rõ so với \"빨간, 파란\" (màu), chỉ có 색 đúng; nhiễu về nghĩa đạt."},
+  {"ma_muc":"J1","cau":57,"quyet_dinh":"chấp nhận","ly_do":"Câu 57 và câu 58 đề PBT-T1-0017 chỉ trùng dạng bài sắp xếp và thứ tự đáp án (나-가-라-다); tình huống (nấu cơm hộp cho bạn so với đi thăm nhà bạn), nội dung câu và quan hệ liên kết (그래서/그 모습 so với 그 집/집에 올 때) khác hẳn, nên không phải cùng ý."},
+  {"ma_muc":"B5","cau":61,"quyet_dinh":"sửa","ly_do":"\"의자를 고칠 수 있는지 보셨습니다\" dùng -(으)ㄹ 수 있다 + -는지 (câu hỏi gián tiếp), vượt cấp 1–2. Sửa phương án ① thành \"의자 다리를 한번 보셨습니다\" (hoặc \"의자를 자세히 보셨습니다\"); vẫn nối được với câu sau \"못으로 ... 고치셨습니다\" và các nhiễu ②③④ vẫn sai rõ."},
+  {"ma_muc":"B5","cau":61,"quyet_dinh":"sửa","ly_do":"Cùng lỗi với mục trên (mẫu '는지'): đổi phương án ① thành \"의자 다리를 한번 보셨습니다\", không dùng câu hỏi gián tiếp."},
+  {"ma_muc":"B5","cau":67,"quyet_dinh":"sửa","ly_do":"Mẫu -아/어 놓다 (\"닫아 놓는 것이\", \"걸어 놓는 것이\") vượt cấp. Sửa ① thành \"가방을 닫는 것이\" và ③ thành \"닦고 말리는 것이\" (hoặc \"닦고 바람이 잘 드는 곳에 두는 것이\"); cách này còn rút ngắn đáp án ③ vốn dài hơn hẳn các phương án khác. ④ \"그냥 옷장에 넣는 것이\" giữ nguyên."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"
+}

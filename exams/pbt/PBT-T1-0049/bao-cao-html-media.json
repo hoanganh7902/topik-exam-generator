@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-09",
+  "exam": "PBT-T1-0049",
+  "checks": [
+    [
+      "M2",
+      "GHI CHÚ",
+      "tổng thời lượng 36.1 phút (TOPIK I không còn chuẩn thời lượng bắt buộc từ 2026-12-04)"
+    ],
+    [
+      "M3",
+      "GHI CHÚ",
+      "âm lượng trong khoảng ở cả 31 tệp (trung bình -26 đến -18 dB)"
+    ],
+    [
+      "M6",
+      "GHI CHÚ",
+      "cả 12 hình đúng kích thước khối [HÌNH] và hệ RGB"
+    ]
+  ],
+  "blocking": 0,
+  "image_visual_review": "12/12 đã xem, khớp nội dung và phương án",
+  "audio_manual_review": "chưa nghe lại toàn bộ",
+  "output": "HTML tương tác đã gắn link trong bài học Miwiz Công khai; không PDF; 0 bộ thẻ",
+  "browser_check": {
+    "questions": 70,
+    "images_loaded": 12,
+    "audio_metadata_loaded": 31,
+    "answer_leakage": false,
+    "mobile_overflow": false,
+    "viewport_mobile": "390x844"
+  },
+  "tests": {
+    "project_suite": 162,
+    "html_and_voice_regressions": 3,
+    "passed": true
+  },
+  "miwiz": {
+    "lesson_id": 56458,
+    "url": "https://miwiz.net/pbt-t1-0049-de-tham-khao-so-49-hangugeoneungryeogsiheom-topik-i-56458",
+    "html_url": "https://miwiz.storage.googleapis.com/files/1796807038265.html",
+    "field": "Tiếng Hàn",
+    "topic": "TOPIK 1",
+    "visibility": "Công khai",
+    "decks": 0,
+    "embed_status": "Chưa nhúng: viewer chỉ chấp nhận prefix lessons/; chưa có công cụ GCS hoặc thông tin xác thực cho pipeline upload. Đã giữ lại liên kết HTML tương tác hoạt động.",
+    "embed_snippet": "ouput/Topik1/PBT-T1-0049/miwiz-embed.html"
+  },
+  "interactive_checks": [
+    "280 radio inputs",
+    "one choice per question",
+    "image choice selection",
+    "all correct: 200/200",
+    "all wrong: 0/200",
+    "reset clears answers",
+    "no mobile overflow"
+  ]
+}

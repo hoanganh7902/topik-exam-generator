@@ -1,0 +1,19 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"A3","cau":28,"muc":"CHẶN","mo_ta":"Phương án ④ '남자가 전화했습니다' cũng đúng theo hội thoại: người nam nói '저도 지난달에 고장이 나서 전화했어요'. Có hai đáp án (① và ④) khi chỉ nghe.","sua":"Đổi ④ thành câu sai rõ, ví dụ '남자가 오늘 수리 센터에 전화했습니다' hoặc '남자는 이불을 세탁소에 맡깁니다'; hoặc sửa lời nam thành '저도 지난달에 그랬어요.' và giữ ④ sai bằng 'C1' khác. Sửa nhãn Nhiễu cho khớp."},
+  {"ma_muc":"B2","cau":6,"muc":"CẢNH BÁO","mo_ta":"Đáp án ④ '시험 잘 보길 바랄게요' dùng -길 바라다 (thường cấp 3, vượt cấp 1-2) và '바랄게요' hơi gượng khi chúc người khác.","sua":"Đổi thành mẫu cấp 1-2, ví dụ '시험 잘 볼 거예요.' hoặc '시험 잘 보세요.' (nếu đổi lời nữ thành '저는 내일 시험을 봐요.')."},
+  {"ma_muc":"B2","cau":22,"muc":"CẢNH BÁO","mo_ta":"Từ vựng 낡았네요, 멈췄는데, 아끼고, 늘어나요 gần trình độ cấp 3, khó với A2; đáp án vẫn duy nhất.","sua":"Thay bằng từ đơn giản hơn, ví dụ 오래됐네요 / 안 가요 / 돈도 쓰지 않고, hoặc chấp nhận nếu trần cho phép."},
+  {"ma_muc":"B2","cau":23,"muc":"CẢNH BÁO","mo_ta":"돌보기, 데려오다, '사랑이 필요해요' vượt cấp 1-2; '나이가 많은 강아지' hơi gượng.","sua":"Dùng '키우기가 힘들어요', '집에 데리고 와요' hoặc đơn giản hóa; có thể chỉ ghi chú nếu không còn từ thay."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"sửa","ly_do":"Đổi câu 4 phương án ① thành '다섯 시에 끝나요.' để '여섯' chỉ còn ở câu 26 và 41 (tối đa 2). Không ảnh hưởng đáp án."},
+  {"ma_muc":"D5","cau":7,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu địa điểm sai rõ, không có phương án thứ hai bảo vệ được."},
+  {"ma_muc":"D5","cau":8,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu 은행/약국/병원 sai rõ so với làm chìa khóa."},
+  {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.59 thấp; dạng câu đoán nơi chốn là khuôn chung, tình huống leo núi/đỉnh và đáp án khác đề cũ."},
+  {"ma_muc":"D5","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; nhiễu 나이/시간/가격 sai rõ."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.59, dạng đoán phạm trù (tầng) là khuôn câu 11-14; nội dung (số tầng nhà) khác."},
+  {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.58 thấp, cùng khuôn đoán phạm trù; tình huống nhạc to và đáp án 소리 là riêng."},
+  {"ma_muc":"D5","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu cùng nhóm người nhưng sai rõ với mô tả mắt, mũi, miệng."},
+  {"ma_muc":"D5","cau":26,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; cả ba nhiễu trái nội dung rõ ràng."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

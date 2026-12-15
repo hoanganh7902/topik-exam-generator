@@ -1,0 +1,18 @@
+{"quyet_dinh": [],
+ "xet_lai": [
+  {"ma_muc":"B5","cau":7,"y_kien":"đồng ý","ly_do":"\"들어오길 잘했어요\" là -기를 잘했다 (cấp 3), 선수 cũng sát trần; câu cũng gượng. Cần đổi sang câu đơn cấp 1–2 mà vẫn giữ được chi tiết cầu thủ/vé."},
+  {"ma_muc":"B5","cau":15,"y_kien":"đồng ý","ly_do":"따르다 (따라 주세요/따를게요) vượt cấp 1–2 và là từ khóa quyết định tranh. Đổi sang 넣다 hoặc 부어 주세요 đơn giản hơn, vẫn phân biệt được với tranh ④ (rót nước)."},
+  {"ma_muc":"A3","cau":16,"y_kien":"đồng ý","ly_do":"Lời nam \"귤은 지금 담아 드릴게요\" nghĩa là quýt chưa vào túi; tranh ③ (chỉ có hai quả táo) khớp đúng thời điểm đó nên có thể bảo vệ là đáp án thứ hai. Cần đổi lời nam để trạng thái cuối chỉ khớp tranh ④."},
+  {"ma_muc":"B5","cau":27,"y_kien":"không đồng ý","ly_do":"-기로 하다 là mẫu rất phổ biến ở cấp 2 (A2) và gói đã chấp nhận -는지 ở cùng đoạn; không phải cấp 3 rõ ràng. Không cần sửa."},
+  {"ma_muc":"B5","cau":28,"y_kien":"không đồng ý","ly_do":"Phương án ① chép lời đọc có -는지 vốn đã nằm trong gói cho phép; không vượt trần rõ ràng nên không chặn."},
+  {"ma_muc":"A5","cau":65,"y_kien":"đồng ý","ly_do":"\"작은 물\" không tự nhiên (nước không có cỡ nhỏ) và dạy người học nói sai. Đổi thành \"시원한 물도 있습니다.\" hoặc \"물이 있는 곳도 있습니다.\"; đáp án ④ 그리고 và câu 66 vẫn đúng."},
+  {"ma_muc":"A5","cau":67,"y_kien":"đồng ý","ly_do":"Pin \"빨리 끝나다\" là cách nói gượng; tiếng Hàn nói 빨리 닳다/없어지다. Phải sửa đồng bộ ở đoạn văn (hai chỗ) và phương án ① câu 68."}
+ ],
+ "canh_bao_mo": [
+  {"ma_muc":"G7","cau":1,"quyet_dinh":"sửa","ly_do":"Lỗi sinh kịch bản có thật: <보기> ghi 정답: ❶ nhưng script không đọc được ❶ nên sinh \"정답은 None번입니다\" và audio sẽ đọc sai.","sua":"Sửa b4_gen_scripts (hoặc định dạng dòng 정답 trong <보기>) để đọc được ❶–❹ (hoặc ①–④) rồi sinh lại kịch bản các tệp 1-01, 1-05, 1-07, 1-11, 1-17; kiểm không còn chuỗi None."},
+  {"ma_muc":"A3","cau":11,"quyet_dinh":"chấp nhận","ly_do":"Hai lượt đều nói về 게임 (게임을 했어요 / 게임을 해요); 시간 chỉ là thời lượng, 주말 là thời điểm, 친구 là người cùng. Câu hỏi là chủ đề chung nên ④ là duy nhất."},
+  {"ma_muc":"A3","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Nội dung là 한국어 공부; 한 시간 chỉ là thời lượng của việc đó. Chủ đề chung là 공부, ① 시간 không bảo vệ được là chủ đề."},
+  {"ma_muc":"A5","cau":23,"quyet_dinh":"sửa","ly_do":"생일날 là một từ viết liền; \"생일 날\" là lỗi chính tả (mục cứng A5).","sua":"Đổi phương án ③ thành \"선물은 생일날에 주어야 합니다.\""},
+  {"ma_muc":"A2","cau":42,"quyet_dinh":"sửa","ly_do":"Hình chỉ ghi 장소: 3층 (nơi khám), không nói tầng của bệnh viện; \"병원은 사 층에 있습니다\" không bị hình bác bỏ trực tiếp nên người đọc kỹ có thể thấy không xác định được.","sua":"Đổi phương án ③ thành \"검사는 사 층에서 합니다.\" để mâu thuẫn trực tiếp với 장소: 3층; giữ đáp án ③ và cập nhật dòng Nhiễu."},
+  {"ma_muc":"A5","cau":55,"quyet_dinh":"sửa","ly_do":"Tiếng Hàn chuẩn là \"우산을 접다\", \"우산을 닫다\" không tự nhiên (dạy cách nói sai).","sua":"Đổi ㉠ và các phương án thành: ① 접지만 ② 접거나 ③ 접고 ④ 접어도 (đáp án ③ giữ nguyên), cập nhật dòng Nhiễu và đoạn văn \"우산을 접고 물을 먼저 닦아야 합니다\"."}
+ ]}

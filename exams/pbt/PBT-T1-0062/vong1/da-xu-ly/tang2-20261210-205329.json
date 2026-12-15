@@ -1,0 +1,47 @@
+{
+ "da_kiem": [
+  3,
+  5,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  36,
+  37,
+  39,
+  51,
+  52,
+  57,
+  63,
+  64,
+  65,
+  66,
+  67
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 36,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu \"저는 책을 ( ) 서점에 갑니다.\" không có ngữ cảnh. Phương án ② \"찾으면\" cho \"책을 찾으면 서점에 갑니다\" (khi/nếu tìm sách thì tôi đến hiệu sách) vẫn là câu đúng ngữ pháp và đọc được như thói quen, nên có thể bảo vệ làm đáp án thứ hai. Nhãn nhiễu \"sai chức năng vì đi hiệu sách là để tìm sách\" chỉ đúng khi đã mặc định nghĩa mục đích.",
+   "sua": "Thêm ngữ cảnh buộc nghĩa mục đích, ví dụ \"저는 책을 ( ) 서점에 왔습니다.\" (찾으려고 đúng; 찾으면/찾아도/찾지만 sai rõ), hoặc thêm câu trước \"저는 한국어 책이 필요합니다.\"."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 51,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "㉠ nằm giữa \"신발을 깨끗이 닦아야 합니다.\" và \"㉠ 비가 온 날에는 젖은 신발을 방 안에서 말립니다.\" Câu sau mở đầu bằng điều kiện đặc biệt (ngày mưa), nên ② \"그러나\" đọc được như ngoại lệ (\"nhưng ngày mưa thì phơi giày trong phòng\"), tức có thể bảo vệ làm đáp án thứ hai bên cạnh ① \"그리고\". Nhãn nhiễu ② \"nối ngược nghĩa\" chưa chắc.",
+   "sua": "Sửa câu chứa ㉠ thành việc bổ sung cùng chiều, không mang tính ngoại lệ, ví dụ \"㉠ 신발 안도 가끔 닦아 줍니다.\" (hoặc bỏ \"비가 온 날에는\"), hoặc thay phương án ② bằng liên từ không đọc được như ngoại lệ."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 67,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Văn bản: \"샤워를 할 때 비누를 ㉠ 물을 잠깐 잠그면 좋습니다.\" Đáp án ③ \"바를 때\" tạo câu \"샤워를 할 때 비누를 바를 때 물을 잠깐 잠그면...\" lặp hai lần \"때\", hơi nặng nề (đúng ngữ pháp, không sai đáp án).",
+   "sua": "Nếu muốn mượt hơn, đổi vế đầu thành \"샤워를 하는 동안\" hoặc \"샤워를 할 때\" -> \"샤워 중에\", giữ nguyên các phương án."
+  }
+ ],
+ "quyet_dinh": []
+}

@@ -1,0 +1,13 @@
+# Lời giao việc chung cho một phần của đề PBT-T1-0026
+
+Bạn soạn MỘT phần của đề TOPIK I mã PBT-T1-0026, ghi vào `exams/pbt/PBT-T1-0026/parts/<file của bạn>.md`; không đụng file nào khác của đề (không tạo/sửa de-nhap.md). Gốc project trong bash: `/sessions/epic-elegant-hypatia56218e/mnt/topik-exam-generator`; mọi lệnh bắt đầu bằng `cd` vào đó và `export PYTHONPATH=$PWD/skill/.pylibs` (thiếu kiwipiepy thì `pip install kiwipiepy edge-tts --break-system-packages`).
+
+Đọc: `design-guide/pbt/chung.md`, design-guide của phần bạn (`topik1-nghe.md` cho Nghe, `topik1-doc.md` cho Đọc), `exams/pbt/PBT-T1-0026/khung.tsv` (điểm, mức khó, đáp án đúng, `do_dai_muc_tieu`: PHẢI đúng; nhóm dùng chung một văn bản/đoạn nghe thì theo mức khó cao nhất của nhóm), `exams/pbt/PBT-T1-0026/tu-goi-y.md` (chỉ gợi ý), `skill/SKILL.md` mục "Định dạng kịch bản trong bản nháp" (khối [VOICE] và [HÌNH] loại A–E), và đề mẫu đã đạt `exams/pbt/PBT-T1-0016/de-nhap.md` (CHỈ học định dạng của các nhóm tương ứng; không chép nội dung).
+
+Định dạng: chỉ các khối `## Nhóm a–b` (kèm `**Câu lệnh:**` và <보기> như đề mẫu), không có dòng `# PHẦN`; mỗi câu `### câu N (Điểm점; <mức khó>; đáp án ①)` (câu Nghe 17–30 thêm `; bối cảnh: ...` như đề mẫu), phương án một dòng, dòng `Nhiễu:` đúng hình thức mẫu.
+
+CHỐNG TRÙNG (lỗi hay gặp nhất: evals bắt J1 trùng ý với các đề khác): `exams/pbt/PBT-T1-0026/da-dung.md` liệt kê (số câu | bối cảnh | dòng đầu) của các đề T1 đã soạn. Trước khi chốt mỗi câu/văn bản, `grep` từ khóa chủ đề/tình huống/vật trong file đó; nếu đã có tương tự thì đổi hẳn tình huống (không chỉ đổi chữ). Chọn bối cảnh ít thấy nhưng trong trần từ vựng cấp 2. Mỗi nhóm một chủ đề khác nhau, và khác các phần còn lại (chủ đề riêng của phần bạn ghi trong lời giao việc). Không tên thật, thương hiệu, chủ đề cấm (xem design-guide).
+
+Kiểm sau MỖI nhóm: tạo thư mục tạm `/tmp/<tên phần>/PBT-T1-0026/` chứa bản sao `khung.tsv` và `de-nhap.md` (= phần của bạn, copy từ parts/<file>.md; nếu script đòi đầu đề thì thêm dòng `# PBT-T1-0026`), chạy `python3 skill/scripts/b5_check_structure.py PBT-T1-0026 --so-de /tmp/<tên phần> --cau <a>-<b>`, sửa đến 0 lỗi (xem `-h`; nếu --so-de cần cấu trúc khác thì đọc mã nguồn script). Cuối cùng chạy `b5_check_extra.py` và `b5_check_grammar.py` tương tự và sửa. Độ dài phải đếm bằng script, không ước lượng. Không ghi/in khóa, mật khẩu.
+
+Báo cáo cuối ngắn: nhóm đã soạn, kết quả script, chủ đề từng nhóm (1 dòng), việc chưa làm, quy ước lạ nếu tự thêm. Không chép lại nội dung đề.

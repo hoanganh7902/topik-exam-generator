@@ -1,0 +1,12 @@
+{"da_kiem": [16, 23, 25, 26, 28, 32, 35, 41, 53, 54, 58, 65, 66, 69, 70],
+ "loi": [
+  {"ma_muc": "A10", "cau": 35, "muc": "CẢNH BÁO", "mo_ta": "Phương án ① 가 tạo câu \"저는 친구가 같이 한복을 입었습니다\" (chủ ngữ kép); người bản ngữ có thể chấp nhận câu này như nghĩa \"bạn tôi cũng mặc hanbok cùng\", nên ① có nguy cơ thành đáp án thứ hai cạnh ④ 와.", "sua": "Đổi phương án ① 가 thành trợ từ không tạo được câu hợp lệ (ví dụ 에서), hoặc đổi thân câu để chủ ngữ 저는 không đi cùng 친구가."},
+  {"ma_muc": "B1", "cau": 70, "muc": "CẢNH BÁO", "mo_ta": "\"먼저 사과를 했습니다\" và phương án ② \"사과를 하지 않았습니다\": 사과 (xin lỗi) dễ bị người học cấp 1 hiểu nhầm thành 사과 (quả táo); \"화를 내다\" / \"화가 나서\" cũng có thể vượt cấp 1–2. Ngữ cảnh \"미안해서\" giúp hiểu nhưng ② dễ đọc sai nghĩa.", "sua": "Thay \"사과를 했습니다\" bằng \"미안하다고 말했습니다\" và ② bằng \"저는 친구에게 미안하다고 말하지 않았습니다\"; \"화를 내지 않고\" thành \"웃어 주었습니다\" giữ nghĩa, ④ \"화가 나서\" thành \"기분이 나빠서\"."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc": "J1", "cau": 35, "quyet_dinh": "sửa", "ly_do": "Điểm giống 0.64 với câu 34 đề 0001 (cùng khuôn điền trợ từ 와 đi với 같이); cộng thêm nghi vấn A10 của phương án ① 가. Nên đổi tình huống và trợ từ đích (ví dụ điền 에서 hoặc 에게 với động từ khác như 선물을 주었습니다)."},
+  {"ma_muc": "J1", "cau": 53, "quyet_dinh": "chấp nhận", "ly_do": "Điểm 0.58 thấp; câu điền liên từ 그리고 vốn có số khuôn hạn chế ở cấp 1–2, tình huống (thư viện, đọc sách rồi làm bài tập) và đoạn văn khác đề 0015, đáp án phải dựa vào ngữ cảnh riêng."},
+  {"ma_muc": "J1", "cau": 65, "quyet_dinh": "chấp nhận", "ly_do": "Điểm 0.58 so với đề 0016; chỉ trùng khuôn điền 그래서, nội dung (phép tắc ăn cơm với người lớn) và logic nguyên nhân cụ thể khác, tiếng Hàn tự nhiên."},
+  {"ma_muc": "J1", "cau": 65, "quyet_dinh": "chấp nhận", "ly_do": "Điểm 0.58 so với đề 0022, cùng lý do: trùng khuôn liên từ nhưng ngữ cảnh khác, không phải cùng ý nội dung."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

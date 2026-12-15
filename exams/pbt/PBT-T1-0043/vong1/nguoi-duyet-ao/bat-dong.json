@@ -1,0 +1,36 @@
+[
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "J1",
+  "cau": 9,
+  "A": {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "sửa",
+   "ly_do": "Tình huống hâm cơm hộp và mua nước ở cửa hàng tiện lợi là mẫu rất phổ biến, giống câu 7 của PBT-T1-0041 (0.60). Đổi sang thông tin khác, ví dụ nhờ gói quà và mua thiệp ở tiệm văn phòng phẩm hoặc đáp án địa điểm khác (우체국: gửi bưu kiện + mua tem), giữ nguyên nhiễu cùng nhóm cửa hàng/nơi công cộng."
+  },
+  "B": {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Tình huống hâm cơm hộp + mua nước ở cửa hàng tiện lợi là mẫu chung của dạng 'đây là đâu'; điểm 0.60 thấp, chi tiết cụ thể khác nhau, không phải cùng một ý."
+  }
+ },
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "J1",
+  "cau": 57,
+  "A": {
+   "ma_muc": "J1",
+   "cau": 57,
+   "quyet_dinh": "sửa",
+   "ly_do": "Cùng lý do (đề PBT-T1-0024); sửa chung với mục trên."
+  },
+  "B": {
+   "ma_muc": "J1",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Như mục trên (0.58 với đề 0024); chấp nhận được, chỉ GHI CHÚ."
+  }
+ }
+]

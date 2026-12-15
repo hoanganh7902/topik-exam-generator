@@ -1,0 +1,41 @@
+{
+ "da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A5","cau":39,"muc":"CHẶN","mo_ta":"'저는 주말에 동생( ) 같이 시장에 갔습니다.' đáp án khai báo là ② 와, nhưng '동생' kết thúc bằng patchim ㅇ nên trợ từ đúng là 과 ('동생과'). '동생와' là sai chính tả/ngữ pháp, các phương án còn lại (를, 보다, 에게) cũng sai nên câu không có đáp án đúng.","sua":"Đổi danh từ sang từ kết thúc bằng nguyên âm, ví dụ '저는 주말에 친구( ) 같이 시장에 갔습니다.' giữ nguyên ① 를 ② 와 ③ 보다 ④ 에게 (đáp án vẫn là ② 와). Hoặc giữ '동생' và đổi ② thành 과. Nếu đổi danh từ thì cũng giải quyết cảnh báo J1 của câu này."},
+  {"ma_muc":"A3","cau":63,"muc":"CẢNH BÁO","mo_ta":"Thông báo có 3 thông tin ngang hàng (nghỉ thứ hai, giờ mở cửa Chủ nhật, bán sữa rẻ thứ bảy). Đáp án ② '쉬는 날이 바뀐 것을 알리려고' cần suy ra 'bắt buộc đổi' từ '이번 달부터' (văn bản không nói 바뀐), trong khi ④ '우유 값이 싸진 것을 알리려고' cũng là một thông tin có thật trong thông báo; người học có thể phân vân giữa ② và ④.","sua":"Làm thông tin nghỉ/mở cửa rõ là nội dung chính (ví dụ dòng đầu '이번 달부터 쉬는 날이 바뀝니다.' hoặc đổi tiêu đề thành '쉬는 날 안내') hoặc đổi ④ thành mục đích không có trong thông báo (ví dụ '마트 위치가 바뀐 것을 알리려고')."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D5","cau":31,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. Câu chọn phạm trù, ba nhiễu (나이, 요일, 이름) đều sai rõ so với 강아지, 새; chỉ dùng một chiến lược B1 là chấp nhận được."},
+  {"ma_muc":"J1","cau":31,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.59 (dưới 0.6). Câu chọn phạm trù ở dạng khuôn cố định, đề này dùng 강아지/새 để khái quát thành 동물, chi tiết khác đề kia."},
+  {"ma_muc":"D5","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. Ba nhiễu B1 (날씨, 나라, 시간) đều sai xác định so với 짭니다/맵습니다."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.61 với câu 32 của PBT-T1-0036, cùng thông tin cần tìm (khái quát thành 맛 từ hai vị). Đổi phạm trù và từ gợi, ví dụ '저는 오늘 파란 옷을 입었습니다. 동생은 노란 모자를 썼습니다.' với đáp án 색깔 (đổi các nhiễu cho phù hợp)."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.64 với câu 31 của PBT-T1-0002, cùng phạm trù 나이 (từ '살'). Đổi phạm trù khác, ví dụ 가족 hoặc 직업, và viết lại nhiễu."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.72 với câu 35 của PBT-T1-0009 (cao nhất trong gói) và 0.58 với câu 34 PBT-T1-0010: cùng trợ từ 에서 với bối cảnh bữa ăn ở quán. Đổi sang trợ từ hoặc tình huống khác, ví dụ '저는 공원( ) 친구를 만났습니다.' (에서) hoặc dùng trợ từ 에/에게."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"sửa","ly_do":"Cùng lý do với dòng trên (PBT-T1-0010, 0.58): sửa một lần cho cả hai cảnh báo của câu 34."},
+  {"ma_muc":"J1","cau":35,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.53 và 0.58 (dưới 0.6). Đồ dùng khi trời mưa là tình huống cơ bản của cấp 1, câu dễ trùng một phần là bình thường."},
+  {"ma_muc":"J1","cau":35,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.58 với PBT-T1-0036; cùng lý do với dòng trên, không đủ giống để chặn."},
+  {"ma_muc":"J1","cau":39,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.62 với PBT-T1-0001 và câu này vốn phải viết lại vì lỗi 동생와 (A5 CHẶN). Đổi danh từ và tình huống khi sửa (ví dụ '친구( ) 같이 영화를 봤습니다')."},
+  {"ma_muc":"J1","cau":39,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.59 với PBT-T1-0023; được xử lý cùng lúc khi viết lại câu 39."},
+  {"ma_muc":"J1","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.58 (PBT-T1-0002). Khuôn thực đơn/bảng giá là dạng câu cố định của TOPIK I; món, giá và chi tiết sai (giờ mở cửa) khác nhau."},
+  {"ma_muc":"J1","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.48 (PBT-T1-0013), thấp; cùng khuôn đề thi nên chấp nhận."},
+  {"ma_muc":"J1","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.58 (PBT-T1-0015); dưới 0.6, cùng lý do với dòng đầu của câu 40."},
+  {"ma_muc":"B5","cau":44,"quyet_dinh":"sửa","ly_do":"'전에 쓰던 컴퓨터' dùng -던, vượt cấp 1–2. Sửa: '전에 쓰던 컴퓨터는' thành '예전 컴퓨터는' hoặc '옛날 컴퓨터는'."},
+  {"ma_muc":"B5","cau":44,"quyet_dinh":"sửa","ly_do":"Phương án ① '전에 쓰던 것보다' cũng dùng -던. Sửa thành '새 컴퓨터는 예전 컴퓨터보다 빠릅니다.' và phương án ④ '저는 예전 컴퓨터를 친구에게 줬습니다.'"},
+  {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"'전에 쓰시던 전화는' dùng -던 (vượt cấp). Sửa: '할머니의 전화는 소리가 작았습니다.' (bỏ 전에 쓰시던)."},
+  {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Cùng đoạn dùng chung '전에 쓰시던 전화는' như câu 53; sửa đoạn một lần (xem câu 53)."},
+  {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Phương án ④ '문자를 보낼 줄 아셨습니다' dùng -ㄹ 줄 알다 (vượt cấp). Sửa thành '할머니께서는 처음부터 문자를 잘 보내셨습니다.' (vẫn sai so với đoạn văn)."},
+  {"ma_muc":"B5","cau":57,"quyet_dinh":"sửa","ly_do":"'청소가 끝나자' dùng -자 (vượt cấp). Sửa (라) thành '청소가 끝나서 방이 아주 깨끗해졌습니다.' và cập nhật phần giải thích G1 cho khớp."},
+  {"ma_muc":"J1","cau":58,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.59 (dưới 0.6). Câu sắp xếp có thông tin cần tìm khác (chờ ở quán), chuỗi từ nối khác."},
+  {"ma_muc":"B5","cau":59,"quyet_dinh":"sửa","ly_do":"'연습했더니' dùng -았/었더니 (vượt cấp). Sửa: '그래도 매일 삼십 분씩 연습해서 지금은 짧은 노래를 칠 수 있게 되었습니다.' Ý và vị trí đáp án ㉢ không đổi."},
+  {"ma_muc":"B5","cau":60,"quyet_dinh":"sửa","ly_do":"Cùng đoạn dùng chung với câu 59, sửa 연습했더니 thành 연습해서; đáp án ③ vẫn đúng."},
+  {"ma_muc":"B5","cau":65,"quyet_dinh":"sửa","ly_do":"'어떻게 닦아야 하는지 잘 모르는 사람이 많습니다' dùng -는지 (vượt cấp). Sửa thành '이를 닦는 방법을 잘 모르는 사람이 많습니다.' (đáp án 그러나 vẫn đúng)."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"sửa","ly_do":"Bốn cảnh báo (PBT-T1-0003 0.58, 0009 0.59, 0018 0.60, 0026 0.58): cùng khuôn đoạn giải thích + liên từ 그러나 ở 65. Khi viết lại đoạn 65–66 đổi chủ đề (ví dụ giữ vệ sinh tay, ngủ đủ giấc) để tránh trùng nhiều đề."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"sửa","ly_do":"Cùng lý do (PBT-T1-0009, 0.59): đổi chủ đề đoạn 65–66 một lần cho cả bốn cảnh báo."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"sửa","ly_do":"Cùng lý do (PBT-T1-0018, 0.60): đổi chủ đề đoạn 65–66."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"sửa","ly_do":"Cùng lý do (PBT-T1-0026, 0.58): đổi chủ đề đoạn 65–66."},
+  {"ma_muc":"B5","cau":66,"quyet_dinh":"sửa","ly_do":"Cùng đoạn dùng chung với câu 65 có -는지; sửa đoạn một lần như câu 65. Phương án ② vẫn đúng sau khi sửa."},
+  {"ma_muc":"B5","cau":69,"quyet_dinh":"sửa","ly_do":"'무슨 말인지 알 수 없었습니다' dùng -ㄴ지 (vượt cấp). Sửa: '처음에는 말이 너무 빨라서 알아듣기 어려웠습니다.' (đáp án ① 읽으면서 giữ nguyên)."},
+  {"ma_muc":"B5","cau":70,"quyet_dinh":"sửa","ly_do":"Cùng đoạn dùng chung với câu 69; sửa một lần. Các phương án câu 70 không đổi."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"
+}

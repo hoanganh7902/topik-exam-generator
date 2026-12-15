@@ -1,0 +1,69 @@
+{
+ "da_kiem": [
+  6,
+  8,
+  10,
+  11,
+  13,
+  15,
+  19,
+  25,
+  26,
+  31,
+  41,
+  53,
+  65
+ ],
+ "loi": [
+  {
+   "ma_muc": "H4",
+   "cau": 15,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Tranh ④ (đáp án): chị 'tay cầm một bình tưới nhỏ, nhìn chậu cây'. Lời đọc nói chị đã '물을 너무 많이 줬어요' và anh khuyên đưa chậu ra chỗ nắng, nên bình tưới trong tay chị vừa mâu thuẫn với tình huống vừa làm tranh ④ gần tranh ② (chị tưới cây), dễ tạo nhiễu ngoài ý muốn hoặc làm AI vẽ sai.",
+   "sua": "Bỏ bình tưới ở tranh ④: chị đứng cạnh anh, hai tay trống, nhìn chậu cây (như tranh ①); chỉ để bình tưới ở tranh ②."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 26,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lời đọc có câu '일 층 입구 쪽 화장실은 밖에서 물을 가져다 쓸 수 있습니다' ngay sau '화장실 물도 나오지 않으니'. Câu này vừa mơ hồ/không tự nhiên (phải hiểu là mang nước từ ngoài vào), vừa khiến phương án ③ '모든 층의 화장실을 쓸 수 있습니다' có thể bị hiểu là gần đúng (ít nhất nhà vệ sinh tầng 1 vẫn dùng được), làm yếu tính sai chắc chắn của ③.",
+   "sua": "Bỏ câu về nhà vệ sinh tầng 1 (và bỏ luôn ý 'tự mang nước'), hoặc đổi thành câu rõ nghĩa như '그 시간에는 모든 화장실을 쓸 수 없습니다' để ③ sai dứt khoát."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 11,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ④ '청소' được gán B1 (cùng nhóm việc nhà). Hội thoại về ngày vứt rác và gom chai riêng; 'tách rác để vứt' có thể bị một số thí sinh coi là việc dọn dẹp, nhưng chủ đề trực tiếp vẫn là 쓰레기 nên đáp án vẫn duy nhất.",
+   "sua": "Không cần sửa; nếu muốn chắc có thể đổi ④ thành từ không liên quan chủ đề việc nhà (ví dụ '쇼핑')."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 53,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ④ '치려고' (공을 치려고 소리 내어 수를 셌습니다) về ngữ pháp vẫn đúng, chỉ sai về logic (đếm to không nhằm mục đích đánh bóng); có thể chấp nhận được là nhiễu nhưng hơi gần.",
+   "sua": "Không cần sửa."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 65,
+   "muc": "GHI CHÚ",
+   "mo_ta": "'프로그램을 많이 켜면 배터리를 빨리 쓰니까 조심해야 합니다' nối '-(으)면' rồi '-(으)니까' hơi nặng nhưng đúng ngữ pháp và đáp án ① vẫn duy nhất (③ 쓰지만, ④ 쓰려고 đều sai logic).",
+   "sua": "Không cần sửa."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 11,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. Phương án 4 (청소) bảo vệ được phần nào vì nói về việc dọn rác; chọn 1 vì nội dung là ngày vứt rác.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 13,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. Phương án 4 (약속) có thể bảo vệ được vì hỏi/hẹn về thời gian; chọn 1 vì chủ đề là chuyển nhà.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  }
+ ],
+ "quyet_dinh": []
+}

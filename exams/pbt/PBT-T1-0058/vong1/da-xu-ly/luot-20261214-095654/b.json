@@ -1,0 +1,878 @@
+{
+  "da_kiem": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 43,
+      "muc": "CHẶN",
+      "mo_ta": "Câu `시계가 다시 가게 약을 바꿔 넣었습니다.` rất gượng và dễ dạy cách diễn đạt lệch chuẩn; `약` đứng riêng dễ được hiểu là thuốc, còn `바꿔 넣다` không phải cách nói tự nhiên nhất về thay pin đồng hồ.",
+      "sua": "Đổi thành `시계가 다시 가도록 건전지를 갈아 끼웠습니다.`; nếu cần giữ từ vựng đơn giản hơn, dùng `시계 약을 새것으로 바꿔 넣었습니다`."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là mẫu hỏi chủ đề `시간` rất cơ bản. Mỗi đề cũ chỉ có một cặp tương tự và không vượt ngưỡng 20%; nội dung vẫn chấp nhận được."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là mẫu hỏi chủ đề `시간` rất cơ bản. Mỗi đề cũ chỉ có một cặp tương tự và không vượt ngưỡng 20%; nội dung vẫn chấp nhận được."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là mẫu hỏi chủ đề `시간` rất cơ bản. Mỗi đề cũ chỉ có một cặp tương tự và không vượt ngưỡng 20%; nội dung vẫn chấp nhận được."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là mẫu hỏi chủ đề `시간` rất cơ bản. Mỗi đề cũ chỉ có một cặp tương tự và không vượt ngưỡng 20%; nội dung vẫn chấp nhận được."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 33,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cả hai cùng nói về `방` nhưng chi tiết đo khác nhau; đây là chủ đề cấp 1 thông dụng và số cặp cùng ý thực tế không vượt ngưỡng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 35,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hai câu chỉ cùng động từ đáp án `마십니다`; một câu về trời nóng/nước mát, câu kia về ho/nước ấm, nên không cùng tình huống."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 38,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hai câu chỉ cùng đo phó từ `너무`; bối cảnh túi nặng và tàu điện đông khác nhau, nên không phải cùng ý."
+    },
+    {
+      "ma_muc": "F2",
+      "cau": 40,
+      "quyet_dinh": "sửa",
+      "ly_do": "Tên `남산역` là địa danh thật, trái quy tắc nội dung. Đổi đồng bộ phương án và vé sang tên ga hư cấu, chẳng hạn `한빛역`."
+    },
+    {
+      "ma_muc": "F2",
+      "cau": 40,
+      "quyet_dinh": "sửa",
+      "ly_do": "Tên `남산` trong `남산행 기차표` là địa danh thật, trái quy tắc nội dung. Đổi đồng bộ sang tên hư cấu, chẳng hạn `한빛행 기차표`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cặp này chỉ trùng câu lệnh chuẩn và liên từ đáp án `그래서`; nội dung sinh nhật/đổi mũ khác hoàn toàn đoạn cũ."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị nhận diện chỉ là câu lệnh chuẩn bắt buộc của dạng bài TOPIK, không phải nội dung câu hỏi sao chép; giữ nguyên là phù hợp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 51,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-자마자` vượt cấp 1–2. Đổi `집에 오자마자 손을 씻는 것이 좋습니다` thành `집에 오면 바로 손을 씻는 것이 좋습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 51,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc `뿐 아니라` vượt trần đã đặt. Đổi thành câu đơn giản như `비누로 손바닥과 손가락 사이를 모두 씻어야 합니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị nhận diện chỉ là câu lệnh chuẩn bắt buộc của dạng bài TOPIK, không phải nội dung câu hỏi sao chép; giữ nguyên là phù hợp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-자마자` vượt cấp 1–2. Đổi `집에 오자마자 손을 씻는 것이 좋습니다` thành `집에 오면 바로 손을 씻는 것이 좋습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc `뿐 아니라` vượt trần đã đặt. Đổi thành câu đơn giản như `비누로 손바닥과 손가락 사이를 모두 씻어야 합니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`무엇에 대한 내용인지 맞는 것을 고르십시오` là câu lệnh cố định của dạng bài, không phải mẫu ngữ pháp mà thí sinh phải tạo; có thể giữ."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị nhận diện chỉ là câu lệnh chuẩn bắt buộc của dạng bài TOPIK, không phải nội dung câu hỏi sao chép; giữ nguyên là phù hợp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cách nhượng bộ với `-다고` vượt cấp 1–2. Tách thành `옷의 단추가 떨어졌습니다. 그래도 옷을 버릴 필요는 없습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị nhận diện chỉ là câu lệnh chuẩn bắt buộc của dạng bài TOPIK, không phải nội dung câu hỏi sao chép; giữ nguyên là phù hợp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cách nhượng bộ với `-다고` vượt cấp 1–2. Tách thành `옷의 단추가 떨어졌습니다. 그래도 옷을 버릴 필요는 없습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-아/어 달라고 부탁하다` vượt cấp 1–2. Có thể đổi (라) thành `집 안에 있는 동생에게 전화하기 위해서였습니다` để giữ mạch sắp xếp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`라` ở đây chỉ là nhãn thứ tự (라) trong chuỗi `나-다-가-라`, không phải mẫu ngữ pháp vượt cấp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 57,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hai bài chỉ trùng thứ tự đáp án `나-가-다-라`; sự việc tìm chìa khóa và tìm tờ giấy khác nhau, nên không cùng ý."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-을지 궁금하다` vượt cấp 1–2. Đổi thành `상자가 작았습니다. 안에 있는 물건이 궁금했습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc dẫn nội dung `-ㄴ다는 내용` vượt cấp 1–2. Đổi thành hai câu trực tiếp: `편지를 읽었습니다. 친구는 다음 달에 이곳에 옵니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 59,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cùng là dạng chèn câu về vật nằm trong đồ chứa, nhưng đồ vật, diễn biến và mục đích câu chuyện khác; một cặp này chưa đủ coi là sao chép cùng ý."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 60,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-을지 궁금하다` vượt cấp 1–2. Đổi thành `상자가 작았습니다. 안에 있는 물건이 궁금했습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 60,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc dẫn nội dung `-ㄴ다는 내용` vượt cấp 1–2. Đổi thành hai câu trực tiếp: `편지를 읽었습니다. 친구는 다음 달에 이곳에 옵니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-고 계시다` được đánh dấu vượt cấp. Đổi `선생님은 제 얼굴을 보고 계셨습니다` thành `선생님은 제 얼굴을 오래 보셨습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "Liên kết `-자` vượt cấp 1–2. Tách thành `제가 이름을 말씀드렸습니다. 선생님이 제 손을 꼭 잡으셨습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-셨던 것 같습니다` vượt cấp và quá phức tạp. Đổi thành `어릴 때 작은 아이가 어른이 되어서 선생님은 놀라셨습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-다가` vượt cấp 1–2. Đổi chỗ trống thành `이야기를 오래 해서`, tạo câu `이야기를 오래 해서 버스를 한 대 놓쳤습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị nhận diện chỉ là câu lệnh chuẩn bắt buộc của dạng bài TOPIK, không phải nội dung câu hỏi sao chép; giữ nguyên là phù hợp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-고 계시다` được đánh dấu vượt cấp. Đổi `선생님은 제 얼굴을 보고 계셨습니다` thành `선생님은 제 얼굴을 오래 보셨습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "sửa",
+      "ly_do": "Liên kết `-자` vượt cấp 1–2. Tách thành `제가 이름을 말씀드렸습니다. 선생님이 제 손을 꼭 잡으셨습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-셨던 것 같습니다` vượt cấp và quá phức tạp. Đổi thành `어릴 때 작은 아이가 어른이 되어서 선생님은 놀라셨습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "sửa",
+      "ly_do": "Phương án nhiễu cũng phải nằm trong trần. Đổi `보자마자` thành cách đơn giản như `얼굴을 보고 바로 이름을 부르셨습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`왜 윗글을 썼는지 맞는 것을 고르십시오` là câu lệnh chuẩn của đề, không phải nội dung đích để người học sản sinh; có thể giữ."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-아/어 놓고` vượt cấp 1–2. Đổi `문을 열어 놓고 찾는 시간이 길어져` thành `문을 오래 열면`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "`무엇이 있는지` vượt cấp 1–2. Đổi thành `또 같은 종류는 함께 놓으면 냉장고 안의 음식을 쉽게 알 수 있습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cặp này chỉ trùng câu lệnh chuẩn và đáp án liên từ `그래서`; đoạn về sắp xếp tủ lạnh khác đoạn về sữa."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị nhận diện chỉ là câu lệnh chuẩn bắt buộc của dạng bài TOPIK, không phải nội dung câu hỏi sao chép; giữ nguyên là phù hợp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-아/어 놓고` vượt cấp 1–2. Đổi `문을 열어 놓고 찾는 시간이 길어져` thành `문을 오래 열면`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "`무엇이 있는지` vượt cấp 1–2. Đổi thành `또 같은 종류는 함께 놓으면 냉장고 안의 음식을 쉽게 알 수 있습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị nhận diện chỉ là câu lệnh chuẩn bắt buộc của dạng bài TOPIK, không phải nội dung câu hỏi sao chép; giữ nguyên là phù hợp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-는 중` vượt cấp 1–2. Đổi phương án thành `일할 때도 잠깐 몸을 쓰면 좋습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "`좋아하던` vượt cấp 1–2. Tách thành `그러나 저는 그 다리를 좋아했습니다. 이제 그 다리를 못 봐서 아쉬웠습니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần bị nhận diện chỉ là câu lệnh chuẩn bắt buộc của dạng bài TOPIK, không phải nội dung câu hỏi sao chép; giữ nguyên là phù hợp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "`좋아하던` vượt cấp 1–2. Tách thành `그러나 저는 그 다리를 좋아했습니다. 이제 그 다리를 못 봐서 아쉬웠습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "`-며` vượt cấp 1–2. Đổi phương án thành `저는 사진을 보고 옛날을 생각할 겁니다`."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Báo cáo cho thấy điểm 1.00 đến từ câu lệnh chuẩn giống nhau; đoạn văn/tình huống và đáp án nội dung khác, nên không phải câu cùng ý."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

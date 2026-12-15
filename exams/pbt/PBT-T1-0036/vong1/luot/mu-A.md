@@ -1,0 +1,2 @@
+# Đọc mù A — lượt hiện tại
+Đã đọc câu 1–30, bao gồm toàn bộ lời thoại chung 25–26, 27–28, 29–30 và đặc tả tranh 15–16. Đáp án đều có căn cứ duy nhất; không phát hiện lỗi cứng mới về ngữ pháp, dữ kiện, nội dung cấm hay vượt cấp. Câu 21 dùng 화분 để chỉ cây trồng trong chậu là hoán dụ thông dụng; ngữ cảnh chậu hiện tại nhỏ và đổi sang chậu lớn làm rõ nghĩa, không gây đáp án thứ hai. Câu 27 “두꺼운 것을 놓으면” giản lược tên vật nhưng đủ hiểu đặt vật dày giảm tiếng bước chân; không làm sai đáp án. Không bàn lại văn phong và nhãn độ khó của phần không đổi.

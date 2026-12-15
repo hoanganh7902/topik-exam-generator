@@ -1,0 +1,70 @@
+{
+  "da_kiem": [
+    8,
+    63
+  ],
+  "loi": [],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với0001: cùng tình huống mượn sách và trình thẻ, có cùng ý; đây là một cặp, không chứng minh vượt giới hạn14/70 với đề0001 nên chấp nhận, không buộc viết lại riêng cặp này."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với0008: gần cùng ý mượn sách và thẻ; chi tiết một tuần ở đề cũ khác nhưng không cần coi là khác ý hoàn toàn. Chưa vượt giới hạn14/70 theo từng đề."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với0009: cùng ý mượn sách tại thư viện, thêm thời hạn hai tuần ở đề cũ; một cặp không vượt giới hạn14/70."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với0043: đề cũ làm thẻ để mượn sách, đề này đã có thẻ và mượn quyển cụ thể; khác thao tác cần nhận biết."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với0050: đề cũ gia hạn mượn thêm một tuần; đề này mượn sách du lịch với thẻ hội viên. Chung thư viện nhưng khác giao dịch."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "썼는지 trong câu hỏi chỉ dẫn mục đích viết, cấu trúc -(으)ㄴ/는지 nhận biết được ở cuối cấp2; scanner dựa thứ tự giáo trình không đủ kết luận vượt cấp. Không phải lỗi cứng mới trong nội dung thông báo."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với0050: chỉ giống câu lệnh bắt buộc, không phải trùng ý. Đề này báo đổi giờ học thứ ba, đề kia tuyển người sơn ghế; dữ kiện và đáp án khác."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với0051: chỉ giống câu lệnh bắt buộc, không phải trùng ý. Đề này báo đổi giờ học thứ ba, đề kia cách dùng bát ở nhà ăn; dữ kiện và đáp án khác."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với0052: chỉ giống câu lệnh bắt buộc, không phải trùng ý. Đề này báo đổi giờ học thứ ba, đề kia tạm đổi nơi đọc sách; dữ kiện và đáp án khác."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So với0053: chỉ giống câu lệnh bắt buộc, không phải trùng ý. Đề này báo đổi giờ học thứ ba, đề kia thời gian mất điện; dữ kiện và đáp án khác."
+    }
+  ],
+  "ket_luan": "đạt"
+}

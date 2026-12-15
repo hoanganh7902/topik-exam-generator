@@ -1,0 +1,89 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A2",
+      "cau": 41,
+      "muc": "CHẶN",
+      "mo_ta": "Bảng chỉ ghi '음식은 가지고 들어오지 마십시오.' nhưng phương án ④ viết '운동장 안에서는 음식을 먹을 수 없습니다.'. Cấm mang thức ăn vào không đủ để kết luận tuyệt đối rằng không thể ăn trong sân, nên ngoài ③, ④ cũng có thể bị xem là không đúng.",
+      "sua": "Đổi phương án ④ thành mệnh đề bám đúng chữ trong bảng, ví dụ '운동장 안에 음식을 가지고 들어갈 수 없습니다.', để chỉ ③ là phương án không đúng."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 58,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm '그래서 버스에 가려는데' dùng '버스' như địa điểm đến trong tình huống đi tìm đồ bỏ quên, rất gượng và dễ dạy người học cách nói sai.",
+      "sua": "Nêu đúng địa điểm định đến, chẳng hạn '그래서 버스 회사에 가려는데' hoặc '그래서 버스 종점에 가려는데', rồi giữ mạch số điện thoại xuất hiện sau đó."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 67,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Câu kết '그래야 다음에 함께 만듭니다.' hiểu được nhưng không tự nhiên sau '그래야'; kết quả điều kiện thường cần dạng khả năng hoặc ý muốn.",
+      "sua": "Có thể đổi thành '그래야 다음에도 함께 만들 수 있습니다.'"
+    }
+  ],
+  "quyet_dinh": [
+    {"ma_muc": "J1", "cau": 33, "quyet_dinh": "chấp nhận", "ly_do": "Cặp so sánh đúng là cùng chủ đề màu sắc, nhưng mỗi đề chỉ có một cặp và vẫn nằm trong giới hạn tối đa 20% của J1; đây không phải sao chép nguyên văn câu lệnh hay toàn bộ đề."},
+    {"ma_muc": "J1", "cau": 39, "quyet_dinh": "chấp nhận", "ly_do": "Hai câu cùng dùng tình huống điện thoại hỏng nhưng đo thông tin khác: câu này điền khả năng gọi điện, câu cũ điền thời điểm đi sửa; không cùng thông tin và đáp án đúng theo định nghĩa J1."},
+
+    {"ma_muc": "B5", "cau": 49, "quyet_dinh": "sửa", "ly_do": "Mẫu '-다가' nằm trong ngữ liệu chung, xuất hiện từ quyển 3 và vượt trần cấp 1–2; cần diễn đạt lại bằng hai câu hoặc '-고'."},
+    {"ma_muc": "B5", "cau": 49, "quyet_dinh": "sửa", "ly_do": "Mẫu hồi tưởng '-던' trong '어릴 때 쓰던 가방' thuộc quyển 3; cần thay bằng cách diễn đạt cấp 1–2, chẳng hạn tách rõ '어릴 때 이 가방을 썼습니다'."},
+    {"ma_muc": "B5", "cau": 49, "quyet_dinh": "sửa", "ly_do": "Mẫu gián tiếp nghi vấn '-었는지' nằm trong ngữ liệu và vượt cấp 2; cần đổi sang câu trực tiếp hoặc cấu trúc đơn giản hơn."},
+    {"ma_muc": "B5", "cau": 49, "quyet_dinh": "sửa", "ly_do": "Cấu trúc '-게 하다' trong '생각하게 해 주었습니다' vượt cấp 2; cần diễn đạt trực tiếp bằng mẫu cấp 1–2."},
+    {"ma_muc": "J3", "cau": 49, "quyet_dinh": "chấp nhận", "ly_do": "Chuỗi trùng là câu lệnh chuẩn bắt buộc '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.', không phải ngữ liệu hay phương án sao chép; phải giữ nguyên theo design-guide."},
+
+    {"ma_muc": "B5", "cau": 50, "quyet_dinh": "sửa", "ly_do": "Câu 50 dùng chung đoạn có '-다가', mẫu từ quyển 3; cần đơn giản hóa ngữ liệu chung xuống cấp 1–2."},
+    {"ma_muc": "B5", "cau": 50, "quyet_dinh": "sửa", "ly_do": "Câu 50 dùng chung đoạn có '-던', mẫu hồi tưởng vượt cấp 2; cần thay bằng câu đơn cấp 1–2."},
+    {"ma_muc": "B5", "cau": 50, "quyet_dinh": "sửa", "ly_do": "Câu 50 dùng chung đoạn có '-었는지', gián tiếp nghi vấn vượt cấp 2; cần đổi sang diễn đạt trực tiếp."},
+    {"ma_muc": "B5", "cau": 50, "quyet_dinh": "sửa", "ly_do": "Câu 50 dùng chung đoạn có '-게 하다', vượt cấp 2; cần diễn đạt quan hệ ý nghĩa bằng mẫu đơn giản hơn."},
+
+    {"ma_muc": "B5", "cau": 51, "quyet_dinh": "sửa", "ly_do": "Mẫu '-ㄴ지' trong '어느 문 앞인지' nằm trong ngữ liệu chung và xuất hiện từ quyển 3; cần đổi sang câu trực tiếp cấp 1–2."},
+    {"ma_muc": "J1", "cau": 51, "quyet_dinh": "chấp nhận", "ly_do": "So với PBT-T1-0033, chủ đề và tình huống hoàn toàn khác; chỉ cùng đáp án liên từ '그래서' và câu lệnh chuẩn, nên không phải cùng ý."},
+    {"ma_muc": "J1", "cau": 51, "quyet_dinh": "chấp nhận", "ly_do": "So với PBT-T1-0056, điểm giống đến từ dạng điền liên từ/câu lệnh; cần căn cứ nội dung và thông tin đo, không đủ để kết luận cùng ý."},
+    {"ma_muc": "J1", "cau": 51, "quyet_dinh": "chấp nhận", "ly_do": "So với PBT-T1-0059, việc cùng dạng câu và cùng liên từ đúng không làm hai ngữ liệu thành cùng tình huống, cùng thông tin và cùng ý."},
+    {"ma_muc": "J3", "cau": 51, "quyet_dinh": "chấp nhận", "ly_do": "Chuỗi trùng là câu lệnh chuẩn bắt buộc, không phải nội dung câu sao chép; phải giữ nguyên theo design-guide."},
+
+    {"ma_muc": "B5", "cau": 52, "quyet_dinh": "sửa", "ly_do": "Câu 52 dùng chung đoạn có '-ㄴ지' trong '어느 문 앞인지', mẫu quyển 3; cần đơn giản hóa đoạn chung xuống cấp 1–2."},
+    {"ma_muc": "B5", "cau": 53, "quyet_dinh": "sửa", "ly_do": "Mẫu đồng thời '-으며' trong '웃으며 왔습니다' xuất hiện từ quyển 3; có thể thay bằng hai động tác nối bằng '-고'."},
+    {"ma_muc": "J3", "cau": 53, "quyet_dinh": "chấp nhận", "ly_do": "Đây là câu lệnh chuẩn bắt buộc '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.', không phải ngữ liệu/phương án; giữ nguyên."},
+    {"ma_muc": "B5", "cau": 54, "quyet_dinh": "sửa", "ly_do": "Câu 54 dùng chung đoạn có '-으며', mẫu vượt trần cấp 2; cần thay bằng cấu trúc nối cấp 1–2."},
+
+    {"ma_muc": "B5", "cau": 55, "quyet_dinh": "sửa", "ly_do": "Mẫu '-던' trong '처음 있던 자리' xuất hiện từ quyển 3; cần thay bằng diễn đạt cấp 1–2 như '처음 자리'."},
+    {"ma_muc": "B5", "cau": 55, "quyet_dinh": "sửa", "ly_do": "Mẫu '-느라' trong '찾느라 시간을 쓰지 않습니다' thuộc quyển 5, vượt rõ trần; cần đổi sang câu nguyên nhân/kết quả đơn giản."},
+    {"ma_muc": "J3", "cau": 55, "quyet_dinh": "chấp nhận", "ly_do": "Chuỗi trùng là câu lệnh chuẩn bắt buộc, không phải nội dung có bản quyền của câu; giữ nguyên."},
+    {"ma_muc": "B5", "cau": 56, "quyet_dinh": "sửa", "ly_do": "Đoạn chung của câu 56 có '-던', vượt cấp 2; cần đổi sang diễn đạt đơn giản."},
+    {"ma_muc": "B5", "cau": 56, "quyet_dinh": "sửa", "ly_do": "Đoạn chung của câu 56 có '-느라', mẫu quyển 5; phải thay bằng mẫu nguyên nhân/kết quả cấp 1–2."},
+
+    {"ma_muc": "B5", "cau": 57, "quyet_dinh": "sửa", "ly_do": "Mẫu '-며' trong '공원을 보며 읽으니' xuất hiện từ quyển 3 và nằm trong ngữ liệu sắp xếp; cần đổi sang '-고' hoặc hai câu đơn mà vẫn giữ duy nhất thứ tự."},
+    {"ma_muc": "B5", "cau": 58, "quyet_dinh": "sửa", "ly_do": "Mẫu '-다가' trong '집에 오다가' xuất hiện từ quyển 3; cần thay bằng cấu trúc cấp 1–2. Đồng thời nên sửa cụm rất gượng '버스에 가려는데' thành địa điểm cụ thể."},
+
+    {"ma_muc": "B5", "cau": 59, "quyet_dinh": "sửa", "ly_do": "Mẫu '-는지' trong '비슷한 것이 있는지' vượt cấp 2; cần chuyển sang câu hỏi trực tiếp hoặc hai câu đơn."},
+    {"ma_muc": "B5", "cau": 59, "quyet_dinh": "sửa", "ly_do": "Mẫu kết quả '-어 놓다' trong '바꾸어 놓았습니다' xuất hiện từ quyển 3; cần thay bằng '바꾸었습니다' hoặc cách cấp 1–2 tương đương."},
+    {"ma_muc": "B5", "cau": 59, "quyet_dinh": "sửa", "ly_do": "Mẫu '-고 나니' trong câu chèn xuất hiện từ quyển 3; cần đổi sang nối câu cấp 1–2 mà vẫn bảo toàn vị trí chèn duy nhất."},
+    {"ma_muc": "B5", "cau": 60, "quyet_dinh": "sửa", "ly_do": "Câu 60 dùng chung đoạn có '-는지', vượt cấp 2; cần đơn giản hóa đoạn chung."},
+    {"ma_muc": "B5", "cau": 60, "quyet_dinh": "sửa", "ly_do": "Câu 60 dùng chung đoạn có '-어 놓다', mẫu quyển 3; cần thay bằng cấu trúc cấp 1–2."},
+
+    {"ma_muc": "B5", "cau": 61, "quyet_dinh": "sửa", "ly_do": "Mẫu hồi tưởng '-었던' trong '오늘 있었던 일' xuất hiện từ quyển 3; cần diễn đạt bằng câu đơn cấp 1–2."},
+    {"ma_muc": "B5", "cau": 61, "quyet_dinh": "sửa", "ly_do": "Mẫu '-ㄹ지' trong '무슨 이야기를 해야 할지' vượt cấp 2; cần chuyển sang cách nói trực tiếp, đơn giản."},
+    {"ma_muc": "B5", "cau": 61, "quyet_dinh": "sửa", "ly_do": "Mẫu trích dẫn danh hóa '-ㄴ다는 것' trong '된다는 것을' thuộc quyển 4; cần thay bằng cấu trúc cấp 1–2."},
+    {"ma_muc": "B5", "cau": 61, "quyet_dinh": "sửa", "ly_do": "Mẫu '-고 나면' trong '저녁을 먹고 나면' xuất hiện từ quyển 3; cần đổi sang mẫu thời gian cấp 1–2."},
+    {"ma_muc": "J3", "cau": 61, "quyet_dinh": "chấp nhận", "ly_do": "Câu lệnh điền chỗ trống là chỉ dẫn chuẩn bắt buộc, không phải ngữ liệu sao chép; giữ nguyên."},
+    {"ma_muc": "B5", "cau": 62, "quyet_dinh": "sửa", "ly_do": "Câu 62 dùng chung đoạn có '-었던', vượt cấp 2; cần sửa đoạn chung."},
+    {"ma_muc": "B5", "cau": 62, "quyet_dinh": "sửa", "ly_do": "Câu 62 dùng chung đoạn có '-ㄹ지', vượt cấp 2; cần đổi sang diễn đạt trực tiếp."},
+    {"ma_muc": "B5", "cau": 62, "quyet_dinh": "sửa", "ly_do": "Câu 62 dùng chung đoạn có '-ㄴ다는 것', mẫu quyển 4; phải đơn giản hóa."},
+    {"ma_muc": "B5", "cau": 62, "quyet_dinh": "sửa", "ly_do": "Câu 62 dùng chung đoạn có '-고 나면', mẫu quyển 3; cần thay bằng cấu trúc thời gian cấp 1–2."},
+
+    {"ma_muc": "B5", "cau": 63, "quyet_dinh": "sửa", "ly_do": "Cấu trúc định ngữ kính trọng '-은 분' trong lớp chữ '이용하고 싶은 분은' được đánh dấu từ quyển 3; nên đổi thành cách cấp 1–2 như '이용하고 싶은 학생은'."},
+    {"ma_muc": "B5", "cau": 63, "quyet_dinh": "chấp nhận", "ly_do": "Mẫu '-었는지' bị bắt trong câu hỏi chuẩn '왜 윗글을 썼는지 맞는 것을 고르십시오.', tức câu lệnh bắt buộc chứ không phải ngữ liệu/phương án; phải giữ nguyên theo design-guide."},
+    {"ma_muc": "B5", "cau": 64, "quyet_dinh": "sửa", "ly_do": "Câu 64 dùng chung lớp chữ có '이용하고 싶은 분은', mẫu được đánh dấu vượt cấp 2; cần đổi lớp chữ chung sang cách cấp 1–2."},
+    {"ma_muc": "J3", "cau": 65, "quyet_dinh": "chấp nhận", "ly_do": "Chuỗi trùng là câu lệnh chuẩn của dạng điền chỗ trống, không phải ngữ liệu/phương án; giữ nguyên."},
+
+    {"ma_muc": "B5", "cau": 67, "quyet_dinh": "sửa", "ly_do": "Mẫu trích dẫn '-다고' trong '고맙다고 인사하다' xuất hiện từ quyển 3 và nằm trong đoạn chung; cần đổi sang cách cấp 1–2."},
+    {"ma_muc": "B5", "cau": 67, "quyet_dinh": "sửa", "ly_do": "Phương án '하는 척' chứa mẫu quyển 4 ngay trong lựa chọn, vượt trần phương án; phải thay bằng một nhiễu dùng ngữ pháp cấp 1–2 nhưng vẫn sai rõ."},
+    {"ma_muc": "J3", "cau": 67, "quyet_dinh": "chấp nhận", "ly_do": "Câu lệnh chuẩn '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.' phải giữ nguyên; trùng câu lệnh không phải sao chép ngữ liệu."},
+    {"ma_muc": "B5", "cau": 68, "quyet_dinh": "sửa", "ly_do": "Câu 68 dùng chung đoạn có '-다고', mẫu quyển 3; cần đổi đoạn chung sang cấu trúc cấp 1–2."},
+    {"ma_muc": "J3", "cau": 69, "quyet_dinh": "chấp nhận", "ly_do": "Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống, không phải nội dung sao chép; giữ nguyên theo design-guide."}
+  ],
+  "ket_luan": "không đạt"
+}

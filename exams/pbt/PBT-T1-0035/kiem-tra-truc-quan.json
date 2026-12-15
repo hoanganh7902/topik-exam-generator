@@ -1,0 +1,83 @@
+{
+  "rendered_pages": {
+    "reviewed": 20,
+    "expected": 20,
+    "complete": true,
+    "method": "Đã xem trực tiếp từng sheet-0.jpg đến sheet-4.jpg bằng tools.view_image; mỗi sheet gồm 4 trang render.",
+    "files": [
+      {
+        "file": "pdf/dap-an.pdf",
+        "pages_reviewed": [
+          1
+        ],
+        "result": "Bảng đáp án đủ câu 1–70, chữ và số đọc được, không đè hoặc cắt."
+      },
+      {
+        "file": "pdf/de-thi.pdf",
+        "pages_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "result": "Đủ câu 1–70. Chữ Hàn đọc được, không thấy cắt chữ, đè chữ hoặc vượt lề. Các đoạn văn dùng chung đều hiện diện; đoạn 59–60 và hai câu đầy đủ trên trang 12. Không còn nhãn [tranh] hoặc đặc tả/nhiễu nội bộ trong đề."
+      },
+      {
+        "file": "pdf/script-nghe.pdf",
+        "pages_reviewed": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "result": "Đủ mục 1–30, lời thoại đọc được, không cắt hoặc đè chữ. Các câu cuối nhóm 26,28,30 ghi tham chiếu đoạn nghe ở câu đầu nhóm."
+      }
+    ]
+  },
+  "scene_images": {
+    "reviewed": 8,
+    "expected": 8,
+    "complete": true,
+    "contact_sheets": [
+      "/private/tmp/topik-runtime/review35/scene-15.jpg",
+      "/private/tmp/topik-runtime/review35/scene-16.jpg"
+    ],
+    "method": "Đã xem trực tiếp cả hai scene fullsize bằng tools.view_image và đối chiếu lời nghe, đặc tả hình trong de-nhap.md.",
+    "questions": [
+      {
+        "question": 15,
+        "pdf_page": 3,
+        "matching_options": [
+          2
+        ],
+        "result": "Chỉ tranh ② thể hiện nữ đặt giày dưới ghế, nam đứng nhìn. ① nam đặt giày cạnh cửa; ③ nam đặt giày dưới ghế; ④ nam đặt túi dưới ghế. Hình và lời nghe khớp đáp án ②."
+      },
+      {
+        "question": 16,
+        "pdf_page": 4,
+        "matching_options": [
+          1
+        ],
+        "result": "Chỉ tranh ① thể hiện nữ cầm túi đỏ, nam cầm túi xanh. ② đảo người cầm hai màu; ③ nữ cầm cả hai túi và nam tay trống; ④ nam cầm cả hai túi và nữ tay trống. Hình và lời nghe khớp đáp án ①."
+      }
+    ]
+  },
+  "issues": [],
+  "conclusion": {
+    "status": "pass",
+    "all_requested_images_viewed": true,
+    "summary": "Đã xem đủ 20/20 trang thuộc 3 PDF và đủ 8/8 tranh AI qua 7 ảnh review. Không phát hiện lỗi trực quan cần sửa. Không nghe audio, không sửa nội dung hoặc đầu ra.",
+    "limitations": "Kết luận theo ảnh render được cung cấp; không bao gồm kiểm định audio."
+  }
+}

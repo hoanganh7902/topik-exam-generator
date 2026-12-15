@@ -1,0 +1,54 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "B1",
+  "cau": 25,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "B1",
+   "cau": 25,
+   "muc": "CHẶN",
+   "mo_ta": "Đoạn chung 25–26 dùng 수도관 trong 수도관을 고치기 때문입니다. Từ ngoài kho, báo cáo tra KRDICT ghi 고급, không hợp trần cấp 1–2 và không có giải nghĩa.",
+   "sua": "Thay bằng 수도를 고치기 때문입니다 (수도 trong vocab_final.tsv cấp 2); giữ dữ kiện thời gian và cốc riêng."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B1",
+  "cau": 26,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "B1",
+   "cau": 26,
+   "muc": "CHẶN",
+   "mo_ta": "Đoạn chung 25–26 dùng 수도관 trong 수도관을 고치기 때문입니다. Từ ngoài kho, báo cáo tra KRDICT ghi 고급, không hợp trần cấp 1–2 và không có giải nghĩa.",
+   "sua": "Thay bằng 수도를 고치기 때문입니다 (수도 trong vocab_final.tsv cấp 2); giữ dữ kiện thời gian và cốc riêng."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "F2",
+  "cau": 42,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "F2",
+   "cau": 42,
+   "muc": "CHẶN",
+   "mo_ta": "Bảng và phương án dùng các địa danh có thật `서울`, `부산`, `강릉`, `제주`, trái danh mục cấm của đề.",
+   "sua": "Thay bằng bốn tên địa điểm hư cấu hoặc nhãn trung tính như A도시, B도시, C도시, D도시; giữ nguyên quan hệ thời tiết và nhiệt độ để đáp án vẫn là ①."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 69,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 69,
+   "muc": "CHẶN",
+   "mo_ta": "Phương án ① ghép vào câu thành `같이 하면 힘든 일도 즐거울 수 있다는 생각했습니다`, sai kết cấu vì `-다는` phải bổ nghĩa cho danh từ có tiểu từ hoặc phải đổi thành `-다고 생각했습니다`.",
+   "sua": "Đổi câu sau chỗ trống thành `생각을 했습니다` để dùng `-다는 생각을 했습니다`, hoặc đổi các phương án sang dạng `-다고` và giữ `생각했습니다`."
+  }
+ }
+]

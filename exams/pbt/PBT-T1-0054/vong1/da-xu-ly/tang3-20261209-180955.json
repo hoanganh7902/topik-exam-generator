@@ -1,0 +1,157 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 8,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: 0049 C10: Gần như nguyên hội thoại mua hai vé và chỉ lên tàu số 3, chỉ đổi đích 시청 thành 다음 도시. Đổi tình huống, thông tin cần tìm và đáp án địa điểm. (A)",
+   "sua": "0049 C10: Gần như nguyên hội thoại mua hai vé và chỉ lên tàu số 3, chỉ đổi đích 시청 thành 다음 도시. Đổi tình huống, thông tin cần tìm và đáp án địa điểm. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 63,
+   "muc": "CHẶN",
+   "mo_ta": "Phương án đúng ② 다음 주 화요일 수업이 늦게 시작함을 알리려고 dùng danh từ hóa động từ -ㅁ (시작함을), cấu trúc văn viết ngoài ngữ pháp cấp 1–2. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi ② thành 다음 주 화요일 수업 시간을 알려 주려고."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B5",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Bản hiện tại đã sửa: 낮에는 구경해서 바쁠 것 같아요 không còn -느라; -아/어서 là sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu này nói quay lưng để bớt lo và hát to hơn; câu 49 đề 0052 nói đổi thói quen đọc sách. Giống lựa chọn liên từ không phải cùng ý nội dung. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh tiêu chuẩn điền chỗ trống, không phải nội dung sao chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh tiêu chuẩn điền chỗ trống, không phải nội dung sao chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh tiêu chuẩn điền chỗ trống, không phải nội dung sao chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 61,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh tiêu chuẩn điền chỗ trống, không phải nội dung sao chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh tiêu chuẩn điền chỗ trống, không phải nội dung sao chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 đối lập trực tiếp với 이야기를 모두 알 필요는 없습니다; nhiễu sai do dữ kiện, không cần đổi. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh tiêu chuẩn điền chỗ trống, không phải nội dung sao chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 69,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh tiêu chuẩn điền chỗ trống, không phải nội dung sao chép giáo trình. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-09",
+  "ket_luan": "không đạt"
+ }
+}

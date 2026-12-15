@@ -1,0 +1,17 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"A2","cau":8,"muc":"CẢNH BÁO","mo_ta":"Lời đọc \"바퀴에 바람이 없어요. / 여기에 놓으세요. 금방 넣어 드릴게요.\" không nhắc 자전거; phương án ② 주유소 cũng là nơi bơm hơi bánh xe, chỉ còn \"놓으세요\" để loại. Ngoài ra \"바람이 없어요\" gượng (tự nhiên: 바람이 빠졌어요), từ 바퀴 hơi cao.","sua":"Đổi phương án ② 주유소 thành nơi không liên quan tới bơm hơi (ví dụ 식당 hoặc 우체국), hoặc thêm chi tiết chỉ xe đạp vào lời đọc (ví dụ \"자전거 바퀴에 바람이 없어요\")."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":1,"quyet_dinh":"sửa","ly_do":"Cùng khuôn \"이 ○○은 언제 찾을 수 있어요/고쳐요?\" và đáp án gần như y hệt \"내일/모레 오후에 오세요\" với đề 0018 và 0019. Sửa: đổi câu hỏi và đáp án sang thông tin khác (ví dụ hỏi 몇 시에 문을 열어요? đáp 아홉 시에 열어요, hoặc hỏi nơi chốn), tránh cụm \"오후에 오세요\"."},
+  {"ma_muc":"J1","cau":1,"quyet_dinh":"sửa","ly_do":"Như mục trên (đề 0019 câu 2 là \"이 코트는 언제 찾을 수 있어요?\" gần trùng): cần đổi cả tình huống và đáp án, một lần sửa xử lý cả hai cảnh báo."},
+  {"ma_muc":"J1","cau":6,"quyet_dinh":"chấp nhận","ly_do":"Đề 0005 câu 5 là lời cảm ơn (도와주셔서 감사합니다), tình huống khác với lời xin lỗi vì để chờ; đáp \"아니에요, 괜찮아요\" là đáp chuẩn của cả hai chức năng, nội dung chỉ giống 0.05."},
+  {"ma_muc":"J1","cau":6,"quyet_dinh":"sửa","ly_do":"Đề 0016 câu 6 cũng là lời xin lỗi (늦었어요/죄송해요) với đáp án trùng \"아니에요, 괜찮아요\", cùng chức năng và cùng đáp. Sửa: đổi tình huống xin lỗi khác (ví dụ làm đổ nước: \"죄송해요. 물을 쏟았어요.\") hoặc đổi chức năng đáp án."},
+  {"ma_muc":"D5","cau":7,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. Ba nhiễu 학교, 서점, 식당 cùng kiểu B3 nhưng đều sai xác định được (không có nội dung tương ứng với xe buýt/số tuyến), không tạo đáp án thứ hai."},
+  {"ma_muc":"D5","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. 서점, 시장, 극장 đều sai rõ so với \"머리가 아파요. 약 있어요?\"; chất lượng nhiễu đủ, không có đáp án thứ hai."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Đề 0002 câu 11: chủ đề 음식 nhưng nội dung khác hẳn (món cụ thể, nội dung giống 0.19); đây là câu hỏi phạm trù nên trùng phạm trù ở mức thấp là chấp nhận được."},
+  {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Đề 0009 câu 14 (\"저는 김밥을 좋아해요. 저는 라면을 자주 먹어요\") cùng khuôn: hai người nói món ưa thích, đáp 음식, nội dung giống 0.28. Sửa: đổi phạm trù (ví dụ 취미/운동: \"저는 수영을 좋아해요. / 저는 축구를 자주 해요.\") và đổi phương án cho phù hợp."},
+  {"ma_muc":"J1","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Đề 0001 câu 13 chỉ hỏi ngày sinh (팔월 이십 일); câu này là tình huống mời sinh nhật, mang cake, nội dung giống 0.16. Khác tình huống, chỉ trùng đáp án phạm trù 생일."},
+  {"ma_muc":"D5","cau":21,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. Ba nhiễu đều C5 nhưng đổi ba dữ kiện khác nhau (giá, thời gian đi bộ, thời điểm dọn), mỗi cái sai xác định được với lời đọc; không có đáp án thứ hai."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

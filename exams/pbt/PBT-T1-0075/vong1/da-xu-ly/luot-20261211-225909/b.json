@@ -1,0 +1,372 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A7",
+      "cau": 58,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Câu (가) '그 말보다 가벼워서 편하다는 말이 좋습니다' hơi lửng: trước đó chỉ có lời khen '색이 예뻐요', chưa có người nói lời thứ hai để đối chiếu tự nhiên.",
+      "sua": "Có thể viết đơn giản hơn: '그러나 저는 예쁜 색보다 가볍고 편한 가방이 더 좋습니다.'"
+    },
+    {
+      "ma_muc": "F6",
+      "cau": 59,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn '책장 아래에 튼튼한 상자를 놓고 밟고 올라가게 했습니다' khuyến khích trẻ nhỏ đứng lên hộp để với giá sách cao, có nguy cơ ngã hoặc làm đổ giá.",
+      "sua": "Dùng cách an toàn, chẳng hạn chuyển sách của trẻ nhỏ xuống ngăn thấp: '그 문제 때문에 작은 아이가 보는 책은 아래 칸에 놓았습니다.'"
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 63,
+      "muc": "CHẶN",
+      "mo_ta": "Trong nội dung thư, '시간은 오전 10시로 같습니다' dùng cấu trúc 'N(으)로 같습니다' sai/gượng rõ.",
+      "sua": "Sửa thành '시간은 전과 같이 오전 10시입니다.'; giữ nguyên câu lệnh chuẩn của câu 63."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 69,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm '국 맛은 고향과 조금 달랐지만' so sánh vị canh với quê hương, hai vế không cùng phạm trù và không tự nhiên.",
+      "sua": "Sửa thành '국 맛은 고향에서 먹던 맛과 조금 달랐지만' hoặc một cách so sánh trực tiếp với vị canh ở quê."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "D5",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba phương án sai thuộc ba trường nghĩa khác nhau (giá, khối lượng, màu sắc) và đều sai xác định được; việc cùng mang nhãn B4 không tạo phương án thứ hai."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Các nhiễu thời gian, thời tiết và quốc gia khác nhau về nghĩa; chỉ 모양 phù hợp với 동그랗습니다 nên đáp án không bị lộ do nhãn chiến lược."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 46,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba nhiễu nói ba mong muốn/hành động khác nhau (gọi điện, ăn nhanh, mua điện thoại); cùng nhãn D5 nhưng không trùng nghĩa và đều sai rõ."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 47,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu hồi tưởng '-던' trong '다니던 길' vượt trần cấp 1–2 theo gói; đổi sang cách trực tiếp như '항상 가는 길에서는 보지 못한 꽃과 가게를 볼 수 있습니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 48,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc trích dẫn '-다고 생각하다' ở phương án đúng vượt trần; có thể giữ nghĩa bằng '저는 모를 때 물어보는 것이 좋습니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu hỏi gián tiếp '-었는지' trong '어디에 놓았는지 잊어버렸습니다' vượt trần; đổi thành hai câu đơn, ví dụ '우산을 어디에 놓았습니까? 저는 그것을 잊어버렸습니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu '-아/어 놓다' trong '이름만 써 놓으면' vượt trần; thay bằng '이름만 쓰면' mà không đổi logic."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng điền ㉠, không phải nội dung câu chép từ giáo trình; không được đổi câu lệnh cố định."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 50 dùng chung đoạn có '-었는지' vượt trần; cần sửa đoạn chung như ở quyết định câu 49 và duyệt lại cả cặp 49–50."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 50 dùng chung '이름만 써 놓으면'; thay bằng '이름만 쓰면' để bỏ '-아/어 놓다'."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 51,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu '-고 나다' trong '먹고 난 뒤에는' vượt trần; thay bằng '음식을 먹은 후에는 깨끗하게 정리해야 합니다.'"
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng là câu lệnh chuẩn của dạng điền ㉠, không phải văn bản nội dung có bản quyền; phải giữ nguyên."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 52 dùng chung đoạn có '먹고 난 뒤에는'; thay bằng '음식을 먹은 후에는' để bỏ mẫu '-고 나다'."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'-인지' bị bắt trong chính câu lệnh chuẩn '무엇에 대한 내용인지 맞는 것을 고르십시오.'; câu lệnh này bất biến theo design-guide nên không sửa."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu '-자' trong '영화가 시작되자' vượt trần; thay bằng '영화가 시작된 후에는 이야기에 빠질 수 있었습니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu '-며' trong '좋아하는 장면을 생각하며' vượt trần; đổi thành '좋아하는 장면을 생각하고 오래 앉아 있었습니다.'"
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của dạng điền ㉠, không phải nội dung câu; phải giữ nguyên."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 54 dùng chung đoạn có '-자'; thay '영화가 시작되자' bằng cách cấp 1–2 như '영화가 시작된 후에는'."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 54 dùng chung đoạn có '-며'; thay '생각하며' bằng '생각하고'."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba nhiễu lần lượt đổi việc bạn đến, thời điểm về và kế hoạch lần sau; khác nhau về nghĩa dù cùng nhãn C3, và đều bị văn bản bác bỏ trực tiếp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu hỏi gián tiếp '-었는지' trong '언제 얼마에 샀는지 압니다' vượt trần; rút thành '영수증을 보면 산 날짜와 가격을 압니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu khả năng '-(으)ㄹ 수 있다' là mẫu cơ bản cấp 1–2 và được dùng quen thuộc trong TOPIK I; cảnh báo quyển 5 là nhiễu phân tích, không cần bỏ riêng mẫu này."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu hỏi gián tiếp '-는지' trong '언제까지 바꿀 수 있는지 물어보는' vượt trần; đổi thành '물건을 살 때 교환 기간을 물어보는 것이 좋습니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "sửa",
+      "ly_do": "Liên kết '-으므로' vượt trần; tách thành '선물을 받은 사람은 산 날을 모를 수 있습니다. 그래서 주는 사람이 알려 주면 편리합니다.'"
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của dạng điền ㉠, không phải nội dung chép; giữ nguyên theo design-guide."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 56 dùng chung đoạn có '-었는지'; thay bằng câu trực tiếp '영수증을 보면 산 날짜와 가격을 압니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'-(으)ㄹ 수 있다' là ngữ pháp khả năng cơ bản cấp 1–2; không vượt trình độ của người học TOPIK I trong ngữ cảnh này."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 56 dùng chung đoạn có câu hỏi gián tiếp '-는지'; đổi sang cụm danh từ trực tiếp '교환 기간을 물어보는 것이 좋습니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 56 dùng chung '-으므로' vượt trần; tách câu và nối bằng '그래서' như ở câu 55."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "sửa",
+      "ly_do": "Từ/mẫu '언제든' ở phương án ③ vượt trần; thay bằng nhiễu đơn giản và vẫn sai rõ, chẳng hạn '사용한 물건도 쉽게 바꿀 수 있습니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 58,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu trích dẫn '-다는' vượt trần và câu hiện cũng hơi lửng; đổi (가) thành câu trực tiếp như '그러나 저는 예쁜 색보다 가볍고 편한 가방이 더 좋습니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu '-고 나면' vượt trần; thay '아이들이 책을 보고 나면' bằng '아이들이 책을 다 본 후에는' hoặc câu cấp 1–2 tương đương."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu sai khiến '-게 하다' vượt trần, đồng thời giải pháp đứng lên hộp không an toàn; đổi thành chuyển sách của trẻ nhỏ xuống ngăn thấp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 60,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 60 dùng chung đoạn có '-고 나면'; thay bằng '책을 다 본 후에는' và duyệt lại cả cặp 59–60."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 60,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 60 dùng chung câu sai khiến '-게 하다'; sửa đoạn theo giải pháp an toàn, dùng câu trực tiếp cấp 1–2."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ③ sai do hộp được dùng làm chỗ đứng chứ không phải chỗ đựng sách; '모두' không phải dấu hiệu duy nhất làm lộ đáp án."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu nối '-자' trong '표를 보여 주자' vượt trần; tách thành '직원에게 표를 보여 주었습니다. 직원은 다음 손님 뒤에 제 일을 해 주었습니다.'"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc '-다는 것을' vượt trần; đổi thành hai câu trực tiếp, ví dụ '작은 일에서도 생활 방법은 다릅니다. 그것을 알게 되었습니다.'"
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "② sai vì đoạn đã nêu lợi ích cụ thể của 번호표; dù có '전혀', các phương án ① và ④ cũng phủ định rõ cảm nhận hiện tại nên từ tuyệt đối không một mình làm lộ ③."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng điền ㉠, không phải nội dung câu chép từ giáo trình."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 62 dùng chung đoạn có '-자'; tách thành hai câu trực tiếp như ở quyết định câu 61."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 62 dùng chung '-다는 것을' vượt trần; thay bằng hai câu trực tiếp cấp 1–2."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba nhiễu kiểm ba chi tiết khác nhau (cách xếp hàng ở quê, việc nhân viên xử lý, thái độ hiện tại); cùng nhãn C3 nhưng nghĩa đa dạng và sai rõ."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'-었는지' nằm trong câu lệnh chuẩn '왜 윗글을 썼는지 맞는 것을 고르십시오.'; theo design-guide câu lệnh cố định không được sửa."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba nhiễu nêu ba mục đích khác nhau (tìm người xây phòng, bán món ăn, đổi giờ); cùng nhãn E1 nhưng không trùng nghĩa và đều bị thư bác bỏ."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "① sai do trường chuẩn bị nguyên liệu, không chỉ vì có '모두'; các phương án còn lại cũng có dữ kiện giờ và địa điểm rõ, nên từ tuyệt đối không làm lộ ②."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu '-며' trong '운동하며 조금씩 마시는' vượt trần; thay bằng '운동하는 동안 조금씩 마시는 것이 좋습니다.'"
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của dạng điền ㉠; không phải nội dung có bản quyền và phải giữ nguyên."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 66 dùng chung đoạn có '-며'; thay '운동하며' bằng '운동하는 동안' hoặc cấu trúc cấp 1–2 tương đương."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo chỉ bắt câu lệnh chuẩn của dạng điền ㉠, không bắt nội dung đoạn văn; giữ nguyên câu lệnh theo design-guide."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Mẫu '-며' trong '국을 끓이며' vượt trần; thay bằng '국을 끓이는 동안 한 시간 통화했습니다.'"
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của dạng điền ㉠, không phải nội dung câu; không đổi câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 70 dùng chung đoạn có '-며'; thay '국을 끓이며' bằng '국을 끓이는 동안'."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc '-라는' trong phương án đúng '혼자라는 느낌이 덜했습니다' vượt trần; thay bằng '저는 어머니와 통화해서 덜 외로웠습니다.'"
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba nhiễu kiểm ba ý khác nhau (sống cùng mẹ, thái độ muốn kết thúc cuộc gọi, ký ức về vị canh); cùng nhãn C3 nhưng không trùng nghĩa."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "③ sai vì người kể nói rõ nhớ vị canh ở quê; bỏ '전혀' thì mệnh đề vẫn sai, nên từ tuyệt đối không phải tín hiệu duy nhất làm lộ ④."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

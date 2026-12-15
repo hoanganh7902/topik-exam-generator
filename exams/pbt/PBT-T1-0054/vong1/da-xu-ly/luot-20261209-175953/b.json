@@ -1,0 +1,431 @@
+{
+  "da_kiem": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "loi": [
+    {
+      "ma_muc": "A2",
+      "cau": 34,
+      "muc": "CHẶN",
+      "mo_ta": "교실을 나옵니다 và 교실에서 나옵니다 đều chuẩn (rời phòng học/đi ra từ phòng học).",
+      "sua": "Thay ② 를 bằng trợ từ sai rõ."
+    },
+    {
+      "ma_muc": "D7",
+      "cau": 36,
+      "muc": "CHẶN",
+      "mo_ta": "보기 ngay trước đã cho 노래를 부릅니다; câu36 kiểm y nguyên kết hợp 노래를 ( ).",
+      "sua": "Đổi nội dung 보기 hoặc câu36 để không cho sẵn đáp án."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 55,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "배우면서 cũng bảo vệ được: học nhiều từ một lần nhưng dùng từng ít thường xuyên; học và dùng không đồng nhất.",
+      "sua": "Thay ① bằng kết cấu sai rõ hoặc dùng cùng động từ ở hai vế."
+    },
+    {
+      "ma_muc": "A2",
+      "cau": 61,
+      "muc": "CHẶN",
+      "mo_ta": "④ 그래서 đúng quan hệ đóng vai người khác nên nói thoải mái; ③ 그런데 nối đổi kết quả cũng có thể, không duy nhất.",
+      "sua": "Thay ④ bằng liên từ sai rõ; hoặc đặt 그래서 là đáp án và loại 그런데."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0034 câu 32: Chung ngày nghỉ nhưng khác các thứ cụ thể; bài ngày trong tuần sơ cấp chỉ trùng khuôn."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0025 câu 32: Chung nhận biết chiều cao nhưng khác quan hệ người được so sánh; chưa đủ trùng tình huống."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0027 câu 32: Chung nhận biết chiều cao nhưng khác quan hệ người được so sánh; chưa đủ trùng tình huống."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 33,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0015 câu 33: Chung vị trí cơ sở nhưng khác dữ kiện; chỉ trùng khuôn chủ đề sơ cấp."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 37,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ tuyệt đối nằm trong mệnh đề có thể đối chiếu và bác bỏ bằng văn bản; không tự tạo đáp án thứ hai."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 44,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ tuyệt đối nằm trong mệnh đề có thể đối chiếu và bác bỏ bằng văn bản; không tự tạo đáp án thứ hai."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 47,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ tuyệt đối nằm trong mệnh đề có thể đối chiếu và bác bỏ bằng văn bản; không tự tạo đáp án thứ hai."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 48,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đây là trích dẫn/nhượng bộ -다고 thực sự, không phải từ cố định 그렇다고. Vượt cấu trúc sơ cấp theo trần dự án; đổi 잘 못해도 많이 말하는 것이 좋다고 생각합니다 thành 잘 못해도 많이 말해야 합니다."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 노래 수업에서 제 소리가 작다는 말을 들었습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 선생님은 모두 뒤를 보고 노래하게 하셨습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0052 câu 49: Giảm sợ khi hát khác cách đọc sách; chỉ chung 그래서."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 노래 수업에서 제 소리가 작다는 말을 들었습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 선생님은 모두 뒤를 보고 노래하게 하셨습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ xuất hiện trong câu lệnh chuẩn; không phải ngữ pháp đo hay nội dung khiến người học phải giải thêm."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "열자 là đuôi -(으)자 kết quả tức thì thật, khác từ nối 그러자. Viết 연습 날 제가 문을 늦게 열어서 주인공이 못 들어왔습니다."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉠ 제 일도 중요하다는 것을 알았습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 작은 일도 잘해야 한다고 느꼈습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "열자 là đuôi -(으)자 kết quả tức thì thật, khác từ nối 그러자. Viết 연습 날 제가 문을 늦게 열어서 주인공이 못 들어왔습니다."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉠ 제 일도 중요하다는 것을 알았습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 작은 일도 잘해야 한다고 느꼈습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 오늘 배운 말로 어제 있었던 일을 이야기하는 것도 좋은; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 어제 있었던 일 → 어제 한 일."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 오늘 배운 말로 어제 있었던 일을 이야기하는 것도 좋은; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 어제 있었던 일 → 어제 한 일."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 58,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: (다) 그래서 선생님께 그 뒤에 무슨 일이 있었는지 물; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 58,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: (라) 선생님은 정해진 답이 없으니 제가 직접 써 보게; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉠ 직원은 상자가 너무 얇아서 컵이 깨질 수 있다는 설; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 60,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉠ 직원은 상자가 너무 얇아서 컵이 깨질 수 있다는 설; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 60,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 친구는 제가 보낸 컵을 깨지지 않은 채 받았습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 깨지지 않은 채 받았습니다 → 받았고 컵은 깨지지 않았습니다."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 잘못 말할까 봐 입이 열리지 않았습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 잘못 말할까 봐 입이 열리지 않았습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ xuất hiện trong câu lệnh chuẩn; không phải ngữ pháp đo hay nội dung khiến người học phải giải thêm."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0050 câu 63: Dời giờ học khác sơn ghế, bát ăn, phòng đọc, cắt điện; 1.00 trùng câu lệnh chuẩn."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0051 câu 63: Dời giờ học khác sơn ghế, bát ăn, phòng đọc, cắt điện; 1.00 trùng câu lệnh chuẩn."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0052 câu 63: Dời giờ học khác sơn ghế, bát ăn, phòng đọc, cắt điện; 1.00 trùng câu lệnh chuẩn."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0053 câu 63: Dời giờ học khác sơn ghế, bát ăn, phòng đọc, cắt điện; 1.00 trùng câu lệnh chuẩn."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0050 câu 64: Chậm giờ học một tiếng khác các dữ kiện đề đối chiếu; chỉ chung câu lệnh."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0051 câu 64: Chậm giờ học một tiếng khác các dữ kiện đề đối chiếu; chỉ chung câu lệnh."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0052 câu 64: Chậm giờ học một tiếng khác các dữ kiện đề đối chiếu; chỉ chung câu lệnh."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "PBT-T1-0053 câu 64: Chậm giờ học một tiếng khác các dữ kiện đề đối chiếu; chỉ chung câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 이야기를 모두 알아야 한다는 뜻은 아닙니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 나오는 사람이 누구인지나 언제의 이야기인지만 알아도 이; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 이야기를 모두 알아야 한다는 뜻은 아닙니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 나오는 사람이 누구인지나 언제의 이야기인지만 알아도 이; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ tuyệt đối nằm trong mệnh đề có thể đối chiếu và bác bỏ bằng văn bản; không tự tạo đáp án thứ hai."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 편지는 길게 써야 마음이 전해진다고 생각하기 쉽습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 예를 들어 함께 걷던 길이나 나누어 먹던 음식에 대해 ; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 걷던 길이나 나누어 먹던 음식 → 걸은 길이나 나누어 먹은 음식."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 편지는 길게 써야 마음이 전해진다고 생각하기 쉽습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 예를 들어 함께 걷던 길이나 나누어 먹던 음식에 대해 ; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 걷던 길이나 나누어 먹던 음식 → 걸은 길이나 나누어 먹은 음식."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 저는 어릴 때 배우던 피아노를 그만두었습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 배우던 피아노 → 배운 피아노."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉠ 잘하지 못해도 음악을 할 수 있다는 것을 느꼈습니다; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của bài thi, không phải nội dung tự soạn; phải giữ nguyên câu lệnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: 저는 어릴 때 배우던 피아노를 그만두었습니다.; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện. Đề xuất cụ thể: 배우던 피아노 → 배운 피아노."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc thực sự xuất hiện trong nội dung và vượt trần theo bảng ngữ pháp dự án: ㉠ 잘하지 못해도 음악을 할 수 있다는 것을 느꼈습니다; viết lại bằng câu đơn/-고/-아서, giữ nguyên dữ kiện."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

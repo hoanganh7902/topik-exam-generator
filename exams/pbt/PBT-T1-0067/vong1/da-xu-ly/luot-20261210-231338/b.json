@@ -1,0 +1,82 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 51,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm hoàn chỉnh `두꺼운 옷과 얇은 옷을 사이가 넓게 놓으십시오` sai cấu trúc: sau tân ngữ `옷을`, `사이가 넓게` không kết hợp tự nhiên với `놓으십시오`.",
+      "sua": "Đổi phương án đúng ④ từ `사이가 넓게` thành `서로 멀리`, để câu hoàn chỉnh là `두꺼운 옷과 얇은 옷을 서로 멀리 놓으십시오`."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 63,
+      "muc": "CHẶN",
+      "mo_ta": "Dòng trong bảng `수업 시간은 오후 3시로 같습니다` dùng `같다` sai cấu trúc và không tự nhiên. Lỗi này cũng ảnh hưởng dữ kiện dùng cho câu 64.",
+      "sua": "Đổi dòng đó thành `수업 시간은 그대로 오후 3시입니다`."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`㉠에 들어갈 말로 가장 알맞은 것을 고르십시오` là câu lệnh chuẩn của dạng điền chỗ trống, không phải nội dung câu bị chép; cần giữ nguyên để đúng mẫu đề."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống. Cảnh báo trùng không áp dụng cho câu lệnh; lỗi riêng trong thân câu 51 đã được ghi ở `loi`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu `-는지` nằm trong câu lệnh chuẩn hướng dẫn thí sinh, không phải mẫu ngữ pháp được đo trong đoạn văn hay phương án; không đổi câu lệnh chuẩn vì chính mẫu ngữ pháp của câu lệnh."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`㉠에 들어갈 말로 가장 알맞은 것을 고르십시오` là câu lệnh chuẩn của dạng bài, việc lặp lại là chủ ý của cấu trúc đề."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đoạn bị báo là câu lệnh chuẩn, không phải tình huống hay nội dung đo; phải giữ nguyên theo mẫu TOPIK."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc của dạng chọn từ điền chỗ trống, nên trùng với các câu cùng dạng không phải lỗi chép nội dung."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu `-었는지` thuộc câu lệnh chuẩn hỏi mục đích văn bản, không phải ngữ pháp trong phần nội dung dành để đo trình độ; giữ nguyên câu lệnh. Lỗi riêng trong chữ của bảng đã được ghi ở `loi`."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cụm được báo là câu lệnh chuẩn của dạng điền chỗ trống và cần lặp thống nhất giữa các nhóm câu."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn, không phải nội dung đề được sao chép; không nên viết lại câu lệnh theo từng tình huống."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`㉠에 들어갈 말로 가장 알맞은 것을 고르십시오` là công thức hướng dẫn chuẩn và phải giữ nhất quán; cảnh báo trùng không tạo lỗi chất lượng câu 69."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

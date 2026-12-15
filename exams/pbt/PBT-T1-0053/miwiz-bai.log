@@ -1,0 +1,55 @@
+
+Running 1 test using 1 worker
+
+(node:25433) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Đăng nhập thành công
+✓ Đã thêm 2 tệp đính kèm (0 → 2/10)
+URL sau khi lưu: https://miwiz.net/pbt-t1-0053-de-tham-khao-so-53-hangugeoneungryeogsiheom-topik-i-56470
+✓ Bài học hiển thị PDF (có khung vẽ PDF, có nút Tải về ở trang sửa)
+Tài liệu đính kèm: Thêm file (2/10)
+Link bài học: https://miwiz.net/pbt-t1-0053-de-tham-khao-so-53-hangugeoneungryeogsiheom-topik-i-56470
+  ✓  1 [chromium] › tests/lesson-pdf-create.spec.ts:69:1 › tạo bài học từ PDF (41.8s)
+
+  1 passed (43.0s)
+
+Running 1 test using 1 worker
+
+(node:25672) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Đăng nhập thành công
+Đã gắn bộ thẻ: [PBT-T1-0053] Đề tham khảo số 53 - Nghe - 한국어능력시험 TOPIK I | URL: https://miwiz.net/pbt-t1-0053-de-tham-khao-so-53-hangugeoneungryeogsiheom-topik-i-56470
+  ✓  1 [chromium] › tests/lesson-create.spec.ts:57:1 › tạo bài học (22.6s)
+
+  1 passed (23.1s)
+
+Running 1 test using 1 worker
+
+(node:25724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Đăng nhập thành công
+Chế độ hiển thị hiện tại: Công khai | bộ thẻ liên quan: 1
+  ✓  1 [chromium] › tests/lesson-visibility.spec.ts:9:1 › đặt chế độ hiển thị bài học (23.4s)
+
+  1 passed (23.9s)
+
+Running 1 test using 1 worker
+
+(node:25858) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Đăng nhập thành công
+Đã gắn bộ thẻ: [PBT-T1-0053] Đề tham khảo số 53 - Đọc - 한국어능력시험 TOPIK I | URL: https://miwiz.net/pbt-t1-0053-de-tham-khao-so-53-hangugeoneungryeogsiheom-topik-i-56470
+  ✓  1 [chromium] › tests/lesson-create.spec.ts:57:1 › tạo bài học (23.0s)
+
+  1 passed (23.6s)
+
+Running 1 test using 1 worker
+
+(node:26133) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Đăng nhập thành công
+Chế độ hiển thị hiện tại: Công khai | bộ thẻ liên quan: 2
+  ✓  1 [chromium] › tests/lesson-visibility.spec.ts:9:1 › đặt chế độ hiển thị bài học (24.4s)
+
+  1 passed (25.0s)
+Bài: https://miwiz.net/pbt-t1-0053-de-tham-khao-so-53-hangugeoneungryeogsiheom-topik-i-56470

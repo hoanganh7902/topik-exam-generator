@@ -1,0 +1,31 @@
+
+Running 1 test using 1 worker
+
+(node:41831) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/1] [chromium] › tests/deck-exam-fix-questions.spec.ts:17:1 › sửa câu hỏi thẻ đề thi
+[chromium] › tests/deck-exam-fix-questions.spec.ts:17:1 › sửa câu hỏi thẻ đề thi
+✓ Đăng nhập thành công
+
+  ✓ Đã sửa câu hỏi thẻ 31
+
+  ✓ Đã sửa câu hỏi thẻ 32
+
+  ✓ Đã sửa câu hỏi thẻ 33
+
+  ✓ Đã sửa câu hỏi thẻ 34
+
+  ✓ Đã sửa câu hỏi thẻ 35
+
+  ✓ Đã sửa câu hỏi thẻ 36
+
+  ✓ Đã sửa câu hỏi thẻ 37
+
+  ✓ Đã sửa câu hỏi thẻ 38
+
+  ✓ Đã sửa câu hỏi thẻ 39
+
+✅ Đã xử lý 9 thẻ
+
+  1 passed (1.1m)

@@ -1,0 +1,31 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A5","cau":53,"muc":"CHẶN","mo_ta":"Câu cuối đoạn 53-54 \"내일은 일찍 자서 버스에서 졸지 않고 싶습니다\": \"-지 않고 싶다\" không tự nhiên/sai, dạy cách nói sai; 졸다 cũng nghi vượt cấp 1-2.","sua":"Đổi thành \"내일은 일찍 자려고 합니다.\" (hoặc \"내일은 일찍 자고 싶습니다.\")."},
+  {"ma_muc":"B5","cau":53,"muc":"CHẶN","mo_ta":"Đáp án \"자다가\" dùng mẫu -다가 (xuất hiện đầu ở quyển 3), vượt cấp 1-2, đồng thời là đáp án của chỗ trống.","sua":"Đổi ㉠ thành dạng cấp 1-2: \"버스에서 자서 내릴 곳을 지나갔습니다\"; phương án ① 자려고 ② 자면 ③ 자서 ④ 자지만, đáp án ③ vẫn duy nhất; sửa nhãn nhiễu và đáp án khớp."},
+  {"ma_muc":"B5","cau":51,"muc":"CHẶN","mo_ta":"\"다른 돈도 내는지 물어봐야 합니다\": mẫu -는지 vượt cấp 1-2 (đoạn dùng chung 51-52).","sua":"Đổi câu cuối thành \"마지막으로 한 달 방값 말고 다른 돈을 내야 하면 꼭 물어봐야 합니다.\" hoặc tương đương dùng -(으)면."},
+  {"ma_muc":"B1","cau":65,"muc":"CẢNH BÁO","mo_ta":"Đoạn 65-66: \"삼십 초쯤 문질러야 합니다\" (문지르다) vượt cấp 1-2; \"쯤\" cũng hơi cao.","sua":"Đổi thành \"비누를 써서 천천히 씻어야 합니다\" hoặc \"비누로 깨끗이 씻어야 합니다\"."},
+  {"ma_muc":"A3","cau":62,"muc":"CẢNH BÁO","mo_ta":"Phương án ④ \"다음 주에 한국어 책을 빌릴 것입니다\" so với đoạn \"다음 주에는 재미있는 이야기책을 또 빌리고 싶습니다\": 이야기책 có thể là sách tiếng Hàn nên người học giỏi có thể bảo vệ ④ (hai đáp án).","sua":"Đổi ④ thành phương án sai rõ, ví dụ \"저는 다음 주에 도서관에 가지 않을 것입니다.\""}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D5","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; nhiễu 나이, 날씨, 가족 đều sai rõ với \"오천 원/만 원\", chỉ dùng một chiến lược B1 nhưng không ảnh hưởng đáp án duy nhất."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Câu phạm trù \"giá\" ở cấp 1 vốn rất khuôn mẫu; nội dung cụ thể (sách, 오천 원/만 원) khác, điểm giống 0.60 chưa phải cùng ý rõ."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Như trên (điểm giống 0.60), dạng câu bắt buộc phải có phạm trù đơn giản."},
+  {"ma_muc":"F2","cau":33,"quyet_dinh":"chấp nhận","ly_do":"미국, 일본 là tên nước chung, không gây tranh cãi, chính là từ khóa cần để khái quát thành \"나라\"; không thông tin cá nhân hay thương hiệu."},
+  {"ma_muc":"F2","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Như trên cho 일본; thay bằng tên nước khác sẽ không giúp gì thêm."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Câu điền trợ từ 에서 là mẫu cơ bản, điểm giống 0.58 do khuôn câu; nội dung (공원, 운동) khác."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Như trên (0.63), trùng khuôn ngữ pháp chứ không cùng tình huống đáp án rõ ràng."},
+  {"ma_muc":"J1","cau":35,"quyet_dinh":"chấp nhận","ly_do":"Câu điền danh từ \"서점에서 책\" là cách kết hợp tự nhiên duy nhất ở cấp 1; chấp nhận được."},
+  {"ma_muc":"J1","cau":35,"quyet_dinh":"chấp nhận","ly_do":"Như trên (0.67), chấp nhận vì bị giới hạn từ vựng cấp 1-2."},
+  {"ma_muc":"J1","cau":39,"quyet_dinh":"chấp nhận","ly_do":"Điền trợ từ 에게 là mẫu cơ bản, điểm 0.60 do khuôn câu."},
+  {"ma_muc":"J1","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống thấp (0.46), nội dung bảng bảo tàng và chi tiết giờ/giá khác."},
+  {"ma_muc":"J1","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống thấp (0.45), chấp nhận."},
+  {"ma_muc":"B5","cau":51,"quyet_dinh":"sửa","ly_do":"Mẫu -는지 vượt cấp 2: đổi \"다른 돈도 내는지 물어봐야\" thành \"다른 돈을 내야 하면 꼭 물어봐야 합니다\"."},
+  {"ma_muc":"B5","cau":52,"quyet_dinh":"sửa","ly_do":"Cùng đoạn dùng chung với câu 51; sửa câu cuối đoạn như câu 51 là xử lý luôn."},
+  {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"Mẫu -다가 vượt cấp 2: đổi ㉠ thành \"자서\" (ví dụ ③ 자서), giữ nhiễu 자려고, 자면, 자지만."},
+  {"ma_muc":"D5","cau":63,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; nhiễu E1 đều sai rõ về mục đích."},
+  {"ma_muc":"D5","cau":64,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu C5 đổi địa điểm, màu, ngày đều sai xác định."},
+  {"ma_muc":"J1","cau":64,"quyet_dinh":"chấp nhận","ly_do":"Thông báo tìm đồ là tình huống phổ biến; chi tiết (노란 우산, 삼 층, 일 층 사무실) khác, điểm 0.58 chưa đủ cùng ý."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"chấp nhận","ly_do":"Điền liên từ 그리고 là dạng chuẩn; điểm 0.49 thấp, chủ đề rửa tay chỉ trùng khuôn."},
+  {"ma_muc":"J1","cau":66,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.48 thấp; nội dung câu hỏi khớp đoạn là dạng chuẩn."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

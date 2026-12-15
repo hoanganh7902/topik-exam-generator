@@ -1,0 +1,83 @@
+{
+  "exam": "PBT-T1-0067",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-10 17:01:06 UTC",
+  "reviewer": "Codex primary agent; actual view_image calls on all12 images and all21 rendered PDF pages",
+  "image_files": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40_table.png",
+    "41_table.png",
+    "42_table.png",
+    "63_table.png"
+  ],
+  "pdf_pages": {
+    "de-thi.pdf": [
+      "rendered/de-thi-01.png",
+      "rendered/de-thi-02.png",
+      "rendered/de-thi-03.png",
+      "rendered/de-thi-04.png",
+      "rendered/de-thi-05.png",
+      "rendered/de-thi-06.png",
+      "rendered/de-thi-07.png",
+      "rendered/de-thi-08.png",
+      "rendered/de-thi-09.png",
+      "rendered/de-thi-10.png",
+      "rendered/de-thi-11.png",
+      "rendered/de-thi-12.png",
+      "rendered/de-thi-13.png",
+      "rendered/de-thi-14.png",
+      "rendered/de-thi-15.png",
+      "rendered/de-thi-16.png"
+    ],
+    "dap-an.pdf": [
+      "rendered/dap-an-1.png"
+    ],
+    "script-nghe.pdf": [
+      "rendered/script-nghe-1.png",
+      "rendered/script-nghe-2.png",
+      "rendered/script-nghe-3.png",
+      "rendered/script-nghe-4.png"
+    ]
+  },
+  "checks": {
+    "images15": "Only option3 shows umbrella in use overhead, consistent with present-tense voice; folded umbrellas, empty hands and porch excluded.",
+    "images16": "Only option4 moves large box onto smaller. Option1 reversed sizes, option2 side by side, option3 moving small box away. All visible and correctly ordered.",
+    "text_images": "All four text images compared with exact layers; hat class Thursday14–16, fees5000, alteration4000/1000/3000, bus06:30–21:00 every30min fares1200/600, classroom tomorrow Friday floor1 with unchanged15:00. No clipping.",
+    "pdf": "All21 pages actually viewed: Korean glyphs, images, options and numbers readable, questions1–70 complete, no overlapping/cropped content or author-metadata leakage.",
+    "answer_pdf": "All70 answers/points machine M10 verified and table visually legible.",
+    "script_pdf": "All4pages viewed including corrected umbrella15, box16, medicine18, expanded topic27 and shared27–28.",
+    "export": "All3 export PDFs SHA256 byte-identical to reviewed source."
+  },
+  "notes": [
+    "Some paired reading questions continue onto next page, with preceding passage and numbering preserved. Existing template; no content loss."
+  ],
+  "audio_limitations": "Machine M1/M2/M3 checks in bao-cao-vong2.md; no claim of full listening by ear or ASR.",
+  "hashes": {
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/de-nhap.md": "ac4871d295bc8d698fe46a0a49c4db8c899cd817726037570d43163dc1dcfd8c",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/15_1.png": "ba986c5f2c41bf3b909121a3975bdf180595effd089cfdf06bd99d4160643e97",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/15_2.png": "74dde356903545f5fc031457452a8f829e4e2e4d78ea28b0e1caaef142c67d56",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/15_3.png": "ff0d8016c880661e2136e6a3309860bd6665b0dc507643e2ca91353a7f45bd7d",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/15_4.png": "89a17867d367a21546fea197602724492a677de640005c75f3f73a9cfb34cd82",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/16_1.png": "fd635f1ab6f5b45110c3a7449772e24406786bdd59867403a3bb338931ac958e",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/16_2.png": "c02696350193c87ea28032a63fa5ff86914b1e333d10dcbfc9357f9fd77f3dbf",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/16_3.png": "4edc8cf2cfde1f0dff90ef6c2cc947bf03eb88e475b07c444de1d56ed91d67d6",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/16_4.png": "8ea36779cb9add18c959958c805b3e0f27d538356f9e6696aef3469941361abe",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/40_table.png": "218242ae2b9ba89e810059b2c34646bd7e09c25a9c6b860f528648c50e544931",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/41_table.png": "44d68299462098e2a0adda761ccc1a9442f2b9a039d28473f61805cea81f7694",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/42_table.png": "780c5fdc8f43c351e75f7986ae4f9937ebe95b2fb0ef57ee2d8f02570443eeab",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/images/63_table.png": "93738fb3f1884df2393dc06db33c84be519c7fa9030c61bcb401b1b15941ee07",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/pdf/dap-an.pdf": "af08a87542a6663ebe7cb8886ed8beb8b5037b2da1176a15f1816bc7d19b13fb",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/pdf/de-thi.pdf": "088780b7ae8a5f9c2d1c79ba5d3d3a0007d281f4b166f141202b3f9d889d51c2",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0067/pdf/script-nghe.pdf": "73616dc2f7712b5ff05da26f7df9250837f7da6b72b7bbefab91b20b190469ec",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0067/dap-an.pdf": "af08a87542a6663ebe7cb8886ed8beb8b5037b2da1176a15f1816bc7d19b13fb",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0067/de-thi.pdf": "088780b7ae8a5f9c2d1c79ba5d3d3a0007d281f4b166f141202b3f9d889d51c2",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0067/script-nghe.pdf": "73616dc2f7712b5ff05da26f7df9250837f7da6b72b7bbefab91b20b190469ec"
+  }
+}

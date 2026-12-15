@@ -1,0 +1,25 @@
+{
+  "exam": "PBT-T1-0069",
+  "status": "FAIL",
+  "checked_at_utc": "2026-12-10 17:28:32 UTC",
+  "viewed_images": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png"
+  ],
+  "issues": [
+    "15_1: one plate on table but unexpected second plate in hand; this weakens intended one-vs-two distractor. Recreate from existing approved script specifying only one plate being placed."
+  ],
+  "passing_checks": [
+    "15_2 cups instead of plates;15_3 carrying plates away;15_4 two plates together. Same blue shirt black trousers.",
+    "16_3 seated by door putting shoe on right foot with left already shod.16_1standing;16_2socks;16_4leftshoeoff/rightunshod. Same yellow shirt black trousers."
+  ],
+  "pdf_review": "Not yet started; will render final after assetrepair",
+  "content_changes": "Asset-onlyregen repeated same unwanted second plate. R2 clarifies q15_1 scene/action: exactly one plate in wholepicture and empty left hand; full4 fresh roles required before media. Originalsharedscene mentioned2plates and conflicted with distractor.",
+  "runner_tests": "14 ScheduledRunnerTests PASS including4 repair guards"
+}

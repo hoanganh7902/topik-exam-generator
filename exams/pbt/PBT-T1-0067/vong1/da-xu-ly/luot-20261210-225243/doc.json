@@ -1,0 +1,124 @@
+{
+  "da_kiem": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "H2",
+      "cau": 15,
+      "muc": "CHẶN",
+      "mo_ta": "Lời thoại nói 여자 sẽ mở ô ngay (지금 펼칠게요), nhưng tranh ① cũng cho thấy cô đang cầm ô gấp kín, còn tranh ③ cho thấy ô đã mở trên đầu. Hai trạng thái đều có thể khớp với lời hứa thực hiện ngay nên mô tả hiện tại chưa bảo đảm chỉ một tranh đúng.",
+      "sua": "Làm rõ trạng thái trong lời thoại hoặc tranh: nếu giữ đáp án ③, đổi câu đáp thành ‘네, 우산을 쓰고 있어요.’ và giữ tranh ③ là ô đã mở; chỉnh các tranh còn lại để không có trạng thái có thể khớp tương đương."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 27,
+      "muc": "CHẶN",
+      "mo_ta": "Trong đoạn dùng chung câu 27–28 có ‘자동차을 골랐어요’ và phương án câu 27, 28 cũng lặp ‘자동차을’. ‘자동차’ kết thúc bằng nguyên âm nên phải dùng tiểu từ tân ngữ ‘를’, không phải ‘을’.",
+      "sua": "Đổi mọi chỗ ‘자동차을’ trong đoạn chung và phương án thành ‘자동차를’."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 17,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhãn nhiễu không khớp định nghĩa: ② ‘흰색 신발을 가져올 겁니다’ trái với việc người bán nói chỉ còn màu xanh, nên là C3 chứ không phải C1; ③ ‘색깔이 마음에 안 듭니다’ trái với ‘파란색도 괜찮아요’, cũng là C3 chứ không phải C2; ④ việc người bán mua giày không được nhắc tới, phù hợp C4 hơn C3.",
+      "sua": "Sửa nhãn tương ứng thành ② C3, ③ C3, ④ C4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 18,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ở phương án ④, ‘남자는 저녁을 먹으러 나갑니다’ là hành động không được nhắc tới trong đoạn, không phải đảo chủ thể như nhãn C1.",
+      "sua": "Đổi nhãn nhiễu của phương án ④ từ C1 thành C4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 19,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Các phương án ①–③ đều thêm hành động không được đoạn xác nhận: người nam chờ xe buýt, người nữ mua khăn trên xe buýt, và người nam lấy khăn vào buổi sáng. Các nhãn C2/C3/C1 hiện tại không diễn tả đúng loại sai lệch; cả ba phù hợp C4 (thông tin không được nhắc tới).",
+      "sua": "Đổi nhãn nhiễu ①, ②, ③ thành C4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 20,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Phương án ① ‘꽃을 사러 갈 겁니다’ và ③ ‘여자는 색연필을 가져오지 않았습니다’ không được nhắc tới; chúng không mâu thuẫn trực tiếp với đoạn và cũng không phải gán nhầm chi tiết có thật cho nhân vật khác. Nhãn C3/C2 chưa khớp; C4 phù hợp hơn.",
+      "sua": "Đổi nhãn nhiễu của ① và ③ thành C4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 21,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① ‘여자는 오늘 아침에 전화를 했습니다’ không được nhắc tới nên là C4, không phải đảo chủ thể C1. ④ ‘여자는 오후에 외출할 겁니다’ trái với việc cô nói sẽ ở nhà dọn đồ, nên là C3 chứ không phải C1.",
+      "sua": "Đổi nhãn nhiễu ① thành C4 và ④ thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 22,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Phương án ④ ‘일기에 어려운 단어를 많이 써야 합니다’ không phải ý của người nói khác trong đoạn (D2); đoạn không nêu ai chủ trương viết từ khó. Đây là ý sai được gắn với chủ đề nhật ký, gần với D5 hơn.",
+      "sua": "Đổi nhãn nhiễu của phương án ④ từ D2 thành D5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 23,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Người nữ đồng ý rằng cửa hàng lớn có giá rẻ hơn; vì vậy phương án ③ ‘큰 가게의 물건은 작은 가게보다 비쌉니다’ trái với nội dung/quan điểm được nói ra, thuộc D3 chứ không phải D2 (ý của người nói khác).",
+      "sua": "Đổi nhãn nhiễu của phương án ③ từ D2 thành D3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 24,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Các phương án ① ‘여행 사진은 친구에게 주어야 합니다’, ② ‘사진을 찍기 전에 방을 치워야 합니다’, ③ ‘여행할 때 컴퓨터를 가져가고 싶습니다’ đều không phải chi tiết đã nêu (D1), ý của người nói khác (D2), hay điều trái với quan điểm người nữ (D3). Chúng là các ý suy diễn sai từ một vài từ khóa của đoạn, nên D5 phù hợp hơn.",
+      "sua": "Đổi nhãn nhiễu ①–③ thành D5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 25,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Phương án ② ‘새로 들어온 그림책을 소개하려고’ là mục đích cùng loại nhưng khác nội dung. E3 được định nghĩa là hệ quả/kết quả thay vì mục đích; ở đây không nêu hệ quả nào.",
+      "sua": "Đổi nhãn nhiễu của phương án ② từ E3 thành E1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 26,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Phương án ② ‘월요일에는 책을 빌릴 수 없습니다’ không được nhắc tới; đoạn chỉ đổi chỗ trả sách từ thứ Hai. Đây không phải đảo chủ thể như nhãn C1.",
+      "sua": "Đổi nhãn nhiễu của phương án ② từ C1 thành C4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 28,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Phương án ③ đổi vật người nữ mang đến từ quần áo thành sách, và ④ đổi ngày/giờ buổi họp từ sáng thứ Bảy đầu tháng sang chiều Chủ nhật. Cả hai là thay đổi đối tượng hoặc thời gian theo C5, không phải C1/C2 như nhãn hiện tại.",
+      "sua": "Đổi nhãn nhiễu ③ và ④ thành C5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 29,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Phương án ③ ‘강 옆에 있는 새 가게를 찾으려고’ và ④ ‘자전거를 타는 수업에 신청하려고’ đều là mục đích khác cùng chủ đề, không phải mục đích của nhân vật khác (E2) hay hệ quả thay vì mục đích (E3).",
+      "sua": "Đổi nhãn nhiễu ③ và ④ thành E1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 30,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① ‘여자는 자전거 한 대만 빌릴 겁니다’ trái với lời nữ cần hai xe, nên C3 chứ không phải C1. ② giờ mở cửa 8 giờ không được nói tới (đoạn chỉ nói có thể thuê từ 9 giờ), nên C4 chứ không phải C2. ④ nước miễn phí không được xác nhận; người nam còn khuyên tự mang nước, nên C4 phù hợp hơn C1.",
+      "sua": "Đổi nhãn nhiễu ① thành C3, ② và ④ thành C4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 45,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Phương án ④ ‘친구는 세수한 후에 글을 씁니다’ nêu trình tự không được đoạn nhắc tới; việc người bạn đọc từ khi rửa mặt không xác lập rằng họ viết sau đó. Đây không phải đảo chủ thể C1.",
+      "sua": "Đổi nhãn nhiễu của phương án ④ từ C1 thành C4."
+    },
+    {
+      "ma_muc": "D7",
+      "cau": 63,
+      "muc": "CHẶN",
+      "mo_ta": "Trong nhóm dùng chung thông báo, đáp án đúng câu 64 ‘내일 수업은 1층에서 합니다’ cho biết lớp sẽ chuyển tầng vào ngày mai. Chi tiết này gần như trực tiếp để lộ đáp án mục đích câu 63 ‘하루 동안 다른 교실을 쓰는 것을 알리려고’.",
+      "sua": "Đổi câu 64 sang một chi tiết khác của thông báo không nêu việc chuyển lớp (chẳng hạn giữ nguyên giờ học hoặc mang sách/vở), sao cho không xác nhận trực tiếp mục đích hỏi ở câu 63."
+    }
+  ]
+}

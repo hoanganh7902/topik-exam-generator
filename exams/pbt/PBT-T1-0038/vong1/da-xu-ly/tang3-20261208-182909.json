@@ -1,0 +1,133 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng mục sửa ở trên (trùng với đề 0034): đổi tình huống và phạm trù. (A)",
+   "sua": "Cùng mục sửa ở trên (trùng với đề 0034): đổi tình huống và phạm trù. (A)"
+  },
+  {
+   "ma_muc": "A10",
+   "cau": 69,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Chỗ trống ㉠ (câu 69): đáp án ② 그런데, nhưng ④ 그리고 cũng đọc được: '기분이 나빴습니다. 그리고 할아버지께서는 못 잡으셨지만 웃으셨습니다.' vì vế sau đã tự mang '지만'; đối lập không buộc phải dùng 그런데. [B nêu, người phân xử đồng ý]",
+   "sua": "Làm câu sau ㉠ chỉ hợp với đối lập, ví dụ '( ㉠ ) 할아버지께서는 웃으면서 \"괜찮아\"라고 말씀하셨습니다.' (bỏ '못 잡으셨지만'), để 그리고 mất tự nhiên rõ ràng."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Như trên: điểm giống 0.60 do cùng khuôn \"여기는 어디입니까\"; nội dung hội thoại (hát, tính điểm) đặc thù, đáp án 노래방 không đủ để coi là trùng ý. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Như trên: phạm trù vị là nội dung riêng của câu; trùng khuôn phương án (맛/값/시간/이름) là không tránh khỏi ở dạng câu này. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phạm trù \"키\" (chiều cao) qua cặp 커요/작아요 là chi tiết riêng; điểm 0.62 chỉ với 1 đề, phần lớn do khuôn \"동생은 ~?\" và danh sách phương án; sau khi sửa câu 12 sẽ bớt lặp mô-típ \"동생\" trong nhóm. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu điền trợ từ 에 (nơi đến) ở cấp 1-2 rất ít chỗ biến hóa; điểm giống 0.60 chỉ là cùng mẫu '도서관에 갔습니다' của bài tập trợ từ cơ bản, không phải cùng thông tin và đáp án đối với một câu cụ thể. Đoạn câu sau '책을 빌렸습니다' và nhiễu khác, không đáng viết lại. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 35,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cặp '더럽다' và '청소' là tổ hợp từ vựng cấp 1-2 gần như duy nhất cho chỗ trống này; điểm 0.62 gần ngưỡng, nhiễu (숙제, 요리, 공부) và câu dẫn đủ khác nên không phải câu trùng nội dung. Trần từ vựng làm giảm lựa chọn khác. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 70,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mục mềm (chất lượng nhiễu). Ba nhiễu cùng nhãn C3 nhưng mỗi nhiễu trái một chi tiết khác nhau của đoạn (졸렸지만, 못 잡으셨지만, câu cuối), sai xác định được, không có đáp án thứ hai. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-08",
+  "ket_luan": "không đạt"
+ }
+}

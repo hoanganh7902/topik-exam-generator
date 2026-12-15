@@ -1,0 +1,41 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {"ma_muc":"A2","cau":38,"muc":"CHẶN","mo_ta":"Trong '소리가 너무 작습니다. ( ) 들리지 않습니다.', ngoài khóa ④ 잘, lựa chọn ② 정말 tạo câu '정말 들리지 않습니다' đúng ngữ pháp và hợp ngữ cảnh âm thanh quá nhỏ đến mức không nghe được. Vì vậy người học có thể bảo vệ hai đáp án.","sua":"Đổi ② 정말 thành một từ không thể bổ nghĩa tự nhiên cho 들리지 않습니다 trong ngữ cảnh này; giữ ④ 잘 làm đáp án duy nhất và giải lại câu."},
+    {"ma_muc":"A5","cau":43,"muc":"CHẶN","mo_ta":"'비옷과 장화를 신고 물 위를 뜁니다' mô tả người chạy/nhảy trên mặt nước, sai nghĩa trong cảnh em bé chơi ngoài trời mưa và dễ dạy cách diễn đạt sai cho người học.","sua":"Đổi thành '비옷과 장화를 신고 밖에서 뛰어놉니다.' hoặc diễn đạt rõ em bé nhảy trong vũng nước; giữ phương án ④ khớp đoạn."},
+    {"ma_muc":"A2","cau":47,"muc":"CẢNH BÁO","mo_ta":"Đoạn văn nói '제 반 학생들의 생일' nhưng đáp án ② lại nói '친구들의 생일'. Người học không có căn cứ xác nhận tất cả học sinh cùng lớp là bạn của người kể, nên đáp án đúng chưa bám sát chủ thể.","sua":"Đổi ② thành '저는 같은 반 학생들의 생일을 기억하고 싶습니다.' hoặc sửa đoạn để xác nhận họ là bạn."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"J1","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Câu chỉ dùng hai ví dụ phổ thông '꽃은 빨갛습니다. 바다는 파란색입니다' để hỏi màu sắc. Mức giống 0,68 tự nó chưa chứng minh trùng câu hay trùng tình huống đặc thù; nội dung hiện tại tự giải được và không có câu chữ độc đáo đáng ngờ."},
+    {"ma_muc":"B5","cau":36,"quyet_dinh":"sửa","ly_do":"'기다렸다가' dùng liên kết -었다가 được báo bắt đầu quyển 3, vượt phạm vi cấp 1–2. Đổi ④ thành '기다리고' để được '조금 기다리고 마십니다', rồi kiểm lại ba nhiễu."},
+    {"ma_muc":"B5","cau":45,"quyet_dinh":"sửa","ly_do":"② '살고 계십니다' chứa -고 계시다 được báo ở quyển 3, dù là phương án sai vẫn là đầu vào người học cần đọc. Đổi ② thành '할머니는 저와 함께 삽니다.'; vẫn trái với '혼자 사셔서'."},
+    {"ma_muc":"B5","cau":47,"quyet_dinh":"sửa","ly_do":"'적어 놓고' chứa -어 놓다 được báo ở quyển 3. Đổi câu cuối thành '올해는 생일을 먼저 적고 꼭 축하해 주고 싶습니다.' để giữ ý."},
+    {"ma_muc":"B5","cau":48,"quyet_dinh":"sửa","ly_do":"'무엇을 봤는지 잘 모릅니다' dùng mệnh đề nghi vấn gián tiếp -는지 được báo ở quyển 3. Có thể đổi thành '집에 오면 본 곳이 잘 생각나지 않습니다.' và kiểm lại độ dễ của từ."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"Đoạn chung dùng lời rủ gián tiếp '우산을 같이 쓰자고 했습니다' (-자고, quyển 3). Đổi thành lời trực tiếp: '그때 모르는 학생이 제게 말했습니다. “우산을 같이 써요.”'"},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Câu 50 dùng cùng đoạn chung có '우산을 같이 쓰자고 했습니다' (-자고, quyển 3). Đổi thành '그때 모르는 학생이 제게 말했습니다. “우산을 같이 써요.”'; đáp án ② vẫn đúng."},
+    {"ma_muc":"B5","cau":52,"quyet_dinh":"sửa","ly_do":"Đáp án ② '공부하다가 편하게 쉬는 방법' dùng -다가 được báo ở quyển 3. Đổi thành '공부할 때 편하게 쉬는 방법'; vẫn tóm đúng đoạn."},
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"Đoạn chung dùng '처음이라' (-이라, báo quyển 3) để nối nguyên nhân. Đổi thành '처음이어서 모양을 예쁘게 만들지 못했습니다.'"},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Câu 54 đọc cùng đoạn có '처음이라' (-이라, quyển 3). Đổi thành '처음이어서 모양을 예쁘게 만들지 못했습니다.'"},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"② '접시를 만들자마자 집에 가져왔습니다' dùng -자마자 được báo ở quyển 4. Đổi thành '접시를 만든 날 바로 집에 가져왔습니다.'; vẫn sai vì cửa hàng gửi đĩa về sau."},
+    {"ma_muc":"B5","cau":55,"quyet_dinh":"sửa","ly_do":"Đoạn chung '냉장고에 무엇이 남아 있는지 확인하면' dùng -는지 được báo ở quyển 3. Đổi thành '장을 보기 전에 냉장고를 확인하세요. 그러면 같은 것을 또 사지 않습니다.' và giữ ㉠ trước câu mới."},
+    {"ma_muc":"J1","cau":55,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0,58 cho lời khuyên mua rau theo lượng cần dùng là thấp và chủ đề sinh hoạt chung; trong cảnh báo không có đoạn đối chiếu chứng minh sao chép cấu trúc hoặc câu chữ. Câu 55 hiện vẫn có liên từ ㉠ độc lập để giải."},
+    {"ma_muc":"B5","cau":56,"quyet_dinh":"sửa","ly_do":"Cùng đoạn chung với câu 55 chứa '무엇이 남아 있는지' (-는지, quyển 3). Đổi câu cuối đoạn thành '장을 보기 전에 냉장고를 확인하세요. 그러면 같은 것을 또 사지 않습니다.'"},
+    {"ma_muc":"B5","cau":56,"quyet_dinh":"sửa","ly_do":"④ '필요한 만큼' dùng -ㄴ 만큼 được báo quyển 4. Đổi thành '채소는 조금씩 사는 것이 좋습니다.'; vẫn đúng theo đoạn, còn các lựa chọn kia sai."},
+    {"ma_muc":"D6","cau":56,"quyet_dinh":"chấp nhận","ly_do":"③ '반드시 더 쌉니다' sai theo chi tiết đoạn '가격이 조금 비싸도'; từ 반드시 không tự tiết lộ ④ và không tạo lựa chọn đúng thứ hai. Đây là nhận xét nhỏ về chất lượng nhiễu."},
+    {"ma_muc":"B5","cau":57,"quyet_dinh":"sửa","ly_do":"(나) '사과를 자르다가 손을 다쳤습니다' dùng -다가 được báo quyển 3. Đổi thành '어제 부엌에서 사과를 잘랐습니다. 그때 손을 다쳤습니다.'; trình tự vẫn là (나)-(라)-(가)-(다)."},
+    {"ma_muc":"B5","cau":57,"quyet_dinh":"sửa","ly_do":"(다) '밴드를 붙이고 나니' dùng -고 나니 được báo quyển 3. Đổi thành '밴드를 붙였습니다. 아픈 것이 조금 나아졌습니다.'; vẫn đứng sau khi mua băng."},
+    {"ma_muc":"B5","cau":58,"quyet_dinh":"sửa","ly_do":"(다) '친구였을까' dùng suy đoán -었을까 được báo quyển 3. Đổi cả (다) thành '그래서 어머니와 할머니도 같은 학교에 다녔습니다. 저는 그 말을 듣고 웃었습니다.'; ý suy đoán tình bạn không còn nhưng thứ tự ① vẫn rõ."},
+    {"ma_muc":"B5","cau":58,"quyet_dinh":"sửa","ly_do":"Cũng trong (다), '생각하며' dùng -며 được báo quyển 3. Đổi cả (다) thành '그래서 어머니와 할머니도 같은 학교에 다녔습니다. 저는 그 말을 듣고 웃었습니다.' để loại đồng thời hai mẫu khó và giữ thứ tự ①."},
+    {"ma_muc":"B5","cau":59,"quyet_dinh":"sửa","ly_do":"Đoạn chung '아버지께 매일 같이 산책하자고 했습니다' dùng -자고 (quyển 3). Đổi thành lời nói trực tiếp: '그래서 저는 다음 날부터 아버지께 매일 말씀드렸습니다. “아버지, 같이 산책해요.”'"},
+    {"ma_muc":"B5","cau":59,"quyet_dinh":"sửa","ly_do":"Câu chèn '좋겠다고 생각했습니다' dùng lời nghĩ gián tiếp -겠다고 (quyển 3). Đổi thành '저는 아버지가 그 신발을 편하게 자주 신으시면 좋겠습니다.'; chèn ở ㉡ vẫn nối được với '그래서'."},
+    {"ma_muc":"B5","cau":60,"quyet_dinh":"sửa","ly_do":"Câu 60 dùng đoạn chung với '산책하자고 했습니다' (-자고, quyển 3). Đổi thành lời nói trực tiếp: '그래서 저는 다음 날부터 아버지께 매일 말씀드렸습니다. “아버지, 같이 산책해요.”'; đáp án ③ vẫn đúng."},
+    {"ma_muc":"D6","cau":60,"quyet_dinh":"chấp nhận","ly_do":"② chứa '항상' nhưng sai chính ở quan hệ đi bộ: cuối đoạn cha nay đi còn nhiều hơn người kể. Từ này không làm lộ ③ một cách quyết định và không gây đáp án thứ hai."},
+    {"ma_muc":"B5","cau":63,"quyet_dinh":"sửa","ly_do":"Đáp án ② '가져가게 하려고' là cấu trúc sai khiến -게 하다, báo quyển 3. Đổi ② thành '자전거 자리 청소를 알리려고'; vẫn phù hợp câu hỏi '왜 윗글을 썼는지' và thông báo về việc dọn nơi để xe, trong khi ①③④ vẫn sai."},
+    {"ma_muc":"B5","cau":65,"quyet_dinh":"sửa","ly_do":"Đoạn chung '어떤 내용인지 알기 어렵습니다' chứa nghi vấn gián tiếp -ㄴ지 được báo quyển 3. Đổi thành '제목만 보면 책 내용을 알기 어렵습니다.'"},
+    {"ma_muc":"B5","cau":66,"quyet_dinh":"sửa","ly_do":"Cùng đoạn với câu 65, '어떤 내용인지 알기 어렵습니다' chứa -ㄴ지 được báo quyển 3. Đổi thành '제목만 보면 책 내용을 알기 어렵습니다.'; ③ vẫn đúng."},
+    {"ma_muc":"B5","cau":68,"quyet_dinh":"sửa","ly_do":"① '우산을 펴 놓습니다' chứa -어 놓다 được báo quyển 3. Đổi thành '건물 안에서는 우산을 폅니다.'; vẫn trái với chỉ dẫn gấp ô."},
+    {"ma_muc":"B5","cau":69,"quyet_dinh":"sửa","ly_do":"Đoạn chung '함께 가는 것이 더 즐겁다는 것을 알게 되었기 때문입니다' dùng mệnh đề trích dẫn -다는 것 được báo quyển 3. Đổi thành '함께 가는 것이 더 즐겁기 때문입니다.'; ý chính và thứ tự vẫn rõ."},
+    {"ma_muc":"B5","cau":70,"quyet_dinh":"sửa","ly_do":"Cùng đoạn chung với câu 69 có '즐겁다는 것을 알게 되었기 때문입니다' (-다는 것, quyển 3). Đổi thành '함께 가는 것이 더 즐겁기 때문입니다.'; ② vẫn đúng."}
+  ],
+  "ket_luan": "không đạt"
+}

@@ -1,0 +1,27 @@
+{
+ "da_kiem": [],
+ "loi": [
+  {
+   "ma_muc": "H2",
+   "cau": 15,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Lời đầu \"어제부터 이 시계가 안 가요\" khớp với tranh ① (khách giơ cổ tay có đồng hồ), còn tranh ② (đồng hồ trên quầy, đang sửa) là khoảnh khắc sau; ba tranh là ba thời điểm liên tiếp của một chuỗi nên ① hoặc ② đều bảo vệ được, đáp án ③ không duy nhất rõ ràng.",
+   "sua": "Làm ba tranh khác nhau ở vị trí đồng hồ chứ không phải ở thời điểm của chuỗi: ① khách đặt chiếc đồng hồ lên chiếc ghế/kệ cạnh quầy, mặt quầy trống; ② khách đang đưa đồng hồ cầm trên tay cho nhân viên, nhân viên đã cầm lấy, đồng hồ chưa chạm quầy và mặt quầy trống; ③ đồng hồ đã nằm trên mặt quầy, hai tay nhân viên trống, không dụng cụ; ④ giữ nguyên (túi xách trên quầy). Bỏ chi tiết giơ cổ tay và nhân viên sửa bằng tua vít."
+  },
+  {
+   "ma_muc": "H4",
+   "cau": 15,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Tranh ③ (vừa thả đồng hồ xuống quầy) rất khó vẽ khác tranh ② (đồng hồ đã nằm trên quầy), AI dễ vẽ hai tranh trùng nhau nên hình mơ hồ.",
+   "sua": "Cùng đợt sửa với H2: tranh ② không còn đồng hồ trên quầy (đồng hồ ở trên tay nhân viên); tranh ③ chỉ mô tả trạng thái tĩnh \"một chiếc đồng hồ đeo tay nằm yên giữa mặt quầy, khách đứng sát quầy hai tay buông, nhân viên nhìn xuống, hai tay trống\", bỏ chi tiết \"vừa thả, tay còn trên đồng hồ\"."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "A2",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[phân xử] Chỗ trống đi sau \"너무 기뻐서\" nên cần hành động thể hiện niềm vui; \"집에 갔습니다\" không phải kết quả tự nhiên của niềm vui, và câu sau (cùng bạn đi trên tuyết, chân hơi lạnh) cho thấy người viết ở ngoài trời. ② \"밖으로 나갔습니다\" là phương án duy nhất nối mạch tự nhiên; ① yếu nhưng không tạo hai đáp án."
+  }
+ ]
+}

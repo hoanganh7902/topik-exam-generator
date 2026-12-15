@@ -1,0 +1,39 @@
+{
+  "da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+  "loi": [
+    {"ma_muc":"A2","cau":34,"muc":"CHẶN","mo_ta":"`비가 옵니다. 밖에 나갈 때 ( )을 씁니다`: ④ `우산` đúng, nhưng ① `모자` cũng có thể đội khi ra ngoài trời mưa; `모자를 씁니다` hoàn toàn đúng ngữ pháp và ngữ cảnh không loại trừ.","sua":"Thêm ngữ cảnh cần che mưa, chẳng hạn `비가 많이 옵니다. 옷이 젖지 않게 밖에 나갈 때 ( )을 씁니다`, hoặc thay ① bằng vật không thể `쓰다` khi ra mưa."},
+    {"ma_muc":"A2","cau":42,"muc":"CHẶN","mo_ta":"Hỏi `맞지 않는` nhưng ngoài ② (trẻ em 1.000원, không phải 3.000원), ④ `자전거 가게는 아홉 시에 엽니다` cũng không được bảng `공원 자전거` xác nhận: bảng nói thời gian cho thuê, không xác định một `가게` hay giờ mở cửa của nó.","sua":"Đổi ④ thành câu đúng trực tiếp theo bảng, ví dụ `헬멧은 무료로 빌릴 수 있습니다`."},
+    {"ma_muc":"A10","cau":44,"muc":"CHẶN","mo_ta":"Đoạn chỉ nói bạn ăn sáng sau khi giao sữa, và `내일 친구와 함께 그 식당에서 밥을 먹으려고 합니다`; ngày mai ăn bữa nào không rõ, nên đáp án ② `저는 내일 친구와 아침을 먹습니다` thiếu căn cứ.","sua":"Sửa câu cuối đoạn thành `내일 아침에 친구와 함께 그 식당에서 밥을 먹으려고 합니다`."},
+    {"ma_muc":"A5","cau":57,"muc":"CHẶN","mo_ta":"Cả (가) `달걀를` và (나) `달걀가` đều sai trợ từ sau danh từ có 받침.","sua":"Sửa thành `달걀을` và `달걀이`; giữ trình tự ④."},
+    {"ma_muc":"A8","cau":69,"muc":"CHẶN","mo_ta":"Người kể đã nhặt và đang giữ chìa khóa, nhưng `열쇠를 찾는다는 글` nghĩa là người kể đang tìm chìa khóa, trái với tình huống.","sua":"Đổi thành `저는 종이에 열쇠 주인을 찾는다고 써서 가게 문에 붙였습니다` hoặc câu trực tiếp đơn giản hơn như `저는 종이에 '열쇠 주인을 찾습니다'라고 써서 가게 문에 붙였습니다`; đồng thời đơn giản hóa mẫu vượt cấp theo cảnh báo B5."},
+    {"ma_muc":"A8","cau":70,"muc":"CHẶN","mo_ta":"Đoạn dùng chung viết `열쇠를 찾는다는 글` dù người kể đang giữ chìa khóa; thông báo tự mâu thuẫn với diễn biến trả cho học sinh.","sua":"Sửa câu thông báo trong đoạn dùng chung để nói tìm chủ chìa khóa, ví dụ `열쇠 주인을 찾습니다`; tránh cấu trúc `는다는` vượt cấp."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"J1","cau":31,"quyet_dinh":"chấp nhận","ly_do":"Hai tên `민수`, `유진` chỉ minh họa chủ đề `이름`; mẫu tự giới thiệu cơ bản ngắn nên mức giống 0.67 chưa chứng minh trùng cùng tình huống, thông tin và đáp án với đề kia."},
+    {"ma_muc":"J1","cau":33,"quyet_dinh":"chấp nhận","ly_do":"`축구` và `수영` theo ngày để chọn `운동` là chủ đề từ vựng cơ bản; mức giống 0.67 chưa cho thấy trùng cụ thể toàn tình huống và phương án với đề kia."},
+    {"ma_muc":"J1","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Hai hoạt động `월요일 축구`, `토요일 수영` là cách hỏi chủ đề vận động rất phổ thông; mức giống 0.64 riêng lẻ chưa đủ kết luận câu cùng ý cần viết lại."},
+    {"ma_muc":"J1","cau":39,"quyet_dinh":"chấp nhận","ly_do":"Chỗ trống tiểu từ người nhận trong `친구( ) 편지를 보냅니다` là mẫu ngữ pháp phổ thông; mức giống 0.58 chưa chỉ ra trùng nguyên tình huống và bộ lựa chọn."},
+    {"ma_muc":"J1","cau":39,"quyet_dinh":"chấp nhận","ly_do":"Dù điểm giống 0.75, gói chỉ cho điểm nghi vấn; mẫu `친구에게 편지를 보냅니다` quá ngắn và cơ bản để từ điểm này khẳng định sao ý độc lập cần sửa."},
+    {"ma_muc":"B5","cau":46,"quyet_dinh":"sửa","ly_do":"`좋았던 일` dùng hồi tưởng `-았/었던` vượt trần; thay `저는 공책에 그날 좋은 일을 한 줄씩 씁니다`, giữ ý ghi việc tốt."},
+    {"ma_muc":"B5","cau":47,"quyet_dinh":"sửa","ly_do":"`창밖을 보며` có `-며` vượt trần; đổi thành `창밖을 보고 빗소리를 들으면 편안합니다`."},
+    {"ma_muc":"J1","cau":47,"quyet_dinh":"chấp nhận","ly_do":"Câu này nêu riêng việc nhìn cửa sổ, nghe mưa và uống trà ở nhà; điểm giống 0.68 không đủ chứng minh trùng các chi tiết và phương án với câu khác."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"`쉬자고 하셨습니다` là lời nói gián tiếp đề xuất vượt cấp; có thể đổi `아버지는 말씀하셨습니다. “㉠ 잠깐 쉽시다.”` và giữ chỗ điền nguyên nhân thích hợp."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"`차를 마시며` dùng `-며` vượt cấp; đổi `앉아서 차를 마시고 아버지 이야기를 들었습니다`."},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Câu 50 dùng cùng đoạn với câu 49; `쉬자고 하셨습니다` vẫn vượt cấp. Đổi sang lời nói trực tiếp, chẳng hạn `아버지는 말씀하셨습니다. “좀 피곤하니까 잠깐 쉽시다.”` rồi chỉnh chỗ điền câu 49 phù hợp."},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Đoạn chung chứa `차를 마시며` vượt cấp; đổi `차를 마시고 아버지 이야기를 들었습니다`."},
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"`나가 버렸습니다` dùng bổ trợ `-아/어 버리다` vượt cấp; đổi `제가 부르기 전에 학생은 벌써 나갔습니다`."},
+    {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"`고맙다며` là lời dẫn gián tiếp vượt cấp; đổi `학생은 “고맙습니다.” 하고 ㉠ 웃었습니다`, giữ chỗ điền trạng từ."},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Đoạn chung câu 53–54 chứa `나가 버렸습니다`; đổi `나갔습니다` để bỏ mẫu bổ trợ vượt cấp."},
+    {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Đoạn chung câu 53–54 có `고맙다며`; đổi lời nói trực tiếp `“고맙습니다.” 하고 ㉠ 웃었습니다`."},
+    {"ma_muc":"B5","cau":55,"quyet_dinh":"sửa","ly_do":"`집에 들어오자마자` là mẫu tức thì vượt cấp; đổi `집에 들어온 후에 바로` hoặc `집에 들어오고 바로`."},
+    {"ma_muc":"B5","cau":55,"quyet_dinh":"sửa","ly_do":"`접어 놓으면` dùng bổ trợ `-어 놓다` vượt cấp; đổi `접으면`, ý để ô ướt gấp lại vẫn rõ."},
+    {"ma_muc":"B5","cau":56,"quyet_dinh":"sửa","ly_do":"Đoạn chung câu 55–56 có `들어오자마자`; đổi `집에 들어온 후에 바로` để đúng cấp."},
+    {"ma_muc":"B5","cau":56,"quyet_dinh":"sửa","ly_do":"Đoạn chung câu 55–56 có `접어 놓으면`; đổi `접으면` để giữ ý mà bỏ mẫu vượt cấp."},
+    {"ma_muc":"B5","cau":63,"quyet_dinh":"sửa","ly_do":"Phương án ② `사러 오시게 하려고` chứa cấu trúc sai cấp dù là nhiễu; thay bằng `새 빵을 소개하려고` (vẫn sai rõ vì thông báo nói giờ mở cửa)."},
+    {"ma_muc":"D6","cau":67,"quyet_dinh":"chấp nhận","ly_do":"`모두 함께` ở ① đối lập trực tiếp với việc chia bánh thành túi nhỏ; đáp án ② cũng dùng từ giới hạn `먹을 것만`. Từ tuyệt đối không tự lộ đáp án ngoài dữ kiện của đoạn."},
+    {"ma_muc":"D6","cau":68,"quyet_dinh":"chấp nhận","ly_do":"① `사 온 날 모두 먹어야` sai theo chỉ dẫn chia bánh để đông khi chưa ăn ngay; các lựa chọn khác đều là mệnh đề kiểm được từ đoạn, nên `모두` không phải dấu hiệu riêng quyết định đáp án."},
+    {"ma_muc":"B5","cau":69,"quyet_dinh":"sửa","ly_do":"`열쇠를 찾는다는 글` vừa vượt cấp `-는다는` vừa sai ý vì người kể đã cầm chìa khóa; thay lời dẫn bằng câu trực tiếp ngắn, như `저는 종이에 “열쇠 주인을 찾습니다.”라고 써서 가게 문에 붙였습니다`."},
+    {"ma_muc":"B5","cau":70,"quyet_dinh":"sửa","ly_do":"Câu 70 đọc cùng đoạn với 69 nên `-는다는` vẫn vượt cấp và diễn đạt lệch tình huống; viết thông báo tìm chủ chìa khóa bằng lời trực tiếp đơn giản, như `“열쇠 주인을 찾습니다.”라고 써서`."}
+  ],
+  "ket_luan": "không đạt"
+}

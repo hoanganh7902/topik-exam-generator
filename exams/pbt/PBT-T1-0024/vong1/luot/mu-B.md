@@ -1,0 +1,1 @@
+Vòng 1 (đọc mù) câu 34: "저는 수영을 ( ) 합니다. 물에 안 들어갑니다." Đáp án ② 못. Tự nhiên, ngữ pháp đúng (못 + 합니다), vế sau "물에 안 들어갑니다" loại 잘 và 아주. "같이 합니다" đúng ngữ pháp nhưng mâu thuẫn với vế sau (không vào nước) nên không phải đáp án thứ hai. Từ vựng cấp 1. Không thấy lỗi cứng.

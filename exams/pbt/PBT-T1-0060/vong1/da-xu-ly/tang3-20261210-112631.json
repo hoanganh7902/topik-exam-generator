@@ -1,0 +1,47 @@
+{
+ "da_kiem": [],
+ "loi": [
+  {
+   "ma_muc": "G7",
+   "cau": 1,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Lỗi sinh kịch bản có thật: <보기> ghi 정답: ❶ nhưng script không đọc được ❶ nên sinh \"정답은 None번입니다\" và audio sẽ đọc sai.",
+   "sua": "Sửa b4_gen_scripts (hoặc định dạng dòng 정답 trong <보기>) để đọc được ❶–❹ (hoặc ①–④) rồi sinh lại kịch bản các tệp 1-01, 1-05, 1-07, 1-11, 1-17; kiểm không còn chuỗi None."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 23,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: 생일날 là một từ viết liền; \"생일 날\" là lỗi chính tả (mục cứng A5).",
+   "sua": "Đổi phương án ③ thành \"선물은 생일날에 주어야 합니다.\""
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 42,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Hình chỉ ghi 장소: 3층 (nơi khám), không nói tầng của bệnh viện; \"병원은 사 층에 있습니다\" không bị hình bác bỏ trực tiếp nên người đọc kỹ có thể thấy không xác định được.",
+   "sua": "Đổi phương án ③ thành \"검사는 사 층에서 합니다.\" để mâu thuẫn trực tiếp với 장소: 3층; giữ đáp án ③ và cập nhật dòng Nhiễu."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 55,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Tiếng Hàn chuẩn là \"우산을 접다\", \"우산을 닫다\" không tự nhiên (dạy cách nói sai).",
+   "sua": "Đổi ㉠ và các phương án thành: ① 접지만 ② 접거나 ③ 접고 ④ 접어도 (đáp án ③ giữ nguyên), cập nhật dòng Nhiễu và đoạn văn \"우산을 접고 물을 먼저 닦아야 합니다\"."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "A3",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[phân xử] Hai lượt đều nói về 게임 (게임을 했어요 / 게임을 해요); 시간 chỉ là thời lượng, 주말 là thời điểm, 친구 là người cùng. Câu hỏi là chủ đề chung nên ④ là duy nhất."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[phân xử] Nội dung là 한국어 공부; 한 시간 chỉ là thời lượng của việc đó. Chủ đề chung là 공부, ① 시간 không bảo vệ được là chủ đề."
+  }
+ ]
+}

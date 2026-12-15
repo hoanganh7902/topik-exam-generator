@@ -1,0 +1,18 @@
+{
+  "draft_sha256": "117d20535bd4daa658df0529c6678ba1538343727a61ae748cee3d2f00d910bd",
+  "purpose": "Appearance continuity from inspected existing images; no content or answer changes",
+  "groups": [
+    {
+      "question": 15,
+      "reference": "15_1.png",
+      "reference_sha256": "e35235a5b46224e88e68f92f775da9c14a32792928e3d71f1cc04d440cb818a8",
+      "appearance": "Man: blue collared button-up shirt, beige trousers. Woman: shoulder-length dark bob, red long-sleeve crewneck top, beige trousers. A green hardcover book. The chair used in the local action is a single wooden armchair with gray upholstery and open space under its seat, not a sofa."
+    },
+    {
+      "question": 16,
+      "reference": "16_1.png",
+      "reference_sha256": "4ef1d2bf78d770f9b78cda43f636b0aee8ede3f1f232d5c4d0a386ad42f8ec31",
+      "appearance": "Man: blue collared shirt, beige trousers, short black hair. Woman: shoulder-length dark bob, red top, beige trousers. The large bag is a black rectangular travel duffel with zipper and two loop carry handles, exactly as luggage, never a beanbag, cushion, blanket or sack. In the sitting action it lies flat on the floor but remains visibly a travel bag with handles and zipper. In the wooden box alternative draw only the specified box."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "A5",
+  "cau": 25,
+  "A": {
+   "ma_muc": "A5",
+   "cau": 25,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Cảnh báo nêu sai: trong kịch bản thực tế đã viết liền \"말씀드립니다\" và \"말씀드리겠습니다\", đúng chuẩn chính tả, không cần sửa."
+  },
+  "B": {
+   "ma_muc": "A5",
+   "cau": 25,
+   "quyet_dinh": "sửa",
+   "ly_do": "말씀드리다 viết liền theo chuẩn chính tả; sửa thành '아파트 안내 말씀드립니다' và '다시 말씀드리겠습니다' (kịch bản trong khối VOICE đã viết liền, cần đảm bảo bản in script nghe và de-nhap cũng viết liền)."
+  }
+ },
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "J1",
+  "cau": 25,
+  "A": {
+   "ma_muc": "J1",
+   "cau": 25,
+   "quyet_dinh": "sửa",
+   "ly_do": "Cùng tình huống thông báo cắt nước và cùng đáp án với câu 25 của đề 0006; cần đổi nội dung thông báo."
+  },
+  "B": {
+   "ma_muc": "J1",
+   "cau": 25,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Điểm giống 0.50 thấp hơn ngưỡng nghi ngờ rõ; thông báo ngừng nước là tình huống phổ biến, nội dung cụ thể (giờ, 화장실 물, 받으세요) và câu hỏi 26 khác; không thấy đáp án trùng."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "J1",
+  "cau": 12,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "J1",
+   "cau": 12,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Cùng tình huống và cùng đáp án 건강 với câu 14 của PBT-T1-0019; cả hai đều có lời \"머리가 아파요\".",
+   "sua": "Đổi tình huống sang phạm trù khác (ví dụ hai người nói về môn thể thao yêu thích -> 운동) và đổi đáp án đúng, bỏ \"머리가 아파요\"."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "J1",
+  "cau": 25,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "J1",
+   "cau": 25,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Thông báo cắt nước của chung cư, đáp án \"물을 쓸 수 없는 시간을 알려 주려고\" trùng hệt câu 25 của PBT-T1-0006.",
+   "sua": "Đổi nội dung thông báo (ví dụ báo giờ thang máy ngừng chạy hoặc giờ dọn rác) và viết lại đáp án và nhiễu; sửa câu 26 theo."
+  }
+ }
+]

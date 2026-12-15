@@ -1,0 +1,54 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "F",
+  "cau": 17,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "F",
+   "cau": 17,
+   "muc": "CHẶN",
+   "mo_ta": "Tên \"이지아\" (\"오늘부터 일하게 된 이지아예요\") trùng tên một nữ diễn viên Hàn Quốc nổi tiếng thật; mục 8 cấm tên người nổi tiếng.",
+   "sua": "Đổi sang tên hư cấu thông dụng, ví dụ \"한수미\" hoặc \"김서현\", ở cả khối [VOICE] và mọi chỗ khác nhắc tên (kịch bản voice tự sinh sẽ cập nhật khi chạy lại b4)."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B1",
+  "cau": 22,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "B1",
+   "cau": 22,
+   "muc": "CHẶN",
+   "mo_ta": "Từ 아깝다 (\"걷는 시간이 아깝지 않아요?\" và phương án ④ \"걷는 시간이 아까워요\") không có trong kho từ vựng cấp 1-2 (vocab_final.tsv không có mục này) và nằm ngay ở phương án đáp án, trái mục 3 (từ ngoài trần không được nằm ở phương án).",
+   "sua": "Thay bằng từ trong kho: lượt nam \"걷는 시간이 필요 없어요. 저는 그냥 자리에 앉아 있어요.\" (hoặc \"걷는 건 힘들지 않아요?\") và phương án ④ \"걷는 것은 힘들어요.\"; giữ nguyên ý nhiễu D2 là ý của người nam."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B1",
+  "cau": 24,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "B1",
+   "cau": 24,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "\"창피하지 않았어요?\" và \"조금요\": 창피하다 là cấp 3 trong kho (vocab_final.tsv), vượt trần cấp 2; là từ then chốt của lượt thoại dù không ở phương án.",
+   "sua": "Đổi thành \"부끄럽지 않았어요?\" nếu 부끄럽다 trong kho, hoặc \"기분이 안 좋지 않았어요?\"/\"걱정되지 않았어요?\"; kiểm lại bằng script từ vượt trần."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A3",
+  "cau": 66,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A3",
+   "cau": 66,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đoạn dùng chung 65-66 viết \"하고 싶은 말을 편하게 많이 씁니다\" rồi \"한 장이 넘게 쓰면 읽는 사람이 힘들 수 있습니다\". Phương án ② \"편지는 길게 쓰는 것이 좋습니다\" có thể bị bảo vệ một phần từ \"많이 씁니다\", nên đáp án sai chưa sai thật rõ.",
+   "sua": "Bỏ \"많이\" trong câu \"하고 싶은 말을 편하게 씁니다\" (hoặc đổi thành \"편하게 씁니다\"); giữ nguyên ㉠ 그러나."
+  }
+ }
+]

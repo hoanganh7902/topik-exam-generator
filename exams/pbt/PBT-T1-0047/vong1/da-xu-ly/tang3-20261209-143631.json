@@ -1,0 +1,145 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 8,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Trùng ý với câu 7 của PBT-T1-0035. Ba đề khác cùng dùng cảnh tiệm giặt, nên phải thay cả tình huống và manh mối, không chỉ diễn đạt lại. (A)",
+   "sua": "Trùng ý với câu 7 của PBT-T1-0035. Ba đề khác cùng dùng cảnh tiệm giặt, nên phải thay cả tình huống và manh mối, không chỉ diễn đạt lại. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 58,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng vấn đề với dòng trên (đề 0044 câu 57, 0.60): hai đề trùng với cùng câu này nên nghiêng về viết lại tình huống khác hoàn toàn. (B)",
+   "sua": "Cùng vấn đề với dòng trên (đề 0044 câu 57, 0.60): hai đề trùng với cùng câu này nên nghiêng về viết lại tình huống khác hoàn toàn. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 64,
+   "muc": "GHI CHÚ",
+   "mo_ta": "[mềm] người duyệt đề nghị sửa: Cả ba nhiễu cùng C5 (đổi chi tiết). Đổi ② thành dạng C3, ví dụ \"책을 가져오지 않아도 됩니다\" (trái với dòng 3), giữ ③ và ④ là C5, rồi sửa nhãn nhiễu. (B)",
+   "sua": "Cả ba nhiễu cùng C5 (đổi chi tiết). Đổi ② thành dạng C3, ví dụ \"책을 가져오지 않아도 됩니다\" (trái với dòng 3), giữ ③ và ④ là C5, rồi sửa nhãn nhiễu. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 64,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng lý do với dòng trên (đề 0031); khi viết lại cần đối chiếu để không giống nữa. (B)",
+   "sua": "Cùng lý do với dòng trên (đề 0031); khi viết lại cần đối chiếu để không giống nữa. (B)"
+  },
+  {
+   "ma_muc": "A10",
+   "cau": 18,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ③ \"코트는 이틀 걸리지 않습니다\" đối lại lời \"이틀 이상 걸려요\" và hẹn thứ Sáu: nếu mất 3 ngày thì \"không mất hai ngày\" vẫn có thể bảo vệ là đúng, nên ③ không sai xác định. \"이상\" cũng hơi vượt cấp. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi ③ thành câu sai rõ, ví dụ \"코트는 내일 오후에 찾을 수 있습니다\", và đổi \"이틀 이상 걸려요\" thành \"이틀 걸려요\"."
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 22,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "\"지금은 적어도 일 년 뒤에는 많이 모여 있어요\": \"적어도\" (dù ít) nghe trùng với \"적어도\" (ít nhất), khi chỉ nghe dễ hiểu sai. \"모여 있어요\" cũng gượng. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành \"지금은 적지만 일 년 뒤에는 많이 모여요\"."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 24,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nam hỏi \"어제도 늦게까지 회사에 있었죠?\", nữ đáp \"네, 저도 일이 많았어요\" rồi nói \"두 시간이나 일찍 끝났어요\": mâu thuẫn logic giữa ở lại muộn và kết thúc sớm. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi câu nam thành \"민아 씨, 어제도 일이 많았죠?\" và giữ phần còn lại."
+  },
+  {
+   "ma_muc": "A10",
+   "cau": 44,
+   "muc": "CHẶN",
+   "mo_ta": "\"저는 동생과 어머니께 드릴 꽃을 샀습니다\" mơ hồ: có thể hiểu là mua hoa để tặng cả em và mẹ (동생과 어머니께 드릴 꽃). Khi đó phương án ① \"저는 혼자 꽃을 샀습니다\" cũng không sai vì văn bản không nói ai mua cùng, nên ① và ④ cùng bảo vệ được. Nhãn nhiễu của đề cũng phải suy ra \"mua cùng em\", thông tin không có trong văn bản. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi câu đầu thành \"저는 동생과 같이 어머니께 드릴 꽃을 샀습니다.\" để ① (혼자) sai rõ; nên bỏ hẳn 동생 hoặc dùng \"저는 어머니께 드릴 꽃을 샀습니다\" và đổi ① thành \"저는 아버지께 드릴 꽃을 샀습니다\"."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D5",
+   "cau": 64,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[mục mềm, ghi nhận không chặn; nên sửa nếu tiện] Cả ba nhiễu cùng C5 (đổi chi tiết). Đổi ② thành dạng C3, ví dụ \"책을 가져오지 않아도 됩니다\" (trái với dòng 3), giữ ③ và ④ là C5, rồi sửa nhãn nhiễu. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-09",
+  "ket_luan": "không đạt"
+ }
+}

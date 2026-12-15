@@ -1,0 +1,1 @@
+Đã đọc mù câu 31–70 cùng đoạn chung. Lỗi cứng: câu 40 phương án ② có 돈는, phải là 돈은. Câu 61 phương án ② và ③ cùng 그래서 nên hai đáp án đúng. Các câu khác không phát hiện lỗi cứng chắc chắn; không nêu góp ý mềm trong lượt sửa.

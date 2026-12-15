@@ -1,0 +1,2 @@
+# Đọc mù A — lượt sửa0034
+Đã đọc câu 1–30 và các hội thoại dùng chung. Các đáp án đã cho đều có căn cứ duy nhất; số giờ, giá và vị trí phân biệt rõ. Câu 12 cách xưng hô 누나 do người nam hỏi về chị của người nữ hơi gượng theo tình huống nhưng không tạo lỗi ngữ pháp hay đáp án thứ hai; không chặn. Câu 20 잊어버렸습니다 diễn đạt việc bỏ quên đồ vẫn hiểu được với hội thoại. Câu 15–16 mô tả hình phân biệt vị trí đủ rõ ở cấp đặc tả. Chưa phát hiện lỗi cứng ở phần được giao. Không đánh giá lại văn phong/mức khó đoạn không đổi.

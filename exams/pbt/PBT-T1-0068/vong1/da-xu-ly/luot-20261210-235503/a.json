@@ -1,0 +1,61 @@
+{
+  "da_kiem": [
+    8,
+    12,
+    17,
+    25,
+    27,
+    28,
+    33,
+    35,
+    36,
+    49,
+    50,
+    55,
+    56,
+    67,
+    68
+  ],
+  "loi": [
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Ngữ liệu dùng 전화해서야: -아/어서야 nhấn mạnh điều kiện chỉ sau đó mới xảy ra, có nguy cơ vượt trần sơ cấp; không phải câu lệnh chuẩn. Câu 50 dùng chung đoạn này.",
+      "sua": "Đổi 오후에 친구가 전화해서야 약속을 기억했습니다. thành 오후에 친구가 전화했습니다. 그때 약속을 기억했습니다."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "G5",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Bản trích hiện tại có đúng ba lượt nữ–nam–nữ, đáp ứng 3–4 lượt; cảnh báo năm lượt đã hết hiệu lực."
+    },
+    {
+      "ma_muc": "G3",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hiện dùng 저녁 여덟 시, số thuần Hàn đúng với 시; không còn 오십시."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 36,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đối chiếu báo cáo: đề cũ hỏi 쯤 chỉ lượng thời gian xấp xỉ, đề này hỏi 까지 chỉ điểm đến. Cùng bối cảnh đi học nhưng khác thông tin và đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đề cũ nói chuẩn bị gặp chủ nhà hàng xin việc; đề này nói bảo quản áo mùa đông. Chung liên từ 그리고 không đồng nghĩa trùng tình huống/nội dung."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "모두 함께 đối lập trực tiếp với 옷마다 따로 trong đoạn. Phương án sai vì cách gói chung, không phải vì từ tuyệt đối tự thân; không tạo đáp án thứ hai."
+    }
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

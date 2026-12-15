@@ -1,0 +1,31 @@
+{
+ "da_kiem": [
+  8,
+  15,
+  17,
+  22,
+  24
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 8,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Tình huống mất ví rồi viết tên ở đồn cảnh sát là tình huống rất điển hình, điểm giống 0.74 với câu 10 của PBT-T1-0006; mục cứng nên không chấp nhận. Sửa: đổi tình huống và đáp án, ví dụ nơi chốn khác như 우체국 (여자: 이 편지를 부치고 싶어요. / 남자: 무게를 재 볼게요. 천이백 원이에요.) hoặc 도서관, với nhiễu mới tương ứng; không chỉ đổi cách diễn đạt. / Tình huống mất ví rồi khai báo ở đồn cảnh sát là khuôn rất phổ biến; điểm giống 0.74 với câu 10 của PBT-T1-0006. Đổi tình huống, ví dụ: nữ '이 약을 하루에 세 번 먹어야 해요?' / nam '네, 식사 후에 드세요.' đáp án 약국 (cần chọn nhiễu không có 병원 để tránh hai đáp án), hoặc tình huống khác hẳn như gửi bưu phẩm -> 우체국; giữ nhiễu B3.",
+   "sua": "Tình huống mất ví rồi viết tên ở đồn cảnh sát là tình huống rất điển hình, điểm giống 0.74 với câu 10 của PBT-T1-0006; mục cứng nên không chấp nhận. Sửa: đổi tình huống và đáp án, ví dụ nơi chốn khác như 우체국 (여자: 이 편지를 부치고 싶어요. / 남자: 무게를 재 볼게요. 천이백 원이에요.) hoặc 도서관, với nhiễu mới tương ứng; không chỉ đổi cách diễn đạt. / Tình huống mất ví rồi khai báo ở đồn cảnh sát là khuôn rất phổ biến; điểm giống 0.74 với câu 10 của PBT-T1-0006. Đổi tình huống, ví dụ: nữ '이 약을 하루에 세 번 먹어야 해요?' / nam '네, 식사 후에 드세요.' đáp án 약국 (cần chọn nhiễu không có 병원 để tránh hai đáp án), hoặc tình huống khác hẳn như gửi bưu phẩm -> 우체국; giữ nhiễu B3."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D5",
+   "cau": 17,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mục mềm. Ba nhiễu cùng kiểu đổi chi tiết nhưng đổi ba loại thông tin khác nhau (thời gian, vị trí, nơi chốn), sai xác định rõ và không tạo đáp án thứ hai; chất lượng nhiễu ổn. / D5 là mục mềm (chỉ ghi chú). Ba nhiễu cùng đổi một chi tiết (giờ, vị trí, nơi) nhưng đều sai rõ và không tạo đáp án thứ hai."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-07",
+  "ket_luan": "không đạt"
+ }
+}

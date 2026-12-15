@@ -1,0 +1,40 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+  "loi": [
+    {"ma_muc":"A7","cau":11,"muc":"GHI CHÚ","mo_ta":"삼 일이에요. 뒤는 사 오예요. chia một số thành hai cụm nhưng không nói rõ hai số đầu/hai số cuối; hơi thiếu ngữ cảnh. Chủ đề 번호 vẫn duy nhất.","sua":"Có thể nói 삼 일 사 오예요. nếu muốn chuỗi số liền mạch."},
+    {"ma_muc":"A7","cau":29,"muc":"GHI CHÚ","mo_ta":"Sau 오늘도 바지를 고치러 오셨어요?, nữ đáp 네, 잘 맞아요. chuyển sang độ vừa của quần mà chưa có câu hỏi về độ vừa; mạch đối thoại chưa mượt. Phần sau vẫn xác định rõ nữ chỉ lấy ô.","sua":"Có thể mở lời nam bằng 지난번에 고친 바지는 잘 맞아요? rồi giữ câu đáp của nữ."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"J1","cau":3,"quyet_dinh":"chấp nhận","ly_do":"So với PBT-T1-0055 câu 3: cùng hỏi nơi mua nhưng mua túi qua mạng khác mua quả ở chợ, đáp án thông tin khác. Chưa đủ ba yếu tố cùng tình huống/thông tin/đáp án để kết luận sao ý."},
+    {"ma_muc":"J1","cau":4,"quyet_dinh":"chấp nhận","ly_do":"So với PBT-T1-0068 câu 3, đúng là cùng khuôn xin phép thao tác cửa sổ, chỉ đổi mở thành đóng; ghi nhận một cặp gần ý. Quy định J1 cho phép tối đa 14/70 câu so với một đề, và báo cáo chỉ nêu hai cặp với 0068, không vượt ngưỡng."},
+    {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"So với PBT-T1-0071 câu 7, cùng địa điểm 방송국 và micro nhưng một bên yêu cầu nói tên trước phát sóng, bên kia thu âm bài hát. Dù tính gần ý, báo cáo chỉ có một cặp với 0071, dưới giới hạn J1 là 14/70."},
+    {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"So với PBT-T1-0073 câu 8: bên này nói tên qua micro, bên kia thấy ca sĩ và quay tiết mục. Trùng địa điểm đáp án nhưng khác thông tin nghe; riêng một cặp này không vượt ngưỡng 20% của J1."},
+    {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Đã đọc bản hiện tại PBT-T1-0075 câu 9: nấu canh trong nồi và rửa khoai, đáp án 부엌. Khác tình huống lẫn đáp án 방송국 của câu 10; báo cáo cùng ý hiện tại cũng ghi 0 cặp với 0075. Cảnh báo này đã lỗi thời."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"So với PBT-T1-0068 câu 12, cùng chủ đề quốc tịch nhưng câu cũ hỏi 왕 씨 và đáp cùng quốc gia với người nói, câu này tự giới thiệu là người Hàn. Có thể tính gần ý ở cấp chủ đề; hai cặp nghi ngờ toàn đề với 0068 vẫn dưới giới hạn 14."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Đã đọc PBT-T1-0071 câu 12: hỏi bố mẹ có cùng nước không, đáp 네, 같아요. Câu này hỏi trực tiếp quốc gia của người trả lời và nêu 한국. Cùng đáp án chủ đề 국적 nhưng khác đối tượng và thông tin; kể cả tính gần ý cũng không vượt 14/70 so với 0071."},
+    {"ma_muc":"D6","cau":18,"quyet_dinh":"chấp nhận","ly_do":"모두 trong 여자는 집을 모두 봤습니다 là chi tiết kiểm việc đã xem hay mới muốn xem. Hội thoại nói 그 방부터 보고 싶어요, nên sai ở trạng thái hành động; từ 모두 không tự tiết lộ đáp án và không cần rải vào các phương án khác."},
+    {"ma_muc":"B5","cau":19,"quyet_dinh":"sửa","ly_do":"충분한지 먼저 볼게요 dùng câu hỏi gián tiếp ở vị trí không cần thiết, trong khi bộ ngữ pháp dự án đặt -(으)ㄴ지 sau quyển 2. Để giữ trần cấp 2, đổi câu cuối thành 그럼 저는 의자를 먼저 볼게요. Thông tin đáp án về số bộ tài liệu không đổi."},
+    {"ma_muc":"D6","cau":19,"quyet_dinh":"chấp nhận","ly_do":"모두 열 부 tóm tắt đúng phép cộng tám khách và hai người nói, không phải mẹo tuyệt đối hóa. Ở đây từ 모두 nằm chính trong đáp án đúng; không có dấu hiệu làm lộ hoặc loại đáp án bằng hình thức."},
+    {"ma_muc":"B5","cau":23,"quyet_dinh":"sửa","ly_do":"사진만 찍다가 dùng -다가 để nối quá trình và kết quả ngoài ý muốn, vượt mẫu nối cơ bản của trần dự án. Đổi cả câu thành 지난번에는 사진만 많이 찍었어요. 그래서 경치를 잘 못 봤어요. để giữ ý nguyên nhân và ưu tiên ngắm cảnh."},
+    {"ma_muc":"B5","cau":23,"quyet_dinh":"sửa","ly_do":"못 봤거든요 dùng -거든요 giải thích ngầm, mẫu xuất hiện sau quyển 2 và không cần để giải câu. Đổi thành 그래서 경치를 잘 못 봤어요. cùng với việc tách câu trước; bỏ cả -다가 lẫn -거든요, không chỉ đổi thì."},
+    {"ma_muc":"B5","cau":24,"quyet_dinh":"sửa","ly_do":"발이 편한지 lồng một câu hỏi gián tiếp vào bước thử giày; có thể diễn đạt toàn ý bằng mẫu cơ bản. Đổi câu cuối thành 다시 보내는 데도 시간이 걸려요. 조금 비싸도 가게에서 신어 보고 걸어 보는 게 좋겠어요. để giữ đáp án thử trực tiếp."},
+    {"ma_muc":"J3","cau":26,"quyet_dinh":"chấp nhận","ly_do":"들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn cố định của nhóm, không phải nội dung nguồn bị sao chép. Giữ nguyên để tuân thủ design-guide."},
+    {"ma_muc":"B5","cau":27,"quyet_dinh":"sửa","ly_do":"쓰기로 했대요 kết hợp quyết định với truyền đạt gián tiếp -대요, không cần thiết cho ý lịch phòng. Đổi thành 좋은데 토요일에는 다른 반이 연습실을 써요. Giữ việc thứ bảy không có phòng trống."},
+    {"ma_muc":"B5","cau":27,"quyet_dinh":"chấp nhận","ly_do":"비어 있나요? là câu hỏi lịch sự trực tiếp đơn giản, không phải lồng câu hay báo lời gián tiếp. Trong hỏi phòng trống, -나요 chỉ thay đuôi 해요? và không làm tăng tải suy luận cho người học cấp 2."},
+    {"ma_muc":"B5","cau":27,"quyet_dinh":"sửa","ly_do":"쓸 수 있대요 thêm tầng truyền đạt lời người khác trên kết cấu khả năng. Đổi thành 네, 확인했어요. 일요일 오후 두 시부터 다섯 시까지 쓸 수 있어요. Người nam đã kiểm tra nên tự xác nhận là hợp ngữ cảnh."},
+    {"ma_muc":"B5","cau":27,"quyet_dinh":"sửa","ly_do":"모이자고 연락할게요 là gián tiếp lời rủ -자고, dự án xếp sau quyển 2. Đổi thành 그럼 일요일에 만나요. 제가 친구들에게 연락할게요. 저는 피아노를 칠 거예요. để vẫn xác nhận nữ thông báo ngày tập."},
+    {"ma_muc":"B5","cau":28,"quyet_dinh":"sửa","ly_do":"Trong đoạn chung, 쓰기로 했대요 dùng truyền đạt gián tiếp vượt trần dự án. Đổi lời nữ thành 좋은데 토요일에는 다른 반이 연습실을 써요. 일요일에는 비어 있나요?; nhiễu thứ bảy trống vẫn sai rõ."},
+    {"ma_muc":"B5","cau":28,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn 27–28: 일요일에는 비어 있나요? là câu hỏi trực tiếp lịch sự, dễ hiểu bằng ngữ cảnh hỏi phòng. Không thấy lý do coi riêng đuôi -나요 trong câu đơn này là vượt năng lực cấp 2."},
+    {"ma_muc":"B5","cau":28,"quyet_dinh":"sửa","ly_do":"Bỏ tầng thuật lại trong 쓸 수 있대요 bằng 쓸 수 있어요. Người nam nói đã 확인했어요 nên phát biểu trực tiếp vẫn tự nhiên, giờ chủ nhật hai đến năm không thay đổi."},
+    {"ma_muc":"B5","cau":28,"quyet_dinh":"sửa","ly_do":"모이자고 연락할게요 dùng thuật lại lời rủ. Đổi thành 그럼 일요일에 만나요. 제가 친구들에게 연락할게요. 저는 피아노를 칠 거예요. Phương án nữ báo ngày gặp vẫn được hai câu liền nhau xác nhận rõ."},
+    {"ma_muc":"J3","cau":28,"quyet_dinh":"chấp nhận","ly_do":"들은 내용과 같은 것을 고르십시오. là câu lệnh chung của chuẩn đề, không phải đoạn hội thoại sao nguồn; bắt buộc giữ nguyên."},
+    {"ma_muc":"B5","cau":29,"quyet_dinh":"sửa","ly_do":"그냥 갔거든요 dùng -거든요 sau quyển 2 để giải thích lý do quên ô. Đổi thành 그날 나갈 때 비가 그쳐서 우산을 안 가지고 갔어요. để giữ quan hệ mưa tạnh và bỏ quên."},
+    {"ma_muc":"B5","cau":29,"quyet_dinh":"chấp nhận","ly_do":"나무로 된 거예요 là danh ngữ định ngữ -(으)ㄴ 것 với 거 khẩu ngữ, mô tả chiếc ô qua chất liệu tay cầm. Không phải lời nói gián tiếp hay mẫu ngữ pháp phức mới; người cấp 2 có thể hiểu định ngữ và 이다 ở đây."},
+    {"ma_muc":"B5","cau":29,"quyet_dinh":"sửa","ly_do":"오래 쓴 거라 rút gọn 것이라 và nối lý do, vượt cách biểu đạt nguyên nhân đơn giản. Đổi thành 오래 쓴 우산이에요. 그래서 꼭 찾고 싶었어요. để giữ giá trị chiếc ô với nữ."},
+    {"ma_muc":"B5","cau":30,"quyet_dinh":"sửa","ly_do":"Trong đoạn chung, 그날 나갈 때 비가 그쳐서 그냥 갔거든요 nên đổi thành 그날 나갈 때 비가 그쳐서 우산을 안 가지고 갔어요. Bỏ -거든요 và vẫn giữ thời điểm tuần trước, không làm nhiễu 어제 thành đúng."},
+    {"ma_muc":"B5","cau":30,"quyet_dinh":"chấp nhận","ly_do":"손잡이가 나무로 된 거예요 chỉ mô tả chất liệu bằng định ngữ đã hoàn thành và danh từ phụ thuộc 것. Dạng nói 거 không tạo thêm nghĩa cần học ngoài định ngữ và 이다 cơ bản cấp 2."},
+    {"ma_muc":"B5","cau":30,"quyet_dinh":"sửa","ly_do":"오래 쓴 거라 nối lý do qua dạng rút gọn 것이라. Tách thành 오래 쓴 우산이에요. 그래서 꼭 찾고 싶었어요. để về mẫu nối cơ bản; không đổi chi tiết nam giữ ô trong phòng."},
+    {"ma_muc":"J3","cau":30,"quyet_dinh":"chấp nhận","ly_do":"들은 내용과 같은 것을 고르십시오. thuộc câu lệnh cố định. Trùng câu lệnh chuẩn không cấu thành chép nội dung giáo trình; giữ nguyên."}
+  ],
+  "ket_luan":"đạt có chỉnh sửa"
+}

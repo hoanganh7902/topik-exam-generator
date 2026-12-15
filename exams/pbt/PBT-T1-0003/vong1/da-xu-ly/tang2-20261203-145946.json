@@ -1,0 +1,182 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A10",
+   "cau": 15,
+   "muc": "CHẶN",
+   "mo_ta": "Hội thoại kết thúc bằng câu hỏi của nhân viên: \"네, 사천 원이에요. 카드로 내시겠어요?\" mà khách chưa trả lời. Đáp án khai báo ② (khách đưa thẻ) và tranh ① (khách rút tiền giấy, 15_1) đều là hai cách trả tiền hợp lý; lời đọc không cho biết khách chọn thẻ hay tiền mặt, nên không đủ căn cứ để loại tranh ① (cũng không có căn cứ để chọn ②). Đây cũng là H2 (không có đúng một tranh khớp lời đọc).",
+   "sua": "Thêm một lượt của khách vào [VOICE] để chốt phương thức, ví dụ: \"남자 : 네, 카드로 할게요.\" (nhớ sửa số lượt thoại, độ dài mục tiêu 23–29 chữ Hàn và chạy lại b4_gen_scripts.py). Hoặc đổi câu hỏi của nhân viên thành câu khẳng định, ví dụ \"네, 사천 원이에요. 카드를 주세요.\""
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 53,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "㉠ nằm giữa \"…옛날 사진도 봅니다.\" và \"( ㉠ ) 집에 돌아올 때는 조금 슬픕니다.\" Phương án ② \"그리고\" vẫn bảo vệ được: câu trước là chuỗi hoạt động theo thời gian (ăn tối, nói chuyện, xem ảnh), \"그리고 집에 돌아올 때는 …\" đọc như bước kế tiếp, câu sau còn có \"그래도 다음 일요일에…\" nên không có gì loại hẳn \"그리고\". Đáp án ③ \"하지만\" chỉ hơn về sắc thái tương phản.",
+   "sua": "Đổi phương án ② \"그리고\" thành một liên từ sai rõ ở vị trí này (ví dụ \"그러니까\"), hoặc thêm tín hiệu tương phản vào câu có ㉠ (ví dụ \"( ㉠ ) 집에 돌아올 때는 아주 슬픕니다\" không đủ; tốt hơn bỏ \"그리고\" khỏi bộ phương án)."
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 42,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Bảng trong hình ghi \"평일 : 오전 9시 ~ 오후 6시\" và \"쉬는 날 : 매주 월요일\". 평일 gồm cả thứ Hai nên hai dòng mâu thuẫn nội tại; phương án ① (\"평일에는 오전 아홉 시에 엽니다\") và ④ (\"월요일에는 도서관이 쉽니다\") cùng đúng theo hình nhưng đọc cạnh nhau thì người học dễ thấy lạ.",
+   "sua": "Đổi dòng 평일 thành \"화~금 : 오전 9시 ~ 오후 6시\" (và phương án ① thành \"화요일부터 금요일까지는 오전 아홉 시에 엽니다\"), hoặc đổi \"쉬는 날\" thành ngày không trùng 평일 như \"공휴일\" (sửa phương án ④ tương ứng)."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 26,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đáp án câu 26 ③ \"금요일 밤까지 지하에 있는 차를 밖에 세워야 합니다\" nói thẳng nội dung đáp án câu 25 ② \"차를 밖에 세우는 것을 부탁하려고\". Người thi nhìn đề in đọc được ③ của 26 sẽ biết mục đích ở 25.",
+   "sua": "Đổi đáp án ③ của câu 26 sang chi tiết khác trong đoạn nghe, ví dụ \"공사는 토요일 오후 세 시에 끝납니다.\" (giữ ①②④ sai như hiện tại, kiểm lại ④ không trở thành đúng)."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 65,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ② \"그리고\" ở ㉠ (\"…기분도 좋아집니다. ( ㉠ ) 처음부터 너무 오래 걸으면 다리가 아파서 오히려 힘들 수 있습니다.\") đọc như thêm lưu ý, không sai ngữ pháp; chỉ \"오히려\" gợi tương phản nên ④ \"그러나\" vẫn là phương án tốt nhất.",
+   "sua": "Không bắt buộc. Nếu muốn chắc hơn, thay ② bằng liên từ sai rõ hơn (ví dụ \"그러니까\")."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 25,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Dòng \"Nhiễu:\" ghi ① \"E3 (kết quả của việc làm đường, không phải mục đích)\" nhưng đề không có chuyện làm đường; phương án ① là \"새 주차장을 만드는 것\" (sai vì công trình là sửa chữa, không nói làm bãi mới).",
+   "sua": "Sửa lời ghi chú nhiễu cho khớp: \"① E3 (suy diễn sai từ 공사: đoạn nghe không nói làm bãi mới)\"."
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 23,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Người nam uống cà phê buổi tối (\"저녁에 커피를 마셔요?\" \"밤 아홉 시에도 마셔요\") nhưng lời khuyên của người nữ là \"오후에는 커피 대신 따뜻한 차를 마시는 것이 좋아요\"; đáp án ① cũng nói \"오후에는\". Hơi lệch giữa vấn đề (buổi tối) và lời khuyên (buổi chiều), không làm sai đáp án.",
+   "sua": "Đổi \"오후에는\" thành \"저녁에는\" ở lời đọc và ở đáp án ①."
+  },
+  {
+   "ma_muc": "A6",
+   "cau": 56,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đoạn văn (55–56) đang dùng -ㅂ니다 nhưng có \"휴대전화를 보지 말고 먼 곳을 보세요.\" (đuôi -세요) giữa văn bản, mức lịch sự không đồng nhất trong cùng một đoạn văn viết.",
+   "sua": "Đổi thành \"…먼 곳을 보는 것이 좋습니다.\" hoặc \"…먼 곳을 봅니다.\" (kiểm lại độ dài đoạn 113–133 chữ Hàn)."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 57,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ③ (다)-(나)-(가)-(라) \"오늘은 하루 종일 비가 올 것 같았습니다. 어제 저녁에 … 일기 예보를 봤습니다. 그래서 오늘 아침에 우산을…\" đọc được như kết luận trước rồi nêu căn cứ, không sai hẳn; đáp án ① rõ hơn vì (다) dùng \"같았습니다\" (quá khứ) cần có nguồn tin trước.",
+   "sua": "Có thể giữ. Nếu muốn chặt hơn, thêm \"그래서\"/\"그런데\" hoặc dấu hiệu thời gian vào (다) để câu này không thể đứng đầu."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 59,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Vị trí ④ (sau \"그래서 저는 이번 달에 작은 사진기를 샀습니다.\") chèn \"친구가 좋아하는 것을 보니까 … 찍고 싶어졌습니다\" vẫn đọc mượt (giải thích thêm động lực trước \"앞으로는…\"); đáp án ③ tốt hơn vì nối thẳng với \"그래서\".",
+   "sua": "Có thể giữ. Muốn chặt hơn thì đổi câu thứ sau ㉣ thành câu bắt đầu bằng \"그래서\" hoặc \"그러면\" để câu chèn ở ㉣ tạo mạch đứt rõ."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 49,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đáp án ② \"자리를 드리니까 할머니께서 웃으셨습니다\": -(으)니까 theo nghĩa \"làm A thì phát hiện B\" đúng ngữ pháp nhưng gần cấp 3; cách nói quen thuộc ở cấp 2 sẽ là \"드렸더니/드렸을 때\". Vẫn đúng, chỉ hơi nặng so với trần cấp 1–2.",
+   "sua": "Không bắt buộc. Nếu muốn nhẹ hơn: đổi đáp án thành \"드렸을 때\" và đổi nhiễu tương ứng."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 70,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đáp án câu 70 ① \"저는 늦었지만 선배님들이 화를 내지 않았습니다\" nêu sẵn quan hệ tương phản giữa \"늦었습니다\" và \"화를 내지 않고\", giúp suy ra liên từ \"그러나\" ở câu 69. Mức lộ nhẹ vì câu 69 giải được từ đoạn văn.",
+   "sua": "Có thể giữ; nếu muốn tách hẳn, diễn đạt đáp án 70 không dùng \"~지만\" (ví dụ \"선배님들이 저에게 웃으면서 인사해 주셨습니다\")."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 8,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. ② 식당 (đặt chỗ) còn ghép được, nhưng '이 층 이백일 호' là số phòng khách sạn nên ① sát hơn.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 53,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. ② 그리고 ghép được về ngữ pháp, nhưng ③ (đối lập giữa niềm vui và nỗi buồn) sát nghĩa hơn.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 65,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. ② 그리고 ghép được về nghĩa, nhưng ④ (tốt nhưng cần lưu ý) sát ý văn hơn.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  }
+ ],
+ "quyet_dinh": []
+}

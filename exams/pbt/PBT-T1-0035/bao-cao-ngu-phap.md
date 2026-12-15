@@ -1,0 +1,19 @@
+# Báo cáo ngữ pháp: PBT-T1-0035
+
+Số câu kiểm: 70.
+
+## CHẶN (mẫu trong danh sách chặn tay)
+
+(không có)
+
+## CẢNH BÁO (mẫu chưa được dạy ở cấp 1–2)
+
+- câu 22: mẫu '은데요' xuất hiện đầu ở quyển 3 (> 2): …학생들이 더 즐거울 것 같은데요.…
+- câu 29: mẫu '나요' xuất hiện đầu ở quyển 3 (> 2): …노래 연습을 할 건데 안에 피아노가 있나요?…
+- câu 29: mẫu '게+하' xuất hiện đầu ở quyển 3 (> 2): …네, 쓰기 전처럼 깨끗하게 해 주세요.…
+- câu 30: mẫu '나요' xuất hiện đầu ở quyển 3 (> 2): …노래 연습을 할 건데 안에 피아노가 있나요?…
+- câu 30: mẫu '게+하' xuất hiện đầu ở quyển 3 (> 2): …네, 쓰기 전처럼 깨끗하게 해 주세요.…
+
+## Ghi chú (mẫu không thấy trong giáo trình)
+
+- câu 23: mẫu '었+는데+버리' không thấy trong giáo trình: …이 반찬은 조금 남았는데 버릴까요?…

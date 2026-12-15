@@ -1,0 +1,409 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "B5",
+   "cau": 19,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đổi 담아 놓았어요 thành 담았어요; câu kính đổi thành 차를 마실 때 안경을 벗었어요.; bỏ kết cấu duy trì trạng thái. (A)",
+   "sua": "Đổi 담아 놓았어요 thành 담았어요; câu kính đổi thành 차를 마실 때 안경을 벗었어요.; bỏ kết cấu duy trì trạng thái. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 20,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đổi thành 차를 마실 때 안경을 벗었어요.; suy đoán quá khứ -았나 보다 vượt phạm vi. (A)",
+   "sua": "Đổi thành 차를 마실 때 안경을 벗었어요.; suy đoán quá khứ -았나 보다 vượt phạm vi. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 21,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đổi 점심을 먹으며 thành 점심을 먹으면서; liên kết văn viết -으며 không cần thiết ở sơ cấp. (A)",
+   "sua": "Đổi 점심을 먹으며 thành 점심을 먹으면서; liên kết văn viết -으며 không cần thiết ở sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 23,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Câu 23 đổi thành 미리 물건 사진을 올리고; câu 29–30 đổi thành 네, 사진을 한번 찾아볼게요.; bỏ nghi vấn gián tiếp -(으)ㄴ지. (A)",
+   "sua": "Câu 23 đổi thành 미리 물건 사진을 올리고; câu 29–30 đổi thành 네, 사진을 한번 찾아볼게요.; bỏ nghi vấn gián tiếp -(으)ㄴ지. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 27,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đổi 오래 쓰고 싶어 하는 사람도 있겠는데요 thành 오래 써도 돼요?; bỏ tổ hợp phỏng đoán và dẫn nhập phức tạp. (A)",
+   "sua": "Đổi 오래 쓰고 싶어 하는 사람도 있겠는데요 thành 오래 써도 돼요?; bỏ tổ hợp phỏng đoán và dẫn nhập phức tạp. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 28,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đổi 오래 쓰고 싶어 하는 사람도 있겠는데요 thành 오래 써도 돼요?; bỏ tổ hợp phỏng đoán và dẫn nhập phức tạp. (A)",
+   "sua": "Đổi 오래 쓰고 싶어 하는 사람도 있겠는데요 thành 오래 써도 돼요?; bỏ tổ hợp phỏng đoán và dẫn nhập phức tạp. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 43,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: 보관하고 계셨습니다 là kính ngữ tiếp diễn gắn 고 계시, gói xác nhận ngoài trần quyển 2. Đổi thành 과일 가게 아주머니가 제 모자를 가지고 있었습니다; vẫn giữ được đáp án ④ về việc đưa bánh. (B)",
+   "sua": "보관하고 계셨습니다 là kính ngữ tiếp diễn gắn 고 계시, gói xác nhận ngoài trần quyển 2. Đổi thành 과일 가게 아주머니가 제 모자를 가지고 있었습니다; vẫn giữ được đáp án ④ về việc đưa bánh. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 49,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: 쓰던 trong 아버지가 어렸을 때 쓰던 작은 신발 dùng định ngữ hồi tưởng ngoài cấp 2. Đổi câu thành 안에는 아버지의 옛날 작은 신발이 있었습니다; câu 49 vẫn hỏi liên từ 그래서. (B)",
+   "sua": "쓰던 trong 아버지가 어렸을 때 쓰던 작은 신발 dùng định ngữ hồi tưởng ngoài cấp 2. Đổi câu thành 안에는 아버지의 옛날 작은 신발이 있었습니다; câu 49 vẫn hỏi liên từ 그래서. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 50,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Câu 50 dùng chung đoạn có 쓰던 ngoài cấp 2. Đổi thành 안에는 아버지의 옛날 작은 신발이 있었습니다, giữ dữ kiện thấy đôi giày để ① đúng. (B)",
+   "sua": "Câu 50 dùng chung đoạn có 쓰던 ngoài cấp 2. Đổi thành 안에는 아버지의 옛날 작은 신발이 있었습니다, giữ dữ kiện thấy đôi giày để ① đúng. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 51,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: 가족이 몇 명인지 là nghi vấn gián tiếp ngoài trần. Đổi thành 생선을 사기 전에 가족 수를 생각해 봅니다 hoặc 가족이 몇 명입니까? 먼저 생각해 봅니다; giữ ý mua theo số người ăn. (B)",
+   "sua": "가족이 몇 명인지 là nghi vấn gián tiếp ngoài trần. Đổi thành 생선을 사기 전에 가족 수를 생각해 봅니다 hoặc 가족이 몇 명입니까? 먼저 생각해 봅니다; giữ ý mua theo số người ăn. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 52,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đoạn chung chứa 가족이 몇 명인지, nghi vấn gián tiếp ngoài cấp 2. Đổi thành 가족 수를 생각해 봅니다 hoặc tách thành hai câu đơn hỏi số người; giữ ý mua lượng cá vừa đủ. (B)",
+   "sua": "Đoạn chung chứa 가족이 몇 명인지, nghi vấn gián tiếp ngoài cấp 2. Đổi thành 가족 수를 생각해 봅니다 hoặc tách thành hai câu đơn hỏi số người; giữ ý mua lượng cá vừa đủ. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 53,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: 일을 하다가 힘들 때마다 dùng -다가 vượt trần. Đổi thành 요즘은 일이 힘들면 그 산을 봅니다; câu ㉠ vẫn nối bằng 그래서 và giữ ý nhìn núi khi mệt. (B)",
+   "sua": "일을 하다가 힘들 때마다 dùng -다가 vượt trần. Đổi thành 요즘은 일이 힘들면 그 산을 봅니다; câu ㉠ vẫn nối bằng 그래서 và giữ ý nhìn núi khi mệt. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 54,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Phương án sai ④ 형은 제가 일을 못하게 했습니다 chứa cấu trúc sai khiến -게 하 vượt cấp. Đổi thành 형은 저에게 일을 하지 말라고 했습니다 vẫn có gián tiếp ngoài cấp; nên dùng 형은 제 일을 싫어했습니다 làm nhiễu sai rõ và vừa trình độ. (B)",
+   "sua": "Phương án sai ④ 형은 제가 일을 못하게 했습니다 chứa cấu trúc sai khiến -게 하 vượt cấp. Đổi thành 형은 저에게 일을 하지 말라고 했습니다 vẫn có gián tiếp ngoài cấp; nên dùng 형은 제 일을 싫어했습니다 làm nhiễu sai rõ và vừa trình độ. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 57,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: (라) 자리가 있는지 물었습니다 dùng nghi vấn gián tiếp ngoài cấp. Đổi thành 나오는 길에 친구와 만날 찻집에 전화했습니다. \"자리 있어요?\" 하고 물었습니다; vẫn đứng sau (가) và trước (다). (B)",
+   "sua": "(라) 자리가 있는지 물었습니다 dùng nghi vấn gián tiếp ngoài cấp. Đổi thành 나오는 길에 친구와 만날 찻집에 전화했습니다. \"자리 있어요?\" 하고 물었습니다; vẫn đứng sau (가) và trước (다). (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 58,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: (라) 제가 키우던 나무 dùng -던 ngoài cấp. Đổi thành 지난주에 우리 집 나무의 잎이 아래로 내려가 있는 것을 봤습니다; vẫn nêu sự kiện quan sát đầu tiên. (B)",
+   "sua": "(라) 제가 키우던 나무 dùng -던 ngoài cấp. Đổi thành 지난주에 우리 집 나무의 잎이 아래로 내려가 있는 것을 봤습니다; vẫn nêu sự kiện quan sát đầu tiên. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 59,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: 집에 와서 같이 먹자고 하셨습니다 dùng lời rủ gián tiếp -자고 ngoài cấp. Đổi thành 친구 어머니가 말씀하셨습니다. \"우리 집에 와서 같이 먹어요.\"; đồng thời đổi 그 소리를 듣고 thành 그 말을 듣고 để trỏ đúng lời kể. (B)",
+   "sua": "집에 와서 같이 먹자고 하셨습니다 dùng lời rủ gián tiếp -자고 ngoài cấp. Đổi thành 친구 어머니가 말씀하셨습니다. \"우리 집에 와서 같이 먹어요.\"; đồng thời đổi 그 소리를 듣고 thành 그 말을 듣고 để trỏ đúng lời kể. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đoạn chung câu 60 có 같이 먹자고 하셨습니다 ngoài cấp 2. Chuyển thành lời nói trực tiếp \"우리 집에 와서 같이 먹어요.\" 하고 말씀하셨습니다; giữ sự kiện hai người ăn tối cuối tuần và sửa 그 소리를 thành 그 말을. (B)",
+   "sua": "Đoạn chung câu 60 có 같이 먹자고 하셨습니다 ngoài cấp 2. Chuyển thành lời nói trực tiếp \"우리 집에 와서 같이 먹어요.\" 하고 말씀하셨습니다; giữ sự kiện hai người ăn tối cuối tuần và sửa 그 소리를 thành 그 말을. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Điểm giống 1.00 với câu 60 đề ngay trước là tín hiệu trùng ý rất mạnh. Viết lại tình huống và thông tin kiểm tra ở đoạn 59–60, chẳng hạn chuyện người kể mời người hàng xóm ăn tối vào một ngày cụ thể, rồi hỏi ai đến nhà và ngày nào; giữ câu chèn có một vị trí duy nhất. (B)",
+   "sua": "Điểm giống 1.00 với câu 60 đề ngay trước là tín hiệu trùng ý rất mạnh. Viết lại tình huống và thông tin kiểm tra ở đoạn 59–60, chẳng hạn chuyện người kể mời người hàng xóm ăn tối vào một ngày cụ thể, rồi hỏi ai đến nhà và ngày nào; giữ câu chèn có một vị trí duy nhất. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 65,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Nhiễu ② 문의 크기를 잊어버리면 có -어 버리 ngoài cấp. Thay ② bằng 문의 크기를 모르면; ý nhiễu vẫn sai so với chuẩn bị kỹ. (B)",
+   "sua": "Nhiễu ② 문의 크기를 잊어버리면 có -어 버리 ngoài cấp. Thay ② bằng 문의 크기를 모르면; ý nhiễu vẫn sai so với chuẩn bị kỹ. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 66,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cụm 지나갈 수 있는지 dùng -는지 ngoài cấp 2. Đổi sang 집 문의 크기를 알아봐야 합니다 để bỏ nghi vấn gián tiếp mà vẫn giữ căn cứ cho đáp án ②. (B)",
+   "sua": "Cụm 지나갈 수 있는지 dùng -는지 ngoài cấp 2. Đổi sang 집 문의 크기를 알아봐야 합니다 để bỏ nghi vấn gián tiếp mà vẫn giữ căn cứ cho đáp án ②. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 68,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Nhiễu ① 신문은 읽자마자 버리는 것이 좋습니다 dùng -자마자 ngoài cấp. Đổi thành 신문은 다 읽으면 바로 버리는 것이 좋습니다; vẫn trái nội dung tái sử dụng. (B)",
+   "sua": "Nhiễu ① 신문은 읽자마자 버리는 것이 좋습니다 dùng -자마자 ngoài cấp. Đổi thành 신문은 다 읽으면 바로 버리는 것이 좋습니다; vẫn trái nội dung tái sử dụng. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 69,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đoạn chung 아주머니는 무거운 쌀 봉지를 들고 계셨습니다 dùng kính ngữ tiếp diễn 고 계시 ngoài cấp. Đổi thành 아주머니는 무거운 쌀 봉지를 들고 있었습니다; giữ sự kiện người kể giúp bà. (B)",
+   "sua": "Đoạn chung 아주머니는 무거운 쌀 봉지를 들고 계셨습니다 dùng kính ngữ tiếp diễn 고 계시 ngoài cấp. Đổi thành 아주머니는 무거운 쌀 봉지를 들고 있었습니다; giữ sự kiện người kể giúp bà. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 70,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Câu 70 cùng đọc đoạn chứa 들고 계셨습니다, mẫu 고 계시 vượt trần. Đổi thành 들고 있었습니다; suy luận ③ về niềm vui khi giúp người vẫn giữ nguyên. (B)",
+   "sua": "Câu 70 cùng đọc đoạn chứa 들고 계셨습니다, mẫu 고 계시 vượt trần. Đổi thành 들고 있었습니다; suy luận ③ về niềm vui khi giúp người vẫn giữ nguyên. (B)"
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 44,
+   "muc": "CHẶN",
+   "mo_ta": "Người kể chỉ nói với em 내일은 네가 사 줘, không có câu nào cho biết em đồng ý. Đáp án ① 동생이 내일 우유를 살 겁니다 khẳng định một việc chưa được xác lập từ đoạn. [B nêu, người phân xử đồng ý]",
+   "sua": "Sau lời nhờ thêm 동생은 알겠다고 했습니다, hoặc đổi ① thành 저는 동생에게 내일 우유를 사 달라고 했습니다 (nếu phạm vi ngữ pháp cho phép thì mới dùng lời gián tiếp)."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 51,
+   "muc": "CHẶN",
+   "mo_ta": "Sau 하지만 집에 가져와서 바로 먹지 않으면 맛이 나빠질 수 있습니다, cả ② 그래서 và ④ 그러니까 đều nối hợp lý với 먹을 만큼만 사면 좋습니다. Câu điền liên từ có hai đáp án có thể bảo vệ. [B nêu, người phân xử đồng ý]",
+   "sua": "Thay ④ 그러니까 bằng một liên từ đối lập không hợp ngữ cảnh, chẳng hạn 그렇지만, rồi kiểm lại các phương án còn lại."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 53,
+   "muc": "CHẶN",
+   "mo_ta": "Cụm 그때 같이 일하는 형이 멀리 보이는 \"산을 보세요.\" 하고 말했습니다 để 멀리 보이는 đứng ngoài lời dẫn, không gắn được với danh từ 산 bên trong câu trích; đây là cấu trúc tiếng Hàn sai/gượng rõ. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành 그때 같이 일하는 형이 말했습니다. \"저기 산을 보세요.\" để lời dẫn tự đủ nghĩa; giữ mạch câu sau về 산."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 그래서 là liên từ cơ bản đo quan hệ nhân quả, 동생 là danh từ quan hệ gia đình; lặp từ thông dụng ở ba ngữ cảnh khác nhau không làm lộ đáp án hoặc tạo đáp án thứ hai. Chấp nhận ngoại lệ tần suất. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 2,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] nghi cùng ý với câu 1 của đề PBT-T1-0002 (điểm giống 0.77). Điểm tương đồng và nhãn nghi vấn chưa chứng minh trùng thông tin cần tìm; tình huống sơ cấp dùng chung không tự tạo lỗi. Đáp án câu hiện tại duy nhất. Không kết luận sao chép khi chưa có đối chiếu nội dung nguồn. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 7,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] nghi cùng ý với câu 9 của đề PBT-T1-0028 (điểm giống 0.72). Điểm tương đồng và nhãn nghi vấn chưa chứng minh trùng thông tin cần tìm; tình huống sơ cấp dùng chung không tự tạo lỗi. Đáp án câu hiện tại duy nhất. Không kết luận sao chép khi chưa có đối chiếu nội dung nguồn. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] nghi cùng ý với câu 7 của đề PBT-T1-0009 (điểm giống 0.65). Điểm tương đồng và nhãn nghi vấn chưa chứng minh trùng thông tin cần tìm; tình huống sơ cấp dùng chung không tự tạo lỗi. Đáp án câu hiện tại duy nhất. Không kết luận sao chép khi chưa có đối chiếu nội dung nguồn. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 10,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] nghi cùng ý với câu 8 của đề PBT-T1-0022 (điểm giống 0.61). Điểm tương đồng và nhãn nghi vấn chưa chứng minh trùng thông tin cần tìm; tình huống sơ cấp dùng chung không tự tạo lỗi. Đáp án câu hiện tại duy nhất. Không kết luận sao chép khi chưa có đối chiếu nội dung nguồn. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] nghi cùng ý với câu 13 của đề PBT-T1-0022 (điểm giống 0.65). Điểm tương đồng và nhãn nghi vấn chưa chứng minh trùng thông tin cần tìm; tình huống sơ cấp dùng chung không tự tạo lỗi. Đáp án câu hiện tại duy nhất. Không kết luận sao chép khi chưa có đối chiếu nội dung nguồn. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] nghi cùng ý với câu 14 của đề PBT-T1-0021 (điểm giống 0.59). Điểm tương đồng và nhãn nghi vấn chưa chứng minh trùng thông tin cần tìm; tình huống sơ cấp dùng chung không tự tạo lỗi. Đáp án câu hiện tại duy nhất. Không kết luận sao chép khi chưa có đối chiếu nội dung nguồn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 23,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 có nghĩa toàn thể cần đối chiếu lời nghe, không tự đánh dấu sai: câu 30 cũng có 모두 trong lời thoại đúng về ảnh đứng; phương án sai do ngồi. Không bắt buộc cân bằng từ tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 có nghĩa toàn thể cần đối chiếu lời nghe, không tự đánh dấu sai: câu 30 cũng có 모두 trong lời thoại đúng về ảnh đứng; phương án sai do ngồi. Không bắt buộc cân bằng từ tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 25,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 이용하시는 분들께 chỉ ghép định ngữ hiện tại -는 với kính ngữ -시- và 분, đều sơ cấp; không có cấu trúc nâng cao độc lập. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 이용하시는 분들께 chỉ ghép định ngữ hiện tại -는 với kính ngữ -시- và 분, đều sơ cấp; không có cấu trúc nâng cao độc lập. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] nghi cùng ý với câu 26 của đề PBT-T1-0033 (điểm giống 1.00). Điểm tương đồng và nhãn nghi vấn chưa chứng minh trùng thông tin cần tìm; tình huống sơ cấp dùng chung không tự tạo lỗi. Đáp án câu hiện tại duy nhất. Không kết luận sao chép khi chưa có đối chiếu nội dung nguồn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오 là câu lệnh chuẩn được yêu cầu giữ nguyên; trùng câu lệnh không phải sao chép nội dung đề. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] nghi cùng ý với câu 28 của đề PBT-T1-0033 (điểm giống 1.00). Điểm tương đồng và nhãn nghi vấn chưa chứng minh trùng thông tin cần tìm; tình huống sơ cấp dùng chung không tự tạo lỗi. Đáp án câu hiện tại duy nhất. Không kết luận sao chép khi chưa có đối chiếu nội dung nguồn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오 là câu lệnh chuẩn được yêu cầu giữ nguyên; trùng câu lệnh không phải sao chép nội dung đề. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 29,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 크게 하면 là trạng từ 크게 + 하다 mang nghĩa làm ảnh lớn, không phải kết cấu sai khiến -게 하다; điều kiện -면 sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 크게 하면 là trạng từ 크게 + 하다 mang nghĩa làm ảnh lớn, không phải kết cấu sai khiến -게 하다; điều kiện -면 sơ cấp. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 có nghĩa toàn thể cần đối chiếu lời nghe, không tự đánh dấu sai: câu 30 cũng có 모두 trong lời thoại đúng về ảnh đứng; phương án sai do ngồi. Không bắt buộc cân bằng từ tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] nghi cùng ý với câu 30 của đề PBT-T1-0033 (điểm giống 1.00). Điểm tương đồng và nhãn nghi vấn chưa chứng minh trùng thông tin cần tìm; tình huống sơ cấp dùng chung không tự tạo lỗi. Đáp án câu hiện tại duy nhất. Không kết luận sao chép khi chưa có đối chiếu nội dung nguồn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오 là câu lệnh chuẩn được yêu cầu giữ nguyên; trùng câu lệnh không phải sao chép nội dung đề. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 31,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm giống 0.61 với câu 32 đề khác chưa chứng minh trùng ý cụ thể; câu hiện tại hỏi phân loại nghề qua hai người thân, dữ kiện và đáp án tự nhất quán. Không có bằng chứng đủ mạnh để yêu cầu đổi. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cấu trúc 물을 한 잔 마십니다 kiểm danh từ đơn vị 잔, là khuôn từ vựng rất cơ bản; điểm giống 0.54 không đủ cho thấy sao chép tình huống và phương án, nên giữ câu. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm giống 0.58 với đề khác là tín hiệu yếu; tình huống riêng ở đây là người làm trên thuyền được đồng nghiệp khuyên nhìn núi. Chưa có đối chiếu cụ thể cho thấy cần viết lại. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ③ 큰 물건은 모두 계단으로 주차해야 합니다 sai vì không thể 주차 đồ đạc trên cầu thang; từ 모두 không phải yếu tố duy nhất giúp loại nó. ① và ④ cũng trái việc đo cửa trước khi mua, nên riêng từ tuyệt đối không lộ ②. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-08",
+  "ket_luan": "không đạt"
+ }
+}

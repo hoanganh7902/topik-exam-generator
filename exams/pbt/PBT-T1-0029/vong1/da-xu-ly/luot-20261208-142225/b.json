@@ -1,0 +1,27 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"J1","cau":33,"muc":"CẢNH BÁO","mo_ta":"Câu 33 gần như trùng câu 33 của PBT-T1-0001: cùng khuôn 'bố/tôi là 의사, mẹ/bạn là 선생님' và cùng đáp án 직업.","sua":"Đổi cặp nghề và khung, ví dụ '저는 요리사입니다. 동생은 경찰입니다.' hoặc đổi sang phạm trù khác (가족, 운동, 과목)."},
+  {"ma_muc":"J1","cau":34,"muc":"CẢNH BÁO","mo_ta":"Câu 34 '저는 아홉 시( ) 여섯 시까지 일합니다' đáp án 부터 trùng khuôn câu 39 của PBT-T1-0012 ('아홉 시( ) 일합니다. 여섯 시에 끝납니다') và các đề khác.","sua":"Đổi sang trợ từ khác hoặc tình huống khác, ví dụ '동생은 학교( ) 집까지 걸어서 옵니다' (에서) hoặc '저는 어머니( ) 선물을 받았습니다' (께/에게서)."},
+  {"ma_muc":"J1","cau":39,"muc":"CẢNH BÁO","mo_ta":"Câu 39 '친구( ) 같이 ... 갔습니다' đáp án 와 trùng khuôn câu 34 của PBT-T1-0001 ('친구( ) 같이 극장에 갔습니다').","sua":"Đổi sang trợ từ/tình huống khác, ví dụ '저는 동생( ) 사과를 주었습니다' (에게) hoặc '저는 버스( ) 학교에 갑니다' (로)."},
+  {"ma_muc":"A7","cau":69,"muc":"GHI CHÚ","mo_ta":"④ '읽거나 보았습니다' thực ra vẫn đúng ngữ pháp (đọc hoặc xem), lý do loại 'thiếu vế lựa chọn' yếu; '글자' thay cho '자막' hơi gượng. Đáp án ① vẫn duy nhất theo nghĩa.","sua":"Không bắt buộc."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D5","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm, chỉ ghi chú; ba nhiễu cùng khác phạm trù với 색 là đủ rõ, đáp án duy nhất."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Câu phạm trù 'màu sắc' là khuôn thường gặp của dạng 31–33; chữ và ví dụ (가방, 모자) khác các đề kia, điểm giống chỉ ~0.6."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Như trên (đề PBT-T1-0030), chỉ trùng phạm trù, không trùng nội dung."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Như trên (đề PBT-T1-0035)."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Trùng gần nguyên văn câu 33 PBT-T1-0001 (의사, 선생님, đáp án 직업); đổi nghề và khung như đề xuất."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"sửa","ly_do":"Cùng một lần sửa câu 33 (đối chiếu PBT-T1-0018)."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"sửa","ly_do":"Khuôn '아홉 시 + 부터' trùng PBT-T1-0012 câu 39; sửa sang trợ từ hoặc tình huống khác."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"sửa","ly_do":"Cùng một lần sửa câu 34 (đối chiếu PBT-T1-0012)."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"sửa","ly_do":"Cùng một lần sửa câu 34 (đối chiếu PBT-T1-0013)."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"sửa","ly_do":"Cùng một lần sửa câu 34 (đối chiếu PBT-T1-0024)."},
+  {"ma_muc":"J1","cau":35,"quyet_dinh":"chấp nhận","ly_do":"Khuôn 'trời mưa nên mang 우산' phổ biến trong đời sống, điểm giống thấp (0.53); nhiễu và câu khác nên chỉ trùng chủ đề."},
+  {"ma_muc":"J1","cau":35,"quyet_dinh":"chấp nhận","ly_do":"Như trên (PBT-T1-0036, 0.58)."},
+  {"ma_muc":"J1","cau":39,"quyet_dinh":"sửa","ly_do":"Trùng khuôn 친구 와 같이 với câu 34 PBT-T1-0001; đổi trợ từ/tình huống."},
+  {"ma_muc":"J1","cau":39,"quyet_dinh":"sửa","ly_do":"Cùng một lần sửa câu 39 (đối chiếu PBT-T1-0031)."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"chấp nhận","ly_do":"Chỗ trống liên từ 그러나 'đối lập' là dạng câu cố định của TOPIK I; đoạn văn (đi xe đạp) khác đề kia, điểm 0.58 chỉ do khuôn."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"chấp nhận","ly_do":"Như trên (PBT-T1-0018)."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"chấp nhận","ly_do":"Như trên (PBT-T1-0026)."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

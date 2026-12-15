@@ -1,0 +1,1 @@
+Đã đọc mù 31–70. C34 교실을 나오다 cũng dùng được (rời lớp), nên 을 và 에서 đều đúng. C61 그래서 ít nhất hợp hơn 그런데 vì đóng vai người khác nên nói dễ; không đáp án duy nhất. C55 배우면서 cũng có thể phân biệt học nhiều từ và dùng từng ít thường xuyên; cần giảm mơ hồ. C36 đáp án 부릅니다 lặp chính 보기, lộ đáp án qua ví dụ. Các câu khác chưa thấy lỗi cứng.

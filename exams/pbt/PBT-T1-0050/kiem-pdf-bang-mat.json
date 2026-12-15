@@ -1,0 +1,61 @@
+{
+  "ma_de": "PBT-T1-0050",
+  "ket_luan": "ĐẠT",
+  "phuong_phap": "Render PyMuPDF 1.35x; xem bằng mắt từng trang, contact sheet 2x2 và trang riêng.",
+  "files": [
+    {
+      "file": "de-thi.pdf",
+      "so_trang": 17,
+      "so_trang_da_xem": 17,
+      "trang_da_xem": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "ket_luan": "ĐẠT",
+      "van_de": []
+    },
+    {
+      "file": "dap-an.pdf",
+      "so_trang": 1,
+      "so_trang_da_xem": 1,
+      "trang_da_xem": [
+        1
+      ],
+      "ket_luan": "ĐẠT",
+      "van_de": []
+    },
+    {
+      "file": "script-nghe.pdf",
+      "so_trang": 4,
+      "so_trang_da_xem": 4,
+      "trang_da_xem": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ket_luan": "ĐẠT",
+      "van_de": []
+    }
+  ],
+  "ghi_chu": [
+    "Font Hàn đúng, không vuông/tràn/cắt; đủ hình rõ; không lộ metadata biên soạn nội bộ.",
+    "Đề thi trang 17 chỉ có câu 70; nhóm 69–70 sang trang nhưng câu và phương án đều nguyên khối, không cắt chữ.",
+    "Giữ nhãn tiếng Việt của template theo xác nhận."
+  ]
+}

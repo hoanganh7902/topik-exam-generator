@@ -1,0 +1,25 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+  "loi": [
+    {"ma_muc":"A10","cau":12,"muc":"CẢNH BÁO","mo_ta":"Hội thoại \"버스로 오래 걸려요 / 그럼 지하철을 타세요. 삼십 분 걸려요\": đáp án ② 교통 nhưng ③ 시간 cũng bảo vệ được vì cả hai lượt đều nói về thời gian (\"오래 걸려요\", \"삼십 분 걸려요\"). Nhiễu ③ không sai xác định rõ, nguy cơ hai đáp án.","sua":"Viết lại hội thoại để thông tin thời gian không xuất hiện, ví dụ: 여자: 학교에 어떻게 가요? / 남자: 저는 자전거를 타고 가요. 버스는 사람이 많아요. Giữ ② 교통, ③ 시간 khi đó sai rõ."},
+    {"ma_muc":"A9","cau":27,"muc":"GHI CHÚ","mo_ta":"\"이사한 지 일주일인데\" nhưng \"아이가 오늘 저녁부터 거기에서 자야 해요\" và phải \"침대하고 책상을 먼저 놓아야 해요\": hơi gượng (một tuần mà phòng trẻ chưa có giường). Không ảnh hưởng đáp án.","sua":"Có thể đổi \"일주일\" thành \"어제\" hoặc \"이틀\" cho hợp lý (không bắt buộc)."},
+    {"ma_muc":"A10","cau":24,"muc":"GHI CHÚ","mo_ta":"Phương án ① \"비 오는 날에는 버스를 타는 것이 좋아요\" là lời người nữ thật sự nói; vẫn thua ② về ý chính nên đáp án duy nhất, chỉ ghi nhận.","sua":"Không bắt buộc."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"J1","cau":3,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.67, trùng với câu 1 của PBT-T1-0002; cùng mẫu \"이 + đồ vật + 누구 거예요? → 제 + người thân 거예요\". Đề xuất sửa: đổi thông tin hỏi, ví dụ 남자: 이 의자는 어디에서 샀어요? đáp án ① 가구점에서 샀어요; nhiễu ② 의자가 아주 편해요 (A1), ③ 어제 샀어요 hoặc 삼만 원이에요 (A2), ④ 네, 의자예요 (A3)."},
+    {"ma_muc":"J1","cau":3,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.67, trùng với câu 2 của PBT-T1-0034 (cùng ý nên sửa chung một lần với mục trên): đổi tình huống và thông tin cần tìm như đề xuất ở mục trước, không chỉ đổi cách diễn đạt."},
+    {"ma_muc":"D5","cau":6,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm (D5, chỉ GHI CHÚ). Về nghĩa cả ba nhiễu (어서 오세요, 처음 뵙겠습니다, 안녕히 가세요) đều sai rõ với lời xin lỗi \"죄송해요. 제가 컵을 깼어요\" và không có phương án thứ hai bảo vệ được; chỉ cùng một chiến lược A4 là chấp nhận được."},
+    {"ma_muc":"J1","cau":8,"quyet_dinh":"chấp nhận","ly_do":"Chỉ một đề (PBT-T1-0013) trùng ở mức 0.63, mức vừa phải; câu \"산 + 나무 아래에서 쉬어요\" là mẫu địa điểm phổ biến của dạng câu 7-10, lời thoại và nhiễu của đề này khác. Không có nguy cơ đáp án lặp ở nhiều đề."},
+    {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Chỉ một đề (PBT-T1-0013) trùng ở mức 0.58, thấp; đáp án 집 với dấu hiệu \"방, 거실, 어머니\" là mẫu gần như bắt buộc của câu địa điểm cấp 1, lời thoại cụ thể khác."},
+    {"ma_muc":"J1","cau":10,"quyet_dinh":"sửa","ly_do":"Trùng cùng lúc với PBT-T1-0019 (0.58) và PBT-T1-0027 (0.60) ở câu địa điểm: \"자전거 앞바퀴 소리 → 자전거 가게\" đã lặp trong nhiều đề. Đề xuất sửa: đổi nơi, ví dụ 우체국: 여자: 이 상자를 부산에 보내고 싶어요. / 남자: 먼저 무게를 볼게요. 잠깐 기다리세요. Đáp án ③ 우체국; nhiễu ① 신발 가게, ② 서점, ④ 주유소 giữ nhãn B1/B3."},
+    {"ma_muc":"J1","cau":10,"quyet_dinh":"sửa","ly_do":"Trùng PBT-T1-0027 (0.60) cùng mục trên; sửa chung bằng cách đổi địa điểm và tình huống như đề xuất ở mục trước."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Trùng PBT-T1-0018 (0.62) và PBT-T1-0021 (0.58) cho chủ đề 교통 qua đi làm bằng bus/tàu; đồng thời câu 12 có nguy cơ hai đáp án 교통/시간 (xem mục lỗi A10). Sửa chung: đổi tình huống thành \"학교에 어떻게 가요? / 저는 자전거를 타고 가요. 버스는 사람이 많아요\" (không nhắc thời gian)."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Trùng PBT-T1-0021 (0.58) cùng mục trên; sửa chung một lần như đã nêu, đồng thời giải quyết nguy cơ hai đáp án."},
+    {"ma_muc":"J1","cau":13,"quyet_dinh":"sửa","ly_do":"Bị ba đề trùng (PBT-T1-0007 0.61, PBT-T1-0008 0.59, PBT-T1-0021 0.59): \"커튼/đồ vật + màu xanh → 색깔\" là mẫu lặp. Đề xuất sửa: đổi phạm trù, ví dụ 크기: 여자: 이 신발은 작아요? / 남자: 네, 한 치수 큰 것이 있어요. Đáp án ① 크기; nhiễu 요금, 번호, 모양 giữ B3/B1."},
+    {"ma_muc":"J1","cau":13,"quyet_dinh":"sửa","ly_do":"Trùng PBT-T1-0008 (0.59) cùng mục trên; sửa chung bằng cách đổi phạm trù và tình huống."},
+    {"ma_muc":"J1","cau":13,"quyet_dinh":"sửa","ly_do":"Trùng PBT-T1-0021 (0.59) cùng mục trên; sửa chung một lần, không chỉ đổi cách diễn đạt."},
+    {"ma_muc":"J1","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Chỉ một đề (PBT-T1-0009) trùng ở mức 0.58, thấp; lời thoại \"매운 음식을 못 먹어요 / 맵지 않은 국\" cụ thể và đáp án 음식 duy nhất, không cần viết lại."},
+    {"ma_muc":"D5","cau":19,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm (D5, chỉ GHI CHÚ). Về nghĩa cả ba nhiễu sai xác định: ① hôm nay (đã nói \"오늘은 고치는 사람이 없어요\"), ③ hôm nay sáng (hỏng từ 어제 아침), ④ 열 시 (đã bị từ chối); không có phương án thứ hai bảo vệ được."}
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

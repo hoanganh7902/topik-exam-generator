@@ -1,0 +1,79 @@
+{
+  "exam": "PBT-T1-0071",
+  "status": "PASS",
+  "reviewed_at": "2026-12-11T15:02:00Z",
+  "reviewer": "root; actual tool image inspection",
+  "images_viewed": 12,
+  "pdf_pages_viewed": 20,
+  "pdf_pages": {
+    "de_thi": 15,
+    "dap_an": 1,
+    "script_nghe": 4
+  },
+  "checks": [
+    "Every final image viewed; expected positions and single matching choice; same people and outfit colours/style",
+    "All final PDF pages rendered at110dpi and viewed; readable Korean, no clipping/overlaps or author explanations",
+    "Export PDF SHA256 equals reviewed source PDF"
+  ],
+  "decisions": [
+    {
+      "item": "15",
+      "decision": "Final images accepted after regeneration; towel white, box brown, woman green top/black trousers, man white shirt/navy trousers; positions distinguish all four choices. Wood seat drawing differs in width/back at alternate view, no ambiguity in the tested on/under relation."
+    },
+    {
+      "item": "16",
+      "decision": "Four distinct cleaning actions with same clothing and classroom; only window-wiping matches."
+    },
+    {
+      "item": "text images",
+      "decision": "40/41/42/63 read fully; visible text matches approved layers without literal escaped newlines."
+    },
+    {
+      "item": "U1",
+      "decision": "Pending remote publication; runner verify will check every card."
+    }
+  ],
+  "limits": [
+    "Audio machine checks only; no claim of full human listening"
+  ],
+  "sha256": {
+    "exams/pbt/PBT-T1-0071/images/15_1.png": "d6b1c8d2b3774f48beb3a8e62462ed07511c77d6cd7f3365074a2df4c66a2e04",
+    "exams/pbt/PBT-T1-0071/images/15_2.png": "d5d905b95c6fc2a18c17f6088a1f2b71455ddd689e15fcf25d4bc341a9d683e5",
+    "exams/pbt/PBT-T1-0071/images/15_3.png": "1793fa6bc3097daeb761fe17ee70ca6c11b702daa4472ef4d87de9570514afd9",
+    "exams/pbt/PBT-T1-0071/images/15_4.png": "6291612df312528453a7d690c5c84b363c716da62b81acf7fba7bb703cd7edfb",
+    "exams/pbt/PBT-T1-0071/images/16_1.png": "b45940fe53d261c66011a29a07e8ce32c0403d231a2e048b76cbf1e829143db6",
+    "exams/pbt/PBT-T1-0071/images/16_2.png": "9f4391d67df24326121d7e9ccaea0c06e2df5bd33ebd963dd4fcfa6126c897d9",
+    "exams/pbt/PBT-T1-0071/images/16_3.png": "6a7123f35253fc7d7b4063d8c807cc538187746c4924afa503bfd10c12687657",
+    "exams/pbt/PBT-T1-0071/images/16_4.png": "4799979114e035f0aea2d1b70770393fd4806de85fd6a3416de557c5b82f88fd",
+    "exams/pbt/PBT-T1-0071/images/40_info.png": "ddfc7e9138397ac81b26fff23b0b3fda1b8edb8abe6edf85f69f736a9e650147",
+    "exams/pbt/PBT-T1-0071/images/41_info.png": "f627642521eda5342bb03fc32f732d6793a56e70fee3432835149a9f101b2b47",
+    "exams/pbt/PBT-T1-0071/images/42_message.png": "c6ee6f8f5f18cbcb171aa3f8720c10c6311bd43820fcb65c53d63dc5a69cb82d",
+    "exams/pbt/PBT-T1-0071/images/63_notice.png": "01854a220c5065d3c97efb48a9db5fc7e91b92d7b801d41ef1b6a6fd76fe5bd4",
+    "exams/pbt/PBT-T1-0071/pdf/dap-an.pdf": "b86b8a38350d974c698e7e8b6dcd8cb90b5cca93e09d9c8125c023292110d29e",
+    "exams/pbt/PBT-T1-0071/pdf/de-thi.pdf": "763799be550c088fb45e9bd48c0630974f0c4da15a68b3a1d26033fb44205ed0",
+    "exams/pbt/PBT-T1-0071/pdf/script-nghe.pdf": "7ba0558f1d550128a25a81e83f43cedf518cd8f856246e62e81e857c00fa3fc6",
+    "exams/pbt/PBT-T1-0071/vong2/proof/dap-an-1.png": "273b41c91cc17f3140e6601468155931857d70b45695d19f4c7b7f035aed925a",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-01.png": "622b8158761fec16fee9c1b95d86709465dd66a474eb50137791b1b1d219f919",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-02.png": "5a56f1c54243ad542b33bf513a3c943ae16d244fe1176a5eb8e8436d4ea8b5a4",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-03.png": "8612691daae64399c1e8b708fabdf27aa0882d6fccef62406b7f6eb6b37a03c5",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-04.png": "5a5e16085bade07632739f6268c818171d0e0d52b4790a3d11954c8eaf63baf4",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-05.png": "2bd999ee5ba7e6db0497ec06e4dcdf68b7808ded84a79c0950f31bb1e7c85f25",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-06.png": "4de4b48acd3b5731281b6f4627add1e9e787361956f4648ddc6f9490b38cda03",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-07.png": "2406c9245c0693925a624c61ef32592c635a751b968fbae91c69498ab19ee77c",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-08.png": "1fbc8a6b2db68294653b914c369fbb6b027c2af2a4351cee647cb2310a2cc671",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-09.png": "57ab614850e7ea85b747f80b20949043552b7d43b7561a61e640d007d0dab850",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-10.png": "f6208db1a47247eb89556b9a5917476a10723baae776e766399747239597d065",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-11.png": "7ea076666aed20bfc5b47630123b70d1f4786dcb7b43232bb3fe9343025713fd",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-12.png": "f22753375062228793fbf7ce062864b8a6261a98a4faa256f7e7a3b28c7759c8",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-13.png": "2aa5dfea28592410f2501714793f00591c642721b71aa7fa381be8371cdba8c0",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-14.png": "b3fdbf98a0622a3898053a95099fd60fafafe8fe80d5eb4e8c49d99990f375ee",
+    "exams/pbt/PBT-T1-0071/vong2/proof/de-thi-15.png": "b882c709b5699deb511e458c61a84be99e5f8938cebc8714752ac0ae11313cc5",
+    "exams/pbt/PBT-T1-0071/vong2/proof/script-nghe-1.png": "b1845a55d4f58f0c2f0cd0c080156005082748ef9e339cf450bdfaf812f11239",
+    "exams/pbt/PBT-T1-0071/vong2/proof/script-nghe-2.png": "2735a90beb5b035e92b1f96738e49aa6fe47a1e5695e9ba175a46ec2de7c8e0d",
+    "exams/pbt/PBT-T1-0071/vong2/proof/script-nghe-3.png": "51cf7f9325eb4254ac368fde6ee60b3e7fc2802b1d8e8a2a7706d1afccd2c56f",
+    "exams/pbt/PBT-T1-0071/vong2/proof/script-nghe-4.png": "9419bebfaf007a290eab4f753422aed32ab991c99a63861bc26aaa17d4ef1550",
+    "ouput/Topik1/PBT-T1-0071/dap-an.pdf": "b86b8a38350d974c698e7e8b6dcd8cb90b5cca93e09d9c8125c023292110d29e",
+    "ouput/Topik1/PBT-T1-0071/de-thi.pdf": "763799be550c088fb45e9bd48c0630974f0c4da15a68b3a1d26033fb44205ed0",
+    "ouput/Topik1/PBT-T1-0071/script-nghe.pdf": "7ba0558f1d550128a25a81e83f43cedf518cd8f856246e62e81e857c00fa3fc6"
+  }
+}

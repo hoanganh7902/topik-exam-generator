@@ -1,0 +1,1 @@
+Đọc mù bản trích, chỉ kiểm8,63. Câu8: 빌리고 và 회원 카드 xác định thư viện②; 여행사 là nhiễu theo từ 여행, không phải địa điểm mượn sách của hội viên trong ngữ cảnh này. Câu63: thông báo đổi giờ thứ ba tuần sau,②duy nhất; ba phương án khác trái dữ kiện. Không thấy lỗi cứng mới; không bàn lại soft của câu không đổi.

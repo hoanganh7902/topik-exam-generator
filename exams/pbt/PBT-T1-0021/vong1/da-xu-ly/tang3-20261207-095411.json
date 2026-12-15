@@ -1,0 +1,210 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 8,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Gửi thư ra nước ngoài, đáp án 우체국, hai lần trùng ý với đề 0001 và 0009; đổi tình huống và đáp án, ví dụ nơi khác như 미용실 (머리를 자르다) hoặc 사진관. (A)",
+   "sua": "Gửi thư ra nước ngoài, đáp án 우체국, hai lần trùng ý với đề 0001 và 0009; đổi tình huống và đáp án, ví dụ nơi khác như 미용실 (머리를 자르다) hoặc 사진관. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 10,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Mượn sách, đáp án 도서관, trùng ý với ba đề (0001, 0008 đến 0.82, 0009); đổi sang nơi và hành động khác, ví dụ 꽃집 (꽃다발을 사다) hoặc 헬스장 (회원 카드를 만들다). (A)",
+   "sua": "Mượn sách, đáp án 도서관, trùng ý với ba đề (0001, 0008 đến 0.82, 0009); đổi sang nơi và hành động khác, ví dụ 꽃집 (꽃다발을 사다) hoặc 헬스장 (회원 카드를 만들다). (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 31,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Điểm giống 0.87 với câu 31 đề PBT-T1-0016, cao nhất trong bảng; câu hỏi phạm trù '요일' cùng khuôn '오늘은 ○요일입니다. 내일은 ○요일입니다.'. Sửa: đổi phạm trù và nội dung, ví dụ '저는 사과를 좋아합니다. 바나나도 좋아합니다.' hoặc phạm trù khác như 계절 (봄, 여름) với đáp án ở vị trí hiện tại ②. (B)",
+   "sua": "Điểm giống 0.87 với câu 31 đề PBT-T1-0016, cao nhất trong bảng; câu hỏi phạm trù '요일' cùng khuôn '오늘은 ○요일입니다. 내일은 ○요일입니다.'. Sửa: đổi phạm trù và nội dung, ví dụ '저는 사과를 좋아합니다. 바나나도 좋아합니다.' hoặc phạm trù khác như 계절 (봄, 여름) với đáp án ở vị trí hiện tại ②. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 41,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: 0.68 với câu 40 đề PBT-T1-0014, cùng khuôn bảng hướng dẫn giao thông với đáp án sai là đổi số phút/giờ. Sửa: đổi chủ đề bảng (ví dụ lịch mở cửa thư viện hoặc bảng giờ tàu) và đổi chiến lược nhiễu sang I-khác (ví dụ đổi tên/thứ thay vì số). (B)",
+   "sua": "0.68 với câu 40 đề PBT-T1-0014, cùng khuôn bảng hướng dẫn giao thông với đáp án sai là đổi số phút/giờ. Sửa: đổi chủ đề bảng (ví dụ lịch mở cửa thư viện hoặc bảng giờ tàu) và đổi chiến lược nhiễu sang I-khác (ví dụ đổi tên/thứ thay vì số). (B)"
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 25,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lời thông báo 25–26 có \"오래된 물 관을 바꾸기 때문입니다\": \"물 관\" không phải cách nói chuẩn (người học dễ bắt chước); \"미리 쓰시기 바랍니다\" cũng gượng. Câu \"일 층 입구 쪽 화장실은 밖에서 물을 가져다 쓸 수 있습니다\" khó hiểu (nước lấy từ ngoài mang vào hay nhà vệ sinh dùng được?). [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành \"오래된 수도관을 바꾸기 때문입니다\" (hoặc \"수도 공사를 하기 때문입니다\"), \"미리 이용하시기 바랍니다\"; bỏ câu về nhà vệ sinh tầng 1 hoặc viết rõ nghĩa."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 26,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ③ \"모든 층의 화장실을 쓸 수 있습니다\" bị mơ hồ do câu \"일 층 입구 쪽 화장실은 밖에서 물을 가져다 쓸 수 있습니다\" trong lời đọc: có người có thể cho rằng nhà vệ sinh tầng 1 dùng được nên ③ gần đúng. [A nêu, người phân xử đồng ý]",
+   "sua": "Bỏ câu về nhà vệ sinh tầng 1 trong lời đọc (giữ \"화장실 물도 나오지 않으니\"), khi đó ③ sai rõ."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 70,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đáp án ③ '저는 만든 가방을 쓸 수 있습니다' chỉ suy ra được khi điền ㉠ của câu 69 (괜찮았습니다), tức là đáp án câu 69 gần như lộ/quyết định đáp án câu 70; đoạn gốc bị cắt ở '쓰기에는 ( ㉠ )'. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi đáp án đúng câu 70 sang dữ kiện nằm ngoài ô trống, ví dụ '가방을 만드는 데 세 시간쯤 걸렸습니다' (đổi phương án ② hiện tại 한 시간쯤 thành một dữ kiện sai khác), giữ ③ cũ là nhiễu đã bỏ hoặc thay bằng nội dung không suy từ ㉠."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D5",
+   "cau": 5,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] D5 là mục mềm; ba nhiễu cùng là lời chào/chúc không hợp tình huống được giúp đỡ, đều sai rõ, không có phương án thứ hai bảo vệ được. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 7,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Tình huống giặt quần (맡기다/찾으러 오다) và đáp án 세탁소 là khuôn câu 7–10 thông thường, điểm giống 0.69 chủ yếu do khuôn đề; nội dung cụ thể khác nhau. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chủ đề giao thông là một trong số ít phạm trù của khuôn 11–14; điểm giống chỉ 0.62 với một đề, nội dung hội thoại (오 번 버스 và 지하철) khác. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mục mềm; ba nhiễu (모양, 가격, 크기) cùng là thuộc tính của đồ vật, đều sai rõ so với \"무슨 색이에요? 파란색이에요\". (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Như trên (đề 0008, 0.62): giống do cùng phạm trù \"màu sắc\" trong khuôn câu hỏi về chủ đề. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 29,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm giống chỉ 0.50; tình huống làm lại thẻ sinh viên có chi tiết riêng (ảnh gửi qua điện thoại, giấy tạm dùng ở thư viện) nên đủ khác. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.59 với câu 33 đề 0001; dạng 'phạm trù qua một nghề + nơi làm việc' là khuôn cố định của nhóm câu này ở TOPIK I, nội dung (요리사/식당) khác. Chấp nhận được. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 33,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 0.63 với câu 32 đề 0001; nhóm 'giá cả' (원) là chủ đề rất hạn chế ở cấp 1, số tiền và đồ vật (사과, 귤) khác; chấp nhận. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Hai mục 0.46 và 0.47 (đề 0004, 0005) thấp; bảng dự báo thời tiết là dạng đồ thị chuẩn của cấp 1, số liệu và phương án sai khác. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 43,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] D5 là mục mềm; ba nhiễu cùng gọi C5 nhưng đổi ba yếu tố khác nhau (người nhận, ngày, nơi), mỗi cái sai xác định được từ đoạn văn. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 50,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] D5 là mục mềm; ba nhiễu C3 mâu thuẫn ba chi tiết khác nhau (혼자/매년/다음 주), sai rõ và không có đáp án thứ hai. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Như mục trên: điểm 0.58 vừa phải, nội dung khác nhau, chỉ trùng khuôn sắp xếp. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] D5 là mục mềm; ba nhiễu C3 mâu thuẫn ba câu khác nhau trong đoạn (밝게, 배터리가 없을 때, 프로그램 켜기), sai rõ ràng. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-07",
+  "ket_luan": "không đạt"
+ }
+}

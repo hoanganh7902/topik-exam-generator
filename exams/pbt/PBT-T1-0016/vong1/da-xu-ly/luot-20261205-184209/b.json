@@ -1,0 +1,19 @@
+{"da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A3","cau":53,"muc":"CẢNH BÁO","mo_ta":"Chỗ trống '길이 너무 복잡해서 가야 하는 곳을 몰랐습니다. ( ㉠ ) 역에 있는 아저씨께 길을 물어봤습니다.': đáp án 그래서 hợp nhất, nhưng ④ 그리고 cũng nối được hai hành động nối tiếp nên có thể bảo vệ như đáp án thứ hai.","sua":"Thay ④ 그리고 bằng một liên từ sai rõ hơn (ví dụ 그렇지만 hoặc 그런데 đổi sang cặp sai logic rõ), hoặc sửa câu trước thành 'ㅇ 길이 너무 복잡해서 혼자 갈 수 없었습니다' và bỏ 그리고 khỏi phương án."},
+  {"ma_muc":"A10","cau":67,"muc":"CẢNH BÁO","mo_ta":"Câu 67 ㉠ '질문이 있을 때는 ( ㉠ ) 쓰는 것이 좋습니다': đoạn văn không nêu căn cứ nào về cách viết câu hỏi, nên đáp án ② '알고 싶은 것만 짧게' chỉ suy từ lẽ thường; ④ '여러 번 나누어서' không bị đoạn bác bỏ. Thiếu căn cứ trong văn bản.","sua":"Thêm vào đoạn một câu làm căn cứ, ví dụ trước câu có chỗ trống: '내용이 길면 선생님께서 읽기 힘드십니다.' để ② suy được từ văn bản và ④ bị loại."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":31,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.76 với câu 31 của PBT-T1-0002, cùng khuôn 'tuổi qua 살'. Đổi phạm trù và thông tin: ví dụ nội dung về 'số điện thoại' hoặc 'sở thích', đổi đáp án tương ứng."},
+  {"ma_muc":"J1","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.68 nhưng khác ngữ liệu và thông tin (바람, 춥습니다 → 날씨); loại câu 31–33 vốn lặp một vài phạm trù nên trùng khuôn ở mức này là mềm."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.68, phạm trù 시간 qua giờ bắt đầu/kết thúc buổi học, là khuôn phổ biến của loại câu này; mềm."},
+  {"ma_muc":"J1","cau":34,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.85 với câu 39 của PBT-T1-0009, rất gần cùng ý (trợ từ 에 chỉ nơi tồn tại). Đổi sang trợ từ/tình huống khác, ví dụ 을/를 hoặc 에게 với câu khác."},
+  {"ma_muc":"J1","cau":39,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.59 thấp; khuôn so sánh với 보다 là điểm ngữ pháp bắt buộc nên trùng nhẹ chấp nhận được."},
+  {"ma_muc":"J1","cau":42,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.66, bảng hướng dẫn thư viện là khuôn quen thuộc; nội dung chi tiết (giờ, ngày nghỉ, số sách) khác, mềm."},
+  {"ma_muc":"J1","cau":45,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.48 thấp, chủ đề học vẽ khác biệt."},
+  {"ma_muc":"J1","cau":47,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.50 thấp, chủ đề nhớ cha mẹ chung nhưng nội dung và đáp án khác."},
+  {"ma_muc":"J1","cau":57,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.58, chủ đề ngày đầu đi làm khác nội dung câu 58 của PBT-T1-0009; sắp xếp câu có khuôn chung nên trùng nhẹ chấp nhận được."},
+  {"ma_muc":"J1","cau":63,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.46 thấp, tin nhắn thông báo đổi địa điểm là khuôn chung nhưng chi tiết khác."},
+  {"ma_muc":"D5","cau":66,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu cùng C3 nhưng đều sai xác định được (매일 물을 많이 vs 일주일에 두 번쯤; 큰 식물 vs 작은 식물; 어두워 vs 예뻐 보이고); mục mềm, không tạo đáp án thứ hai."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

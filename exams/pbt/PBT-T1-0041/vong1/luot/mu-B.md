@@ -1,0 +1,1 @@
+Câu 9 (스키장): hội thoại "스키하고 신발을 빌리고 싶어요 / 신발 크기가 몇이에요?" tự nhiên, thuê đồ trượt tuyết chỉ hợp với 스키장. Nhiễu 빵집, 식당 sai rõ; 문구점 là nơi mua đồ, không cho thuê giày/ski nên không bảo vệ được. Đáp án duy nhất. Từ 스키, 신발, 크기, 빌리다 ở mức A2 chấp nhận được. Lịch sự nhất quán (요). Không thấy định kiến, thương hiệu. Nghe: 스키장 phát âm rõ, không dễ nhầm.

@@ -1,0 +1,31 @@
+{
+  "exam": "PBT-T1-0034",
+  "lesson_url": "https://miwiz.net/pbt-t1-0034-de-tham-khao-so-34-hangugeoneungryeogsiheom-topik-i-56401",
+  "public": true,
+  "decks": {
+    "nghe": "https://miwiz.net/flashcard/deck/29681",
+    "doc": "https://miwiz.net/flashcard/deck/29682"
+  },
+  "verified_cards": {
+    "nghe": 30,
+    "doc": 40
+  },
+  "warnings": [
+    {
+      "ma": "U1",
+      "muc": "CẢNH BÁO",
+      "mo_ta": "[PBT-T1-0034] Đề tham khảo số 34 - Đọc - 한국어능력시험 TOPIK I: câu 45: đáp án lọt vào câu hỏi: 친구의 휴대 전화로 사진을 찍었습니다.",
+      "review": "accepted_false_positive",
+      "reason": "Phương án lặp lại một câu nguyên văn trong đoạn đọc, hợp lệ cho câu hỏi chọn nội dung khớp; không có phương án hay khóa đáp án chèn ngoài đoạn."
+    },
+    {
+      "ma": "U1",
+      "muc": "CẢNH BÁO",
+      "mo_ta": "[PBT-T1-0034] Đề tham khảo số 34 - Đọc - 한국어능력시험 TOPIK I: câu 54: đáp án lọt vào câu hỏi: 저는 지난달부터 배에서 일합니다.",
+      "review": "accepted_false_positive",
+      "reason": "Phương án lấy nguyên câu mở đầu của đoạn đọc để kiểm chi tiết độc lập; không phải khóa đáp án hay danh sách phương án bị chèn trong câu hỏi."
+    }
+  ],
+  "machine_media_pass": true,
+  "human_audio_listening": false
+}

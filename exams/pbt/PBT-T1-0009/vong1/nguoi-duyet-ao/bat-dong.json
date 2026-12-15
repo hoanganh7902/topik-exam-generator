@@ -1,0 +1,62 @@
+[
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "J1",
+  "cau": 11,
+  "A": {
+   "ma_muc": "J1",
+   "cau": 11,
+   "quyet_dinh": "sửa",
+   "ly_do": "Trùng ý thật với câu 13 PBT-T1-0002 và câu 13 PBT-T1-0007: hai người nói nghề ở trường/bệnh viện, đáp án 직업. Cần đổi tình huống và đáp án."
+  },
+  "B": {
+   "ma_muc": "J1",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Như mục trên: trùng khuôn do dạng câu, không phải trùng cùng ý cụ thể. Chỉ là mục mềm, không gây lỗi đáp án."
+  }
+ },
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "J1",
+  "cau": 14,
+  "A": {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "sửa",
+   "ly_do": "Trùng ý với câu 11 PBT-T1-0002: hai món ăn (김밥, 라면) -> 음식. Cần đổi phạm trù và nội dung."
+  },
+  "B": {
+   "ma_muc": "J1",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Hai món ăn (김밥, 라면) -> 음식 là khuôn tự nhiên của dạng câu phạm trù ở A1; đáp án duy nhất, 식당/가게/건강 sai xác định được. Giống khuôn nhưng không cùng thông tin cụ thể, không đáng gây rủi ro khi viết lại."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "J1",
+  "cau": 11,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "J1",
+   "cau": 11,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 11 gần như trùng ý với câu 13 của PBT-T1-0007 (học trường/bệnh viện -> 직업, cùng cấu trúc hai người nói về nơi làm việc) và câu 13 của PBT-T1-0002 (가르쳐요 ở trường -> 직업).",
+   "sua": "Đổi tình huống và phạm trù đáp án, ví dụ hai người nói về món đồ/hoạt động khác hoặc đáp án là 취미/가족 thay vì 직업."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "J1",
+  "cau": 14,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "J1",
+   "cau": 14,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 14 (김밥, 라면 -> 음식) cùng ý với câu 11 của PBT-T1-0002 (라면, 김밥, 불고기, 냉면 -> 음식), thậm chí trùng cả tên món.",
+   "sua": "Đổi phạm trù đáp án (ví dụ 색깔, 운동, 날씨) và nội dung hội thoại, không dùng lại 김밥/라면."
+  }
+ }
+]

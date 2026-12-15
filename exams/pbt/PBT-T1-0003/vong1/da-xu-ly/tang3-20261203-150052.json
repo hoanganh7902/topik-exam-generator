@@ -1,0 +1,46 @@
+{
+ "da_kiem": [],
+ "loi": [
+  {
+   "ma_muc": "A8",
+   "cau": 42,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Bảng ghi '평일' (gồm thứ Hai) nhưng nghỉ '매주 월요일': hai dòng mâu thuẫn nội tại, là lỗi dữ kiện.",
+   "sua": "Đổi dòng [2] của hình thành \"화~금 : 오전 9시 ~ 오후 6시\" (giữ dòng [3] 주말 : 오전 10시 ~ 오후 5시). Đổi phương án ① thành \"금요일에는 오전 아홉 시에 엽니다.\"; ②③④ giữ nguyên (② vẫn sai vì 주말 đóng 5시)."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 53,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: ② 그리고 bảo vệ được vì trước chỗ trống là chuỗi hoạt động và không có tín hiệu đối lập; đáp án không đủ duy nhất.",
+   "sua": "Chuyển chỗ trống sang chỗ chỉ có đối lập: câu 2 viết \"할머니 댁은 지하철로 한 시간쯤 걸립니다. ( ㉠ ) 가는 길이 즐겁습니다.\" (đáp án ③ 하지만; 그래서, 그리고, 그러면 đều sai rõ) và câu sau viết liền \"집에 돌아올 때는 조금 슬픕니다.\" (không còn chỗ trống). Giữ nguyên phương án ① 그래서 ② 그리고 ③ 하지만 ④ 그러면."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 53,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Cùng lý do với A2 câu 53: ①, ② đều ghép được, không có tín hiệu đối lập trước chỗ trống.",
+   "sua": "Như mục A2 câu 53: đặt chỗ trống ở \"할머니 댁은 지하철로 한 시간쯤 걸립니다. ( ㉠ ) 가는 길이 즐겁습니다.\" với đáp án ③ 하지만; câu \"집에 돌아올 때는 조금 슬픕니다.\" không còn chỗ trống."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "A3",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[phân xử] '이 층 이백일 호' là số phòng khách sạn; nhà hàng không dùng số 호 theo tầng, nên ② 식당 chỉ ghép được lỏng lẻo. ① rõ ràng sát hơn, đáp án vẫn duy nhất đủ để thi."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[phân xử] Chỉ lộ nhẹ khi nhìn đề in (mức G9 mềm); câu 25 có ba nhiễu khác rõ sai theo bài nghe và cặp câu mục đích/nội dung trùng ý là kiểu thường gặp trong đề thật. Thí sinh vẫn phải nghe để xác nhận. Sửa 26③ có nguy cơ tạo lỗi mới."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[phân xử] Câu sau chỗ trống có '오히려' (ngược lại) và nêu rủi ro sau lời khen đi bộ, nên quan hệ đối lập/lưu ý rõ; ④ 그러나 sát nhất, ② 그리고 chỉ thêm ý song song nên yếu hơn rõ rệt."
+  }
+ ]
+}

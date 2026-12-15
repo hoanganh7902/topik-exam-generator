@@ -1,0 +1,51 @@
+{
+ "da_kiem": [
+  9,
+  12,
+  31,
+  33,
+  35,
+  39,
+  49,
+  57,
+  59,
+  60,
+  65,
+  66
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng lý do với mục trên (đề PBT-T1-0038, 0.69); sửa một lần cho cả hai cảnh báo bằng cách đổi phạm trù đáp án. / Gộp với mục trên: trùng ý với 0015 câu 14; viết lại câu 12 bằng phạm trù khác (ví dụ 음식 hoặc 날씨), đổi cả đáp án đúng.",
+   "sua": "Cùng lý do với mục trên (đề PBT-T1-0038, 0.69); sửa một lần cho cả hai cảnh báo bằng cách đổi phạm trù đáp án. / Gộp với mục trên: trùng ý với 0015 câu 14; viết lại câu 12 bằng phạm trù khác (ví dụ 음식 hoặc 날씨), đổi cả đáp án đúng."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 35,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cùng lý do (đề PBT-T1-0041); sửa chung với mục trên. / Gộp với mục trên (trùng với 0041): viết lại cả tình huống và đáp án đúng, không chỉ đổi cách diễn đạt.",
+   "sua": "Cùng lý do (đề PBT-T1-0041); sửa chung với mục trên. / Gộp với mục trên (trùng với 0041): viết lại cả tình huống và đáp án đúng, không chỉ đổi cách diễn đạt."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: Dạng 'đây là đâu' với manh mối hâm cơm hộp và mua nước là mẫu chung của cấp 1; điểm giống chỉ 0.60, chi tiết khác, đáp án duy nhất (편의점), không lỗi cứng. (A: sửa; B: chấp nhận)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] phân xử: Điểm giống 0.58 thấp; trình tự (mua chậu - quên tưới - ghi giờ - ra hoa) có đáp án duy nhất ① và nhiễu sai rõ; chỉ cần GHI CHÚ. (A: sửa; B: chấp nhận)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-09",
+  "ket_luan": "không đạt"
+ }
+}

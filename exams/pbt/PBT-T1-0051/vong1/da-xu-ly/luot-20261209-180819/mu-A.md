@@ -1,0 +1,1 @@
+Đọc mù 1–30: không phát hiện lỗi cứng. C15 đáp 아니요 rồi vẫn yêu cầu viết bảng hơi gượng nhưng ý viết tên rõ, chỉ mềm. C11 trả lời tuổi thay vì năm sinh vẫn cùng chủ đề tuổi. Đáp án các nhóm duy nhất theo thông tin.

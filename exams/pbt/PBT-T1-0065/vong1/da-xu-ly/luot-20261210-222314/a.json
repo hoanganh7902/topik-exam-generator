@@ -1,0 +1,10 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+ "loi": [
+  {"ma_muc":"A8","cau":6,"muc":"CẢNH BÁO","mo_ta":"Cả hai dòng VOICE đều là '여자' ('여자 : 제가 만든 케이크예요. 드세요.' và '여자 : ____'). Hai lượt cùng giới, audio dễ nhầm lượt; nhiều khả năng nhãn người nói thứ hai phải là 남자 như mọi câu khác của đề.","sua":"Đổi nhãn lượt thứ hai thành '남자 : ____' (hoặc đổi lượt đầu) để nam nữ xen kẽ, rồi tạo lại audio."},
+  {"ma_muc":"A5","cau":8,"muc":"CẢNH BÁO","mo_ta":"Lỗi cách viết: '우리 나라 사람이지요?' viết rời; đúng chính tả là '우리나라' (một từ). Script nghe in ra sẽ dạy viết sai.","sua":"Sửa thành '우리나라 사람이지요?'."},
+  {"ma_muc":"A7","cau":29,"muc":"GHI CHÚ","mo_ta":"'다음 주가 가족 생일이에요' gượng: '가족' chỉ chung cả nhà, không ai nói vậy cho sinh nhật một người.","sua":"Đổi thành '다음 주가 어머니 생일이에요' (hoặc 동생 생일)."},
+  {"ma_muc":"A7","cau":21,"muc":"GHI CHÚ","mo_ta":"'저기 문이 있는 방에서 입어 보세요' gượng; người bán thật sẽ nói chỗ thử đồ (탈의실) hoặc '저쪽에서 입어 보세요'.","sua":"Đổi thành '저쪽에서 입어 보세요.' nếu muốn tránh từ ngoài trần."},
+  {"ma_muc":"G9","cau":23,"muc":"GHI CHÚ","mo_ta":"Đáp án ③ ('먹을 수 있는 것만 시켜서 음식을 남기지 않아야 합니다') dài nhất trong bốn phương án, lộ nhẹ khi nhìn đề in.","sua":"Tuỳ chọn: rút gọn ③ hoặc kéo dài các nhiễu cho gần bằng."}
+ ],
+ "quyet_dinh": [],
+ "ket_luan": "đạt có chỉnh sửa"}

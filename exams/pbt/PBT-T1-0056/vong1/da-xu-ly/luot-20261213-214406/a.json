@@ -1,0 +1,22 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+  "loi": [
+    {"ma_muc":"A2","cau":11,"muc":"CHẶN","mo_ta":"① 음식 và ② 맛 đều có thể bảo vệ được: 매운 것을 못 먹어요 và 싱거운 게 좋아요 cùng bàn sở thích ăn uống và vị thức ăn. Câu lệnh 무엇에 대해 말하고 있습니까 không đặt điều kiện chỉ chọn phạm trù hẹp; không đủ căn cứ coi 음식 sai xác định được.","sua":"Thay ① 음식 bằng một chủ đề không bao hàm vị thức ăn, chẳng hạn 교통; giữ đáp án ② 맛."},
+    {"ma_muc":"A5","cau":24,"muc":"CHẶN","mo_ta":"Lời nam viết 어제 밤에도; danh từ chỉ đêm hôm qua viết đúng là 어젯밤, có 사이시옷.","sua":"Đổi 어제 밤에도 기타를 연습했어요 thành 어젯밤에도 기타를 연습했어요 trong bản nháp và kịch bản sinh tương ứng."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"J1","cau":7,"quyet_dinh":"chấp nhận","ly_do":"Đã đối chiếu câu 7 PBT-T1-0004: cùng bể bơi và đội mũ, nhưng câu mới hỏi mượn mũ và chỉ phòng thay đồ. Ngay cả tính là cùng ý thì báo cáo chỉ có 1/70 cặp với đề này, dưới trần 20% (14 câu) của J1; không phải chép nguyên văn."},
+    {"ma_muc":"J1","cau":7,"quyet_dinh":"chấp nhận","ly_do":"Đã đối chiếu câu 10 PBT-T1-0018: đề cũ hỏi được bơi không và độ sâu; đề mới hỏi thuê mũ và thay đồ. Chỉ cùng đáp án địa điểm; tổng nghi ngờ với đề 0018 là 2/70, dưới trần 14 câu."},
+    {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu câu 8 PBT-T1-0003: có cùng tình huống giặt và hẹn lấy đồ, khác áo có mùi so với giặt quần, khác ngày trả. Có thể tính 1 cặp cùng ý nhưng chỉ 1/70 với đề 0003, dưới trần 20%."},
+    {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu câu 9 PBT-T1-0018: cùng giặt đồ lấy ngày mai, câu mới nêu áo có mùi. Tính cùng ý cũng chỉ tổng 2/70 với đề 0018, dưới trần 14 câu, không đòi thay mọi đáp án địa điểm lặp lại."},
+    {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu câu 7 PBT-T1-0021: cùng giao đồ giặt nhưng thay quần bằng áo có mùi và thay ngày lấy. Dù tính cùng ý chỉ có 1/70 cặp với đề 0021, không vượt ngưỡng J1."},
+    {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu câu 7 PBT-T1-0052: đề cũ giặt chăn, đề mới giặt áo có mùi; cùng đáp án 세탁소 và hẹn ngày mai nhưng không chép câu. Chỉ 1/70 cặp nghi ngờ với đề 0052, dưới trần 14 câu."},
+    {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu câu 8 PBT-T1-0008: cùng mượn sách một tuần ở thư viện, khác chi tiết đưa thẻ với cấm viết lên sách. Nếu coi cùng ý thì chỉ 1/70 với đề 0008, dưới trần J1."},
+    {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu câu 8 PBT-T1-0050: đề cũ xin gia hạn và xuất trình thẻ sinh viên, đề mới mượn một cuốn và được nhắc trả/không viết. Khác yêu cầu cụ thể, chỉ 1/70 cặp nghi ngờ với đề 0050, dưới ngưỡng J1."},
+    {"ma_muc":"J1","cau":10,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu câu 8 PBT-T1-0054: đề cũ mượn sách du lịch và đưa thẻ, đề mới nhắc hạn trả và giữ sách sạch. Cùng hoạt động thư viện nhưng không chép nguyên văn; chỉ 1/70 với đề 0054, dưới trần J1."},
+    {"ma_muc":"J3","cau":26,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi bị bắt là câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오.; đây là chỉ dẫn thao tác trắc nghiệm, không phải nội dung đoạn thông báo bị sao chép. Không đổi câu lệnh chuẩn chỉ vì trùng chuỗi."},
+    {"ma_muc":"J3","cau":28,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng chỉ là chỉ dẫn chuẩn 들은 내용과 같은 것을 고르십시오., không phải hội thoại chọn nhà; không đủ bằng chứng sao chép nội dung có bản quyền."},
+    {"ma_muc":"J3","cau":30,"quyet_dinh":"chấp nhận","ly_do":"Cảnh báo chỉ dẫn 들은 내용과 같은 것을 고르십시오. là câu lệnh dùng chung của dạng bài; không có bằng chứng đoạn sửa sách sao chép giáo trình từ cảnh báo này."}
+  ],
+  "ket_luan": "không đạt"
+}

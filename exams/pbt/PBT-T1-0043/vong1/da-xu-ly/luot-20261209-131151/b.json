@@ -1,0 +1,38 @@
+{
+ "da_kiem": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+ "loi": [
+  {"ma_muc":"A5","cau":34,"muc":"CHẶN","mo_ta":"Đáp án ② 으로 sai chính tả/ngữ pháp: 연필 kết thúc bằng patchim ㄹ nên phải dùng 로 (연필로). '연필으로' dạy cách viết sai.","sua":"Đổi danh từ thành loại có patchim khác ㄹ, ví dụ '저는 볼펜( ) 편지를 씁니다.' giữ đáp án ② 으로; hoặc đổi đáp án thành 로 và xem lại nhiễu."},
+  {"ma_muc":"A3","cau":36,"muc":"CHẶN","mo_ta":"'저는 어제 친구에게 소포를 ( ). 선물이 있습니다.' Phương án ① 받았습니다 cũng đúng ngữ pháp ('친구에게 소포를 받았습니다') và hợp nghĩa với câu sau, nên có hai đáp án cùng hợp lý với ③ 보냈습니다.","sua":"Đổi câu thứ hai để khóa nghĩa gửi đi, ví dụ '저는 어제 우체국에 갔습니다. 친구에게 소포를 ( ).' hoặc '저는 어제 우체국에서 친구에게 소포를 ( ).' để ① 받았습니다 và ④ 열었습니다 sai rõ."},
+  {"ma_muc":"A7","cau":43,"muc":"CẢNH BÁO","mo_ta":"'자전거가 너무 느려서 아저씨가 고쳐 주셨습니다': nói xe đạp '느리다' gượng, người bản ngữ sẽ nói bánh xe/xe bị hỏng hoặc 이상하다.","sua":"Đổi thành '자전거 바퀴가 이상해서 아저씨가 고쳐 주셨습니다' (đáp án ④ không đổi)."},
+  {"ma_muc":"A5","cau":70,"muc":"CẢNH BÁO","mo_ta":"'자리를 드렸습니다' không phải cách nói chuẩn, người học dễ bắt chước; '할머니는 가방이 무거워 보였습니다' cũng lệch (nên là 할머니의 가방이).","sua":"Đổi thành '저는 얼른 일어나서 자리를 양보했습니다' (hoặc '자리를 비켜 드렸습니다') và '할머니의 가방이 무거워 보였습니다'."},
+  {"ma_muc":"J1","cau":31,"muc":"CẢNH BÁO","mo_ta":"Câu 31 (눈, 코 -> 얼굴) trùng ý với câu 14 trong chính đề này (눈이 크고 코가 높아요 -> 얼굴), đáp án cùng phạm trù.","sua":"Đổi phạm trù câu 31 sang chủ đề khác, ví dụ 'Phạm trù: mùa' hoặc 'tiền': '지금은 일월입니다. 눈이 많이 옵니다.' đáp án 계절 (lưu ý đáp án phải còn ở vị trí ②)."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D5","cau":31,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu 학교/계절/값 đều sai rõ so với 눈, 코."},
+  {"ma_muc":"J1","cau":31,"quyet_dinh":"sửa","ly_do":"Ngoài mức trùng 0.68 với PBT-T1-0024, câu này trùng ý với câu 14 trong cùng đề (눈, 코 -> 얼굴); đổi phạm trù."},
+  {"ma_muc":"D5","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; nhiễu 가게/날씨/가족 sai rõ."},
+  {"ma_muc":"J1","cau":33,"quyet_dinh":"chấp nhận","ly_do":"Nội dung chỉ giống 0.40, điểm cao nhờ đáp án/cấu trúc; câu hỏi phạm trù 'ngủ' là kiểu câu cơ bản, chấp nhận được."},
+  {"ma_muc":"J1","cau":35,"quyet_dinh":"sửa","ly_do":"Nội dung giống 0.60, đáp án giống 1.00 với câu 35 của PBT-T1-0020 (눈이 나쁩니다 -> 안경); đổi tình huống và đáp án, ví dụ '비가 옵니다. 그래서 ( )을 씁니다.' đáp án 우산 (xếp lại vị trí đáp án)."},
+  {"ma_muc":"J1","cau":38,"quyet_dinh":"chấp nhận","ly_do":"Điểm 0.47, đáp án khác nhau (0.17); chỉ gần về chủ đề giày."},
+  {"ma_muc":"J1","cau":39,"quyet_dinh":"chấp nhận","ly_do":"Nội dung chỉ 0.36 và 0.19; câu trợ từ 에서 -까지 là mẫu ngữ pháp bắt buộc, trùng khuôn mềm."},
+  {"ma_muc":"J1","cau":39,"quyet_dinh":"chấp nhận","ly_do":"Nội dung chỉ 0.19, chấp nhận như trên."},
+  {"ma_muc":"D6","cau":42,"quyet_dinh":"chấp nhận","ly_do":"'모두 육천 원' là phương án đúng với phiếu, đáp án của câu là ④ (sai so với phiếu); từ '모두' không lộ đáp án và có trong hình."},
+  {"ma_muc":"B5","cau":45,"quyet_dinh":"sửa","ly_do":"Mẫu '-고 나면' vượt cấp; sửa câu cuối thành '그래서 하루가 기분 좋게 시작됩니다' hoặc '걸으면 기분이 좋습니다'. Nhân tiện đổi '이십 분이지만' thành '이십 분 걸리지만' cho tự nhiên (C7 của ④ vẫn đứng)."},
+  {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"'통장을 받고 나서' là mẫu vượt cấp; đổi thành '통장을 받았습니다. 그리고 직원에게 인사했습니다.' (lưu ý nhiễu ② F7 dựa vào '통장을 받고', sửa lại cho khớp)."},
+  {"ma_muc":"B5","cau":49,"quyet_dinh":"sửa","ly_do":"'고맙다고 인사했습니다' dùng lời nói gián tiếp; đổi thành '직원에게 \"고맙습니다.\" 하고 인사했습니다' hoặc '직원에게 인사했습니다'."},
+  {"ma_muc":"D6","cau":49,"quyet_dinh":"chấp nhận","ly_do":"'모두' nằm ở phương án sai ④ và không làm lộ đáp án đúng; nên chấp nhận."},
+  {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Cùng đoạn dùng chung với câu 49; sửa đoạn một lần là đủ (bỏ '고 나서')."},
+  {"ma_muc":"B5","cau":50,"quyet_dinh":"sửa","ly_do":"Cùng đoạn với câu 49 (bỏ '-다고' gián tiếp); sửa đoạn dùng chung."},
+  {"ma_muc":"B5","cau":53,"quyet_dinh":"sửa","ly_do":"'갔다가' vượt cấp; đổi thành '토마토를 ( ㉠ ) 채소 가게에 갔습니다. 그런데 지갑이 없었습니다.' (đáp án 사려고 vẫn đúng duy nhất)."},
+  {"ma_muc":"B5","cau":54,"quyet_dinh":"sửa","ly_do":"Cùng đoạn dùng chung với câu 53; sửa một lần ở đoạn, đáp án ③ giữ nguyên, nhiễu ① vẫn trái '먼저 토마토를 주셨습니다'."},
+  {"ma_muc":"D5","cau":56,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu đều trái nội dung rõ."},
+  {"ma_muc":"J1","cau":57,"quyet_dinh":"chấp nhận","ly_do":"Nội dung chỉ giống 0.22 (đáp án vị trí giống); câu sắp xếp có thể chấp nhận."},
+  {"ma_muc":"J1","cau":57,"quyet_dinh":"chấp nhận","ly_do":"Nội dung chỉ giống 0.16, chấp nhận."},
+  {"ma_muc":"B5","cau":58,"quyet_dinh":"sửa","ly_do":"'지나자' (-자) vượt cấp; đổi thành '일주일 후에는 아침에 일어나는 것이 힘들지 않았습니다' (giữ '그런데')."},
+  {"ma_muc":"B5","cau":58,"quyet_dinh":"sửa","ly_do":"'걷고 나면' vượt cấp; đổi thành '지금은 걸으면 하루 종일 몸이 가볍습니다'."},
+  {"ma_muc":"J1","cau":58,"quyet_dinh":"chấp nhận","ly_do":"Nội dung giống chỉ 0.16, chấp nhận."},
+  {"ma_muc":"D5","cau":60,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; các nhiễu trái nội dung rõ."},
+  {"ma_muc":"B5","cau":63,"quyet_dinh":"sửa","ly_do":"'찾아 주시는 분께' dùng '-시는 분' vượt cấp; đổi dòng 4 thành '찾아 주세요. 선물을 드리겠습니다.' (đáp án ④ câu 64 vẫn đúng)."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"
+}

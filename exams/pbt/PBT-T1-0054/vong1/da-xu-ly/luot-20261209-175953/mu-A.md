@@ -1,0 +1,1 @@
+Đã đọc mù1–30. C1 제주도 C8 부산 địa danh thật. C18 갈 테니까, C24 걸으며, C27–28 -ㄹ지, -느라 vượt sơ cấp cần thay. C19/20/29–30 nghi vấn gián tiếp -는지 cần giản lược nếu bám trần. C25 lời đầu nói toàn khách sạn không nước nóng rồi ngoại lệ tầng1, vẫn hiểu được ngoại lệ, không sai đáp án. C3 호텔에서 공항은 hơi gượng, chỉ ghi chú. Hình15/16 đáp án③ rõ qua mô tả, không vấn đề cứng.

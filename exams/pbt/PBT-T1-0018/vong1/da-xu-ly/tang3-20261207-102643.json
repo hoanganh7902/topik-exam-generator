@@ -1,0 +1,43 @@
+{
+ "da_kiem": [
+  12,
+  34,
+  53,
+  54,
+  57
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 54,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đoạn 53–54: '눈사람에게 빨간 모자를 주고 사진을 찍었습니다' dùng 주다 cho việc đội mũ lên người tuyết, không tự nhiên và có thể dạy cách dùng sai. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành '눈사람에게 빨간 모자를 놓고' hoặc '눈사람 머리에 빨간 모자를 놓고' (tránh 씌우다 vì vượt cấp)."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D5",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mục mềm; câu phạm trù cấp 1 đơn giản, ba nhiễu (음식, 나이, 이름) đều sai rõ so với 물고기/새. / Mục mềm. Cả ba nhiễu (음식, 나이, 이름) đều sai xác định được so với 물고기/새; không có phương án thứ hai bảo vệ được."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Dạng hỏi phạm trù (동물) ở câu 11–14 vốn lặp mẫu; đề vẫn dùng cặp từ 물고기/새 và đáp án riêng, điểm giống 0.65 chỉ do khuôn câu ngắn, không phải cùng tình huống đáng kể. / Chỉ trùng phạm trù đáp án 동물 (câu mẫu phạm trù chung); nội dung khác hẳn (물고기/새 so với 강아지/고양이), nội dung 0.30."
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm giống 0.58, cùng lý do: trùng khuôn điền liên từ, không trùng thông tin hay tình huống. / Chỉ trùng đáp án 그런데; tình huống khác hẳn đề PBT-T1-0020 (nhà bà, nấu ăn), nội dung 0.15."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-07",
+  "ket_luan": "đạt"
+ }
+}

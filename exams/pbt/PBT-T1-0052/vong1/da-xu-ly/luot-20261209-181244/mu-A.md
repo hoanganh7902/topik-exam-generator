@@ -1,0 +1,1 @@
+Đọc mù 1–30: C17 싸더라고요 là vĩ tố hồi tưởng trải nghiệm cần xem phạm vi sơ cấp; những câu còn lại không thấy lỗi cứng. C20 그림 다치지 않게 và C29 물건을 사신 종이 là cách diễn đạt đơn giản hơi gượng, không chặn. C21 ② có thể nói giờ đặt nhưng không được xác nhận, không tạo đáp án đúng thứ hai.

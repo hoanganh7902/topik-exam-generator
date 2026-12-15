@@ -1,0 +1,63 @@
+[
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "J1",
+  "cau": 6,
+  "A": {
+   "ma_muc": "J1",
+   "cau": 6,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Tình huống 'được mời ăn bánh tự làm -> khen' là mẫu rất phổ thông ở câu nghe 'lời đáp'; câu 5 của nhóm này khác hẳn (ở nhà bạn Hàn Quốc). Đáp án ①, ba nhiễu là lời chào khác chức năng; không có chi tiết riêng nào trùng thật sự cần tránh."
+  },
+  "B": {
+   "ma_muc": "J1",
+   "cau": 6,
+   "quyet_dinh": "sửa",
+   "ly_do": "Điểm giống 0.45 với câu 5 của PBT-T1-0056, mô hình tầng 2 kết luận cùng ý; tình huống được mời ăn và khen đáp lại là khuôn rất phổ biến. Đổi tình huống và đáp án đúng, ví dụ người nữ nói '생일 선물이에요. 받으세요.' và đáp án '고맙습니다.' (hoặc tình huống khác hẳn), và chỉnh phương án sai theo."
+  }
+ },
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "B5",
+  "cau": 57,
+  "A": {
+   "ma_muc": "B5",
+   "cau": 57,
+   "quyet_dinh": "sửa",
+   "ly_do": "Mẫu '-(으)ㄹ 생각이다' ở (라) 만들 생각입니다 được ghi là sát/vượt trần.",
+   "sua": "Đổi (라) thành '다음에는 어머니가 알려 준 방법으로 다시 만들 겁니다.' hoặc '...다시 만들 거예요.' (-(으)ㄹ 거예요 cấp 1); thứ tự đáp án ③ không đổi."
+  },
+  "B": {
+   "ma_muc": "B5",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Cảnh báo trùng với nhãn '(라)' và dãy phương án '나–가–다–라', không phải mẫu ngữ pháp. Ngữ pháp thật trong câu (-아/어서, -아/어 보다, -(으)ㄹ 생각이다, 덜) nằm trong cấp 1-2."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A2",
+  "cau": 8,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "A2",
+   "cau": 8,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Chỉ nghe '여권을 잃어버렸어요. / 우리나라 사람이지요? 이 서류를 쓰세요.' thì ② 공항 vẫn có thể bảo vệ được (mất hộ chiếu ở sân bay cũng điền giấy tờ); đáp án 대사관 chỉ dựa vào câu '우리나라 사람이지요?'. Thêm nữa 대사관 có thể sát/vượt trần cấp 2.",
+   "sua": "Thêm chi tiết loại trừ sân bay mà không lộ từ khóa, ví dụ nam: '새 여권을 만들어야 해요. 사진도 필요해요.'; hoặc đổi sang địa điểm nằm trong trần từ vựng cấp 2."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "B1",
+  "cau": 8,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "B1",
+   "cau": 8,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "대사관 và 여권 có thể vượt trần A1-A2 (nghi cấp 3); người học cấp thấp khó đoán địa điểm chỉ từ 'mất hộ chiếu' và '우리나라 사람'.",
+   "sua": "Nếu muốn giữ độ khó thì giữ; nếu muốn an toàn hơn thì đổi sang địa điểm trong trần từ vựng với hai chi tiết đặc trưng rõ."
+  }
+ }
+]

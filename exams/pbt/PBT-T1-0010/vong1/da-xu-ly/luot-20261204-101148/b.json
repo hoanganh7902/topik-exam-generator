@@ -1,0 +1,11 @@
+{"da_kiem": [5, 8, 18, 27, 28, 29, 30, 31, 65, 66],
+ "loi": [
+  {"ma_muc":"J1","cau":31,"muc":"CẢNH BÁO","mo_ta":"Câu 31 '저는 김밥을 좋아합니다. 라면도 자주 먹습니다.' -> đáp án 음식, trùng ý với câu 33 của PBT-T1-0008 (0.80) và câu 31 của PBT-T1-0004 (0.67): cùng khuôn nêu hai món ăn rồi hỏi phạm trù 음식.","sua":"Đổi phạm trù và nội dung, ví dụ chuyển sang phạm trù khác (옷, 운동, 계절...) với hai chi tiết khác hẳn, hoặc đổi món sang chủ đề khác và đáp án đúng khác 음식."},
+  {"ma_muc":"A9","cau":33,"muc":"GHI CHÚ","mo_ta":"Câu 33 '저는 회사원입니다. 동생은 학생입니다.' phương án ① 가족 có chút cơ sở vì có 동생, nhưng cả hai câu đều nêu nghề nên 직업 vẫn rõ hơn (không thuộc danh sách duyệt của bản B nên chỉ ghi nhận).","sua":"Không bắt buộc."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":8,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống 0.66 ở mức trung bình; tình huống 'rút tiền ở ngân hàng' là cảnh cơ bản của dạng câu hỏi địa điểm, lời thoại cụ thể (돈을 찾고 싶어요 / 이름을 써 주세요) và nhiễu của đề này tự nhiên, không phải trùng lặp rõ."},
+  {"ma_muc":"J1","cau":31,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.80 với câu 33 của PBT-T1-0008 và 0.67 với câu 31 của PBT-T1-0004: cùng khuôn hai món ăn -> 음식. Cần đổi tình huống, thông tin và đáp án đúng, ví dụ nội dung về thể thao hoặc quần áo với phạm trù đáp án khác 음식."},
+  {"ma_muc":"J1","cau":65,"quyet_dinh":"chấp nhận","ly_do":"Điểm giống chỉ 0.58 (thấp); đoạn văn tự giới thiệu và chỗ trống liên từ 또 khác nội dung với đề PBT-T1-0008, chỉ giống ở dạng câu điền liên từ vốn cố định của đề."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

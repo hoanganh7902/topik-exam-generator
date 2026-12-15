@@ -1,0 +1,1 @@
+Đã đọc mù câu 1–30 và đoạn chung. Đáp án đều xác định được. Câu 26: 오전 giới hạn thực tế 9–11 giờ, cách nói khái quát trong phương án chấp nhận theo khung giờ thông báo. Câu 29–30: 배운 꽃/만든 꽃 hơi gượng trong lớp trồng hoa, chỉ văn phong; không phải lỗi cứng mới. Không thấy sai ngữ pháp hay vượt cấp rõ.

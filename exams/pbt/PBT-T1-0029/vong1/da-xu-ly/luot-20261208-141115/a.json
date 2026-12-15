@@ -1,0 +1,29 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+  "loi": [
+    {"ma_muc":"A5","cau":29,"muc":"CẢNH BÁO","mo_ta":"Lời nữ ở câu 29–30: \"강아지가 입고 걷기 힘들어 해요\" cách chữ sai: \"-어하다\" là một động từ phải viết liền. Chính tả này hiện cả trong script nghe.","sua":"Sửa thành \"강아지가 입고 걷기 힘들어해요.\""},
+    {"ma_muc":"A7","cau":28,"muc":"GHI CHÚ","mo_ta":"Lời nam ở câu 27–28: \"맛있는 모임이 되면 좋겠어요\": \"맛있는 모임\" gượng, người học có thể bắt chước.","sua":"Đổi thành \"즐거운 모임이 되면 좋겠어요\"."},
+    {"ma_muc":"A7","cau":29,"muc":"GHI CHÚ","mo_ta":"Lời nam: \"파란색 옷은 큰 것도 있는데 파란색은 어떠세요?\" lặp \"파란색\" hai lần, hơi gượng.","sua":"Đổi thành \"파란색 옷은 큰 것도 있는데 어떠세요?\"."},
+    {"ma_muc":"A7","cau":25,"muc":"GHI CHÚ","mo_ta":"\"건물 앞 주차장에서 길을 고칩니다\": \"주차장에서 길을 고치다\" gượng và \"길\" lặp với \"작은 길 옆\" gây dễ lẫn.","sua":"Có thể đổi \"주차장 바닥을 고칩니다\"; không bắt buộc."},
+    {"ma_muc":"A7","cau":23,"muc":"GHI CHÚ","mo_ta":"\"노래를 작게 켜고\" rồi \"노래하는 소리가 없는 조용한 음악\": \"노래\" dùng hai nghĩa, \"켜다\" cho nhạc không tự nhiên bằng \"틀다\". Đáp án ④ vẫn duy nhất.","sua":"Không bắt buộc; có thể đổi \"음악을 작게 틀고\"."},
+    {"ma_muc":"J4","cau":16,"muc":"GHI CHÚ","mo_ta":"Voice viết \"휴대 전화\" (cách chữ), trong phần Đọc viết \"휴대전화\" (liền): không thống nhất chính tả trong đề; các câu 6, 16, 19 cùng chủ đề pin/điện thoại.","sua":"Thống nhất \"휴대전화\"."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"sửa","ly_do":"\"강아지\" là từ khóa đáp án ở 21, 29, 62 (và còn ở 31, 37): lặp quá nhiều. Sửa: ở câu 29–30 đổi món hàng đổi trả từ quần áo cho chó sang món khác (ví dụ giày hay áo cho người), giữ nguyên cấu trúc."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"sửa","ly_do":"\"노래\" là từ khóa đáp án ở 4, 23, 46, 60: bốn câu. Sửa ở phần Nghe: câu 23 đổi \"노래\" thành \"음악\" nhất quán (\"음악을 작게 틀고\"), hoặc đổi câu 4 sang chủ đề khác (ví dụ 어떤 영화를 자주 봐요?), giữ đáp án đúng."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"\"마트\" ở 28, 63, 64: câu 63–64 là cùng một tờ thông báo nên thực chất chỉ hai ngữ cảnh khác nhau (hẹn gặp ở 마트 trong hội thoại nghe và tờ thông báo đọc); từ cơ bản cấp 1, khó tránh trong trần từ vựng."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"\"친구\" ở 24, 47, 68: từ cực cơ bản cấp 1 nên khó tránh trong đề A1–A2; ngữ cảnh ba câu khác hẳn nhau (hẹn muộn, tặng mũ, đến nhà bạn)."},
+    {"ma_muc":"D5","cau":5,"quyet_dinh":"chấp nhận","ly_do":"D5 là mục mềm. Ba nhiễu đều là lời chào cố định sai tình huống, sai rõ và không có phương án thứ hai bảo vệ được; đây là kiểu nhiễu chuẩn của dạng câu này."},
+    {"ma_muc":"J1","cau":5,"quyet_dinh":"sửa","ly_do":"Đối chiếu bao-cao-cung-y: đề cũ 0004 câu 6 cùng tình huống (nhân viên mang món ăn ra), cùng đáp án \"잘 먹겠습니다\"; khác diễn đạt. Sửa: đổi tình huống, ví dụ nữ: \"오늘 제 생일이에요.\" đáp án \"고마워요.\" hoặc nam đưa quà, giữ nhiễu cùng họ lời chào."},
+    {"ma_muc":"J1","cau":9,"quyet_dinh":"chấp nhận","ly_do":"Điểm nội dung chỉ 0.15: tình huống khác (mua nước ở quầy với hỏi túi, so với mua mì ly ban đêm). Chỉ trùng đáp án 편의점 là điều khó tránh với dạng câu \"여기는 어디\"."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu đề 0030: hỏi giá cái túi, nội dung 0.16, khác tình huống; chỉ trùng đáp án \"가격\" (dạng câu chủ đề)."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu đề 0036: hỏi giá dưa hấu, nội dung 0.22, khác hàng và cách diễn đạt; chỉ trùng đáp án \"가격\"."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu đề 0037: so sánh giá hai cái áo, nội dung 0.22; câu này là chuối theo chùm và nhận xét rẻ hơn cửa hàng khác, khác ý. Ba cặp cùng một đáp án nhưng không cùng tình huống; số cặp cùng ý chưa vượt mức."},
+    {"ma_muc":"D5","cau":13,"quyet_dinh":"chấp nhận","ly_do":"D5 là mục mềm. Ba nhiễu (나이, 이름, 날씨) cùng kiểu \"phạm trù không liên quan\", nhưng sai rõ và không có đáp án thứ hai."},
+    {"ma_muc":"J1","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Đối chiếu đề 0013 câu 12: hai câu khác nhau (thi tháng sau, gặp bạn kỳ nghỉ so với đi chợ, xem phim); nội dung 0.17. Chỉ trùng đáp án \"계획\"."},
+    {"ma_muc":"J1","cau":14,"quyet_dinh":"sửa","ly_do":"Điểm 0.67 cao nhất; đề cũ 0005 cùng chủ đề (nhà, số phòng) và cùng câu \"방이 두 개\" nên dễ thành cùng ý. Sửa lời nam thành thông tin khác, ví dụ \"우리 집 앞에는 공원이 있어요.\", giữ đáp án \"집\" và nhiễu \"학교\" (lấy từ phụ)."},
+    {"ma_muc":"B5","cau":25,"quyet_dinh":"chấp nhận","ly_do":"\"이 건물에 사는 분들께\" gồm \"-는\" định ngữ (cấp 1–2, như \"사는 곳\") và danh từ \"분\" (cấp 1); máy chỉ bắt vì lemma \"분\" đứng sau \"는\". Là câu mở đầu của thông báo, nghe quen; không cản việc hiểu ý chính (câu 25 dễ)."},
+    {"ma_muc":"B5","cau":26,"quyet_dinh":"chấp nhận","ly_do":"Như câu 25: cùng đoạn nghe, \"사는 분\" và \"있는 분\" là mẫu quen thuộc; đáp án ② dựa vào \"건물 뒤 작은 길 옆에 세워 주십시오\", không phụ thuộc mẫu bị đánh dấu."}
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

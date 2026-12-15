@@ -1,0 +1,66 @@
+{
+ "da_kiem": [
+  7,
+  10,
+  12,
+  23,
+  31,
+  37,
+  38,
+  64,
+  65,
+  66
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 7,
+   "muc": "CHẶN",
+   "mo_ta": "Lời đọc chỉ có \"오늘 오후에 회의가 있어요?\" / \"네, 세 시예요. 일이 많아요.\" Không có căn cứ nào loại được ① 은행: nhân viên ngân hàng cũng có họp chiều và nhiều việc, nên ① bảo vệ được như ② 회사. Dòng Nhiễu còn dựa vào cụm \"같이 일하는\" không có trong lời đọc.",
+   "sua": "Thêm một dấu hiệu chỉ có ở công ty (ví dụ \"부장님\", \"사장님께 보고해야 해요\") rồi cũng kiểm lại, hoặc đổi nhiễu ① 은행 sang nơi không phải chỗ làm việc kiểu văn phòng (극장, 백화점). Sửa lại dòng Nhiễu cho khớp lời đọc."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 23,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ② \"운전하는 사람들은 규칙을 안 지켜요\" gần như nhắc lại lời người nữ \"운전하는 사람들이 잘 지키지 않아요\". Nhãn D4 (quá rộng, tuyệt đối hóa) không đúng vì ② không rộng hơn lời gốc. Câu hỏi là ý chính của người nữ, ② là tiền đề của đề nghị nên chỉ đủ phân biệt bằng mức độ ý chính, dễ gây hai đáp án với người đọc lỏng.",
+   "sua": "Đổi ② sang ý không nằm trong lời người nữ (ví dụ \"차가 많은 길은 위험해요\") hoặc thêm từ tuyệt đối thật sự (\"모든 운전하는 사람들은 …\"). Sửa nhãn Nhiễu cho khớp."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 31,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đoạn \"저는 학교에 버스로 갑니다. 동생은 지하철로 갑니다.\" Phương án ② 학교 xuất hiện ngay trong đoạn và là nơi đến của cả hai câu, nên người đọc có thể cho đó là chủ đề (\"đi đến trường\"). Chỉ ③ 교통 là khái quát hơn nên đáp án vẫn chọn được, nhưng nhiễu ② khá gần.",
+   "sua": "Bỏ \"학교\" khỏi nhiễu (đổi ② sang 날씨 hoặc 음식) hoặc đổi nơi đến trong đoạn sang địa điểm không có trong phương án."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 38,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "\"친구가 우리 집에 옵니다. 그래서 음식을 ( ).\" Phương án ④ 먹었습니다 chỉ bị loại bởi thì quá khứ; \"음식을 먹다\" hợp nghĩa như ① 만듭니다, và hiện tại lịch sử khi kể chuyện làm cho ④ không hẳn sai. Người đọc có thể thấy hai đáp án, chỉ phân biệt bằng một dấu thì.",
+   "sua": "Đổi ④ thành dạng cùng thì nhưng sai nghĩa rõ (ví dụ \"마십니다\" không hợp 음식 thì thêm \"청소합니다\"), hoặc thêm manh mối thì ở câu đầu (\"어제 친구가 …\" rồi đáp án ở thì quá khứ)."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 38,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Nhiễu ② 읽습니다 và ③ 입습니다 là đúng hai từ của <보기> (읽습니다, 입습니다), cùng cơ chế F1 sai nghĩa rõ, ít sức hút với người học yếu.",
+   "sua": "Dùng động từ khác để không trùng <보기> và tăng độ gần."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 37,
+   "muc": "GHI CHÚ",
+   "mo_ta": "② 먼저: \"매일 먼저 공부합니다\" đúng ngữ pháp, chỉ hơi gượng nghĩa; trong ngữ cảnh \"시험이 어렵습니다. 그래서\" 열심히 vẫn rõ là tốt nhất nên chưa cần chặn.",
+   "sua": "Có thể đổi ② sang trạng từ ít hợp hơn (ví dụ \"가끔\")."
+  },
+  {
+   "ma_muc": "G9",
+   "cau": 23,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đáp án ③ lặp nguyên cụm \"'천천히'라고 쓴 큰 글씨를 붙이\" của lời đọc, người nghe chỉ cần khớp từ.",
+   "sua": "Diễn đạt lại một chút nếu muốn khó hơn (không bắt buộc, câu đã nhãn dễ)."
+  }
+ ],
+ "quyet_dinh": []
+}

@@ -1,0 +1,37 @@
+{
+  "da_kiem": [8, 12, 17, 25, 27, 28, 33, 35, 36, 49, 50, 55, 56, 67, 68],
+  "loi": [],
+  "quyet_dinh": [
+    {
+      "ma_muc": "G5",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Khối [VOICE] có đúng 3 lượt thoại (nữ–nam–nữ), nằm trong giới hạn 3–4 lượt của nhóm 17–21. Cảnh báo đếm 5 lượt không khớp nội dung thực tế."
+    },
+    {
+      "ma_muc": "G3",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Không có cách đọc số '오십시' trong đoạn. Chuỗi bị nhận nhầm nằm trong động từ kính ngữ mệnh lệnh '오십시오'; giờ đóng cửa được viết đúng là '저녁 여덟 시'."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 36,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hai câu chỉ cùng bối cảnh đi từ nhà đến trường và cùng nhắc một giờ; thông tin cần điền và đáp án đúng khác nhau: câu này kiểm cặp '에서–까지', câu cũ kiểm từ chỉ ước lượng '쯤'. Không phải cùng ý theo tiêu chí cùng tình huống, cùng thông tin và cùng đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hai câu đều có đáp án '그리고' nhưng tình huống và thông tin hoàn toàn khác: một đoạn hướng dẫn bảo quản quần áo, đoạn cũ hướng dẫn chuẩn bị gặp chủ nhà hàng. Trùng liên từ không đủ để kết luận cùng ý."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 56,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ④ sai trực tiếp vì đoạn nói '옷마다 따로 종이로 싸면', đối lập rõ với '모두 함께 싸서'. Từ '모두' phục vụ phép đảo nghĩa có căn cứ, không phải dấu hiệu hình thức duy nhất làm lộ đáp án; các phương án sai khác cũng đều bị đoạn văn bác bỏ rõ."
+    }
+  ],
+  "ket_luan": "đạt"
+}

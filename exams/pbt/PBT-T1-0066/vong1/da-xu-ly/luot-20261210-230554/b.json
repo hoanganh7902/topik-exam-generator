@@ -1,0 +1,112 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 44,
+      "muc": "CHẶN",
+      "mo_ta": "Câu `동생은 지난달부터 동물 병원에서 일을 배웁니다.` dùng `지난달부터` để chỉ việc bắt đầu từ tháng trước và vẫn đang tiếp diễn, nhưng lại kết thúc bằng hiện tại đơn `배웁니다`; trong ngữ cảnh này cách nói không tự nhiên và dễ dạy sai cách diễn đạt hành động tiếp diễn.",
+      "sua": "Sửa thành `동생은 지난달부터 동물 병원에서 일을 배우고 있습니다.`"
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 57,
+      "muc": "CHẶN",
+      "mo_ta": "Câu `(다) 친구에게 \"우산을 못 찾았어요.\" 했습니다.` nối trực tiếp một câu trích dẫn với `했습니다`, thiếu dấu hiệu trích dẫn hoặc động từ nói phù hợp; đây là mẫu không nên dạy cho người học cấp 1–2.",
+      "sua": "Sửa thành `(다) 친구에게 \"우산을 못 찾았어요.\" 하고 말했습니다.`"
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.` là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống, không phải nội dung tình huống được sao chép; phải giữ nguyên văn. Đoạn văn và bốn phương án của câu 49 vẫn độc lập, tự nhiên và chỉ có `찍어서` đúng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu hiện tại nói về cách giặt giày và tác hại của nước nóng; câu đối chiếu nói về rửa tay để giữ sức khỏe. Hai câu chỉ trùng đáp án liên từ `그러므로` và khuôn câu hỏi chuẩn, không cùng tình huống hay cùng thông tin cần tìm."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc của dạng điền liên từ, không phải nội dung đề cần diễn đạt lại. Đoạn giặt giày và các phương án vẫn phải xét riêng; quan hệ nguyên nhân–kết quả làm `그러므로` là đáp án duy nhất."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị báo nằm trong câu lệnh chuẩn `무엇에 대한 내용인지 맞는 것을 고르십시오.`, không nằm trong đoạn văn hay phương án đo năng lực. Câu lệnh chuẩn phải giữ nguyên; đoạn và phương án đều ở cấp 1–2, đáp án ① duy nhất."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc, không phải câu nội dung sao chép. Đoạn về hộp tem và các phương án đã được xét riêng; `보니까` nối đúng hành động xem với việc nhận ra đã tối."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn của dạng điền chỗ trống và phải giữ nguyên. Đoạn về cây và các phương án đã được xét riêng; `있으면` là điều kiện duy nhất phù hợp với kết quả ở vế sau."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Máy nhận nhầm ký hiệu thứ tự `(라)` và chữ `라` trong các chuỗi `나–라–가–다` thành mẫu ngữ pháp. Đây chỉ là nhãn đoạn của dạng sắp xếp, không phải ngữ pháp vượt cấp. Lỗi trích dẫn trong đoạn `(다)` được ghi riêng ở mục `loi`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 58,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`(라)` và chữ `라` trong phương án thứ tự chỉ là nhãn đoạn, không phải vĩ tố hay mẫu ngữ pháp. Nội dung bốn đoạn dùng ngữ pháp cấp 1–2 và thứ tự `다–가–나–라` là duy nhất."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc, không phải nội dung tình huống. Đoạn về con chó và các phương án được xét riêng; chỉ `보고` nối được hai hành động theo trình tự mà không tạo đối lập hay lựa chọn."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn của dạng điền cụm và phải giữ nguyên. Đoạn luyện nói cùng các phương án đã được xét riêng; ④ phù hợp trực tiếp với câu sau về so sánh bản ghi đầu và sau."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`모두` nằm trong một phương án sai kiểu khái quát quá mức, nhưng không tự nó làm lộ đáp án: đoạn viết rõ `말할 때는 실수를 잘 모릅니다`, nên phương án ② sai theo nội dung; các phương án còn lại cũng có dấu hiệu nghĩa riêng và chỉ ③ đúng."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống. Đoạn về trả sách và cả bốn phương án đã được xét riêng; chỉ ④ phù hợp với nghĩa tôn trọng người đang chờ sách."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Máy tách nhầm phần cuối của đại từ `누군가` thành mẫu `-ㄴ가`. `누군가` ở đây mang nghĩa `một ai đó`, không phải cấu trúc ngữ pháp cấp 3; câu văn và các phương án vẫn phù hợp cấp 1–2."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc, không phải nội dung sao chép. Đoạn trên xe buýt và các phương án đã được xét riêng; chỉ `주면서` diễn tả đúng hai hành động đồng thời."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo tiếp tục nhận nhầm `누군가` trong đoạn dùng chung thành mẫu `-ㄴ가`. Đây là đại từ bất định, không phải ngữ pháp vượt cấp; phương án ① được suy ra trực tiếp và là đáp án duy nhất."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

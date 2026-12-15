@@ -1,0 +1,135 @@
+{
+ "da_kiem": [
+  7,
+  11,
+  12,
+  13,
+  14,
+  22,
+  27,
+  28,
+  46,
+  47,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 51,
+   "muc": "CHẶN",
+   "mo_ta": "Ngoài đáp án ③ `그러나`, phương án ② `그러니까` cũng tạo câu tự nhiên và có thể bảo vệ được: `어두운 방에서는 ... 잘 보이지 않습니다. 그러니까 불을 켜면 얼굴이 다시 보입니다.` Quan hệ suy ra/kết quả phù hợp với mạch giải thích, nên đáp án chưa duy nhất. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi phương án ② thành một liên từ không thể nối quan hệ đối lập/kết quả trong ngữ cảnh này, hoặc viết lại hai câu quanh ㉠ để chỉ còn quan hệ đối lập rõ ràng."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 67,
+   "muc": "CHẶN",
+   "mo_ta": "Ngoài đáp án ③ `않아도`, phương án ④ `않지만` cũng đúng ngữ pháp và hợp nghĩa: `큰 소리로 말하지 않지만 서로의 상태를 알 수 있습니다` (không nói to nhưng vẫn biết trạng thái của nhau). Vì vậy có hai phương án bảo vệ được. [B nêu, người phân xử đồng ý]",
+   "sua": "Thay phương án ④ bằng một đuôi nối không thể diễn tả sự tương phản ở đây, đồng thời giữ ③ `않아도` là phương án duy nhất."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J1",
+   "cau": 7,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: Đã đối chiếu trích câu 10 PBT-T1-0026: cùng bối cảnh cửa hàng kính và đáp án 안경점, nhưng đề cũ xin thử kính và chỉ gương, đề này xác nhận nhìn chữ rõ rồi hỏi mua. Dù tính bảo thủ là cùng ý, báo cáo chỉ có 1 cặp với đề 0026, dưới giới hạn 14/70 của J1; không có căn cứ bắt buộc viết lại. / chấp nhận: Câu 10 PBT-T1-0052 và câu này thực sự cùng ý: đeo kính giúp nhìn chữ rõ, suy ra 안경점. Tuy nhiên J1 cho phép tối đa 20% câu cùng ý với từng đề. Báo cáo với 0052 chỉ có 2 cặp nghi ngờ trên 70 câu, kể cả đếm cả hai cũng chưa vượt 14 câu; ghi nhận trùng ý nhưng chấp nhận theo giới hạn hiện hành. / chấp nhận: Đã đối chiếu câu 7 PBT-T1-0058: đề cũ nói khó nhìn chữ và chuẩn bị kiểm tra mắt, đề này đã đeo kính thấy rõ và được hỏi mua. Cùng đáp án địa điểm nhưng khác thông tin hội thoại; ngay cả tính là cùng ý, tổng 2 cặp nghi ngờ với 0058 vẫn dưới 14/70, nên không chặn J1. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu 14 PBT-T1-0022 và câu này cùng hỏi thứ trong tuần, cùng trả lời 목요일 và đáp án 요일; xác nhận cùng ý. Chỉ có 1 cặp nghi ngờ với 0022 trên 70 câu, dưới mức tối đa 20% của J1, nên không yêu cầu sửa chỉ vì cặp này. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi '들은 내용과 같은 것을 고르십시오.' là câu lệnh thi chuẩn, mang chức năng hướng dẫn chọn thông tin đúng; không phải nội dung tình huống sáng tác của giáo trình. Hội thoại nhạc hội, giờ hẹn và chuẩn bị đồ uống phải xét riêng. Không đổi câu lệnh cố định chỉ để tránh bộ so chuỗi. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 51,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu 51 của PBT-T1-0060 nói về nạp tiền vào thẻ giao thông, còn câu này giải thích ánh sáng và gương; tình huống và thông tin cần xử lý khác nhau, chỉ cùng dạng điền liên từ và cùng đáp án `그러나`, nên không phải câu cùng ý. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 51,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.` là câu lệnh chuẩn, cố định của dạng bài TOPIK, không phải nội dung học liệu có tính sáng tạo bị sao chép. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của dạng điền chỗ trống; đoạn văn về chiếc cặp của người cha là nội dung riêng và không có dấu hiệu chép nguồn. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng chỉ là câu lệnh thi chuẩn cần giữ nhất quán; nội dung bảo quản cá là nội dung câu hỏi riêng. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 61,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: Câu 61 của PBT-T1-0050 nói về may áo cho chó và đo kích thước trước khi làm lại; câu này nói về tôn trọng lựa chọn quần áo của em. Hai câu chỉ trùng dạng bài và đáp án liên từ `그래서`, không trùng tình huống hay thông tin. / chấp nhận: Câu 61 của PBT-T1-0052 nói về hỏi em để biết mục đích ông thu gom chai; câu này nói về em tự chọn quần áo. Chủ đề, diễn biến và thông tin cần hiểu khác nhau, chỉ cùng đáp án `그래서`. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 61,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phần trùng là câu lệnh cố định của dạng bài TOPIK, không phải đoạn văn hay dữ kiện được lấy từ giáo trình. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Từ `모두` ở ① không làm lộ riêng đáp án vì ② cũng có từ tuyệt đối `모든`; hơn nữa ④ được xác định trực tiếp từ hai câu đầu về khoảng trống cho gió, không cần dựa vào dấu hiệu hình thức. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh trùng là công thức chuẩn của đề thi; đoạn văn và các phương án về phơi quần áo là nội dung riêng. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh trùng là câu chỉ dẫn cố định của dạng điền ngữ pháp, không phải nội dung có bản quyền cần diễn đạt lại. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 69,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ câu lệnh chuẩn bị trùng; câu chuyện về cái cây và tình bạn là nội dung riêng của đề này. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-14",
+  "ket_luan": "không đạt"
+ }
+}

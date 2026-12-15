@@ -1,0 +1,175 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A8",
+   "cau": 40,
+   "muc": "CHẶN",
+   "mo_ta": "Bảng ghi “이용 시간 06:00~22:00” nhưng đồng thời ghi “밤에는 주차할 수 없습니다.”. Khoảng tối đến 22 giờ thuộc ban đêm; vì vậy ④ “밤에도 차를 세울 수 있습니다.” có căn cứ đúng theo giờ hoạt động, trái với dòng cấm.",
+   "sua": "Thống nhất bảng: dùng giờ kết thúc ban ngày hoặc thay dòng cấm thành “밤 10시 이후에는 주차할 수 없습니다.” và đổi ④ thành phát biểu rõ sai về sau 22 giờ."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 42,
+   "muc": "CHẶN",
+   "mo_ta": "① “버스가 병원에 먼저 갑니다.” không nêu so với điểm nào. Bảng cho 병원 07:35 trước 항구 07:50, nên phát biểu có thể đúng nếu hiểu đến bệnh viện trước cảng; chưa đủ xác định đây là phương án duy nhất không khớp.",
+   "sua": "Ghi rõ quan hệ sai, chẳng hạn “시장보다 병원에 먼저 갑니다.”."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 51,
+   "muc": "CHẶN",
+   "mo_ta": "Sau “바로 먹지 않으면 맛이 나빠질 수 있습니다.”, cả ② “그래서 먹을 만큼만 사면 좋습니다.” và ④ “그러니까 먹을 만큼만 사면 좋습니다.” đều diễn đạt hợp lý lời khuyên rút từ nguyên nhân đã nêu. Không có căn cứ loại ④.",
+   "sua": "Thay ④ bằng liên từ không biểu thị kết quả hay kết luận, ví dụ “또는”."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 53,
+   "muc": "CHẶN",
+   "mo_ta": "Đoạn dùng chung 53–54 viết “형이 멀리 보이는 \\\"산을 보세요.\\\" 하고 말했습니다.”: “멀리 보이는” đứng ngoài lời trích nhưng danh từ mà nó bổ nghĩa “산” lại nằm trong câu trích, làm đứt cấu trúc định ngữ.",
+   "sua": "Đưa cả cụm vào lời nói: 형이 “멀리 보이는 산을 보세요.” 하고 말했습니다."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 56,
+   "muc": "CHẶN",
+   "mo_ta": "① “지도는 물에 비를 맞아도 괜찮습니다.” ghép thừa và sai quan hệ “물에 비를 맞다”; cấu trúc chuẩn là “비를 맞다” hoặc “물에 젖다”. Nhiễu cần sai nội dung chứ không dạy cách ghép sai.",
+   "sua": "Đổi thành “지도는 비를 맞아도 괜찮습니다.”, vẫn trái nội dung bảo quản bản đồ trong túi."
+  },
+  {
+   "ma_muc": "E1",
+   "cau": 45,
+   "muc": "GHI CHÚ",
+   "mo_ta": "“카메라의 전기가 다 떨어졌습니다.” dùng “전기” thay cho điện của pin khiến cách nói thiếu tự nhiên và dễ được người học bắt chước.",
+   "sua": "Có thể dùng “카메라를 더 쓸 수 없었습니다.” nếu cần tránh từ ngoài trần, hoặc cách diễn đạt về pin khi được phép."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 66,
+   "muc": "GHI CHÚ",
+   "mo_ta": "① “물건의 집 문” và ③ “큰 물건은 모두 계단으로 주차해야 합니다.” tạo nhiễu bằng tổ hợp vô nghĩa (cửa nhà của đồ vật; đỗ đồ vật ở cầu thang), nên loại được mà không cần đọc đoạn.",
+   "sua": "Dùng phát biểu có nghĩa về đồ đạc, cửa hoặc cầu thang nhưng sai điều kiện/thứ tự của đoạn, ví dụ “계단의 크기는 직원에게 말하지 않아도 됩니다.”."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 1,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Nhãn của ② “친구하고 살아요.” là A3 nhưng phương án không đảo khẳng định/phủ định; đó là phản hồi không liên quan. ④ “물이 아주 차요.” gắn A5 nhưng không sai thì/ngôi.",
+   "sua": "Gắn các nhãn theo nghĩa thực (A6 cho phản hồi không liên quan), hoặc xây nhiễu thực sự đúng cơ chế muốn đo."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 17,
+   "muc": "GHI CHÚ",
+   "mo_ta": "① “여자는 두 장의 표를 삽니다.” gắn C1 nhưng chỉ đổi số lượng từ 한 장 sang 두 장, không đảo chủ thể.",
+   "sua": "Đổi nhãn của ① thành C5."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 22,
+   "muc": "GHI CHÚ",
+   "mo_ta": "② “저녁에만 산책길을 열어야 합니다.” gắn D1 nhưng không phải chi tiết đúng: người nam chỉ nói 이용하면, không đề nghị giới hạn giờ mở cửa.",
+   "sua": "Đổi nhãn sang cơ chế suy diễn sai từ từ khóa (D5), hoặc viết lại nhiễu thành chi tiết thật nhưng phụ."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 31,
+   "muc": "GHI CHÚ",
+   "mo_ta": "④ “음식” được gắn B5, trong khi B5 chỉ dùng cho Nghe; ở đây 음식 là phạm trù được gợi từ chi tiết 요리사.",
+   "sua": "Đổi nhãn ④ thành B4 hoặc B2 phù hợp cách giải thích thực tế."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 40,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Các nhãn I1/I3/I5 đang gán cho ①–③ là các phát biểu đúng của bảng (giờ bắt đầu, giá, giờ miễn phí), trong khi định nghĩa họ I mô tả cách tạo phát biểu sai. Đây là lệch nghĩa nhãn, không phải thiếu số nhãn.",
+   "sua": "Ghi cơ chế thay đổi điều kiện/thời gian của chính phương án không khớp, đồng thời giữ ba phương án còn lại là nội dung đúng; không coi ba câu đúng là ba chiến lược tạo sai."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 40,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy câu mơ hồ. Giải trên mô tả hình. Chọn theo câu cấm đỗ ban đêm; nhưng giờ mở đến 22:00 xung đột với cách hiểu thông thường của 밤.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 51,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được; người giải thấy câu mơ hồ. Phương án 4 그러니까 cũng nối lý do cá dễ mất ngon với lời khuyên chỉ mua đủ ăn, rất tự nhiên; không có căn cứ rõ để loại.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  }
+ ],
+ "quyet_dinh": []
+}

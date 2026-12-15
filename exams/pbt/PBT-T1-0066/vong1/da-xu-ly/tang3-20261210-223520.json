@@ -1,0 +1,380 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 3,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: So với 0069 câu 1, cùng hỏi ai gửi vật và đáp bằng quan hệ bạn bè; cần đổi sang hỏi người thực hiện một việc khác, không chỉ đổi hoa thành thư. (A)",
+   "sua": "So với 0069 câu 1, cùng hỏi ai gửi vật và đáp bằng quan hệ bạn bè; cần đổi sang hỏi người thực hiện một việc khác, không chỉ đổi hoa thành thư. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 6,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Trùng 0034 câu 6: đề nghị mang vật giúp bằng 들어 드릴까요 và đáp 네, 부탁해요; đổi sang lời đề nghị hỗ trợ khác cùng đáp phù hợp. (A)",
+   "sua": "Trùng 0034 câu 6: đề nghị mang vật giúp bằng 들어 드릴까요 và đáp 네, 부탁해요; đổi sang lời đề nghị hỗ trợ khác cùng đáp phù hợp. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 7,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Trùng 0006 câu 10 về báo mất ví và xác định 경찰서; đổi sự việc và manh mối địa điểm. (A)",
+   "sua": "Trùng 0006 câu 10 về báo mất ví và xác định 경찰서; đổi sự việc và manh mối địa điểm. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 16,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Trùng 0035 câu 15 cả vật 신발 và vị trí 의자 밑/아래, cùng yêu cầu chọn hình; đổi vật và vị trí hoặc hành động cần nhận diện. (A)",
+   "sua": "Trùng 0035 câu 15 cả vật 신발 và vị trí 의자 밑/아래, cùng yêu cầu chọn hình; đổi vật và vị trí hoặc hành động cần nhận diện. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 47,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Mẫu '-(으)ㄹ까 봐' trong '틀릴까 봐' vượt cấp 1–2; cần diễn đạt lại bằng câu đơn hoặc '-아/어서'. (B)",
+   "sua": "Mẫu '-(으)ㄹ까 봐' trong '틀릴까 봐' vượt cấp 1–2; cần diễn đạt lại bằng câu đơn hoặc '-아/어서'. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 49,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Phương án '보다가' dùng '-다가' vượt cấp 2; phương án nhiễu cũng phải nằm trong phạm vi cấp 1–2. (B)",
+   "sua": "Phương án '보다가' dùng '-다가' vượt cấp 2; phương án nhiễu cũng phải nằm trong phạm vi cấp 1–2. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 50,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đoạn dùng chung có cấu trúc '-(으)ㄹ 뿐 아니라' vượt cấp 2; cần thay bằng liên kết '-고'. (B)",
+   "sua": "Đoạn dùng chung có cấu trúc '-(으)ㄹ 뿐 아니라' vượt cấp 2; cần thay bằng liên kết '-고'. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 51,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Cấu trúc bổ trợ '-어 내다' trong '털어 냅니다' vượt cấp 2 theo gói; có thể thay bằng '흙을 먼저 털어 줍니다/흙을 없앱니다' với từ cấp phù hợp. (B)",
+   "sua": "Cấu trúc bổ trợ '-어 내다' trong '털어 냅니다' vượt cấp 2 theo gói; có thể thay bằng '흙을 먼저 털어 줍니다/흙을 없앱니다' với từ cấp phù hợp. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 52,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Câu hỏi riêng dùng '-인지' trong '무엇에 대한 내용인지' vượt cấp 2; đổi sang câu hỏi trực tiếp thuộc cấp 1–2. (B)",
+   "sua": "Câu hỏi riêng dùng '-인지' trong '무엇에 대한 내용인지' vượt cấp 2; đổi sang câu hỏi trực tiếp thuộc cấp 1–2. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 53,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Phương án '보다가는' chứa '-다가' vượt cấp 2; cần thay phương án nhiễu bằng cấu trúc cấp 1–2. (B)",
+   "sua": "Phương án '보다가는' chứa '-다가' vượt cấp 2; cần thay phương án nhiễu bằng cấu trúc cấp 1–2. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 54,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đoạn dùng chung có '-던' trong '잊고 있던 꿈' vượt cấp 2; cần đổi sang diễn đạt đơn giản. (B)",
+   "sua": "Đoạn dùng chung có '-던' trong '잊고 있던 꿈' vượt cấp 2; cần đổi sang diễn đạt đơn giản. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 59,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Mẫu hồi tưởng '-던' trong '인사만 하던 사이' vượt cấp 2; cần diễn đạt lại bằng hai câu đơn. (B)",
+   "sua": "Mẫu hồi tưởng '-던' trong '인사만 하던 사이' vượt cấp 2; cần diễn đạt lại bằng hai câu đơn. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Phương án đúng dùng kính ngữ tiếp diễn '-고 계시다', được gói xếp từ quyển 3; có thể đổi thành '아저씨는 집에서 쉽니다' để giữ nghĩa cấp 1–2. (B)",
+   "sua": "Phương án đúng dùng kính ngữ tiếp diễn '-고 계시다', được gói xếp từ quyển 3; có thể đổi thành '아저씨는 집에서 쉽니다' để giữ nghĩa cấp 1–2. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 61,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đáp án '보고 나서' dùng '-고 나서' bị xếp trên cấp 2; cần thay cấu trúc chỗ trống bằng mẫu cấp 1–2 mà vẫn duy nhất. (B)",
+   "sua": "Đáp án '보고 나서' dùng '-고 나서' bị xếp trên cấp 2; cần thay cấu trúc chỗ trống bằng mẫu cấp 1–2 mà vẫn duy nhất. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 62,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đoạn dùng chung có nghi vấn gián tiếp '-(으)ㄹ지' vượt cấp 2; cần chuyển thành lời thoại trực tiếp. (B)",
+   "sua": "Đoạn dùng chung có nghi vấn gián tiếp '-(으)ㄹ지' vượt cấp 2; cần chuyển thành lời thoại trực tiếp. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 63,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Câu hỏi '왜 윗글을 썼는지' dùng nghi vấn gián tiếp '-었는지' vượt cấp 2; đổi thành câu hỏi mục đích trực tiếp đơn giản hơn. (B)",
+   "sua": "Câu hỏi '왜 윗글을 썼는지' dùng nghi vấn gián tiếp '-었는지' vượt cấp 2; đổi thành câu hỏi mục đích trực tiếp đơn giản hơn. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 65,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Phương án nhiễu '꺼 놓으세요' dùng '-어 놓다' vượt cấp 2; cần thay bằng phương án nhiễu dùng cấu trúc cơ bản. (B)",
+   "sua": "Phương án nhiễu '꺼 놓으세요' dùng '-어 놓다' vượt cấp 2; cần thay bằng phương án nhiễu dùng cấu trúc cơ bản. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 66,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đoạn dùng chung có '-었던' trong '몰랐던 실수' vượt cấp 2; cần đổi sang mẫu cấp 1–2. (B)",
+   "sua": "Đoạn dùng chung có '-었던' trong '몰랐던 실수' vượt cấp 2; cần đổi sang mẫu cấp 1–2. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 67,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Phương án '잘라 놓고' dùng '-어 놓다' vượt cấp 2; cần thay phương án nhiễu bằng cấu trúc cơ bản. (B)",
+   "sua": "Phương án '잘라 놓고' dùng '-어 놓다' vượt cấp 2; cần thay phương án nhiễu bằng cấu trúc cơ bản. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 68,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Đoạn dùng chung có nghi vấn gián tiếp '-는지' vượt cấp 2; cần chuyển thành câu hỏi trực tiếp. (B)",
+   "sua": "Đoạn dùng chung có nghi vấn gián tiếp '-는지' vượt cấp 2; cần chuyển thành câu hỏi trực tiếp. (B)"
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 31,
+   "muc": "CHẶN",
+   "mo_ta": "Cụm '꽃에서 좋은 것이 납니다' rất gượng; '좋은 것' không kết hợp tự nhiên với '나다' để chỉ mùi thơm và dễ dạy người học cách nói sai. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi câu mô tả để không dùng đáp án nhưng vẫn tự nhiên, ví dụ '코로 느낄 수 있습니다. 꽃 가까이에 가면 알 수 있습니다.'"
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B5",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 큰 걸 là 큰 것을 rút gọn: định ngữ tính từ + danh từ phụ thuộc 것 + tân ngữ, cấu trúc sơ cấp; không phải mẫu nâng cao riêng. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cùng quầy vé nhưng câu này dùng 공연 và giờ bắt đầu; 0042 dùng mua vé người lớn/trẻ em và thanh toán. Thông tin nghe để suy nơi khác nhau. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu này suy 도시락 từ chuẩn bị cơm trong hộp ăn tại trường; 0025 nói thẳng 도시락 và 김밥. Khác thao tác suy luận và dữ kiện. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 17,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 셔츠인가요 là N인가요 hỏi xác nhận lịch sự, thông dụng ở sơ cấp 2; không gây thêm độ khó đáng kể trong lượt xác nhận áo. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ trùng câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오.; câu lệnh phải giữ nguyên, không phải sao chép nội dung bài học. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ trùng câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오.; câu lệnh phải giữ nguyên, không phải sao chép nội dung bài học. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 29,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 있나요 là câu hỏi lịch sự thông dụng, tương đương 있어요?; việc giáo trình giới thiệu ở quyển 3 chưa chứng minh vượt A2. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 있나요 là câu hỏi lịch sự thông dụng, tương đương 있어요?; việc giáo trình giới thiệu ở quyển 3 chưa chứng minh vượt A2. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn bắt buộc giữ nguyên, không phải nội dung bài bị sao chép. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của dạng đề TOPIK, không phải nội dung sáng tạo chép từ giáo trình; câu lệnh phải giữ nguyên theo thiết kế đề. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 51,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đề này nói cách giặt giày, đề PBT-T1-0058 nói rửa tay; tình huống, thông tin và đối tượng khác nhau, chỉ cùng đáp án liên từ '그러므로', nên không phải cùng ý. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 51,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống TOPIK, không phải nội dung câu chép từ giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phần trùng là câu lệnh chuẩn của đề TOPIK và phải giữ nguyên, không phải nội dung văn bản chép từ giáo trình. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi '라' chỉ là một phần của '아니라', không phải một mẫu ngữ pháp '-라' độc lập; đây là báo giả của bộ tách mẫu. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng đề, không phải nội dung văn bản có bản quyền. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 56,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '라' nằm trong từ nối '아니라', không phải mẫu '-라' riêng; cảnh báo này là tách sai. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '라' ở đây là nhãn câu (라) trong thứ tự sắp xếp, không phải ngữ pháp vượt cấp. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '라' trong chuỗi đáp án '다–나–가–라' là nhãn câu, không phải vĩ tố ngữ pháp. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 61,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của dạng điền chỗ trống TOPIK, không phải nội dung câu chép từ giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống, không phải nội dung chép từ giáo trình. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '모두' làm phương án ② sai rõ vì bài chỉ nói có thể tìm được những lỗi trước đó không biết, không nói biết tất cả lỗi; đây là một nhiễu tuyệt đối hóa hợp lệ và không tạo đáp án thứ hai. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn của dạng điền chỗ trống TOPIK, không phải nội dung văn bản có bản quyền. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 69,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi 'ㄴ가' nằm trong đại từ '누군가', không phải vĩ tố nghi vấn '-ㄴ가'; đây là báo giả của bộ tách mẫu. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 69,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống, không phải nội dung câu chép từ giáo trình. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 70,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 'ㄴ가' là một phần của đại từ '누군가', không phải mẫu ngữ pháp độc lập; cảnh báo này là tách sai. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-10",
+  "ket_luan": "không đạt"
+ }
+}

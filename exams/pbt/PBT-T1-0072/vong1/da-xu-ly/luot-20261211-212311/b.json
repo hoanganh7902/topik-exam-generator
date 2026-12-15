@@ -1,0 +1,394 @@
+{
+  "da_kiem": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 50,
+      "muc": "CHẶN",
+      "mo_ta": "Phương án ③ có `친구 아들가` và đáp án đúng ④ có `친구 아들는`; cả hai đều dùng sai tiểu từ, trong đó đáp án đúng hiển thị tiếng Hàn sai rõ ràng.",
+      "sua": "Sửa ③ thành `친구 아들이 옷을 주었습니다.` để giữ ý nhiễu đảo người cho/nhận; sửa ④ thành `친구 아들은 받은 옷을 입었습니다.`."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 58,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Câu `(라) 주인에게 사진을 보내니 주인 열쇠였습니다` hiểu được nhưng cụm `주인 열쇠였습니다` rất gượng và quan hệ sở hữu không rõ.",
+      "sua": "Có thể đổi thành `주인에게 사진을 보내니 자기 열쇠가 맞다고 했습니다.` hoặc ít nhất `주인의 열쇠였습니다.`."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 34,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cặp `신발/구두가 작습니다. 큰 것으로 교환합니다` trùng cả tình huống, thông tin cần suy ra và đáp án với đề PBT-T1-0068; cần đổi hẳn tình huống và động từ đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 36,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cả hai câu đều dùng khuôn đồ vật bị hỏng rồi đi/gọi người `고칩니다`; khác chủ yếu ở danh từ xe và đồng hồ. Cần đổi tình huống và đáp án đúng, không chỉ đổi đồ vật."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 40,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là ghi chú nội bộ về chiến lược đảo điều kiện của phương án cần chọn trong câu hỏi phủ định; bốn lựa chọn vẫn có đúng một đáp án và không lộ qua nghĩa."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 41,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nhãn nằm ở dòng Nhiễu nội bộ, còn người thi chỉ thấy một câu sai rõ theo quy định cấm chụp ảnh; không có phương án thứ hai."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 42,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Dòng Nhiễu chỉ mô tả cách tạo câu sai trong dạng chọn điều không đúng; nội dung bốn phương án vẫn phân biệt duy nhất."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 47,
+      "quyet_dinh": "sửa",
+      "ly_do": "Liên kết `-며` trong `꽃을 보며 일하는` vượt trần cấp 1–2 của đề này; đổi sang hai mệnh đề đơn hoặc mẫu cơ bản như `꽃을 보고 일하면 즐겁습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 48,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu khả năng `-(으)ㄹ 수 있다` là mẫu cơ bản, quen thuộc ở trình độ sơ cấp A2 và câu dùng với nghĩa cụ thể, dễ hiểu."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 48,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc câu hỏi gián tiếp `오래 쓸 수 있는지` vượt trần cấp 1–2; đổi thành câu đơn, chẳng hạn `오래 쓰는 물건인지 먼저 봅니다` cũng còn gián tiếp nên nên viết `저는 오래 쓰는 물건을 먼저 찾습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "quyet_dinh": "sửa",
+      "ly_do": "Lời dẫn gián tiếp đề nghị `버리지 말자고 했습니다` vượt cấp; đổi thành lời trực tiếp hoặc hai câu đơn, ví dụ `저는 “깨끗한 옷은 버리지 마.”라고 말했습니다` vẫn có trích dẫn, nên tốt hơn là `저는 깨끗한 옷을 버리지 않았으면 좋겠다고 말했습니다` cũng cao; cần diễn đạt lại bằng mẫu cấp 1–2 đơn giản."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 49,
+      "quyet_dinh": "sửa",
+      "ly_do": "Dạng văn viết `웃으며 인사했습니다` vượt trần; đổi thành `웃고 인사했습니다`."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`㉠에 들어갈 말로 가장 알맞은 것을 고르십시오` là câu lệnh chuẩn, bắt buộc lặp ở dạng điền chỗ trống, không phải nội dung sáng tác lấy từ giáo trình."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung có `버리지 말자고 했습니다`, mẫu dẫn gián tiếp đề nghị vượt cấp; cần viết lại bằng cấu trúc cấp 1–2 và giữ nguyên dữ kiện của câu 50."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 50,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung có `웃으며 인사했습니다`; đổi `-으며` thành liên kết cơ bản `-고`."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`모두` không tự làm lộ đáp án: từ này cũng xuất hiện trong bài và phương án ② sai vì trái hành động giữ lại quần áo, không chỉ vì tính tuyệt đối."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh cố định của dạng bài TOPIK, không phải câu nội dung sao chép có bản quyền."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`무엇에 대한 내용인지 ... 고르십시오` là công thức câu lệnh của bài đọc, không phải mẫu ngữ pháp được kiểm tra trong văn bản hay đáp án; người học TOPIK I cần quen câu lệnh này."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cụm `잃어버리지 않는 법` trong phương án ④ dùng `-는 법`, vượt trần; đổi sang danh từ cơ bản như `물건을 잃어버리지 않는 방법`, đồng thời kiểm lại từ `방법` theo trần."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "Hồi tưởng `늘 가던 가게` vượt cấp 1–2; đổi thành câu đơn như `늘 가는 가게가 지난주에 쉬었습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`처음이라` là dạng rút gọn tự nhiên của quan hệ nguyên nhân với danh từ, thông dụng ở sơ cấp cao và dễ hiểu trong ngữ cảnh này."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu hỏi gián tiếp `무엇이 좋은지 몰랐습니다` vượt cấp; đổi thành các câu đơn nêu rằng đây là lần đầu và người viết không biết nên chọn gì bằng mẫu đã được phép."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cấu trúc sai khiến `맛도 보게 해 주었습니다` vượt trần; đổi sang `사과를 잘라 주어서 맛을 보았습니다` hoặc hai câu đơn."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "`웃으며` là liên kết văn viết vượt cấp; đổi thành `웃고`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "`가게에서 바로 나가자` dùng `-자` với nghĩa thời gian/tiếp nối, không phải đuôi rủ rê sơ cấp; thay phương án nhiễu bằng cấu trúc cấp 1–2."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "`고맙다고 인사하자` kết hợp lời dẫn gián tiếp `-다고` và `-자` thời gian, đều quá cao; cần viết lại chỗ trống và các phương án bằng mẫu cấp 1–2."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi trùng là câu lệnh chuẩn của dạng bài, không phải nội dung câu hỏi lấy từ giáo trình."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung có hồi tưởng `늘 가던 가게`, vượt cấp; đổi sang `늘 가는 가게가 지난주에 쉬었습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`처음이라` là liên kết nguyên nhân ngắn, tự nhiên và có thể hiểu ở sơ cấp A2; không cần sửa riêng mẫu này."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung có câu hỏi gián tiếp `무엇이 좋은지 몰랐습니다`; cần diễn đạt lại bằng mẫu cấp 1–2."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "`맛도 보게 해 주었습니다` là cấu trúc sai khiến vượt cấp; đổi thành hai hành động đơn giản, không làm đổi dữ kiện câu 54."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 54,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đổi `웃으며 사과를 하나 더 주었습니다` thành `웃고 사과를 하나 더 주었습니다` để ở trong trần."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "sửa",
+      "ly_do": "Hồi tưởng `즐거웠던 일` vượt cấp; đổi thành `즐거운 일` hoặc một cụm cấp 1–2 tương đương."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu hỏi gián tiếp `어떤 일을 좋아하는지도` vượt cấp; đổi thành hai câu đơn nêu rằng xem tranh sẽ biết việc mình thích."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 55,
+      "quyet_dinh": "sửa",
+      "ly_do": "`그리다 보면` là cấu trúc giả định/quá trình vượt cấp 1–2 và lại là đáp án đúng; cần đổi chỗ trống cùng bốn phương án sang mẫu cấp 1–2."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh điền ㉠ là khuôn thi chuẩn, việc trùng câu lệnh không phải sao chép nội dung giáo trình."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung có `즐거웠던`, mẫu hồi tưởng vượt cấp; thay bằng `즐거운`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 56,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung có `어떤 일을 좋아하는지도 알 수 있습니다`, dùng câu hỏi gián tiếp vượt cấp; viết lại bằng câu đơn."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "sửa",
+      "ly_do": "`어떤 꽃이 필지 몰랐습니다` dùng `-(으)ㄹ지 모르다`, vượt trần cấp 1–2; đổi thành câu đơn như `꽃 이름을 몰랐습니다` và kiểm lại chuỗi sắp xếp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "sửa",
+      "ly_do": "`첫 꽃이 피자` dùng `-자` với nghĩa ngay khi, vượt cấp; đổi thành `첫 꽃이 핀 후에` hoặc hai câu đơn trong trần và kiểm lại thứ tự duy nhất."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 58,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đề cũ kể tìm ảnh cũ rồi đặt vào khung; câu này kể tìm chìa khóa, xác minh chủ và trả lại. Chỉ cùng khuôn sắp xếp `나-라-가-다`, không cùng tình huống, thông tin hay đáp án nội dung."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "sửa",
+      "ly_do": "`다 자르고 나니` là cấu trúc nhận ra kết quả sau hành động, vượt cấp 1–2; đổi sang `다 잘랐습니다. 그런데 한쪽이 조금 길었습니다` rồi kiểm lại vị trí chèn."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 60,
+      "quyet_dinh": "sửa",
+      "ly_do": "Câu 60 dùng chung đoạn có `다 자르고 나니`; cần đổi thành các câu đơn cấp 1–2 và giữ dữ kiện một bên dài."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 61,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đáp án đúng `빌려주었을 뿐인데` dùng `-(으)ㄹ 뿐인데`, vượt cấp rõ; đổi chỗ trống và bốn phương án sang quan hệ đơn giản, chẳng hạn `빌려주고` nếu vẫn bảo đảm đáp án duy nhất."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn lặp lại cho dạng điền từ, không phải phần nội dung có bản quyền."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`왜 윗글을 썼는지 ... 고르십시오` là công thức câu lệnh quen thuộc của TOPIK I; nó hướng dẫn thao tác, không phải cấu trúc mục tiêu trong bài đọc."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "`누구 음식인지 알기 어렵기` dùng câu hỏi gián tiếp vượt cấp; đổi thành cách trực tiếp như `통이 비슷해서 음식 주인을 알기 어렵습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "`먹어도 되는지 확인하다` dùng câu hỏi gián tiếp vượt cấp; đổi thành câu đơn về ngày và khả năng ăn an toàn trong phạm vi từ vựng cho phép."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 65,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đáp án đúng `써 놓으면` dùng `-아/어 놓다`, vượt trần; đổi chỗ trống và phương án sang mẫu điều kiện cấp 1–2 như `쓰면`, đồng thời giữ đáp án duy nhất."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị phát hiện là câu lệnh thi chuẩn, không phải nội dung sao chép."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung có `누구 음식인지`, câu hỏi gián tiếp vượt cấp; đổi sang `음식 주인을 알기 어렵습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn dùng chung có `먹어도 되는지 먼저 확인할 수 있습니다`; cần viết lại bằng câu đơn trong trần cấp 1–2."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`누구나` không phải dấu hiệu hình thức duy nhất: phương án ② trái trực tiếp câu cấm tự ý ăn đồ của người khác, nên người học loại bằng nội dung."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "`갈 수 있다고 생각합니다` dùng lời dẫn gián tiếp `-다고`, vượt cấp; đổi thành các câu trực tiếp mô tả chim nhầm hình phản chiếu là lối đi."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "`창문이 있다는 것을 알 수 있습니다` dùng danh hóa `-다는 것`, vượt cấp; đổi thành `새들이 창문을 볼 수 있습니다` hoặc câu đơn tương đương."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "`창문을 꾸미며 새들도 도울 수 있습니다` dùng `-며`; đổi thành hai mệnh đề nối bằng `-고`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đáp án đúng `붙여 놓으면` dùng `-아/어 놓다`; đổi thành `붙이면` và điều chỉnh các phương án để vẫn chỉ có một đáp án."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh điền chỗ trống là khuôn chuẩn của đề, không phải nội dung sao chép từ giáo trình."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn chung có lời dẫn gián tiếp `갈 수 있다고 생각합니다`, vượt trần; cần viết lại bằng mẫu cấp 1–2."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn chung có `창문이 있다는 것을`, dạng danh hóa vượt cấp; đổi sang câu trực tiếp `새들이 창문을 볼 수 있습니다`."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 68,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đoạn chung dùng `꾸미며`; đổi sang liên kết cơ bản `꾸미고`."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 68,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ② sai vì bài giải thích chim có thể không nhận ra cửa kính; `언제나` nhấn mạnh sự trái nghĩa nhưng không thay thế việc hiểu nội dung, và đáp án đúng không lộ qua hình thức."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn cho dạng điền liên từ, không phải văn bản nội dung lấy từ giáo trình."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ③ sai chủ thể vì người viết tự chụp ảnh; từ `모두` không phải căn cứ duy nhất để loại và không làm lộ đáp án ④."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

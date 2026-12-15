@@ -1,0 +1,2 @@
+# Đọc mù A
+Đã đọc câu 1–30 cùng lời dẫn, VOICE và mô tả hình, đối chiếu mục 7–8 chung.md. Đáp án các câu duy nhất theo dữ kiện hiện có. Câu 16: nữ được gọi 민수 씨 không tạo mâu thuẫn giới tính ngữ pháp; túi đỏ do nữ cầm, xanh do nam cầm rõ. Câu 18 수미 dùng cho nam không phải lỗi cứng; 빈 병 phân biệt rõ. Câu 27–28 và 29–30 đều có căn cứ trực tiếp. Không phát hiện lỗi cứng. Không yêu cầu đổi văn phong hay độ khó.

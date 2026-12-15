@@ -1,0 +1,1 @@
+Đã đọc mù câu 31–70 và đoạn chung. Câu 39: 못을 넣습니다 không diễn đạt đúng thao tác đóng đinh; cần 못을 박습니다. Câu 51: 그래서 có thể nối việc cây lớn nhanh với việc lá dài và dùng nấu ăn; cần kiểm độ duy nhất. Các câu còn lại chưa thấy lỗi cứng mới; các cách diễn đạt giản lược không tự động coi là sai.

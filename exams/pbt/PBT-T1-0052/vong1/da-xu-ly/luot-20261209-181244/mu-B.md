@@ -1,0 +1,1 @@
+Đã đọc mù câu 31–70 kèm đoạn chung và thông tin hình. Chưa thấy lỗi cứng chắc chắn. Câu 58 có (가) giới thiệu hoạt động của lớp, (나) 처음에는 mở giai đoạn đầu, (다) thêm người rồi (라) kết quả; chọn ②. Những chỗ diễn đạt đơn giản không nâng thành lỗi ngữ pháp. Không nêu lại góp ý mềm.

@@ -1,0 +1,65 @@
+{
+  "da_kiem": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "loi": [
+    {
+      "ma_muc": "A4", "cau": 1, "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ④ '편지가 아주 길어요' được ghi A1, nhưng câu hỏi '오늘 손님이 몇 명 오세요?' không có từ 편지 để phương án lặp từ khóa rồi đổi vị ngữ. Phần giải nghĩa 'không nói người gửi' cũng không liên quan câu hỏi về số khách.",
+      "sua": "Ghi ④ là A6: câu đúng ngữ pháp nhưng không liên quan câu hỏi về số khách; bỏ nhận xét về người gửi."
+    },
+    {
+      "ma_muc": "A4", "cau": 11, "muc": "GHI CHÚ",
+      "mo_ta": "Nhãn B4 cho '가격', '장소' không đúng nghĩa thư viện: hội thoại chỉ hỏi thời hạn mượn sách và đáp '사흘 동안'; không có chi tiết giá hay nơi để hai phương án này lấy phạm trù của chi tiết khác trong nội dung.",
+      "sua": "Điều chỉnh mô tả chiến lược hoặc thay nhiễu bằng phạm trù của chi tiết thực sự xuất hiện; không mô tả thông tin không xuất hiện thành B4."
+    },
+    {
+      "ma_muc": "A4", "cau": 12, "muc": "GHI CHÚ",
+      "mo_ta": "Cả '소리', '크기', '색깔' đều được ghi B4, nhưng đoạn '어떤 음식을 드릴까요? / 김밥 두 줄 주세요' không có chi tiết âm thanh, kích thước hay màu sắc. Đây là những chủ đề không được nhắc, không phải phạm trù của chi tiết khác có trong đoạn.",
+      "sua": "Sửa mô tả nhãn cho đúng nghĩa hoặc thay nhiễu dựa vào các chi tiết thực sự trong hội thoại; giữ đáp án 주문."
+    },
+    {
+      "ma_muc": "B5", "cau": 23, "muc": "CHẶN",
+      "mo_ta": "Lời nữ '다른 사람이 많이 신는다고 저한테도 좋은 건 아니더라고요' dùng đuôi hồi tưởng/phát hiện '-더라고요', vượt phạm vi cấu trúc sơ cấp cấp 1–2 yêu cầu cho đề này. Người học phải xử lý thêm sắc thái trải nghiệm của người nói, không chỉ đối chiếu nội dung thử giày.",
+      "sua": "Đổi thành lời sơ cấp như '다른 사람이 많이 신어도 저한테는 안 맞을 수 있어요.' rồi kiểm lại độ dài đoạn và từ vựng."
+    },
+    {
+      "ma_muc": "A4", "cau": 34, "muc": "GHI CHÚ",
+      "mo_ta": "Khung '( )가 잘 안 들립니다' khiến ③ 그림 và ④ 사진 thành '그림가', '사진가', sai hình thức trợ từ. Dòng Nhiễu gọi cả hai là F1 'đúng ngữ pháp, sai nghĩa', nên không phản ánh đúng cơ chế sai của các phương án này.",
+      "sua": "Dùng '( )이/가' nếu muốn các danh từ đều ghép đúng trợ từ để chỉ kiểm nghĩa, hoặc ghi nhận rõ cơ chế sai hình thức của ③, ④."
+    },
+    {
+      "ma_muc": "A4", "cau": 47, "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② '저는 꽃을 파는 가게에서 일하고 싶습니다' được ghi D1 'chi tiết đúng nhưng không phải ý chính'. Đoạn chỉ nói có thể thấy hoa và cửa hàng trên đường mới, không nói muốn làm việc tại cửa hàng bán hoa; mệnh đề của ② không phải chi tiết đúng.",
+      "sua": "Ghi ② là D5: lấy từ 꽃/가게 để suy ra mong muốn không có trong đoạn."
+    },
+    {
+      "ma_muc": "A4", "cau": 48, "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② '한국 버스를 타는 것이 싫습니다' được ghi D4 nhưng không phải ý quá rộng/hẹp của việc hỏi khi chưa biết; đó là cảm xúc không được nêu. Giải nghĩa nhiễu ④ 'không che giấu lỗi' cũng không giải thích phương án '친구에게 버스 타는 법을 가르칩니다'.",
+      "sua": "Diễn giải ② theo việc suy sai cảm xúc từ trải nghiệm đi nhầm xe; sửa giải thích ④ thành 'người viết hỏi tài xế, không nói dạy bạn cách đi xe'."
+    },
+    {
+      "ma_muc": "B5", "cau": 53, "muc": "CẢNH BÁO",
+      "mo_ta": "Đoạn dùng liên tiếp '영화가 시작되자' và '장면을 생각하며': '-자' chỉ sự tiếp nối tức thì và '-며' nối hai hành động theo văn viết cần rà lại phạm vi sơ cấp, khác với các mẫu '-고', '-면서' quen thuộc của cấp 1–2. Đây là yêu cầu về cấu trúc cần đọc, không phải chỉ văn phong.",
+      "sua": "Dùng '영화가 시작된 후에는' và '장면을 생각하면서' để giữ nội dung với cấu trúc sơ cấp; kiểm lại độ dài cả nhóm 53–54."
+    },
+    {
+      "ma_muc": "B5", "cau": 55, "muc": "CHẶN",
+      "mo_ta": "Câu '선물을 받은 사람은 산 날을 모를 수 있으므로 주는 사람이 알려 주면 편리합니다' dùng vĩ tố nguyên nhân trang trọng '-(으)므로', ngoài phạm vi ngữ pháp cấp 1–2. Quan hệ nguyên nhân ở đây không cần cấu trúc trung cấp để đo đọc hiểu về đổi hàng.",
+      "sua": "Đổi thành '선물을 받은 사람은 산 날을 모를 수 있습니다. 그래서 주는 사람이 알려 주면 편리합니다.' rồi kiểm lại độ dài và số câu của nhóm."
+    },
+    {
+      "ma_muc": "B5", "cau": 61, "muc": "CẢNH BÁO",
+      "mo_ta": "Câu '직원에게 표를 보여 주자 다음 손님 뒤에 제 일을 해 주었습니다' dùng '-자' nối sự việc ngay sau sự việc trước, cần duyệt phạm vi ngữ pháp so với giới hạn cấp 1–2. Có thể giữ nguyên sự kiện bằng hai câu sơ cấp.",
+      "sua": "Đổi thành '직원에게 표를 보여 주었습니다. 직원은 다음 손님 뒤에 제 일을 해 주었습니다.' hoặc một cách nối sơ cấp tương đương; kiểm lại độ dài, số câu."
+    },
+    {
+      "ma_muc": "B5", "cau": 65, "muc": "CẢNH BÁO",
+      "mo_ta": "Câu '목이 마를 때까지 기다리기보다는 운동하며 조금씩 마시는 것이 좋습니다' ghép cấu trúc so sánh lựa chọn '-기보다는' với '-며' văn viết, cần rà phạm vi sơ cấp. Câu 65 cần đo quan hệ điều kiện 놓으면, không cần thêm hai cấu trúc này để tạo khó.",
+      "sua": "Viết trực tiếp bằng mẫu sơ cấp, chẳng hạn '목이 마르기 전에 운동하면서 조금씩 마시는 것이 좋습니다.'; kiểm lại giới hạn chữ cả nhóm."
+    },
+    {
+      "ma_muc": "B5", "cau": 69, "muc": "CẢNH BÁO",
+      "mo_ta": "Câu '국을 끓이며 한 시간 통화했습니다' dùng '-며' nối hai hành động đồng thời theo văn viết, cần duyệt phạm vi cấp 1–2. Ngay trước đó đoạn đã dùng '-면서' cho cùng quan hệ, nên có thể giữ trần ngữ pháp nhất quán.",
+      "sua": "Đổi thành '국을 끓이면서 한 시간 통화했습니다.' rồi kiểm lại độ dài đoạn."
+    }
+  ]
+}

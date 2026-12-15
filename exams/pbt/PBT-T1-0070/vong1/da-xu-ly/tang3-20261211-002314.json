@@ -1,0 +1,42 @@
+{
+ "da_kiem": [
+  13,
+  55,
+  56,
+  59,
+  60,
+  65,
+  66,
+  67,
+  69,
+  70
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 67,
+   "muc": "CHẶN",
+   "mo_ta": "Phương án ③ tạo câu `신발을 다시 신을 때는 마른 신문을 안에 넣고 바람이 잘 통하는 곳에 놓아야 합니다`. `다시 신을 때는` đặt việc nhét báo và hong khô vào lúc mang giày lại, trong khi các việc này phải xảy ra trước lúc mang; vì vậy phương án dự kiến không diễn đạt đúng quan hệ thời gian của ngữ liệu. [B nêu, người phân xử đồng ý]",
+   "sua": "Giữ nguyên câu lệnh; đổi phương án ③ thành `다시 신으려면` để câu thành `신발을 다시 신으려면 마른 신문을 안에 넣고 바람이 잘 통하는 곳에 놓아야 합니다`."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D6",
+   "cau": 56,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 항상 biểu đạt nhiễu đối lập rõ với 작은 물건은 구석에 있어서 잘 안 보입니다; bỏ luôn 항상 thì phương án vẫn sai. Không tạo đáp án thứ hai hay sai ngữ pháp; không cần sửa chỉ vì dấu hiệu hình thức. / Phương án ① bị câu `작은 물건은 구석에 있어서 잘 안 보입니다` bác bỏ trực tiếp; ngay cả khi bỏ `항상`, mệnh đề `잘 보입니다` vẫn trái nội dung, nên từ tuyệt đối không phải căn cứ duy nhất làm lộ đáp án."
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 60,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 읽은 뒤 là mốc hoàn tất đọc sách tự nhiên, không phải khẳng định tuyệt đối vô căn cứ. Sai ở hành động 버립니다 không có trong bài; đáp án ① được chứng minh trực tiếp bằng 그 카드를 읽은 곳에 넣으니 다음에 바로 찾을 수 있었습니다. / Đoạn văn không hề nói người kể bỏ thẻ sau khi đọc sách; phần `카드를 버립니다` đã đủ khiến phương án ④ sai, nên `모두` không phải dấu hiệu duy nhất để loại phương án."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-11",
+  "ket_luan": "không đạt"
+ }
+}

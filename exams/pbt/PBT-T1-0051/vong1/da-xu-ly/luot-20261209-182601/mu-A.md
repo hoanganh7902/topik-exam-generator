@@ -1,0 +1,1 @@
+Đọc mù đủ câu 1–30. Câu 15: 아니요 phủ định việc viết bảng rồi ngay lập tức yêu cầu viết tên trên bảng; hội thoại thiếu đối tượng đối chiếu, nhưng đáp án hình viết bảng vẫn duy nhất, chỉ gượng mềm. Câu 11 hỏi năm sinh, trả lời tuổi vẫn xác định chủ đề 나이; không thành sai ngữ pháp. Các câu còn lại không thấy lỗi cứng mới, đáp án nghe duy nhất.
