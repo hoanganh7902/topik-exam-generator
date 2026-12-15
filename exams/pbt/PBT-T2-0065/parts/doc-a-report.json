@@ -1,0 +1,43 @@
+{
+  "part": "doc-a",
+  "kiem_xong_utc": "2026-12-11T23:56:05Z",
+  "da_soan": "55–79 (25 câu)",
+  "checks": {
+    "tung_nhom": "Đã chạy part-check ngay sau từng nhóm và sửa lỗi trước nhóm tiếp theo.",
+    "final": "scheduled_runner.py part-check PBT-T2-0065 doc-a --final: exit 0; cấu trúc 0 lỗi; 12 ghi chú từ ngoài kho trong giới hạn; ngữ pháp 0 CHẶN, 1 CẢNH BÁO; mơ hồ cấu trúc 0 lỗi; J1 0 cặp.",
+    "canh_bao_ngu_phap": "Câu 62: 오실 분 là định ngữ tương lai kính ngữ hợp lệ của 오다, chỉ người sẽ đến nhận thay; không cần sửa.",
+    "thu_nhieu": "Đã thử cả bốn thứ tự mỗi câu 67–69: liên kết 조언→그 말대로, 주머니→그 안, 아랫부분→바로 그 부분 và thứ tự nguyên nhân/thời gian chỉ khớp đáp án. Các câu 70–73,75 đã thử từng lựa chọn với câu trước/sau và ghi lý do cụ thể trong Nhiễu.",
+    "a5_d6": "Đã rà trợ từ, chủ ngữ, mốc quá khứ; không dùng từ tuyệt đối để lộ nhiễu. Đáp án theo khung.",
+    "nguon": "59–61 quảng cáo B; 62 thông báo B; 63 thông báo B; 64 bảng E; 65–66 bản tin; 77–78 tùy bút ngôi 나; 79 tiêu đề báo. Hình có code fence riêng, số liệu bảng từng hàng tổng 100%."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "Vừa mở cửa thì gió lạnh vào",
+    "56": "Định rửa tay nhưng hết xà phòng",
+    "57": "마침내 sau nhiều lần làm thuyền",
+    "58": "튼튼하다 qua chân ghế chịu vật nặng",
+    "59": "Vải bọc tay nắm",
+    "60": "Đế cốc",
+    "61": "Hộp kim chỉ",
+    "62": "Nhận vật phẩm khắc tên",
+    "63": "Lớp gói quà",
+    "64": "Bảng thói quen nghe đài theo tuổi",
+    "65": "Đóng phòng trưng bày đá để sửa sàn",
+    "66": "Thử giày đi bộ, viết nhận xét",
+    "67": "Mở khóa hộp bị kẹt",
+    "68": "May dây buộc tóc",
+    "69": "Ươm lá ra rễ rồi chuyển chậu",
+    "70": "Đổi góc nhìn để kiểm vết trên kính",
+    "71": "Đếm bước để giảm cảm giác đường xa",
+    "72": "Mùi giấy phản ánh thành phần và nơi bảo quản",
+    "73–74": "Nhật ký sửa đồ",
+    "75–76": "Đánh dấu lối mòn để thấy mốc kế tiếp",
+    "77–78": "Lấy lại cuốn sổ công thức gia đình tưởng đã bỏ đi",
+    "79": "Thi vẽ bóng: đổi hướng sáng, đổi hình dạng"
+  },
+  "limitations": [
+    "Chưa giải mù hoặc duyệt bản ngữ độc lập; đây chỉ là tự kiểm phần soạn.",
+    "Chưa tạo hay kiểm trực quan media/PDF, chưa evals, chưa upload hoặc gửi Telegram.",
+    "Từ ngoài kho được máy cho phép gồm 감촉, 공방, 청취, 뚜껑, 꿰매다, 단단히, 덮다, 물속, 정면, 숲길, 그제야, 맴돌다; 윗글 là từ trong câu lệnh chuẩn."
+  ]
+}

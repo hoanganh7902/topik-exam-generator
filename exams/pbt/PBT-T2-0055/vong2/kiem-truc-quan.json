@@ -1,0 +1,584 @@
+{
+  "exam": "PBT-T2-0055",
+  "reviewer": "Codex điều phối, xem từng PNG bằng view_image",
+  "reviewed_at": "2026-12-11T12:20:08.800633+07:00",
+  "status": "PASS_VISUAL",
+  "source_sha256": "73580af4d018ddf2b9c19938d750af272262b3ab53944229d1b3177d00e11dfb",
+  "images": [
+    {
+      "file": "1_1.png",
+      "sha256": "0e6f0746bbcfae1b6d1a4be98c3ea42c39e9d949dba47b42532d4359a7b59ae4",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "1_2.png",
+      "sha256": "3cce406887376ecd6cb7ad5e0330762d97099477f240011e62debf7b751868ef",
+      "result": "PASS",
+      "note": "Đã tạo lại hai lần; cuối thấy rõ túi áo chữ nhật có đường may, vết rách và băng dính ở trong túi, thân áo xung quanh nguyên; duy nhất②."
+    },
+    {
+      "file": "1_3.png",
+      "sha256": "ac325a2f542d23c97b46f7e3ec0ebe2e72632e18d510066bd86167484f9c6f15",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "1_4.png",
+      "sha256": "cac548ce935d1899b0d91a25e640fac4d62c060dec5f65f266a15c67c0bef042",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "2_1.png",
+      "sha256": "64f15d571af2963c879c78bd206dd03638d52b6769783e00726bde064c46eb82",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "2_2.png",
+      "sha256": "efdf8a43fdd762456e536c61913ec2b471c11d552ae644c441c87f581af70ccf",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "2_3.png",
+      "sha256": "3c6cbce069f7667401e71c7f47a4ad07cd2ecedcc1cafb085622c47361628b26",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "2_4.png",
+      "sha256": "47f93425515576458fa63d8aad1d3253d933cbe110c1b3a3d9047e4ca5dcec71",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "3_1.png",
+      "sha256": "09c0516f981eb538441387d5079005ceb395560206677f3c85ded6066a8808bf",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "3_2.png",
+      "sha256": "f640847b30b23826f4489e74edd2f706eb2ddadbb7a67e9007cfc9af654d5148",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "3_3.png",
+      "sha256": "b141ba16aa02f389411aea46cb483e39956e62291c5316b9405a1e0f08517b1f",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "3_4.png",
+      "sha256": "a49efcda4b8da36623e29dc3a645e5126968e446e468862622e4c3f4ebde9692",
+      "result": "PASS",
+      "note": "Đã xem từng ảnh: chi tiết khớp mô tả; nhãn và giá trị đồ thị rõ, phân biệt phương án theo kịch bản."
+    },
+    {
+      "file": "51_email.png",
+      "sha256": "1562ecadabc0a9781f297c633f16b203ca70c5652db9a987fed9cd6a99251b9e",
+      "result": "PASS",
+      "note": "Tiêu đề, người nhận và thân thư đủ; khoảng trống㉠㉡ hiển thị nguyên, không còn backslash-n."
+    },
+    {
+      "file": "53_bang.png",
+      "sha256": "5ae0697e4c2317404649b088431f13f5fad872b352dcf67285560eca9ad80c13",
+      "result": "PASS",
+      "note": "20대/50대:48/32,37/43,15/25, mỗi cột100%; PDF còn đủ300người/nhóm và nguyên nhân dùng."
+    },
+    {
+      "file": "59_1.png",
+      "sha256": "08c058e081d07c31be7671dcc35fc934b3c0d49b025492f552004dd64daec16e",
+      "result": "PASS",
+      "note": "Đủ chữ, xuống dòng đúng, dây buộc tóc rõ; không có viền đen xuyên chữ."
+    },
+    {
+      "file": "60_1.png",
+      "sha256": "3485d51b886a71333e1be774c1317d46aa367651fb429adeed46cb03a0732ff1",
+      "result": "PASS",
+      "note": "Đủ chữ và hộp chia ngăn; không cắt chân minh họa hoặc viền đen xuyên chữ."
+    },
+    {
+      "file": "61_1.png",
+      "sha256": "e315e65a52d20159b9f58e38bea065b0342b23d2d86536820f32d7bbf53248f0",
+      "result": "PASS",
+      "note": "Đủ chữ và đệm sau lưng; viền đen AI đã bỏ, hai nét xám rất nhạt không cản chữ."
+    },
+    {
+      "file": "62_1.png",
+      "sha256": "c86ca4d8135e48aa2f84d1e2a593ddd5450b71c6ee1d9e3a746852de0262f6ca",
+      "result": "PASS",
+      "note": "Đủ bốn lớp chữ về lớp làm đế lót bàn, thời gian, miễn phí, mang về."
+    },
+    {
+      "file": "63_1.png",
+      "sha256": "065c0356ab56a0d90fc0f7a6e91c33eeebe3b1f0c7a63ac7e71d7c0466819b7d",
+      "result": "PASS",
+      "note": "Đủ ngày18/6,13–16h,tầng2,haiquyển,khôngnhậnsáchrách,miễnphí/khôngđăngký."
+    },
+    {
+      "file": "64_1.png",
+      "sha256": "160a855f2466a9799f27b3d56e590d6370782115baa4f25e31025158a286fd83",
+      "result": "PASS",
+      "note": "Bốn cột40/30/20/10, nhãn và đơn vị rõ."
+    }
+  ],
+  "pdf_pages": [
+    {
+      "pdf": "dap-an-doc.pdf",
+      "pdf_sha256": "ed982aa087279cef7374b6010d2af3242160329d5d3991e5fca13e112a3d8f6d",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/dap-an-doc/page-1.png",
+      "render_sha256": "abf6c44cfc1eebbf513affb76cf796a62c89962920d7616c179b19728b7ebf09",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "778fff5aecc2a47d20f7cb9675fb6fa38d7e6971544d8c3aa9420a43a03e9ee3",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/dap-an-nghe-viet/page-1.png",
+      "render_sha256": "a1c0fc4b74a2d1eac43d04fad06b7e32ee482ee9ec142dffa2bb7d7b99ef1ef0",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "778fff5aecc2a47d20f7cb9675fb6fa38d7e6971544d8c3aa9420a43a03e9ee3",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/dap-an-nghe-viet/page-2.png",
+      "render_sha256": "f6aa1b7e900a3589a112b26fc05f942e27510feafffc2c07c80da77ad5405a71",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "778fff5aecc2a47d20f7cb9675fb6fa38d7e6971544d8c3aa9420a43a03e9ee3",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/dap-an-nghe-viet/page-3.png",
+      "render_sha256": "a49b203d6bb6bb13a96531d1eff09ad70b08609ee81bd24c83c1659de800b177",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "778fff5aecc2a47d20f7cb9675fb6fa38d7e6971544d8c3aa9420a43a03e9ee3",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/dap-an-nghe-viet/page-4.png",
+      "render_sha256": "90151690c01593fda7003427332ea3242ba03fae9a91e0853583a0df230ea36d",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-01.png",
+      "render_sha256": "2c637c66e79c16d9e83d6306bc025c06af828ed62b0131d4ede38f418e5d8331",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-02.png",
+      "render_sha256": "0756eefd5db1145b8b4f4aca10ad81903b013a96f40e7abd03142795ab3f65b0",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-03.png",
+      "render_sha256": "ef20cb1fc1c27e04f4cd803674d2efd134ee2292e7a8ca5f68f5342add9bef28",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-04.png",
+      "render_sha256": "1ebdbfc8f6e4e4421b54a31b73e4e6f143c91e74b2f7b4af5523f71e6626451f",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-05.png",
+      "render_sha256": "269338be0c98d90fa74e48fe7daf8ca405edfbdce49215211493362732bc0f42",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-06.png",
+      "render_sha256": "815414df21a2e99d7cf9669bda2a207d1d1ade6b31dd13a7f409c619586e05a6",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-07.png",
+      "render_sha256": "e23a96f54ce6c3142543304c5726a3b9a28cc6bd9e0c1a94628b36d55c03438f",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-08.png",
+      "render_sha256": "6537c656070fd54977cb5d6e216d0e423ccee775e34a3c9176aa0485e5038594",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-09.png",
+      "render_sha256": "7dea09ee4e87395c5bf61dd060a24ee6fbe9d9dff0e15b5b878211d27db74b59",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-10.png",
+      "render_sha256": "7dc7fe425270698ce555cda8ab01c24af2a3a7fb5229a09cd07fdf2340bf2ff9",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 11,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-11.png",
+      "render_sha256": "cd3aa3e916e2f5db3f470aa0ae8f885029e8f2f7eea19542acc73b3c95e752ee",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 12,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-12.png",
+      "render_sha256": "75c936a72458e3e496a78ee989ecc199be4ba75a0d346d2a56ef57c57fdcbcd1",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 13,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-13.png",
+      "render_sha256": "eecfa7283dbd156e601df1aaad4bf97c245beb00e9043a5bda30e1d6cc917709",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 14,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-14.png",
+      "render_sha256": "c6dc5787fbc963700492f707cc23d4da2c13cf00e341a5b02ea70a34249fcfaa",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 15,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-15.png",
+      "render_sha256": "c9c1790475dabde1ea67f92fd9eaaf415d9b39d0f8326f94cd824c6c4d64391d",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 16,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-16.png",
+      "render_sha256": "36c80e11da7c79e72e3ec46e530341463f4496ae1882584e7d021587df10b11c",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "b7ce6c195b5002370c7ce925698c52b05abdb279da36e693dc3e35f891d8c692",
+      "page": 17,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-doc/page-17.png",
+      "render_sha256": "8f1d030b8e7b39efb9b532db929f6261a1ffc6de7bcfd9d40b959f023c69273a",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-01.png",
+      "render_sha256": "a87a5ed3ea1ec3d35d9c5ac399516fad61cc0221d276aaa226e309a42f7fea88",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-02.png",
+      "render_sha256": "0a7c2566ed56f4be295d28e80ac4122caf485d894c383d10e7ec444eb2de2016",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-03.png",
+      "render_sha256": "455c33258350cada96fb6dbcd299bc8d1739fadd96cdba584da7660c20e61971",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-04.png",
+      "render_sha256": "0ab368ad236bc2f1d02332c892c55d619cfb6f18e059a42c7c247b8dec323b97",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-05.png",
+      "render_sha256": "9e65282ff1bb2f3feaf0d61d86059aee5ce572d14ef02b50b917b6cb2c610949",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-06.png",
+      "render_sha256": "ce1196b419c11c4d1c7e7f5af887eab9d571f125e354f09c62803e4d54256f67",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-07.png",
+      "render_sha256": "4d23b2a73dbbae4c8b136d69799d6dcbabec21b3cf5088a4962924c7ada55af0",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-08.png",
+      "render_sha256": "3e3efceafe21c12df0f65585cd5f7f32d3994a9b556bfeaa87a04453c10c3abb",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-09.png",
+      "render_sha256": "8b3c2c910f786e9a60c6a09f11f8f77b144a22f4dbbd1130abd3a7ee85fe03ee",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-10.png",
+      "render_sha256": "6bc034ad5481b9df3434005e7967d6b21bd3be0efd6c0c0d6f3bc38f715df20f",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 11,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-11.png",
+      "render_sha256": "e2b971e2bd333d5096ec0cff1ad2a00b574c9a694a1e415186c0cb5d934b3404",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 12,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-12.png",
+      "render_sha256": "64c83a2696f1a667d1885c92b6e5ff806fd7add35a1904084869bc08ad7c67bf",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 13,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-13.png",
+      "render_sha256": "c71be3d4a9300d822a3268359246bf6df43602a44dc093def453560b726fb9e6",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 14,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-14.png",
+      "render_sha256": "0be0f081d52477010dedef14f472eb825520bf638d6723df13f897a70948ec50",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "dfeec9ceb82f056635e10ebb875611eadd7ee73deacf3928dcba47852eb4924e",
+      "page": 15,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/de-thi-nghe-viet/page-15.png",
+      "render_sha256": "4a16f4afdaecf0c6c2e90738ec82e45947ed69bc828ed885ed488b0d1e11952b",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-01.png",
+      "render_sha256": "4a7498e9cde9cea77680c02cc82c8812fdaef23d342e70f734cd97845a98ec83",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-02.png",
+      "render_sha256": "fd6239c70e5d9466912ce609b885aac4aea40c64e7e1d386ba459cae33d951d0",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-03.png",
+      "render_sha256": "1449f041b45e100a15f09081198e4dcb8cbb6eb6edeefdc5dfc1528c48e705e4",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-04.png",
+      "render_sha256": "aff1ea76112d5dbf496ad44946e46b5b1c061eb8180cfb594f7598809b8410be",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-05.png",
+      "render_sha256": "7bee98bf37e7983635f06ba55d3dfe8fa2121b3047eb0a997d4f8f165c39bcb8",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-06.png",
+      "render_sha256": "544a4f07886806d1eba0f936a7a44f77b5e4662470309b9597775bb4b038ea03",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-07.png",
+      "render_sha256": "367aba3b38cfe286189e5dcb521ed6a1a78ae911ce390676c60582308db8af55",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-08.png",
+      "render_sha256": "42cfd824fc84b1fa662ce1c95ac7180d34d353cb02918f0780b22bcbac8f4e34",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-09.png",
+      "render_sha256": "45d7701ba1f84ec6903999d783883d9fce973948a46977fadd0088669428b10c",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "5a8e74fc2c654fcbd8f4594936efee1e431080e2a36b4b1e3067b01e15154f56",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0055/script-nghe/page-10.png",
+      "render_sha256": "417e2f039bd517d7439c5f9350e78b0067429c10b655c777f420a5f90778cf7d",
+      "result": "PASS",
+      "note": "Đã xem thực tế toàn trang; chữ, phương án, hình và số trang không cắt/chồng, đủ nội dung."
+    }
+  ],
+  "rejected_then_repaired": [
+    {
+      "file": "1_2.png",
+      "reason": "Hai bản đầu vá thân áo thay túi",
+      "repair": "Tạo lại với chi tiết túi hiển thị rõ, không sửa nội dung đề"
+    },
+    {
+      "file": "51_email.png",
+      "reason": "Khoảng trắng trong chỗ trống bị gộp",
+      "repair": "Renderer giữ nguyên trường㉠㉡"
+    },
+    {
+      "file": "59_1.png,60_1.png,61_1.png",
+      "reason": "Multiline tràn/thiếu nền minh họa, viền AI cắt chữ",
+      "repair": "Ghép nền AI trước lớp chữ, chia hàng theo dòng, bỏ viền ngoài từ raw;256testsPASS"
+    }
+  ],
+  "notes": [
+    "Câu51 PDF có cả đoạn chữ và ảnh email cùng nội dung; lặp trình bày, không lộ đáp án hoặc thiếu dữ liệu.",
+    "Script xuất lại đoạn chung theo từng câu, nguyên văn khớp."
+  ],
+  "limitations": [
+    "Chưa nghe bằng tai M5; không khẳng định đã nghe.",
+    "Chưa có dữ liệu thí sinh U3."
+  ],
+  "api_verification": {
+    "path": "exams/pbt/PBT-T2-0055/vong2/api-verification.json",
+    "result": "PASS",
+    "cards": 104
+  }
+}

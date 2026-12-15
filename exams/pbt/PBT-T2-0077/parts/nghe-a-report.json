@@ -1,0 +1,279 @@
+{
+  "part": "nghe-a",
+  "da_soan": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "checks": {
+    "part_check_tung_nhom": "Đã gọi runner trực tiếp ngay sau mỗi nhóm 1–2, 3, 4–8, 9–12, 13–16, 17–20, 21–22, 23–24, 25–26, 27–28, 29–30; sửa hết CHẶN trước nhóm sau.",
+    "final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0077 nghe-a --final",
+      "exit_code": 0,
+      "structure_errors": 0,
+      "structure_notes": 13,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "similar_pairs": 0,
+      "compared_exams": 76
+    },
+    "vocab_evidence": [
+      {
+        "tu_tieng_Han": "경적",
+        "id": "30594",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "주의를 주거나 신호를 하도록 소리를 내는 장치. 또는 그 소리.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "còi, cái còi, tiếng còi",
+            "giai_nghia": "Thiết bị phát ra âm thanh để tạo tín hiệu hoặc gây chú ý. Hoặc âm thanh đó."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30594"
+      },
+      {
+        "tu_tieng_Han": "공구",
+        "id": "22609",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "톱, 망치, 송곳 등 물건을 만들거나 고치는 데에 쓰는 기구나 도구.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "công cụ",
+            "giai_nghia": "Dụng cụ hay đồ dùng dùng trong việc sửa chữa hoặc làm đồ đạc như búa, cưa, mũi khoan v.v..."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22609"
+      },
+      {
+        "tu_tieng_Han": "구부리다",
+        "id": "35048",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "한쪽으로 굽히다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "gập, bẻ cong",
+            "giai_nghia": "Làm cong về một phía."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=35048"
+      },
+      {
+        "tu_tieng_Han": "덮개",
+        "id": "47453",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "무엇을 덮기 위해 쓰이는 물건.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tấm phủ, tấm che, đồ để đậy",
+            "giai_nghia": "Đồ vật được dùng để đậy cái gì đó."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=47453"
+      },
+      {
+        "tu_tieng_Han": "돛",
+        "id": "48170",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "바람의 힘으로 배를 가게 하기 위하여 배 바닥에 기둥을 세운 후 매다는 넓은 천.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "buồm, cánh buồm ",
+            "giai_nghia": "Tấm vải rộng treo trên cột dựng ở sàn tàu thuyền để đưa tàu thuyền đi bằng sức mạnh của gió. "
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48170"
+      },
+      {
+        "tu_tieng_Han": "마술",
+        "id": "53992",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "빠른 손놀림이나 장치 등을 사용하여 사람의 눈을 교묘하게 속여 사람들을 즐겁게 해 주는 기술.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ảo thuật",
+            "giai_nghia": "Kĩ thuật dùng động tác nhanh nhẹn của đôi tay hay thiết bị qua mắt người khác một cách diệu kì để làm cho người khác thấy thú vị."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=53992"
+      },
+      {
+        "tu_tieng_Han": "반주",
+        "id": "57671",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "노래나 기악 연주를 돕기 위해 다른 악기를 연주함. 또는 그런 연주.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự đệm đàn",
+            "giai_nghia": "Sự biểu diễn nhạc cụ khác để hỗ trợ cho sự biểu diễn bài hát hoặc nhạc cụ nào đó. Hoặc sự biểu diễn như vậy."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57671"
+      },
+      {
+        "tu_tieng_Han": "서커스",
+        "id": "65568",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "마술, 곡예, 동물의 묘기 등을 보여 주는 공연.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "xiếc",
+            "giai_nghia": "Biểu diễn thể hiện ma thuật, tài nghệ, tuyệt chiêu của động vật…"
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65568"
+      },
+      {
+        "tu_tieng_Han": "승강기",
+        "id": "65892",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "동력을 이용하여 사람이나 짐을 위아래로 나르는 장치.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "thanh máy, máy nhấc",
+            "giai_nghia": "Thiết bị dùng động lực để đưa người hay hành lý lên xuống."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65892"
+      },
+      {
+        "tu_tieng_Han": "안장",
+        "id": "66452",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "자전거에서 사람이 앉는 자리.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "yên (xe đạp)",
+            "giai_nghia": "Chỗ mà người ngồi ở xe đạp."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66452"
+      },
+      {
+        "tu_tieng_Han": "전등",
+        "id": "74415",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "전기로 불을 밝히는 등.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "đèn điện",
+            "giai_nghia": "Đèn thắp sáng bằng điện."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74415"
+      },
+      {
+        "tu_tieng_Han": "철사",
+        "id": "81894",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "쇠로 만든 가는 줄.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "dây thép, dây kim loại",
+            "giai_nghia": "Dây mảnh, làm bằng sắt."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81894"
+      },
+      {
+        "tu_tieng_Han": "코코아",
+        "id": "81213",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "카카오나무 열매의 씨를 빻아 만든 갈색 가루를 뜨거운 물에 타서 마시는 차.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ca cao",
+            "giai_nghia": "Trà pha bột màu nâu được làm ra bằng cách xay hạt cây ca cao vào nước uống."
+          }
+        ],
+        "grade_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81213"
+      }
+    ],
+    "vocab_grade_note": "Grade KRDICT sơ/trung/cao chỉ tham khảo; không quy đổi thành cấp exact TOPIK 1–6.",
+    "vocab_unverified": [],
+    "self_solve": "Đối chiếu đủ 4 phương án từng câu; 1–3 kiểm cả bố trí và toàn bộ số liệu; 9–12 tách việc đã xong/việc của nam/việc nữ làm ngay; 21–30 đối chiếu từng chi tiết và vai giao tiếp. Đáp án khớp khung."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 5,
+      "de_doi_chieu": "PBT-T2-0065",
+      "cau_doi_chieu": 5,
+      "nhan_dinh": "Cùng ý ở bản đầu: bát súp bị sứt và yêu cầu đổi, cả đáp án giống.",
+      "xu_ly": "Đã viết lại thành học viên xin đổi bát sâu để trộn nguyên liệu trong lớp nấu ăn; đổi thông tin then chốt và đáp án. Chạy final lại: 0 cặp nghi ngờ."
+    }
+  ],
+  "chu_de": {
+    "1": "sắp đĩa vào giá",
+    "2": "cùng nâng vali lên bậc",
+    "3": "bảng đồ uống nóng",
+    "4": "nhờ lấy gối",
+    "5": "xin đổi bát sâu ở lớp nấu ăn",
+    "6": "hẹn luyện nói",
+    "7": "rủ đi chợ cùng",
+    "8": "an ủi khi làm vỡ cốc",
+    "9": "tìm thước ở ngăn kéo cửa sổ",
+    "10": "lấy hạt giống từ túi",
+    "11": "ngắt điện trước đổi bóng đèn",
+    "12": "lấy khăn giấy ở phòng bên",
+    "13": "lớp uốn dây kim loại",
+    "14": "ngày trao đổi công cụ",
+    "15": "giờ vận hành thang nâng",
+    "16": "nghề may buồm",
+    "17": "chọn đường ít ồn",
+    "18": "giữ hẹn với người thân",
+    "19": "dùng thời gian chờ làm việc nhỏ",
+    "20": "ghi thông tin chủ lên vật",
+    "21–22": "thiết kế biển chỉ đường",
+    "23–24": "đặt chỗ xem xiếc",
+    "25–26": "nghề phục hồi đồng hồ và ký ức",
+    "27–28": "đổi trình tự biểu diễn giảm chờ",
+    "29–30": "nghề làm yên xe đạp theo người"
+  },
+  "limitations": [
+    "Chưa chạy evals vòng 1; kết quả này chỉ là tự kiểm phần soạn.",
+    "Chưa tạo media/PDF, chưa upload hay gửi Telegram.",
+    "Chưa nghe audio hoặc kiểm ảnh thực tế.",
+    "Giữ 13 từ ngoài kho đã tra KRDICT, trong giới hạn từng nhóm; không có từ ngoài kho nằm trong phương án chữ.",
+    "Lần truy xuất đầu đã in lẫn ví dụ KRDICT do đọc dòng JSON thô; đã tra lại bằng bộ lọc chỉ mục từ/nghĩa/grade/link, báo cáo không giữ ví dụ."
+  ],
+  "checked_at": "2026-12-15T01:02:00.959491+00:00"
+}

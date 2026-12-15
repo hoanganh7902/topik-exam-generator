@@ -1,0 +1,523 @@
+{
+  "exam": "PBT-T2-0054",
+  "reviewer": "Điều phối; kiểm bổ sung chủ đề, không giả làm kết quả reviewer evals",
+  "source": "scheduled_runner.py topics",
+  "raw_output": "Kiểm trùng chủ đề PBT-T2-0054: 43 nhóm, 41 CẢNH BÁO\n - CẢNH BÁO: nhóm 13–16 và nhóm 17–20 dùng chung 5 danh từ đặc trưng: 아침, 오전, 오후, 저녁, 직원\n - CẢNH BÁO: nhóm 13–16 và nhóm 21–22 dùng chung 4 danh từ đặc trưng: 아침, 예정, 오후, 회관\n - CẢNH BÁO: nhóm 13–16 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 오전, 오후, 이번\n - CẢNH BÁO: nhóm 13–16 và nhóm 79–81 dùng chung 3 danh từ đặc trưng: 무대, 쓰레기, 음식\n - CẢNH BÁO: nhóm 17–20 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 감상, 작품, 전시\n - CẢNH BÁO: nhóm 17–20 và nhóm 86–88 dùng chung 4 danh từ đặc trưng: 관람객, 입장, 허용, 횟수\n - CẢNH BÁO: nhóm 17–20 và nhóm 93–95 dùng chung 4 danh từ đặc trưng: 마지막, 생활, 이웃, 작품\n - CẢNH BÁO: nhóm 29–30 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 공개, 구분, 동료\n - CẢNH BÁO: nhóm 29–30 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 모집, 의견, 판매\n - CẢNH BÁO: nhóm 29–30 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 건물, 동작, 정도\n - CẢNH BÁO: nhóm 31–32 và nhóm 47–48 dùng chung 3 danh từ đặc trưng: 성공, 제시, 확신\n - CẢNH BÁO: nhóm 31–32 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 공개, 상황, 인정\n - CẢNH BÁO: nhóm 31–32 và nhóm 73–74 dùng chung 3 danh từ đặc trưng: 걱정, 대안, 불편\n - CẢNH BÁO: nhóm 33–34 và nhóm 70–72 dùng chung 3 danh từ đặc trưng: 날씨, 농사, 차례\n - CẢNH BÁO: nhóm 33–34 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 속도, 역사, 차례\n - CẢNH BÁO: nhóm 35–36 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 거리, 관계, 안전\n - CẢNH BÁO: nhóm 37–38 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 경험, 원인, 환경\n - CẢNH BÁO: nhóm 37–38 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 내부, 이해, 조금\n - CẢNH BÁO: nhóm 37–38 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 반응, 실험, 이전\n - CẢNH BÁO: nhóm 41–42 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 경험, 기억, 정확\n - CẢNH BÁO: nhóm 47–48 và nhóm 49–50 dùng chung 3 danh từ đặc trưng: 기존, 발견, 제시\n - CẢNH BÁO: nhóm 47–48 và nhóm 102–104 dùng chung 4 danh từ đặc trưng: 정보, 제안, 지점, 확신\n - CẢNH BÁO: nhóm 49–50 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 기대, 기회, 발견\n - CẢNH BÁO: nhóm 49–50 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 추정, 표면, 확정\n - CẢNH BÁO: nhóm 49–50 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 보존, 역사, 흔적\n - CẢNH BÁO: nhóm 49–50 và nhóm 100–101 dùng chung 4 danh từ đặc trưng: 기존, 단서, 요구, 중단\n - CẢNH BÁO: nhóm 53–53 và nhóm 63–66 dùng chung 5 danh từ đặc trưng: 그늘, 비율, 선호, 응답, 이상\n - CẢNH BÁO: nhóm 53–53 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 계산, 비율, 응답\n - CẢNH BÁO: nhóm 54–54 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 개인, 경험, 되풀이\n - CẢNH BÁO: nhóm 63–66 và nhóm 86–88 dùng chung 6 danh từ đặc trưng: 글자, 비율, 설치, 원래, 응답, 홈페이지\n - CẢNH BÁO: nhóm 63–66 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 독자, 소설, 작품\n - CẢNH BÁO: nhóm 63–66 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 이상, 중단, 판매\n - CẢNH BÁO: nhóm 70–72 và nhóm 82–85 dùng chung 5 danh từ đặc trưng: 건물, 관계, 되풀이, 집중, 차례\n - CẢNH BÁO: nhóm 82–85 và nhóm 86–88 dùng chung 5 danh từ đặc trưng: 구성, 무게, 사실, 포함, 표면\n - CẢNH BÁO: nhóm 82–85 và nhóm 89–92 dùng chung 9 danh từ đặc trưng: 개인, 공간, 당시, 방해, 보존, 시선, 일정, 차례\n - CẢNH BÁO: nhóm 82–85 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 개인, 기구, 실험, 영향\n - CẢNH BÁO: nhóm 82–85 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 단순, 정도, 특징\n - CẢNH BÁO: nhóm 82–85 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 거리, 목적, 지도\n - CẢNH BÁO: nhóm 86–88 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 관람객, 설명문, 연구\n - CẢNH BÁO: nhóm 86–88 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 골목, 방문자, 횟수\n - CẢNH BÁO: nhóm 89–92 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 개인, 단계, 연구, 출발점\nLỗi Scheduled runner: Command '['/usr/bin/python3', '/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b5_check_chu_de.py', 'PBT-T2-0054']' returned non-zero exit status 1.\n",
+  "status": "reviewed_per_warning",
+  "version": "d47d894e",
+  "decisions": [
+    {
+      "id": 1,
+      "warning": "- CẢNH BÁO: nhóm 13–16 và nhóm 17–20 dùng chung 5 danh từ đặc trưng: 아침, 오전, 오후, 저녁, 직원",
+      "decision": "chấp nhận",
+      "reason": "13–16 là thang máy, kính bỏ quên, tin chèo thuyền và hội chợ; 17–20 bàn chia rau, ghi thói quen, audio-guide và phòng mỹ thuật. Các từ sáng/trưa/chiều, nhân viên là bối cảnh, không phải cùng sự việc."
+    },
+    {
+      "id": 2,
+      "warning": "- CẢNH BÁO: nhóm 13–16 và nhóm 21–22 dùng chung 4 danh từ đặc trưng: 아침, 예정, 오후, 회관",
+      "decision": "chấp nhận",
+      "reason": "13–16 gộp bốn nguồn đời sống; 21–22 là chuyển sách tới nhà sinh hoạt cao tuổi. Từ 회관 và mốc thời gian không làm trùng nhiệm vụ nghe."
+    },
+    {
+      "id": 3,
+      "warning": "- CẢNH BÁO: nhóm 13–16 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 오전, 오후, 이번",
+      "decision": "chấp nhận",
+      "reason": "13–16 nói hoạt động đời sống; 51 hỏi mượn phông nền và giờ trả. Từ 오전/오후/이번 chỉ là cách hẹn thời gian."
+    },
+    {
+      "id": 4,
+      "warning": "- CẢNH BÁO: nhóm 13–16 và nhóm 79–81 dùng chung 3 danh từ đặc trưng: 무대, 쓰레기, 음식",
+      "decision": "chấp nhận",
+      "reason": "13–16 có hội chợ/hoạt động sân khấu; 79–81 là ba tiêu đề căng tin, đường làng và đọc kịch. Trùng vài danh từ của các câu khác nhau, không tái dùng thông tin hay kết luận."
+    },
+    {
+      "id": 5,
+      "warning": "- CẢNH BÁO: nhóm 17–20 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 감상, 작품, 전시",
+      "decision": "chấp nhận",
+      "reason": "20 khuyên dùng phòng mỹ thuật mở; 63 thu nhận lời nhắn cảm nhận triển lãm, các câu64–66 về chờ xe, mưa, sách chữ lớn. Một bối cảnh văn hóa chung nhưng mục đích và căn cứ khác."
+    },
+    {
+      "id": 6,
+      "warning": "- CẢNH BÁO: nhóm 17–20 và nhóm 86–88 dùng chung 4 danh từ đặc trưng: 관람객, 입장, 허용, 횟수",
+      "decision": "chấp nhận",
+      "reason": "19 là điều chỉnh tốc độ audio-guide theo người nghe; 86–88 là ngôn ngữ biển báo, bản sao có thể chạm và ước lượng lượt vào lại. Không hỏi lại cùng chi tiết hay cùng giải pháp."
+    },
+    {
+      "id": 7,
+      "warning": "- CẢNH BÁO: nhóm 17–20 và nhóm 93–95 dùng chung 4 danh từ đặc trưng: 마지막, 생활, 이웃, 작품",
+      "decision": "chấp nhận",
+      "reason": "17–20 nói thói quen và sử dụng phương tiện, 93–95 kiểm liên kết khi in vân gỗ, tích nhiệt và phê bình kết truyện. 마지막/이웃/생활 không phải chủ đề đặc thù chung."
+    },
+    {
+      "id": 8,
+      "warning": "- CẢNH BÁO: nhóm 29–30 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 공개, 구분, 동료",
+      "decision": "chấp nhận",
+      "reason": "29–30 mô tả người thiết kế đường leo vách và việc thử đường; 54 bàn môi trường chia sẻ sai sót. 공개/구분/동료 là từ thao tác tập thể chung, không cùng luận điểm."
+    },
+    {
+      "id": 9,
+      "warning": "- CẢNH BÁO: nhóm 29–30 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 모집, 의견, 판매",
+      "decision": "chấp nhận",
+      "reason": "29–30 là nghề thiết kế vách leo; 63–66 gộp thông báo, khảo sát chờ xe và hai tin. 모집/판매 còn xuất hiện ở nhiễu, không phải thông tin đúng lặp lại."
+    },
+    {
+      "id": 10,
+      "warning": "- CẢNH BÁO: nhóm 29–30 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 건물, 동작, 정도",
+      "decision": "chấp nhận",
+      "reason": "29–30 yêu cầu suy nghề từ hoạt động bố trí tay nắm; 82–85 là bản đồ ký ức, lưu trữ nhạc, khán giả và độ bền cầu. 건물/동작/정도 không tái tạo cùng tình huống."
+    },
+    {
+      "id": 11,
+      "warning": "- CẢNH BÁO: nhóm 31–32 và nhóm 47–48 dùng chung 3 danh từ đặc trưng: 성공, 제시, 확신",
+      "decision": "chấp nhận",
+      "reason": "31–32 tranh luận lưu cả âm thanh khó chịu kèm hoàn cảnh; 47–48 nêu điều kiện học khi chia ca quan sát/thực hành. 성공/제시/확신 thuộc lời mô tả thái độ và nhiễu, không chung nội dung."
+    },
+    {
+      "id": 12,
+      "warning": "- CẢNH BÁO: nhóm 31–32 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 공개, 상황, 인정",
+      "decision": "chấp nhận",
+      "reason": "31–32 bảo toàn âm thanh đời thực khi công bố; 54 tạo điều kiện báo cáo sai sót trong tập thể. Cùng có 공개/인정 nhưng đối tượng và vấn đề cần giải quyết khác nhau."
+    },
+    {
+      "id": 13,
+      "warning": "- CẢNH BÁO: nhóm 31–32 và nhóm 73–74 dùng chung 3 danh từ đặc trưng: 걱정, 대안, 불편",
+      "decision": "chấp nhận",
+      "reason": "31–32 tranh luận cách lưu âm thanh; 73–74 bàn dịch vụ cho mượn giỏ khi bỏ túi mua hàng. 걱정/대안/불편 mô tả quan hệ lập luận phổ biến."
+    },
+    {
+      "id": 14,
+      "warning": "- CẢNH BÁO: nhóm 33–34 và nhóm 70–72 dùng chung 3 danh từ đặc trưng: 날씨, 농사, 차례",
+      "decision": "chấp nhận",
+      "reason": "33–34 là chờ màu nhuộm chàm biến đổi khi tiếp xúc không khí; 70–72 về góc chụp, hít thở và lịch mùa. 날씨/농사/차례 không tạo cùng quá trình hay đáp án."
+    },
+    {
+      "id": 15,
+      "warning": "- CẢNH BÁO: nhóm 33–34 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 속도, 역사, 차례",
+      "decision": "chấp nhận",
+      "reason": "33–34 là tiêu chí phán đoán lúc nhuộm; 89–92 có dấu sợi giấy cho biết thao tác lịch sử, không phải lịch sử nhuộm. Cùng lĩnh vực nghề truyền thống nhưng vật liệu và kết luận khác."
+    },
+    {
+      "id": 16,
+      "warning": "- CẢNH BÁO: nhóm 35–36 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 거리, 관계, 안전",
+      "decision": "chấp nhận",
+      "reason": "35–36 khai mạc khảo sát bóng cây theo lối đi; 82–85 gồm bản đồ chủ quan và vật liệu cầu chịu lực lặp. 거리/안전 chỉ nối bối cảnh không gian, không cùng dữ kiện."
+    },
+    {
+      "id": 17,
+      "warning": "- CẢNH BÁO: nhóm 37–38 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 경험, 원인, 환경",
+      "decision": "chấp nhận",
+      "reason": "37–38 giải thích nhịp thời gian nội tại của thực vật; 54 bàn rào cản chia sẻ lỗi ở người. 경험/원인/환경 là từ giải thích tổng quát, hai chủ đề khác nhau."
+    },
+    {
+      "id": 18,
+      "warning": "- CẢNH BÁO: nhóm 37–38 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 내부, 이해, 조금",
+      "decision": "chấp nhận",
+      "reason": "37–38 nói thời gian sinh học thực vật; 93–95 nói in vân gỗ, tích nhiệt và tính thuyết phục kết truyện. 내부/이해/조금 không xác định chung một chủ đề."
+    },
+    {
+      "id": 19,
+      "warning": "- CẢNH BÁO: nhóm 37–38 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 반응, 실험, 이전",
+      "decision": "chấp nhận",
+      "reason": "37–38 giải thích thời gian nội tại của thực vật bằng phản ứng với ngày đêm;98–99 bàn vì sao ghi lý do chọn điều kiện đo để biết giới hạn áp dụng. Trùng phản ứng/thí nghiệm/trước đây nhưng đối tượng sinh học và vấn đề lưu tư liệu phương pháp khác nhau; không cùng dữ kiện hay kết luận."
+    },
+    {
+      "id": 20,
+      "warning": "- CẢNH BÁO: nhóm 41–42 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 경험, 기억, 정확",
+      "decision": "chấp nhận",
+      "reason": "41–42 khuyên tôn trọng sự khác nhau khi chia sẻ ký ức gợi bởi mùi; 82 giải thích bản đồ trí nhớ phản ánh quan hệ cá nhân với địa điểm. Cùng miền nhận thức nhưng một bên là cách tổ chức giao tiếp, bên kia là biểu diễn không gian; không cùng sự việc/câu hỏi."
+    },
+    {
+      "id": 21,
+      "warning": "- CẢNH BÁO: nhóm 47–48 và nhóm 49–50 dùng chung 3 danh từ đặc trưng: 기존, 발견, 제시",
+      "decision": "chấp nhận",
+      "reason": "47–48 là thiết kế nhiệm vụ cho nhóm quan sát trong ca học; 49–50 là ghi dấu mòn trước xử lý hiện vật. 기존/발견/제시 là từ lập luận khoa học chung."
+    },
+    {
+      "id": 22,
+      "warning": "- CẢNH BÁO: nhóm 47–48 và nhóm 102–104 dùng chung 4 danh từ đặc trưng: 정보, 제안, 지점, 확신",
+      "decision": "chấp nhận",
+      "reason": "47–48 phân chia việc học, 102–104 đề xuất dấu màu/hình liên tục cho khách đi bộ. Thông tin, vị trí và đề xuất khác đối tượng; không dùng chung giải pháp."
+    },
+    {
+      "id": 23,
+      "warning": "- CẢNH BÁO: nhóm 49–50 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 기대, 기회, 발견",
+      "decision": "chấp nhận",
+      "reason": "49–50 giữ dấu công cụ khi bảo tồn hiện vật; 54 chia sẻ sai sót để học tập. 발견/기회/기대 không gắn với cùng nhiệm vụ hay kết luận."
+    },
+    {
+      "id": 24,
+      "warning": "- CẢNH BÁO: nhóm 49–50 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 추정, 표면, 확정",
+      "decision": "chấp nhận",
+      "reason": "49–50 yêu cầu ghi dấu bề mặt trước can thiệp; 86–88 là ngôn ngữ biển báo, bản sao trưng bày và cách đếm khách. 추정/확정/표면 chỉ là từ phân tích, không cùng nội dung đo."
+    },
+    {
+      "id": 25,
+      "warning": "- CẢNH BÁO: nhóm 49–50 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 보존, 역사, 흔적",
+      "decision": "chấp nhận",
+      "reason": "49–50 xét dấu mòn công cụ để bảo tồn; 90 suy thao tác làm giấy từ cấu trúc sợi. Cùng phạm vi lịch sử nhưng chứng cứ vật liệu, câu hỏi và thông điệp bảo tồn so với suy quy trình khác nhau."
+    },
+    {
+      "id": 26,
+      "warning": "- CẢNH BÁO: nhóm 49–50 và nhóm 100–101 dùng chung 4 danh từ đặc trưng: 기존, 단서, 요구, 중단",
+      "decision": "chấp nhận",
+      "reason": "49–50 phản đối bỏ dữ liệu khảo sát dấu vết; 100–101 bàn thay bao bì mà giữ dấu nhận diện. 기존/단서/중단 dùng cho hai quy trình và đối tượng khác hẳn."
+    },
+    {
+      "id": 27,
+      "warning": "- CẢNH BÁO: nhóm 53–53 và nhóm 63–66 dùng chung 5 danh từ đặc trưng: 그늘, 비율, 선호, 응답, 이상",
+      "decision": "chấp nhận",
+      "reason": "Đã đối chiếu hai đồ thị:53 so hai nhóm tuổi chọn ghế công viên (60/25/15 và35/50/15);64 là bốn nơi đợi xe (45/30/15/10). Khác đối tượng, mẫu và quan hệ cần đọc; không dùng lại số liệu hay kết luận, dù cùng có bóng cây và tỷ lệ."
+    },
+    {
+      "id": 28,
+      "warning": "- CẢNH BÁO: nhóm 53–53 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 계산, 비율, 응답",
+      "decision": "chấp nhận",
+      "reason": "53 mô tả sở thích ghế theo tuổi;88 ước lượng lượt khách có vào lại. 계산/비율/응답 là ngôn ngữ số liệu chung; không chung khảo sát."
+    },
+    {
+      "id": 29,
+      "warning": "- CẢNH BÁO: nhóm 54–54 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 개인, 경험, 되풀이",
+      "decision": "chấp nhận",
+      "reason": "54 bàn tổ chức chia sẻ sai sót;82–85 là bốn cơ chế độc lập về bản đồ, nhạc, khán giả và vật liệu. 개인/경험/되풀이 không làm chúng cùng chủ đề."
+    },
+    {
+      "id": 30,
+      "warning": "- CẢNH BÁO: nhóm 63–66 và nhóm 86–88 dùng chung 6 danh từ đặc trưng: 글자, 비율, 설치, 원래, 응답, 홈페이지",
+      "decision": "chấp nhận",
+      "reason": "63–66 có lời nhắn triển lãm, khảo sát đợi xe, thu gom mưa và sách chữ lớn;86–88 là biển báo, bản sao chạm và lượt khách. Các từ ở nhiều câu bị gộp thành một tập, không có một cặp cùng sự việc/số liệu."
+    },
+    {
+      "id": 31,
+      "warning": "- CẢNH BÁO: nhóm 63–66 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 독자, 소설, 작품",
+      "decision": "chấp nhận",
+      "reason": "66 là tin chia tập sách chữ lớn,95 phê bình kết truyện thiếu căn cứ. Cùng độc giả/tác phẩm nhưng một bên về xuất bản phục vụ người đọc, một bên về logic nhân vật."
+    },
+    {
+      "id": 32,
+      "warning": "- CẢNH BÁO: nhóm 63–66 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 이상, 중단, 판매",
+      "decision": "chấp nhận",
+      "reason": "63–66 có tin xuất bản và các thông báo;100–101 bàn bao bì đổi mới vẫn nhận diện được. 중단/판매/이상 không phải thông tin đúng bị lặp."
+    },
+    {
+      "id": 33,
+      "warning": "- CẢNH BÁO: nhóm 70–72 và nhóm 82–85 dùng chung 5 danh từ đặc trưng: 건물, 관계, 되풀이, 집중, 차례",
+      "decision": "chấp nhận",
+      "reason": "70–72 về góc nhìn ảnh, hơi thở trước phát biểu và lịch mùa;82–85 về bản đồ, lưu trữ nhạc, người xem và vật liệu. Tập danh từ chung đến từ nhiều văn bản, không lặp một tình huống."
+    },
+    {
+      "id": 34,
+      "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 86–88 dùng chung 5 danh từ đặc trưng: 구성, 무게, 사실, 포함, 표면",
+      "decision": "chấp nhận",
+      "reason": "82–85 có âm nhạc lưu trữ và vật liệu cầu;86–88 có bản sao bảo tàng và đếm khách. 구성/무게/사실/표면 là từ mô tả đặc tính, không có cùng dữ kiện hay đáp án."
+    },
+    {
+      "id": 35,
+      "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 89–92 dùng chung 9 danh từ đặc trưng: 개인, 공간, 당시, 방해, 보존, 시선, 일정, 차례",
+      "decision": "chấp nhận",
+      "reason": "82–85 gồm bốn chủ đề,89–92 cũng gồm bốn chủ đề khác. Chín danh từ chung xuất hiện rải rác trong ví dụ/nhiễu, không có đoạn lặp thông điệp: bản đồ/nhạc/khán giả/vật liệu khác phối hợp/giấy/chú thích/khoảng trống."
+    },
+    {
+      "id": 36,
+      "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 개인, 기구, 실험, 영향",
+      "decision": "chấp nhận",
+      "reason": "85 giải thích vì sao vật liệu cần chịu lực lặp;98–99 cần lưu lý do chọn điều kiện thử để biết giới hạn áp dụng. Cùng ví dụ thực nghiệm nhưng một bên cơ tính vật liệu, một bên cách lưu tài liệu nghiên cứu."
+    },
+    {
+      "id": 37,
+      "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 단순, 정도, 특징",
+      "decision": "chấp nhận",
+      "reason": "82–85 nói cơ chế nhận thức/lưu trữ/vật liệu;100–101 là nhận diện bao bì. 단순/정도/특징 không xác định chung một luận điểm."
+    },
+    {
+      "id": 38,
+      "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 거리, 목적, 지도",
+      "decision": "chấp nhận",
+      "reason": "82 là bản đồ trí nhớ chủ quan,102–104 là hướng dẫn đường bằng chuỗi dấu liên tục. Đã xét riêng: một bên giải thích biểu diễn trải nghiệm, một bên bảo đảm khách kiểm lại lộ trình; không cùng nhiệm vụ hay dữ kiện."
+    },
+    {
+      "id": 39,
+      "warning": "- CẢNH BÁO: nhóm 86–88 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 관람객, 설명문, 연구",
+      "decision": "chấp nhận",
+      "reason": "86 chọn ngôn ngữ biển báo qua khảo sát,87 là bản sao chạm,91 là chú thích bằng câu hỏi gợi quan sát. Dùng cùng miền tham quan nhưng ngôn ngữ lựa chọn, vật liệu tiếp xúc và phương pháp diễn giải là ba vấn đề khác nhau."
+    },
+    {
+      "id": 40,
+      "warning": "- CẢNH BÁO: nhóm 86–88 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 골목, 방문자, 횟수",
+      "decision": "chấp nhận",
+      "reason": "86 khảo sát ngôn ngữ khách cần trên biển báo,88 đếm khách vào lại;102–104 nói sự liên tục của dấu chỉ đường. Khách/ngõ/lượt chỉ là bối cảnh, không lặp giải pháp hoặc thông tin hỏi."
+    },
+    {
+      "id": 41,
+      "warning": "- CẢNH BÁO: nhóm 89–92 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 개인, 단계, 연구, 출발점",
+      "decision": "chấp nhận",
+      "reason": "89 điều hòa tốc độ các công đoạn,90 suy nghề từ sợi giấy,91 dẫn quan sát,92 bố trí khoảng trống;98–99 lưu điều kiện thử nghiệm. 단계/연구/출발점 không nối thành cùng một tình huống."
+    }
+  ],
+  "limitations": "Mỗi cảnh báo được đối chiếu nội dung cụ thể. Đây là cảnh báo danh từ theo nhóm, không thay giải mù/đọc nội dung/duyệt bản ngữ hoặc các quyết định cảnh báo khác.",
+  "history": [
+    {
+      "version": "2bb34b01",
+      "raw_output": "Kiểm trùng chủ đề PBT-T2-0054: 43 nhóm, 42 CẢNH BÁO\n - CẢNH BÁO: nhóm 13–16 và nhóm 17–20 dùng chung 5 danh từ đặc trưng: 아침, 오전, 오후, 저녁, 직원\n - CẢNH BÁO: nhóm 13–16 và nhóm 21–22 dùng chung 4 danh từ đặc trưng: 아침, 예정, 오후, 회관\n - CẢNH BÁO: nhóm 13–16 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 오전, 오후, 이번\n - CẢNH BÁO: nhóm 13–16 và nhóm 79–81 dùng chung 3 danh từ đặc trưng: 무대, 쓰레기, 음식\n - CẢNH BÁO: nhóm 17–20 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 감상, 작품, 전시\n - CẢNH BÁO: nhóm 17–20 và nhóm 86–88 dùng chung 4 danh từ đặc trưng: 관람객, 입장, 허용, 횟수\n - CẢNH BÁO: nhóm 17–20 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 관람객, 속도, 전시\n - CẢNH BÁO: nhóm 17–20 và nhóm 93–95 dùng chung 4 danh từ đặc trưng: 마지막, 생활, 이웃, 작품\n - CẢNH BÁO: nhóm 29–30 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 공개, 구분, 동료\n - CẢNH BÁO: nhóm 29–30 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 모집, 의견, 판매\n - CẢNH BÁO: nhóm 29–30 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 건물, 동작, 정도\n - CẢNH BÁO: nhóm 31–32 và nhóm 47–48 dùng chung 3 danh từ đặc trưng: 성공, 제시, 확신\n - CẢNH BÁO: nhóm 31–32 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 공개, 상황, 인정\n - CẢNH BÁO: nhóm 31–32 và nhóm 73–74 dùng chung 3 danh từ đặc trưng: 걱정, 대안, 불편\n - CẢNH BÁO: nhóm 33–34 và nhóm 70–72 dùng chung 3 danh từ đặc trưng: 날씨, 농사, 차례\n - CẢNH BÁO: nhóm 33–34 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 속도, 역사, 차례\n - CẢNH BÁO: nhóm 35–36 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 거리, 관계, 안전\n - CẢNH BÁO: nhóm 37–38 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 경험, 원인, 환경\n - CẢNH BÁO: nhóm 37–38 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 내부, 이해, 조금\n - CẢNH BÁO: nhóm 41–42 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 경험, 기억, 정확\n - CẢNH BÁO: nhóm 47–48 và nhóm 49–50 dùng chung 3 danh từ đặc trưng: 기존, 발견, 제시\n - CẢNH BÁO: nhóm 47–48 và nhóm 102–104 dùng chung 4 danh từ đặc trưng: 정보, 제안, 지점, 확신\n - CẢNH BÁO: nhóm 49–50 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 기대, 기회, 발견\n - CẢNH BÁO: nhóm 49–50 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 추정, 표면, 확정\n - CẢNH BÁO: nhóm 49–50 và nhóm 89–92 dùng chung 5 danh từ đặc trưng: 가능, 보존, 역사, 전시, 흔적\n - CẢNH BÁO: nhóm 49–50 và nhóm 100–101 dùng chung 5 danh từ đặc trưng: 가능, 기존, 단서, 요구, 중단\n - CẢNH BÁO: nhóm 53–53 và nhóm 63–66 dùng chung 5 danh từ đặc trưng: 그늘, 비율, 선호, 응답, 이상\n - CẢNH BÁO: nhóm 53–53 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 계산, 비율, 응답\n - CẢNH BÁO: nhóm 54–54 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 개인, 경험, 되풀이\n - CẢNH BÁO: nhóm 63–66 và nhóm 86–88 dùng chung 6 danh từ đặc trưng: 글자, 비율, 설치, 원래, 응답, 홈페이지\n - CẢNH BÁO: nhóm 63–66 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 독자, 소설, 작품\n - CẢNH BÁO: nhóm 63–66 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 이상, 중단, 판매\n - CẢNH BÁO: nhóm 70–72 và nhóm 82–85 dùng chung 5 danh từ đặc trưng: 건물, 관계, 되풀이, 집중, 차례\n - CẢNH BÁO: nhóm 82–85 và nhóm 86–88 dùng chung 5 danh từ đặc trưng: 구성, 무게, 사실, 포함, 표면\n - CẢNH BÁO: nhóm 82–85 và nhóm 89–92 dùng chung 9 danh từ đặc trưng: 개인, 공간, 당시, 방해, 보존, 시선, 일정, 차례\n - CẢNH BÁO: nhóm 82–85 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 개인, 기구, 실험, 영향\n - CẢNH BÁO: nhóm 82–85 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 단순, 정도, 특징\n - CẢNH BÁO: nhóm 82–85 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 거리, 목적, 지도\n - CẢNH BÁO: nhóm 86–88 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 관람객, 설명문, 연구\n - CẢNH BÁO: nhóm 86–88 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 골목, 방문자, 횟수\n - CẢNH BÁO: nhóm 89–92 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 개인, 단계, 연구, 출발점\n - CẢNH BÁO: nhóm 89–92 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 가능, 제품, 특징\nLỗi Scheduled runner: Command '['/usr/bin/python3', '/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b5_check_chu_de.py', 'PBT-T2-0054']' returned non-zero exit status 1.\n",
+      "decisions": [
+        {
+          "id": 1,
+          "warning": "- CẢNH BÁO: nhóm 13–16 và nhóm 17–20 dùng chung 5 danh từ đặc trưng: 아침, 오전, 오후, 저녁, 직원",
+          "decision": "chấp nhận",
+          "reason": "13–16 là thang máy, kính bỏ quên, tin chèo thuyền và hội chợ; 17–20 bàn chia rau, ghi thói quen, audio-guide và phòng mỹ thuật. Các từ sáng/trưa/chiều, nhân viên là bối cảnh, không phải cùng sự việc."
+        },
+        {
+          "id": 2,
+          "warning": "- CẢNH BÁO: nhóm 13–16 và nhóm 21–22 dùng chung 4 danh từ đặc trưng: 아침, 예정, 오후, 회관",
+          "decision": "chấp nhận",
+          "reason": "13–16 gộp bốn nguồn đời sống; 21–22 là chuyển sách tới nhà sinh hoạt cao tuổi. Từ 회관 và mốc thời gian không làm trùng nhiệm vụ nghe."
+        },
+        {
+          "id": 3,
+          "warning": "- CẢNH BÁO: nhóm 13–16 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 오전, 오후, 이번",
+          "decision": "chấp nhận",
+          "reason": "13–16 nói hoạt động đời sống; 51 hỏi mượn phông nền và giờ trả. Từ 오전/오후/이번 chỉ là cách hẹn thời gian."
+        },
+        {
+          "id": 4,
+          "warning": "- CẢNH BÁO: nhóm 13–16 và nhóm 79–81 dùng chung 3 danh từ đặc trưng: 무대, 쓰레기, 음식",
+          "decision": "chấp nhận",
+          "reason": "13–16 có hội chợ/hoạt động sân khấu; 79–81 là ba tiêu đề căng tin, đường làng và đọc kịch. Trùng vài danh từ của các câu khác nhau, không tái dùng thông tin hay kết luận."
+        },
+        {
+          "id": 5,
+          "warning": "- CẢNH BÁO: nhóm 17–20 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 감상, 작품, 전시",
+          "decision": "chấp nhận",
+          "reason": "20 khuyên dùng phòng mỹ thuật mở; 63 thu nhận lời nhắn cảm nhận triển lãm, các câu64–66 về chờ xe, mưa, sách chữ lớn. Một bối cảnh văn hóa chung nhưng mục đích và căn cứ khác."
+        },
+        {
+          "id": 6,
+          "warning": "- CẢNH BÁO: nhóm 17–20 và nhóm 86–88 dùng chung 4 danh từ đặc trưng: 관람객, 입장, 허용, 횟수",
+          "decision": "chấp nhận",
+          "reason": "19 là điều chỉnh tốc độ audio-guide theo người nghe; 86–88 là ngôn ngữ biển báo, bản sao có thể chạm và ước lượng lượt vào lại. Không hỏi lại cùng chi tiết hay cùng giải pháp."
+        },
+        {
+          "id": 7,
+          "warning": "- CẢNH BÁO: nhóm 17–20 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 관람객, 속도, 전시",
+          "decision": "chấp nhận",
+          "reason": "17–20 là các quan điểm đời sống, còn89–92 bàn phối hợp công đoạn, dấu sợi giấy, câu hỏi chú thích và khoảng trống thiết kế. Từ 관람객/전시 đến từ ví dụ, thông điệp chính khác."
+        },
+        {
+          "id": 8,
+          "warning": "- CẢNH BÁO: nhóm 17–20 và nhóm 93–95 dùng chung 4 danh từ đặc trưng: 마지막, 생활, 이웃, 작품",
+          "decision": "chấp nhận",
+          "reason": "17–20 nói thói quen và sử dụng phương tiện, 93–95 kiểm liên kết khi in vân gỗ, tích nhiệt và phê bình kết truyện. 마지막/이웃/생활 không phải chủ đề đặc thù chung."
+        },
+        {
+          "id": 9,
+          "warning": "- CẢNH BÁO: nhóm 29–30 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 공개, 구분, 동료",
+          "decision": "chấp nhận",
+          "reason": "29–30 mô tả người thiết kế đường leo vách và việc thử đường; 54 bàn môi trường chia sẻ sai sót. 공개/구분/동료 là từ thao tác tập thể chung, không cùng luận điểm."
+        },
+        {
+          "id": 10,
+          "warning": "- CẢNH BÁO: nhóm 29–30 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 모집, 의견, 판매",
+          "decision": "chấp nhận",
+          "reason": "29–30 là nghề thiết kế vách leo; 63–66 gộp thông báo, khảo sát chờ xe và hai tin. 모집/판매 còn xuất hiện ở nhiễu, không phải thông tin đúng lặp lại."
+        },
+        {
+          "id": 11,
+          "warning": "- CẢNH BÁO: nhóm 29–30 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 건물, 동작, 정도",
+          "decision": "chấp nhận",
+          "reason": "29–30 yêu cầu suy nghề từ hoạt động bố trí tay nắm; 82–85 là bản đồ ký ức, lưu trữ nhạc, khán giả và độ bền cầu. 건물/동작/정도 không tái tạo cùng tình huống."
+        },
+        {
+          "id": 12,
+          "warning": "- CẢNH BÁO: nhóm 31–32 và nhóm 47–48 dùng chung 3 danh từ đặc trưng: 성공, 제시, 확신",
+          "decision": "chấp nhận",
+          "reason": "31–32 tranh luận lưu cả âm thanh khó chịu kèm hoàn cảnh; 47–48 nêu điều kiện học khi chia ca quan sát/thực hành. 성공/제시/확신 thuộc lời mô tả thái độ và nhiễu, không chung nội dung."
+        },
+        {
+          "id": 13,
+          "warning": "- CẢNH BÁO: nhóm 31–32 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 공개, 상황, 인정",
+          "decision": "chấp nhận",
+          "reason": "31–32 bảo toàn âm thanh đời thực khi công bố; 54 tạo điều kiện báo cáo sai sót trong tập thể. Cùng có 공개/인정 nhưng đối tượng và vấn đề cần giải quyết khác nhau."
+        },
+        {
+          "id": 14,
+          "warning": "- CẢNH BÁO: nhóm 31–32 và nhóm 73–74 dùng chung 3 danh từ đặc trưng: 걱정, 대안, 불편",
+          "decision": "chấp nhận",
+          "reason": "31–32 tranh luận cách lưu âm thanh; 73–74 bàn dịch vụ cho mượn giỏ khi bỏ túi mua hàng. 걱정/대안/불편 mô tả quan hệ lập luận phổ biến."
+        },
+        {
+          "id": 15,
+          "warning": "- CẢNH BÁO: nhóm 33–34 và nhóm 70–72 dùng chung 3 danh từ đặc trưng: 날씨, 농사, 차례",
+          "decision": "chấp nhận",
+          "reason": "33–34 là chờ màu nhuộm chàm biến đổi khi tiếp xúc không khí; 70–72 về góc chụp, hít thở và lịch mùa. 날씨/농사/차례 không tạo cùng quá trình hay đáp án."
+        },
+        {
+          "id": 16,
+          "warning": "- CẢNH BÁO: nhóm 33–34 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 속도, 역사, 차례",
+          "decision": "chấp nhận",
+          "reason": "33–34 là tiêu chí phán đoán lúc nhuộm; 89–92 có dấu sợi giấy cho biết thao tác lịch sử, không phải lịch sử nhuộm. Cùng lĩnh vực nghề truyền thống nhưng vật liệu và kết luận khác."
+        },
+        {
+          "id": 17,
+          "warning": "- CẢNH BÁO: nhóm 35–36 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 거리, 관계, 안전",
+          "decision": "chấp nhận",
+          "reason": "35–36 khai mạc khảo sát bóng cây theo lối đi; 82–85 gồm bản đồ chủ quan và vật liệu cầu chịu lực lặp. 거리/안전 chỉ nối bối cảnh không gian, không cùng dữ kiện."
+        },
+        {
+          "id": 18,
+          "warning": "- CẢNH BÁO: nhóm 37–38 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 경험, 원인, 환경",
+          "decision": "chấp nhận",
+          "reason": "37–38 giải thích nhịp thời gian nội tại của thực vật; 54 bàn rào cản chia sẻ lỗi ở người. 경험/원인/환경 là từ giải thích tổng quát, hai chủ đề khác nhau."
+        },
+        {
+          "id": 19,
+          "warning": "- CẢNH BÁO: nhóm 37–38 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 내부, 이해, 조금",
+          "decision": "chấp nhận",
+          "reason": "37–38 nói thời gian sinh học thực vật; 93–95 nói in vân gỗ, tích nhiệt và tính thuyết phục kết truyện. 내부/이해/조금 không xác định chung một chủ đề."
+        },
+        {
+          "id": 20,
+          "warning": "- CẢNH BÁO: nhóm 41–42 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 경험, 기억, 정확",
+          "decision": "chấp nhận",
+          "reason": "41–42 khuyên tôn trọng sự khác nhau khi chia sẻ ký ức gợi bởi mùi; 82 giải thích bản đồ trí nhớ phản ánh quan hệ cá nhân với địa điểm. Cùng miền nhận thức nhưng một bên là cách tổ chức giao tiếp, bên kia là biểu diễn không gian; không cùng sự việc/câu hỏi."
+        },
+        {
+          "id": 21,
+          "warning": "- CẢNH BÁO: nhóm 47–48 và nhóm 49–50 dùng chung 3 danh từ đặc trưng: 기존, 발견, 제시",
+          "decision": "chấp nhận",
+          "reason": "47–48 là thiết kế nhiệm vụ cho nhóm quan sát trong ca học; 49–50 là ghi dấu mòn trước xử lý hiện vật. 기존/발견/제시 là từ lập luận khoa học chung."
+        },
+        {
+          "id": 22,
+          "warning": "- CẢNH BÁO: nhóm 47–48 và nhóm 102–104 dùng chung 4 danh từ đặc trưng: 정보, 제안, 지점, 확신",
+          "decision": "chấp nhận",
+          "reason": "47–48 phân chia việc học, 102–104 đề xuất dấu màu/hình liên tục cho khách đi bộ. Thông tin, vị trí và đề xuất khác đối tượng; không dùng chung giải pháp."
+        },
+        {
+          "id": 23,
+          "warning": "- CẢNH BÁO: nhóm 49–50 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 기대, 기회, 발견",
+          "decision": "chấp nhận",
+          "reason": "49–50 giữ dấu công cụ khi bảo tồn hiện vật; 54 chia sẻ sai sót để học tập. 발견/기회/기대 không gắn với cùng nhiệm vụ hay kết luận."
+        },
+        {
+          "id": 24,
+          "warning": "- CẢNH BÁO: nhóm 49–50 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 추정, 표면, 확정",
+          "decision": "chấp nhận",
+          "reason": "49–50 yêu cầu ghi dấu bề mặt trước can thiệp; 86–88 là ngôn ngữ biển báo, bản sao trưng bày và cách đếm khách. 추정/확정/표면 chỉ là từ phân tích, không cùng nội dung đo."
+        },
+        {
+          "id": 25,
+          "warning": "- CẢNH BÁO: nhóm 49–50 và nhóm 89–92 dùng chung 5 danh từ đặc trưng: 가능, 보존, 역사, 전시, 흔적",
+          "decision": "chấp nhận",
+          "reason": "49–50 xét dấu mòn công cụ để bảo tồn; 90 suy thao tác làm giấy từ cấu trúc sợi. Cùng phạm vi lịch sử nhưng chứng cứ vật liệu, câu hỏi và thông điệp bảo tồn so với suy quy trình khác nhau."
+        },
+        {
+          "id": 26,
+          "warning": "- CẢNH BÁO: nhóm 49–50 và nhóm 100–101 dùng chung 5 danh từ đặc trưng: 가능, 기존, 단서, 요구, 중단",
+          "decision": "chấp nhận",
+          "reason": "49–50 phản đối bỏ dữ liệu khảo sát dấu vết; 100–101 bàn thay bao bì mà giữ dấu nhận diện. 기존/단서/중단 dùng cho hai quy trình và đối tượng khác hẳn."
+        },
+        {
+          "id": 27,
+          "warning": "- CẢNH BÁO: nhóm 53–53 và nhóm 63–66 dùng chung 5 danh từ đặc trưng: 그늘, 비율, 선호, 응답, 이상",
+          "decision": "chấp nhận",
+          "reason": "Đã đối chiếu hai đồ thị:53 so hai nhóm tuổi chọn ghế công viên (60/25/15 và35/50/15);64 là bốn nơi đợi xe (45/30/15/10). Khác đối tượng, mẫu và quan hệ cần đọc; không dùng lại số liệu hay kết luận, dù cùng có bóng cây và tỷ lệ."
+        },
+        {
+          "id": 28,
+          "warning": "- CẢNH BÁO: nhóm 53–53 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 계산, 비율, 응답",
+          "decision": "chấp nhận",
+          "reason": "53 mô tả sở thích ghế theo tuổi;88 ước lượng lượt khách có vào lại. 계산/비율/응답 là ngôn ngữ số liệu chung; không chung khảo sát."
+        },
+        {
+          "id": 29,
+          "warning": "- CẢNH BÁO: nhóm 54–54 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 개인, 경험, 되풀이",
+          "decision": "chấp nhận",
+          "reason": "54 bàn tổ chức chia sẻ sai sót;82–85 là bốn cơ chế độc lập về bản đồ, nhạc, khán giả và vật liệu. 개인/경험/되풀이 không làm chúng cùng chủ đề."
+        },
+        {
+          "id": 30,
+          "warning": "- CẢNH BÁO: nhóm 63–66 và nhóm 86–88 dùng chung 6 danh từ đặc trưng: 글자, 비율, 설치, 원래, 응답, 홈페이지",
+          "decision": "chấp nhận",
+          "reason": "63–66 có lời nhắn triển lãm, khảo sát đợi xe, thu gom mưa và sách chữ lớn;86–88 là biển báo, bản sao chạm và lượt khách. Các từ ở nhiều câu bị gộp thành một tập, không có một cặp cùng sự việc/số liệu."
+        },
+        {
+          "id": 31,
+          "warning": "- CẢNH BÁO: nhóm 63–66 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 독자, 소설, 작품",
+          "decision": "chấp nhận",
+          "reason": "66 là tin chia tập sách chữ lớn,95 phê bình kết truyện thiếu căn cứ. Cùng độc giả/tác phẩm nhưng một bên về xuất bản phục vụ người đọc, một bên về logic nhân vật."
+        },
+        {
+          "id": 32,
+          "warning": "- CẢNH BÁO: nhóm 63–66 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 이상, 중단, 판매",
+          "decision": "chấp nhận",
+          "reason": "63–66 có tin xuất bản và các thông báo;100–101 bàn bao bì đổi mới vẫn nhận diện được. 중단/판매/이상 không phải thông tin đúng bị lặp."
+        },
+        {
+          "id": 33,
+          "warning": "- CẢNH BÁO: nhóm 70–72 và nhóm 82–85 dùng chung 5 danh từ đặc trưng: 건물, 관계, 되풀이, 집중, 차례",
+          "decision": "chấp nhận",
+          "reason": "70–72 về góc nhìn ảnh, hơi thở trước phát biểu và lịch mùa;82–85 về bản đồ, lưu trữ nhạc, người xem và vật liệu. Tập danh từ chung đến từ nhiều văn bản, không lặp một tình huống."
+        },
+        {
+          "id": 34,
+          "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 86–88 dùng chung 5 danh từ đặc trưng: 구성, 무게, 사실, 포함, 표면",
+          "decision": "chấp nhận",
+          "reason": "82–85 có âm nhạc lưu trữ và vật liệu cầu;86–88 có bản sao bảo tàng và đếm khách. 구성/무게/사실/표면 là từ mô tả đặc tính, không có cùng dữ kiện hay đáp án."
+        },
+        {
+          "id": 35,
+          "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 89–92 dùng chung 9 danh từ đặc trưng: 개인, 공간, 당시, 방해, 보존, 시선, 일정, 차례",
+          "decision": "chấp nhận",
+          "reason": "82–85 gồm bốn chủ đề,89–92 cũng gồm bốn chủ đề khác. Chín danh từ chung xuất hiện rải rác trong ví dụ/nhiễu, không có đoạn lặp thông điệp: bản đồ/nhạc/khán giả/vật liệu khác phối hợp/giấy/chú thích/khoảng trống."
+        },
+        {
+          "id": 36,
+          "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 개인, 기구, 실험, 영향",
+          "decision": "chấp nhận",
+          "reason": "85 giải thích vì sao vật liệu cần chịu lực lặp;98–99 cần lưu lý do chọn điều kiện thử để biết giới hạn áp dụng. Cùng ví dụ thực nghiệm nhưng một bên cơ tính vật liệu, một bên cách lưu tài liệu nghiên cứu."
+        },
+        {
+          "id": 37,
+          "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 단순, 정도, 특징",
+          "decision": "chấp nhận",
+          "reason": "82–85 nói cơ chế nhận thức/lưu trữ/vật liệu;100–101 là nhận diện bao bì. 단순/정도/특징 không xác định chung một luận điểm."
+        },
+        {
+          "id": 38,
+          "warning": "- CẢNH BÁO: nhóm 82–85 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 거리, 목적, 지도",
+          "decision": "chấp nhận",
+          "reason": "82 là bản đồ trí nhớ chủ quan,102–104 là hướng dẫn đường bằng chuỗi dấu liên tục. Đã xét riêng: một bên giải thích biểu diễn trải nghiệm, một bên bảo đảm khách kiểm lại lộ trình; không cùng nhiệm vụ hay dữ kiện."
+        },
+        {
+          "id": 39,
+          "warning": "- CẢNH BÁO: nhóm 86–88 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 관람객, 설명문, 연구",
+          "decision": "chấp nhận",
+          "reason": "86 chọn ngôn ngữ biển báo qua khảo sát,87 là bản sao chạm,91 là chú thích bằng câu hỏi gợi quan sát. Dùng cùng miền tham quan nhưng ngôn ngữ lựa chọn, vật liệu tiếp xúc và phương pháp diễn giải là ba vấn đề khác nhau."
+        },
+        {
+          "id": 40,
+          "warning": "- CẢNH BÁO: nhóm 86–88 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 골목, 방문자, 횟수",
+          "decision": "chấp nhận",
+          "reason": "86 khảo sát ngôn ngữ khách cần trên biển báo,88 đếm khách vào lại;102–104 nói sự liên tục của dấu chỉ đường. Khách/ngõ/lượt chỉ là bối cảnh, không lặp giải pháp hoặc thông tin hỏi."
+        },
+        {
+          "id": 41,
+          "warning": "- CẢNH BÁO: nhóm 89–92 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 개인, 단계, 연구, 출발점",
+          "decision": "chấp nhận",
+          "reason": "89 điều hòa tốc độ các công đoạn,90 suy nghề từ sợi giấy,91 dẫn quan sát,92 bố trí khoảng trống;98–99 lưu điều kiện thử nghiệm. 단계/연구/출발점 không nối thành cùng một tình huống."
+        },
+        {
+          "id": 42,
+          "warning": "- CẢNH BÁO: nhóm 89–92 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 가능, 제품, 특징",
+          "decision": "chấp nhận",
+          "reason": "89–92 có hoàn thiện sản phẩm thủ công và tổ chức thiết kế;100–101 giữ dấu nhận diện khi đổi bao bì. 가능/제품/특징 là danh từ chung; thông điệp và căn cứ trả lời khác."
+        }
+      ]
+    }
+  ],
+  "review_note": "Đối chiếu lại sau lượt sửa1: thay phương án nhiễu, trợ từ/thì và cách đọc phút không đổi chủ đề của các cặp cũ; lưu từng lý do cũ còn áp dụng, xét riêng cặp37–38/98–99 mới. Không thay kết quả reviewer evals.",
+  "review_after_repair2": {
+    "at": "2026-12-11T10:41:58+07:00",
+    "warnings": 41,
+    "result": "Khớp đủ41mụcR2 đãxéttừngmục; sửa75 chỉtrợtừ/chủngữ, khôngđổi chủđề. Khôngcócặpmới."
+  }
+}

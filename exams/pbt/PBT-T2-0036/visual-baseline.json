@@ -1,0 +1,18 @@
+{
+  "draft_sha256": "478c5e09c64b3c9aa5b2040577d967957c7b57c0a87f623850113eb027cfe19b",
+  "purpose": "Appearance continuity from inspected existing images; no content or answer changes",
+  "groups": [
+    {
+      "question": 1,
+      "reference": "1_1.png",
+      "reference_sha256": "d58f9f74c7f88fd5b0746f9495018bbeaccf42e4daa9167a57b8228e0c547ffa",
+      "appearance": "Man: blue collared button-up shirt and beige trousers. Woman: ponytail, white collared shirt, charcoal trousers. The one long cloth strip is PINK in every action, never purple. Same small cream flowerpot with clusters of pink hydrangea flowers and green leaves; not a tall shrub. Preserve the local placement of the pink strip, including wrapping the pot, beside the pot, and on the table."
+    },
+    {
+      "question": 2,
+      "reference": "2_1.png",
+      "reference_sha256": "88a60389ab790458feca0f5800916af69e99fc0052d7c7fcf118e38f6bef9ec6",
+      "appearance": "Man: white collared shirt, charcoal trousers. Woman: ponytail, blue collared button-up shirt, beige trousers. Same broad brown WOODEN horizontal bench/plank on gray supports, with a wide flat wooden top capable of holding shoes. Never a thin metal rail, yellow bar or hurdle. Two gray athletic shoes. Preserve their local positions, including under the wooden plank in alternative 2."
+    }
+  ]
+}

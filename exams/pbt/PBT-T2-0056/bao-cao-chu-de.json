@@ -1,0 +1,286 @@
+{
+  "exam": "PBT-T2-0056",
+  "reviewer": "Điều phối, kiểm bổ sung; không thay các vai evals",
+  "source": "scheduled_runner.py topics + báo cáo5phần + đọc các đoạn gần nhau trong de-nhap",
+  "raw_output": "Kiểm trùng chủ đề PBT-T2-0056: 42 nhóm, 54 CẢNH BÁO\n - CẢNH BÁO: nhóm 4–8 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 감사, 금요일, 날짜\n - CẢNH BÁO: nhóm 13–16 và nhóm 27–28 dùng chung 6 danh từ đặc trưng: 공간, 내일, 사흘, 오전, 오후, 작업\n - CẢNH BÁO: nhóm 13–16 và nhóm 35–36 dùng chung 4 danh từ đặc trưng: 공사, 오전, 오후, 참여\n - CẢNH BÁO: nhóm 13–16 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 기간, 사흘, 토요일\n - CẢNH BÁO: nhóm 13–16 và nhóm 53–53 dùng chung 3 danh từ đặc trưng: 가운데, 작품, 참여\n - CẢNH BÁO: nhóm 13–16 và nhóm 63–66 dùng chung 7 danh từ đặc trưng: 가운데, 마을, 안내, 오전, 오후, 유리, 작품\n - CẢNH BÁO: nhóm 17–20 và nhóm 54–54 dùng chung 5 danh từ đặc trưng: 마음, 비용, 상대, 서로, 집중\n - CẢNH BÁO: nhóm 17–20 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 가격, 기간, 정리, 학생\n - CẢNH BÁO: nhóm 29–30 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 공연, 담당자, 무대\n - CẢNH BÁO: nhóm 31–32 và nhóm 47–48 dùng chung 4 danh từ đặc trưng: 걱정, 안전, 운영, 태도\n - CẢNH BÁO: nhóm 31–32 và nhóm 49–50 dùng chung 3 danh từ đặc trưng: 근거, 일부, 태도\n - CẢNH BÁO: nhóm 31–32 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 근거, 상대, 판단\n - CẢNH BÁO: nhóm 31–32 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 새벽, 안전, 진행\n - CẢNH BÁO: nhóm 31–32 và nhóm 100–101 dùng chung 4 danh từ đặc trưng: 걱정, 불편, 진행, 판단\n - CẢNH BÁO: nhóm 35–36 và nhóm 63–66 dùng chung 8 danh từ đặc trưng: 마련, 예정, 오전, 오후, 이번, 참가자, 천장, 현장\n - CẢNH BÁO: nhóm 35–36 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 손상, 재료, 지붕\n - CẢNH BÁO: nhóm 41–42 và nhóm 43–44 dùng chung 3 danh từ đặc trưng: 구멍, 그림자, 흐름\n - CẢNH BÁO: nhóm 41–42 và nhóm 45–46 dùng chung 3 danh từ đặc trưng: 기술, 방향, 위치\n - CẢNH BÁO: nhóm 41–42 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 방향, 일정, 흐름\n - CẢNH BÁO: nhóm 41–42 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 기술, 발전, 변화, 정확\n - CẢNH BÁO: nhóm 41–42 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 그림자, 변화, 일정, 정확\n - CẢNH BÁO: nhóm 41–42 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 관찰, 기술, 자연\n - CẢNH BÁO: nhóm 43–44 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 아무것, 위험, 흐름\n - CẢNH BÁO: nhóm 45–46 và nhóm 93–95 dùng chung 4 danh từ đặc trưng: 과거, 기록, 이름, 현재\n - CẢNH BÁO: nhóm 45–46 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 강조, 점검, 현재\n - CẢNH BÁO: nhóm 45–46 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 기술, 기준, 점검\n - CẢNH BÁO: nhóm 47–48 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 문제, 인정, 제시\n - CẢNH BÁO: nhóm 47–48 và nhóm 73–74 dùng chung 3 danh từ đặc trưng: 기회, 아이, 어른\n - CẢNH BÁO: nhóm 47–48 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 고려, 배치, 아이\n - CẢNH BÁO: nhóm 47–48 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 걱정, 규칙, 기회\n - CẢNH BÁO: nhóm 47–48 và nhóm 102–104 dùng chung 4 danh từ đặc trưng: 기준, 기회, 문제, 위험\n - CẢNH BÁO: nhóm 49–50 và nhóm 54–54 dùng chung 4 danh từ đặc trưng: 관계, 근거, 범위, 사실\n - CẢNH BÁO: nhóm 49–50 và nhóm 67–69 dùng chung 3 danh từ đặc trưng: 사실, 연구자, 전체\n - CẢNH BÁO: nhóm 49–50 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 관계, 이야기, 흔적\n - CẢNH BÁO: nhóm 49–50 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 관계, 나중, 상상\n - CẢNH BÁO: nhóm 49–50 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 근거, 자연, 작업\n - CẢNH BÁO: nhóm 51–51 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 공연, 금요일, 변경\n - CẢNH BÁO: nhóm 54–54 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 관계, 의미, 일상, 행동\n - CẢNH BÁO: nhóm 54–54 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 개선, 관계, 약속\n - CẢNH BÁO: nhóm 63–66 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 마련, 바람, 전체\n - CẢNH BÁO: nhóm 63–66 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 유리, 점검, 진행\n - CẢNH BÁO: nhóm 67–69 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 단계, 덕분, 설명서\n - CẢNH BÁO: nhóm 79–81 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 구입, 수리, 재료\n - CẢNH BÁO: nhóm 82–85 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 속도, 순간, 일정\n - CẢNH BÁO: nhóm 82–85 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 보충, 속도, 위험\n - CẢNH BÁO: nhóm 86–88 và nhóm 89–92 dùng chung 6 danh từ đặc trưng: 기능, 깊이, 사용자, 상처, 용도, 재료\n - CẢNH BÁO: nhóm 86–88 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 능력, 문제, 사용자\n - CẢNH BÁO: nhóm 89–92 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 관계, 독자, 장면\n - CẢNH BÁO: nhóm 89–92 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 가치, 변화, 정확\n - CẢNH BÁO: nhóm 89–92 và nhóm 102–104 dùng chung 5 danh từ đặc trưng: 기술, 독자, 문장, 사용자, 짐작\n - CẢNH BÁO: nhóm 93–95 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 경험, 반영, 현재\n - CẢNH BÁO: nhóm 93–95 và nhóm 102–104 dùng chung 5 danh từ đặc trưng: 관찰, 덕분, 독자, 시험, 원칙\n - CẢNH BÁO: nhóm 98–99 và nhóm 100–101 dùng chung 5 danh từ đặc trưng: 강조, 경우, 경험, 절차, 활동\n - CẢNH BÁO: nhóm 100–101 và nhóm 102–104 dùng chung 5 danh từ đặc trưng: 기회, 보완, 절차, 점검, 평가\nLỗi Scheduled runner: Command '['/usr/bin/python3', '/Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b5_check_chu_de.py', 'PBT-T2-0056']' returned non-zero exit status 1.\n",
+  "decisions": [
+    {
+      "warning": "nhóm 4–8 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 감사, 금요일, 날짜",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 4–8 nói về mượn thang, hẹn điểm đón, phiếu gửi đồ, lùi bữa tối, chuyển ghế; nhóm 51–51 nói về đổi ngày bắt đầu thuê trang phục sân khấu, hỏi nộp giấy. Các từ 감사, 금요일, 날짜 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 13–16 và nhóm 27–28 dùng chung 6 danh từ đặc trưng: 공간, 내일, 사흘, 오전, 오후, 작업",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 13–16 nói về phòng giặt, sửa đường sân, triển lãm đất sét, cách cầm đồ thủy tinh; nhóm 27–28 nói về ghi ngày kết thúc thay số ngày tương đối. Các từ 공간, 내일, 사흘, 오전, 오후, 작업 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 13–16 và nhóm 35–36 dùng chung 4 danh từ đặc trưng: 공사, 오전, 오후, 참여",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 13–16 nói về phòng giặt, sửa đường sân, triển lãm đất sét, cách cầm đồ thủy tinh; nhóm 35–36 nói về khai mạc nhóm khảo sát trần nhà cũ. Các từ 공사, 오전, 오후, 참여 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 13–16 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 기간, 사흘, 토요일",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 13–16 nói về phòng giặt, sửa đường sân, triển lãm đất sét, cách cầm đồ thủy tinh; nhóm 51–51 nói về đổi ngày bắt đầu thuê trang phục sân khấu, hỏi nộp giấy. Các từ 기간, 사흘, 토요일 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 13–16 và nhóm 53–53 dùng chung 3 danh từ đặc trưng: 가운데, 작품, 참여",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 13–16 nói về phòng giặt, sửa đường sân, triển lãm đất sét, cách cầm đồ thủy tinh; nhóm 53–53 nói về mục đích tham gia lớp thủ công và lý do làm quà. Các từ 가운데, 작품, 참여 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 13–16 và nhóm 63–66 dùng chung 7 danh từ đặc trưng: 가운데, 마을, 안내, 오전, 오후, 유리, 작품",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 13–16 nói về phòng giặt, sửa đường sân, triển lãm đất sét, cách cầm đồ thủy tinh; nhóm 63–66 nói về đọc thơ đổi phòng, vé biểu diễn, cầu đi bộ và kính chắn gió trạm xe. Các từ 가운데, 마을, 안내, 오전, 오후, 유리, 작품 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 17–20 và nhóm 54–54 dùng chung 5 danh từ đặc trưng: 마음, 비용, 상대, 서로, 집중",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 17–20 nói về hành lý, đổi việc nhà, hợp đồng thuê, tập trung với tài liệu nghe; nhóm 54–54 nói về xây dựng lòng tin bằng hành động nhỏ đều đặn. Các từ 마음, 비용, 상대, 서로, 집중 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 17–20 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 가격, 기간, 정리, 학생",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 17–20 nói về hành lý, đổi việc nhà, hợp đồng thuê, tập trung với tài liệu nghe; nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy. Các từ 가격, 기간, 정리, 학생 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 29–30 và nhóm 51–51 dùng chung 3 danh từ đặc trưng: 공연, 담당자, 무대",
+      "decision": "chấp nhận",
+      "reason": "Cùng bối cảnh sân khấu nhưng nghề đo sáng và thủ tục đổi ngày thuê trang phục đo thông tin/hành động khác nhau."
+    },
+    {
+      "warning": "nhóm 31–32 và nhóm 47–48 dùng chung 4 danh từ đặc trưng: 걱정, 안전, 운영, 태도",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 31–32 nói về thử mở sân tập sớm nhưng bảo đảm an toàn; nhóm 47–48 nói về giới hạn can thiệp của người giám sát sân chơi. Các từ 걱정, 안전, 운영, 태도 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 31–32 và nhóm 49–50 dùng chung 3 danh từ đặc trưng: 근거, 일부, 태도",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 31–32 nói về thử mở sân tập sớm nhưng bảo đảm an toàn; nhóm 49–50 nói về phục dựng thứ tự nét vẽ và giới hạn bằng chứng. Các từ 근거, 일부, 태도 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 31–32 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 근거, 상대, 판단",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 31–32 nói về thử mở sân tập sớm nhưng bảo đảm an toàn; nhóm 54–54 nói về xây dựng lòng tin bằng hành động nhỏ đều đặn. Các từ 근거, 상대, 판단 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 31–32 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 새벽, 안전, 진행",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 31–32 nói về thử mở sân tập sớm nhưng bảo đảm an toàn; nhóm 63–66 nói về đọc thơ đổi phòng, vé biểu diễn, cầu đi bộ và kính chắn gió trạm xe. Các từ 새벽, 안전, 진행 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 31–32 và nhóm 100–101 dùng chung 4 danh từ đặc trưng: 걱정, 불편, 진행, 판단",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 31–32 nói về thử mở sân tập sớm nhưng bảo đảm an toàn; nhóm 100–101 nói về bổ sung cơ hội phát biểu cho thành viên mới, tách cơ hội khỏi giá trị ý kiến. Các từ 걱정, 불편, 진행, 판단 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 35–36 và nhóm 63–66 dùng chung 8 danh từ đặc trưng: 마련, 예정, 오전, 오후, 이번, 참가자, 천장, 현장",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 35–36 nói về khai mạc nhóm khảo sát trần nhà cũ; nhóm 63–66 nói về đọc thơ đổi phòng, vé biểu diễn, cầu đi bộ và kính chắn gió trạm xe. Các từ 마련, 예정, 오전, 오후, 이번, 참가자, 천장, 현장 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 35–36 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 손상, 재료, 지붕",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 35–36 nói về khai mạc nhóm khảo sát trần nhà cũ; nhóm 86–88 nói về vỏ cây, mái phản xạ nắng và dấu nổi bình chất tẩy. Các từ 손상, 재료, 지붕 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 41–42 và nhóm 43–44 dùng chung 3 danh từ đặc trưng: 구멍, 그림자, 흐름",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 41–42 nói về chia ngày theo biến đổi tự nhiên trước đồng hồ; nhóm 43–44 nói về cua kiếm ăn và trú trong bùn. Các từ 구멍, 그림자, 흐름 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 41–42 và nhóm 45–46 dùng chung 3 danh từ đặc trưng: 기술, 방향, 위치",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 41–42 nói về chia ngày theo biến đổi tự nhiên trước đồng hồ; nhóm 45–46 nói về ghi dấu hướng trở về bằng mốc đường. Các từ 기술, 방향, 위치 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 41–42 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 방향, 일정, 흐름",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 41–42 nói về chia ngày theo biến đổi tự nhiên trước đồng hồ; nhóm 82–85 nói về dấu chân, chú thích nét vẽ, độ ẩm hộp gỗ và tiết tấu im lặng. Các từ 방향, 일정, 흐름 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 41–42 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 기술, 발전, 변화, 정확",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 41–42 nói về chia ngày theo biến đổi tự nhiên trước đồng hồ; nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy. Các từ 기술, 발전, 변화, 정확 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 41–42 và nhóm 98–99 dùng chung 4 danh từ đặc trưng: 그림자, 변화, 일정, 정확",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 41–42 nói về chia ngày theo biến đổi tự nhiên trước đồng hồ; nhóm 98–99 nói về giác quan và giá trị trải nghiệm chậm. Các từ 그림자, 변화, 일정, 정확 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 41–42 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 관찰, 기술, 자연",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 41–42 nói về chia ngày theo biến đổi tự nhiên trước đồng hồ; nhóm 102–104 nói về tác giả thử hướng dẫn với người mới để tìm thông tin thiếu. Các từ 관찰, 기술, 자연 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 43–44 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 아무것, 위험, 흐름",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 43–44 nói về cua kiếm ăn và trú trong bùn; nhóm 82–85 nói về dấu chân, chú thích nét vẽ, độ ẩm hộp gỗ và tiết tấu im lặng. Các từ 아무것, 위험, 흐름 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 45–46 và nhóm 93–95 dùng chung 4 danh từ đặc trưng: 과거, 기록, 이름, 현재",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 45–46 nói về ghi dấu hướng trở về bằng mốc đường; nhóm 93–95 nói về đế giày khô/ướt, sổ màu theo ánh sáng, kết cấu hai thời điểm tiểu thuyết. Các từ 과거, 기록, 이름, 현재 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 45–46 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 강조, 점검, 현재",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 45–46 nói về ghi dấu hướng trở về bằng mốc đường; nhóm 100–101 nói về bổ sung cơ hội phát biểu cho thành viên mới, tách cơ hội khỏi giá trị ý kiến. Các từ 강조, 점검, 현재 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 45–46 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 기술, 기준, 점검",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 45–46 nói về ghi dấu hướng trở về bằng mốc đường; nhóm 102–104 nói về tác giả thử hướng dẫn với người mới để tìm thông tin thiếu. Các từ 기술, 기준, 점검 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 47–48 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 문제, 인정, 제시",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 47–48 nói về giới hạn can thiệp của người giám sát sân chơi; nhóm 54–54 nói về xây dựng lòng tin bằng hành động nhỏ đều đặn. Các từ 문제, 인정, 제시 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 47–48 và nhóm 73–74 dùng chung 3 danh từ đặc trưng: 기회, 아이, 어른",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 47–48 nói về giới hạn can thiệp của người giám sát sân chơi; nhóm 73–74 nói về câu hỏi mở giúp trẻ giải thích suy nghĩ. Các từ 기회, 아이, 어른 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 47–48 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 고려, 배치, 아이",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 47–48 nói về giới hạn can thiệp của người giám sát sân chơi; nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy. Các từ 고려, 배치, 아이 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 47–48 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 걱정, 규칙, 기회",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 47–48 nói về giới hạn can thiệp của người giám sát sân chơi; nhóm 100–101 nói về bổ sung cơ hội phát biểu cho thành viên mới, tách cơ hội khỏi giá trị ý kiến. Các từ 걱정, 규칙, 기회 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 47–48 và nhóm 102–104 dùng chung 4 danh từ đặc trưng: 기준, 기회, 문제, 위험",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 47–48 nói về giới hạn can thiệp của người giám sát sân chơi; nhóm 102–104 nói về tác giả thử hướng dẫn với người mới để tìm thông tin thiếu. Các từ 기준, 기회, 문제, 위험 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 49–50 và nhóm 54–54 dùng chung 4 danh từ đặc trưng: 관계, 근거, 범위, 사실",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 49–50 nói về phục dựng thứ tự nét vẽ và giới hạn bằng chứng; nhóm 54–54 nói về xây dựng lòng tin bằng hành động nhỏ đều đặn. Các từ 관계, 근거, 범위, 사실 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 49–50 và nhóm 67–69 dùng chung 3 danh từ đặc trưng: 사실, 연구자, 전체",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 49–50 nói về phục dựng thứ tự nét vẽ và giới hạn bằng chứng; nhóm 67–69 nói về xoay chậu rau, dấu tay đồ gốm, đọc hình mô hình trước các bước. Các từ 사실, 연구자, 전체 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 49–50 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 관계, 이야기, 흔적",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 49–50 nói về phục dựng thứ tự nét vẽ và giới hạn bằng chứng; nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy. Các từ 관계, 이야기, 흔적 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 49–50 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 관계, 나중, 상상",
+      "decision": "chấp nhận",
+      "reason": "Phục dựng nét vẽ bằng chứng vật chất khác việc phê bình thời điểm trong tiểu thuyết; không cùng tình huống hoặc kết luận."
+    },
+    {
+      "warning": "nhóm 49–50 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 근거, 자연, 작업",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 49–50 nói về phục dựng thứ tự nét vẽ và giới hạn bằng chứng; nhóm 102–104 nói về tác giả thử hướng dẫn với người mới để tìm thông tin thiếu. Các từ 근거, 자연, 작업 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 51–51 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 공연, 금요일, 변경",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 51–51 nói về đổi ngày bắt đầu thuê trang phục sân khấu, hỏi nộp giấy; nhóm 63–66 nói về đọc thơ đổi phòng, vé biểu diễn, cầu đi bộ và kính chắn gió trạm xe. Các từ 공연, 금요일, 변경 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 54–54 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 관계, 의미, 일상, 행동",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 54–54 nói về xây dựng lòng tin bằng hành động nhỏ đều đặn; nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy. Các từ 관계, 의미, 일상, 행동 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 54–54 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 개선, 관계, 약속",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 54–54 nói về xây dựng lòng tin bằng hành động nhỏ đều đặn; nhóm 93–95 nói về đế giày khô/ướt, sổ màu theo ánh sáng, kết cấu hai thời điểm tiểu thuyết. Các từ 개선, 관계, 약속 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 63–66 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 마련, 바람, 전체",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 63–66 nói về đọc thơ đổi phòng, vé biểu diễn, cầu đi bộ và kính chắn gió trạm xe; nhóm 98–99 nói về giác quan và giá trị trải nghiệm chậm. Các từ 마련, 바람, 전체 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 63–66 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 유리, 점검, 진행",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 63–66 nói về đọc thơ đổi phòng, vé biểu diễn, cầu đi bộ và kính chắn gió trạm xe; nhóm 100–101 nói về bổ sung cơ hội phát biểu cho thành viên mới, tách cơ hội khỏi giá trị ý kiến. Các từ 유리, 점검, 진행 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 67–69 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 단계, 덕분, 설명서",
+      "decision": "chấp nhận",
+      "reason": "Câu69 là chiến lược của người học xem hình hoàn thành trước, còn102–104 là tác giả quan sát người mới để sửa hướng dẫn; khác người thực hiện, mục đích và đáp án."
+    },
+    {
+      "warning": "nhóm 79–81 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 구입, 수리, 재료",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 79–81 nói về sân bóng được phục hồi, lớp diều và đường dốc lên đồi; nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy. Các từ 구입, 수리, 재료 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 82–85 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 속도, 순간, 일정",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 82–85 nói về dấu chân, chú thích nét vẽ, độ ẩm hộp gỗ và tiết tấu im lặng; nhóm 98–99 nói về giác quan và giá trị trải nghiệm chậm. Các từ 속도, 순간, 일정 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 82–85 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 보충, 속도, 위험",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 82–85 nói về dấu chân, chú thích nét vẽ, độ ẩm hộp gỗ và tiết tấu im lặng; nhóm 102–104 nói về tác giả thử hướng dẫn với người mới để tìm thông tin thiếu. Các từ 보충, 속도, 위험 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 86–88 và nhóm 89–92 dùng chung 6 danh từ đặc trưng: 기능, 깊이, 사용자, 상처, 용도, 재료",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 86–88 nói về vỏ cây, mái phản xạ nắng và dấu nổi bình chất tẩy; nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy. Các từ 기능, 깊이, 사용자, 상처, 용도, 재료 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 86–88 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 능력, 문제, 사용자",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 86–88 nói về vỏ cây, mái phản xạ nắng và dấu nổi bình chất tẩy; nhóm 102–104 nói về tác giả thử hướng dẫn với người mới để tìm thông tin thiếu. Các từ 능력, 문제, 사용자 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 89–92 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 관계, 독자, 장면",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy; nhóm 93–95 nói về đế giày khô/ướt, sổ màu theo ánh sáng, kết cấu hai thời điểm tiểu thuyết. Các từ 관계, 독자, 장면 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 89–92 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 가치, 변화, 정확",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy; nhóm 98–99 nói về giác quan và giá trị trải nghiệm chậm. Các từ 가치, 변화, 정확 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 89–92 và nhóm 102–104 dùng chung 5 danh từ đặc trưng: 기술, 독자, 문장, 사용자, 짐작",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 89–92 nói về thứ tự thông báo, lịch sử lược, dấu sử dụng và ví dụ giảng dạy; nhóm 102–104 nói về tác giả thử hướng dẫn với người mới để tìm thông tin thiếu. Các từ 기술, 독자, 문장, 사용자, 짐작 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 93–95 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 경험, 반영, 현재",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 93–95 nói về đế giày khô/ướt, sổ màu theo ánh sáng, kết cấu hai thời điểm tiểu thuyết; nhóm 100–101 nói về bổ sung cơ hội phát biểu cho thành viên mới, tách cơ hội khỏi giá trị ý kiến. Các từ 경험, 반영, 현재 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 93–95 và nhóm 102–104 dùng chung 5 danh từ đặc trưng: 관찰, 덕분, 독자, 시험, 원칙",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 93–95 nói về đế giày khô/ướt, sổ màu theo ánh sáng, kết cấu hai thời điểm tiểu thuyết; nhóm 102–104 nói về tác giả thử hướng dẫn với người mới để tìm thông tin thiếu. Các từ 관찰, 덕분, 독자, 시험, 원칙 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 98–99 và nhóm 100–101 dùng chung 5 danh từ đặc trưng: 강조, 경우, 경험, 절차, 활동",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 98–99 nói về giác quan và giá trị trải nghiệm chậm; nhóm 100–101 nói về bổ sung cơ hội phát biểu cho thành viên mới, tách cơ hội khỏi giá trị ý kiến. Các từ 강조, 경우, 경험, 절차, 활동 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    },
+    {
+      "warning": "nhóm 100–101 và nhóm 102–104 dùng chung 5 danh từ đặc trưng: 기회, 보완, 절차, 점검, 평가",
+      "decision": "chấp nhận",
+      "reason": "Nhóm 100–101 nói về bổ sung cơ hội phát biểu cho thành viên mới, tách cơ hội khỏi giá trị ý kiến; nhóm 102–104 nói về tác giả thử hướng dẫn với người mới để tìm thông tin thiếu. Các từ 기회, 보완, 절차, 점검, 평가 giao nhau ở chi tiết hoặc từ khái quát, không tạo cùng tình huống, thông tin và đáp án; helper gộp nhiều câu độc lập thành một nhóm."
+    }
+  ],
+  "summary": {
+    "warnings": 54,
+    "accepted_with_reasons": 54,
+    "unresolved": 0
+  },
+  "limitations": [
+    "Bộ lọc danh từ chỉ là gợi ý; giải mù/content/A/B vẫn kiểm độc lập."
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "part": "nghe-b",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "runtime": "/usr/bin/python3 qua scheduled_runner.py, native Python 3.9",
+    "tung_nhom": "Đã kiểm trực tiếp ngay sau mỗi nhóm; sửa hết lỗi rồi mới tiếp tục.",
+    "final": {
+      "structure_errors": 0,
+      "structure_notes": 10,
+      "grammar_blockers": 0,
+      "grammar_warnings": 7,
+      "j1_suspects": 0,
+      "corpus_exams": 75,
+      "including_parallel_exam": 1
+    },
+    "voice_hangul_lengths": {
+      "31-32": 248,
+      "33-34": 275,
+      "35-36": 288,
+      "37-38": 268,
+      "39-40": 259,
+      "41-42": 267,
+      "43-44": 254,
+      "45-46": 302,
+      "47-48": 302,
+      "49-50": 303
+    },
+    "option_hangul_averages": {
+      "31": 19.75,
+      "32": 22.25,
+      "33": 15.25,
+      "34": 19.5,
+      "35": 21.5,
+      "36": 21.5,
+      "37": 21.25,
+      "38": 21.5,
+      "39": 18.5,
+      "40": 21.75,
+      "41": 20.75,
+      "42": 20.0,
+      "43": 12.75,
+      "44": 20.0,
+      "45": 20.0,
+      "46": 20.5,
+      "47": 19.75,
+      "48": 20.5,
+      "49": 19.75,
+      "50": 19.5
+    },
+    "self_solve": "Tự thử cả bốn phương án từng câu; mỗi câu có duy nhất một phương án phù hợp đoạn nghe. Mỗi nhiễu ghi mã và lý do.",
+    "grammar_warnings_review": {
+      "31-32": "면+버리: hai vị ngữ tách nhau, 만들면 버리는 양; không dùng cấu trúc -아/어 버리다.",
+      "37-38": "는+쪽: danh từ chỉ phía nhận ánh sáng, 받는 쪽.",
+      "45-46": "는+쪽: danh từ chỉ hướng chuyển động, 원하는 쪽.",
+      "48": "려+하: ý định trong phương án sai 폐지하려 한다; cần reviewer xác minh, không tự ghi pass evals."
+    },
+    "vocab_source": "vocab/krdict_han_viet.jsonl; lọc đúng tu_tieng_Han và id, chỉ lấy nghĩa/cấp/link; không đọc ví dụ.",
+    "vocab_evidence": [
+      {
+        "tu_tieng_Han": "낭송",
+        "id": "26283",
+        "sense_id": "1",
+        "nghia_tieng_Han": "시나 문장 등을 소리 내어 읽음.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "việc ngâm nga, việc đọc thành tiếng",
+            "giai_nghia": "Việc đọc thơ hay câu văn thành tiếng."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26283",
+        "con_trong_ban_cuoi": true
+      },
+      {
+        "tu_tieng_Han": "줄기",
+        "id": "79400",
+        "sense_id": "1",
+        "nghia_tieng_Han": "식물을 받치고 뿌리에서 빨아들인 수분이나 양분을 나르며, 잎이나 가지, 열매 등이 붙는 부분.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "thân cây",
+            "giai_nghia": "Phần đỡ lấy thực vật, nơi cành, lá hay quả  bám vào và là bộ phận đưa nước hay chất dinh dưỡng hút từ gốc lên đi khắp các bộ phận của cây."
+          }
+        ],
+        "trinh_do": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79400",
+        "con_trong_ban_cuoi": true
+      },
+      {
+        "tu_tieng_Han": "알아맞히다",
+        "id": "66778",
+        "sense_id": "1",
+        "nghia_tieng_Han": "알맞은 답을 알아서 맞게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "đoán đúng, đoán trúng",
+            "giai_nghia": "Biết câu trả lời đúng nên làm đúng."
+          }
+        ],
+        "trinh_do": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66778",
+        "con_trong_ban_cuoi": true
+      },
+      {
+        "tu_tieng_Han": "가닥",
+        "id": "28118",
+        "sense_id": "2",
+        "nghia_tieng_Han": "줄이나 줄기를 세는 단위.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sợi, đây",
+            "giai_nghia": "Đơn vị đếm dây hay đoạn."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28118",
+        "con_trong_ban_cuoi": true
+      },
+      {
+        "tu_tieng_Han": "굵기",
+        "id": "33703",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물건의 둘레나 너비가 큰 정도.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "độ rộng lớn, mức to lớn",
+            "giai_nghia": "Mức độ to lớn về chiều rộng hay chu vi của đồ vật."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33703",
+        "con_trong_ban_cuoi": true
+      },
+      {
+        "tu_tieng_Han": "꼬다",
+        "id": "40623",
+        "sense_id": "1",
+        "nghia_tieng_Han": "실처럼 길고 가느다란 것을 여러 가닥 모아서 비비면서 감아서 하나의 줄로 만들다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "se, bện, quấn, cuộn ",
+            "giai_nghia": "Chập các đoạn và cuộn lại tạo thành một sợi dây từ những thứ mảnh và dài giống như sợi chỉ."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40623",
+        "con_trong_ban_cuoi": true
+      },
+      {
+        "tu_tieng_Han": "당기다",
+        "id": "61381",
+        "sense_id": "1",
+        "nghia_tieng_Han": "무엇을 잡아 자기 쪽으로 가까이 오게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "kéo ",
+            "giai_nghia": "Nắm cái gì đó và làm cho đến gần phía mình."
+          }
+        ],
+        "trinh_do": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381",
+        "con_trong_ban_cuoi": true
+      },
+      {
+        "tu_tieng_Han": "밧줄",
+        "id": "57703",
+        "sense_id": "1",
+        "nghia_tieng_Han": "삼 등으로 세 가닥을 지어 굵게 꼰 줄.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "dây thừng",
+            "giai_nghia": "Dây được tết từ ba sợi một cách dày dặn bằng sợi gai v.v..."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57703",
+        "con_trong_ban_cuoi": true
+      },
+      {
+        "tu_tieng_Han": "결점",
+        "id": "32130",
+        "sense_id": "1",
+        "nghia_tieng_Han": "잘못되거나 모자란 부분.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "khuyết điểm",
+            "giai_nghia": "Phần thiếu sót hay sai sót."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32130",
+        "con_trong_ban_cuoi": true
+      },
+      {
+        "tu_tieng_Han": "산정",
+        "id": "61802",
+        "sense_id": "1",
+        "nghia_tieng_Han": "셈하여 수치를 정하거나 알아냄.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự tính toán",
+            "giai_nghia": "Việc đếm và quyết định hoặc tìm ra con số tính toán. "
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61802",
+        "con_trong_ban_cuoi": false
+      },
+      {
+        "tu_tieng_Han": "개수",
+        "id": "26573",
+        "sense_id": "1",
+        "nghia_tieng_Han": "하나씩 세는 물건의 수.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "số cái",
+            "giai_nghia": "Số lượng đồ vật được đếm từng cái một."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26573",
+        "con_trong_ban_cuoi": false
+      },
+      {
+        "tu_tieng_Han": "시상",
+        "id": "85246",
+        "sense_id": "1",
+        "nghia_tieng_Han": "잘한 일이나 뛰어난 성적을 칭찬하는 상장, 상품, 상금 등을 줌.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự trao giải thưởng, sự trao phần thưởng",
+            "giai_nghia": "Việc tặng giấy khen, phần thưởng hay tiền thưởng, khen ngợi thành tích xuất sắc hoặc việc làm tốt."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=85246",
+        "con_trong_ban_cuoi": false
+      },
+      {
+        "tu_tieng_Han": "이곳",
+        "id": "71130",
+        "sense_id": "1",
+        "nghia_tieng_Han": "말하는 사람에게 가까운 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi này",
+            "giai_nghia": "Từ chỉ nơi gần người nói."
+          }
+        ],
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+        "con_trong_ban_cuoi": false
+      },
+      {
+        "tu_tieng_Han": "팽팽하다",
+        "id": "81077",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물체가 늘어지지 않고 힘 있게 곧게 펴져 있다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "căng",
+            "giai_nghia": "Vật thể không dài ra và duỗi mở thẳng ra một cách đầy sức lực."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81077",
+        "con_trong_ban_cuoi": false
+      },
+      {
+        "tu_tieng_Han": "즉각",
+        "id": "76794",
+        "sense_id": "1",
+        "nghia_tieng_Han": "바로 당장.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tức khắc, tức thì",
+            "giai_nghia": "Ngay lập tức."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=76794",
+        "con_trong_ban_cuoi": false
+      },
+      {
+        "tu_tieng_Han": "저희",
+        "id": "71231",
+        "sense_id": "1",
+        "nghia_tieng_Han": "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chúng tôi, chúng em, chúng con",
+            "giai_nghia": "Từ người nói dùng để chỉ bản thân hoặc nhiều người trong đó có cả mình khi xưng hô với người có vai vế lớn hơn mình."
+          }
+        ],
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231",
+        "con_trong_ban_cuoi": false
+      },
+      {
+        "tu_tieng_Han": "가령",
+        "id": "16412",
+        "sense_id": "2",
+        "nghia_tieng_Han": "예를 들어.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "giả như, giả tỉ như",
+            "giai_nghia": "Nêu ví dụ."
+          }
+        ],
+        "trinh_do": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16412",
+        "con_trong_ban_cuoi": false
+      },
+      {
+        "tu_tieng_Han": "접점",
+        "id": null,
+        "status": "Không có mục từ khớp trong kho KRDICT; chưa xác minh. Đã thay bằng 만날 기회, không còn trong đề."
+      }
+    ],
+    "vocab_notes": [
+      "Cấp 초급/중급/고급 của KRDICT chỉ tham khảo, không quy ra exact TOPIK 1-6.",
+      "Máy báo 팽팽 từ 팽팽하게; nghĩa căng đúng ở 팽팽하다 id 81077 nghĩa 1, không phải 팽팽 id 81074 chỉ quay vòng.",
+      "Đồng âm 산정 chọn id 61802 tính toán, không chọn 61801 đỉnh núi; 시상 chọn 85246 trao thưởng, không chọn 85247 tứ thơ.",
+      "Từ ngoài kho còn lại chỉ trong lời nghe, không có trong phương án; mỗi nhóm nằm trong giới hạn.",
+      "Các từ bị nêu ở bản trung gian cũng đã tra; 접점 chưa có bằng chứng nên đã bỏ."
+    ]
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31-32": "Tận dụng vải thừa theo tiêu chí kích thước có nhu cầu, cân nhắc chi phí lưu trữ.",
+    "33-34": "Lịch sử ký hiệu bản đồ và việc kiểm ý nghĩa ký hiệu quen thuộc.",
+    "35-36": "Khai mạc hội thi đọc thơ; được dùng tập thơ trên sân khấu.",
+    "37-38": "Hoa hướng sáng do tốc độ lớn hai phía khác nhau.",
+    "39-40": "Buổi nhận biết vật liệu bằng chạm, chia sẻ cảm giác và hướng dẫn an toàn.",
+    "41-42": "Âm thanh tác động đến đánh giá độ tươi và cảm giác vị.",
+    "43-44": "Nghề bện dây thừng, đổi hướng bện, kiểm chất lượng dây.",
+    "45-46": "Ma sát có ích hoặc bất lợi tùy hoạt động.",
+    "47-48": "Giữ cách biểu đạt sân khấu rối bóng và mở cơ hội khán giả trải nghiệm.",
+    "49-50": "Biến tò mò thành học qua tự kiểm chứng và câu hỏi tiếp nối."
+  },
+  "limitations": [
+    "Chưa chạy evals giải mù/đọc nội dung/bản ngữ/phân xử; không tự nhận ĐẠT EVALS VÒNG 1.",
+    "Chưa media/PDF/upload/Telegram; không gọi tác nhân khác.",
+    "Chỉ ghi nghe-b.md và nghe-b-report.json; runner tự tạo báo cáo trong .runtime/part-checks.",
+    "Cần reviewer độc lập đánh giá 7 cảnh báo ngữ pháp; nhận xét ở report là tự kiểm của người soạn."
+  ],
+  "generated_at": "2026-12-15T00:09:16.893576+00:00"
+}

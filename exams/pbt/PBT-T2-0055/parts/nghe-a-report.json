@@ -1,0 +1,47 @@
+{
+  "part": "nghe-a",
+  "da_soan": {"cau": "1–30", "so_cau": 30, "tep": "parts/nghe-a.md", "voice": 25, "hinh": 12},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0055 nghe-a",
+    "tung_nhom": "Đã kiểm ngay sau mỗi nhóm 1–2, 3–3, 4–8, 9–12, 13–16, 17–20, 21–22, 23–24, 25–26, 27–28, 29–30; sửa lỗi rồi kiểm lại trước nhóm kế tiếp.",
+    "final": {"exit_code": 0, "structure_errors": 0, "grammar_blockers": 0, "grammar_warnings": 4, "j1_suspicious_pairs": 0, "so_de_doi_chieu": 47, "de_dang_soan_song_song": 3},
+    "do_dai": "Đã chỉnh theo cả giới hạn nhóm và cột do_dai_muc_tieu. Final không còn ghi chú lệch bậc độ dài. Hai câu 23–24 giữ độ dài vừa theo khung dù câu 23 có mức khó dễ.",
+    "tu_ngoai_kho": ["1: 비옷", "2: 이쪽", "8: 내려놓다", "9: 이거", "10: 뛰어나오다", "12: 그거", "19: 그쪽", "27–28: 그곳", "29–30: 손짓"],
+    "xu_ly_tu_ngoai_kho": "Đều là từ thông dụng trong lời thoại, trong số lượng cho phép của từng nhóm; không có từ ngoài kho trong phương án sau sửa.",
+    "grammar_warning_review": [
+      {"cau": 20, "mau": "다고요", "quyet_dinh": "giữ", "ly_do": "Dạng nhắc lại thông tin nghe trước để hỏi xác nhận: 청소 순서를 정하기가 어렵다고요? Không có lỗi ngữ pháp."},
+      {"cau": "25–26", "mau": "는다는+거", "quyet_dinh": "giữ", "ly_do": "Cấu trúc danh hóa lời nhận định làm tân ngữ của 알다: 그치지 않는다는 걸 알았죠. Tự nhiên trong phỏng vấn."},
+      {"cau": 29, "mau": "을+개", "quyet_dinh": "giữ", "ly_do": "개 là danh từ con chó, đứng sau định ngữ 도울; không phải cấu trúc ngữ pháp lạ."}
+    ],
+    "tu_giai": "Đã đọc thử bốn phương án của từng câu; đối chiếu chủ thể, trình tự, số liệu và hành động cuối. Mỗi câu có một đáp án khớp, dòng Nhiễu giải thích riêng ba phương án. Các phương án chứa khái quát ở câu 30 bị bác bằng việc vẫn luyện tại nhà chủ."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "Dán túi áo mưa rách, chìa khóa đã cất",
+    "2": "Phân loại cốc, bát, khay ở quầy trả đồ ăn",
+    "3": "Số ngày ăn sáng trong tuần của 100 người đi làm",
+    "4": "Nhớ số xe sau khi mất túi",
+    "5": "Xin vắng nhóm nhạc do đau tay",
+    "6": "Đổi món cá giao nhầm sang món thịt đã gọi",
+    "7": "Điều chỉnh đầu khi chụp ảnh thẻ có kính",
+    "8": "Đợi người cầm hộp đóng cửa và giữ giấy",
+    "9": "Đưa vé xe có sẵn cho nhân viên",
+    "10": "Lấy khăn lớn lau tay nắm ướt",
+    "11": "Nộp hồ sơ câu lạc bộ vào hộp khi giáo viên vắng",
+    "12": "Đặt đồ hứng nước rỉ từ trần",
+    "13": "Mua bàn cũ, tự thuê xe đến lấy",
+    "14": "Lời nhắn đổi giờ giao quả sang chiều",
+    "15": "Tin chạy gia đình không tính thứ hạng",
+    "16": "Phỏng vấn người mới học làm bánh, ghi thời gian nướng",
+    "17": "Chọn chức năng món hàng theo nhu cầu sống",
+    "18": "Ghi bối cảnh để dùng lại biểu đạt tiếng Hàn",
+    "19": "Giữ thông cửa thoát ở hội trường",
+    "20": "Chia lịch vệ sinh theo ngày có mặt và số lần công bằng",
+    "21–22": "Gặp mặt người cùng nhà, giảm gánh chuẩn bị thức ăn",
+    "23–24": "Hướng dẫn hai nút nước nóng và thao tác dừng máy nước",
+    "25–26": "Phỏng vấn người sửa bút, tôn trọng phần chủ muốn giữ",
+    "27–28": "Thống nhất nơi báo chậm tài liệu trong lịch chia sẻ",
+    "29–30": "Phỏng vấn người huấn luyện chó hỗ trợ, dạy chủ giao tiếp và theo dõi sau bàn giao"
+  },
+  "limitations": ["Chưa thực hiện evals độc lập, giải mù hoặc reviewer.", "Không tạo media, không upload, không gửi Telegram.", "J1 là kiểm nghi ngờ bằng máy; không đọc đề cũ để đối chiếu thủ công."]
+}

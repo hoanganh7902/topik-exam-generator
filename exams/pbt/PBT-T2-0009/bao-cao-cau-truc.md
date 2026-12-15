@@ -1,0 +1,51 @@
+# Báo cáo cấu trúc: PBT-T2-0009
+
+Số câu đọc được: 104/104.
+
+## Lỗi
+
+(không có)
+
+## Ghi chú
+
+- câu 65 (Đọc 11): mức khó khung 'vừa', độ dài 94 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 66 (Đọc 12): mức khó khung 'dễ', độ dài 53 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 71 (Đọc 17): mức khó khung 'khó', độ dài 111 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 73 (Đọc 19): mức khó khung 'vừa', độ dài 143 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 75 (Đọc 21): mức khó khung 'khó', độ dài 148 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 1: 1/1 từ vượt trần cho phép: 그거(ngoài kho)
+- câu 2: 1/1 từ vượt trần cho phép: 너(ngoài kho)
+- câu 4: 1/1 từ vượt trần cho phép: 쿵쿵(ngoài kho)
+- câu 12: 1/2 từ vượt trần cho phép: 순하다(ngoài kho)
+- câu 27: 1/4 từ vượt trần cho phép: 너(ngoài kho)
+- câu 28: 1/4 từ vượt trần cho phép: 너(ngoài kho)
+- câu 33: 3/5 từ vượt trần cho phép: 번개(ngoài kho), 번쩍(ngoài kho), 알갱이(ngoài kho)
+- câu 34: 3/5 từ vượt trần cho phép: 번개(ngoài kho), 번쩍(ngoài kho), 알갱이(ngoài kho)
+- câu 39: 2/7 từ vượt trần cho phép: 문해(ngoài kho), 이분(ngoài kho)
+- câu 40: 2/7 từ vượt trần cho phép: 문해(ngoài kho), 이분(ngoài kho)
+- câu 41: 2/5 từ vượt trần cho phép: 풀잎(ngoài kho), 화석(ngoài kho)
+- câu 42: 2/5 từ vượt trần cho phép: 풀잎(ngoài kho), 화석(ngoài kho)
+- câu 43: 7/8 từ vượt trần cho phép: 껍데기(ngoài kho), 도망치다(ngoài kho), 뚜껑(ngoài kho), 문어(ngoài kho), 빨판(ngoài kho), 뿜다(ngoài kho), 색소(ngoài kho)
+- câu 44: 7/8 từ vượt trần cho phép: 껍데기(ngoài kho), 도망치다(ngoài kho), 뚜껑(ngoài kho), 문어(ngoài kho), 빨판(ngoài kho), 뿜다(ngoài kho), 색소(ngoài kho)
+- câu 47: 1/4 từ vượt trần cho phép: 일리(ngoài kho)
+- câu 48: 1/4 từ vượt trần cho phép: 일리(ngoài kho)
+- câu 49: 3/10 từ vượt trần cho phép: 마그마(ngoài kho), 암석(ngoài kho), 압력(ngoài kho)
+- câu 50: 3/10 từ vượt trần cho phép: 마그마(ngoài kho), 암석(ngoài kho), 압력(ngoài kho)
+- câu 59 (Đọc 5): 1/1 từ vượt trần cho phép: 체인(ngoài kho)
+- câu 63 (Đọc 9): 1/2 từ vượt trần cho phép: 김장(ngoài kho)
+- câu 70 (Đọc 16): 1/4 từ vượt trần cho phép: 가려내다(ngoài kho)
+- câu 73 (Đọc 19): 1/2 từ vượt trần cho phép: 멍하니(ngoài kho)
+- câu 74 (Đọc 20): 1/2 từ vượt trần cho phép: 멍하니(ngoài kho)
+- câu 81 (Đọc 27): 1/3 từ vượt trần cho phép: 반기다(ngoài kho)
+- câu 84 (Đọc 30): 1/6 từ vượt trần cho phép: 프린터(ngoài kho)
+- câu 85 (Đọc 31): 1/6 từ vượt trần cho phép: 습지(ngoài kho)
+- câu 90 (Đọc 36): 1/5 từ vượt trần cho phép: 낡다(ngoài kho)
+- câu 91 (Đọc 37): 1/5 từ vượt trần cho phép: 캐내다(ngoài kho)
+- câu 93 (Đọc 39): 1/6 từ vượt trần cho phép: 또렷하다(ngoài kho)
+- câu 95 (Đọc 41): 1/6 từ vượt trần cho phép: 악보(ngoài kho)
+- câu 96 (Đọc 42): 3/24 từ vượt trần cho phép: 낡다(ngoài kho), 이거(ngoài kho), 톱니(ngoài kho)
+- câu 97 (Đọc 43): 3/24 từ vượt trần cho phép: 낡다(ngoài kho), 이거(ngoài kho), 톱니(ngoài kho)
+- câu 98 (Đọc 44): 4/8 từ vượt trần cho phép: 그곳(ngoài kho), 낡다(ngoài kho), 쓸모(ngoài kho), 흉하다(ngoài kho)
+- câu 99 (Đọc 45): 4/8 từ vượt trần cho phép: 그곳(ngoài kho), 낡다(ngoài kho), 쓸모(ngoài kho), 흉하다(ngoài kho)
+- câu 100 (Đọc 46): 2/12 từ vượt trần cho phép: 땅속(ngoài kho), 비탈(ngoài kho)
+- câu 101 (Đọc 47): 2/12 từ vượt trần cho phép: 땅속(ngoài kho), 비탈(ngoài kho)

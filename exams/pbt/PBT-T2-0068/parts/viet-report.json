@@ -1,0 +1,24 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "structure_per_group": {"51-52": "0 lỗi, 0 ghi chú", "53-53": "0 lỗi, 0 ghi chú", "54-54": "0 lỗi, 0 ghi chú"},
+    "final_structure": "4 câu; 0 lỗi, 0 ghi chú",
+    "grammar": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+    "j1": "0 cặp nghi ngờ ở ngưỡng 0.45; đối chiếu 60 đề, gồm 3 đề đang soạn song song",
+    "sample_characters_including_spaces_and_punctuation": {"53": 230, "54": 632},
+    "manual": "51: yêu cầu gửi ảnh và xin phép đăng trực tuyến suy ra được từ văn cảnh; 52: so sánh trước/sau và giữ cùng độ khó; 53: mỗi năm tổng 100%, đủ ba phương tiện và hai nguyên nhân; 54: trả lời đủ hiện trạng, vấn đề và giải pháp; văn mẫu không chép nguyên đề"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư điện tử tìm ảnh phong cảnh cho bản tin khu phố; xin phép riêng trước khi đăng trực tuyến",
+    "52": "Đo hiệu quả học thao tác bằng so sánh thực hiện trước/sau với cùng độ khó",
+    "53": "Đồ thị cột ba phương tiện thăm người thân năm 2018/2025; tăng tuyến tàu và tăng phí đỗ xe",
+    "54": "Làm theo số đông khi lựa chọn: hiện trạng, hệ quả và xây dựng tiêu chí cá nhân"
+  },
+  "limitations": [
+    "Chưa thực hiện evals độc lập, chưa tạo hoặc kiểm media/PDF, chưa upload hoặc gửi Telegram theo phạm vi phân công.",
+    "J1 là kiểm máy ở ngưỡng 0.45, không chứng minh tuyệt đối không có tương đồng ngữ nghĩa.",
+    "Kiểm từ vựng toàn đề và evals thuộc bước điều phối tiếp theo."
+  ]
+}

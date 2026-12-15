@@ -1,0 +1,33 @@
+{
+  "da_kiem": [5, 70, 72, 75, 82, 83, 89, 90, 91, 92, 98, 99],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 75,
+      "muc": "CHẶN",
+      "mo_ta": "Câu `가장자리에 놓이는 조각에는 한쪽이 직선이므로` có quan hệ chủ-vị sai/không tự nhiên: với `조각에는`, không thể nói trực tiếp `한쪽이 직선이다` theo nghĩa một cạnh của mảnh ghép là đường thẳng.",
+      "sua": "Sửa thành `가장자리에 놓이는 조각은 한쪽 면이 직선이므로` hoặc `가장자리에 놓이는 조각에는 한쪽에 직선인 면이 있으므로`."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "D6",
+      "cau": 98,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Từ `모두` không tự nó làm lộ đáp án; phương án ④ sai dựa trên đối chiếu trực tiếp với câu `개인의 생각을 빠짐없이 옮긴 일기와는 다르다`, còn phương án ③ khớp đầy đủ với ý phải ghi căn cứ chọn điều kiện."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 98,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`( )에 들어갈 말로 가장 알맞은 것을 고르십시오.` là câu lệnh chuẩn, cố định của dạng câu TOPIK, không phải nội dung sáng tạo của giáo trình; diễn đạt lại sẽ làm sai quy tắc giữ nguyên câu lệnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 99,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ③ không sai chỉ vì có `모두` mà còn đảo hẳn luận điểm: văn bản phân biệt hồ sơ căn cứ với nhật ký ghi mọi ý nghĩ và khẳng định cần kiểm tra điều kiện mới. Vì vậy đáp án ④ vẫn được xác định bằng nội dung, không phải bằng dấu hiệu tuyệt đối."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

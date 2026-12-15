@@ -1,0 +1,32 @@
+{
+  "part": "nghe-b",
+  "da_soan": "10 nhóm, câu 31-50 (31-32 tranh luận, 33-34 bài giảng, 35-36 lời chào chính thức, 37-38 giáo dưỡng, 39-40 đối thoại chuyên đề, 41-42 bài giảng, 43-44 phim tài liệu, 45-46 bài giảng, 47-48 đối thoại chuyên đề, 49-50 bài giảng)",
+  "checks": {
+    "b5_check_structure nghe:31-50": "0 lỗi CHẶN; ghi chú: từ ngoài kho trong lời nghe (배차, 숯불, 주름, 어망, 어민, 그물, 항아리, 한동안...) nằm trong giới hạn cho phép của nhóm, không có từ ngoài kho ở phương án",
+    "b5_check_extra": "1 CHẶN C6 chỉ vì bản tạm thiếu câu 1-30 (không thuộc phần này); D6 độ dài đáp án sửa còn 3/20 câu đáp án dài nhất; còn cảnh báo J3 câu lệnh '들은 내용과 같은 것을' là câu lệnh chuẩn bắt buộc",
+    "b5_check_grammar": "0 CHẶN, 4 cảnh báo mẫu (려 하, 는 쪽, 었다는 분) chấp nhận",
+    "b1_da_dung kiem": "Không có đáp án trùng nhiều đề; đáp án khớp khung.tsv",
+    "b5_check_part (J1)": "0 cặp nghi ngờ (so với 51 đề, gồm 3 đề đang soạn song song)",
+    "b5_check_mo_ho": "không áp dụng (phần Nghe không có câu sắp xếp/chèn)"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31-32": "miễn phí xe buýt nội thị (giao thông)",
+    "33-34": "bãi triều và vai trò sinh thái (môi trường biển)",
+    "35-36": "lời chào khai trương xe buýt du lịch vòng quanh thành phố (du lịch)",
+    "37-38": "lịch sử bàn ủi (đồ gia dụng)",
+    "39-40": "rác thải đáy biển, lưới đánh cá bỏ lại (môi trường biển)",
+    "41-42": "du lịch quá tải và đời sống cư dân (du lịch)",
+    "43-44": "ga tàu nhỏ ngừng hoạt động thành thư viện (giao thông)",
+    "45-46": "mực nước biển dâng ở làng ven biển (môi trường biển)",
+    "47-48": "phụ phí vé máy bay giá rẻ (du lịch, giao thông)",
+    "49-50": "tủ lạnh và thay đổi ăn uống (lịch sử đồ gia dụng)"
+  },
+  "limitations": [
+    "Chưa chạy evals, giải mù, media; chưa nghe lại audio.",
+    "Câu 39 dài 263 chữ, sát cận trên khoảng 'vừa'; kiểm lại thời lượng ở bước gom.",
+    "Lời nghe câu 39-40 dùng 어망/어민/그물 (ngoài kho, trong giới hạn nhóm) nên phương án dùng cách nói thay thế như 쓰레기, 도구.",
+    "Hai nhóm 45-46 và 33-34 cùng thuộc môi trường biển, 39-40 cũng biển: ba góc nhìn khác nhau (sinh thái, rác, khí hậu); nếu b5_check_chu_de báo trùng thì đổi 45-46 sang chủ đề giao thông.",
+    "Nhiễu dạng 'phủ định hoàn toàn' đã tránh từ tuyệt đối ở phương án, nhưng vài nhiễu còn dùng 전체/오직 mức nhẹ."
+  ]
+}

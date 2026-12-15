@@ -1,0 +1,31 @@
+{
+  "part": "doc-a",
+  "da_soan": {"ma": "PBT-T2-0067", "cau": "55-79", "so_cau": 25, "file": "parts/doc-a.md", "thoi_diem_utc": "2026-12-12T01:18:31Z"},
+  "checks": {
+    "tung_nhom": "Đã chạy part-check ngay sau từng nhóm và sửa lỗi trước khi tiếp tục.",
+    "final_command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0067 doc-a --final",
+    "final_exit": 0,
+    "structure": {"loi": 0, "ghi_chu": 9},
+    "grammar": {"chan": 0, "canh_bao": 3, "quyet_dinh": [
+      {"cau": 62, "mau": "시+ᆯ+분", "ly_do": "움직여 주실 분: định ngữ tương lai có kính ngữ bổ nghĩa danh từ phụ thuộc 분, tuyển người sẽ giúp thử áo; đúng chức năng."},
+      {"cau": 67, "mau": "은+쪽", "ly_do": "처음 묶은 쪽: định ngữ quá khứ bổ nghĩa 쪽, phân biệt đầu đã buộc với đầu còn lại."},
+      {"cau": 77, "mau": "은+쪽", "ly_do": "앉은 쪽: phía chỗ nhân vật đang ngồi; dạng định ngữ diễn tả trạng thái sau hành động 앉다, phù hợp câu chuyện quá khứ."}
+    ]},
+    "mo_ho_cau_truc": "0 lỗi chắc chắn; đã tự thử từng hoán vị 67-69 và từng nhiễu điền 55-56,70-73,75. Tiền ngữ và trật tự giải thích riêng trong Nhiễu.",
+    "j1": {"nghi_ngo_cuoi": 0, "so_de_so_sanh": 59, "de_dang_soan": 3},
+    "tu_ngoai_kho_trong_han_muc": {"59": ["뚜껑"], "67": ["엮다"], "68": ["느슨"], "69": ["당기다"], "70": ["물방울", "박자", "손뼉"], "71": ["덮다", "촉촉"], "73": ["나란히", "늘어놓다"], "77": ["그곳"]},
+    "ghi_chu_64": "Đồ thị là loại nguồn cố định, không kéo dài văn xuôi để đạt mốc chữ. Độ khó nằm ở đối chiếu hai năm, bốn nhóm tuổi, tìm nhóm đứng đầu cả hai năm và phân biệt hiệu số với bội số; số liệu đầy đủ trong khối E."
+  },
+  "nghi_ngo_j1": [
+    {"cau": 56, "doi_chieu": "PBT-T2-0044 câu 55", "diem": 0.47, "quyet_dinh": "CÙNG Ý ở bản đầu, đã thay", "ly_do": "Cả hai đều đường/sàn trơn nên đi chậm; khác đuôi câu không đủ khác ý. Đã đổi hoàn toàn sang đọc sách chữ nhỏ và sử dụng kính; lần cuối không còn cặp nghi ngờ."}
+  ],
+  "chu_de": {
+    "55": "눈이 오자마자 창문 닫기", "56": "작은 글씨와 안경 사용 권고", "57": "책을 볼 때마다 늦도록 읽기", "58": "부탁을 도와줄 수밖에 없는 상황",
+    "59": "양념통 광고", "60": "옷 구멍을 덮는 수선용 천 광고", "61": "기타 보호용 가방 광고", "62": "새 옷의 맞음새 확인을 위한 착용 모델 모집",
+    "63": "화분 교환 모임", "64": "연령별 공예 활동 시간의 두 해 비교", "65": "밤에도 이용하는 유리병 반납 기계", "66": "옷 접기와 말기를 비교하는 짐 싸기 수업",
+    "67": "풀 고리 엮기", "68": "전구 고장으로 오해한 전선 접촉 문제", "69": "옷소매의 실을 당겨 천이 모인 경험",
+    "70": "빗소리 사이 시간 간격 듣기", "71": "마른 잎 덮기로 흙의 수분 유지", "72": "그림자로 춤 동작의 형태 관찰",
+    "73-74": "긴 기간의 사진 비교로 마당 나무 성장 관찰", "75-76": "도구 나누기가 경험과 대화를 이끌어 내는 의미", "77-78": "이사 전날 막차에서 동네를 충분히 보지 못한 아쉬움", "79": "폐업한 인쇄소의 주민 사랑방 전환"
+  },
+  "limitations": ["정식 독립 풀이 및 원어민 evals는 수행하지 않았다.", "미디어 생성, PDF, 업로드, Telegram은 수행하지 않았다.", "J1은 기계 유사도 검사이며 독립 내용 검토를 대신하지 않는다.", "본 부분 파일과 JSON 보고서만 작성했으며 공용 de-nhap.md와 khung.tsv는 수정하지 않았다."]
+}

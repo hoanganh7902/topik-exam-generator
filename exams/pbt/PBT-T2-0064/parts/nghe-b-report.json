@@ -1,0 +1,37 @@
+{
+  "part": "nghe-b",
+  "da_soan": [31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],
+  "checks": {
+    "checked_at": "2026-12-12T06:07:10+07:00",
+    "group_structure": "Đã chạy scheduled_runner.py part-check ngay sau từng nhóm và sửa hết lỗi trước nhóm sau.",
+    "final_structure": "0 lỗi; 14 ghi chú từ ngoài kho trong lời nghe, tất cả trong hạn mức. Không có từ ngoài kho trong phương án.",
+    "hangul_lengths": {"31-32":222,"33-34":254,"35-36":275,"37-38":254,"39-40":251,"41-42":278,"43-44":292,"45-46":247,"47-48":288,"49-50":300},
+    "target_lengths": "Cả 10 khối VOICE đúng khoảng do_dai_muc_tieu của khung.",
+    "grammar": "0 CHẶN, 5 CẢNH BÁO nhận dạng mẫu: 35/36 지키려 합니다 là -(으)려 하다 chỉ ý định hợp lệ; 43/44 끊어지면 버렸습니다 là điều kiện -면 và động từ độc lập 버리다, không phải mẫu ngữ pháp mới; 48 포기하려 하고 있다 là -(으)려 하다 lồng -고 있다 trong nhiễu, hợp ngữ pháp nhưng trái nội dung.",
+    "manual": "Đã tự giải cả 20 câu, đối chiếu đáp án khung và từng nhiễu; mỗi câu chỉ một phương án phù hợp. Câu 39 có lời báo trước cụ thể về giải nghĩa một ký hiệu bằng đoạn biểu diễn. Tự rà trợ từ, chủ ngữ và mốc quá khứ; không có câu sắp xếp/chèn/điền.",
+    "final_exit": "1 do J1 nêu một cặp nghi ngờ cần đánh giá; không phải lỗi cấu trúc. Quyết định cặp ở nghi_ngo_j1."
+  },
+  "nghi_ngo_j1": [
+    {
+      "this_question":32,
+      "other_exam":"PBT-T2-0054",
+      "other_question":32,
+      "score":0.49,
+      "decision":"Chỉ trùng bề mặt, giữ",
+      "reason":"Cùng mẫu thái độ chấp nhận lo ngại rồi đề xuất giải pháp; đáp án gần nhau (0.86) nhưng nội dung chỉ 0.12. Đề này tranh luận lịch học sử dụng chân máy và đề xuất hướng dẫn khi mượn để không phải chờ một tháng. Cặp đối chiếu nói về lưu giữ âm thanh khó chịu của địa phương kèm bối cảnh. Khác tình huống, thông tin, đối tượng và giải pháp; không phải cùng ý theo tiêu chí đủ ba yếu tố. Chỉ đọc trích đoạn J1 do runner trả, không đọc đề hay reviewer khác."
+    }
+  ],
+  "chu_de": {
+    "31-32":"Chính sách giáo dục sử dụng và mượn chân máy ở câu lạc bộ quay phim",
+    "33-34":"Dạng sơ khai và giới hạn tư liệu về vật đánh dấu chỗ đọc sách",
+    "35-36":"Phát biểu khai mạc triển lãm bưu ảnh của cư dân",
+    "37-38":"Điều kiện trồng cây để rễ giữ đất ven sông",
+    "39-40":"Triển lãm ký hiệu ghi cử chỉ chỉ huy dàn nhạc",
+    "41-42":"Phân biệt cơ chế và chức năng của nếp nhăn đầu ngón tay khi ngâm nước",
+    "43-44":"Chim chọn và đan vật liệu làm tổ",
+    "45-46":"Rung động, vật liệu và âm thanh của vật quen thuộc",
+    "47-48":"Bố trí lối xem triển lãm để so sánh tác phẩm",
+    "49-50":"Giới thiệu cân bằng dấu sửa bản thảo cùng tác phẩm hoàn chỉnh"
+  },
+  "limitations": ["Chưa evals độc lập; báo cáo này là tự kiểm soạn, không thay reviewer.","Không tạo media, PDF, upload hay Telegram; không sửa de-nhap.md hoặc khung.tsv.","Không đọc đề thật, giáo trình, đề mẫu cũ hoặc bí mật."]
+}

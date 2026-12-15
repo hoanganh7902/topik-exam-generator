@@ -1,0 +1,528 @@
+{
+  "exam": "PBT-T2-0057",
+  "reviewer": "root actual image inspection",
+  "reviewed_at": "2026-12-11T13:30:48.931352+07:00",
+  "status": "PASS_VISUAL",
+  "source_sha256": "6e2186c2b64036028cd870a465d0428a8041ae9d8a2efac229833fb36c89c24a",
+  "images": [
+    {
+      "file": "1_1.png",
+      "sha256": "00452dbb73aac0a711d5ef0cbc24173f192c2768b7b9477820a4ad2f193cf92b",
+      "result": "PASS",
+      "note": "Correct①: male blue/female yellow carry wooden board toward left wall; table right."
+    },
+    {
+      "file": "1_2.png",
+      "sha256": "8b3c0ab5c2957f9cdea7b3673a83bd0eb2906e33869e59b6f42c936dbc76bd74",
+      "result": "PASS",
+      "note": "Sawing board on table, wrong action."
+    },
+    {
+      "file": "1_3.png",
+      "sha256": "f78ff4a51469e13938ebae8e47d0676315f0ab8567c5688f93ddf32662e2e685",
+      "result": "PASS",
+      "note": "Woman lifts alone, man arms crossed away; wrong subject."
+    },
+    {
+      "file": "1_4.png",
+      "sha256": "a504739f0a6bf09a8b76070665a070db1005163a00adceef1f35f29bc9f0496d",
+      "result": "PASS",
+      "note": "Two people lift metal pipe, wrong object."
+    },
+    {
+      "file": "2_1.png",
+      "sha256": "ed2f57652a39f877dcae5ca98826b5b9de3c1101a10977ca5bd60e9e92e4c8e4",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "2_2.png",
+      "sha256": "84dbf30b104938aed115c7dadfd0bacc2454cf53a37a824a92587f55d888df9c",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "2_3.png",
+      "sha256": "47fd8f3aba4ca84b5cc54d59cc47a159dc8a49612e508837707bde6fe300a605",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "2_4.png",
+      "sha256": "44060cc67a67fce2ebc82883f54015d85e73004c2591c56bd945fb083c146557",
+      "result": "PASS",
+      "note": "Correct④ woman folds umbrella outside; man and umbrella bin inside."
+    },
+    {
+      "file": "3_1.png",
+      "sha256": "3c46c034096943759b624b5d097e7eb53981ece3461dd74754e1de0b89960b1d",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "3_2.png",
+      "sha256": "7f8668417e3eab507aac10123f1cd14d03a426c5c242ed4a2dabdbc27e52b7e1",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "3_3.png",
+      "sha256": "9d072633577aa1a1fe9626e013bb5dbfeac1121114990f9aa9d9579b59b09679",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "3_4.png",
+      "sha256": "0e8871480d7ae27857a628d2c67b55a68f68e52a03a6b939ecca40be665a368f",
+      "result": "PASS",
+      "note": "Correct④ values35/30/20/15."
+    },
+    {
+      "file": "51_message.png",
+      "sha256": "e52e0eb159cae313c817bcc831b139cf4cce4e06722c68d1e8c413dd48a72917",
+      "result": "PASS",
+      "note": "Two complete atomic blanks and complete source message."
+    },
+    {
+      "file": "53_line.png",
+      "sha256": "b07407cd419cf4204a52c032afe261ca0b60476f415b218f9e9d66d80e66f411",
+      "result": "PASS",
+      "note": "2020/2022/2024 values1200/1800/3000 clearly labeled; supplied causes printed outside chart in PDF13."
+    },
+    {
+      "file": "59_quangcao.png",
+      "sha256": "83a42af39b4a1998559e8ad8cec6efa34ce3cb9c1be7be24be19481e626940c1",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "60_quangcao.png",
+      "sha256": "f97b9335e483a72bed1753b30e394c1e98908f42bae13f421cc84dd567157393",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "61_quangcao.png",
+      "sha256": "85c8e67736e13de4b310b6ab77817aeb72d52b6660a69772e08ef540b1317e13",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "62_thongbao.png",
+      "sha256": "397d25338160f5f3d913fa0d734c91b1d2e04b37d5f7723c3fa8beca470838bf",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "63_thongbao.png",
+      "sha256": "4b45d11e21de2cf5c7e15f0495742e3bc850b8da107de4f9b1307e18a1bff701",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    },
+    {
+      "file": "64_dothi.png",
+      "sha256": "8f3fcc9fba80f70bfbbbc4fea7dc2ef26bc2153dd939c2e262160e4ea6f40a63",
+      "result": "PASS",
+      "note": "Actually viewed: source text/data complete and readable; no incorrect answer cue."
+    }
+  ],
+  "pdf_pages": [
+    {
+      "pdf": "dap-an-doc.pdf",
+      "pdf_sha256": "5255699b4bcbc105c1f1543690c381be42e6bade10e6d1249ab757ffa6ed48e3",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/dap-an-doc/page-1.png",
+      "render_sha256": "289ad059c9e9f8673e9b281a41120432c35ac8ef8b8d83b22924132c61ae80af",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "2757ddcf95b94a17c74aa6b2a7c78c3256d77b7f30044b359bdbe08a423cf5a0",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/dap-an-nghe-viet/page-1.png",
+      "render_sha256": "fdef750983170f8675e7d54952554fef2f10e7e4f3345617b6066fda48d2f857",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "2757ddcf95b94a17c74aa6b2a7c78c3256d77b7f30044b359bdbe08a423cf5a0",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/dap-an-nghe-viet/page-2.png",
+      "render_sha256": "483fd42ec2124acf9bb63e5554af5ddb6e551ed1bca0a050da6e2c3e0313f2ce",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "2757ddcf95b94a17c74aa6b2a7c78c3256d77b7f30044b359bdbe08a423cf5a0",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/dap-an-nghe-viet/page-3.png",
+      "render_sha256": "b2f50809e10ab5e4dddecd03f363d64a97d9288a398a04aca544f839ef58c26e",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "2757ddcf95b94a17c74aa6b2a7c78c3256d77b7f30044b359bdbe08a423cf5a0",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/dap-an-nghe-viet/page-4.png",
+      "render_sha256": "6ccf1550662d67631528ff30f6630ab5e61a833633d26afc97a98a7b64320c36",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-01.png",
+      "render_sha256": "7d23a20db3629ba5962010342b930b75262aa5fe5532ad7c72e832424de8eede",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-02.png",
+      "render_sha256": "e3635421472f0addc8aea87cdd96fc352caa9992b8d0ae6c145cb099dd8f3c42",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-03.png",
+      "render_sha256": "38ef8aba4ac94960b5511b15242c19e6975254bbfc9660c146653261f7caba7e",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-04.png",
+      "render_sha256": "a10d30aa904b152bd490cc0352c39c31e8c679523fd95ace59eb4ead662ba4fa",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-05.png",
+      "render_sha256": "b1b49be69fce5e9393c3f4af5fb33f56b330df033621245097b70436783fbb1b",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-06.png",
+      "render_sha256": "0f68e23c4554557ea95d9ddf229716a990839ce40de19c0b0db8f7efdfb44fbd",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-07.png",
+      "render_sha256": "137a27a1c1fd6504bf62d6e605572a0b04b9b15784336fdc388389ba7e08b104",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-08.png",
+      "render_sha256": "dcd22945ef7ad7fb6bec8d4c4e9211ea6c7b99aa605ec9a198dab83f45b207f5",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-09.png",
+      "render_sha256": "dfc67b6ed40bc3a14aef02e1216f61dfb671d520545b1e1029607ed67d2c8d5f",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-10.png",
+      "render_sha256": "e2c6d6913154d9e465eb24007bb946a685f39b407b8383c729bbee3516f0f7ec",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 11,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-11.png",
+      "render_sha256": "061c6af0de59f505433cffd51756226c7a8a0039cd5c6d8fbcabe02dc48e7e77",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 12,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-12.png",
+      "render_sha256": "6802949b4873ceb38291f90037d40be050cbe6ac43fc0bbba41e2ee08548f015",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 13,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-13.png",
+      "render_sha256": "8bc36d90b1cbfed0c1d23058b7b4814d7ea1adf675036351cc9f845979445624",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "0cdd526162c5cf08bc3450e0259dfa8688b582fb32285113f6ddfe946a7e2912",
+      "page": 14,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-doc/page-14.png",
+      "render_sha256": "b7cbba0ad1d8f78d1339f5ba0604f3e2218ff5ed6ca958b42b075a52816c77c8",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-01.png",
+      "render_sha256": "3b2194bc28681d07a6e8aa901ada5b18d8140212f9c3f843c857fa43da0d4119",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-02.png",
+      "render_sha256": "8ce324335e496e666c372353cb53e51e7525eb5504a60d6ec0060b646883ac42",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-03.png",
+      "render_sha256": "efff1e8d250b00f346bf0e13a94f104e4d1c36632d8520cb7e306bcb670d80ac",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-04.png",
+      "render_sha256": "37b24fc36276d41253625cfa7b189469a1844ba4e0e6f0b72372945384ca30c3",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-05.png",
+      "render_sha256": "818d14291544d6e1fe5737e4bda8b558919b885b1014d6118b1e4a48bedb54ff",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-06.png",
+      "render_sha256": "37ed41d176a63f83133bf03e05e13697a7de68bd22e5a126fa9bb3832443d1ca",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-07.png",
+      "render_sha256": "58384f02b7aff83d72c8262a91c16d1c7f65ff07e785bb795680f27f32899c27",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-08.png",
+      "render_sha256": "6dfd74468df967b72141fc9a096d83c8b9151e4cb5f71fef15676a2befb4d74f",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-09.png",
+      "render_sha256": "741b500928a34de5b112f0b20bef5fcdd933acd16f3653719c80ea8054d5ca93",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-10.png",
+      "render_sha256": "cad3f84c6a8803980e6759a33c4bdb48ae6c2031bdbcb226cb270c2697e34837",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 11,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-11.png",
+      "render_sha256": "7b91aa9e65eda1e81dd9d41ace91e4192580e61cf1ac0033a579abfdeee99033",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 12,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-12.png",
+      "render_sha256": "f3c3ed4c77ef228a29aa22cf5f20721b021462b69a3e914c463fefcd214b14a1",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 13,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-13.png",
+      "render_sha256": "cbda386f59513b5080b9843a9783259bd42d792a2d5f10318c83da24fc8e4992",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "69f4a824665f26c9a684a01049c58a9c90810ca6aa4b5821ef5c9ccd150a2e67",
+      "page": 14,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/de-thi-nghe-viet/page-14.png",
+      "render_sha256": "952bac134a76009646c67ad3af21974a41b353af51d5a46ed527af95c9acc60d",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "4a0bb3b682c367625e315e675dd189c98a867aec287f93f1404f4e6996949444",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/script-nghe/page-1.png",
+      "render_sha256": "7d95de2d753ad4d481ff483b91d3ae204223e6e60a846edf62da2884fd05e1f5",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "4a0bb3b682c367625e315e675dd189c98a867aec287f93f1404f4e6996949444",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/script-nghe/page-2.png",
+      "render_sha256": "f16f4375b7720e0b5439352bdd1ff153c35edb4239f1266072573acd700986fb",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "4a0bb3b682c367625e315e675dd189c98a867aec287f93f1404f4e6996949444",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/script-nghe/page-3.png",
+      "render_sha256": "0233b1ef1a2659e465fc0cc0e45e210faf052284befbb21b807a8293de4ff99e",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "4a0bb3b682c367625e315e675dd189c98a867aec287f93f1404f4e6996949444",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/script-nghe/page-4.png",
+      "render_sha256": "ccf949f182d17d85dbea26c393d9e0ae0a15800e5ea8aa6223a19963faaac7af",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "4a0bb3b682c367625e315e675dd189c98a867aec287f93f1404f4e6996949444",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/script-nghe/page-5.png",
+      "render_sha256": "0306278d6cd876b136effd891f6763219a61efc186873d43e335cdb91de37e4d",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "4a0bb3b682c367625e315e675dd189c98a867aec287f93f1404f4e6996949444",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/script-nghe/page-6.png",
+      "render_sha256": "6e50cc07e5dde315cf108e3307f0ca7222b0d78026320327f725a16ffa5d69db",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "4a0bb3b682c367625e315e675dd189c98a867aec287f93f1404f4e6996949444",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/script-nghe/page-7.png",
+      "render_sha256": "78dbd6e1fb0d43a35256aca95e834434713844c18e2bc346559bf6bf3eb27169",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "4a0bb3b682c367625e315e675dd189c98a867aec287f93f1404f4e6996949444",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/script-nghe/page-8.png",
+      "render_sha256": "4e8a041315fc15b02562d60747c62b0d1210467148b95cc805e45ad56956334b",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "4a0bb3b682c367625e315e675dd189c98a867aec287f93f1404f4e6996949444",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0057/script-nghe/page-9.png",
+      "render_sha256": "242fa089f5cceaed4790a5e860fc8c37e6c06ae0d0448ea2df90b265c0ff6920",
+      "result": "PASS",
+      "note": "Actually viewed final rendered page; Korean, numbering, shared passages, figures and underlines readable; no clipping or answer leakage."
+    }
+  ],
+  "rejected_then_repaired": [
+    "q1 common scene overwritten by local scene; parser preserves shared scene without inheriting first-option action; all4 regenerated and re-viewed",
+    "M9 bold Writing command label leaked into PDF; parser accepts plain/bold labels, native b9PASS"
+  ],
+  "notes": [
+    "All20 final images and all42 final PDFpages actually viewed.",
+    "Apron/trouser details vary between q1options, shirt blue/yellow consistent; core subject/action/object preserved.",
+    "Writing51 duplicates passage above message image; readable and no answer leak.",
+    "Common listening passages repeat in script per question."
+  ],
+  "limitations": [
+    "M5: audio not listened by ear; M1–M3machine only.",
+    "U3: no learner outcome data."
+  ],
+  "api_verification": {
+    "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0057/vong2/api-verification.json",
+    "result": "PASS",
+    "cards": 104
+  }
+}

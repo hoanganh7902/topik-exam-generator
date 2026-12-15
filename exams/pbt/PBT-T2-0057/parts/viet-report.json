@@ -1,0 +1,28 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "part_check_tung_nhom": {
+      "51-51": "0 lỗi, 0 ghi chú",
+      "52-52": "0 lỗi, 0 ghi chú",
+      "53-53": "0 lỗi, 0 ghi chú",
+      "54-54": "0 lỗi, 0 ghi chú"
+    },
+    "part_check_final": "Đã chạy scheduled_runner.py part-check PBT-T2-0057 viet --final; exit 0; cấu trúc 0 lỗi, 0 ghi chú; ngữ pháp 0 CHẶN, 0 CẢNH BÁO, 0 ghi chú; J1 0 cặp nghi ngờ ở ngưỡng 0.45, đối chiếu 49 đề gồm 3 đề đang soạn song song.",
+    "do_dai_dap_an_mau": {"53": 244, "54": 616},
+    "don_vi_do_dai": "Ký tự bao gồm dấu cách và dấu câu; nối đoạn bằng một khoảng trắng, đếm bằng script.",
+    "tu_ra_noi_dung": "51: hỏi giờ đến và hứa đợi để hai người cùng mở giá trưng bày; 52: phát hiện chỗ chưa hiểu rồi khuyên tự diễn đạt; mỗi chỗ có mẫu và hai biến thể. 53: ba mốc 1200/1800/3000, 2.5 lần, hai nguyên nhân đều khớp tài liệu. 54: đủ ưu điểm, nhược điểm và ý kiến có lý do; không sao chép đoạn dẫn. Viết là tự luận nên không có phương án hoặc Nhiễu theo quy định riêng của design-guide."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Tin nhắn hỏi thời gian đến cùng chuẩn bị giá trưng bày tại sự kiện trao đổi đồ",
+    "52": "Diễn đạt kiến thức bằng lời mình để nhận ra phần chưa hiểu và củng cố liên hệ giữa khái niệm",
+    "53": "Đồ thị đường về số người đi bộ đi làm qua ba năm; cầu đi bộ và trợ cấp là nguyên nhân cho sẵn",
+    "54": "Hai mặt của mục tiêu cụ thể; dùng mục tiêu linh hoạt và coi trọng quá trình"
+  },
+  "limitations": [
+    "Chưa evals; chưa giải mù hoặc duyệt bản ngữ độc lập.",
+    "Chưa tạo hoặc kiểm trực quan media/PDF, chưa upload, chưa Telegram.",
+    "Không đọc đề cũ, giáo trình, đề thật hay kết quả reviewer đề khác. J1 là kết quả công cụ, không thay thế duyệt nội dung độc lập."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+ "da_kiem": [
+  42,
+  51,
+  52,
+  56,
+  66,
+  72,
+  77,
+  78,
+  79,
+  82,
+  83,
+  89,
+  90,
+  92,
+  93,
+  98,
+  99,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 51,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Chỗ trống ㉡ \"출발 당일에는 역 창구에 직접 (   ㉡   ).\" có nhiều đáp án hợp lý ngoài danh sách chấp nhận (문의해 주시기 바랍니다 ; 방문해 주시기 바랍니다 ; 문의하십시오), ví dụ \"직접 변경해 주시기 바랍니다\", \"직접 신청해 주시기 바랍니다\", \"직접 환불받으시기 바랍니다\"; câu sau \"당일 변경 시에는 수수료가 있습니다\" còn gợi ý thao tác đổi vé tại quầy.",
+   "sua": "Mở rộng danh sách Chấp nhận cho ㉡ (변경해/신청해/환불받으시기 바랍니다...) hoặc sửa câu để ý duy nhất, ví dụ \"출발 당일에는 역 창구에 직접 (㉡). 안내 직원이 도와 드립니다.\" hoặc đổi thành chỗ trống chỉ hợp với 문의."
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 56,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Ba nhiễu ① \"준비했려고\", ② \"준비했면\", ④ \"준비했자마자\" đều sai hình thức khi gắn sau -았/었 (cần 했으면, không thể -았려고/-았자마자), nên loại được chỉ bằng ngữ pháp, không cần xét nghĩa; ② \"했면\" còn là dạng viết sai.",
+   "sua": "Nếu muốn nhiễu tốt hơn: dùng các vĩ tố gắn được sau 했 như -는데 / -기 때문에 / -고도, hoặc đặt chỗ trống ở dạng gốc (\"열심히 준비( ) 시험에...\" không hợp). Chỉ là ghi chú, không chặn."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 66,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Đáp án ④ \"저녁 여섯 시 이후에는 입장료를 내지 않는다\" bỏ giới hạn \"이 기간에는\" (chỉ trong mười ngày lá đỏ); nghĩa rộng hơn bài, người đọc kỹ có thể thấy thiếu chính xác dù vẫn là phương án duy nhất đúng.",
+   "sua": "Thêm giới hạn: \"단풍이 드는 기간에는 저녁 여섯 시 이후에 입장료를 내지 않는다.\""
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 78,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Nhiễu ③ \"예전에는 하루에 기차가 열 번이나 서 있었다\": \"기차가 서 있었다\" nghe gượng (đoạn văn dùng \"서지 않았다\" = dừng lại).",
+   "sua": "\"예전에는 하루에 기차가 열 번이나 섰다\" hoặc \"열 번이나 있었다\"."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 92,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "giải độc lập khớp đáp án nhưng người giải thấy có phương án thứ hai cũng đúng được. Phương án 2 (phạt thêm phí) cũng có căn cứ trong bài, nhưng câu kết nhấn vào thái độ quan tâm người khác nên chọn 4.",
+   "sua": "làm phương án sai rõ hơn hoặc bổ sung căn cứ cho đáp án đúng"
+  }
+ ],
+ "quyet_dinh": []
+}

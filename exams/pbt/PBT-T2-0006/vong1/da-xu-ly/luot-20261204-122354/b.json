@@ -1,0 +1,17 @@
+{
+  "da_kiem": [55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104],
+  "loi": [
+    {"ma_muc":"A3","cau":70,"muc":"CẢNH BÁO","mo_ta":"Ba phương án sai ①②③ đều kết thúc bằng dạng nhượng bộ (\"-라고 해도\", \"-라도\", \"-일이라도\") còn đáp án ④ \"한마디로도\" có dạng khác hẳn, nên đoán đúng được nhờ hình thức. Sau \"사소해 보이지만\" thì ①②③ lại thành hai lần nhượng bộ liền nhau, nghe gượng.","sua":"Cho bốn phương án cùng một dạng cuối, ví dụ ④ \"얼굴을 보며 짧게 건네는 한마디라도\" và ①②③ cùng đuôi \"-라도\" nhưng nội dung phải sai rõ vì mâu thuẫn \"낯선 사람\" / \"가볍게\"."},
+    {"ma_muc":"A2","cau":77,"muc":"CẢNH BÁO","mo_ta":"Ngay trước chỗ gạch chân có câu \"예전보다 걸음이 느려지신 것 같았다\", rồi \"아무 말도 하지 못하고 아버지의 손만 꼭 잡았다\". Phương án ④ \"걱정스럽다\" bảo vệ được khá chắc, nên ① 반갑다 và ④ cùng hợp lý.","sua":"Bỏ câu \"예전보다 걸음이 느려지신 것 같았다\" hoặc thêm chi tiết nghiêng rõ về niềm vui (ví dụ \"눈물이 날 만큼\" + nụ cười), và/hoặc đổi ④ sang cảm xúc sai rõ hơn như \"귀찮다\"."},
+    {"ma_muc":"D7","cau":89,"muc":"CẢNH BÁO","mo_ta":"Cùng ý với câu 71: người chụp ảnh quá nhiều thì không thấy cảnh trước mắt, nên đặt máy xuống để cảm nhận (câu 71: \"카메라를 잠시 치우고 천천히 둘러보는 것도 좋다\"; câu 89: \"찍는 데 정신이 팔려 눈앞의 풍경과 사람을 제대로 보지 못한다\"). Làm xong 71 thì biết đáp án ① của 89.","sua":"Đổi chủ đề đoạn 89 sang việc khác (ví dụ thói quen đọc, di chuyển, ăn uống) hoặc đổi đoạn 71 sang chủ đề khác, giữ nguyên cấu trúc đáp án."},
+    {"ma_muc":"D7","cau":92,"muc":"CẢNH BÁO","mo_ta":"Cùng chủ đề viết nhật ký giúp hiểu mình như câu 73–74 (74 ③ \"일기를 쓰면 자신의 마음을 돌아보고\" và 92 ② \"일기를 쓰면 자신을 이해하는 데 도움이 된다\"). Đọc một đoạn là đoán được đáp án đoạn kia.","sua":"Đổi chủ đề đoạn 92 (ví dụ thói quen đi bộ, đọc sách mỗi ngày) hoặc đổi đoạn 73–74; giữ nguyên dạng câu hỏi chủ đề."},
+    {"ma_muc":"A7","cau":74,"muc":"GHI CHÚ","mo_ta":"Câu cuối \"십 분의 기록이 마음을 편안하게 해 준다\" xuất hiện đột ngột, \"십 분\" chưa được nói ở đâu trong đoạn. Nhãn nhiễu ② còn ghi \"하루 십 분\" mà đoạn không có \"하루\".","sua":"Bỏ câu đó hoặc đổi thành câu kết khớp mạch, và sửa lại ghi chú nhiễu ②."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"B5","cau":85,"quyet_dinh":"chấp nhận","ly_do":"\"틀린 음\" là danh từ 음 (âm, nốt) đi với định ngữ 틀린, không phải mẫu 'ㄴ+음'. Mẫu là báo động giả, không có ngữ pháp vượt cấp."},
+    {"ma_muc":"D5","cau":86,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. Ba nhiễu cùng kiểu trái nội dung (C3) nhưng mỗi nhiễu sai ở một dữ kiện khác nhau (손질, 생강, 몸 상태), đều xác định được từ bài. Không có phương án thứ hai bảo vệ được."},
+    {"ma_muc":"B5","cau":96,"quyet_dinh":"chấp nhận","ly_do":"\"앉던 분\" là -던 (hồi tưởng) cộng danh từ 분, mẫu thường gặp ở cấp 3–6 trong văn truyện. Hợp trình độ TOPIK II."},
+    {"ma_muc":"B5","cau":97,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn văn với câu 96, \"앉던 분\" hợp trình độ cấp 3–6, không cần sửa."}
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

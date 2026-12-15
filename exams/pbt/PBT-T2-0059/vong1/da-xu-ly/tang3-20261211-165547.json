@@ -1,0 +1,218 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J3",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh '들은 내용과 같은 것을 고르십시오.' là câu lệnh cố định, phải giữ nguyên văn (design-guide/pbt/chung.md mục 1 và 7); đổi thành tình huống khác là vi phạm quy định. Đáp án ① khớp lời người nữ, các nhiễu sai xác định được. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định theo chung.md mục 1 và 7. Đáp án ② khớp lời nam (đồng ý phòng nhìn ra vườn); nhiễu ①③④ đều trái lời hội thoại. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ③ nói trực tiếp về phí tour dùng sửa thư viện; nhiễu đổi số người, thời gian, và trái nội dung rõ. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ① khớp lời nữ nhận chuẩn bị sticker; nhiễu sai xác định được. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ② khớp lời nam về phí sửa gần bằng giá mới; nhiễu ①③④ sai rõ theo lời. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ② khớp nguyên ý 흙 속의 작은 생물이 물질을 분해; nhiễu ①③④ trái nội dung. Nhãn nhiễu ④ ghi C1 nhưng thực chất là C3, không ảnh hưởng đáp án. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ② khớp lời: vé mua ở 안내소 và máy tại trạm; nhiễu ①③④ đều trái lời. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ④ khớp lời: nhờ thiết bị điều nhiệt mà chọn được nhiệt theo vải; nhiễu ①③ trái nội dung, ② suy diễn sai. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ④ khớp lời: 항구 근처에서 서른 톤 가까이 모았다; nhiễu ①②③ trái lời rõ. (A)"
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Trong bản nháp tôi đọc, câu 54 là đề về hạn chế điện thoại trong giờ học (ba ý: lợi ích, vấn đề, cách vận hành), không nêu tình huống du lịch đông khách hay bố cục ý của câu 41–42, nên không có lộ đáp án. Gói trích câu 54 về du lịch không khớp bản nháp hiện tại; xem ghi chú chung về phiên bản. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ① khớp lời: khách tập trung thì cư dân bất tiện; nhiễu ②③④ đều trái hoặc suy diễn sai. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ③ khớp lời: thay đổi nhỏ vẫn làm ngập đất rộng ở bờ bằng phẳng; nhiễu ①②④ trái số liệu hoặc suy diễn sai. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ③ khớp đề nghị hiển thị giá gồm hành lý và chỗ ngồi ngay từ đầu; nhiễu ①②④ trái lời rõ. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 48,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Bản nháp hiện tại ở câu 47 là '당황한 분이 많습니다' (-(으)ㄴ 분, cấp thấp, không vượt trần), không có mẫu '었다는 분' như gói nêu; gói trích '샀다가' trong khi bản nháp là '샀는데'. Ngữ pháp hợp cấp 3–6 nên chấp nhận. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh cố định (chung.md mục 1, 7). Đáp án ③ khớp lời: tủ lạnh làm giảm số lần đi chợ; nhiễu ①②④ trái nội dung hoặc đảo thứ tự, sai xác định được. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ trùng câu lệnh chuẩn '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.' là mẫu bắt buộc của dạng bài TOPIK II, không thể diễn đạt khác; đoạn văn và phương án là nội dung mới, không chép giáo trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ trùng câu lệnh chuẩn '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.', dạng câu lệnh cố định của đề thi; đoạn văn về xe tự lái và các phương án là nội dung tự soạn. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-11",
+  "ket_luan": "đạt"
+ }
+}

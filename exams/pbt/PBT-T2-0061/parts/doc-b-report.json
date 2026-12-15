@@ -1,0 +1,42 @@
+{
+  "part": "doc-b",
+  "da_soan": "Đọc 26-50 = câu phẳng 80-104 (Nhóm 80–81, 82–85, 86–88, 89–92, 93–95, 96–97, 98–99, 100–101, 102–104); đáp án, mức khó, độ dài theo khung.tsv",
+  "checks": {
+    "b5_check_structure doc:26-50": "0 lỗi, 12 ghi chú (từ ngoài kho trong giới hạn; câu 87 độ dài 160 thuộc khoảng 'vừa' nhưng ghi chú theo chia khoảng khác, không phải lỗi)",
+    "b5_check_extra": "0 CHẶN thuộc phần này (1 CHẶN C6 chỉ do thiếu câu 55-79 vì kiểm bản tạm chỉ có doc-b); 2 cảnh báo J3 là câu lệnh chuẩn ( )에 들어갈 말로...",
+    "b5_check_grammar": "0 CHẶN, 0 cảnh báo",
+    "b1_da_dung kiem": "không có đáp án trùng từ 2 đề trở lên cùng nhóm",
+    "b5_check_part (J1)": "0 cặp nghi ngờ (so với 53 đề, gồm 5 đề đang soạn song song)",
+    "b5_check_mo_ho": "không có lỗi chắc chắn; đã tự giải lại câu chèn 93-95 (thử từng vị trí nhiễu, ghi lý do trong dòng Nhiễu)",
+    "do_dai": "đếm bằng script: 80=19, 81=19, 82=129, 83=146, 84=154, 85=125, 86=163, 87=160, 88=179, 89=180, 90=170, 91=152, 92=176, 93=202, 94=210, 95=196, 96-97=444, 98-99=301, 100-101=321, 102-104=369 chữ Hàn; đều đúng mức mục tiêu của khung"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "chợ đêm và cửa hàng lân cận (kinh tế vùng, tiêu đề)",
+    "81": "hóa đơn điện tử (mua sắm, dịch vụ, tiêu đề)",
+    "82": "trả góp bằng thẻ và lãi (tài chính cá nhân)",
+    "83": "cập nhật ứng dụng và bảo mật (công nghệ đời thường)",
+    "84": "chi nhánh ngân hàng đóng cửa và điểm giao dịch lưu động ở vùng giảm dân số",
+    "85": "giấy bảo hành đồ điện gia dụng",
+    "86": "cửa hàng chung của làng đảo từ nhà trống (kinh tế vùng)",
+    "87": "ứng dụng gộp điểm thưởng nhiều cửa hàng",
+    "88": "giá theo đơn vị trên nhãn ở siêu thị",
+    "89": "thứ tự trả nợ theo lãi suất",
+    "90": "gợi ý của ứng dụng mua sắm và việc tự so sánh",
+    "91": "khu phố đại học phụ thuộc một nhóm khách",
+    "92": "câu chữ thúc ép mua hàng và việc kiểm tra nhu cầu",
+    "93": "tủ nhận hàng không người trực ở chung cư (câu chèn)",
+    "94": "xe buýt gọi theo điện thoại ở huyện vắng dân (câu chèn)",
+    "95": "bài giới thiệu sách về sổ sách của tiệm bánh nhỏ (câu chèn, văn phê bình)",
+    "96-97": "tiểu thuyết ngắn: thợ chìa khóa và ngăn kéo cũ của một khách trẻ",
+    "98-99": "thành phố phụ thuộc một nhà máy và đa dạng hóa ngành (kinh tế vùng, nghị luận)",
+    "100-101": "độ tin cậy của đánh giá sản phẩm trực tuyến (mua sắm, nghị luận)",
+    "102-104": "xem yêu cầu thông tin khi đồng ý điều khoản ứng dụng (công nghệ đời thường, nghị luận)"
+  },
+  "limitations": [
+    "Từ ngoài kho (trong giới hạn của nhóm, không nằm ở chỗ trống hay phương án): 버전, 알림, 업데이트, 점포, 운영비, 장부, 재료비, 군청, 가격표, 낡다, 자물쇠, 쇳가루, 약관, 훑어보다, 구매자, 별점, 가려내다.",
+    "Chưa kiểm cùng Nghe/Viết/Đọc A của đề (chỉ kiểm riêng phần Đọc B trong thư mục tạm); chưa chạy b5_check_chu_de toàn đề. Các nhóm 82-85 (thẻ trả góp, giấy bảo hành) và 93 (tủ nhận hàng) có thể gần chủ đề dịch vụ ở Nghe A/Đọc A: cần so khi gộp.",
+    "Câu chèn 94 và 95 có nhiễu ㉢/㉣ hơi mềm hơn (chèn vào được về nghĩa chung nhưng đứt tiền ngữ hoặc đảo mạch); cần người giải độc lập xác nhận chỉ một đáp án.",
+    "Không có hình/âm thanh trong phần này; không chạy evals; chưa upload."
+  ]
+}

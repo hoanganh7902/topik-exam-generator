@@ -1,0 +1,41 @@
+{
+  "part": "doc-b",
+  "da_soan": "Câu 80-104 (Đọc 26-50), 9 nhóm: 80-81, 82-85, 86-88, 89-92, 93-95, 96-97, 98-99, 100-101, 102-104; đáp án đúng khớp khung.tsv",
+  "checks": {
+    "b5_check_structure (doc:26-50, bản sao /tmp/doc-b-0063)": "0 lỗi, 13 ghi chú (từ ngoài kho trong giới hạn nhóm)",
+    "b5_check_extra": "0 CHẶN thuộc phần này; CHẶN C6 duy nhất do bản sao tạm thiếu Đọc 1-25 (phần doc-a) nên không tính; 2 CẢNH BÁO J3 do câu lệnh chuẩn '( )에 들어갈 말로...' (bắt buộc giữ nguyên văn); đã sửa B4 từ khóa 계획/함께",
+    "b5_check_grammar": "0 CHẶN, 0 cảnh báo sau khi sửa",
+    "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ J1",
+    "b5_check_mo_ho": "0 lỗi chắc chắn; đã tự giải 93-95 từng vị trí, mỗi nhiễu có lý do trong dòng Nhiễu"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "quán của người trẻ vào cửa hàng trống (xã hội địa phương)",
+    "81": "mùa mưa dài và tủ gửi ô ở tàu điện",
+    "82": "độ sáng và hướng chiếu đèn đường",
+    "83": "cách ghi chép sau khi đọc sách",
+    "84": "định giá đồ cũ",
+    "85": "nghỉ giải lao khi ôn thi",
+    "86": "chỗ đỗ xe chung cư (ban ngày mở cho xe khách)",
+    "87": "phông chữ sách thiếu nhi",
+    "88": "ống nước nứt vào mùa đông ở hội quán",
+    "89": "dịch thuật và ngữ cảnh",
+    "90": "lối dốc: thiết kế cho nhiều đối tượng",
+    "91": "dịch vụ gợi ý nội dung và tầm nhìn hẹp",
+    "92": "nghe tai nghe âm lượng lớn",
+    "93": "cốc dùng nhiều lần ở lễ hội địa phương",
+    "94": "chim di cư",
+    "95": "bình luận tiểu thuyết (ký ức và thư cũ)",
+    "96-97": "tiểu thuyết: giáo viên và học sinh duy nhất ở trường làng, chuyện chim di cư vẽ trong vở",
+    "98-99": "lịch trình kín và khoảng trống dự phòng",
+    "100-101": "biển báo công cộng: nêu lý do thay vì chỉ cấm",
+    "102-104": "nhựa phân hủy sinh học: điều kiện phân hủy và hướng dẫn thải"
+  },
+  "limitations": [
+    "Chưa chạy b5_check_chu_de toàn đề vì thiếu các phần khác; chủ đề Đọc B cố ý tránh các chủ đề liệt kê (phòng sinh hoạt chung, phương ngữ, tình nguyện, nông nghiệp đô thị, thơ, thiết kế nhà ở, sửa sách/nhà cũ, ngân hàng thời gian, tục ngữ). Câu 94 và 96-97 cùng nhắc chim di cư (khác bối cảnh: giải thích khoa học vs chi tiết truyện); nếu evals J1/trùng chủ đề báo thì đổi 94.",
+    "Một số từ ngoài kho (경사로, 유모차, 휠체어, 수도관, 이음매, 연구진, 완충, 조급...) nằm trong đoạn văn, không nằm ở phương án, trong giới hạn từng nhóm.",
+    "Câu 98 có 2 từ ngoài kho (완충, 조급) trong 8 cho phép.",
+    "Chưa có evals; chưa kiểm bằng người ở bước chèn/sắp xếp ngoài tự giải."
+  ]
+}

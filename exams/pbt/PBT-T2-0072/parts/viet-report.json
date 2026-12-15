@@ -1,0 +1,446 @@
+{
+  "part": "viet",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "nhom": {
+      "51-51": "0 lỗi, 0 ghi chú",
+      "52-52": "0 lỗi, 0 ghi chú",
+      "53-53": "0 lỗi, 0 ghi chú",
+      "54-54": "0 lỗi, 0 ghi chú sau sửa độ dài"
+    },
+    "final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0072 viet --final",
+      "structure": "4 câu, 0 lỗi, 0 ghi chú",
+      "grammar": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+      "j1": "0 cặp nghi ngờ; so với 64 đề, gồm 3 đề đang soạn song song"
+    },
+    "ky_tu_mau": {
+      "53": 257,
+      "54": 626
+    },
+    "tu_vung": {
+      "method": "Đối chiếu 224 mục từ do người soạn tách thủ công với vocab_final.tsv bằng JavaScript; đọc KRDICT nội bộ theo cả mục từ và id, chỉ trích nghĩa/cấp/link, không đọc ví dụ.",
+      "automatic_scan": "Runner b5_check_structure bỏ qua từ vựng cho Viết; không tuyên bố đã quét hình thái tự động.",
+      "grade_note": "초급/중급/고급 chỉ là phân loại KRDICT, không quy đổi exact TOPIK 1–6.",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "새롭다",
+          "id": "29029",
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=29029",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "지금까지의 것과 다르거나 있은 적이 없다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "mới",
+                  "giai_nghia": "Khác với cái trước giờ hoặc chưa từng có."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "기증하다",
+          "id": "38019",
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38019",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "남을 위해 자신의 물품이나 재산, 장기 등을 대가 없이 주다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "hiến tặng, biếu tặng, cho tặng",
+                  "giai_nghia": "Cho người khác nội tạng, tài sản hay đồ vật của mình mà không đòi hỏi gì."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "운반하다",
+          "id": "68924",
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=68924",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "물건 등을 옮겨 나르다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "vận chuyển, vận tải, chở ",
+                  "giai_nghia": "Di chuyển và chở đồ vật đi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "쉽다",
+          "id": "66314",
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66314",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "하기에 힘들거나 어렵지 않다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "dễ",
+                  "giai_nghia": "Không vất vả hay khó làm."
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "tieng_Han": "가능성이 많다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "dễ dàng",
+                  "giai_nghia": "Có nhiều khả năng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "자연스럽다",
+          "id": "69512",
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69512",
+          "nghia": [
+            {
+              "id": "3",
+              "tieng_Han": "힘들이거나 애쓰지 않고 저절로 된 듯하다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "tự nhiên ",
+                  "giai_nghia": "Không vất vả hay ráng sức mà tự dưng đạt được. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "공구",
+          "id": "22609",
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22609",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "톱, 망치, 송곳 등 물건을 만들거나 고치는 데에 쓰는 기구나 도구.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "công cụ",
+                  "giai_nghia": "Dụng cụ hay đồ dùng dùng trong việc sửa chữa hoặc làm đồ đạc như búa, cưa, mũi khoan v.v..."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "이렇다",
+          "id": "71157",
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71157",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "상태, 모양, 성질 등이 이와 같다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "như thế này",
+                  "giai_nghia": "Trạng thái, hình dạng, tính chất… giống như điều này."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "전반적",
+          "id": "25299",
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=25299",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "어떤 일이나 분야 전체에 걸치는 것.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "tính toàn bộ",
+                  "giai_nghia": "Sự đi qua toàn bộ lĩnh vực hay việc nào đó."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "가깝다",
+          "id": "65200",
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65200",
+          "nghia": [
+            {
+              "id": "2",
+              "tieng_Han": "서로 친하다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "gần gũi",
+                  "giai_nghia": "Thân nhau."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "이기적",
+          "id": "71612",
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71612",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "자신의 이익만을 생각하는 것.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "sự ích kỷ, tính ích kỷ",
+                  "giai_nghia": "Việc chỉ nghĩ đến lợi ích của bản thân."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "때문",
+          "id": "64555",
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64555",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "어떤 일의 원인이나 이유.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "tại vì, vì",
+                  "giai_nghia": "Lí do hay nguyên nhân của sự việc nào đó."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "수락하다",
+          "id": "64943",
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64943",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "요구를 받아들이다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "ưng thuận, chấp nhận, đồng ý ",
+                  "giai_nghia": "Tiếp nhận yêu cầu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "불가능하다",
+          "id": "71048",
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71048",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "할 수 없거나 될 수 없다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "bất khả thi, không thể",
+                  "giai_nghia": "Không thể làm được hoặc không thể trở thành."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "구체적",
+          "id": "60098",
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60098",
+          "nghia": [
+            {
+              "id": "2",
+              "tieng_Han": "실제적이고 자세한 것.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "tính cụ thể",
+                  "giai_nghia": "Cái chi tiết và mang tính thực tế."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "캠핑",
+          "id": "83129",
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83129",
+          "nghia": [
+            {
+              "id": "1",
+              "tieng_Han": "산이나 들 또는 바닷가 등에서 텐트를 치고 생활함. 또는 그런 생활.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "sự cắm trại",
+                  "giai_nghia": " Việc dựng lều, trại và sinh hoạt tạm thời ở bờ biển, núi hay cánh đồng. Hoặc sinh hoạt như thế."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "어리다",
+          "id": "74176",
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74176",
+          "nghia": [
+            {
+              "id": "3",
+              "tieng_Han": "동물이나 식물 등이 난 지 얼마 되지 않아 작고 약하다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "nhỏ",
+                  "giai_nghia": "Động vật hay thực vật... sinh ra chưa được bao lâu nên còn nhỏ và yếu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "센터",
+          "id": "74826",
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74826",
+          "nghia": [
+            {
+              "id": "3",
+              "tieng_Han": "어떤 일을 담당하는 곳.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "trung tâm",
+                  "giai_nghia": "Nơi phụ trách việc nào đó."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "모르다",
+          "id": "29712",
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=29712",
+          "nghia": [
+            {
+              "id": "5",
+              "tieng_Han": "확실하지 않은 내용을 추측하거나 짐작하여 말하다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "không biết nữa",
+                  "giai_nghia": "Suy đoán hoặc cân nhắc và nói về nội dung không chắc chắn."
+                }
+              ]
+            },
+            {
+              "id": "8",
+              "tieng_Han": "의식하지 못하는 중에 저절로 어떤 행동이나 말을 하다.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "không hay biết",
+                  "giai_nghia": "Tự hành động hay nói năng trong lúc không ý thức được."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tu_tieng_Han": "누구",
+          "id": "62078",
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62078",
+          "nghia": [
+            {
+              "id": "2",
+              "tieng_Han": "정해지지 않은 어떤 사람을 가리키는 말.",
+              "tieng_Viet": [
+                {
+                  "tu_tuong_duong": "ai đó",
+                  "giai_nghia": "Từ chỉ người nào đó không xác định."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tu_ghep_va_dang_chia": [
+        {
+          "tu": "주민센터",
+          "ket_qua": "Không có mục từ nguyên khối trong JSONL; ghép 주민 (kho cấp 4) + 센터 (kho cấp 2), chọn 센터 id 74826 nghĩa 3; không dùng nghĩa cầu thủ."
+        },
+        {
+          "tu": "운동용품",
+          "ket_qua": "Không có mục từ nguyên khối; 운동 (kho cấp 1) + 용품 (kho cấp 3), nghĩa đồ dùng thể thao."
+        },
+        {
+          "tu": "캠핑용품",
+          "ket_qua": "Không có mục từ nguyên khối; 캠핑 id 83129 nghĩa 1 + 용품 (kho cấp 3), nghĩa đồ dùng cắm trại."
+        },
+        {
+          "tu": "누군가",
+          "ket_qua": "Dạng bất định của 누구 id 62078 nghĩa 2; không phải mục từ ngoài kho độc lập."
+        },
+        {
+          "tu": "모르게",
+          "ket_qua": "Dạng chia của 모르다 id 29712 nghĩa 8 trong 자신도 모르게; không phải mục từ độc lập."
+        },
+        {
+          "tu": "어린나무",
+          "ket_qua": "Không có mục nguyên khối; đã sửa thành 어린 나무. 어리다 id 74176 nghĩa 3, không dùng động từ ngấn/giăng id 74012."
+        },
+        {
+          "tu": "밀어내다",
+          "ket_qua": "Mục 56372 trong JSONL chỉ có nghĩa cách chức/đuổi việc, không chứng minh nghĩa dùng trong bài; đã thay bằng 무시하다, có trong kho cấp 4."
+        }
+      ],
+      "thay_the_trong_kho": "Đã thay 밀어내다 bằng 무시하다 (kho cấp 4); giữ công cụ, hơi thở và từ nghị luận phổ thông đã có bằng chứng nghĩa."
+    },
+    "tu_kiem_noi_dung": {
+      "51": "㉠ đề nghị góp cây, ㉡ trường đến nhận cây; mỗi mẫu/biến thể một câu. Văn bản thông báo, hình D không AI.",
+      "52": "㉠ thở ra chậm khớp nguyên nhân liền sau; ㉡ luyện trong sinh hoạt khớp cảnh báo không thử lần đầu sát giờ.",
+      "53": "Đồ thị cột ba nhóm hai năm; 6 số liệu khớp mẫu, công cụ tăng 200 lên 600 (gấp ba), mức tăng 400 lớn nhất. Nguyên nhân đầy đủ ở tài liệu in ngoài đồ thị.",
+      "54": "Ba gợi ý ý nghĩa/nguyên nhân/phương pháp; mẫu trả lời cả ba, phân đoạn và đuôi văn viết."
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thông báo góp cây non cho vườn trường, trường đến nhận cây",
+    "52": "Thở ra chậm trước thuyết trình và luyện tập thường ngày",
+    "53": "Người mượn công cụ, đồ thể thao, đồ cắm trại trong 2022 và 2025 cùng nguyên nhân tăng",
+    "54": "Ý nghĩa, nguyên nhân khó từ chối và phương pháp từ chối có trách nhiệm"
+  },
+  "limitations": [
+    "Chưa evals độc lập, tạo media, xuất PDF hoặc đăng Miwiz; không tự ghi kết quả reviewer.",
+    "Từ vựng phần Viết chưa được runner quét hình thái tự động; đã đối chiếu danh sách lemma thủ công và ghi dẫn chứng từng mục được phát hiện.",
+    "주민센터, 운동용품, 캠핑용품 không có mục nguyên khối trong KRDICT JSONL; có dẫn chứng thành phần như bảng, chưa xác minh mục nguyên khối.",
+    "Chưa tự đối chiếu dạng câu 53/54 với đề liền trước vì phạm vi giao việc không cho đọc đề cũ; đã theo đúng phân công cột và ý nghĩa/nguyên nhân/phương pháp."
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "exam": "PBT-T2-0067",
+  "reviewed_at": "2026-12-12T09:28:02.509637+07:00",
+  "images_viewed": 20,
+  "pdf_pages_viewed": 45,
+  "pdfs": 5,
+  "result": "PASS",
+  "checks": [
+    "All20 final images and every45 final PDF pages actually viewed. Readable Korean, no clipping/overlap; question order and blank fields preserved.",
+    "Initial59/60/61ad backgrounds rejected for unrequested people/competingobjects. Native regeneration with generic no-people default inspected; correct objects and text now.",
+    "Q64 initial root concern RETRACTED after checking exact source/PDF:20minutes increase,not20ormore. Actualincrease30 so option3false. Four fresh independent R3 roles PASS64;source/media unchanged; all45 previously viewed raster hashes still exact, page5 viewed again.",
+    "296 isolated tests passed after abbreviated positional text parser and default object-only background prompt."
+  ],
+  "limitations": [
+    "Audio machine checked, not listened by ear; learner data unavailable.",
+    "Minor trouser shade and collar variation between same blue/cream or brown/blue clothed figures; actions, setting and answer distinction remain clear."
+  ],
+  "files": [
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/1_1.png",
+      "sha256": "eac0443453cfc4a7110139bbead464704e840c38073a780bcc4ceaba0350d66b"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/1_2.png",
+      "sha256": "66a7c35b13b702ed3657687bdd893d9900d416b9e84ef2854cfee752768cde1f"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/1_3.png",
+      "sha256": "11221d3d710307c2f8d426574f0e2e5050064ec5539503c669c792b93ab2bc08"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/1_4.png",
+      "sha256": "b0e232c0c9386e4243808728b5c4ba6d64b864365e5de7531cad7c737dc12513"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/2_1.png",
+      "sha256": "d41753a599bbf6e9992d8523d6298aa20c4d236e3818cb313a4e8a5ec94e1960"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/2_2.png",
+      "sha256": "e35cd1d148253829b4a9adaefcd224f42d9986ec00c71f79b37f27907a5c504d"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/2_3.png",
+      "sha256": "60b3dc145d77de84b3d847ca56d42c495d70565ccf62934959d4a069b526a58f"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/2_4.png",
+      "sha256": "e6370e05a26455d094037696a311d160d922a50d3e18d60aa297448f60214ac3"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/3_1.png",
+      "sha256": "7efa9b8b30307408286a86873f8987c310bac02bcca0d583462b17040feca234"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/3_2.png",
+      "sha256": "eae8b64df2abb38c402b38361ae06497739d01281325efd77434e62759da07ea"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/3_3.png",
+      "sha256": "ca6a66e56f91f972ee709412f0993f91f5fde28dc4f459cc973609d400537d45"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/3_4.png",
+      "sha256": "2f0d3e4892407737e1bd9bd0a7f1f20d1cfa322b68feec570ac286bf93c20a68"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/51_email.png",
+      "sha256": "7bbc34f77cbfdae2153ecedfd607edcf0062f49f24990dcdeaf77e6daeb97b7f"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/53_table.png",
+      "sha256": "d969dfca37e2942ab93baca2e1cc851d3015fe6cc1a621592456f81c99bc3ffc"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/59_ad.png",
+      "sha256": "46e48194222731ba3130d73f20f662b0905eb8ec27cc6bfebeb671a91fe7b10b"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/60_ad.png",
+      "sha256": "7966e85da2612cd30769252641b6d165c27ebdda1cc278d2ad700bb1b755181a"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/61_ad.png",
+      "sha256": "2bb1848e77b704d5d1e37829b755f1752ad291bd9b40327011934467e4621860"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/62_notice.png",
+      "sha256": "b8d03b91f44c1e58fc3c37e62e7ebb5d8c2e6607f183813bd0d2f8287bd405b6"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/63_notice.png",
+      "sha256": "41d3d4ad13eede4c73f85c3c9cadf10b2522768fae3fef680d26c12bb38e5247"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/images/64_chart.png",
+      "sha256": "1fa4c296087f7a665017075fb604cb71a45991c06b6d91affecebb843f997eba"
+    },
+    {
+      "path": "ouput/Topik2/PBT-T2-0067/dap-an-doc.pdf",
+      "sha256": "f241668d641db5084f404376191ea8b59af04d6cf09ce8791b6a95da95eb0fec"
+    },
+    {
+      "path": "ouput/Topik2/PBT-T2-0067/dap-an-nghe-viet.pdf",
+      "sha256": "8df41c23383b4a607f1887526778ca7693ed5df99e2206c46378705ba471e202"
+    },
+    {
+      "path": "ouput/Topik2/PBT-T2-0067/de-thi-doc.pdf",
+      "sha256": "ebbdf21a79dc56a2a2cc7e31657e992f53638c9220001767939c6bb2b3310bf3"
+    },
+    {
+      "path": "ouput/Topik2/PBT-T2-0067/de-thi-nghe-viet.pdf",
+      "sha256": "ca01c4fd3c3875dfddcd9ed2fff8e8ab38c1a020a29b7de3d5dc41131a0dc94e"
+    },
+    {
+      "path": "ouput/Topik2/PBT-T2-0067/script-nghe.pdf",
+      "sha256": "f3bc714b69b226976a8115f672f386edd314b070be3a4ef6ed409062e0e8b531"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/dap-an-doc-1.png",
+      "sha256": "1b7da37d46ea38e6198e895158860dd098477398e4f8adce9f5a0ef21deae815"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/dap-an-nghe-viet-1.png",
+      "sha256": "38414e15a60a4b7cfbf04fa9783e31b48ac8e2e55e98dc3512e1777ce997bbf4"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/dap-an-nghe-viet-2.png",
+      "sha256": "44d8c9b16996cce4d3cb58f587cf9161b84382c3ea3be9b52887161f1299e96e"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/dap-an-nghe-viet-3.png",
+      "sha256": "efbe98cc912fc40295c1e9afd9fcc9898d4b1c1535de61bc0aca6e555d3ebb0e"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/dap-an-nghe-viet-4.png",
+      "sha256": "79c816cf6ad24fed0d189ed546766c2da428af46fcb2fb3fb4d932c9de696bdb"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-01.png",
+      "sha256": "30eb7f0571240fa8eb0f59a6e64fe932f3c30c4b63192fbba69d5374953c199c"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-02.png",
+      "sha256": "b65240bcf0f72691482d59a6bb44f8ead78bbf7286f99f1d064cc39cbef8e7ab"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-03.png",
+      "sha256": "ab829cc10d7e65e3d6418daf812328633ffb9fbf38ea4a4b49504d5196487864"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-04.png",
+      "sha256": "b147908dbb82e8eef15f9f8795ced383a609bde1e324012caeba13151e9ca21a"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-05.png",
+      "sha256": "e3d5fa20c1edb3c67d987bdf241c405aeeea1de74fe430385219017fe86fd3de"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-06.png",
+      "sha256": "78bcc29968d11c0d551e00cb2982bb0cadfe8a9455849b64f8f514c5652513d1"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-07.png",
+      "sha256": "f8fba3cc9c3f9376f30baa421a127ace99ce7db6e8a73b89b060c5cb63397fea"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-08.png",
+      "sha256": "bb348e5fe15f031844a905ce5930da2c69151d1f5a29280bd81d9b7ca6bd87af"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-09.png",
+      "sha256": "516eb28c73dd8dc0f30e18a9983c1f38090f0370c3d18dd55f9524e71d7f8b49"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-10.png",
+      "sha256": "08ee9b8a42f1dc7581899572c058a9fb9cb81c0195d7f60389776d1869134f9f"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-11.png",
+      "sha256": "fea8625b471dfbec7da11698c9ed2751f968d10ac490aea6392a0c45645e42c0"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-12.png",
+      "sha256": "debe24bcb45f30ed451c0cbe154cb1a6a5f6817c61d83613588d8a43cbfa8183"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-13.png",
+      "sha256": "a39893352a4df176fd348e9a6054625e1199c00202d7bf60ac4ae2868a1a7b58"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-14.png",
+      "sha256": "83673ac10a67e3570b34b2dd13154538376322135a94ed8955640473bd4c76fe"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-15.png",
+      "sha256": "b02bbc7df79d02a481d421cac44d26775d1796d52fc02282bd35ef5ab5cdf884"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-doc-16.png",
+      "sha256": "0808947945c986d8c00ef21c64426e8c2825b722db7c20aee017d5196213dbfe"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-01.png",
+      "sha256": "5007422a2c83760ba862549ae9bb4493c45832da9f3099536fd05d389adfc179"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-02.png",
+      "sha256": "68f6163fb65b0f24028039496c5290307ed29708b57c5574951d7abc8dc6e668"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-03.png",
+      "sha256": "f789e2c1a4be7ab3b2c3fddcffea449cf650c40aae4c56b22be1b41180a5fa63"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-04.png",
+      "sha256": "ccbca00986f6aecadfd3112027a7fdf4a8253b38017e65ef48a63d1bcc7e995c"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-05.png",
+      "sha256": "be27d9d404b3fbd2497d0a86bd37c43f4c6cd79d2e8dd81ada05ad411570ad39"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-06.png",
+      "sha256": "9feb8a231bf3a81dc7b7cb4cec65e56ac3e8289c559a3bf27a5c6ea473ebb935"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-07.png",
+      "sha256": "9cad5986854641e21cec0cefd61df826cdf8b2b8c73dae06b0531b9c930ec4ad"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-08.png",
+      "sha256": "e571b29f7b3c738661ecc781468d9e760112263c63ea7cabad2f0578a0e53a98"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-09.png",
+      "sha256": "f281f5fd8fc9cbc24f6d213a96be43f0fc3d232cbbf92e7c283c76a5d0091cea"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-10.png",
+      "sha256": "43386316d396dc69859bbb9c571b7a67e948a20a466430573e6d4f37f568c497"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-11.png",
+      "sha256": "44af74eee2a2e93030ba6cff9f3ae9ec22eb6c837c6106c28963d434e4e2a983"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-12.png",
+      "sha256": "7c88e28531fa611dfce05fcc568c6bf5ebe8b8476fdc827474509a96d6e14912"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-13.png",
+      "sha256": "afc2f825d282f24a8f48f83c681c5c152d92d8d46b3a91cee1ebbc08408b0d71"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/de-thi-nghe-viet-14.png",
+      "sha256": "aa81d0e09587681b9a5763c49ff0030eca3467f2d76fb5d59b964a720f26525a"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-01.png",
+      "sha256": "26454c4f99f9e7fcc4df9afb11ed2746068f4df0474a1352a61d3d6323a11be4"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-02.png",
+      "sha256": "c6e7c5e83b8c28d249163f8811782d62b5ca51b87cce1c259a37f2ab07f3d3c3"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-03.png",
+      "sha256": "00930d369d2f1d042524a7967d6cb1726ad49b131748c292f1618dda0f39d6ab"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-04.png",
+      "sha256": "7e08d35cff958474ceb74fba7f398e2eb1be3249b84ebad791df3b8c4098511a"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-05.png",
+      "sha256": "3129c446ca1a1de06cb62ef05706d464baff4e57ee56fba5a451eb13fc1ba0dd"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-06.png",
+      "sha256": "a17b8eba286f08383a76509b6b0ae28e624f7c9f3d086ce1f075bb2a56a736dd"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-07.png",
+      "sha256": "43d0bed0a0b062e1c8bd01700f5ab7b7f8ccf74b99d7ae215f086e04e55455fe"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-08.png",
+      "sha256": "e7e1f385667fb915b4c18757f4a75d35980790c984801f51fb8ed255d9b41503"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-09.png",
+      "sha256": "9c7de7602c88b358db5b6c0ac06cc4715279d6f0a421cd91a85a2bbde0dfcd25"
+    },
+    {
+      "path": "exams/pbt/PBT-T2-0067/vong2/pdf-render/script-nghe-10.png",
+      "sha256": "a78476df43dd5066300958cbe266944cde4fcafb1209fe039df750276d1e4c86"
+    }
+  ]
+}

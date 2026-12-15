@@ -1,0 +1,25 @@
+{
+  "part": "doc-a",
+  "da_soan": {"ma": "PBT-T2-0057", "cau_phang": "55–79", "cau_doc": "1–25", "so_cau": 25, "nhom_cuoi": "79–81, chỉ câu 79"},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0057 doc-a --final",
+    "exit_code": 0,
+    "kiem_ngay_sau_tung_nhom": ["55–56", "57–58", "59–62", "63–66", "67–69", "70–72", "73–74", "75–76", "77–78", "79"],
+    "structure": {"loi": 0, "ghi_chu": 11},
+    "grammar": {"chan": 0, "canh_bao": 1, "giai_trinh": "Câu 57: máy không thấy mẫu -을 듯 trong giáo trình. 날릴 수 있을 듯하다 là suy đoán khả năng tương lai, tương đương 날릴 수 있을 것 같다; giữ để evals độc lập kiểm tiếp."},
+    "mo_ho_cau_truc": {"chan": 0, "tu_giai": "Thử riêng từng phương án 67–69, ghi quan hệ tiền ngữ và thời gian trong Nhiễu. Câu67: hiện tượng→giải thích bức tường→tấm hấp thụ→ứng dụng. Câu68: nguyên tắc→bọc riêng→cho vào hộp→đóng và kiểm. Câu69: không phân biệt→thấy khác biệt→ghi nhớ đặc trưng→nay chọn đúng cốc. Các câu điền 70–75 cũng đối chiếu câu trước và sau, đặc biệt câu73 đặt ba lợi ích trước chỗ trống để chỉ liên từ giới hạn 그렇다고 phù hợp."},
+    "j1": {"cap_nghi_ngo": 0, "nguong": 0.45, "so_de_so_sanh": 49, "de_dang_soan_song_song": 3},
+    "dap_an_khung": "Khớp 25 câu; không dùng lại đáp án ngắn xuất hiện từ hai đề trở lên trong da-dung.md.",
+    "do_dai": "Đã đo bằng runner, không ước lượng. Câu68 và 69 được rút về khoảng vừa của khung; tùy bút 77–78 về khoảng vừa. Câu64 là hình nên không bắt buộc độ dài văn xuôi: độ khó đặt ở đối chiếu hai chuỗi, ba loại so sánh. Ghi chú câu75 dùng mức nhóm vừa trong kết quả máy dù khung riêng câu75 là dễ; văn bản 140 chữ nằm khoảng ngắn đã giao.",
+    "tu_ngoai_kho_trong_gioi_han": {
+      "63": ["옥상", "집게"], "66": ["반기다", "층계"], "67": ["돌려보내다", "메아리", "외치다", "터널"], "68": ["뚜껑"], "69": ["굵기", "찻잔"], "71": ["덮다", "물러지다"], "73": ["쓰임"], "75": ["길쭉", "꼭지", "세밀"], "77": ["찍히다", "파이다"]
+    },
+    "phuong_an_tu_ngoai_kho": 0,
+    "media_blocks": "Sáu HÌNH đều có code fence riêng, Phần AI vẽ: Không có; biểu đồ hai chuỗi đủ dữ liệu; không có VOICE trong phần Đọc."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "Lấy giẻ để lau nước đổ", "56": "Tìm thấy kính trong túi", "57": "Dự đoán khả năng thả diều từ gió", "58": "Chìa khóa trong ngăn kéo", "59": "Quảng cáo phụ kiện đeo cổ tay", "60": "Quảng cáo túi vải gấp nhỏ", "61": "Quảng cáo vật kê giữ cửa", "62": "Góp tranh trang trí hành lang", "63": "Quy định dây phơi dùng chung trên mái nhà", "64": "So sánh thời gian tưới chậu trong và ngoài nhà", "65": "Quầy đổi hạt giống", "66": "Làm rõ ranh giới bậc thềm bằng vạch sáng", "67": "Tiếng vang đường hầm và tấm hấp thụ", "68": "Trình tự bọc đồ dễ vỡ", "69": "Ghi nhớ nét riêng của cốc để phân biệt", "70": "Làm mẫu một lượt trò chơi giúp hiểu quy tắc", "71": "Giữ độ ẩm đất làm gốm", "72": "Kích cỡ đĩa ảnh hưởng cảm nhận lượng ăn", "73–74": "Hiểu tên gọi vẫn cần quan sát đặc điểm cụ thể", "75–76": "Rèn kỹ năng quan sát qua vẽ rau", "77–78": "Làm dấu gỗ cùng bạn, an tâm khi có cách cứu lỗi", "79": "Bưu điện mở rộng lưu giữ thư cho nhà vắng dài ngày"
+  },
+  "limitations": ["Chưa có giải mù và reviewer độc lập; tự kiểm không thay evals.", "Các từ ngoài kho chỉ nằm trong nội dung và trong giới hạn của dạng câu; chưa gán cấp từ điển riêng.", "Không tạo media, PDF, evals, upload hoặc gửi Telegram theo phạm vi giao."]
+}

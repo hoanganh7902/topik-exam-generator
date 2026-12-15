@@ -1,0 +1,320 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 27,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn nghe chung 27–28 có câu '통에 버튼을 누르면 줄이 천천히 들어가게 할 수 있어요'. '통에' không bổ nghĩa đúng cho '버튼' và cũng không phải vị trí của động tác '누르다'; thiếu quan hệ nút được gắn trên hộp.",
+      "sua": "Đổi thành '통에 달린 버튼을 누르면 줄이 천천히 들어가게 할 수 있어요.' rồi sinh lại kịch bản chung."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 34,
+      "muc": "CHẶN",
+      "mo_ta": "Phương án ① viết '발견된 건축 재료은 크기가 모두 달랐다'. 재료 kết thúc bằng nguyên âm, không đi với 은.",
+      "sua": "Sửa '건축 재료은' thành '건축 재료는'; giữ nguyên nội dung nhiễu sai về kích thước."
+    },
+    {
+      "ma_muc": "A10",
+      "cau": 65,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Đoạn giải thích '두껍게 바른 풀의 안쪽이 아직 마르지 않았기 때문이다', nhưng đáp án ① là '풀을 많이 바른 나무 조각의 안쪽은 덜 말라 있었다': chủ thể chưa khô bị đổi từ phần trong lớp keo sang phần trong miếng gỗ. Theo cách đọc đúng cấu trúc danh ngữ, bài không cung cấp độ khô bên trong gỗ.",
+      "sua": "Viết rõ '나무 조각에 두껍게 바른 풀의 안쪽은 덜 말라 있었다.' để đáp án chỉ lớp keo, không phải gỗ."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 1,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ① 'quai đứng' gắn J2 (sai địa điểm/bối cảnh) nhưng vẫn cùng lớp, cùng bàn; ④ 'đang gắn quai' gắn J3 (sai đối tượng/số người) nhưng khác hành động. Không khớp định nghĩa thư viện.",
+      "sua": "Gắn ①/④ theo hành động J1 nếu giữ mô tả hiện có; không dùng J2/J3 để chỉ tư thế hoặc giai đoạn thao tác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 2,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② 'còn viết đơn' gắn J3, trong khi nam/nữ và số người không đổi; khác hành động đang viết so với đang nộp.",
+      "sua": "Đổi riêng nhãn ② thành J1; giữ J2 cho sai cửa và J4 cho sai đồ vật."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 3,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Các nhiễu đồ thị gắn J1/J2/J3 và giải nghĩa lại thành đảo giá trị, tráo hạng; trong thư viện đây là hành động, bối cảnh, đối tượng/số người. Sai số liệu đồ thị thuộc J5.",
+      "sua": "Dùng J5 cho các phương án đồ thị sai và mô tả cụ thể dữ liệu sai của từng phương án."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 4,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '주말에는 산에 안 갔어요' gắn A3, nhưng lỗi được mô tả là kể quá khứ thay cho kế hoạch đi núi. A3 là sai chiều khẳng định/phủ định, không phải sai thì.",
+      "sua": "Gắn A5 cho ②; ① không liên quan tình huống có thể gắn A6 thay A2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 5,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '세 시에 처음 들어왔어요' gắn A3 nhưng không có cặp 네/아니요 lệch chiều; ① '내일은 문을 열지 않네요' gắn A4 trong khi chỉ đưa thông tin ngày mai không có căn cứ.",
+      "sua": "Dùng nhãn theo cơ chế thật, chẳng hạn A6 cho thông tin không liên quan hoặc A5 nếu xác định lỗi là thời điểm/thì."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 6,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '그럼 다음 주에 빌릴게요' được gắn A3 với lý do chuyển sang tương lai, nhưng A3 là sai chiều khẳng định/phủ định.",
+      "sua": "Nếu giữ nhiễu, đổi thành A6 (không nối tiếp việc đang trả hộp) thay vì giải nghĩa A3 thành chuyển thời gian."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 7,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '지금 연극을 다 봤어요' gắn A3 với lý do 'nhầm vai khán giả'; nhầm vai không phải sai chiều khẳng định/phủ định.",
+      "sua": "Đổi thành A6 hoặc A5 theo cơ chế sai tình huống/ngôi được lựa chọn; không dùng A3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 9,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '옷걸이를 가져온다' gắn N3 nhưng 옷걸이는 가져다 놓았어요 là việc đã làm, không phải đề xuất bị từ chối; ④ '옷을 색깔별로 건다' gắn N1 trong khi đây là ý bị thay đổi.",
+      "sua": "Đổi ② thành N1 và ④ thành N3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 10,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '사다리를 잡아 준다' gắn N1 ('đã làm') nhưng dùng thang chỉ là đề xuất sau đó bỏ, chưa được thực hiện.",
+      "sua": "Đổi thành N3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 11,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '책을 빌리러 간다' gắn N1 nhưng chưa từng làm hay dự định đi mượn trong hội thoại; đây là việc không thuộc kết luận.",
+      "sua": "Đổi thành N4 nếu giữ phương án."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 13,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '테이프는 창고에 하나도 없다' gắn C1 dù không đảo chủ thể mà phủ định số băng còn lại; ② đổi thời điểm đặt dây gắn C3; ③ đổi độ dài/số lượng dây gắn C2 dù không gán sang người/sự kiện khác.",
+      "sua": "Dùng C3 cho ①, C5 cho ② và ③ khi diễn giải cơ chế đổi thời gian/số lượng/đối tượng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 14,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '표를 산 사람도 다시 사야 한다' gắn C1, ④ '다른 자리로 옮겨도 된다' gắn C2; cả hai đều trái trực tiếp nội dung, không đổi chủ thể hay gán chi tiết cho sự kiện khác.",
+      "sua": "Đổi hai nhãn này thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 15,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① mang băng về gắn C1 và ③ phải trả phí gắn C2, trong khi đều là phủ định/đảo nội dung, không đảo người nói hoặc gán sai sự kiện.",
+      "sua": "Gắn C3 cho ① và ③; ghi nhận ba nhiễu hiện cùng cơ chế đối lập trực tiếp."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 16,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '먼저 물건 사진을 보내서 확인한다' gắn C1 nhưng không đảo chủ thể; ④ '가방 색만 맞히면 바로 보내 준다' gắn C3 dù cơ chế chính là coi một điều kiện là đủ thay cho kiểm cả bên trong.",
+      "sua": "Đổi ① thành C3; có thể gắn ④ C6 nếu giải thích là thu hẹp kiểm chứng rồi khái quát điều kiện đủ."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 22,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① thiếu chỗ gắn C1 nhưng không đảo chủ thể; ④ chuyển hộp trước gắn C2 nhưng sai chính là thứ tự và trái quyết định giữ hộp.",
+      "sua": "Dùng C3 cho ① và C8 hoặc C3 cho ④ theo cơ chế được mô tả."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 24,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① nữ lái thay nam gắn C2 dù đây là đảo người thực hiện, hợp C1; ③ 30.000 là phí chất nhạc cụ gắn C3 trong khi lấy giá thuê có thật gán sang dịch vụ khác.",
+      "sua": "Dùng C1 cho ① và C2 cho ③."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 26,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '겉을 벗기지 못하게' gắn C1 và ④ nước thoát chậm hơn gắn C2; không có đảo người hay gán chi tiết khác, đều trái trực tiếp mô tả.",
+      "sua": "Đổi thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 27,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '빨랫줄을 매번 풀어 달라고 부탁하려고' gắn E2 nhưng không phải mục đích nữ đã nêu: nữ nói hay quên tháo dây, không yêu cầu tháo mỗi lần; ④ yêu cầu kiếm bục gắn E3 nhưng cũng không phải hệ quả/kết quả.",
+      "sua": "Nếu giữ phương án, gắn E1 cho các mục đích khác nội dung này."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 30,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② chỉ thử một vật nhẹ gắn C4 dù bài nêu rõ phải thử nhiều vật; ④ chủ không biết kết quả gắn C1 dù không đảo chủ thể.",
+      "sua": "Đổi ② và ④ thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 32,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '상대의 경험이 부족하다며 논의 자체를 거부한다' gắn K3 nhưng không phải thái độ của người nữ; ④ '전문가의 결정을 기다린다' gắn K4 dù không phải cảm xúc chung chung.",
+      "sua": "Mô tả đúng cơ chế thái độ đối lập K1 hoặc cách nói/hành động phát ngôn sai K5, thay vì gán K3/K4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 46,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① liệt kê quan điểm và ② đánh giá bằng thống kê đều gắn K4, ④ chỉ trích và đòi thay người gắn K2. Câu hỏi đo cách nói; các nhiễu này là sai phương thức, không phải cảm xúc chung chung hoặc đúng cảm xúc nhưng quá mạnh.",
+      "sua": "Gắn K5 và giải thích sai phương thức cụ thể của từng nhiễu."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 50,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① đẩy nhanh phục chế gắn K4 nhưng không là cảm xúc chung chung; ④ bỏ bảo vệ gắn K2 nhưng trái hẳn chủ trương bảo vệ, không chỉ sai mức độ.",
+      "sua": "Có thể dùng K5 cho ① và K1 cho ④."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 57,
+      "muc": "GHI CHÚ",
+      "mo_ta": "④ '잔 적이 있다' gắn M2 (nghĩa khác của từ đa nghĩa) nhưng cùng động từ 자다, khác cấu trúc kinh nghiệm so với dự định.",
+      "sua": "Đổi ④ thành M4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 58,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '열 번에 못 미치게' gắn M4 nhưng không phải cùng gốc khác nghĩa ngữ pháp; ④ '딱 열 번만' gắn M1 nhưng không chỉ là sắc thái gần nghĩa mà giới hạn lượng thấp hơn.",
+      "sua": "Dùng M3 cho ③; mô tả ④ là sai ngưỡng số lượng, tránh gọi chênh lệch định lượng là sắc thái."
+    },
+    {
+      "ma_muc": "J4",
+      "cau": 100,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Bài Đọc 100–101 lặp rất gần luận điểm của bài Nghe 45–46: tài liệu/quy trình chưa đủ, người nhận cần thực hành lại và cùng người trước tìm nguyên nhân khi kết quả khác. Hai bài cùng từ khóa mang đáp án về kiểm hiểu biết qua thực hành.",
+      "sua": "Ở lần biên soạn sau nên chọn chủ đề hoặc quan hệ lập luận khác cho một trong hai nhóm để tăng độ phủ nội dung."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 8,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '상자를 더 무겁게 해요' đề nghị làm hộp nặng thêm ngay sau khi xin hỗ trợ vì hộp quá nặng; nhiễu này bị loại bằng kiến thức tình huống cơ bản, khó thu hút thí sinh yếu hơn.",
+      "sua": "Có thể thay bằng lời đáp hợp bối cảnh mang hộp nhưng sai một chi tiết cụ thể."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 45,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ba nhiễu ① chỉ giữ thí nghiệm thành công, ② không kiểm lại, ③ không ghi lý do thay thiết lập đều phủ định trực tiếp các phát biểu đã nghe; cùng cơ chế C3.",
+      "sua": "Có thể đa dạng hóa một nhiễu thành đổi thời điểm, chủ thể hoặc suy diễn từ chi tiết, giữ đáp án ④ duy nhất."
+    }
+  ]
+}

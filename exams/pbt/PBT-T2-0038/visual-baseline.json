@@ -1,0 +1,18 @@
+{
+  "draft_sha256": "9c74e3d7662a368a6d1dcd101697cc04a3aafc78852d521267c0d6d6e02abb7b",
+  "purpose": "Appearance continuity from inspected images; preserve local actions and answer key",
+  "groups": [
+    {
+      "question": 1,
+      "reference": "1_4.png",
+      "reference_sha256": "35076e2dc2351c07565aa50861b01058953e3f3b15e977d08f5794351c3c7538",
+      "appearance": "Woman: short dark bob haircut, dusty pink long-sleeve crewneck top, dark trousers. Man: short black hair, navy blue long-sleeve crewneck top, dark trousers. Same cream circular shade, round cream base and silver flexible gooseneck desk lamp, never a rigid brass pole. Open book on wooden table. Image format: exactly one full-frame scene; no panels, no montage, no grid, no duplicate scenes. The flexible gooseneck may be straightened or bent as explicitly required by each local action; in the book-holding alternative it must be straight upright."
+    },
+    {
+      "question": 2,
+      "reference": "2_4.png",
+      "reference_sha256": "3216bfc3291322fdd457a4653ce616f0413fa76e78064e3d35873e2764d26f54",
+      "appearance": "Woman: dark ponytail, cream white collared blouse and dark gray trousers. Man: short black hair, olive green sweater over white collared shirt and dark trousers. Same dark blue hard-shell rectangular suitcase with longitudinal ribs, black removable wheels. Image format: exactly one full-frame scene; no panels, no montage, no grid, no duplicate scenes. Character identity clarification: in the local role-reversal alternative only, the green-sweater MAN is the installer holding the wheel and screwdriver; the cream-blouse WOMAN supports the suitcase without tools. In all other alternatives follow their own local action; do not copy the reference action."
+    }
+  ]
+}

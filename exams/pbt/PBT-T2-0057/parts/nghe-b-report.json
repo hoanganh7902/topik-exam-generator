@@ -1,0 +1,18 @@
+{
+  "part": "nghe-b",
+  "da_soan": "31-50; 20 câu, 10 nguồn nghe độc lập",
+  "checks": {
+    "tung_nhom": "Đã chạy part-check ngay sau mỗi nhóm và sửa hết lỗi trước nhóm kế tiếp.",
+    "final": "scheduled_runner.py part-check PBT-T2-0057 nghe-b --final: exit 0; cấu trúc 0 lỗi; ngữ pháp 0 CHẶN, 0 CẢNH BÁO; J1 0 cặp nghi ngờ (49 đề trong sổ, gồm 3 đề đang soạn song song).",
+    "do_dai_chu_han_khong_tinh_nhan_nguoi_noi": {"31-32": 244, "33-34": 260, "35-36": 282, "37-38": 231, "39-40": 278, "41-42": 283, "43-44": 275, "45-46": 242, "47-48": 302, "49-50": 280},
+    "do_dai_muc_tieu": "Cả 10 nhóm đều đúng khoảng mục tiêu khung và giới hạn design-guide.",
+    "tu_ngoai_kho_trong_nguon": {"33-34": ["엮다"], "35-36": ["갈림길", "옛길", "탐사"], "37-38": ["입자", "자갈"], "41-42": ["우열"], "43-44": ["도마뱀"], "45-46": ["장부"], "47-48": ["저희"], "49-50": ["모형", "쓰임", "이로써"]},
+    "tu_vung": "16 ghi chú là từ ngoài kho ở nguồn nghe, đều dưới định mức từng nhóm; phương án không còn từ vượt trần.",
+    "tu_giai": "Đã đối chiếu từng đáp án và ba nhiễu với nguồn; 31 phân biệt hoàn toàn bộ tiền còn lại với hoàn một phần chỉ khi xe được thuê lại. 39 loại thông tin đã kể và theo câu báo trước về chia tiền thuê kho. 45 là ví dụ giả định, không khẳng định số liệu lịch sử. 49-50 phân biệt chứng cứ còn lại với phần suy đoán, không cổ vũ làm mới hay chỉ sửa vật dụng.",
+    "A5_D6": "Đã rà trợ từ/chủ ngữ và mốc trước-sau; không dùng 모두/항상/반드시/무조건 để làm lộ nhiễu.",
+    "mo_ho_doc": "Không áp dụng: phần Nghe không có câu chèn/sắp xếp/điền."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {"31-32": "Hoàn phí xe thuê theo giờ khi được người khác sử dụng lại", "33-34": "Ý nghĩa biểu tượng và vị trí họa tiết trên vải cổ", "35-36": "Khai mạc nhóm tìm đường cũ dựa trên ký ức và dấu vết địa hình", "37-38": "Đá cuội như một giai đoạn của biến đổi tự nhiên", "39-40": "Chuyển thiết bị chung của câu lạc bộ sang kho tập trung", "41-42": "Chọn cách nghe nhạc theo mục đích: tập trung hay làm nền", "43-44": "Thằn lằn chuyển chỗ để điều hòa nhiệt độ", "45-46": "So sánh dữ liệu hai thời kỳ sau khi kiểm đơn vị đếm", "47-48": "Điều kiện vận hành văn phòng chọn chỗ làm linh hoạt", "49-50": "Phục hồi hình dáng đồ vỡ và công khai giới hạn suy đoán"},
+  "limitations": ["Chưa evals độc lập/giải mù/reviewer; tự kiểm không thay ĐẠT EVALS VÒNG 1.", "Chưa tạo media, chưa kiểm audio bằng tai, chưa upload hoặc gửi Telegram.", "J1 chỉ kết luận theo script và sổ hiện tại; không đọc đề mẫu cũ hay kết quả reviewer đề khác.", "Chỉ soạn file phần được giao và báo cáo JSON; không sửa de-nhap.md, khung.tsv hoặc phần khác."]
+}

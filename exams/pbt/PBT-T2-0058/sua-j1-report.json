@@ -1,0 +1,53 @@
+{
+  "exam": "PBT-T2-0058",
+  "task": "Sửa J1 thủ công nhóm 98–99, chuẩn bị lượt 2",
+  "status": "Đã sửa bản nháp và chạy các kiểm máy được giao; chưa có evals độc lập",
+  "changed_questions": [98, 99],
+  "changes": {
+    "shared_passage": {
+      "old_anchor": "어떤 일을 마친 뒤 결과물 하나만 남기는 경우가 많다.",
+      "old_argument": "Lưu thay đổi và lý do lựa chọn cạnh file cuối để hiểu quá trình quyết định.",
+      "new_anchor": "가게에서 파는 채소는 크기와 모양이 비슷한 경우가 많다.",
+      "new_argument": "Phân biệt hình dáng với chất lượng ăn được khi đặt tiêu chí bán rau, tránh loại bỏ rau còn tốt và lãng phí tài nguyên sản xuất.",
+      "hangul_characters": 299,
+      "sentences": 9,
+      "required_length": "258–304 chữ Hàn; mức dài ≥289; 8–11 câu"
+    },
+    "98": {
+      "old_correct_text": "판단이 이루어진 과정을 돌아볼",
+      "new_correct_text": "먹는 데 필요한 품질과 겉모양을 구별하는",
+      "answer_preserved": "③",
+      "distractors_replaced": true,
+      "distractor_families": ["F7", "F3", "F6"]
+    },
+    "99": {
+      "old_correct_text": "결과에 이른 선택과 변경의 과정을 이해할 수 있게 기록해야 한다.",
+      "new_correct_text": "겉모양 위주의 판매 기준을 바꾸면 먹을 수 있는 채소의 낭비를 줄일 수 있다.",
+      "answer_preserved": "②",
+      "distractors_replaced": true,
+      "distractor_families": ["D5", "D5", "D3"]
+    }
+  },
+  "preserved": [
+    "Câu lệnh chuẩn, tiêu đề từng câu, điểm, mức khó và đáp án",
+    "Mọi câu ngoài nhóm 98–99; không sửa các cảnh báo máy ngoài phạm vi",
+    "khung.tsv, parts/, script, chuẩn và vong1/*.json"
+  ],
+  "scope_verification": "Diff với snapshot PBT-T2-0058-r2-machine/de-nhap.md chỉ có một hunk thuộc nhóm 98–99; phần tự sinh do runner sinh lại không đổi nội dung.",
+  "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+  "checks": {
+    "doctor": "Native Python 3.9 runtime OK",
+    "scripts": "Thành công; 51 tệp voice, 20 khối ảnh; thời lượng dự kiến 57.6 phút; kiểm cấu trúc toàn đề 0 lỗi, 52 ghi chú",
+    "check_98_99": "0 lỗi, 2 ghi chú; mỗi câu ghi nhận cùng 1 từ ngoài kho 휘어지다 trong đoạn chung, giới hạn 8",
+    "option_vocabulary": "Không có từ vượt trần trong phương án; đã đối chiếu kho từ và kiểm bằng runner",
+    "grammar": "Toàn đề 0 CHẶN, 12 CẢNH BÁO; không cảnh báo ở 98–99. Cảnh báo còn lại ở 10, 13, 20, 21, 22, 25, 26, 42, 47, 48, giữ nguyên để các vai độc lập xét",
+    "similar": "Chạy thành công; ngưỡng 0.45, so 48 đề, mỗi đề 0 cặp nghi ngờ, kể cả PBT-T2-0057"
+  },
+  "self_solve": "Đọc lại toàn đoạn: 98③ nối lập luận phân biệt chất lượng ăn được với hình dáng; ① ưu tiên đóng thùng hơn vị ngon, ② đảo nguyên nhân, ④ tiếp tục ưu tiên hình dáng. 99② bao quát lập luận; ① chuyển sang kích thước thùng, ③ đổi vị không được nêu, ④ trái quan điểm tác giả. Không thấy phương án đúng thứ hai.",
+  "pending_independent_review": [
+    "Bốn vai chưa duyệt độc lập; chưa khẳng định ĐẠT EVALS VÒNG 1",
+    "Reviewer kiểm độ tự nhiên, độ khó và từ 휘어지다 ngoài kho; kiểm máy cho phép 1/8 nhưng không tự gán cấp từ",
+    "J1 máy chỉ là bộ lọc; chủ đề rau và tiêu chí thương phẩm đã thay hoàn toàn chủ đề lưu quá trình, vẫn cần reviewer đọc so ý"
+  ],
+  "not_run": ["EVALS", "media", "publish", "Telegram"]
+}

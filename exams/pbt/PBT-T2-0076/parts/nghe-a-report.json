@@ -1,0 +1,47 @@
+{
+  "part": "nghe-a",
+  "da_soan": {"exam": "PBT-T2-0076", "cau": "1–30", "so_cau": 30, "nhom": ["1–2", "3–3", "4–8", "9–12", "13–16", "17–20", "21–22", "23–24", "25–26", "27–28", "29–30"], "ghi_luc": "2026-12-15T06:55:01+07:00"},
+  "checks": {
+    "group_checks": "Đã gọi trực tiếp scheduled_runner.py part-check sau mỗi nhóm và sửa hết lỗi trước khi sang nhóm sau.",
+    "final_command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0076 nghe-a --final",
+    "structure": {"errors": 0, "notes": 6, "description": "Ghi chú là 5 từ ngoài kho tại 6 câu. Điểm, đáp án, số câu và độ dài đã được kiểm máy; không còn ghi chú lệch khoảng độ dài khung."},
+    "grammar": {"chan": 0, "canh_bao": 0, "ghi_chu": 0},
+    "j1": {"suspicious_pairs": 1, "same_meaning_after_author_review": 0, "script_exit": 1, "description": "Mã thoát 1 của --final là do một cặp nghi ngờ J1, không phải structure/grammar. Không thay script/ngưỡng để làm mất nghi ngờ."},
+    "manual_answer_check": "Tự đối chiếu đủ bốn phương án mỗi câu với lượt thoại và bảng số liệu. Câu 9–12 phân biệt việc nữ sẽ làm với việc đã làm/người nam làm. Câu 23 hỏi đổi máy đặt thuê, không phải sửa máy hay gia hạn. Câu 30 sửa đáp án thành ghi áo nằm trong hộp nào, không suy diễn có ghi vị trí hộp.",
+    "vocab_source": "vocab/krdict_han_viet.jsonl; chỉ dùng mục từ, nghĩa, cấp tham khảo và liên kết. Cấp 초급/중급/고급 không được xem là cấp TOPIK 1–6 chính xác.",
+    "vocab_evidence": [
+      {"word": "뚜껑", "cau": [1], "entry_id": "54161", "sense_id": "1", "nghia": "nắp, vung; vật đậy phần mở của hộp", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161", "status": "giữ trong lời thoại, không ở phương án chữ"},
+      {"word": "자루", "cau": [12], "entry_id": "73508", "sense_id": "2", "nghia": "cây, cái; đơn vị đếm dụng cụ viết có dạng dài", "grade": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73508", "status": "giữ trong 열 자루 đếm bút; không dùng entry 73507 nghĩa bao/túi hay sense 1 nghĩa cán"},
+      {"word": "간판", "cau": [16], "entry_id": "16219", "sense_id": "1", "nghia": "bảng hiệu ghi tên cửa hàng, đặt bên ngoài tòa nhà", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16219", "status": "giữ trong lời hỏi, đã bỏ khỏi phương án; không dùng nghĩa ẩn dụ tấm gương/mác"},
+      {"word": "덮다", "cau": [18], "entry_id": "67468", "sense_id": "4", "nghia": "gập lại, đóng cuốn sách đang mở", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468", "status": "giữ trong 책을 덮고, không phải che phủ hay che giấu"},
+      {"word": "약도", "cau": [27, 28], "entry_id": "66971", "sense_id": "1", "nghia": "lược đồ, bản đồ chỉ vẽ các chi tiết quan trọng", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66971", "status": "giữ trong lời thoại chung"}
+    ],
+    "vocab_removed_evidence": [
+      {"word": "그쪽", "entry_id": "17206", "sense_id": "2", "nghia": "hướng đó, nơi/hướng hai người đều biết", "grade": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17206", "status": "đã thay bằng 거기 hoặc bỏ ở câu 5, 11"},
+      {"word": "그곳", "entry_id": "17207", "sense_id": "2", "nghia": "nơi đó, chỗ đã nhắc trước", "grade": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207", "status": "đã bỏ ở cặp 21–22"},
+      {"word": "저희", "entry_id": "71231", "sense_id": "1", "nghia": "chúng tôi, khiêm xưng với người vai vế cao hơn", "grade": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231", "status": "đã bỏ ở câu 20"},
+      {"word": "또렷하다", "entry_id": "52129", "sense_id": "1", "nghia": "rõ ràng, xác thực", "grade": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=52129", "status": "đã bỏ ở cặp 25–26"},
+      {"word": "선명", "lookup_headword": "선명하다", "entry_id": "44897", "sense_id": "1", "nghia": "rõ rệt, rõ nét, rõ ràng", "grade": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=44897", "status": "máy nêu thân từ 선명; không có mục độc lập 선명; đã thay bằng 잘 들리게"},
+      {"word": "창밖", "entry_id": "71810", "sense_id": "1", "nghia": "ngoài cửa sổ", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71810", "status": "đã thay bằng 창문 밖"},
+      {"word": "빌려주다", "entry_id": "92475", "sense_id": "1", "nghia": "cho mượn đồ vật trong thời gian nhất định", "grade": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=92475", "status": "đã diễn đạt lại phương án câu 30, không giữ từ ngoài kho trong phương án"}
+    ]
+  },
+  "nghi_ngo_j1": [
+    {"cau": 1, "de_so_sanh": "PBT-T2-0074", "cau_so_sanh": 1, "score": 0.58, "content_score": 0.16, "answer_score": 1.0, "decision": "trùng bề mặt, không cùng ý", "reason": "Máy xem cùng chuỗi đáp án (그림 1_1.png) là khớp hoàn toàn và prompt có khung Cảnh chung/Chi tiết cần đo giống nhau. Đề này yêu cầu nữ đóng nắp hộp khi đã xếp đủ đồ, nam sẽ buộc dây; đáp án nữ hạ nắp hộp. Trích đoạn so sánh của máy là hai người đứng đối diện gấp đôi chăn đã khô; thông tin đo là tư thế cùng gấp, không phải đóng nắp. Khác hành động, vật, tình huống và đáp án ngữ nghĩa. Không mở đề cũ ngoài trích đoạn máy đưa ra."}
+  ],
+  "chu_de": {
+    "1": "đóng nắp hộp", "2": "tưới chậu hoa có đĩa hứng", "3": "bảng thời gian dùng máy bếp",
+    "4": "đổi ngày giao ghế", "5": "nhờ đi cùng tới bưu điện", "6": "hỏi ý kiến chọn tranh", "7": "cảm ơn sửa xe đạp", "8": "từ chối ăn thêm bánh",
+    "9": "xếp giày theo cỡ", "10": "ghi nhãn hồ sơ", "11": "mở cửa sổ lớp vừa sơn", "12": "mang bút vào cuộc họp",
+    "13": "câu lạc bộ ghép hình", "14": "lễ hội món hấp", "15": "lịch kiểm tra bến tàu", "16": "nghề vẽ biển hiệu",
+    "17": "giữ hóa đơn để sửa đồ", "18": "nghỉ mắt khi đọc", "19": "chủ động chào nhân viên mới", "20": "quản lý dụng cụ dùng chung",
+    "21–22": "chọn cây sân trường theo chiều cao trưởng thành", "23–24": "đổi máy chụp hình đã đặt thuê", "25–26": "nghề chỉnh âm theo nội dung cảnh", "27–28": "bổ sung đường vào thiệp mời", "29–30": "nghề quản lý kho trang phục biểu diễn"
+  },
+  "limitations": [
+    "--final không có exit 0 vì nghi ngờ J1 bề mặt đã phân tích ở trên; không tự nhận toàn bộ kiểm máy xanh.",
+    "Đây là bản soạn, chưa có giải mù, đọc nội dung hay duyệt bản ngữ độc lập; không tự ghi kết quả evals.",
+    "Chưa chạy extra toàn đề hoặc kiểm phân bố chiến lược cấp toàn đề; final runner phần này chỉ gọi structure, grammar và J1.",
+    "Chưa media, chưa nghe audio bằng tai, chưa xem tranh/PDF thực tế, chưa upload và chưa Telegram.",
+    "Không có bản thân automation_id trong lời giao việc con; cập nhật memory automation thuộc phiên điều phối."
+  ]
+}

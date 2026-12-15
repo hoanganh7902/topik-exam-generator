@@ -1,0 +1,26 @@
+{
+ "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54],
+ "loi": [
+  {"ma_muc":"A2","cau":13,"muc":"CẢNH BÁO","mo_ta":"Hội thoại kết thúc bằng câu hỏi của người nam \"점심은 각자 도시락을 싸 오는 거죠?\" và người nữ không xác nhận. Đáp án ③ \"참가자들은 도시락을 각자 싸 온다\" chỉ dựa trên một câu hỏi chưa được trả lời, căn cứ yếu (ba phương án còn lại sai rõ nên vẫn duy nhất).","sua":"Thêm một lượt nữ xác nhận, ví dụ \"여자 : 네, 각자 도시락을 싸 오세요.\" (sửa cả khối VOICE và bản kịch bản tự sinh)."},
+  {"ma_muc":"A8","cau":30,"muc":"CẢNH BÁO","mo_ta":"Lời người nam ở 29-30: \"하루에 두세 대를 맡는데 한 대를 점검하는 데 보통 여섯 시간쯤 걸립니다\": 2-3 chiếc x 6 giờ = 12-18 giờ một ngày cho một người, sai thực tế, người học tinh ý sẽ thấy vô lý.","sua":"Đổi thành \"하루에 한 대나 두 대를 맡는데 한 대를 점검하는 데 보통 네 시간쯤 걸립니다\" và sửa phương án ④ cùng nhiễu (\"한 시간\") cho khớp; phương án ① \"열 대\" vẫn sai rõ."},
+  {"ma_muc":"A7","cau":32,"muc":"GHI CHÚ","mo_ta":"Câu 31-32: \"몇 개 도로에서만 시험으로 시행하고\" nghe gượng; phương án ② \"시험 시행\" cũng ít tự nhiên.","sua":"Đổi thành \"시범적으로 시행하고\" và \"시범 시행\"."},
+  {"ma_muc":"J4","cau":44,"muc":"GHI CHÚ","mo_ta":"Chủ đề lặp giữa Nghe và Đọc: 43-44 (lỗ nhỏ trên đá do khí thoát ra) trùng gần nguyên văn với câu 94; 45-46 (mô hình cầu, STEM) lặp ở 85 và 102-104; 47-48 (quần áo, môi trường) lặp ở 84 và 91; 39-40 (già hóa) lặp ở 87, 95, 98-99. Làm hai phần Nghe và Đọc ở hai buổi nên không lộ đáp án, chỉ ghi nhận.","sua":"Không bắt buộc; nếu tiện thì đổi chủ đề một trong hai phía."},
+  {"ma_muc":"G9","cau":25,"muc":"GHI CHÚ","mo_ta":"Đáp án ③ liền nhau ở 23-24-25 và 28-29-30; không ảnh hưởng phân bố tổng (①12 ②12 ③14 ④12).","sua":"Không bắt buộc."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'있게' (câu 17, 40, 42) chỉ là đuôi trạng ngữ phổ thông (여유 있게, 장을 볼 수 있게, 자신 있게), nghĩa khác nhau ở ba bài khác nhau, không phải từ khóa nội dung giúp đoán đáp án."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'경험' (92, 99, 101, 103) là danh từ trừu tượng thông dụng ở TOPIK II, nằm ở bốn đoạn khác chủ đề (nghề thủ công, già hóa, phương ngữ, giáo dục); không thành manh mối chung và đáp án vẫn phải suy từ nội dung."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'문제' (102, 103, 104) nằm trong cùng một đoạn dùng chung (bài về giải quyết vấn đề), lặp là tự nhiên theo chủ đề; không giúp đoán đáp án."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'물건' (80, 92, 97) là danh từ chung ở ba đoạn không liên quan, không gây lộ đáp án."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'시간' (65, 71, 86) là từ rất thông dụng, ba đoạn khác chủ đề (đèn tín hiệu, uống nước, sơn mài); không là manh mối."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'오래' (84, 89, 90) là phó từ thông dụng, ba đoạn khác chủ đề; đáp án vẫn phải hiểu ý đoạn."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'오랜' (82, 86, 101) là định ngữ thông dụng, ba đoạn khác chủ đề, nhiễu cũng có từ gần nghĩa nên không lộ đáp án."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'직접' (70, 85, 103) là phó từ thông dụng, ba đoạn khác chủ đề; chỉ là cảnh báo mềm."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'함께' (91, 92, 100) là phó từ thông dụng, ba đoạn khác chủ đề; không là manh mối."},
+  {"ma_muc":"D5","cau":3,"quyet_dinh":"chấp nhận","ly_do":"Câu 3 là câu đồ thị: chiến lược nhiễu đã ghi trong dòng \"Chiến lược nhiễu (cả câu)\" của khối HÌNH (J5 cho ①②, J5 cho ③); thiếu dòng \"Nhiễu:\" riêng chỉ là hình thức, nhiễu về nghĩa sai rõ (số liệu không khớp lời đọc)."},
+  {"ma_muc":"D5","cau":14,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm. Ba nhiễu cùng C5 nhưng đổi ba chi tiết khác nhau (ngày kết thúc, giờ giảm giá cá, điều kiện mua hai túi), đều sai rõ so với lời đọc, không có phương án thứ hai bảo vệ được."},
+  {"ma_muc":"B5","cau":47,"quyet_dinh":"chấp nhận","ly_do":"Cảnh báo dùng ngưỡng cấp 2; đề là TOPIK II cấp 3-6, mẫu \"만드는 쪽과 사는 쪽\" (danh từ 쪽 chỉ phía) hoàn toàn trong trần B1-C2 và không nằm trong phương án đáp án."},
+  {"ma_muc":"B5","cau":48,"quyet_dinh":"chấp nhận","ly_do":"Như câu 47: cùng đoạn nói, 쪽 là từ thông dụng trong trần cấp 3-6; không cần sửa."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"
+}

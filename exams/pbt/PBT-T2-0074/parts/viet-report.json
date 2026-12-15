@@ -1,0 +1,88 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "tung_nhom": {
+      "51": "0 lỗi, 0 ghi chú",
+      "52": "0 lỗi, 0 ghi chú",
+      "53": "0 lỗi, 0 ghi chú",
+      "54": "0 lỗi, 0 ghi chú sau sửa"
+    },
+    "final": "part-check PBT-T2-0074 viet --final: exit 0; cấu trúc 0 lỗi, 0 ghi chú; ngữ pháp 0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+    "j1": "0 cặp nghi ngờ; ngưỡng 0.45; đối chiếu bằng công cụ với 74 đề, gồm 1 đề đang soạn song song; không mở đề cũ",
+    "do_dai_mau": {
+      "don_vi": "ký tự, gồm dấu cách và dấu câu; tính bằng máy",
+      "53": 244,
+      "54": 622
+    },
+    "tu_kiem_noi_dung": [
+      "51: Mỗi đáp án chuẩn và biến thể là một câu; tuyển người kiểm bản đồ và nộp bản có đánh dấu, không tự sửa bản đồ.",
+      "52: Hai chỗ trống lần lượt nêu phát hiện cách diễn đạt thiếu tự nhiên và đọc chậm có chú ý; không chuyển sang hiệu quả luyện phát âm.",
+      "53: Mỗi năm ba tỷ lệ cộng thành 100%; cả hai năm có 500 người; dữ liệu và hai nguyên nhân được cung cấp; bài mẫu không thêm ý kiến cá nhân.",
+      "54: Bài mẫu trả lời đủ ba gợi ý, có mở–thân–kết; nêu vai trò, giới hạn và tiêu chí tiếp tục hay đổi hướng."
+    ],
+    "vocab": {
+      "cach_quet": "Kiwi từ runtime native .runtime/topik-macos-py39/lib, /usr/bin/python3 3.9; quét từ nội dung, bài mẫu và ý chính; KEEP = NNG, NP, VV, VA, VX, MAG, MM, XR; thêm 다 cho VV/VA/VX; đối chiếu vocab/vocab_final.tsv",
+      "ngoai_kho_cuoi": ["칸막이"],
+      "bang_dan_chung": [
+        {
+          "tu": "칸막이",
+          "cau": [53],
+          "id": "81705",
+          "tu_tieng_Han": "칸막이",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "둘러싸인 공간의 사이를 막음. 또는 그렇게 막은 물건.",
+          "nghia_tieng_Viet": "sự ngăn cách, vách ngăn; ở đây chọn nghĩa đồ vật ngăn không gian",
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81705",
+          "nguon": "vocab/krdict_han_viet.jsonl",
+          "ly_do_giu": "Tên vật thông dụng, cần phân biệt ba kiểu chỗ ngồi; nghĩa đã làm rõ trong mô tả dữ liệu; không phải chỗ trống hoặc đáp án trắc nghiệm."
+        }
+      ],
+      "tu_da_thay": [
+        {
+          "tu_cu": "모둠",
+          "id": "90236",
+          "nghia_id": "1",
+          "nghia": "nhóm học sinh ở trường tiểu học hoặc trung học để học tập hiệu quả",
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90236",
+          "thay_bang": "토론용 좌석",
+          "ly_do": "Nghĩa gốc hẹp về nhóm học sinh; nhãn mới khớp chức năng thảo luận ở thư viện; 토론 và 용 có trong kho."
+        },
+        {
+          "tu_cu": "버티다",
+          "id": "14497",
+          "nghia_id": "1",
+          "nghia": "chịu đựng lâu dài",
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497",
+          "thay_bang": "견디다",
+          "ly_do": "Dùng từ có sẵn trong kho mà giữ nguyên lập luận."
+        },
+        {
+          "tu_cu": "안내실",
+          "trang_thai_tra": "Không có mục từ nguyên dạng trong KRDICT cục bộ; không coi là đã xác minh mục từ độc lập.",
+          "thay_bang": "학교 사무실",
+          "ly_do": "Hai từ thay thế đều có trong kho, đúng cơ quan nhận bản đồ đã đánh dấu."
+        }
+      ],
+      "chua_xac_minh_trong_ban_cuoi": [],
+      "luu_y": "Cấp sơ/trung/cao của KRDICT chỉ tham khảo, không quy đổi thành exact TOPIK 1–6. Không trích ví dụ."
+    },
+    "ghi_chu_sua": "Kiểm 54 lần đầu nhận nhầm 아니다 là đuôi 니다; đã diễn đạt lại tự nhiên thành 가치가 보장되지는 않는다, không sửa công cụ hoặc chuẩn."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thông báo tuyển sinh viên kiểm tra bản đồ khuôn viên và nộp bản đánh dấu",
+    "52": "Đọc thành tiếng để phát hiện cách diễn đạt thiếu tự nhiên",
+    "53": "Biểu đồ cột lựa chọn ba loại chỗ ngồi thư viện năm 2020 và 2025, kèm nguyên nhân",
+    "54": "Vai trò và giới hạn của lòng kiên nhẫn; căn cứ tiếp tục hoặc chuyển hướng"
+  },
+  "limitations": [
+    "Chưa chạy evals giải mù hoặc reviewer độc lập; không tự điền kết quả evals.",
+    "Chưa tạo hay kiểm trực quan hình/PDF, chưa upload hoặc thông báo Telegram.",
+    "Runner cấu trúc bỏ qua từ vựng phần Viết nên đã quét Kiwi và tra KRDICT bổ sung riêng."
+  ]
+}

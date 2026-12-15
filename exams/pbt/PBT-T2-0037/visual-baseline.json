@@ -1,0 +1,18 @@
+{
+  "draft_sha256": "da34f19214c2648edbdd1d0d5a16eabb43620000fb724f267195fda31e47714d",
+  "purpose": "Appearance continuity from inspected existing images; no content or answer changes",
+  "groups": [
+    {
+      "question": 1,
+      "reference": "1_1.png",
+      "reference_sha256": "93fde0e1dda3fe2d25d427e8aa99456b54bcd92713fa3ad65fc0bc36ef477112",
+      "appearance": "Man: short black hair, gray long-sleeve collared shirt, black trousers, black shoes. Woman: dark ponytail, blue long-sleeve collared shirt, beige trousers (not skirt and not black trousers), white sneakers. Same plain gray rectangular partition with metal T shaped feet."
+    },
+    {
+      "question": 2,
+      "reference": "2_3.png",
+      "reference_sha256": "d8ebd79805bb183c007dd3f3b70ca33e1b84a879441e4862a3be21b3780683d5",
+      "appearance": "Man: short black hair, blue long-sleeve collared shirt, black trousers, black shoes. Woman: dark ponytail, white long-sleeve collared shirt, dark gray trousers and white sneakers. A tall two-compartment wooden cabinet and large black oblong instrument case."
+    }
+  ]
+}

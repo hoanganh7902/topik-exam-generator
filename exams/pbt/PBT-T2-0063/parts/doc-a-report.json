@@ -1,0 +1,50 @@
+{
+ "part": "doc-a",
+ "da_soan": "Đọc 1–25 (câu phẳng 55–79), 10 nhóm; câu 79 nằm trong khối '## Nhóm 79–81' (doc-b nối tiếp từ 80)",
+ "checks": {
+  "b5_check_structure doc:1-25": "0 lỗi; ghi chú: câu 64 (hình E, chữ ít nên đo 'dễ' dù khung 'vừa'), từ ngoài kho nhẹ 페달, 덮다, 탁하다, 윗, 낡다",
+  "b5_check_extra": "0 CHẶN thuộc phần này (CHẶN C6 chỉ do thiếu doc-b); 2 cảnh báo J3 là câu lệnh chuẩn bắt buộc của câu 73, 75; ghi chú B3 6 từ ngoài kho (건조대, 낡다, 덮다, 윗, 탁하다, 페달)",
+  "b5_check_grammar": "0 CHẶN, 0 cảnh báo",
+  "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+  "b5_check_part": "0 cặp nghi ngờ J1 (lần đầu 1 cặp ở câu 73 trùng ý với PBT-T2-0021 về thông báo điện thoại và tập trung; đã viết lại chủ đề)",
+  "b5_check_mo_ho": "0 lỗi CHẶN"
+ },
+ "nghi_ngo_j1": [
+  {
+   "cau": "73",
+   "doi_chieu": "PBT-T2-0021",
+   "quyet_dinh": "viết lại",
+   "ly_do": "cùng ý thông báo điện thoại làm đứt tập trung, đáp án 하지만; đổi sang chủ đề chuẩn bị nguyên liệu trước khi nấu"
+  }
+ ],
+ "chu_de": {
+  "55": "thư viện gọi vì chưa trả sách",
+  "56": "nhân viên mới làm như người lâu năm",
+  "57": "giữ ngày dọn dẹp đã hứa trong nhóm hàng xóm",
+  "58": "thành ngữ 귀가 얇다 khi mua theo quảng cáo",
+  "59": "quảng cáo thay lưới chống côn trùng",
+  "60": "quảng cáo dép đi trong nhà giảm tiếng bước chân",
+  "61": "quảng cáo giá phơi đồ gấp gọn",
+  "62": "thông báo cho mượn ô",
+  "63": "thông báo tuyển thành viên nhóm đi bộ buổi sáng",
+  "64": "đồ thị cột cách nhận bưu kiện theo độ tuổi",
+  "65": "bài báo đổi chỗ đỗ xe trống thành sân chơi",
+  "66": "bài báo bảng giờ xe buýt chữ lớn cho người cao tuổi",
+  "67": "sắp xếp: từ mới vào từ điển",
+  "68": "sắp xếp: học đi xe đạp với cha",
+  "69": "sắp xếp: đọc tiểu thuyết bạn giới thiệu",
+  "70": "cách xếp thực phẩm trong tủ lạnh",
+  "71": "câu chào ở thang máy chung cư",
+  "72": "mở cửa sổ đổi không khí mùa đông",
+  "73-74": "chuẩn bị nguyên liệu trước khi nấu",
+  "75-76": "đặt một việc cho sáng mai để dậy sớm",
+  "77-78": "tùy bút: vạch chiều cao trên tường căn nhà cũ trước khi chuyển đi",
+  "79": "tiêu đề: cửa hàng trống thành không gian đọc, nhóm cư dân tiếp tục họp"
+ },
+ "limitations": [
+  "Chưa chạy evals; câu sắp xếp (67–69) và điền (55–56, 70–72, 75) tự giải lại từng phương án nhưng chưa có người giải độc lập",
+  "Câu 64 dùng hình loại E (đồ thị cột hai chuỗi), chưa dựng ảnh; tổng mỗi chuỗi = 100",
+  "Câu lệnh nhóm 73–76 giữ định dạng '19./21. ... / 20./22. ...' theo design-guide, nên check_extra báo J3 (bắt buộc)",
+  "Chủ đề nhà ở/cộng đồng chỉ ở một phần (câu 59–60, 65–66, 71–72, 77–78); không dùng chủ đề của Nghe (phòng sinh hoạt chung, phương ngữ, tình nguyện, nông nghiệp đô thị, thơ, thiết kế nhà ở, sửa sách, ngân hàng thời gian, sửa nhà cũ, tục ngữ) nhưng câu 77–78 có yếu tố nhà cũ (kỷ niệm, không phải sửa nhà)"
+ ]
+}

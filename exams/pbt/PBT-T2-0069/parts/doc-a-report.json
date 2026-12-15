@@ -1,0 +1,53 @@
+{
+  "part": "doc-a",
+  "da_soan": {"tu": 55, "den": 79, "so_cau": 25, "file": "parts/doc-a.md"},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0069 doc-a",
+    "tung_nhom": {"55-56": "0 lỗi", "57-58": "0 lỗi", "59-62": "0 lỗi", "63-66": "0 lỗi", "67-69": "0 lỗi", "70-72": "0 lỗi", "73-74": "0 lỗi", "75-76": "0 lỗi", "77-78": "0 lỗi", "79-79": "0 lỗi"},
+    "final": "Đã chạy --final sau sửa cuối: cấu trúc 0 lỗi, 11 ghi chú; ngữ pháp 0 CHẶN, 2 CẢNH BÁO; mơ hồ máy 0 lỗi chắc chắn; J1 0 cặp nghi ngờ (ngưỡng 0.45, 61 đề, gồm 3 đề đang soạn song song).",
+    "muc_tieu_do_dai": "Đã sửa theo số đếm máy: câu 68 dài, câu 69 ngắn, câu 70 dài, câu 77 dài; câu 75 có 148 chữ Hàn, đúng khoảng vừa 144–158 trong khung, dù checker ghi khó trong ghi chú.",
+    "thu_tung_phuong_an": "67: tiếng động → tìm ốc lỏng → siết → thử; 68: chia thân gừng → đặt và phủ đất → chăm sau phủ → tổng kết; 69: chọn chỉ → thắt nút → đan → nối đầu. Ba nhiễu mỗi câu bị gãy tiền ngữ, thao tác trước-sau hoặc kết luận trước diễn giải; đã ghi riêng lý do.",
+    "canh_bao_ngu_phap": [
+      {"cau": 62, "mau": "ᆯ+분", "quyet_dinh_cua_nguoi_soan": "되살릴 분 là định ngữ tương lai trước danh từ kính ngữ 분, dùng để tuyển người; không sai cấu trúc."},
+      {"cau": 77, "mau": "고+가", "quyet_dinh_cua_nguoi_soan": "끌고 갔을 것이다 có 끌고 가다 và hồi tưởng giả định; không phải mẫu 고+가 cần liệt kê riêng."}
+    ],
+    "tu_ngoai_kho": {
+      "nguon_tra": "vocab/krdict_han_viet.jsonl; chỉ tra mục từ và nghĩa, không dùng ví dụ để soạn",
+      "so_tu": 22,
+      "tu": ["수령", "들짐승", "지나다니다", "단단히", "드라이버", "덮다", "줄기", "가닥", "매듭", "엮다", "팔찌", "동공", "눌리다", "단서", "구간", "나뭇잎", "공구", "깔다", "내려놓다", "입가", "체인", "페달"],
+      "cap_tham_khao": {"1-2": ["팔찌"], "3-4": ["지나다니다", "드라이버", "덮다", "줄기", "엮다", "나뭇잎", "깔다", "내려놓다", "페달"], "5-6": ["수령", "들짐승", "단단히", "가닥", "매듭", "동공", "눌리다", "단서", "구간", "공구", "입가", "체인"]},
+      "ghi_chu": "Kho KRDICT chỉ gán sơ/trung/cao cấp, không chứng minh cấp TOPIK chính xác. Tất cả nằm trong nội dung, dưới hạn mức từng nhóm; không có từ ngoài kho trong phương án. 경첩 không có mục từ nên đã đổi sang diễn đạt 문을 잇는 쇠 부분. 신발 깔창 đổi thành 신발 쿠션 cùng sản phẩm để phương án trong kho."
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "Dự định về nhà sớm không thành vì tắc đường, -려다가",
+    "56": "Mở cửa thì thấy phòng, -자",
+    "57": "Ăn sáng qua loa, -는 둥 마는 둥",
+    "58": "Khả năng một mình nhấc thùng, -을 만하다",
+    "59": "Miếng đệm lót trong giày",
+    "60": "Gối cổ khi ngủ ngồi trên hành trình",
+    "61": "Kéo cắt vải",
+    "62": "Mời người cộng tác phục dựng áo truyền thống từ ảnh",
+    "63": "Lịch nhận đồ gốm và điều kiện người nhà nhận thay",
+    "64": "Bảng số người chọn bốn hoạt động cuối tuần",
+    "65": "Dựng hàng rào ngăn thú vào ruộng, mở ban ngày đóng ban đêm",
+    "66": "Đêm văn học dựng cảnh tiểu thuyết thành kịch",
+    "67": "Siết ốc bản lề chữa tiếng cửa kêu",
+    "68": "Trồng gừng từ thân ngầm có mắt",
+    "69": "Đan vòng tay bằng chỉ tặng bạn",
+    "70": "Đồng tử thay đổi kích thước tự động theo ánh sáng",
+    "71": "Chào ngắn lặp lại để kết bạn với hàng xóm khi chuyển nhà",
+    "72": "Bọc riêng quả để giảm lực va đập",
+    "73-74": "Ghi từ khóa nhỏ ngay khi tỉnh để nhớ giấc mơ",
+    "75-76": "Đo tốc độ dòng chảy bằng khoảng cách và thời gian lá trôi",
+    "77-78": "Tùy bút tự lắp lại xích xe đạp, mãn nguyện vì tự sửa được",
+    "79": "Tiêu đề triển lãm tranh bóng gây ấn tượng khi tắt đèn"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn, chưa phải kết quả evals hoặc giải mù độc lập.",
+    "Không sửa khung/de-nhap, không media/upload/Telegram, không gọi tác nhân khác.",
+    "Chưa chạy riêng b1_da_dung kiem do lời giao việc yêu cầu chỉ dùng runner cố định; đã đọc da-dung.md và không dùng đáp án ngắn nằm trong danh sách cấm cùng nhóm.",
+    "Câu 79 tạm là nhóm 79–79, chờ bộ gộp nối nhóm 80–81; câu lệnh tiêu đề giống chuẩn."
+  ]
+}

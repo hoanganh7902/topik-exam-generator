@@ -1,0 +1,59 @@
+{
+  "part": "nghe-b",
+  "da_soan": "31–50; 20 câu, 10 đoạn nghe chung",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0054 nghe-b",
+    "tung_nhom": "Đã kiểm sau mỗi nhóm; sửa lỗi từ ngoài kho ở phương án và kiểm lại 0 lỗi trước khi tiếp tục. Sau khi bổ sung fence VOICE đã kiểm lại toàn bộ 31–42.",
+    "final": "Đã chạy lại --final sau khi thêm nhãn Câu lệnh: exit 0, cấu trúc 0 lỗi; ngữ pháp 0 CHẶN, 5 CẢNH BÁO; J1 0 cặp nghi ngờ, so 46 đề gồm 3 đề đang soạn.",
+    "do_dai_chu_han": {
+      "31–32": 224,
+      "33–34": 230,
+      "35–36": 274,
+      "37–38": 224,
+      "39–40": 265,
+      "41–42": 273,
+      "43–44": 276,
+      "45–46": 277,
+      "47–48": 269,
+      "49–50": 279
+    },
+    "do_dai": "Đếm bằng script, bỏ nhãn người nói; cả 10 đoạn đúng mục tiêu khung.tsv.",
+    "canh_bao_ngu_phap": [
+      {
+        "cau": "35–36",
+        "mau": "려+하",
+        "quyet_dinh": "giữ",
+        "ly_do": "살펴보려 합니다 là cấu trúc ý định -려 하다 hợp lệ; cảnh báo chỉ do không thấy mẫu trong bảng giáo trình."
+      },
+      {
+        "cau": "47–48",
+        "mau": "는+조",
+        "quyet_dinh": "giữ",
+        "ly_do": "관찰하는 조 là định ngữ động từ + danh từ 조 (nhóm), không phải đuôi ngữ pháp mới."
+      },
+      {
+        "cau": "50",
+        "mau": "려+하",
+        "quyet_dinh": "giữ",
+        "ly_do": "폐기하려 한다 là ý định -려 하다 hợp lệ trong một phương án nhiễu."
+      }
+    ],
+    "tu_ngoai_kho_trong_voice": "14 ghi chú theo từng câu, đều dưới mức cho phép: 물들이다, 차도, 무관, 단단, 무르다, 이곳, 흘러들다, 엮다, 조만, 단서. 조만 là lỗi phân tích 조+만 (chỉ nhóm); các từ còn lại có nghĩa được bối cảnh lời nghe làm rõ. Không có từ vượt trần ở phương án.",
+    "tu_giai": "Đã đối chiếu bốn phương án từng câu với lời nghe; ghi rõ ba lý do nhiễu và mã họ phù hợp. Câu 39 được chốt bằng lời báo trước hai loại hạt và điều kiện trồng; mọi câu chi tiết chỉ một phương án khớp. Không có câu chèn/sắp xếp trong phần này.",
+    "dinh_dang": "Bốn phương án trên một dòng theo đính chính của điều phối; khối VOICE có fence/range; đã thêm nhãn **Câu lệnh:** cho đủ 10 nhóm, giữ nguyên nội dung/đáp án. Nhãn Câu giới thiệu giữ nguyên."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31–32": "Thu âm cảnh quan âm thanh: ghi cả âm thanh khó chịu kèm hoàn cảnh",
+    "33–34": "Nhuộm chàm: phán đoán, chờ màu đổi khi gặp không khí",
+    "35–36": "Bóng cây đô thị: khai mạc nhóm khảo sát vị trí bóng theo lối đi",
+    "37–38": "Nhịp sinh học thực vật: kinh nghiệm ngày đêm và hệ thống thời gian nội tại",
+    "39–40": "Ngân hàng hạt giống: tái tạo hạt, điều kiện trồng theo loài",
+    "41–42": "Ký ức mùi hương: tôn trọng trải nghiệm riêng và thời gian gợi nhớ",
+    "43–44": "Hang trú chim trong vách đất: cấu trúc chống nóng và nước",
+    "45–46": "Ghi chép nghề thủ công: hỏi cảm nhận vật liệu để ghi tiêu chí phán đoán",
+    "47–48": "Chia ca thực hành: nhiệm vụ quan sát và tổng kết chung là điều kiện hiệu quả",
+    "49–50": "Bảo tồn dấu dụng cụ cổ: ghi dấu mòn trước xử lý bề mặt"
+  },
+  "limitations": "Chưa gộp de-nhap, chưa evals độc lập, chưa tạo hoặc kiểm media, chưa upload hay gửi Telegram. Các số liệu kiểm máy không thay thế đánh giá nội dung độc lập ở evals."
+}

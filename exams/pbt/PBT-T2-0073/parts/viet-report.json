@@ -1,0 +1,82 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "part_check_51_51": "ĐẠT: 0 lỗi, 0 ghi chú",
+    "part_check_52_52": "ĐẠT: 0 lỗi, 0 ghi chú",
+    "part_check_53_53": "ĐẠT: 0 lỗi, 0 ghi chú",
+    "part_check_54_54": "ĐẠT sau sửa: 0 lỗi, 0 ghi chú",
+    "part_check_final": "ĐẠT: 4 câu, 0 lỗi, 0 ghi chú; ngữ pháp 0 CHẶN, 0 CẢNH BÁO; J1 0 cặp ở ngưỡng 0.45 so với 65 đề, gồm 3 đề đang soạn song song",
+    "do_dai_dap_an_mau": {"53": 256, "54": 662, "don_vi": "ký tự kể cả dấu cách và dấu câu; xuống dòng được chuẩn hóa thành một dấu cách"},
+    "tu_kiem": [
+      "51 và 52: mỗi chỗ một câu chuẩn, hai biến thể chấp nhận được; không chép lại câu lân cận.",
+      "53: ba chuỗi qua ba năm, mỗi năm tổng 100%; cả chín điểm khớp mẫu; chuyển vị trí cao nhất từ thẻ sang điện thoại; hai nguyên nhân đều có trong tài liệu, không suy luận ngoài nguồn.",
+      "54: gợi ý theo đúng hiện trạng, vấn đề, giải pháp; mẫu trả lời đủ ba ý, phân biệt tự tin có căn cứ và sẵn lòng học hỏi với tự hạ thấp năng lực.",
+      "Barem dùng nguyên chuẩn mục 5: câu 51/52 mỗi chỗ 5; câu 53 7+7+16; câu 54 12+12+26, các mức A–F không sửa.",
+      "Quét bổ sung toàn bộ viet.md bằng Kiwi trong native Python 3.9 và .runtime/topik-macos-py39/lib, các loại từ KEEP như bộ kiểm cấu trúc; đối chiếu mục từ với vocab_final.tsv vì bộ kiểm tự bỏ qua phần Viết. Bốn hình thức ngoài kho đều đã tra trong krdict_han_viet.jsonl, chỉ lấy mục từ/nghĩa/cấp/liên kết, không lấy ví dụ."
+    ],
+    "tu_ngoai_kho": [
+      {
+        "hinh_thuc": "가령",
+        "tu_tieng_Han": "가령",
+        "id": "16412",
+        "nghia_id": "2",
+        "nghia_Han": "예를 들어.",
+        "nghia_Viet": "giả như, giả tỉ như; nêu ví dụ",
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16412",
+        "vi_tri": "54: mở ví dụ giả định về người cùng làm việc; dùng nghĩa nêu ví dụ",
+        "xu_ly": "Giữ: nghĩa phù hợp ví dụ minh họa; không suy ra cấp TOPIK chính xác."
+      },
+      {
+        "hinh_thuc": "거만 (gốc trong 거만하다고, 거만함)",
+        "tu_tieng_Han": "거만",
+        "id": "26809",
+        "nghia_id": "1",
+        "nghia_Han": "잘난 체하며 자기보다 남을 낮추어 봄.",
+        "nghia_Viet": "sự cao ngạo, sự kiêu căng, sự ngạo mạn",
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26809",
+        "vi_tri": "54: đánh giá nhầm người trình bày ý kiến rõ ràng là kiêu căng",
+        "xu_ly": "Giữ: từ thiết yếu để phân biệt khiêm tốn và tự tin; không suy ra cấp TOPIK chính xác."
+      },
+      {
+        "hinh_thuc": "저희",
+        "tu_tieng_Han": "저희",
+        "id": "71231",
+        "nghia_id": "1",
+        "nghia_Han": "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말.",
+        "nghia_Viet": "chúng tôi, chúng em, chúng con; người nói xưng khiêm nhường cho nhóm gồm bản thân",
+        "grade_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231",
+        "vi_tri": "51: 저희 모임, nhóm gửi thư xưng với 선생님",
+        "xu_ly": "Giữ: đúng phong cách thư lịch sự; không chọn nghĩa 3 chỉ bọn họ; không suy ra cấp TOPIK chính xác."
+      },
+      {
+        "hinh_thuc": "회신",
+        "tu_tieng_Han": "회신",
+        "id": "88145",
+        "nghia_id": "1",
+        "nghia_Han": "질문이나 편지 등에 대하여 편지나 전화 등으로 답을 함.",
+        "nghia_Viet": "sự hồi âm",
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=88145",
+        "vi_tri": "51: nhãn ý chính cho thẻ, không nằm ở văn bản đề hoặc đáp án mẫu",
+        "xu_ly": "Giữ trong ý chính: đúng nghĩa hồi đáp thư; không suy ra cấp TOPIK chính xác."
+      }
+    ]
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư mời viết giới thiệu đường đi bộ cho hướng dẫn khu phố; hỏi khả năng tham gia trước khi định lịch.",
+    "52": "Đổi vị trí ngồi giúp học nhóm trao đổi với người khác, thực hiện ở khoảng chuyển bài để giữ mạch học.",
+    "53": "Đường biểu diễn tỷ lệ tiền mặt, thẻ, điện thoại qua 2019/2022/2025 và nguyên nhân chuyển dịch.",
+    "54": "Thái độ khiêm tốn trong xã hội coi trọng tự thể hiện; hiện trạng, hệ quả nhầm lẫn với thiếu tự tin, giải pháp."
+  },
+  "limitations": [
+    "Chưa thực hiện giải mù, reviewer hoặc evals; không tự điền kết quả các vai này.",
+    "Chưa tạo hoặc kiểm trực quan hình/PDF, chưa upload và chưa gửi Telegram.",
+    "Các nhãn sơ/trung/cao KRDICT chỉ tham khảo, không xác nhận exact TOPIK 1–6.",
+    "J1 máy không tìm cặp nghi ngờ nên không có cặp cần phân xử thủ công; vẫn cần reviewer độc lập đánh giá toàn đề sau gộp."
+  ]
+}

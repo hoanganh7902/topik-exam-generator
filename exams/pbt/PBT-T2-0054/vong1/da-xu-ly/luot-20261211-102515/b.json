@@ -1,0 +1,118 @@
+{
+  "da_kiem": [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 90,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm `당시 만드는 사람의 작업 방식` không tự nhiên và sai quan hệ thời gian trong đoạn nói về giấy cổ; `만드는 사람` là định ngữ hiện tại, không diễn đạt đúng người đã làm giấy vào thời đó.",
+      "sua": "Sửa thành `당시 종이를 만들던 사람의 작업 방식` hoặc `그 종이를 만든 사람의 작업 방식`."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 98,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn chung câu 98–99 viết `세 분 뒤에 측정`, `세 분이라는 시간`. Khi chỉ thời lượng ba phút phải dùng số Hán Hàn `삼 분(3분)`; `세 분` thông thường có nghĩa là ba vị/người.",
+      "sua": "Đổi cả hai chỗ thành `삼 분 뒤에 측정`, `삼 분이라는 시간`."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "D5",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu đọc đồ thị buộc các nhiễu dựa vào quan hệ số liệu, nhưng ba nhiễu vẫn đo ba lỗi khác nhau: chọn nhầm giá trị cao nhất, đảo quan hệ lớn–nhỏ và cho hai giá trị bằng nhau. Chúng không tạo đáp án thứ hai và không vô lý lộ liễu."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Phương án ② dùng `모두` làm mức phủ định quá mạnh và khiến nhiễu dễ bị loại bằng hình thức. Nên sửa thành `찍어 둔 사진을 지우는 것이 좋다`; nội dung vẫn sai rõ nhưng không dựa vào từ tuyệt đối."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 70,
+      "quyet_dinh": "sửa",
+      "ly_do": "Phương án ④ dùng `언제나` đối lập quá lộ với luận điểm thay đổi vị trí chụp. Nên sửa thành `가능하면 같은 높이에서 찍는 것이 좋다` để giữ một nhiễu sai nhưng bớt dấu hiệu hình thức."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 72,
+      "quyet_dinh": "sửa",
+      "ly_do": "`무조건` khiến phương án ① trở thành phát biểu cực đoan, dễ loại mà không cần hiểu quan hệ giữa lịch và thời tiết. Nên sửa thành `달력에 적힌 날짜를 기준으로 씨를 뿌린다`."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 75,
+      "quyet_dinh": "sửa",
+      "ly_do": "`모두` trong phương án ④ làm nhiễu tuyệt đối hóa không cần thiết. Nên sửa thành `찾기 힘든 조각은 따로 빼 놓고 보자`; phương án vẫn sai vì không đưa ra tiêu chí tạo phần khung."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 76,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trong phương án ③, `모두 한곳에 모여 있다` là nội dung cốt lõi của một ngộ nhận cụ thể, đối lập trực tiếp với dữ kiện cùng một màu được dùng ở nhiều chỗ. Từ `모두` không tự nó làm lộ đáp án và phương án vẫn là nhiễu có thể thu hút người đọc lướt."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 82,
+      "quyet_dinh": "sửa",
+      "ly_do": "`빈 곳을 모두 없애려는` vừa tuyệt đối vừa quá xa luận điểm bản đồ ký ức được cấu tạo theo kinh nghiệm cá nhân. Nên sửa thành `지도의 빈 곳을 줄이려는 목적으로` để nhiễu tự nhiên hơn mà vẫn sai."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 83,
+      "quyet_dinh": "sửa",
+      "ly_do": "`모두 바꾸는` làm phương án ② cực đoan và dễ bị loại bằng từ khóa. Nên sửa thành `오래된 기호를 새로운 음악의 기호로 바꾸는`; phương án vẫn sai vì thay ký hiệu không truyền lại cách diễn tấu."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 89,
+      "quyet_dinh": "sửa",
+      "ly_do": "`반드시` khiến phương án ③ lộ là khái quát tuyệt đối. Nên sửa thành `함께 일하는 사람의 수가 많아지면 개인이 해야 할 일의 양이 줄어든다`; phát biểu vẫn không phải chủ đề của đoạn nhưng bớt mẹo hình thức."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 91,
+      "quyet_dinh": "sửa",
+      "ly_do": "Phương án ③ có cả `모두` và kết luận `실제 물건을 전시할 필요가 없어진다`, nên quá cực đoan và lộ. Nên đổi thành một nhiễu gần hơn như `설명문에 유물의 정보를 자세히 담아 실제 물건의 관찰을 대신해야 한다`."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 92,
+      "quyet_dinh": "sửa",
+      "ly_do": "`모든 사용자가 언제나` làm phương án ④ lộ rõ là tuyệt đối hóa. Nên sửa thành `제품의 빈 부분이 넓어질수록 사용하기가 더 편해진다`; vẫn sai vì biến tác dụng của khoảng trống phù hợp thành quan hệ càng rộng càng tốt."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 98,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`개인의 생각을 순서 없이 모두 적는` diễn đạt đúng đặc trưng của loại nhật ký mà đoạn văn chủ động đối chiếu với bản ghi lý do lựa chọn. `모두` mang nội dung cần thiết cho phép đối chiếu, không phải dấu hiệu đơn độc để đoán đáp án."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 98,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`( )에 들어갈 말로 가장 알맞은 것을 고르십시오` là câu lệnh chuẩn, cố định của dạng bài TOPIK, không phải nội dung sáng tạo lấy từ giáo trình. Giữ nguyên câu lệnh giúp đúng khuôn đề."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 99,
+      "quyet_dinh": "sửa",
+      "ly_do": "`항상 동일하게 유지해야 한다` là phát biểu tuyệt đối nên dễ loại bằng hình thức. Nên sửa thành `관찰 기구의 종류가 달라져도 측정 시간은 이전과 같게 유지해야 한다`; phương án vẫn sai vì đoạn yêu cầu xem lại căn cứ khi dụng cụ đổi."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 99,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`연구자가 떠올린 생각을 모두 적으면` là chi tiết dùng để dựng đúng quan niệm sai đã được đoạn văn bác bỏ khi phân biệt nhật ký với hồ sơ lý do lựa chọn. Từ `모두` có chức năng nghĩa rõ và không làm phương án sai chỉ vì hình thức."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 103,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn của dạng điền chỗ trống TOPIK, không phải câu nội dung sao chép từ nguồn có bản quyền. Không nên diễn đạt lại câu lệnh chuẩn."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

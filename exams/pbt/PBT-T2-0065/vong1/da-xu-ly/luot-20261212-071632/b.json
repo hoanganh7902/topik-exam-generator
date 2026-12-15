@@ -1,0 +1,76 @@
+{
+  "da_kiem": [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104],
+  "loi": [
+    {
+      "ma_muc": "A7",
+      "cau": 59,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Tên sản phẩm `손잡이 천` vẫn hiểu được nhờ câu quảng cáo và hình, nhưng hơi kém tự nhiên như một danh từ sản phẩm.",
+      "sua": "Nếu muốn làm mượt, có thể dùng `문손잡이 덮개` hoặc `문손잡이 커버`; không bắt buộc vì đáp án hiện tại vẫn duy nhất."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 100,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Cụm `판매 시기보다 사용 목적을 먼저 살펴야 한다` hơi lệch với mạch nói về mẫu mới và ngày ra mắt.",
+      "sua": "Có thể đổi `판매 시기보다` thành `출시 시기보다` để khớp chính xác hơn với câu sau; không ảnh hưởng tính đúng duy nhất của đáp án."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B5",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`대신 오실 분은` dùng định ngữ -(으)ㄹ trước `분`, là cấu trúc thông dụng, tự nhiên và hoàn toàn phù hợp cấp 3–6; cảnh báo chỉ do máy không nhận ra tổ hợp hình thái."
+    },
+    {
+      "ma_muc": "B8",
+      "cau": 73,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trong `글까지 쓰는 일이 시간을 더 빼앗는 것처럼`, `일이` là danh từ `일` cộng tiểu từ chủ cách `이`, còn `시간` là tân ngữ của `빼앗다`; không có số Hán Hàn `일이 시간` và không có lỗi cách đếm."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 73,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`( )에 들어갈 말로 가장 알맞은 것을 고르십시오.` là câu lệnh chuẩn cố định của dạng bài TOPIK, không phải nội dung câu hỏi được sao chép; giữ nguyên giúp đúng định dạng thi."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 75,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn của dạng điền chỗ trống, cần lặp lại nhất quán giữa các nhóm và không tạo vấn đề về tính nguyên bản của nội dung."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 80,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Dù cùng thuộc họ L3, ba nhiễu bóp nghĩa theo ba hướng khác nhau: cùng trồng, bán hạt mới và dạy bảo quản. Cả ba đều sai rõ, không có phương án thứ hai bảo vệ được."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 93,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba vị trí sai đều thiếu tiền ngữ cho `이 두 줄`, nhưng sai ở các giai đoạn mạch văn khác nhau; chỉ ㉣ đứng sau câu giới thiệu đúng hai vệt sóng. Tính duy nhất của đáp án rất rõ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 98,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cụm bị báo là câu lệnh chuẩn của đề TOPIK chứ không phải văn liệu hay ý tưởng nội dung; việc lặp lại là cần thiết để người thi nhận đúng dạng câu."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 102,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ④ dùng `모든` nhưng chính bài đọc nêu trực tiếp `모두가 모든 결정에 참여하자는 뜻이 아니라`, nên đây là nhiễu đối lập có căn cứ chứ không phải chỉ lộ đáp án nhờ một từ tuyệt đối."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 103,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn cố định của dạng điền chỗ trống; không cần diễn đạt khác đi vì thay câu lệnh có thể làm lệch định dạng TOPIK."
+    }
+  ],
+  "ket_luan": "đạt"
+}

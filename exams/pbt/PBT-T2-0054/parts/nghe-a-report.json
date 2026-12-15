@@ -1,0 +1,89 @@
+{
+  "part": "nghe-a",
+  "da_soan": "1–30",
+  "checks": {
+    "sau_moi_nhom": "Đã chạy scheduled_runner.py part-check trực tiếp cho 1–2, 3–3, 4–8, 9–12, 13–16, 17–20, 21–22, 23–24, 25–26, 27–28, 29–30; sửa lỗi phương án ngoài kho trước khi soạn nhóm sau.",
+    "final": "Sau sửa fence: part-check PBT-T2-0054 nghe-a --final exit 0; 30 câu, 0 lỗi cấu trúc, 14 ghi chú; ngữ pháp 0 CHẶN, 3 CẢNH BÁO; J1 0 cặp nghi ngờ ngưỡng 0.45 so 46 đề (3 đề đang soạn song song). Kết quả trước fence bỏ sót voice nên đã bị thay thế bằng kết quả này.",
+    "do_dai_va_khung": "Máy đã kiểm độ dài, phương án, điểm, mức khó và đáp án theo khung; 0 lỗi.",
+    "tu_giai": "Tự đối chiếu từng nhiễu với lời thoại; mỗi câu đúng một phương án theo thông tin đã cho. Cặp dùng chung voice chỉ ghi ở câu đầu. Giữ đúng nguồn hội thoại/thông báo/tin/phỏng vấn. Phương án trên một dòng theo đính chính của điều phối.",
+    "chien_luoc": "Mỗi câu ít nhất hai mã chiến lược; riêng câu 3 dùng J5 cho cả ba đồ thị sai số liệu vì cả ba đều là lỗi số liệu. Họ N đã phân bố lại để không quá 35% cho một mã.",
+    "dinh_dang": "25 khối VOICE và 12 khối HÌNH có fence riêng, 11 nhóm có nhãn Câu lệnh; 5 cặp dùng header VOICE a–b. Không sửa đáp án/khung/de-nhap/script.",
+    "sua_toi_thieu": "Sửa hai trợ từ 지도을→지도를 và 지도은→지도는. Sau khi parser đọc được voice, thay 뚜껑 bằng 상자 ở câu2, thêm 오늘 ở câu4, thêm 튼튼한/미리 ở21, thêm 천천히 ở23; bỏ 집에서 ở25; rút câu hỏi mở đầu ở29. Giữ ý chính, tình huống và mọi đáp án.",
+    "do_dai_voice_thuc": {
+      "1": 72,
+      "2": 44,
+      "3": 99,
+      "4": 32,
+      "5": 51,
+      "6": 57,
+      "7": 71,
+      "8": 75,
+      "9": 109,
+      "10": 94,
+      "11": 123,
+      "12": 70,
+      "13": 151,
+      "14": 117,
+      "15": 118,
+      "16": 90,
+      "17": 93,
+      "18": 157,
+      "19": 115,
+      "20": 163,
+      "21–22": 163,
+      "23–24": 181,
+      "25–26": 280,
+      "27–28": 197,
+      "29–30": 283
+    },
+    "canh_bao_ngu_phap": [
+      {
+        "cau": "9",
+        "mau": "가져다 놓을게요",
+        "quyet_dinh": "giữ",
+        "ly_do": "가져다 놓다 là kết hợp động từ tự nhiên: mang vật tới nơi rồi đặt ở đó; không sai hình thái."
+      },
+      {
+        "cau": "25–26",
+        "mau": "가려는 분들이",
+        "quyet_dinh": "giữ",
+        "ly_do": "Vĩ tố định ngữ ý định -(으)려는 bổ nghĩa cho danh từ kính ngữ 분, dùng tự nhiên trong câu phỏng vấn."
+      }
+    ],
+    "ghi_chu_cau21_23": "Runner ghi mức khó nhóm21/23 là khó; khung nguồn vẫn21–22 dễ và23 vừa/24 dễ. Độ dài thực21=163 đúng163–173,23=181 đúng180–196. Không sửa khung; chuyển chênh hiển thị cho điều phối.",
+    "tu_ngoai_kho_trong_voice": "Máy báo 매트, 공구, 전기밥솥, 덮다, 그거, 뚜껑, 수칙, 되가지다, 이거, 튀어나오다, 저희, 철심; tất cả trong giới hạn nhóm và không nằm trong phương án."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "Hai người chuyển đệm dựng đứng lên cầu thang",
+    "2": "Xếp hộp dụng cụ lớn dưới, nhỏ trên",
+    "3": "Số lượng bốn loại đồ điện được sửa",
+    "4": "Nhận lời mượn ô",
+    "5": "Trả áo bảo hộ kèm găng tay",
+    "6": "Nhờ cùng chuyển chậu cây ở hành lang",
+    "7": "Chấp nhận ghế rạp ở đầu hàng phía trước",
+    "8": "Ghép giấy gói quà bị cắt nhỏ",
+    "9": "Chuyển thẻ khách ra bàn ở cửa",
+    "10": "Gỡ nhãn kho cũ",
+    "11": "Lắp lại pin bàn phím đúng chiều",
+    "12": "Đợi bên tủ khóa để người nam gọi phụ trách",
+    "13": "Thang máy trở lại hoạt động sau kiểm tra",
+    "14": "Thông báo nhận lại kính bỏ quên",
+    "15": "Tin lớp chèo thuyền có giáo dục an toàn trước khi xuống sông",
+    "16": "Phỏng vấn về sân khấu cư dân tại chợ đêm",
+    "17": "Chia rau vườn dù hình dáng không đều",
+    "18": "Ghi thêm thời điểm thực hiện vào nhật ký thói quen",
+    "19": "Cho khách tự chọn tốc độ thuyết minh",
+    "20": "Phân trách nhiệm quản lý trước khi mở phòng mỹ thuật buổi sáng",
+    "21–22": "Chia nhẹ các thùng sách gửi nhà sinh hoạt người cao tuổi",
+    "23–24": "Người hướng dẫn sử dụng sơ đồ nổi bằng tay",
+    "25–26": "Phỏng vấn về tiêu chuẩn giấy nhận làm nguyên liệu tái chế",
+    "27–28": "Mời người giỏi sắp xếp cùng thi đóng đồ gọn",
+    "29–30": "Phỏng vấn người thiết kế lộ trình trên vách tập leo"
+  },
+  "limitations": [
+    "Chưa làm evals độc lập, chưa tạo hoặc kiểm media, chưa upload và không gửi Telegram theo phạm vi được giao.",
+    "Kiểm J1 bằng máy không thay đánh giá độc lập cùng ý.",
+    "Chưa gộp với phần khác để kiểm tổng thể; không sửa de-nhap.md hoặc khung.tsv."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "da_kiem": [],
+ "loi": [
+  {
+   "ma_muc": "H2",
+   "cau": 2,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Dòng nhãn nhiễu mô tả 'đang tìm', 'áo khoác', 'mở ô' nhưng mô tả tranh (2_1 không có ô; theo báo cáo, ② là lục thùng đồ, ③ giơ áo khoác) không khớp. Lời đọc chỉ nói về chiếc ô xanh được giao cho nam học sinh, nên nhãn phải bám đúng nội dung từng tranh để giải thích và chẩn đoán sau này không sai. Đáp án ④ không bị ảnh hưởng.",
+   "sua": "Sửa dòng 'Chiến lược nhiễu (cả câu)' của câu 2 cho khớp mô tả tranh thực tế: ① J1 (sai hành động: đang tìm trong thùng đồ), ② J1 (sai hành động: hai tay lục thùng đồ thất lạc), ③ J4 (sai đồ vật: giơ áo khoác xanh lá). Nếu tranh ① thực tế khác, đối chiếu lại từng tệp 2_1..2_3 rồi ghi nhãn theo đúng hình; không cần vẽ lại ảnh."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 67,
+   "muc": "CHẶN",
+   "mo_ta": "người phân xử yêu cầu sửa CẢNH BÁO: Phương án ② (나)-(가)-(라)-(다) đọc được: (나) nêu nhận định sai, (가) 그러므로 kết luận tự nhiên từ (나), (라) '때문이다' giải thích lý do, (다) nối tiếp. Nhãn G3 'kết luận trước lý do' quá chắc vì (나) đã là một lý do/tiền đề cho (가). Hai đáp án bảo vệ được là lỗi cứng A2.",
+   "sua": "Sửa (가) để buộc phải đứng sau (라): '(가) 그러므로 이런 문제를 막으려면 세제는 설명서에 적힌 양만 넣는 것이 좋다.' ('이런 문제' chỉ việc da ngứa nêu ở (라)). Giữ nguyên (나), (다), (라) và đáp án ④ (나)-(라)-(가)-(다); khi đó ② bị loại vì '이런 문제' chưa có tiền ngữ. Cập nhật nhãn G3 cho phù hợp."
+  }
+ ],
+ "quyet_dinh": []
+}

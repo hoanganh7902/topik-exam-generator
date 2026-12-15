@@ -1,0 +1,76 @@
+{
+  "part": "doc-b",
+  "da_soan": {
+    "ma_de": "PBT-T2-0067",
+    "cau": "80–104",
+    "so_cau": 25,
+    "file": "exams/pbt/PBT-T2-0067/parts/doc-b.md",
+    "thoi_diem_utc": "2026-12-12T01:23:49Z"
+  },
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0067 doc-b",
+    "tung_nhom": "Đã kiểm và sửa hết lỗi trước khi viết nhóm kế tiếp: 80–81, 82–85, 86–88, 89–92, 93–95, 96–97, 98–99, 100–101, 102–104.",
+    "final": {
+      "exit_code": 0,
+      "structure_loi": 0,
+      "structure_ghi_chu": 20,
+      "grammar_chan": 0,
+      "grammar_canh_bao": 0,
+      "mo_ho_loi_chac_chan": 0,
+      "j1_cap_nghi_ngo": 0,
+      "j1_so_de": 59,
+      "j1_de_dang_soan_song_song": 3,
+      "j1_nguong": 0.45
+    },
+    "do_dai_chu_han": {"80":12,"81":13,"82":125,"83":144,"84":158,"85":166,"86":164,"87":168,"88":154,"89":130,"90":155,"91":179,"92":179,"93":198,"94":212,"95":191,"96–97":366,"98–99":297,"100–101":328,"102–104":369},
+    "do_dai_muc_tieu": "Đã đối chiếu toàn bộ với khoảng bắt buộc trong khung. Câu87 ở đúng biên 168 của khoảng155–168; script ghi chú thuộc khoảng khó vì quy tắc phân mức dùng mốc168. Giữ mức vừa theo khung vì thông tin khớp được nêu trực tiếp, không suy luận xa.",
+    "tu_ngoai_kho": {
+      "ghi_chu": "Chỉ xuất hiện trong đoạn, nằm trong hạn mức nhóm; phương án cuối không có từ bị máy báo vượt trần. Chưa xác minh từ điển ngoài kho độc lập.",
+      "82": ["반짝이다", "줄기"],
+      "83": ["번개"],
+      "84": ["회색"],
+      "85": ["수평"],
+      "86": ["가닥", "꼬다", "꼬이다", "눌리다", "당기다", "밧줄"],
+      "87": ["끈적", "달라붙다", "덮다", "직후"],
+      "90": ["단서"],
+      "91": ["지나오다"],
+      "94": ["나란히"],
+      "95": ["진술"],
+      "96–97": ["그제야", "낡다", "내려놓다", "더듬다", "두드리다", "등받이", "맴돌다", "소리치다", "짚다"],
+      "98–99": ["가령", "명단"],
+      "100–101": ["직관"],
+      "102–104": ["나란히", "밀려나다", "엮다", "증언"]
+    },
+    "tu_giai": "Đã thử các phương án riêng lẻ và ghi lý do từng nhiễu ngay tại câu. Câu93 cần động tác tay trước đại từ 이 손동작. Câu94 cần định nghĩa khoảng trống sau 대기선 trước 이렇게 비워 둔 공간. Câu95 cần giới thiệu người phụ nữ và hai nhân vật trước 이 여자/앞의 두 인물, rồi mới đến 이러한 불일치. Các chỗ trống82–85,98,103 đều được đối chiếu với cả câu trước và sau.",
+    "a5": "Đã rà trợ từ/chủ ngữ và mốc quá khứ trong truyện96–97; lời 부탁했었다 phù hợp lời nhờ ở tuần trước, chuỗi hành động giao ghế ở quá khứ.",
+    "d6": "Đã tránh nhiễu dựa riêng vào từ tuyệt đối. Câu88① có điều kiện 전부 막았을 때만 được bác bỏ bằng cơ chế đổi âm khi mở lỗ trong đoạn; các nhiễu khác sai nội dung cụ thể."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "Tiêu đề lớp phân biệt tiếng chim",
+    "81": "Tiêu đề cửa hàng sửa hộp nhạc",
+    "82": "Độ bóng bề mặt trái cây không bảo đảm tươi",
+    "83": "Âm sấm đến lệch thời điểm theo khoảng cách",
+    "84": "Đổi màu nền bao bì phải kiểm lại tương phản chữ",
+    "85": "Chiều cao tay vịn phải xét từ mỗi bậc thang",
+    "86": "Độ xoắn của dây và phân bố lực",
+    "87": "Giấy dầu: chống nước, phơi riêng, truyền sáng",
+    "88": "Chiều dài cột khí trong ống sáo và độ cao âm",
+    "89": "Tiện lợi không thay việc xét nhu cầu mua",
+    "90": "Kể chuyện không lời qua liên kết động tác",
+    "91": "Tìm nguồn gốc đồ vật để thấy các quan hệ đời sống",
+    "92": "Nhận trách nhiệm phải đi cùng hành động sửa sai",
+    "93": "Cảm giác quay bánh trước khi tạo dáng đất",
+    "94": "Vạch chờ và lối ra trên cầu hẹp",
+    "95": "Phê bình tiểu thuyết nhiều điểm nhìn và ký ức bất nhất",
+    "96–97": "Tiểu thuyết người mang ghế sửa xong đi giao theo địa chỉ nhớ lại",
+    "98–99": "Ghi tên kèm vai trò thực tế trong tác phẩm chung",
+    "100–101": "Đánh giá theo ấn tượng đầu và thủ tục bổ sung quan sát",
+    "102–104": "Tổ chức trưng bày quá khứ khu phố bằng nhiều ký ức có bối cảnh"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn, chưa phải evals độc lập hoặc kết luận ĐẠT EVALS VÒNG 1.",
+    "Máy không chứng minh duy nhất đáp án ngữ nghĩa; đã tự thử nhiễu nhưng vẫn cần giải mù và duyệt bản ngữ theo quy trình.",
+    "Chưa tạo media, PDF, upload Miwiz hoặc gửi Telegram; không sửa file phần khác, de-nhap.md hay khung.tsv."
+  ]
+}

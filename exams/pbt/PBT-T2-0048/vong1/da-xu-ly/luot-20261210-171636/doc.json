@@ -1,0 +1,866 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "loi": [
+    {
+      "ma_muc": "A4",
+      "cau": 3,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② J2 (카페 30%, 공원 20%, 집 50%); ③ J2 (카페 50%, 공원 30%, 집 20%); ④ J2 (카페 20%, 공원 50%, 집 30%).”. J2 là sai bối cảnh/địa điểm, trong khi các bảng chỉ đổi tỷ lệ và thứ hạng của cùng ba địa điểm.",
+      "sua": "Đổi nhãn nghĩa của ba bảng nhiễu sang J5 (sai số liệu/thứ hạng)."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 4,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② A2 (어제 보내 주신 책을 돌려드렸어요.); ③ A2 (아직 책을 받지 못하셨군요.); ④ A2 (자료를 전부 지워 주세요.).”. A2 là sai loại thông tin (hỏi thời gian đáp địa điểm/người). Các câu này chủ yếu không liên quan, mâu thuẫn tiền đề hoặc sai chức năng giao tiếp.",
+      "sua": "Phân loại lại từng nhiễu bằng A4/A6/A5 phù hợp với cơ chế thật; không dùng A2 làm nhãn chung cho mọi câu nối tiếp sai."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 5,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① A2 (오전 약속을 이미 취소해 주셨군요.); ② A2 (사진은 작년에 모두 찍었어요.); ④ A2 (담당자가 지금 도착했으니 떠나세요.).”. A2 là sai loại thông tin (hỏi thời gian đáp địa điểm/người). Các câu này chủ yếu không liên quan, mâu thuẫn tiền đề hoặc sai chức năng giao tiếp.",
+      "sua": "Phân loại lại từng nhiễu bằng A4/A6/A5 phù hợp với cơ chế thật; không dùng A2 làm nhãn chung cho mọi câu nối tiếp sai."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 6,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② A2 (주머니를 빌려 주셔서 감사해요.); ③ A2 (천은 내일부터 판매를 시작합니다.); ④ A2 (구멍을 막았으니 끈을 넣지 마세요.).”. A2 là sai loại thông tin (hỏi thời gian đáp địa điểm/người). Các câu này chủ yếu không liên quan, mâu thuẫn tiền đề hoặc sai chức năng giao tiếp.",
+      "sua": "Phân loại lại từng nhiễu bằng A4/A6/A5 phù hợp với cơ chế thật; không dùng A2 làm nhãn chung cho mọi câu nối tiếp sai."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 7,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① A2 (문을 이미 어제 수리했어요.); ② A2 (공사가 끝났으니 창문을 닦으세요.); ③ A2 (밖에 나가서 먼지를 가져올게요.).”. A2 là sai loại thông tin (hỏi thời gian đáp địa điểm/người). Các câu này chủ yếu không liên quan, mâu thuẫn tiền đề hoặc sai chức năng giao tiếp.",
+      "sua": "Phân loại lại từng nhiễu bằng A4/A6/A5 phù hợp với cơ chế thật; không dùng A2 làm nhãn chung cho mọi câu nối tiếp sai."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 8,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① A2 (그림은 모두 팔렸으니 돌아가세요.); ② A2 (벽은 어제 처음 만들었어요.); ③ A2 (아래로 내려오지 말라고 했잖아요.).”. A2 là sai loại thông tin (hỏi thời gian đáp địa điểm/người). Các câu này chủ yếu không liên quan, mâu thuẫn tiền đề hoặc sai chức năng giao tiếp.",
+      "sua": "Phân loại lại từng nhiễu bằng A4/A6/A5 phù hợp với cơ chế thật; không dùng A2 làm nhãn chung cho mọi câu nối tiếp sai."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 9,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① N2 (돌을 처음으로 씻는다.); ② N2 (사진 목록을 지운다.); ③ N2 (돌을 유리장 안으로 옮긴다.).”. N2 phải là hành động của người khác. Có nhiễu là việc đã làm, bị hoãn/từ chối hoặc không liên quan, không phải việc của người nam.",
+      "sua": "Dùng N1 cho việc đã hoàn thành, N3 cho việc bị hoãn/từ chối/thay đổi, N4 cho việc không liên quan; chỉ giữ N2 ở việc thực sự giao người nam."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 10,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② N2 (의자를 지금 바로 창고에 넣는다.); ③ N2 (남자 대신 화분을 옮긴다.); ④ N2 (새 의자를 오늘 반품한다.).”. N2 phải là hành động của người khác. Có nhiễu là việc đã làm, bị hoãn/từ chối hoặc không liên quan, không phải việc của người nam.",
+      "sua": "Dùng N1 cho việc đã hoàn thành, N3 cho việc bị hoãn/từ chối/thay đổi, N4 cho việc không liên quan; chỉ giữ N2 ở việc thực sự giao người nam."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 11,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① N2 (모든 천을 더 작게 자른다.); ② N2 (수업 참가비를 다시 정한다.); ③ N2 (부족한 천을 직접 사러 간다.).”. N2 phải là hành động của người khác. Có nhiễu là việc đã làm, bị hoãn/từ chối hoặc không liên quan, không phải việc của người nam.",
+      "sua": "Dùng N1 cho việc đã hoàn thành, N3 cho việc bị hoãn/từ chối/thay đổi, N4 cho việc không liên quan; chỉ giữ N2 ở việc thực sự giao người nam."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 12,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① N2 (설명 자료를 바로 추가 복사한다.); ② N2 (참석자 두 명의 신청을 취소한다.); ④ N2 (회의실에서 복사기를 가져온다.).”. N2 phải là hành động của người khác. Có nhiễu là việc đã làm, bị hoãn/từ chối hoặc không liên quan, không phải việc của người nam.",
+      "sua": "Dùng N1 cho việc đã hoàn thành, N3 cho việc bị hoãn/từ chối/thay đổi, N4 cho việc không liên quan; chỉ giữ N2 ở việc thực sự giao người nam."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 13,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (수업에는 경험이 있는 사람만 참여할 수 있다.); ② C2 (직접 가져올 천은 반드시 아주 두꺼워야 한다.); ③ C2 (모든 참가자는 재료비를 따로 두 번 내야 한다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 14,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (정원은 내일부터 한 달 동안 폐쇄된다.); ③ C2 (식물 관리 담당자도 어떤 경우에도 들어갈 수 없다.); ④ C2 (기존 체험 예약은 모두 자동 취소된다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 15,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (박물관은 모든 전시 자료의 이름을 없애기로 했다.); ③ C2 (학생 질문은 전시 설명에 전혀 사용하지 않는다.); ④ C2 (관람객은 이름을 외운 뒤에만 전시 자료를 볼 수 있다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 16,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (모임에서는 어르신만 항상 설명한다.); ③ C2 (청년들은 활동을 기록하는 일에 참여하지 못한다.); ④ C2 (남자는 결과물을 빨리 만드는 것만 중요하다고 했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 17,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① D2 (빈 의자가 있으면 어떤 경우에도 추가 시설은 필요 없다.); ② D2 (정원에 의자를 많이 놓기만 하면 모든 불편이 해결된다.); ③ D2 (의자를 이용할 수 있는 시간은 위치와 전혀 관계가 없다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 18,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① D2 (금지 표시는 아무 이유도 설명하지 않아야 효과적이다.); ③ D2 (전시물은 모두 직접 만지게 해야만 보호할 수 있다.); ④ D2 (복제품 안내는 관람객의 호기심과 관계가 없다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 19,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① D2 (재료의 색깔은 어떤 작업에서도 확인하면 안 된다.); ③ D2 (같은 색의 천은 두께와 관계없이 항상 같은 용도로 쓴다.); ④ D2 (재료를 찾기 어려울수록 분류가 잘된 것이라고 볼 수 있다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 20,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① D2 (프로그램 이름이 같으면 참가자의 기대는 반드시 같다.); ② D2 (참가자의 기대는 활동을 준비하는 데 전혀 도움이 안 된다.); ④ D2 (모든 기대를 충족하지 못하면 어떤 활동도 시작하면 안 된다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 21,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (문장이 짧으면 내용의 연결은 더 이상 필요하지 않다.); ② C2 (어린이 설명에는 어려운 단어를 최대한 많이 넣어야 한다.); ③ C2 (아이들이 읽는 모습은 설명 수정에 도움이 되지 않는다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 22,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (남자는 모든 문장을 길게 합치자고 했다.); ③ C2 (아이들은 이미 설명을 전부 외웠다고 했다.); ④ C2 (여자는 원인과 결과를 모두 없앴다고 밝혔다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 23,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (정원에서 사용한 물품의 고장을 신고하고 있다.); ② C2 (실내 교실의 공사 비용을 협상하고 있다.); ④ C2 (모임 참가자의 음식 값을 계산하고 있다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 24,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (정원 신청자는 실내 공간도 자동으로 배정받는다.); ② C2 (어떤 크기의 탁자든 통로에 놓을 수 있다.); ④ C2 (참가자가 남긴 쓰레기는 모두 직원이 가져간다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 25,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (한 사람의 설명이면 모든 지역의 사용법을 확정할 수 있다.); ② C2 (도구의 닳은 자리는 어떤 경우에도 보존할 필요가 없다.); ③ C2 (사용자의 이야기는 물건의 특징과 관련이 없다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 26,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (전시는 물건을 없애고 이야기만 보여 준다.); ③ C2 (남자는 한 사람의 경험만이 유일한 답이라고 한다.); ④ C2 (손잡이가 닳은 이유는 아직 누구에게도 묻지 않았다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 27,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (모든 작품에서 만든 사람의 이름을 지우려고); ③ C2 (어르신의 작품을 전시에 넣지 말라고 요구하기 위해); ④ C2 (수업 참가자의 나이를 모두 바꾸어 적으려고).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 28,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (여자는 이미 작품을 모두 판매했다고 했다.); ② C2 (남자는 같은 재료의 작품은 모두 같다고 본다.); ③ C2 (전시에는 어르신 작품만 놓기로 결정했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 29,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (천의 색을 바꾸는 공정을 감독하는 사람); ③ C2 (관광버스의 운행 시간을 조정하는 사람); ④ C2 (지역 행사의 음식 판매를 담당하는 사람).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 30,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (모든 물건은 발견 장소를 몰라도 같은 수준으로 설명할 수 있다.); ② C2 (남자는 비슷한 모양이면 반드시 같은 종류라고 본다.); ④ C2 (전시할 때에는 기록 번호를 전부 지우기로 했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 31,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (오래된 천은 항상 새것과 같은 색으로 바꾸어야 한다.); ③ C2 (손상이 더 커져도 어떤 보호 작업도 해서는 안 된다.); ④ C2 (관람객이 오래되었다고 느끼면 물건은 모두 버려야 한다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 32,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (여자의 말을 듣지 않고 같은 비난만 반복한다.); ③ C2 (이유를 제시하지 않은 채 결론을 피한다.); ④ C2 (자신의 의견을 모두 바꾸고 논의를 끝낸다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 33,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (향수의 판매 가격을 결정하는 공식); ③ C2 (꽃의 이름을 이름에 따라 정리하는 방법); ④ C2 (곤충을 모두 없애는 농약의 사용 규칙).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 34,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (향은 어떤 식물이든 꽃에서만 나온다.); ② C2 (식물의 향을 알려면 잎을 최대한 많이 뜯어야 한다.); ④ C2 (같은 식물은 언제 어디서나 반드시 같은 강도의 향을 낸다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 35,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (화분 판매 가격을 올리는 이유를 설명한다.); ② C2 (정원 폐쇄에 대한 사과를 전하고 있다.); ③ C2 (관리 담당자 채용 결과를 발표하고 있다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 36,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (방문객은 화분을 원하는 자리로 직접 옮겨도 된다.); ③ C2 (바람이 강해져도 체험 장소는 절대로 바뀌지 않는다.); ④ C2 (아이들은 통로에서 뛰는 활동에 참가해야 한다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 37,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (같은 색의 천은 모든 성질이 반드시 같다.); ② C2 (천은 어떤 종류든 강한 햇빛에만 말려야 한다.); ④ C2 (관리 표시는 처음 구입한 뒤 바로 버리는 것이 좋다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 38,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (젖은 천은 오래 접어 둘수록 상태가 좋아진다.); ③ C2 (그늘에서는 어떤 조건에서도 천이 바로 마른다.); ④ C2 (세탁 안내에는 말리는 방법이 전혀 포함되지 않는다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 39,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (모든 정원에 같은 양의 물을 주는 규칙이 확정되었다.); ③ C2 (도심의 모든 식물이 더 이상 자라지 않는다고 발표했다.); ④ C2 (식물을 관리하는 기록을 전부 폐기하기로 했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 40,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (남자는 잎이 나빠지면 무조건 물을 더 주라고 했다.); ② C2 (높은 곳의 정원은 바람과 관계가 없다고 했다.); ④ C2 (관리 기록은 날씨 변화에 대응하는 데 도움이 되지 않는다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 41,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (색은 어떤 빛에서 보아도 반드시 똑같이 보인다.); ③ C2 (결과가 다르면 조건을 보지 않고 한쪽을 틀렸다고 해야 한다.); ④ C2 (관찰자의 경험은 모든 판단에서 완전히 제외된다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 42,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (비교할 때에는 관찰 조건을 기록하지 않아야 한다.); ③ C2 (다른 사람이 확인할 때 관찰 정보는 필요 없다.); ④ C2 (한 물건은 창가, 다른 것은 어두운 방에서 보는 것이 가장 정확하다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 43,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (작업장의 모든 의자는 원래부터 같은 높이였다.); ② C2 (의자에 남은 변형은 어떤 경우에도 의미가 없다.); ③ C2 (연구팀은 작업자의 설명 없이 모양만 조사하기로 했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 44,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (모든 의자는 다리를 새로 늘려 같은 크기로 바꾸었다.); ② C2 (작업자는 의자 다리가 짧아진 이유를 전혀 몰랐다.); ④ C2 (연구팀은 수리 흔적을 기록에서 모두 제외했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 45,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (어떤 물건이든 모든 세대가 같은 경험을 갖고 있다.); ③ C2 (예시는 많으면 핵심 설명을 생략해도 된다.); ④ C2 (설명자는 자신의 경험만 기준으로 예시를 골라야 한다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 46,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① K2 (관련 없는 숫자를 나열하며 핵심 주장을 숨긴다.); ③ K2 (다른 강연자의 주장을 비난하면서 대답을 피한다.); ④ K2 (사건의 날짜를 시간 순서대로 소개한다.).”. K2 là cảm xúc cùng hướng nhưng sai mức độ; các nhiễu ở đây đổi hẳn thái độ, tâm trạng hoặc cách nói, không chỉ đổi cường độ.",
+      "sua": "Đổi sang K1/K4/K5 theo thái độ trái ngược, cảm xúc không hợp ngữ cảnh hoặc cách nói khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 47,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (모임에서는 나이 많은 사람만 계속 가르쳤다.); ③ C2 (남자는 완성품 수 이외에는 어떤 정보도 보지 않았다.); ④ C2 (참가자들의 말은 기록하지 않기로 했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 48,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (한 번의 행사만으로 모든 효과가 증명되었다고 확신한다.); ③ C2 (세대 간 협력은 불가능하다고 비관한다.); ④ C2 (질문하는 사람을 부끄럽게 만들어야 한다고 주장한다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 49,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (손잡이가 닳으면 사용법은 한 가지로 확정된다.); ② C2 (사용자의 설명을 들으면 다른 근거는 필요 없다.); ④ C2 (관찰 사실은 언제든 해석과 같은 뜻으로 써야 한다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 50,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② K2 (전시 자료의 해석은 새 증거가 있어도 바꾸지 말아야 한다고 본다.); ③ K2 (사용자 기억은 모든 상황에서 틀린 정보라고 비난한다.); ④ K2 (물건을 관찰하지 않고 가격만 비교하자고 제안한다.).”. K2 là cảm xúc cùng hướng nhưng sai mức độ; các nhiễu ở đây đổi hẳn thái độ, tâm trạng hoặc cách nói, không chỉ đổi cường độ.",
+      "sua": "Đổi sang K1/K4/K5 theo thái độ trái ngược, cảm xúc không hợp ngữ cảnh hoặc cách nói khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 55,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① L2 (빌려줄까 봐); ② L2 (빌려주기는커녕); ③ L2 (빌려줬더라면).”. L2 thuộc họ giải thích tiêu đề bài báo, không mô tả cơ chế sai của các vĩ tố điền chỗ trống này.",
+      "sua": "Dùng họ F và phân biệt F2/F3 theo sự không hợp hình thức hoặc quan hệ logic của từng vĩ tố."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 56,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① L2 (고민해 봐야); ② L2 (고민하느라고); ④ L2 (고민할수록).”. L2 thuộc họ giải thích tiêu đề bài báo, không mô tả cơ chế sai của các vĩ tố điền chỗ trống này.",
+      "sua": "Dùng họ F và phân biệt F2/F3 theo sự không hợp hình thức hoặc quan hệ logic của từng vĩ tố."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 57,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① M2 (내려고 했지만 안 된다); ② M2 (내는 데 오래 걸린다); ③ M2 (내기로 했는지 모른다).”. M2 là nghĩa khác của một từ đa nghĩa; các phương án này không khai thác nghĩa khác của cùng một từ. Đặc biệt câu tiêu đề phải dùng họ L.",
+      "sua": "Với câu tiêu đề, gán L2/L3/L4 theo suy diễn, hiểu sai hoặc đảo chiều. Với câu gần nghĩa, chọn cơ chế nghĩa thực tế thay vì gán tất cả là M2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 58,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① M2 (물건을 빌렸다); ③ M2 (약속을 어겼다); ④ M2 (비밀을 숨겼다).”. M2 là nghĩa khác của một từ đa nghĩa; các phương án này không khai thác nghĩa khác của cùng một từ. Đặc biệt câu tiêu đề phải dùng họ L.",
+      "sua": "Với câu tiêu đề, gán L2/L3/L4 theo suy diễn, hiểu sai hoặc đảo chiều. Với câu gần nghĩa, chọn cơ chế nghĩa thực tế thay vì gán tất cả là M2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 59,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② B2 (여행 지도); ③ B2 (학교 가방); ④ B2 (손전등).”. B2 phải lấy một từ phụ thật sự có trong nội dung; một số phương án là vật/chủ đề không xuất hiện trong quảng cáo/thông báo.",
+      "sua": "Chỉ giữ B2 ở từ phụ thực sự xuất hiện; các vật/chủ đề khác cần gán B1 hoặc thay bằng nhiễu có cơ chế xác định."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 60,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① B2 (화분 흙); ② B2 (벽시계); ③ B2 (꽃병).”. B2 phải lấy một từ phụ thật sự có trong nội dung; một số phương án là vật/chủ đề không xuất hiện trong quảng cáo/thông báo.",
+      "sua": "Chỉ giữ B2 ở từ phụ thực sự xuất hiện; các vật/chủ đề khác cần gán B1 hoặc thay bằng nhiễu có cơ chế xác định."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 61,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② B2 (접이 의자); ③ B2 (안경 주머니); ④ B2 (휴지통).”. B2 phải lấy một từ phụ thật sự có trong nội dung; một số phương án là vật/chủ đề không xuất hiện trong quảng cáo/thông báo.",
+      "sua": "Chỉ giữ B2 ở từ phụ thực sự xuất hiện; các vật/chủ đề khác cần gán B1 hoặc thay bằng nhiễu có cơ chế xác định."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 62,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① B2 (수업 취소); ② B2 (주차 요금); ④ B2 (상담 신청).”. B2 phải lấy một từ phụ thật sự có trong nội dung; một số phương án là vật/chủ đề không xuất hiện trong quảng cáo/thông báo.",
+      "sua": "Chỉ giữ B2 ở từ phụ thực sự xuất hiện; các vật/chủ đề khác cần gán B1 hoặc thay bằng nhiễu có cơ chế xác định."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 63,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (봉사자는 모두 장갑을 직접 구입해 와야 한다.); ② C2 (어린이는 보호자 없이 혼자 참여해야 한다.); ③ C2 (흙은 계단으로만 나를 수 있다고 안내했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 64,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (초등학생은 동영상을 가장 많이 선택했다.); ② C2 (중학생은 사진을 동영상보다 더 많이 선택했다.); ③ C2 (고등학생은 사진을 선택한 비율이 가장 높았다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 65,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (참가자는 안내를 들은 뒤에만 처음 눈을 감았다.); ② C2 (모든 나무를 구별 없이 만질 수 있게 했다.); ④ C2 (모든 종류의 나무에 같은 장갑을 쓰도록 했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 66,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (우체국은 소포 포장 서비스를 전부 중단했다.); ③ C2 (책상을 옮긴 뒤 모든 손님이 한곳에만 모였다.); ④ C2 (접수한 뒤에만 포장하도록 규칙을 바꾸었다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 67,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① G2 ((나)-(다)-(라)-(가)); ③ G2 ((라)-(나)-(가)-(다)); ④ G2 ((가)-(나)-(라)-(다)).”. G2 là đặt câu chứa liên từ/đại từ chỉ định ở đầu; một số hoán vị bắt đầu cùng câu mở đầu với đáp án nhưng đảo quan hệ hỏi–đáp hoặc quá trình, nên không phải G2.",
+      "sua": "Giữ G2 ở phương án mở đầu bằng câu phụ thuộc; gán G1/G3/G4 cho hoán vị đảo cặp, nhân quả hoặc trình tự."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 68,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① G2 ((나)-(다)-(가)-(라)); ② G2 ((라)-(가)-(나)-(다)); ④ G2 ((다)-(나)-(라)-(가)).”. G2 là đặt câu chứa liên từ/đại từ chỉ định ở đầu; một số hoán vị bắt đầu cùng câu mở đầu với đáp án nhưng đảo quan hệ hỏi–đáp hoặc quá trình, nên không phải G2.",
+      "sua": "Giữ G2 ở phương án mở đầu bằng câu phụ thuộc; gán G1/G3/G4 cho hoán vị đảo cặp, nhân quả hoặc trình tự."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 69,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② G2 ((가)-(다)-(라)-(나)); ③ G2 ((다)-(가)-(나)-(라)); ④ G2 ((라)-(나)-(가)-(다)).”. G2 là đặt câu chứa liên từ/đại từ chỉ định ở đầu; một số hoán vị bắt đầu cùng câu mở đầu với đáp án nhưng đảo quan hệ hỏi–đáp hoặc quá trình, nên không phải G2.",
+      "sua": "Giữ G2 ở phương án mở đầu bằng câu phụ thuộc; gán G1/G3/G4 cho hoán vị đảo cặp, nhân quả hoặc trình tự."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 70,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② F2 (꽃이 피는 사진만 모아야 한다); ③ F2 (이름을 같은 길이로 맞추어야 한다); ④ F2 (모든 종류의 가격을 같게 해야 한다).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 71,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① F2 (색의 종류를 계속 늘리는 데 있다); ③ F2 (모든 문장을 같은 모양으로 만드는 데 있다); ④ F2 (페이지 수를 줄이는 데 달려 있다).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 72,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② F2 (건물 수를 가능한 한 줄이는 것과 같다); ③ F2 (모든 길의 폭을 없애는 것과 관계가 있다); ④ F2 (도착 지점을 숨기는 것만으로 완성된다).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 73,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① F2 (반면에); ② F2 (그런데도); ③ F2 (예를 들어).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 74,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② D2 (부드러운 옷감이면 세탁 뒤에도 크기가 절대 변하지 않는다.); ③ D2 (시험은 완성품을 만든 뒤에만 하는 것이 효과적이다.); ④ D2 (재료를 처음 고를 때 보이는 모습만 확인하면 충분하다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 75,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① F2 (기뻐서 웃음을 멈출 수 없었다); ② F2 (아무 일도 없어서 심심했다); ③ F2 (준비가 완벽하여 자신이 있었다).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 76,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (나는 마감 전에 사진과 설명을 모두 완성해 두었다.); ③ C2 (담당자는 확인 연락 없이 사진을 모두 지웠다.); ④ C2 (나는 사진을 찍은 장소를 확인하지 않고 포기했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 77,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① K2 (어머니가 일을 남겨 두어서 원망스럽다.); ② K2 (꽃을 모두 잃었다고 생각해 절망한다.); ④ K2 (전화를 받지 않는 어머니 때문에 화가 난다.).”. K2 là cảm xúc cùng hướng nhưng sai mức độ; các nhiễu ở đây đổi hẳn thái độ, tâm trạng hoặc cách nói, không chỉ đổi cường độ.",
+      "sua": "Đổi sang K1/K4/K5 theo thái độ trái ngược, cảm xúc không hợp ngữ cảnh hoặc cách nói khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 78,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② C2 (어머니는 모든 화분에 같은 양의 물을 주라고 했다.); ③ C2 (나는 원래부터 모든 꽃의 이름을 잘 알고 있었다.); ④ C2 (어머니는 화분 옆의 설명을 모두 없애라고 했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 79,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① M2 (어린나무를 옮기자 정원의 바람이 더 강해졌다.); ③ M2 (바람을 막는 시설을 없애 나무의 수가 줄었다.); ④ M2 (정원의 어린나무를 모두 베어 바람 피해를 막았다.).”. M2 là nghĩa khác của một từ đa nghĩa; các phương án này không khai thác nghĩa khác của cùng một từ. Đặc biệt câu tiêu đề phải dùng họ L.",
+      "sua": "Với câu tiêu đề, gán L2/L3/L4 theo suy diễn, hiểu sai hoặc đảo chiều. Với câu gần nghĩa, chọn cơ chế nghĩa thực tế thay vì gán tất cả là M2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 80,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① M2 (마을 사진관이 문을 닫아 기록을 모두 버렸다.); ② M2 (가족 사진 촬영을 금지하는 규정이 생겼다.); ④ M2 (사진관을 없앤 자리에 새 도로가 생겼다.).”. M2 là nghĩa khác của một từ đa nghĩa; các phương án này không khai thác nghĩa khác của cùng một từ. Đặc biệt câu tiêu đề phải dùng họ L.",
+      "sua": "Với câu tiêu đề, gán L2/L3/L4 theo suy diễn, hiểu sai hoặc đảo chiều. Với câu gần nghĩa, chọn cơ chế nghĩa thực tế thay vì gán tất cả là M2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 81,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① M2 (생활용품에서 냄새를 없애는 기술이 금지되었다.); ② M2 (생활용품을 찾는 소비자가 전부 사라졌다.); ④ M2 (강한 향이 나는 제품만 판매되기 시작했다.).”. M2 là nghĩa khác của một từ đa nghĩa; các phương án này không khai thác nghĩa khác của cùng một từ. Đặc biệt câu tiêu đề phải dùng họ L.",
+      "sua": "Với câu tiêu đề, gán L2/L3/L4 theo suy diễn, hiểu sai hoặc đảo chiều. Với câu gần nghĩa, chọn cơ chế nghĩa thực tế thay vì gán tất cả là M2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 82,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① F2 (눈에 보이지 않도록 모두 보이지 않게 해야 한다); ② F2 (그릇의 무게를 표시에서 지워야 한다); ③ F2 (재료가 달라도 같은 힘을 주어야 한다).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 83,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① F2 (회의에 나온 단어를 전부 외울 수 있는가이다); ③ F2 (가장 큰 목소리의 주장만 담았는가이다); ④ F2 (문장을 최대한 짧게 지웠는가이다).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 84,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① F2 (현재 보이는 가지를 모두 없애야 한다); ③ F2 (나무가 자라지 않도록 물을 끊어야 한다); ④ F2 (조명을 전혀 설치하지 않아야 한다).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 85,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② F2 (버스 안 좌석의 색만 설명해야 한다); ③ F2 (첫 출발 시각을 모두 감추어야 한다); ④ F2 (노선 이름의 길이만 비교해야 한다).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 86,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (전시관은 색만 같으면 같은 종류로 분류하기로 했다.); ② C2 (새 사진을 찍을 때마다 번호를 모두 없애기로 했다.); ④ C2 (학생들에게 전시 자료 번호를 가린 채 보라고 안내했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 87,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (모임은 작은 천 조각을 모두 버리기로 결정했다.); ③ C2 (색이 같으면 천의 다른 성질은 고려하지 않았다.); ④ C2 (기록을 만든 뒤 필요한 재료를 찾는 시간이 늘었다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 88,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (관리자는 물이 빠지는 길을 보지 않고 화분을 모두 버렸다.); ② C2 (잎을 치운 뒤에도 물이 고이는 시간이 계속 늘었다.); ④ C2 (정원은 비가 온 뒤에는 점검하지 않기로 했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 89,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① D2 (모든 일을 대신하면 상대의 자율성이 언제나 높아진다.); ② D2 (도움은 빨리 끝내는 것만으로 충분히 가치가 결정된다.); ③ D2 (어려운 일을 하는 사람에게는 어떤 설명도 해서는 안 된다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 90,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② D2 (모든 사람은 같은 향을 반드시 좋아한다고 보아야 한다.); ③ D2 (향이 좋은 제품이면 성분 정보를 알려 줄 필요가 없다.); ④ D2 (제품의 냄새를 부담스러워하는 사람은 고려하지 않아도 된다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 91,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① D2 (정원을 만들면 건물의 다른 기능은 모두 없애도 된다.); ② D2 (식물만 자랄 수 있으면 비상 통로는 가려도 괜찮다.); ③ D2 (녹지를 늘리려면 건물 이동 길은 확인하지 않아야 한다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 92,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② D2 (모든 독자는 항상 같은 정보만 원한다고 보아야 한다.); ③ D2 (설명은 길면 길수록 어떤 독자에게나 편리하다.); ④ D2 (변경 내용은 처음 사용하는 사람에게만 알려야 한다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 93,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② H2 (㉡); ③ H2 (㉢); ④ H2 (㉣).”. H2 là cắt giữa cặp nguyên nhân–kết quả. Các vị trí sai còn làm câu chứa “그 요청/이 대답/그 부탁” xa tiền ngữ hoặc đảo trình tự dẫn tới kết quả, không cùng một cơ chế H2.",
+      "sua": "Gán theo từng vị trí; dùng H3 khi đứt tiền ngữ, H2 khi thật sự cắt mạch nhân quả, H1 khi liên quan liên từ đối chiếu."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 94,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① H2 (㉠); ② H2 (㉡); ④ H2 (㉣).”. H2 là cắt giữa cặp nguyên nhân–kết quả. Các vị trí sai còn làm câu chứa “그 요청/이 대답/그 부탁” xa tiền ngữ hoặc đảo trình tự dẫn tới kết quả, không cùng một cơ chế H2.",
+      "sua": "Gán theo từng vị trí; dùng H3 khi đứt tiền ngữ, H2 khi thật sự cắt mạch nhân quả, H1 khi liên quan liên từ đối chiếu."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 95,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “② H2 (㉡); ③ H2 (㉢); ④ H2 (㉣).”. H2 là cắt giữa cặp nguyên nhân–kết quả. Các vị trí sai còn làm câu chứa “그 요청/이 대답/그 부탁” xa tiền ngữ hoặc đảo trình tự dẫn tới kết quả, không cùng một cơ chế H2.",
+      "sua": "Gán theo từng vị trí; dùng H3 khi đứt tiền ngữ, H2 khi thật sự cắt mạch nhân quả, H1 khi liên quan liên từ đối chiếu."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 96,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① K2 (사진을 빼앗길까 두려워 숨기고 싶다.); ③ K2 (아이의 질문이 불쾌해 당장 나가고 싶다.); ④ K2 (옛 가게를 찾지 못해 모두 포기한다.).”. K2 là cảm xúc cùng hướng nhưng sai mức độ; các nhiễu ở đây đổi hẳn thái độ, tâm trạng hoặc cách nói, không chỉ đổi cường độ.",
+      "sua": "Đổi sang K1/K4/K5 theo thái độ trái ngược, cảm xúc không hợp ngữ cảnh hoặc cách nói khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 97,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (그는 사진을 보여 주지 않고 곧바로 돌아갔다.); ③ C2 (아이는 이미 사진의 모든 가게 이름을 알고 있었다.); ④ C2 (모인 사람들은 그의 설명을 듣지 않고 흩어졌다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 98,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① F2 (대여 횟수 한 가지로 모두 판단해야 한다); ② F2 (안내 자료의 색깔만 기준으로 정해야 한다); ④ F2 (반납 이후에는 어떤 의견도 받지 않아야 한다).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 99,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① D2 (많이 빌려 주면 사용 중 어려움은 확인할 필요가 없다.); ③ D2 (초보자의 도구 선택에는 이름만으로 언제나 충분하다.); ④ D2 (이용자가 안전하게 작업했는지는 공간의 목적과 관계없다.).”. D2 là ý của người nói/nhân vật khác; các nhiễu tuyệt đối hóa hoặc đảo luận điểm này không phải quan điểm đã được một nhân vật khác phát biểu.",
+      "sua": "Đối chiếu từng ý để gán D3 (trái quan điểm), D5 (suy ý sai từ từ khóa) hoặc D4; chỉ giữ D2 ở ý thật sự của người nữ/người khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 100,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① K2 (조용한 학습자는 예외 없이 모든 내용을 안다고 확신한다.); ③ K2 (실수한 학습자를 강하게 평가해야 질문이 늘어난다고 주장한다.); ④ K2 (교육자는 설명한 분량만 확인하면 된다고 단정한다.).”. K2 là cảm xúc cùng hướng nhưng sai mức độ; các nhiễu ở đây đổi hẳn thái độ, tâm trạng hoặc cách nói, không chỉ đổi cường độ.",
+      "sua": "Đổi sang K1/K4/K5 theo thái độ trái ngược, cảm xúc không hợp ngữ cảnh hoặc cách nói khác."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 101,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (질문이 없으면 어떤 조건에서도 이해가 완전하다고 볼 수 있다.); ② C2 (경험 차이가 크면 모르는 말을 드러내는 일은 필요 없어진다.); ③ C2 (실수는 교육을 개선하는 정보가 될 수 없다고 했다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 103,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① F2 (이름을 바꿀 때마다 과거 자료를 지우는 절차); ② F2 (모든 빈칸을 추정으로 채우는 작업); ③ F2 (사진의 크기만 동일하게 만드는 규칙).”. F2 là đúng nghĩa nhưng sai hình thức; ở đây các cụm có hình thức ngữ pháp dùng được nhưng sai logic hoặc sai nghĩa theo đoạn.",
+      "sua": "Đổi sang F3 (quan hệ logic), F7 (cụm mâu thuẫn với đoạn), hoặc F1 tùy từng nhiễu; chỉ giữ F2 khi thật sự sai trợ từ/vĩ tố/dạng chia."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 104,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ví dụ dòng nhiễu: “① C2 (확인하지 못한 부분은 반드시 추측으로 채워야 한다.); ② C2 (예전 기록은 설명 없이 모두 지우는 것이 좋다.); ③ C2 (사진만 공개하면 자료의 맥락도 완벽하게 알 수 있다.).”. Nhãn C2 đòi chi tiết có thật bị gán sai nhân vật/sự kiện; các ý này chủ yếu phủ định nội dung hoặc thêm thông tin không được nói, không phải chuyển một chi tiết thật sang chủ thể khác.",
+      "sua": "Gán lại từng nhiễu theo nghĩa: dùng C3 cho ý trái nội dung, C4 cho ý không được nhắc, C5 cho đổi số liệu; câu ý chính/tình huống/ý đồ/thái độ cần dùng đúng họ D/B/E/K tương ứng."
+    },
+    {
+      "ma_muc": "A10",
+      "cau": 44,
+      "muc": "CHẶN",
+      "mo_ta": "Đáp án ③ khẳng định “안전 상태를 확인했다” (đã kiểm tra), nhưng đoạn chỉ nói “안전 상태를 확인하고 특징을 남기기로 했습니다” (đã quyết định sẽ kiểm tra và giữ đặc điểm). Không có căn cứ rằng việc kiểm tra đã được thực hiện; ba phương án còn lại đều sai.",
+      "sua": "Đổi ③ thành “작업장 정비에서는 안전 상태를 확인하고 의자의 특징을 남기기로 했다.” hoặc bổ sung rõ trong lời đọc rằng việc kiểm tra đã hoàn thành."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 39,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Sau “햇빛의 양과 바람을 확인했습니다”, câu “물이 부족한 경우에는 도움이 되지만” thiếu đối tượng “무엇이 도움이 되는지”; đoạn chưa hề giới thiệu hành động tăng tưới nước nên người nghe phải tự bù chủ thể.",
+      "sua": "Viết rõ “물을 더 주는 것은 물이 부족한 경우에는 도움이 되지만 다른 원인이라면 오히려 좋지 않을 수 있습니다.”"
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 33,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Phương án ③ “꽃의 이름을 이름에 따라 정리하는 방법” lặp “이름을 이름에 따라”, không tạo được tiêu chí phân loại có nghĩa rõ.",
+      "sua": "Đổi sang một tiêu chí rõ, chẳng hạn “꽃의 이름을 피는 계절에 따라 정리하는 방법”."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 7,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu “밖에 나가서 먼지를 가져올게요” quá xa tình huống hoặc phi lý; có thể loại bằng lẽ thường, làm giảm giá trị phân loại của câu.",
+      "sua": "Thay bằng diễn giải gần cùng chủ đề nhưng sai một điều kiện, chủ thể hoặc quan hệ cụ thể; giữ nguyên đáp án duy nhất."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 17,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu “의자를 이용할 수 있는 시간은 위치와 전혀 관계가 없다” quá xa tình huống hoặc phi lý; có thể loại bằng lẽ thường, làm giảm giá trị phân loại của câu.",
+      "sua": "Thay bằng diễn giải gần cùng chủ đề nhưng sai một điều kiện, chủ thể hoặc quan hệ cụ thể; giữ nguyên đáp án duy nhất."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 33,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu “향수의 판매 가격을 결정하는 공식” quá xa tình huống hoặc phi lý; có thể loại bằng lẽ thường, làm giảm giá trị phân loại của câu.",
+      "sua": "Thay bằng diễn giải gần cùng chủ đề nhưng sai một điều kiện, chủ thể hoặc quan hệ cụ thể; giữ nguyên đáp án duy nhất."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 70,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu “이름을 같은 길이로 맞추어야 한다” quá xa tình huống hoặc phi lý; có thể loại bằng lẽ thường, làm giảm giá trị phân loại của câu.",
+      "sua": "Thay bằng diễn giải gần cùng chủ đề nhưng sai một điều kiện, chủ thể hoặc quan hệ cụ thể; giữ nguyên đáp án duy nhất."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 85,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu “버스 안 좌석의 색만 설명해야 한다” quá xa tình huống hoặc phi lý; có thể loại bằng lẽ thường, làm giảm giá trị phân loại của câu.",
+      "sua": "Thay bằng diễn giải gần cùng chủ đề nhưng sai một điều kiện, chủ thể hoặc quan hệ cụ thể; giữ nguyên đáp án duy nhất."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 91,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu “식물만 자랄 수 있으면 비상 통로는 가려도 괜찮다” quá xa tình huống hoặc phi lý; có thể loại bằng lẽ thường, làm giảm giá trị phân loại của câu.",
+      "sua": "Thay bằng diễn giải gần cùng chủ đề nhưng sai một điều kiện, chủ thể hoặc quan hệ cụ thể; giữ nguyên đáp án duy nhất."
+    },
+    {
+      "ma_muc": "D7",
+      "cau": 98,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Câu 98 đáp án ③ “이용 경험과 실제 도움도 함께 살펴야 한다” gần như nhắc lại đáp án ② câu 99 “이용량과 경험을 함께 보며 성과를 평가해야 한다”; chọn được một câu gần như cho luôn đáp án câu còn lại, hai câu cùng đo một kết luận.",
+      "sua": "Đặt chỗ trống câu 98 vào một quan hệ giải thích hoặc điều kiện ở phần ví dụ; giữ câu 99 hỏi chủ đề để hai câu cần xử lý hai thông tin khác nhau."
+    },
+    {
+      "ma_muc": "J4",
+      "cau": 88,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Tình huống “배수 부분에 쌓여” và kết quả “물이 고이는 시간은 줄었다” lặp sát đoạn Nghe 39–40 về lỗ thoát nước tắc rồi điều chỉnh tưới; câu Đọc 67 và Nghe 10/17 cũng lặp mô-típ kiểm tra ánh sáng trước sắp xếp cây/ghế.",
+      "sua": "Ở lượt soạn sau, đa dạng hóa nội dung giữa nhóm để tránh cùng dùng một bài học điều kiện ánh sáng/thoát nước làm căn cứ trả lời nhiều lần."
+    }
+  ]
+}

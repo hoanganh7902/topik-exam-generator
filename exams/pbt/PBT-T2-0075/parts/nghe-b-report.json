@@ -1,0 +1,42 @@
+{
+  "part": "nghe-b",
+  "da_soan": {"ma": "PBT-T2-0075", "cau": "31–50", "so_cau": 20, "so_nhom": 10, "thoi_diem_utc": "2026-12-14T23:44:14Z"},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "tung_nhom": {"31-32": "0 lỗi", "33-34": "0 lỗi", "35-36": "0 lỗi", "37-38": "0 lỗi", "39-40": "0 lỗi", "41-42": "0 lỗi", "43-44": "0 lỗi", "45-46": "0 lỗi", "47-48": "0 lỗi", "49-50": "0 lỗi"},
+    "final": {"exit_code": 0, "cau_truc_loi": 0, "ngu_phap_chan": 0, "ngu_phap_canh_bao": 4, "j1_nghi_ngo": 0, "so_de_doi_chieu": 74, "nguong_j1": 0.45},
+    "do_dai_chu_han_voice_khong_nhan_nguoi_noi": {"31-32": 221, "33-34": 279, "35-36": 286, "37-38": 237, "39-40": 281, "41-42": 290, "43-44": 267, "45-46": 273, "47-48": 288, "49-50": 284},
+    "do_dai": "Tất cả nằm trong khoảng mục tiêu khung.tsv; kiểm máy đếm chữ Hàn, không ước lượng.",
+    "dap_an": "31③ 32④ 33③ 34③ 35② 36① 37② 38② 39② 40③ 41② 42③ 43③ 44④ 45① 46① 47② 48④ 49① 50④; khớp khung.",
+    "tu_thu_phuong_an": "Đã đối chiếu đủ bốn phương án của mỗi câu với lời nghe; nhiễu ghi mã chiến lược và lý do riêng. Không có câu sắp xếp/chèn trong phạm vi.",
+    "canh_bao_ngu_phap": [
+      {"cau": [31, 32], "mau": "도록+두", "xu_ly": "Giữ: 하도록 두다 diễn đạt để người khác tự làm; cảnh báo chỉ vì kho mẫu không ghi nhận tổ hợp, không phải lỗi ngữ pháp."},
+      {"cau": [45], "mau": "도록+놓", "xu_ly": "Giữ: 깨뜨리지 않도록 놓아야 한다 là đặt sao cho không phá mặt nước; mục đích phủ định rõ."},
+      {"cau": [48], "mau": "려+하", "xu_ly": "Giữ: 지키려 한다 diễn đạt ý định giữ đặc trưng; bốn cảnh báo máy tính hai câu dùng chung một lời thoại."}
+    ],
+    "tu_ngoai_kho_cuoi": [
+      {"cau": [43, 44], "may_neu": "포개다", "tu_tieng_Han": "포개다", "id": "83283", "nghia_id": "1", "nghia_han": "놓인 것 위에 또 놓다.", "nghia_viet": "chồng lên, chất lên", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83283", "ly_do": "여러 장을 포개어: xếp chồng giấy để ép nước, không phải nghĩa 2 gấp nhiều lớp. Một từ ngoài kho/giới hạn 8, không nằm trong phương án."},
+      {"cau": [45, 46], "may_neu": "팽팽", "tu_tieng_Han": "팽팽하다", "id": "81077", "nghia_id": "1", "nghia_han": "물체가 늘어지지 않고 힘 있게 곧게 펴져 있다.", "nghia_viet": "căng", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81077", "ly_do": "Mô tả mặt nước như màng căng; không dùng nghĩa cân sức hay bầu không khí căng thẳng. Một từ ngoài kho/giới hạn 5, không nằm trong phương án."}
+    ],
+    "tu_may_tung_neu_da_tra_va_thay": [
+      {"tu_tieng_Han": "철회", "id": "77361", "nghia_id": "1", "nghia": "sự thu hồi, sự rút lại", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77361", "thay": "의견을 바꾸고"},
+      {"tu_tieng_Han": "출품", "id": "79061", "nghia_id": "1", "nghia": "sự đưa ra triển lãm", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79061", "thay": "내놓을"},
+      {"may_neu": "선명", "tu_tieng_Han": "선명하다", "id": "44897", "nghia_id": "1", "nghia": "rõ nét, rõ ràng", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=44897", "thay": "화려한"},
+      {"tu_tieng_Han": "살아남다", "id": "16737", "nghia_id": "1", "nghia": "sống sót, còn sống", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16737", "thay": "생존하기"},
+      {"tu_tieng_Han": "단서", "id": "42202", "nghia_id": "1", "nghia": "chứng cớ, sự thật có ích để giải quyết vấn đề", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42202", "luu_y_dong_am": "Không lấy 단서 id 90599 nghĩa điều khoản phụ trong văn bản pháp luật.", "thay": "정보; diễn đạt 냄새로 ... 확인"},
+      {"tu_tieng_Han": "부근", "id": "60116", "nghia_id": "1", "nghia": "phụ cận, nơi gần", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60116", "thay": "가까이"},
+      {"tu_tieng_Han": "되풀이", "id": "48236", "nghia_id": "1", "nghia": "sự lặp lại", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48236", "thay": "반복한"},
+      {"tu_tieng_Han": "이곳", "id": "71130", "nghia_id": "1", "nghia": "nơi này, nơi gần người nói", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130", "thay": "Bỏ câu cuối nhóm 43–44 để về đúng độ dài."},
+      {"tu_tieng_Han": "물속", "id": "56395", "nghia_id": "1", "nghia": "trong nước, dưới nước", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56395", "thay": "물에 trong nhóm 45–46; nhóm 43–44 vẫn có 물속에 nhưng máy không gắn cờ thêm."},
+      {"tu_tieng_Han": "반박", "id": "57591", "nghia_id": "1", "nghia": "sự phản bác", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57591", "thay": "반대하고"},
+      {"tu_tieng_Han": "학설", "id": "83826", "nghia_id": "1", "nghia": "học thuyết", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83826", "thay": "이론"},
+      {"tu_tieng_Han": "저희", "id": "71231", "nghia_id": "1", "nghia": "chúng tôi, cách tự xưng khiêm nhường", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231", "thay": "우리"},
+      {"tu_tieng_Han": "가령", "id": "16412", "nghia_id": "2", "nghia": "giả như, nêu ví dụ", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16412", "thay": "Bỏ trong lúc rút gọn mở đầu nhóm 49–50."},
+      {"tu_tieng_Han": "장력", "id": null, "nghia_id": null, "nghia": null, "cap_krdict": null, "link": null, "xac_minh": "Không có mục từ chính xác trong vocab/krdict_han_viet.jsonl; chưa xác minh bằng kho này.", "thay": "Bỏ thuật ngữ 표면 장력; diễn giải màng mặt nước căng và ví dụ kim/côn trùng."}
+    ],
+    "nguon_tu": "vocab/krdict_han_viet.jsonl; dẫn chứng theo đúng mục từ + id + nghĩa, chỉ mục từ/nghĩa/cấp/link. Cấp 초급/중급/고급 là tham khảo KRDICT, không quy đổi exact TOPIK 1–6."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {"31-32": "Thiết kế trang phục sự kiện điều chỉnh kích cỡ để mặc lại", "33-34": "Sự thay đổi chuẩn đo chiều dài và khối lượng", "35-36": "Phát biểu mở lớp in tranh từ bản gỗ", "37-38": "Vai trò sinh tồn của màu sắc cánh bướm", "39-40": "Sự kiện nghe tiếng chim, kỹ thuật nghe kiểu lặp và mời nghe minh họa", "41-42": "Động vật kết hợp thông tin định hướng theo giai đoạn", "43-44": "Phán đoán trong nghề làm giấy thủ công", "45-46": "Lực ở bề mặt nước qua kim và côn trùng", "47-48": "Bảo tồn quan hệ và quy ước trong điệu múa vùng miền", "49-50": "Lời xin lỗi công nhận thiệt hại và đi kèm thay đổi hành vi"},
+  "limitations": ["Chưa giải mù, duyệt bản ngữ hay chạy evals; không tự nhận ĐẠT EVALS VÒNG 1.", "Không tạo media, không upload Miwiz, không gửi Telegram.", "J1 tự động không thay cho đánh giá độc lập ở vòng evals.", "Bốn cảnh báo ngữ pháp mềm còn được giữ để reviewer xem xét."]
+}

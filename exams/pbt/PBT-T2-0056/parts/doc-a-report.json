@@ -1,0 +1,48 @@
+{
+  "part": "doc-a",
+  "da_soan": "55–79 (Đọc 1–25), đủ 25 câu; nhóm cuối 79–81 chỉ chứa câu 79",
+  "checks": {
+    "sau_tung_nhom": "Đã chạy scheduled_runner.py part-check cho 55–56, 57–58, 59–62, 63–66, 67–69, 70–72, 73–74, 75–76, 77–78, 79; đã sửa mọi lỗi cấu trúc trước khi đi tiếp.",
+    "final": "scheduled_runner.py part-check PBT-T2-0056 doc-a --final: exit 0; cấu trúc 0 lỗi, 9 ghi chú; ngữ pháp 0 CHẶN, 0 CẢNH BÁO; mơ hồ cấu trúc sắp xếp 0 lỗi; J1 0 cặp nghi ngờ trên 48 đề (3 đề đang soạn song song).",
+    "do_dai": "Đã đếm bằng runner. Nội dung các câu chữ nằm trong giới hạn chuẩn và khoảng mục tiêu của khung. Câu 64 là đồ thị nên không áp độ dài đoạn văn; độ khó vừa dựa trên đối chiếu hai chuỗi và tính tổng buổi chiều/tối, dù máy ghi chú lớp chữ 36 chữ thuộc khoảng ngắn.",
+    "tu_vung": "Phương án không có từ ngoài kho theo structure. Các từ ngoài kho trong nội dung được runner ghi chú và đều trong hạn mức: 59 굵기; 60 방울; 62 장날; 65 차도; 69 모형; 70 튀어나오다; 71 갓; 79 낡다.",
+    "tu_giai": "Đã thử độc lập bốn phương án của từng câu điền và sắp xếp; giải thích trong Nhiễu. 67: đất→gieo hạt→mầm nghiêng→xoay chậu; 68: giới thiệu dấu→so sánh→xác nhận cùng người→suy ra hình khác cùng người làm; 69: đọc lần đầu khó→xem hình cuối→hình toàn thể→hiểu từng bước. Có quy chiếu hoặc quan hệ thời gian bắt buộc ở mỗi cặp nối. Đã thay câu 55 để tránh khả năng diễn giải thời gian linh hoạt."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cap": "PBT-T2-0056 câu 77 ↔ PBT-T2-0055 câu 77",
+      "lan_dau": "điểm 0.55; nội dung 0.10, đáp án 1.00",
+      "quyet_dinh": "Khác tình huống và thông tin; vẫn sửa biểu hiện gạch chân và cách ghi đáp án cảm xúc để tránh lặp bề mặt. Lần kiểm cuối không còn cặp nghi ngờ.",
+      "ly_do": "Đề này: kiểm kê cây giống tại quầy của người bác, tưởng thiếu hai chậu, tìm thấy chậu bác để riêng sau cửa. Câu đối chiếu: trả ảnh cho hàng xóm, tưởng người nhận đã chuyển đi rồi gặp lại. Không cùng vật, hành động, người, nguyên nhân lo lắng hay thông tin giải quyết. Bản cuối dùng lau mồ hôi và cười, đáp án 안심하게 된다; không lặp động tác thở dài/hạ vai."
+    }
+  ],
+  "chu_de": {
+    "55": "nghĩa vụ mở cửa để nhìn rõ trong phòng",
+    "56": "bận việc và có lúc không ăn được bữa trưa",
+    "57": "chơi đàn trong lúc em hát",
+    "58": "đi chậm vì còn nhiều thời gian",
+    "59": "quảng cáo sợi chỉ để đính cúc",
+    "60": "quảng cáo miếng vải lau nước trên bát",
+    "61": "quảng cáo nến",
+    "62": "thông báo cho mượn giỏ mang hàng ở chợ",
+    "63": "đổi phòng buổi đọc thơ, thời hạn giữ chỗ",
+    "64": "mua vé biểu diễn theo buổi, hai kênh trực tiếp/internet",
+    "65": "cầu đi bộ mới nối hai làng và hạn chế lưu thông",
+    "66": "kính chắn gió ở điểm chờ xe buýt",
+    "67": "xoay chậu rau để mầm nhận ánh sáng đều",
+    "68": "dấu tay trên đồ gốm giúp nhận ra người chế tác",
+    "69": "xem hình hoàn thành trước khi đọc các bước làm mô hình",
+    "70": "gương lồi ở góc đường mở rộng vùng quan sát",
+    "71": "để bánh nguội trước khi cho vào túi giữ vỏ giòn",
+    "72": "vân mép đồng tiền giúp phân biệt bằng tay",
+    "73–74": "câu hỏi mở giúp trẻ giải thích suy nghĩ",
+    "75–76": "chú ý lặp lại giúp nhận biết các âm thanh quen thuộc ở chợ",
+    "77–78": "phụ bác sắp cây giống, tìm lại hai chậu để riêng",
+    "79": "khôi phục sân bóng cũ để cư dân sử dụng trở lại"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn, chưa phải evals vòng 1; máy không chứng minh tính duy nhất về ngữ nghĩa thay cho giải mù độc lập.",
+    "Chưa tạo/xem media, chưa ghép PDF, chưa upload hoặc gửi Telegram.",
+    "Tám từ ngoài kho nêu ở checks chỉ nằm trong văn bản, không nằm trong phương án; chưa tra từ điển ngoài dự án."
+  ]
+}

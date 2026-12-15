@@ -1,0 +1,46 @@
+{
+  "part": "doc-a",
+  "da_soan": "Câu 55–79 (Đọc 1–25), 11 nhóm: 55-56, 57-58, 59-62, 63-66, 67-69, 70-72, 73-74, 75-76, 77-78, 79 (viết là Nhóm 79–81 để gộp với doc-b); khớp điểm, mức khó, đáp án đúng và dải độ dài của khung.tsv",
+  "checks": {
+    "b5_check_structure doc:1-25": "0 lỗi; 7 ghi chú từ ngoài kho trong giới hạn cho phép (드릴, 되풀이, 잠자다, 옥상, 잡음...), không có từ ngoài kho ở phương án",
+    "b5_check_extra": "0 cảnh báo thuộc phần này (đã sửa D6 모두 ở 74, 78 và B4 từ khóa 시간); còn CHẶN C6 chỉ vì bản tạm thiếu câu 80–104 (phần khác)",
+    "b5_check_grammar": "0 CHẶN; 1 cảnh báo: mẫu 'ㄴ 바람에' ở câu 57 không có trong giáo trình, giữ lại vì là mẫu thông dụng của TOPIK II (nhóm 3-4 đo gần nghĩa)",
+    "b1_da_dung kiem": "không có đáp án trùng từ 2 đề trở lên",
+    "b5_check_part (J1)": "0 cặp nghi ngờ (ngưỡng 0.45, so với 51 đề); lần đầu câu 61 (đổi sách) trùng ý với PBT-T2-0012 nên đã viết lại thành quảng cáo sao chép chìa khóa",
+    "b5_check_mo_ho": "0 lỗi chắc chắn; đã tự giải lại câu 67–69 bằng cách thử từng hoán vị, mỗi nhiễu sai ở đại từ chỉ định hoặc liên từ mở đầu",
+    "phan_bo_dap_an": "① 7, ② 8, ③ 6, ④ 4 trên 25 câu, đúng cột dap_an_dung của khung.tsv",
+    "do_dai": "do script kiểm cấu trúc đếm, mọi câu nằm trong dải của khung (câu 69 = khoảng 106 chữ, nhóm vừa)"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "mưa bất chợt (ngữ pháp ~자)",
+    "56": "bắt kịp chuyến tàu điện cuối (ngữ pháp ~도록)",
+    "57": "họp kéo dài làm trễ hẹn (바람에)",
+    "58": "đường lạ ai cũng lạc (기 마련이다)",
+    "59": "túi nén hút chân không cho hành lý du lịch",
+    "60": "dịch vụ lắp ráp đồ nội thất",
+    "61": "dịch vụ sao chép chìa khóa",
+    "62": "thông báo công viên ao, đài phun nước ngừng",
+    "63": "thông báo giờ hồ bơi công cộng",
+    "64": "đồ thị cột phương tiện đi lại mùa nghỉ",
+    "65": "kho đồ dùng chung của làng (bài báo)",
+    "66": "màn hình thông tin điểm đón taxi ban đêm (bài báo)",
+    "67": "bản đồ giấy và chỉ đường trên điện thoại (mạch thời gian)",
+    "68": "nguyên lý bình giữ nhiệt (định nghĩa, giải thích)",
+    "69": "ghi chú khi chụp ảnh du lịch (vấn đề, giải pháp)",
+    "70": "giảm thực đơn nhà hàng và lựa chọn",
+    "71": "mục tiêu nhỏ trong tâm lý",
+    "72": "ánh sáng màn hình và giấc ngủ",
+    "73-74": "lịch sử giặt tay đến máy giặt",
+    "75-76": "vườn rau trên mái nhà (thành ngữ 일거양득)",
+    "77-78": "tùy bút về chiếc radio cũ của ông",
+    "79": "tiêu đề: lớp học trống thành xưởng làng"
+  },
+  "limitations": [
+    "Chưa evals, chưa giải mù, chưa media; hình chữ loại C/E và đồ thị câu 64 chưa dựng; chưa nghe/đọc lại bằng người.",
+    "Chủ đề môi trường biển không dùng trong phần Đọc A vì Nghe B đã có ba nhóm biển; du lịch/giao thông dùng ở 56, 59, 64, 66, 67, 69 theo nhiều góc khác nhau; đồ gia dụng ở 68, 73-74, 77-78. Nếu b5_check_chu_de báo trùng từ 'giặt' hay 'đồ điện' với Nghe thì đổi 73-74.",
+    "Từ ngoài kho giáo trình: 드릴, 되풀이, 잠자다, 옥상, 잡음, 말소리, 웃음소리, 사다리, 보온병, 점심때, 바깥쪽, 여름날, 작업실; đều nằm trong phần câu hỏi hoặc đoạn văn, không ở phương án.",
+    "Từ khóa 시간 xuất hiện trong đáp án đúng ở 66 và 74 (2 câu, trong giới hạn).",
+    "Câu 75 dùng bốn thành ngữ làm phương án: người duyệt cần xem mức khó từ vựng; câu 58, 67–69 và 75 đã được tự giải độc lập nhưng máy không chứng minh được đáp án duy nhất."
+  ]
+}

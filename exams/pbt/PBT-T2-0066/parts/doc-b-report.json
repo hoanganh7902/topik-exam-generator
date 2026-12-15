@@ -1,0 +1,42 @@
+{
+  "part": "doc-b",
+  "da_soan": {"ma": "PBT-T2-0066", "cau": "80–104", "so_cau": 25, "file": "parts/doc-b.md"},
+  "checks": {
+    "tung_nhom": "Đã chạy runner part-check ngay sau mỗi nhóm; sửa toàn bộ lỗi trước khi viết nhóm tiếp. Các lượt cuối của chín nhóm đều 0 lỗi.",
+    "final": "scheduled_runner.py part-check PBT-T2-0066 doc-b --final: exit 0; 25 câu, 0 lỗi cấu trúc, 18 ghi chú từ ngoài kho trong giới hạn; không còn ghi chú lệch độ dài khung.",
+    "grammar": "0 CHẶN, 4 CẢNH BÁO: câu 86 도록+놓 và câu 102–104 게+놓. Chấp nhận vì là cấu trúc mục đích/kết quả thông thường: đặt ngói sao cho phủ lên nhau, đặt ghế sao cho cùng nhìn một hướng; không phải lỗi chia động từ.",
+    "mo_ho": "Máy không tìm thấy lỗi chắc chắn. Tự thử bốn vị trí câu 93–95: 93 ngày tháng→이 글씨→이 선후 관계; 94 mất dấu→hai vệt→이 두 줄; 95 nêu 대화→luận điểm né câu hỏi→예컨대. Các nhiễu được giải thích riêng trong đề.",
+    "tu_giai": "Tự giải toàn bộ 25 câu theo khóa khung. Với điền, đã thử từng cụm độc lập: lực bút, chọn lọc màu, trạng thái nước, ký ức không cần gọi tên, tiêu chí áp dụng, quyền chọn khoảng cách đều có căn cứ trước/sau; ba nhiễu mỗi câu sai xác định được.",
+    "a5_d6": "Đã rà trợ từ, chủ ngữ và thì quá khứ trong tiểu thuyết; không dùng tên thật/thương hiệu/PII. Các từ tất cả/chỉ trong nhiễu gắn với điều kiện bị đoạn bác trực tiếp; không chỉ dùng từ tuyệt đối để tạo sai.",
+    "j1": "0 cặp nghi ngờ, ngưỡng 0.45, so 58 đề gồm 3 đề đang soạn song song.",
+    "nguon": "Chỉ đọc chuẩn tự chứa, khung, từ gợi ý, sổ đáp án và lời giao việc; không đọc đề thật, giáo trình, đề mẫu hoặc kết quả reviewer đề khác. Phê bình câu 95, tiểu thuyết 96–97 và nghị luận 98–104 giữ đúng loại nguồn."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "Tiêu đề buổi đổi dụng cụ thể thao, ai cũng nhận được đồ",
+    "81": "Tiêu đề tuyển khóa sửa đồng hồ kết thúc sau một ngày",
+    "82": "Độ dày nét bút phụ thuộc lực nhấn",
+    "83": "Kính màu chọn lọc thành phần ánh sáng",
+    "84": "Hình giọt nước theo trạng thái và kích thước",
+    "85": "Mùi gọi ký ức dù không gọi được tên mùi",
+    "86": "Kiểm gỗ đỡ mái ngói khi sửa",
+    "87": "Hai đầu cổng đá cong chịu tải",
+    "88": "Đặt đất đúng tâm trước khi dựng thành gốm",
+    "89": "Phản ví dụ làm rõ điều kiện áp dụng quy tắc",
+    "90": "Bảo tồn vật chứng đời thường",
+    "91": "Tên gọi định hướng cách hiểu đối tượng",
+    "92": "Khoảng nghỉ tạo dòng cảm xúc trong nhạc",
+    "93": "Lớp sơn và ngày tháng trên hộp cũ",
+    "94": "Dấu chân chuyển thành hai vệt trượt trên tuyết",
+    "95": "Phê bình cách tự sự qua lời thoại né tránh",
+    "96–97": "Tiểu thuyết trở lại bếp cũ và mang theo ghế tuổi thơ",
+    "98–99": "Trách nhiệm giải thích cách tiêu chí áp dụng vào kết quả",
+    "100–101": "Cảnh giác bỏ kiểm an toàn để tăng tốc",
+    "102–104": "Bố trí ghế cộng đồng cho phép chọn mức gần gũi"
+  },
+  "limitations": [
+    "Chưa thực hiện evals giải mù hoặc duyệt bản ngữ độc lập; không tự ghi kết quả reviewer.",
+    "Từ ngoài kho trong phần văn bản đều dưới trần cho phép; phương án không có từ vượt trần sau kiểm cuối.",
+    "Không gộp de-nhap.md, không sửa khung hoặc phần khác; không tạo media, upload hay Telegram."
+  ]
+}

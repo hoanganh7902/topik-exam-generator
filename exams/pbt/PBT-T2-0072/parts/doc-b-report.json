@@ -1,0 +1,532 @@
+{
+  "part": "doc-b",
+  "ma_de": "PBT-T2-0072",
+  "thoi_diem": "2026-12-13T08:58:17.644727+07:00",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "nhom": {
+      "80-81": "0 lỗi, 0 ghi chú",
+      "82-85": "0 lỗi, 3 ghi chú từ ngoài kho",
+      "86-88": "0 lỗi, 2 ghi chú từ ngoài kho",
+      "89-92": "0 lỗi, 2 ghi chú từ ngoài kho",
+      "93-95": "0 lỗi, 1 ghi chú từ ngoài kho",
+      "96-97": "0 lỗi, 2 ghi chú từ ngoài kho",
+      "98-99": "0 lỗi, 2 ghi chú từ ngoài kho",
+      "100-101": "0 lỗi, 2 ghi chú từ ngoài kho",
+      "102-104": "0 lỗi, 3 ghi chú từ ngoài kho"
+    },
+    "final_structure": "0 lỗi, 17 ghi chú từ ngoài kho; không còn ghi chú lệch khoảng độ dài khung",
+    "grammar": "0 CHẶN, 1 CẢNH BÁO: 는+판 ở 88; 받는 판은 là danh ngữ định ngữ thông thường, giữ nguyên",
+    "mo_ho": "Không có lỗi chắc chắn; đã tự thử đủ bốn vị trí mỗi câu 93-95, lý do từng vị trí trong Nhiễu",
+    "J1": "0 cặp nghi ngờ ở ngưỡng 0.45, so 64 đề gồm 3 đề đang soạn song song",
+    "dap_an_da_dung": "Đã đọc da-dung.md; 96 dùng 희망적이다, không dùng 안도하다; các đáp án còn lại soạn mới",
+    "vocab_evidence": [
+      {
+        "tu_tieng_Han": "손짓",
+        "id": "63902",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "손으로 어떤 대상을 가리키거나 자기의 생각을 남에게 알리는 동작.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngôn ngữ cử chỉ, cử chỉ tay, động tác tay",
+            "giai_nghia": "Động tác chỉ đối tượng nào đó hoặc cho người khác biết suy nghĩ của mình bằng tay."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63902"
+      },
+      {
+        "tu_tieng_Han": "합주",
+        "id": "84646",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "두 가지 이상의 악기로 동시에 연주함. 또는 그런 연주.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự hợp tấu, sự hòa tấu",
+            "giai_nghia": "Việc biểu diễn đồng thời bằng hai loại nhạc cụ trở lên. Hoặc sự biểu diễn như vậy."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=84646"
+      },
+      {
+        "tu_tieng_Han": "심지",
+        "id": "66192",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "초나 등잔 등에 불을 붙이기 위해 꼬아서 꽂은 실이나 헝겊.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bấc, tim (đèn, nến)",
+            "giai_nghia": "Sợi chỉ hay miếng vải được quấn lại và gắn vào nến hoặc đèn... để thắp lửa."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66192"
+      },
+      {
+        "tu_tieng_Han": "처마",
+        "id": "78721",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "지붕의, 바깥쪽으로 나와 있는 부분.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "mái hiên",
+            "giai_nghia": "Phần nhô ra bên ngoài của mái nhà."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78721"
+      },
+      {
+        "tu_tieng_Han": "그곳",
+        "id": "17207",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "앞에서 이미 이야기한 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi đó, chỗ đó",
+            "giai_nghia": "Từ chỉ nơi đã nói đến ở phía trước."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207"
+      },
+      {
+        "tu_tieng_Han": "쓸모",
+        "id": "66472",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "쓸 만한 가치.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "công dụng, giá trị",
+            "giai_nghia": "Giá trị đáng dùng."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66472"
+      },
+      {
+        "tu_tieng_Han": "개수",
+        "id": "26573",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "하나씩 세는 물건의 수.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "số cái",
+            "giai_nghia": "Số lượng đồ vật được đếm từng cái một."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26573"
+      },
+      {
+        "tu_tieng_Han": "제각각",
+        "id": "75843",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "저마다 모두 따로따로.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "riêng lẻ, riêng, mỗi ",
+            "giai_nghia": "Tất cả mọi cái đều riêng biệt. "
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75843"
+      },
+      {
+        "tu_tieng_Han": "간판",
+        "id": "16219",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "가게나 기관 등의 이름을 써서 사람들의 눈에 잘 띄게 건물의 밖에 걸거나 붙이거나 세우는 판.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bảng hiệu",
+            "giai_nghia": "Bảng ghi tên của cửa hiệu hay cơ quan…, được treo, gắn hoặc dựng ngoài tòa nhà để dễ đập vào mắt của mọi người."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16219"
+      },
+      {
+        "tu_tieng_Han": "그제야",
+        "id": "37145",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "앞에서 이미 이야기한 바로 그때에야 비로소.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "phải đến khi ấy, phải đến lúc ấy   ",
+            "giai_nghia": "Chỉ đúng vào cái lúc đó như đã nói ngay phía trước. "
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37145"
+      },
+      {
+        "tu_tieng_Han": "저울",
+        "id": "25014",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "물건의 무게를 다는 데 쓰는 기구.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "cái cân",
+            "giai_nghia": "Dụng cụ dùng để đo trọng lượng đồ vật."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=25014"
+      },
+      {
+        "tu_tieng_Han": "뜻대로",
+        "id": "28109",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "마음먹은 대로.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "theo ý muốn, theo ý nguyện",
+            "giai_nghia": "Theo ý  định."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28109"
+      },
+      {
+        "tu_tieng_Han": "첫날",
+        "id": "72056",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "어떤 일이 처음으로 시작되는 날.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngày đầu tiên, hôm đầu tiên",
+            "giai_nghia": "Ngày mà việc nào đó được bắt đầu lần đầu tiên."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72056"
+      },
+      {
+        "tu_tieng_Han": "분주하다",
+        "id": "21116",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "정신이 없을 정도로 매우 바쁘다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bận tối mắt tối mũi, bận túi bụi",
+            "giai_nghia": "Rất bận đến mức không còn tâm trí đâu nữa."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=21116"
+      },
+      {
+        "tu_tieng_Han": "가령",
+        "id": "16412",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "예를 들어.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "giả như, giả tỉ như",
+            "giai_nghia": "Nêu ví dụ."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16412"
+      },
+      {
+        "tu_tieng_Han": "위",
+        "id": "71462",
+        "nghia_id": "7",
+        "nghia_tieng_Han": "글 등에서 앞에 말한 내용.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "như trên",
+            "giai_nghia": "Nội dung đã nói ở phần trước trong bài viết v.v..."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71462"
+      },
+      {
+        "tu_tieng_Han": "글",
+        "id": "59226",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "생각이나 일 등의 내용을 글자로 나타낸 것.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bài viết, đoạn viết, bài văn",
+            "giai_nghia": "Cái thể hiện bằng chữ nội dung công việc hay suy nghĩ v.v ..."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59226"
+      },
+      {
+        "tu_tieng_Han": "덮다",
+        "id": "67468",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "trùm, che",
+            "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468"
+      },
+      {
+        "tu_tieng_Han": "경관",
+        "id": "32344",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "산, 들, 강, 바다 등의 자연이나 주변의 전체적인 모습.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "cảnh quan",
+            "giai_nghia": "Thiên nhiên như núi, rừng, sông, biển v.v... hoặc hình ảnh tổng thể của xung quanh."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32344"
+      },
+      {
+        "tu_tieng_Han": "빗물",
+        "id": "60182",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "비나 비가 모인 물.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nước mưa",
+            "giai_nghia": "Nước mưa hoặc nước mưa đọng lại."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60182"
+      },
+      {
+        "tu_tieng_Han": "스며들다",
+        "id": "65361",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "빛이나 기체, 액체 등이 틈새로 들어오거나 배어들어 퍼지다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "thấm vào, lọt vào",
+            "giai_nghia": "Ánh sáng, chất khí hay chất lỏng... lọt vào khe hở hoặc ngấm vào rồi lan tỏa. "
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65361"
+      },
+      {
+        "tu_tieng_Han": "하천",
+        "id": "84592",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "강과 시내.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sông ngòi ",
+            "giai_nghia": "Sông và suối. "
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=84592"
+      }
+    ],
+    "ngoai_kho_chua_xac_minh": [
+      {
+        "tu": "윗글",
+        "cau": [
+          97,
+          99,
+          100,
+          101,
+          104
+        ],
+        "ket_qua": "Không có mục exact 윗글 trong JSONL; giữ câu lệnh chuẩn. Có bằng chứng cơ sở 위71462 nghĩa7 (nội dung phía trước trong bài viết) và 글59226 nghĩa1 (bài viết). Đây là phân tích thành tố, không chứng minh mục exact hoặc exactTOPIK."
+      },
+      {
+        "tu": "윗",
+        "cau": [
+          102
+        ],
+        "ket_qua": "Không có mục exact 윗 hoặc 윗- trong JSONL; máy tách 윗글. Bổ sung cơ sở 위71462 nghĩa7 và 글59226 nghĩa1, không coi bằng chứng thành tố là mục exact hay quy đổi exactTOPIK."
+      }
+    ],
+    "tu_da_thay_the": [
+      {
+        "tu": "빗살",
+        "cau": 86,
+        "ket_qua": "Không có mục từ chính xác trong JSONL; thay bằng 빗의 가는 부분 / 그 끝 và kiểm lại 0 lỗi."
+      }
+    ],
+    "luu_y_cap": "Sơ/trung/cao KRDICT chỉ là tham khảo, không quy đổi exact TOPIK 1–6. Phân tích 분주 của máy đối chiếu đúng tính từ 분주하다 id 21116; 심지 chọn bấc đèn id 66192, không dùng tâm ý id 66195.",
+    "sua_truoc_gop": {
+      "nguoi_phat_hien": "root / điều phối trước gộp",
+      "cau": 85,
+      "loi_cu": "Cùng cơ chế lựa chọn thông tin theo mục tiêu/nhu cầu với Nghe41–42. Đổi ví dụ không đủ khác ý.",
+      "xu_ly": "Viết lại riêng câu85: cơ chế nước thấm vào đất làm giảm lượng mưa tập trung nhanh về sông, hoàn toàn bỏ chủ đề chú ý và trí nhớ; giữ đáp án④, mức khó và khoảng dài của khung.",
+      "kiem_cau85": "0 lỗi; 1 ghi chú 덮다 ngoài kho, đã tra id67468 nghĩa1",
+      "khong_sua_cau_khac": "24 câu khác giữ nguyên so với bàn giao trước",
+      "vocab_moi_va_co_so_wit": [
+        {
+          "tu_tieng_Han": "위",
+          "id": "71462",
+          "nghia_id": "7",
+          "nghia_tieng_Han": "글 등에서 앞에 말한 내용.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "như trên",
+              "giai_nghia": "Nội dung đã nói ở phần trước trong bài viết v.v..."
+            }
+          ],
+          "trinh_do_KRDICT": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71462"
+        },
+        {
+          "tu_tieng_Han": "글",
+          "id": "59226",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "생각이나 일 등의 내용을 글자로 나타낸 것.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bài viết, đoạn viết, bài văn",
+              "giai_nghia": "Cái thể hiện bằng chữ nội dung công việc hay suy nghĩ v.v ..."
+            }
+          ],
+          "trinh_do_KRDICT": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59226"
+        },
+        {
+          "tu_tieng_Han": "덮다",
+          "id": "67468",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "trùm, che",
+              "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468"
+        },
+        {
+          "tu_tieng_Han": "경관",
+          "id": "32344",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "산, 들, 강, 바다 등의 자연이나 주변의 전체적인 모습.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "cảnh quan",
+              "giai_nghia": "Thiên nhiên như núi, rừng, sông, biển v.v... hoặc hình ảnh tổng thể của xung quanh."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32344"
+        },
+        {
+          "tu_tieng_Han": "빗물",
+          "id": "60182",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "비나 비가 모인 물.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "nước mưa",
+              "giai_nghia": "Nước mưa hoặc nước mưa đọng lại."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60182"
+        },
+        {
+          "tu_tieng_Han": "스며들다",
+          "id": "65361",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "빛이나 기체, 액체 등이 틈새로 들어오거나 배어들어 퍼지다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thấm vào, lọt vào",
+              "giai_nghia": "Ánh sáng, chất khí hay chất lỏng... lọt vào khe hở hoặc ngấm vào rồi lan tỏa. "
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65361"
+        },
+        {
+          "tu_tieng_Han": "하천",
+          "id": "84592",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "강과 시내.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sông ngòi ",
+              "giai_nghia": "Sông và suối. "
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=84592"
+        }
+      ]
+    }
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 85,
+      "cap": "Nghe41–42 và Đọc85 bản cũ",
+      "phat_hien": "root đối chiếu nội dung trước gộp dù máy J1 không báo",
+      "ket_luan": "Trùng cơ chế, đã thay hoàn toàn câu85 bằng cơ chế thấm nước và dòng chảy đô thị."
+    }
+  ],
+  "chu_de": {
+    "80": "Tàu thư viện đến đảo",
+    "81": "Triển lãm trang phục từ vải bỏ đi",
+    "82": "Quy ước cử chỉ theo cộng đồng",
+    "83": "Hình dạng phấn hoa và thực vật quá khứ",
+    "84": "Phối hợp nghe âm lượng khi hòa tấu",
+    "85": "Mặt đất thấm nước làm chậm dòng chảy tập trung nước mưa về sông trong đô thị",
+    "86": "Quy trình làm lược tre",
+    "87": "Bấc và cách dùng đèn dầu",
+    "88": "Tấm đón gió và chuông gió",
+    "89": "Giá trị không gian yên tĩnh",
+    "90": "Trao quyền chọn lựa phù hợp cho trẻ",
+    "91": "Hiện vật đời thường làm sử liệu",
+    "92": "Minh bạch căn cứ và quá trình quyết định",
+    "93": "Phản xạ trên bề mặt nhẵn và nhám",
+    "94": "Lập mục lục và tổ chức tài liệu",
+    "95": "Đối thoại thay đổi quan hệ nhân vật trong phê bình tiểu thuyết",
+    "96-97": "Tiểu thuyết người bán rau chuyển chỗ, khách quen đem lại hy vọng",
+    "98-99": "Học lại kỹ năng: tiến bộ hiện tại và kinh nghiệm còn lại",
+    "100-101": "Phê phán đánh giá năng lực qua số việc đồng thời",
+    "102-104": "Nuôi dưỡng tò mò trong môi trường học suốt đời"
+  },
+  "limitations": [
+    "Chưa làm evals độc lập, media, upload hoặc Telegram theo phạm vi giao.",
+    "Chưa chạy kiểm toàn đề sau gộp; cần điều phối kiểm tương tác chủ đề, A11 và nội dung cả đề.",
+    "Lệnh part-check --final không gồm b5_check_extra hoặc b1_da_dung.py; không báo hai script này đã chạy.",
+    "Lần tra đầu bằng tìm chuỗi quá rộng đã trả cả ví dụ ngoài ý định; đã tra lại đúng mục từ/id, báo cáo chỉ lưu nghĩa/cấp/link, không lưu ví dụ."
+  ]
+}

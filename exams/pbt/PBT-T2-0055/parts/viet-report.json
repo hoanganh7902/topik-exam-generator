@@ -1,0 +1,31 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "part_check_51_52": "0 lỗi, 0 ghi chú",
+    "part_check_53": "0 lỗi, 0 ghi chú",
+    "part_check_54": "0 lỗi, 0 ghi chú",
+    "part_check_final_structure": "0 lỗi, 0 ghi chú",
+    "part_check_final_grammar": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+    "sample_characters": {"53": 242, "54": 656},
+    "manual_context": "51: đổi ngày hợp xướng, hỏi nơi nộp đơn; 52: ánh sáng ban đêm tạo tín hiệu ban ngày, cần giảm ánh sáng trước khi ngủ. Mỗi chỗ một câu, có hai biến thể chấp nhận. 53: đủ sáu số liệu, hai tổng đều 100%, hai bối cảnh sử dụng đã cho. 54: ưu điểm, giới hạn, tiêu chí lựa chọn đều có lập luận riêng.",
+    "media_scripts": "51 có HÌNH D với Phần AI vẽ: Không có; 53 có HÌNH E loại bảng. Mỗi HÌNH có fence riêng. Không có VOICE hoặc phương án trắc nghiệm ở phần tự luận."
+  },
+  "nghi_ngo_j1": {
+    "pairs": [],
+    "tool_result": "0 cặp nghi ngờ; so với 0 đề trong sổ, 3 đề đang soạn song song",
+    "decision": "Chưa thể xác nhận J1 cho phần Viết từ kết quả máy này.",
+    "reason": "b5_check_similar.py parse_exam chỉ giữ câu có nhãn đáp án trắc nghiệm trong header; nhánh if not da: continue bỏ câu tự luận. Không tự sửa công cụ hoặc thêm đáp án giả. Đã báo điều phối. Không đọc đề mẫu cũ theo giới hạn giao việc."
+  },
+  "chu_de": {
+    "51": "Thư hỏi đổi từ nhóm hợp tấu tối thứ tư sang thứ sáu vì học nghề, hỏi nơi nộp đơn.",
+    "52": "Quan hệ ánh sáng ban đêm với giờ ngủ và thói quen thức dậy; điều chỉnh thời điểm tiếp xúc ánh sáng.",
+    "53": "Bảng ba mức sử dụng bình nước của nhóm tuổi 20 và 50, nền tảng giảm giá và sự bất tiện khi mang theo.",
+    "54": "Giá trị lưu giữ đồ vật cũ, bất lợi vì tích trữ và tiêu chí lựa chọn để dung hòa ký ức với sinh hoạt."
+  },
+  "limitations": [
+    "J1 hiện không phân tích câu tự luận; 0 cặp không chứng minh không trùng toàn sổ.",
+    "Chưa chạy evals độc lập; chưa tạo hoặc kiểm trực quan media/PDF; không upload hoặc gửi Telegram.",
+    "Không sửa de-nhap.md, khung.tsv, phần khác hoặc script/chuẩn."
+  ]
+}

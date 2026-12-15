@@ -1,0 +1,350 @@
+{
+  "exam_id": "PBT-T2-0034",
+  "check": "M9 PDF visual presentation",
+  "review_date": "2026-12-10",
+  "criteria": "skill/evals/evals-vong2.md M9",
+  "manifest": "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/manifest.json",
+  "status": "pass",
+  "pages_expected": 44,
+  "pages_visually_reviewed": 44,
+  "all_pages_reviewed": true,
+  "blocking_issue_count": 0,
+  "warning_count": 0,
+  "files": [
+    {
+      "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/dap-an-doc.pdf",
+      "sha256": "cde8d861f20198678f7889c39284b5f223816b64371a57ca3cf6d8a63416c845",
+      "sha256_matches_manifest": true,
+      "page_count": 1,
+      "pages_visually_reviewed": [
+        1
+      ],
+      "source_page_images": [
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/dap-an-doc/page-1.png"
+      ],
+      "visual_method": "view_image: two-page sheets, each page up to 1200x1700 pixels. Extra individual views: de-thi-nghe-viet p2; dap-an-nghe-viet p4.",
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/dap-an-nghe-viet.pdf",
+      "sha256": "43acf841c262456a99646dd91658bbaaa2b0e75dbfa0ed3adadb3f3ccc7e4544",
+      "sha256_matches_manifest": true,
+      "page_count": 4,
+      "pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_page_images": [
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/dap-an-nghe-viet/page-1.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/dap-an-nghe-viet/page-2.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/dap-an-nghe-viet/page-3.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/dap-an-nghe-viet/page-4.png"
+      ],
+      "visual_method": "view_image: two-page sheets, each page up to 1200x1700 pixels. Extra individual views: de-thi-nghe-viet p2; dap-an-nghe-viet p4.",
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/de-thi-doc.pdf",
+      "sha256": "30ec368549bd6dfddd3d14c047cc0900ba67f6b3769c88d0fb0dfd1a5374806a",
+      "sha256_matches_manifest": true,
+      "page_count": 16,
+      "pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "source_page_images": [
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-01.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-02.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-03.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-04.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-05.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-06.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-07.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-08.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-09.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-10.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-11.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-12.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-13.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-14.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-15.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-doc/page-16.png"
+      ],
+      "visual_method": "view_image: two-page sheets, each page up to 1200x1700 pixels. Extra individual views: de-thi-nghe-viet p2; dap-an-nghe-viet p4.",
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/de-thi-nghe-viet.pdf",
+      "sha256": "7676fa8f07f85a8f2c14418d8670366e2afb0930d7aedaff8f4c6d975f1b9cfa",
+      "sha256_matches_manifest": true,
+      "page_count": 13,
+      "pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "source_page_images": [
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-01.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-02.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-03.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-04.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-05.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-06.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-07.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-08.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-09.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-10.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-11.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-12.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/de-thi-nghe-viet/page-13.png"
+      ],
+      "visual_method": "view_image: two-page sheets, each page up to 1200x1700 pixels. Extra individual views: de-thi-nghe-viet p2; dap-an-nghe-viet p4.",
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/script-nghe.pdf",
+      "sha256": "43c7e2ac9a0f33bc885dcbce2a73a46503ccdc4396053be2b8e3882425d681ce",
+      "sha256_matches_manifest": true,
+      "page_count": 10,
+      "pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_page_images": [
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-01.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-02.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-03.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-04.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-05.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-06.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-07.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-08.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-09.png",
+        "/private/tmp/topik-pdf-review/PBT-T2-0034/corrected/script-nghe/page-10.png"
+      ],
+      "visual_method": "view_image: two-page sheets, each page up to 1200x1700 pixels. Extra individual views: de-thi-nghe-viet p2; dap-an-nghe-viet p4.",
+      "status": "pass",
+      "issues": []
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "M9-PDF-01",
+      "status": "resolved",
+      "evidence": "Listening Q3 now on p2 in 2x2 chart layout with visible circled 1-4 labels; chart labels/numbers legible."
+    },
+    {
+      "id": "M9-PDF-02",
+      "status": "resolved",
+      "evidence": "Answer PDF p4 contains explicit scoring rule for Q51/52 (5 points each blank), plus complete A-F tables for Q53/54 and criterion totals 7/7/16 and 12/12/26 matching standard section5."
+    },
+    {
+      "id": "M9-PDF-03",
+      "status": "resolved",
+      "evidence": "Vietnamese Y-with-acute in key-point labels renders correctly on p2/3; rubric symbols/table glyphs render clearly on p4."
+    },
+    {
+      "id": "M9-PDF-05",
+      "status": "resolved",
+      "evidence": "Q54 sample answer and key points stay together on answer p3."
+    }
+  ],
+  "notes": [
+    {
+      "id": "M9-PDF-04",
+      "severity": "GHI_CHU",
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pages": [
+        12,
+        13
+      ],
+      "detail": "Q53/54 use empty rectangular writing areas without manuscript grid. No mandatory grid requirement found in the reviewed standard/skill; this is a presentation preference and does not block acceptance."
+    }
+  ],
+  "observations": [
+    "Visually reviewed every corrected page: answer reading1, answer listening-writing4, reading16, listening-writing13, script10 =44.",
+    "Korean glyphs readable throughout; no visible tofu, overlapping content, clipped edges, truncated images/charts or broken tables.",
+    "Reading1-50, listening1-50, writing51-54 and script1-50 present in sequence; both multiple-choice answer tables contain50 answers.",
+    "No Vietnamese editorial notes observed inside Korean questions/instructions; intended bilingual cover/section/footer labels remain.",
+    "Q51/52 answer boxes and Q53/54 writing areas are present; sample answers and rubric readable."
+  ],
+  "scope_limits": [
+    "PDF presentation only. Does not replace full character-by-character approved-draft comparison or semantic answer validation.",
+    "No claim of listening to audio or checking Miwiz. No exam, script, media or PDF modifications."
+  ],
+  "previous_review": {
+    "review_date": "2026-12-09",
+    "status": "fail",
+    "files": [
+      {
+        "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/dap-an-doc.pdf",
+        "sha256": "b585e573c4f2fcf693507ac8bc63f5bc047f2017aa66aaac418962215cce8fb3",
+        "pages_visually_reviewed": [
+          1
+        ],
+        "issues": []
+      },
+      {
+        "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/dap-an-nghe-viet.pdf",
+        "sha256": "f6b2d4148aae7a47c61aa589295c9906fc3aaa1e4c91604f6384437456d61515",
+        "pages_visually_reviewed": [
+          1,
+          2,
+          3
+        ],
+        "issues": [
+          {
+            "id": "M9-PDF-02",
+            "severity": "CHAN",
+            "pages": [
+              3
+            ],
+            "detail": "Writing rubric missing from PDF: only a local repository path to standard/pbt/PBT-standard.md section 5. No actual scoring tables, A-F bands or scoring rules for Q51-54 are supplied."
+          },
+          {
+            "id": "M9-PDF-03",
+            "severity": "CANH_BAO",
+            "pages": [
+              2,
+              3
+            ],
+            "detail": "Missing glyph boxes in Vietnamese label Y chinh (initial capital Y with acute accent) for Q51-54, and in A-F separator on p3. Korean answer text remains legible."
+          },
+          {
+            "id": "M9-PDF-05",
+            "severity": "CANH_BAO",
+            "pages": [
+              2,
+              3
+            ],
+            "detail": "Q54 sample answer splits across page boundary; only final line and key points remain on p3. No text appears lost."
+          }
+        ]
+      },
+      {
+        "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/de-thi-doc.pdf",
+        "sha256": "27493e6aa9c25c99a10fdff50c39d1fba052d9f7609e2e3a82cdccbc428b0b3b",
+        "pages_visually_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "issues": []
+      },
+      {
+        "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/de-thi-nghe-viet.pdf",
+        "sha256": "bf478781a57877b69e8dda403dacf5ca9721a8bc198962d1d7cd3c7ecf5362ce",
+        "pages_visually_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "issues": [
+          {
+            "id": "M9-PDF-01",
+            "severity": "CHAN",
+            "pages": [
+              3
+            ],
+            "questions": [
+              3
+            ],
+            "detail": "Four vertically stacked charts have no option labels 1-4/circled digits. Candidate cannot map charts to an explicitly printed answer number. Confirmed with full individual page image."
+          },
+          {
+            "id": "M9-PDF-04",
+            "severity": "CANH_BAO",
+            "pages": [
+              13,
+              14
+            ],
+            "questions": [
+              53,
+              54
+            ],
+            "detail": "Writing areas are empty rectangular frames with no manuscript grid or character-count marks. Space exists but does not support counting 200-300/600-700 characters."
+          }
+        ]
+      },
+      {
+        "pdf": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0034/pdf/script-nghe.pdf",
+        "sha256": "6bb5973e60fe3709665c30d11a39d81394f0b2c9be3cf39808be804177585fe4",
+        "pages_visually_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "issues": []
+      }
+    ]
+  }
+}

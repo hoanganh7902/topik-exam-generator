@@ -1,0 +1,31 @@
+{
+  "part": "nghe-b",
+  "da_soan": "Nghe 31-50 (10 nhóm: 31-32, 33-34, 35-36, 37-38, 39-40, 41-42, 43-44, 45-46, 47-48, 49-50); đáp án và mức khó theo khung.tsv; độ dài đếm bằng script đều trong khoảng mục tiêu",
+  "checks": {
+    "b5_check_structure_nghe_31_50": "0 lỗi; 2 ghi chú (옥상 ngoài kho ở câu 37-38, nằm trong lời nghe)",
+    "b5_check_extra": "0 CHẶN thật; chỉ còn C6 (thiếu câu đo 1-30 vì thư mục tạm chỉ có phần nghe-b, không phải lỗi của phần này) và cảnh báo J3 (câu lệnh 들은 내용과 같은 것을 chép đúng chuẩn)",
+    "b5_check_grammar": "0 CHẶN, 0 CẢNH BÁO",
+    "b1_da_dung_kiem": "Không có đáp án nào trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ J1 (so với 55 đề, gồm 7 đề đang soạn song song)",
+    "b5_check_mo_ho": "Không áp dụng (phần không có câu sắp xếp/chèn)"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31-32": "tranh luận về giờ mở phòng sinh hoạt chung của chung cư (nhà ở, cộng đồng)",
+    "33-34": "bài giảng về phương ngữ và việc bảo tồn (ngôn ngữ)",
+    "35-36": "lời chào cảm ơn tình nguyện viên thăm người cao tuổi (tình nguyện)",
+    "37-38": "giáo dưỡng về nông nghiệp đô thị và ý nghĩa của nó",
+    "39-40": "đối thoại với nhà thơ về cách viết thơ ngắn (văn học)",
+    "41-42": "bài giảng về thiết kế không gian ở tạo cơ hội gặp gỡ hàng xóm",
+    "43-44": "phim tài liệu về xưởng sửa sách cũ",
+    "45-46": "bài giảng về ngân hàng thời gian (cộng đồng)",
+    "47-48": "đối thoại về sửa nhà cũ thay vì phá dỡ (nhà ở)",
+    "49-50": "bài giảng về sự thay đổi nghĩa của tục ngữ (ngôn ngữ)"
+  },
+  "limitations": [
+    "Từ ngoài kho giáo trình: 옥상 (37-38), 작업실 (43-44), 출발점 (41-42), đều nằm trong lời nghe, không nằm ở phương án.",
+    "Chưa có kiểm toàn đề (b5_check_chu_de, tranh chủ đề giữa các phần) vì chỉ có phần nghe-b; không chạy evals/media theo yêu cầu.",
+    "Không có khối HÌNH trong phần này (Nghe 31-50 chỉ có VOICE).",
+    "Câu giới thiệu chỉ ghi ở nhóm 37-48 theo lời giao việc; nhóm 49-50 không ghi, giống đề PBT-T2-0048."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "draft_sha256": "646116465594cf1bb7696c87a2789f6d76d8c641a72f6a15f663de23cbe80c93",
+  "purpose": "Appearance continuity from inspected images; preserve local actions and answer key",
+  "groups": [
+    {
+      "question": 1,
+      "reference": "1_2.png",
+      "reference_sha256": "bbae1f7770fb6cb662438ea3be3774af5930ebd5ed96c598c354d2c8be77decb",
+      "appearance": "Same woman dark ponytail dusty rose long sleeve shirt on LEFT; man short dark hair navy short sleeve T-shirt RIGHT. Same taupe trapezoid handbag with two loop handles and one VERTICAL zipper on front face running from top to bottom as reference. Bag upright on table in every alternative. Local zipper UP means pull tab at TOP; zipper DOWN means pull tab at BOTTOM. Keep same bag geometry, zipper placement, clothing and seating. Exactly one scene, no panels, arrows, symbols or motion graphics. Follow local hand actions and role differences."
+    },
+    {
+      "question": 2,
+      "reference": "2_2.png",
+      "reference_sha256": "8230189f5729dc3b1a0b2e3001be25e0bd9ff48f13eb3266b78adaa5e9240910",
+      "appearance": "Same man short dark hair BLUE LONG SLEEVE top and dark gray trousers, white sneakers. Woman ponytail CREAM long sleeve blouse, gray trousers. Same OFFWHITE modern electric sewing machine with dusty pink cloth below needle, small black electric pedal on floor, no treadle machine. CAMERA MUST BE BEHIND THE SEATED MAN, showing his back and both arms from a high rear three-quarter view, looking in same direction as man toward machine. Thus his ANATOMICAL RIGHT ARM is on IMAGE RIGHT and touches the handwheel on machine RIGHT; his ANATOMICAL LEFT ARM is IMAGE LEFT and holds cloth below needle on machine LEFT. Do not show man front-facing as reference; change viewing angle solely to make correct hands unambiguous. Woman stands to his left. Show both legs and feet under table. In2_1 only rightfoot presses pedal; in2_2/2_3/2_4 both feet flat on floor clearlyseparated from pedal. Local actions:2_1right handwheel,leftcloth;2_2righthandpowerswitch,leftcloth;2_3bothhandscloth;2_4righthandwheel,leftcloth. Exactlyone fullscene,no arrows,symbols,labels,panels. Preserve individuallocalactions."
+    }
+  ]
+}

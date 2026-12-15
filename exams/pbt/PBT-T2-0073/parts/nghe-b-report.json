@@ -1,0 +1,417 @@
+{
+  "part": "nghe-b",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "tung_nhom": "10 nhóm đã chạy part-check trực tiếp sau khi soạn/sửa, 0 lỗi ở lần cuối mỗi nhóm",
+    "final": {
+      "structure_errors": 0,
+      "vocab_notes": 14,
+      "grammar_blockers": 0,
+      "grammar_warnings": 8,
+      "similar_pairs": 0,
+      "comparison_exams": 65,
+      "parallel_exams": 3
+    },
+    "target_length": "Từng VOICE khớp khoảng do_dai_muc_tieu của khung sau chỉnh 39,43,49; không ước lượng bằng mắt",
+    "tu_giai": "Đã thử đáp án của từng câu với toàn bộ lời nghe, mỗi câu chỉ một đáp án; không làm reviewer hay giải mù evals",
+    "grammar_notes": [
+      {
+        "cau": [
+          37,
+          38
+        ],
+        "mau": "라도+길",
+        "nhan_dinh": "라도 là nối nhượng bộ, 길이 là danh từ độ dài có trợ từ; máy ghép qua ranh giới từ"
+      },
+      {
+        "cau": [
+          39,
+          40
+        ],
+        "mau": "려+하",
+        "nhan_dinh": "-(으)려 하다 chỉ ý định; 어울리는 경험을 나누려 합니다 phù hợp"
+      },
+      {
+        "cau": [
+          45,
+          46
+        ],
+        "mau": "ᆫ+쪽",
+        "nhan_dinh": "붙인 bổ nghĩa danh từ phụ thuộc 쪽; không phải đuôi mới"
+      },
+      {
+        "cau": [
+          49,
+          50
+        ],
+        "mau": "고+나가",
+        "nhan_dinh": "밀고 나가다 dùng nghĩa tiếp tục đẩy phép ví von quá giới hạn; không sai cấu trúc"
+      }
+    ],
+    "tu_ngoai_kho": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "가령",
+          "id": "16412",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "예를 들어.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "giả như, giả tỉ như",
+              "giai_nghia": "Nêu ví dụ."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16412",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "개체",
+          "id": "18682",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "하나의 독립된 생물체.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "cá thể",
+              "giai_nghia": "Một sinh vật độc lập. "
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=18682",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "곱셈",
+          "id": "18613",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "수학에서, 어떤 수를 곱해서 계산함.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "phép tính nhân, phép nhân",
+              "giai_nghia": "Trong toán học, nhân với số nào để tính."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=18613",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "모형",
+          "id": "56053",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "어떤 물체의 실제 모양을 본떠서 만든 것.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "mô hình",
+              "giai_nghia": "Cái làm theo hình dáng thực tế của vật thể nào đó."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56053",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "박자",
+          "id": "57341",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "음악에서, 센 소리와 여린 소리가 규칙적으로 반복되면서 생기는 리듬. 또는 그 단위.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "nhịp, tiết điệu",
+              "giai_nghia": "Nhịp điệu sinh ra bởi những tiếng mạnh và yếu lặp đi lặp lại một cách có quy tắc trong âm nhạc. Hoặc đơn vị đó."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57341",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "버티다",
+          "id": "14497",
+          "nghia_id": "6",
+          "nghia_tieng_Han": "무게나 압력 등을 견디다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "chịu",
+              "giai_nghia": "Chịu đựng sức nặng hay áp lực."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "상반되다",
+          "id": "61712",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "서로 반대가 되거나 어긋나게 되다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bị tương phản, bị trái ngược",
+              "giai_nghia": "Bị đối lập hay trở nên trái nhau."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61712",
+          "xu_ly": "Đã thay bằng 서로 다른"
+        },
+        {
+          "tu_tieng_Han": "손뼉",
+          "id": "63975",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "손 안쪽 전체의 바닥.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "lòng bàn tay",
+              "giai_nghia": "Toàn bộ phần bên trong của bàn tay."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63975",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "쓰임",
+          "id": "600476",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "재료나 도구, 수단이 실제로 사용되는 곳. 또는 그 용도.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự sử dụng",
+              "giai_nghia": "Vật liệu, công cụ và phương tiện thực sự được sử dụng. Hoặc là mục đích sử dụng."
+            }
+          ],
+          "trinh_do_KRDICT": "없음",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476",
+          "xu_ly": "Đã thay bằng 용도"
+        },
+        {
+          "tu_tieng_Han": "악보",
+          "id": "66510",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "음악의 곡조를 여러 가지 글자나 음표 등을 써서 기록한 것.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bản nhạc, nhạc phổ",
+              "giai_nghia": "Việc viết nhiều chữ và ký hiệu rồi ghi lại giai điệu của nhạc."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66510",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "양분",
+          "id": "90573",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "영양이 되는 성분.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thành phần dinh dưỡng",
+              "giai_nghia": "Thành phần là chất dinh dưỡng."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90573",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "얽히다",
+          "id": "66966",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "끈이나 줄 등이 이리저리 엇갈려서 묶이거나 감기다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bị quấn rối, bị chằng chịt",
+              "giai_nghia": "Dây hay sợi… bị chằng chéo chỗ này chỗ khác nên bị cột hay quấn lại.  "
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66966",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "윗부분",
+          "id": "69591",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "전체 중에서 위에 해당하는 부분.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "phần trên",
+              "giai_nghia": "Bộ phận thuộc về phía trên trong số tổng thể."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69591",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "유보",
+          "id": "70654",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "어떤 일의 처리를 당장 하지 않고 뒤로 미룸.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự bảo lưu",
+              "giai_nghia": "Việc không xử lí ngay việc nào đó mà dời lại sau. "
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70654",
+          "xu_ly": "Đã thay bằng 미루다"
+        },
+        {
+          "tu_tieng_Han": "줄기",
+          "id": "79400",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "식물을 받치고 뿌리에서 빨아들인 수분이나 양분을 나르며, 잎이나 가지, 열매 등이 붙는 부분.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thân cây",
+              "giai_nghia": "Phần đỡ lấy thực vật, nơi cành, lá hay quả  bám vào và là bộ phận đưa nước hay chất dinh dưỡng hút từ gốc lên đi khắp các bộ phận của cây."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79400",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "찰흙",
+          "id": "78289",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "끈끈한 성질이 있는 흙.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "đất sét",
+              "giai_nghia": "Đất có tính chất dẻo."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78289",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "철회",
+          "id": "77361",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "이미 제출했던 것이나 주장했던 것을 다시 거두어들이거나 취소함.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự thu hồi, sự rút lại",
+              "giai_nghia": "Sự hủy bỏ hay thu lại điều đã chủ trương hay điều đã đề xuất."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77361",
+          "xu_ly": "Đã thay bằng 취소하다"
+        },
+        {
+          "tu_tieng_Han": "첫날",
+          "id": "72056",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "어떤 일이 처음으로 시작되는 날.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "ngày đầu tiên, hôm đầu tiên",
+              "giai_nghia": "Ngày mà việc nào đó được bắt đầu lần đầu tiên."
+            }
+          ],
+          "trinh_do_KRDICT": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72056",
+          "xu_ly": "Chỉ giữ trong lời nghe; phương án dùng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "풀이",
+          "id": "83642",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "모르거나 어려운 것을 알기 쉽게 밝혀 말하는 일.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự giải, sự giải nghĩa, sự giải thích  ",
+              "giai_nghia": "Việc làm sáng tỏ rồi nói một cách dễ dàng để biết về điều khó khăn hoặc không biết "
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83642",
+          "xu_ly": "Đã thay bằng 설명하다"
+        },
+        {
+          "tu_tieng_Han": "학설",
+          "id": "83826",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "학술적 문제에 대하여 주장하고 내세우는 이론.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "học thuyết",
+              "giai_nghia": "Lý thuyết đưa ra và chủ trương về vấn đề mang tính học thuật."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83826",
+          "xu_ly": "Đã thay bằng 이론"
+        }
+      ],
+      "so_muc": 20,
+      "chua_xac_minh": [],
+      "ghi_chu": "KRDICT 초급/중급/고급 chỉ tham khảo, không suy ra exact TOPIK 1–6. 상반 do máy tách từ 상반된: tra lemma 상반되다 id61712, sau đó bỏ khỏi phương án. 양분 chọn90573 nghĩa dinh dưỡng, không17463 nghĩa chia đôi. Chỉ lấy mục từ, nghĩa, cấp, link; không đưa ví dụ vào report."
+    }
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": [
+        31,
+        32
+      ],
+      "canh_bao_tu_dieu_phoi": "Ý ban đầu tạo cơ hội dùng tiếng địa phương trong đời sống gần cơ chế Đọc102–104 của PBT-T2-0071",
+      "xu_ly": "Đã viết lại toàn bộ lời nghe và31 sang nguyên tắc xin phép mục đích/phạm vi sử dụng bản ghi, cho quyền từ chối;32 công nhận bất tiện rồi đề nghị gửi hướng dẫn chọn từng mục. Không đọc đề cũ.",
+      "ket_qua": "part-check31–32 sau sửa đạt0lỗi; final không có cặp nghi ngờ"
+    },
+    {
+      "cau": [
+        37,
+        38
+      ],
+      "xu_ly": "Giữ chủ đề cá: thông tin đo là phân biệt âm tín hiệu với âm ngẫu nhiên theo ngữ cảnh, không phải chung danh mục động vật. Máy final không nêu cặp nghi ngờ."
+    }
+  ],
+  "chu_de": {
+    "31–32": "Xin phép phạm vi và mục đích chia sẻ bản ghi phương ngữ",
+    "33–34": "Công dụng lịch sử và hình thức bảng cửu chương",
+    "35–36": "Phát biểu khai mạc triển lãm gương",
+    "37–38": "Giao tiếp bằng âm của cá",
+    "39–40": "Lớp cảm nhận nhịp qua tay và bước chân, kết chuẩn bị làm mẫu",
+    "41–42": "Cảm nhận khoảng cách khi di chuyển",
+    "43–44": "Quá trình hình thành và duy trì rừng trên cát",
+    "45–46": "Vị trí trọng lượng và cân bằng vật thể",
+    "47–48": "Khảo sát cách chơi trước bố trí bảo tồn sân chơi dân gian",
+    "49–50": "Hiệu ích và giới hạn của phép ví von"
+  },
+  "limitations": [
+    "Chưa evals độc lập/giải mù/bản ngữ; không tự nhận ĐẠT EVALS VÒNG 1",
+    "Chưa tạo media, PDF, upload hoặc Telegram",
+    "J1 máy là so khớp văn bản, không chứng minh tuyệt đối không trùng ý",
+    "Ngữ pháp có8cảnh báo mềm đã nêu và tự xem, cần reviewer độc lập kiểm ở bước evals"
+  ]
+}

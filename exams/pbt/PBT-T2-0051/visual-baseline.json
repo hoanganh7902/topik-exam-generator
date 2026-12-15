@@ -1,0 +1,18 @@
+{
+  "draft_sha256": "480ef565644ae107bf0dae02256ec897bc915ba924c2082bd09599289b753f92",
+  "purpose": "Appearance continuity from inspected images; preserve local actions and answer key",
+  "groups": [
+    {
+      "question": 1,
+      "reference": "1_1.png",
+      "reference_sha256": "5585983d93dcad1e83302c84fbc74a0ba45316ab56296b4e5d8b9c2c9aabf23b",
+      "appearance": "Keep woman LEFT wearing white button shirt, black trousers, dark ponytail; man RIGHT wearing blue short-sleeve tshirt. Same cream large bowl LEFT and small bowl RIGHT, stick and spoon. Follow local action exactly; in1_3 stick across SMALL RIGHT bowl and spoon in LARGE LEFT bowl. Never swap people or bowl positions. No arrows, lettering or panels. Exactly ONE spoon total in the scene. For1_3 the ONE spoon is in LARGE LEFT bowl only; SMALL RIGHT bowl must be entirely empty below the horizontal stick: no spoon, no vertical utensil, no liquid."
+    },
+    {
+      "question": 2,
+      "reference": "2_3.png",
+      "reference_sha256": "5b8d7d0d37fb2c1586fd35d38e48885347fa7cea55226f7f6c22975a764cfab9",
+      "appearance": "Use the inspected reference: man short dark hair gray long-sleeve shirt dark trousers white shoes; woman brown long-sleeve plain shirt and beige trousers white shoes. NO APRON on either person. Same tall gray double-compartment drying cabinet with two glass doors and two identical gray rectangular clay tubs. Keep woman LEFT of man, cabinet RIGHT. Preserve local actions:2_1man removes TOP tub, bottom remains;2_2man carries BOTH tubs and both compartments empty;2_3man removesBOTTOMtub,topremains;2_4manclosesdoors,both tubs visible through glass. No arrows, lettering or panels."
+    }
+  ]
+}

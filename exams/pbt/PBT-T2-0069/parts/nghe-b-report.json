@@ -1,0 +1,16 @@
+{
+  "part": "nghe-b",
+  "da_soan": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0069 nghe-b",
+    "tung_nhom": "Đã chạy trực tiếp --cau sau từng nhóm 31-32, 33-34, 35-36, 37-38, 39-40, 41-42, 43-44, 45-46, 47-48, 49-50; sửa hết lỗi trước khi chuyển nhóm.",
+    "final": {"exit_code": 0, "cau": "31-50", "loi_cau_truc": 0, "ghi_chu_tu_vung": 14, "chan_ngu_phap": 0, "canh_bao_ngu_phap": 8, "cap_nghi_ngo_j1": 0, "so_de_doi_chieu": 61, "de_dang_soan_song_song": 3},
+    "khung": "Điểm, mức khó và vị trí đáp án giữ đúng khung; độ dài đã điều chỉnh bằng số đo của runner về khoảng mục tiêu từng nhóm.",
+    "tu_ngoai_kho_trong_gioi_han": {"31-32": ["선명"], "33-34": ["구부리다", "굵기", "두드리다", "줄기"], "35-36": ["물감", "뼈대", "이곳"], "37-38": ["깃털"], "45-46": ["비스듬히", "양옆", "윗부분"], "47-48": ["돌려보내다"], "49-50": ["발아"]},
+    "canh_bao_ngu_phap": "Mẫu 려+하 ở 35-36, 45-46, 47-48; 으려는+분 ở 49-50. Mẫu ngữ pháp tự nhiên phù hợp TOPIK II; không có mẫu chặn.",
+    "tu_giai": "Đã đối chiếu từng phương án với nguồn, ghi lý do cho từng nhiễu. Câu 39 hỏi nội dung sau: ký hiệu bản đồ sao được hẹn giải thích ở câu cuối; các nhiễu là việc để lần sau, việc đã giải thích hoặc đề xuất trái nguồn. Câu 46 và 50 chọn cách nói dựa vào ví dụ thực tế và lời hướng dẫn rõ. Không có câu sắp xếp/chèn trong phạm vi."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {"31-32": "Tranh luận điều kiện tham gia bản đồ âm thanh: biết địa phương quan trọng hơn sở hữu thiết bị", "33-34": "Bài giảng xử lý thân cỏ và điều chỉnh lực khi dệt chiếu", "35-36": "Phát biểu khai mạc lễ hội làm diều; hoạt động sáng và phương án thời tiết", "37-38": "Chương trình giáo dưỡng: không khí giữa lông chim làm chậm mất nhiệt", "39-40": "Đối thoại về buổi thực hành đọc bản đồ sao, nhận hướng và ký hiệu", "41-42": "Bài giảng: ký ức ảnh hưởng đánh giá mùi", "43-44": "Phim tài liệu: duy trì canh tác để bảo tồn ruộng bậc thang và hệ đường nước", "45-46": "Bài giảng: lực trong cầu vòm qua mô hình hai cuốn sách", "47-48": "Đối thoại với người tổ chức giải cờ về thể thức nhiều ván và cơ hội cho người thua", "49-50": "Bài giảng: câu hỏi nghiên cứu xác định đối tượng và điều kiện so sánh"},
+  "limitations": ["Chỉ hoàn thành phần được giao và báo cáo JSON; không sửa khung hoặc de-nhap.", "Chưa có giải mù hay duyệt bản ngữ độc lập; không tự khai kết quả evals.", "Không tạo media, PDF, upload hoặc gửi Telegram.", "Các cảnh báo ngữ pháp và từ ngoài kho cần được reviewer độc lập xem trong evals theo quy trình."]
+}

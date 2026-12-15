@@ -1,0 +1,269 @@
+{
+  "part": "nghe-a",
+  "da_soan": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "checks": {
+    "nhom": "Đã chạy part-check ngay sau từng nhóm 1–3,4–8,9–12,13–16,17–20,21–22,23–24,25–26,27–28,29–30; sửa lỗi rồi kiểm lại trước sang nhóm sau.",
+    "final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0073 nghe-a --final",
+      "exit_code": 0,
+      "cau": 30,
+      "structure_errors": 0,
+      "structure_notes": 0,
+      "grammar_blockers": 0,
+      "grammar_warnings": 3,
+      "j1_pairs": 0,
+      "so_de_doi_chieu": 65
+    },
+    "grammar_review": [
+      {
+        "cau": 8,
+        "warning": "다+드리",
+        "reason": "갖다 드리다 là 갖다 kết hợp động từ kính ngữ 드리다; không phải đuôi ngữ pháp mới."
+      },
+      {
+        "cau": 13,
+        "warning": "은+등",
+        "reason": "작은 bổ nghĩa danh từ 등 nghĩa đèn; không phải mẫu ngữ pháp 은 등."
+      },
+      {
+        "cau": 16,
+        "warning": "시+ㄴ다면서요",
+        "reason": "만드시다 + ㄴ다면서요 là dạng kính ngữ xác nhận thông tin; không có lỗi chia."
+      }
+    ],
+    "answer_checks": "Đã đối chiếu đáp án khung, tự thử cả bốn phương án mỗi câu; cặp dùng chung voice đủ hai câu; 12 khối hình độc lập câu 1–3.",
+    "vocab_evidence": [
+      {
+        "tu_tieng_Han": "그거",
+        "id": "62251",
+        "nghia_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "cái đó, việc đó, điều đó",
+            "giai_nghia": "Từ chỉ đối tượng đã nói đến ở phía trước."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62251",
+        "xu_ly": "Đã thay trong bản cuối: 수건"
+      },
+      {
+        "tu_tieng_Han": "그쪽",
+        "id": "17206",
+        "nghia_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "hướng đó",
+            "giai_nghia": "Từ chỉ chỗ hay hướng mà cả người nói lẫn người nghe đều đã biết đến."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17206",
+        "xu_ly": "Đã thay trong bản cuối: 오른쪽"
+      },
+      {
+        "tu_tieng_Han": "나란히",
+        "id": "16302",
+        "nghia_id": "3",
+        "nghia": [
+          {
+            "tu_tuong_duong": "song hành",
+            "giai_nghia": "Cùng với nhau từ hai trở lên."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302",
+        "xu_ly": "Đã thay trong bản cuối: 붙어 있다"
+      },
+      {
+        "tu_tieng_Han": "내려놓다",
+        "id": "59468",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "đặt xuống, để xuống, bỏ xuống",
+            "giai_nghia": "Đặt các đang cầm xuống dưới."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59468",
+        "xu_ly": "Đã thay trong bản cuối: 내리다"
+      },
+      {
+        "tu_tieng_Han": "물통",
+        "id": "56148",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "bình nước",
+            "giai_nghia": "Bình đựng nước."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56148",
+        "xu_ly": "Đã thay trong bản cuối: đổi toàn tình huống câu 10"
+      },
+      {
+        "tu_tieng_Han": "승강기",
+        "id": "65892",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "thanh máy, máy nhấc",
+            "giai_nghia": "Thiết bị dùng động lực để đưa người hay hành lý lên xuống."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65892",
+        "xu_ly": "Đã thay trong bản cuối: 엘리베이터"
+      },
+      {
+        "tu_tieng_Han": "양손",
+        "id": "90584",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "hai tay",
+            "giai_nghia": "Hai bàn tay của hai cánh tay."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90584",
+        "xu_ly": "Đã thay trong bản cuối: 두 손"
+      },
+      {
+        "tu_tieng_Han": "이거",
+        "id": "71128",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "cái này",
+            "giai_nghia": "Từ chỉ cái ở gần người nói hoặc cái mà người nói đang nghĩ đến."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71128",
+        "xu_ly": "Đã thay trong bản cuối: 종이"
+      },
+      {
+        "tu_tieng_Han": "이쪽",
+        "id": "71694",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "bên này, phía này",
+            "giai_nghia": "Từ chỉ nơi chốn hay phương hướng gần với người nói."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71694",
+        "xu_ly": "Đã thay trong bản cuối: 다른"
+      },
+      {
+        "tu_tieng_Han": "창틀",
+        "id": "83909",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "khung cửa sổ",
+            "giai_nghia": "Khung có thể treo hoặc gắn cửa sổ vào."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83909",
+        "xu_ly": "Đã thay trong bản cuối: 창문"
+      },
+      {
+        "tu_tieng_Han": "커튼",
+        "id": "72166",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "rèm ",
+            "giai_nghia": "Miếng vải được treo dài từ trên xuống nhằm che cửa sổ hay cửa ra vào."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72166",
+        "xu_ly": "Đã thay trong bản cuối: 옷"
+      }
+    ],
+    "vocab_note": "Tra kho nội bộ KRDICT theo đồng thời tu_tieng_Han và id; chọn nghĩa theo ngữ cảnh, không dùng ví dụ. Tất cả 11 từ từng bị kiểm máy nêu đã thay trong bản cuối. Grade sơ/trung/cao của KRDICT chỉ tham khảo, không quy đổi thành TOPIK 1–6."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cap": "5 ↔ PBT-T2-0037 câu 5",
+      "ban_dau": "Cùng câu đáp cảm ơn và bắt đầu đọc; đã đổi thông tin cần chọn sang yêu cầu gửi tệp thu âm. Tình huống thu âm có sản phẩm khác việc nghe để góp ý.",
+      "ket_qua": "Lần final cuối không còn nghi ngờ."
+    },
+    {
+      "cap": "10 ↔ PBT-T2-0055 câu 10",
+      "ban_dau": "Cùng lấy khăn vì nước; đã viết lại thành phân loại khăn lớn vào giỏ chuẩn bị thể thao, khác tình huống và hành động đúng.",
+      "ket_qua": "Lần final cuối không còn nghi ngờ."
+    }
+  ],
+  "chu_de": {
+    "1": "Bưng khay vào bếp",
+    "2": "Treo bản đồ bên phải bảng",
+    "3": "Bảng tỷ lệ rau sấy",
+    "4": "Đổi lịch học đàn",
+    "5": "Nhờ thu âm và gửi tệp",
+    "6": "Xử lý bỏng nhẹ",
+    "7": "Cùng nâng ghế chân yếu",
+    "8": "Trả găng tay sau khi khô",
+    "9": "Sửa số phòng trên thông báo",
+    "10": "Xếp khăn thể thao vào giỏ",
+    "11": "Vẽ chỉ hướng đến cửa vào",
+    "12": "Gửi bản đo kệ",
+    "13": "Nghề làm đèn giấy",
+    "14": "Thông báo cuộc thi nấu canh",
+    "15": "Tin sửa nhà kính",
+    "16": "Phỏng vấn người làm giày",
+    "17": "Giữ lượng thức ăn cho mèo",
+    "18": "Dùng thang máy không cản người khác",
+    "19": "Giá trị dấu sửa trong sổ công thức",
+    "20": "Kiểm nhãn giặt quần áo",
+    "21–22": "Bố trí bàn bán đồ cũ để thông lối đi",
+    "23–24": "Đổi vé múa rối lấy ghế liền ở tầng một",
+    "25–26": "Kiểm âm nhạc cụ bằng số đo và biểu diễn thực",
+    "27–28": "Sửa bố trí công việc đóng gói để giảm di chuyển",
+    "29–30": "Chăm cây giống và tập quen môi trường trước chuyển trồng"
+  },
+  "limitations": [
+    "Chỉ soạn phần 1–30; chưa gộp đề.",
+    "Không thực hiện evals độc lập, media, upload hoặc Telegram; chưa nghe audio hoặc xem hình được tạo.",
+    "Giữ ba cảnh báo nhận diện ngữ pháp đã giải thích; không tự ghi kết quả reviewer."
+  ],
+  "completed_at": "2026-12-13T02:25:56.616Z"
+}

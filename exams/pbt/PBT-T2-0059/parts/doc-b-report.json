@@ -1,0 +1,44 @@
+{
+  "part": "doc-b",
+  "da_soan": "Câu phẳng 80–104 (Đọc 26–50): nhóm 80–81 (đoạn đầu nhóm 25–27, câu 79 thuộc doc-a), 82–85, 86–88, 89–92, 93–95, 96–97, 98–99, 100–101, 102–104. Tất cả là chữ, không có HÌNH hay VOICE.",
+  "checks": {
+    "b5_check_structure (doc:26-50)": "0 lỗi, 16 ghi chú (chỉ là từ ngoài kho trong giới hạn)",
+    "b5_check_extra": "0 CHẶN đáng kể (C6 chỉ do kiểm riêng phần, thiếu câu 55–79); còn cảnh báo B8 (세월 là danh từ, không phải số + đơn vị) và J3 (câu lệnh chuẩn chép nguyên văn theo design-guide)",
+    "b5_check_grammar": "0 CHẶN, 0 CẢNH BÁO",
+    "b1_da_dung kiem": "Không có đáp án nào trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ (ngưỡng 0.45, 51 đề trong sổ)",
+    "b5_check_mo_ho": "Không có lỗi chắc chắn (câu chèn 93–95 tự giải lại từng vị trí, ghi lý do loại nhiễu ở dòng Nhiễu)",
+    "do_dai": "Đếm bằng script b5_check_structure và /tmp/docb0059-len.py, mọi câu nằm trong khoảng design-guide và khớp mức khó khung"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "thư viện mở cửa buổi tối (tiêu đề báo)",
+    "81": "vòng xuyến giao thông, tai nạn giảm nhưng ùn tắc tăng (tiêu đề báo)",
+    "82": "lịch sử máy giặt và thời gian việc nhà",
+    "83": "tưới nước cây trồng trong chậu",
+    "84": "ô nhiễm ánh sáng đô thị",
+    "85": "khen quá trình thay vì điểm số",
+    "86": "tổng đài viên điện thoại thời đầu",
+    "87": "giấy truyền thống hanji",
+    "88": "chim di trú định hướng bằng từ trường",
+    "89": "lịch trình du lịch thong thả",
+    "90": "thuê mượn đồ dùng chung giữa hàng xóm",
+    "91": "chia sẻ lỗi sai trong học tập",
+    "92": "ghế dài ở phố đô thị",
+    "93": "bản đồ trên điện thoại và khả năng nhớ đường (câu chèn)",
+    "94": "lịch sử hệ thống sưởi ondol (câu chèn)",
+    "95": "bài bình vở kịch dùng một chiếc vali (câu chèn)",
+    "96-97": "tiểu thuyết ngắn về người thợ sửa đồng hồ",
+    "98-99": "thiết kế biển chỉ dẫn trong bệnh viện",
+    "100-101": "chế độ đặt cọc cốc dùng một lần",
+    "102-104": "trách nhiệm tai nạn xe tự lái"
+  },
+  "limitations": [
+    "Chưa chạy b5_check_chu_de (cần đề đã gộp); chủ đề đã tránh môi trường biển, bàn ủi, tủ lạnh, xe buýt, ga tàu của phần Nghe, nhưng chưa đối chiếu với doc-a và viet.",
+    "Câu 80–81 chỉ là hai câu cuối của nhóm 25–27, nhóm đã khai báo là Nhóm 80–81 để doc-a và b4_gop_phan nối.",
+    "Chưa có người bản ngữ kiểm đáp án duy nhất của câu chèn 93–95 và điền chỗ trống 82, 84; máy không xác định được hai đáp án.",
+    "Ba nhóm vẫn dùng từ ngoài kho trong giới hạn (ví dụ 초침, 톱니바퀴, 핸들), không nằm ở đáp án hay chỗ trống.",
+    "Câu 80 của nhóm 25–27 có dùng 이용자 (cần xem trùng khóa với doc-a khi gộp).",
+    "Chưa tạo media, chưa chạy evals, chưa upload."
+  ]
+}

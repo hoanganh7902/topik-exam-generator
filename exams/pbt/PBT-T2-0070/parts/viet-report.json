@@ -1,0 +1,165 @@
+{
+  "part": "viet",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "part_check_nhom": {
+      "51-51": "0 lỗi, 0 ghi chú; sau chỉnh nội dung đã kiểm lại 51-52",
+      "51-52": "0 lỗi, 0 ghi chú",
+      "53-53": "0 lỗi, 0 ghi chú; đã kiểm lại sau đổi so sánh sang 1.5 lần",
+      "54-54": "0 lỗi, 0 ghi chú"
+    },
+    "final": {
+      "lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0070 viet --final",
+      "exit_code": 0,
+      "cau": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "cau_truc": "0 lỗi, 0 ghi chú",
+      "ngu_phap": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+      "j1": {
+        "cap_nghi_ngo": 0,
+        "so_de_so_sanh": 62,
+        "dang_soan_song_song": 3,
+        "nguong": 0.45
+      }
+    },
+    "do_dai_mau_ky_tu_ke_ca_dau_cach_dau_cau_bo_xuong_dong": {
+      "53": 248,
+      "54": 632
+    },
+    "do_thi_53": {
+      "loai": "tròn",
+      "sum_percent": 100,
+      "mau": 400,
+      "ty_le": [
+        45,
+        30,
+        15,
+        10
+      ],
+      "so_sanh": "45/30=1.5",
+      "nguyen_nhan": "Được cho trong Tài liệu, không suy ra dữ liệu mới"
+    },
+    "vocab": {
+      "phuong_phap": "Kiwi native Python 3.9, cùng KEEP với kiểm cấu trúc, quét toàn phần gồm đề, mẫu, biến thể, lớp chữ và metadata",
+      "ngoai_kho": [
+        "말소리",
+        "무르다",
+        "버티다",
+        "아래쪽",
+        "채점",
+        "출입구"
+      ],
+      "dan_chung_krdict": [
+        {
+          "tu_tieng_Han": "말소리",
+          "id": "51731",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "말하는 소리.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "giọng, giọng nói ",
+              "giai_nghia": "Âm thanh đang nói. "
+            }
+          ],
+          "trinh_do_krdict_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=51731"
+        },
+        {
+          "tu_tieng_Han": "무르다",
+          "id": "55297",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "물기가 많아서 물렁물렁하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "mềm oặt, yếu ớt ",
+              "giai_nghia": "Vì có nhiều nước nên mềm nhũn. "
+            }
+          ],
+          "trinh_do_krdict_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55297"
+        },
+        {
+          "tu_tieng_Han": "버티다",
+          "id": "14497",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "오래 참고 견디다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "chịu đựng",
+              "giai_nghia": "Kiên trì và chịu đựng lâu dài."
+            }
+          ],
+          "trinh_do_krdict_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497"
+        },
+        {
+          "tu_tieng_Han": "아래쪽",
+          "id": "71289",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "아래가 되는 자리나 방향.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "phía dưới, bên dưới",
+              "giai_nghia": "Chỗ hay phương hướng ở dưới."
+            }
+          ],
+          "trinh_do_krdict_tham_khao": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71289"
+        },
+        {
+          "tu_tieng_Han": "채점",
+          "id": "24919",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "시험이나 시합에서 점수를 매김.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự chấm điểm, sự tính điểm",
+              "giai_nghia": "Việc cho điểm trong thi cử hay thi đấu."
+            }
+          ],
+          "trinh_do_krdict_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24919"
+        },
+        {
+          "tu_tieng_Han": "출입구",
+          "id": "79853",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "나갔다가 들어왔다가 하는 곳.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "lối ra vào, cửa ra vào",
+              "giai_nghia": "Nơi ra vào."
+            }
+          ],
+          "trinh_do_krdict_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79853"
+        }
+      ],
+      "chua_xac_minh": [],
+      "da_loai": "%포인트 không có nghĩa thống kê được xác minh trong KRDICT; thay bằng so sánh 1.5배",
+      "luu_y": "Sơ/trung/cao KRDICT chỉ tham khảo, không quy đổi exact TOPIK 1–6. 무르다 được chọn đúng tính từ VA, id 55297 nghĩa 2, không phải động từ đồng âm 55295/55296. 아래쪽 và 채점 thuộc metadata."
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thông báo góp giọng làm sách nói; người mới được tham gia và kiểm danh sách đã thu trước khi chọn sách",
+    "52": "Ghi thời gian làm món mới để điều chỉnh độ chín ở lần sau",
+    "53": "Lý do chọn chỗ ngồi học; tròn, so sánh tỉ lệ, hai nguyên nhân được cho",
+    "54": "Giữ lời hứa; hiện trạng hứa dễ dãi, hệ quả với kế hoạch cá nhân, xử lý khi không thực hiện được"
+  },
+  "limitations": [
+    "Chưa qua các vai evals độc lập; không tự xác nhận ĐẠT EVALS VÒNG 1.",
+    "Chưa dựng/xem ảnh và PDF; chưa media, upload hoặc Telegram.",
+    "Không đọc đề trước để đối chiếu dạng câu 54; dạng hiện trạng–vấn đề–giải pháp và đồ thị tròn theo lời giao việc đã phân chủ đề."
+  ],
+  "run_time": "2026-12-13T07:07:40.023915+07:00"
+}

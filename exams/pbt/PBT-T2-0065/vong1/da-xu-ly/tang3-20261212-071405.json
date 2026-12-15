@@ -1,0 +1,326 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 먼저 chỉ thứ tự thao tác ở 22 (trình diễn), 25 (môi trường nuôi ong), 47 (cơ quan quản lý). Ba căn cứ độc lập, không giúp đoán đáp án bằng từ lặp. / chấp nhận: 방법 lần lượt chỉ cách nối cột (22), biện pháp bổ sung (32), cách kiểm tra phim (39). Danh từ chung dùng cho các nội dung khác nhau, không gây lộ đáp án. / chấp nhận: 도움 chỉ lợi ích lịch sử sửa chữa (74), lớp bảo vệ kim loại (87), dấu vết truyền chuyện gia đình (97). Các ý độc lập; từ thông dụng không gây trùng nội dung. / chấp nhận: 방식 chỉ thao tác dùng đồ gốm (85), cách ghi lỗi (99), phân bổ trách nhiệm (102). Không thể dùng từ lặp này để suy ra phương án đúng của bài khác. / chấp nhận: 작업 chỉ công việc lần tới (98), tác vụ cần thiết của thiết bị (101), công việc chung (102). Từ chung không thay thế căn cứ nội dung riêng của từng câu. / chấp nhận: 판단 ở 98–99 thuộc cùng văn bản dùng chung nên lặp có chủ đích; câu 100 bàn lựa chọn mua thiết bị với căn cứ độc lập. Không có lộ đáp án qua bài khác. / chấp nhận: 표면 gọi bộ phận của kính (70), vách hang (82), tượng đồng (87). Ba hiện tượng khác nhau, không tạo khuôn trả lời chung hay lộ đáp án. / chấp nhận: 함께 diễn đạt hai yếu tố cùng ảnh hưởng (72), xác nhận yêu cầu giữa nghề (92), hai mặt ghi lỗi (99). Trạng từ thông dụng này không mang nội dung chung giúp đoán đáp án. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 22/48 đáp án dài nhất chưa đủ làm mẹo chọn đáp án. Đọc từng câu nghe chưa thấy độ dài thay cho căn cứ nội dung; nhiều đáp án cần đủ điều kiện hoặc quan hệ để chính xác. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① đảo trà/cà phê, ② đảo cà phê/sữa, ③ đảo sữa/nước quả. Chỉ ④ khớp đủ bốn số liệu. Trùng nhãn J5 là vấn đề mềm, không làm nhiễu đúng. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 나가실 분 = 나가다 + kính ngữ -시- + định ngữ -(으)ㄹ + danh từ phân loại người 분. Tự nhiên trong thông báo, không có mẫu vượt cấp. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 23,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 쓸 초시계 là 쓰다 + -(으)ㄹ bổ nghĩa danh từ 초시계; không tồn tại mẫu ngữ pháp ㄹ+초 ở đây. Câu hỏi mượn đồng hồ bấm giờ đúng và phù hợp TOPIK II. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 쓸 초시계 trong đoạn chung có ranh giới 쓸 / 초시계, không phải cấu trúc lạ. Câu 24 có giờ trả 내일 오후 두 시까지 rõ ràng; ③ duy nhất đúng. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 벌을 기를 통 là 기르다 + -(으)ㄹ bổ nghĩa 통. Đúng ngữ pháp, trong trình độ; phương án sai vì người nuôi trồng cây hoa thay vì mua thêm tổ, không sai vì cú pháp. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 찍었던 분들 dùng định ngữ hồi tưởng -었던 trước danh từ kính ngữ 분. Cách nói tự nhiên về người từng quay phim sinh hoạt gia đình, không vượt cấp 6. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 찍었던 분들 trong đoạn chung là cấu trúc định ngữ hồi tưởng đúng, 분 là danh từ chỉ người. Không phải một mẫu vượt cấp; câu 40 có ④ được nêu trực tiếp. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu 42: ① bỏ các dữ kiện xung quanh, ② bảo ánh sáng thay đổi vị trí vật, ③ bảo tối làm tăng thông tin. Cả ba trái đoạn nghe; ④ về hoa văn nền đúng. Trùng C3 không gây lỗi nghĩa. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 46,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu 46: không có trích chuyên gia, thống kê dự báo hoặc phân tích thí nghiệm thất bại. Chỉ ④ đúng cách diễn giải qua ví dụ ánh xạ vị trí/độ dày. Trùng K5 là vấn đề mềm. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu 49: ① bỏ đối chiếu ngày, ③ loại lời kể khác tư liệu, ④ bảo ký ức tách biệt. Cả ba trái bài; ② có căn cứ rõ từ vị trí quan sát. Trùng nhãn C3 không tạo phương án thứ hai. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ theo quy định, không phải sao chép nội dung tình huống. Lặp câu lệnh không vi phạm tính mới của đoạn nghe. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 50,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 신뢰해야 한다며 dùng lời dẫn gián tiếp rút gọn -다며 sau -아/어야 하다, nối với hành động xác lập ưu tiên. Đúng ngữ pháp trong TOPIK II; phương án sai do nội dung, không do cấu trúc. / chấp nhận: 이해하려 하고 있다 là 이해하다 + -(으)려 하다 + -고 있다, diễn đạt nỗ lực hoặc ý định tìm hiểu. Cấu trúc thông dụng, đúng ngữ pháp, không vượt cấp 6. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 62,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `대신 오실 분은` dùng định ngữ -(으)ㄹ trước `분`, là cấu trúc thông dụng, tự nhiên và hoàn toàn phù hợp cấp 3–6; cảnh báo chỉ do máy không nhận ra tổ hợp hình thái. (B)"
+  },
+  {
+   "ma_muc": "B8",
+   "cau": 73,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Trong `글까지 쓰는 일이 시간을 더 빼앗는 것처럼`, `일이` là danh từ `일` cộng tiểu từ chủ cách `이`, còn `시간` là tân ngữ của `빼앗다`; không có số Hán Hàn `일이 시간` và không có lỗi cách đếm. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 73,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `( )에 들어갈 말로 가장 알맞은 것을 고르십시오.` là câu lệnh chuẩn cố định của dạng bài TOPIK, không phải nội dung câu hỏi được sao chép; giữ nguyên giúp đúng định dạng thi. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 75,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng điền chỗ trống, cần lặp lại nhất quán giữa các nhóm và không tạo vấn đề về tính nguyên bản của nội dung. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 80,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Dù cùng thuộc họ L3, ba nhiễu bóp nghĩa theo ba hướng khác nhau: cùng trồng, bán hạt mới và dạy bảo quản. Cả ba đều sai rõ, không có phương án thứ hai bảo vệ được. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 93,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Ba vị trí sai đều thiếu tiền ngữ cho `이 두 줄`, nhưng sai ở các giai đoạn mạch văn khác nhau; chỉ ㉣ đứng sau câu giới thiệu đúng hai vệt sóng. Tính duy nhất của đáp án rất rõ. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cụm bị báo là câu lệnh chuẩn của đề TOPIK chứ không phải văn liệu hay ý tưởng nội dung; việc lặp lại là cần thiết để người thi nhận đúng dạng câu. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 102,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phương án ④ dùng `모든` nhưng chính bài đọc nêu trực tiếp `모두가 모든 결정에 참여하자는 뜻이 아니라`, nên đây là nhiễu đối lập có căn cứ chứ không phải chỉ lộ đáp án nhờ một từ tuyệt đối. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn cố định của dạng điền chỗ trống; không cần diễn đạt khác đi vì thay câu lệnh có thể làm lệch định dạng TOPIK. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-12",
+  "ket_luan": "đạt"
+ }
+}

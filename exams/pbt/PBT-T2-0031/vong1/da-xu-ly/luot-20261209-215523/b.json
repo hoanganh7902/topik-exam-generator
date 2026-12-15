@@ -1,0 +1,14 @@
+{"da_kiem": [55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104],
+ "loi": [
+  {"ma_muc":"A10","cau":67,"muc":"CHẶN","mo_ta":"Hai đáp án bảo vệ được. Khóa là (다)-(라)-(가)-(나), nhưng ④ (다)-(라)-(나)-(가) cũng mạch lạc: (나) '그래서 학교에서도 이 방법을 ...' có tiền ngữ '이 방법' là cách đọc thành tiếng ở (라), còn (가) '이처럼 소리 내어 읽는 것은 공부에도 도움이 되는 좋은 방법이다' làm câu tổng kết cuối. Thêm nữa (다) chỉ nói '같은 글을 읽게 하고', chưa chia nhóm đọc thành tiếng hay đọc thầm, nên (라) '소리 내어 읽은 사람이 더 많이 기억했다' xuất hiện hơi đột ngột.","sua":"Sửa (다) thành '한 연구에서 사람들을 두 모둠으로 나누어 한 모둠은 소리 내어, 다른 모둠은 눈으로만 같은 글을 읽게 하고 나중에 내용을 물어보았다.' Sửa (나) để phụ thuộc vào (가), ví dụ '그래서 학교에서도 공부에 도움이 되는 이 방법을 공부 시간에 쓰는 곳이 늘고 있다.' (câu '좋은 방법' của (가) mới là tiền ngữ), hoặc đổi (가) thành câu không thể làm kết bài. Sau sửa phải kiểm lại ④ không còn đọc được."},
+  {"ma_muc":"A10","cau":95,"muc":"CẢNH BÁO","mo_ta":"Chèn câu vào ㉢ (khóa) thì '그 덕분에' nối tốt, nhưng câu cuối '책을 덮고 나서야 ... 이 이야기를 내가 쓰는 말로 읽을 수 있게 해 준 사람이 있다는 사실을 떠올렸다' mâu thuẫn với việc người kể đã nghĩ tới người dịch ở ㉢ ('번역자가 ... 애썼기 때문에 생겼을 것이다'). Chèn vào ㉣ (lời suy ngẫm trước khi gấp sách) cũng tự nhiên, nên ㉣ có thể bị coi là đáp án thứ hai.","sua":"Sửa câu cuối thành câu không phủ nhận việc đã nghĩ tới người dịch, ví dụ '책을 덮고 나서도 나는 이 이야기를 내가 쓰는 말로 읽을 수 있게 해 준 그 사람을 한참 동안 생각했다.' Hoặc đổi câu chèn thành câu không nhắc 번역자, chỉ nói về nhịp văn."},
+  {"ma_muc":"A7","cau":86,"muc":"GHI CHÚ","mo_ta":"Các phương án dùng '이 표시' để chỉ 절기 nghe gượng (nên là '절기는').","sua":"Không bắt buộc; có thể đổi '이 표시' thành '절기'."},
+  {"ma_muc":"G9","cau":81,"muc":"GHI CHÚ","mo_ta":"Đáp án ② dài hơn hẳn ba phương án còn lại; câu 80 ① cũng dài nhất.","sua":"Không bắt buộc."},
+  {"ma_muc":"J4","cau":92,"muc":"GHI CHÚ","mo_ta":"Chủ đề lịch (81, 84, 86, 89, 92, 94, 104) và dịch thuật (80, 83, 85, 91, 95, 100) lặp nhiều trong phần Đọc.","sua":"Không bắt buộc."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D7","cau":82,"quyet_dinh":"chấp nhận","ly_do":"Gói nói câu 52 (Viết) là về hiệu ứng người ngoài cuộc, nhưng trong de-nhap.md hiện tại câu 52 nói về 계획 오류 (ước lượng thời gian), không còn liên quan. Câu 82 không bị lộ đáp án qua câu khác."},
+  {"ma_muc":"B5","cau":88,"quyet_dinh":"chấp nhận","ly_do":"'일어났다 앉으며 만드는' dùng -(으)며 nối hai động từ, là mẫu thường gặp ở cấp 3–6 (trần của TOPIK II). Gói tính theo cấp 1–2 nên là cảnh báo không còn hợp."},
+  {"ma_muc":"B8","cau":94,"quyet_dinh":"chấp nhận","ly_do":"'세월' là danh từ (năm tháng, '오랜 세월'), không phải số thuần Hàn '세' đi với '월'. Báo nhầm của máy."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

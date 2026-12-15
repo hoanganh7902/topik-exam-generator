@@ -1,0 +1,18 @@
+{
+  "part": "nghe-a",
+  "da_soan": "Câu phẳng 1–30, đủ 30 câu; đáp án, điểm và mức khó theo khung.tsv; 25 khối VOICE, 12 khối HÌNH.",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0069 nghe-a",
+    "tung_nhom": {"1-3": "0 lỗi", "4-8": "0 lỗi", "9-12": "0 lỗi", "13-16": "0 lỗi", "17-20": "0 lỗi", "21-22": "0 lỗi", "23-24": "0 lỗi", "25-26": "0 lỗi", "27-28": "0 lỗi", "29-30": "0 lỗi"},
+    "final": "Exit 0. Cấu trúc câu 1–30: 0 lỗi, 7 ghi chú. Ngữ pháp: 0 CHẶN, 5 CẢNH BÁO. J1: 0 cặp nghi ngờ, ngưỡng 0.45, so với 61 đề trong sổ gồm 3 đề đang soạn song song.",
+    "ghi_chu_cau_23": "Đoạn 194 chữ Hàn nằm trong mục tiêu 180–196 của khung. Script ghi chú mức khó nhóm khó so với độ dài vừa; câu hỏi tình huống có đáp án diễn đạt lại mục đích đổi sản phẩm, giữ nguyên mức dễ/vừa từng câu theo khung.",
+    "tu_ngoai_kho_trong_gioi_han": {"1": "라켓", "3": "감잣국", "4": "외투", "7": "이거", "17": "눌리다", "20": "발끝"},
+    "canh_bao_ngu_phap": ["12: 가져다 놓다 – cách nói chuyển vật đến nơi rồi đặt xuống, phù hợp văn cảnh trả cốc.", "19: 있는 쪽 – 쪽 là trang/phía có câu văn; không phải cấu trúc ngữ pháp lạ.", "23: 사용할 등을 – 등 là danh từ đèn sau định ngữ, không phải mẫu liệt kê 등.", "27–28: 가져다 놓다 – nữ đề nghị chuyển chậu trở lại vị trí cũ; cách dùng tự nhiên."],
+    "tu_thu_dap_an": "Đã đối chiếu bốn lựa chọn mỗi câu với nội dung. Câu 21 hỏi ý chính nam và 22 hỏi chi tiết ghép đôi; 25 hỏi dấu ấn riêng của người đọc và 26 hỏi hành động minh họa của người đóng dấu; 27 hỏi lý do dời chậu và 28 hỏi việc nam sẽ làm hôm nay. Không ghi kết quả giải mù/evals."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "Cất vợt vào tủ dụng cụ thể thao", "2": "Gói giấy phần chậu để lộ hoa", "3": "Tỷ lệ khách chọn bốn loại canh", "4": "Trả áo khoác và cảm ơn", "5": "Đổi giờ hẹn cắt tóc", "6": "Xin dùng tiếp bộ sạc", "7": "Đáp lời cảm ơn tìm chủ thẻ", "8": "Nhờ đánh dấu nơi cần sửa bài viết", "9": "Dán nhãn lên kệ kho", "10": "Tắt máy chiếu trước dọn phòng", "11": "Lấy bút đỏ đánh dấu ngày", "12": "Trả cốc vào giỏ cạnh quầy", "13": "Thuê tủ đồ lớn với phí cố định theo ngày", "14": "Thông báo sửa tay vịn cầu thang", "15": "Bản tin bổ sung suất diễn múa", "16": "Phỏng vấn người nặn hình từ bột gạo", "17": "Bảo quản mũ để giữ hình dạng", "18": "Chia thức ăn để mỗi người đều có phần", "19": "Đánh dấu trang không làm hỏng sách", "20": "Phỏng vấn nhân viên bán giày về thử giày khi đi", "21–22": "Trò chơi ô chữ để người tham gia cùng suy nghĩ", "23–24": "Hỏi điều kiện đổi đèn để bàn sang đèn gắn tường", "25–26": "Người đóng dấu sách chừa chỗ để độc giả lưu trải nghiệm", "27–28": "Dời chậu cây tránh khu vực thay kính cửa sổ", "29–30": "Nghề đo độ sáng thực tế và đề xuất cải thiện"
+  },
+  "limitations": ["Chỉ soạn hai file nghe-a.md và nghe-a-report.json; không sửa khung hoặc de-nhap.", "Chưa chạy evals độc lập, chưa tạo media/PDF, chưa upload, chưa gửi Telegram.", "Các cảnh báo ngữ pháp đã được giải thích nhưng còn cần reviewer bản ngữ độc lập trong evals.", "Không đọc đề mẫu, đề thật, giáo trình, reviewer hoặc bí mật."]
+}

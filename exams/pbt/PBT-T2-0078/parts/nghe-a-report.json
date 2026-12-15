@@ -1,0 +1,45 @@
+{
+  "part": "nghe-a",
+  "da_soan": "1–30",
+  "checks": {
+    "runner": "scheduled_runner.py part-check PBT-T2-0078 nghe-a",
+    "nhom_da_kiem": ["1-2", "3-3", "4-8", "9-12", "13-16", "17-20", "21-22", "23-24", "25-26", "27-28", "29-30"],
+    "final_exit_code": 0,
+    "cau_truc": {"loi": 0, "ghi_chu": 17},
+    "ngu_phap": {"chan": 0, "canh_bao": 0},
+    "j1": {"cap_nghi_ngo_cuoi": 0, "so_de_doi_chieu": 77},
+    "tu_vung": "Tất cả từ ngoài kho còn giữ đều nằm trong giới hạn từng câu, không đặt trong phương án. Đối chiếu đúng mục từ và ID của KRDICT; sơ/trung/cao chỉ là nhãn tham khảo của KRDICT, không quy thành TOPIK 1–6.",
+    "tu_dien": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "bang_dan_chung": [
+        {"tu_tieng_Han":"깔다","id":"32553","nghia_id":"1","nghia":"trải; 바닥에 펴 놓다","cap_krdict":"중급","cau":[1],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32553"},
+        {"tu_tieng_Han":"뚜껑","id":"54161","nghia_id":"1","nghia":"nắp hộp, vật đậy phần mở phía trên","cap_krdict":"중급","cau":[2],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161"},
+        {"tu_tieng_Han":"너","id":"64390","nghia_id":"1","nghia":"bạn, cậu; đại từ ngôi hai giữa bạn bè","cap_krdict":"초급","cau":[7,8],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64390","phan_biet":"Không chọn mục đồng âm 92077 nghĩa bốn."},
+        {"tu_tieng_Han":"그거","id":"62251","nghia_id":"2","nghia":"cái đó, việc đó; đối tượng đã nói tới","cap_krdict":"초급","cau":[11,17,23,24,29,30],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62251"},
+        {"tu_tieng_Han":"나뭇잎","id":"38858","nghia_id":"1","nghia":"lá cây","cap_krdict":"중급","cau":[13],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38858"},
+        {"tu_tieng_Han":"매듭","id":"55563","nghia_id":"1","nghia":"nút thắt của dây/chỉ","cap_krdict":"고급","cau":[14],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55563"},
+        {"tu_tieng_Han":"이거","id":"71128","nghia_id":"1","nghia":"cái này; vật gần người nói","cap_krdict":"초급","cau":[19],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71128"},
+        {"tu_tieng_Han":"유모차","id":"70357","nghia_id":"1","nghia":"xe đẩy trẻ em","cap_krdict":"고급","cau":[21,22],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70357"},
+        {"tu_tieng_Han":"지나다니다","id":"76906","nghia_id":"1","nghia":"đi qua, qua lại","cap_krdict":"중급","cau":[21,22],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=76906"},
+        {"tu_tieng_Han":"문제없다","id":"56922","nghia_id":"1","nghia":"không có vấn đề","cap_krdict":"중급","cau":[23,24],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56922"},
+        {"tu_tieng_Han":"버티다","id":"14497","nghia_id":"6","nghia":"chịu sức nặng hay áp lực","cap_krdict":"중급","cau":[25,26],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497"},
+        {"tu_tieng_Han":"저희","id":"71231","nghia_id":"1","nghia":"chúng tôi, khiêm nhường chỉ nhóm gồm người nói","cap_krdict":"초급","cau":[25,26],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231"},
+        {"tu_tieng_Han":"들이마시다","id":"15070","nghia_id":"2","nghia":"hít chất khí vào miệng hoặc mũi","cap_krdict":"고급","cau":[29,30],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15070","phan_biet":"Không chọn 89457 nghĩa uống ừng ực; không chọn nghĩa 1 uống chất lỏng của 15070."},
+        {"tu_tieng_Han":"박자","id":"57341","nghia_id":"1","nghia":"nhịp, tiết điệu; nhịp phối hợp khi biểu diễn","cap_krdict":"고급","cau":[29,30],"link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57341"}
+      ],
+      "muc_da_thay_the": [{"tu_may_bao":"뒷","ket_qua":"Không có mục từ chính xác 뒷 hoặc 뒷- trong kho KRDICT cục bộ; không tự gán đồng âm. Đã thay cả cụm 앞바퀴하고 뒷바퀴 bằng 앞에 있는 바퀴하고 뒤에 있는 바퀴, kiểm cuối không còn cảnh báo này."}],
+      "chua_xac_minh_con_giu": []
+    },
+    "tu_giai": "Đã đối chiếu bốn lựa chọn từng câu với lời thoại, ghi lý do riêng cho từng nhiễu. Các nhóm chung chỉ ghi một khối VOICE. Không tự nhận đây là kết quả giải mù hoặc duyệt bản ngữ."
+  },
+  "nghi_ngo_j1": [{
+    "cap": "câu 10 / PBT-T2-0039 câu 10",
+    "ket_qua": "Trùng bề mặt hành động lấy băng dính, không cùng tình huống và thông tin cần phân biệt.",
+    "ly_do": "Đề kia biển hướng dẫn sân khấu bị gió đổ, loại dây vì vướng chân và chọn dán tường. Câu mới đóng hộp tại phòng sao chụp, phải phân biệt cuộn đã dùng trên bàn với cuộn mới trong ngăn kéo, kéo đã có sẵn. Không lấy ý chọn cách cố định biển.",
+    "xu_ly": "Làm rõ phương án đúng là 새 테이프를 꺼내 온다. Kiểm cuối 0 cặp nghi ngờ."
+  }],
+  "chu_de": {
+    "1":"trải khăn đã gấp đôi trên bàn", "2":"chuyển hộp đóng nắp từ dưới ghế vào giá tầng dưới", "3":"lượng khoai, cà rốt và hành bán trong hai tuần", "4":"nhờ giữ cửa", "5":"đổi suất ăn hết hàng", "6":"xin nghỉ buổi tập", "7":"đáp lời cảm ơn nhắc trả sách", "8":"chấp nhận bị từ chối mượn máy ảnh", "9":"nữ kiểm tra bánh xe", "10":"nữ lấy cuộn băng dính mới", "11":"nữ lấy giỏ", "12":"nữ thay bình nước", "13":"lớp khắc con dấu cao su", "14":"hội thi thắt nút dây theo đội", "15":"lịch vệ sinh đường ống từng tòa nhà", "16":"nghề làm giày múa theo động tác", "17":"chọn nhịp làm việc cá nhân", "18":"hỏi rõ yêu cầu trước khi làm", "19":"chọn chất liệu theo mục đích sử dụng", "20":"mang đồ dự phòng khi quay ngoài trời", "21-22":"sắp xếp phòng triển lãm hạt để dễ đi lại", "23-24":"thuê xe đẩy lớn một giờ", "25-26":"thử độ bền giấy theo mục đích", "27-28":"bổ sung đơn vị bảng thống kê", "29-30":"phối hợp điều khiển rối bằng hơi thở và tiếng ghi sẵn"
+  },
+  "limitations": ["Chưa chạy evals, giải mù hoặc duyệt bản ngữ độc lập.", "Chưa tạo hoặc kiểm trực quan media, PDF; chưa upload, chưa gửi Telegram.", "Độ dài được kiểm máy trong part-check, không ước lượng bằng mô hình.", "Chỉ viết nghe-a.md và nghe-a-report.json theo giao việc; các bản kiểm trong .runtime do runner tự quản lý."]
+}

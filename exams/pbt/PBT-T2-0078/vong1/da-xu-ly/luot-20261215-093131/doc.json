@@ -1,0 +1,47 @@
+{
+  "da_kiem": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104],
+  "loi": [
+    {
+      "ma_muc": "A2",
+      "cau": 56,
+      "muc": "CHẶN",
+      "mo_ta": "Ngoài ③ 들을 수 없었다, ① 들으려고 했다 cũng tạo câu đúng ngữ pháp và có quan hệ nhân quả hợp lý: 소리가 너무 작아서 친구의 말을 잘 들으려고 했다 (vì tiếng quá nhỏ nên đã cố nghe rõ lời bạn). Không có dữ kiện khẳng định việc nghe đã thất bại để loại cách hiểu nỗ lực nghe. Giải thích nhiễu coi ý định/nỗ lực là không thể làm hệ quả của tiếng nhỏ là chưa đúng.",
+      "sua": "Thay ① 들으려고 했다 bằng ① 들을 수 있었다 để sai rõ chiều kết quả do tiếng nhỏ, rồi giải thử lại toàn câu và cập nhật giải thích nhiễu. Nếu muốn giữ cấu trúc nỗ lực nghe làm nhiễu, phải thiết kế lại ngữ cảnh để loại được nó; không chỉ đổi nhãn."
+    },
+    {
+      "ma_muc": "F2",
+      "cau": 96,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn chung câu 96–97 có địa danh thật trong câu 서울의 작은 잡지사에서 사진을 찍어 온 그에게. Chung.md mục 8 và F2 cấm địa danh có thật; chi tiết này không cần thiết để hiểu câu chuyện.",
+      "sua": "Thay 서울의 작은 잡지사 bằng 도시의 작은 잡지사 hoặc 타지의 작은 잡지사; giữ nguyên quan hệ trở về quê sau mười lăm năm và duyệt lại cả nhóm 96–97."
+    },
+    {
+      "ma_muc": "D7",
+      "cau": 98,
+      "muc": "CHẶN",
+      "mo_ta": "Phương án ② của câu 99 là 자유의 한계는 서로의 자유를 보장하는 기준으로 정해야 한다, gần như cung cấp trọn câu chứa chỗ trống của câu 98: 따라서 자유를 위한 한계는 ( )는 원칙에서 출발해야 한다. Đối chiếu riêng hai bộ phương án đã suy ra trực tiếp ④ 서로의 자유를 함께 보장한다 mà không cần xử lý đoạn văn. Đây là lộ nội dung cần điền qua câu bên cạnh, vượt mức chỉ cùng chủ đề của nhóm.",
+      "sua": "Đổi vị trí hoặc chức năng chỗ trống câu 98 sang một quan hệ lập luận cụ thể khác trong đoạn; giữ câu 99 hỏi chủ đề và không để bất kỳ phương án nào của câu 99 hoàn thành thay câu 98. Kiểm lại toàn bộ phương án của cả hai câu sau sửa."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 1,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② được gán J4 sai đồ vật nhưng tranh vẫn là chính chiếc khăn ấy trên đúng bàn; điểm sai là không gấp khăn trước khi trải (천 không gấp, hai đầu chạm sàn). Về nghĩa đây là sai thao tác/trạng thái sau thao tác, không phải nhầm đồ vật.",
+      "sua": "Gán J1 cho hành động trải khăn chưa gấp, hoặc nếu muốn giữ J4 thì thiết kế nhiễu dùng đồ vật khác thật sự. Không cần thay nội dung câu đúng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 29,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ④ 관객에게 인형극을 설명하는 사람 được gán B6, nhưng đoạn nghe không có nhân vật nào làm công việc giải thích vở rối cho khán giả. Người nữ đang phỏng vấn; đồng nghiệp điều khiển chân rối. Vì vậy không thể gọi ④ là vai của một nhân vật khác đã xuất hiện trong nội dung.",
+      "sua": "Đổi nhãn ④ sang B1 (nghề/vai cùng lĩnh vực nhưng không khớp hoạt động được tả), hoặc viết lại thành vai của nhân vật khác thực sự có trong lời thoại nếu muốn giữ B6."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 87,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Cả ba nhiễu đều đảo thẳng một mệnh đề sát cạnh trong đoạn: ① khẳng định có bản ghi trong khi đoạn nói khác 방식; ② 같은 높이 trái 각각 다른 높이; ③ 간격은 변하지 않는다 trái 간격도 달라진다. Với nhãn khó, người đọc chỉ cần nhận các cặp đối lập nguyên văn, chưa cần nối cơ chế 돌기–금속판–가락.",
+      "sua": "Có thể thay một nhiễu bằng chi tiết đúng nhưng gán sai bộ phận hoặc quan hệ cơ chế, vẫn giữ đúng một đáp án; đây chỉ là góp ý chất lượng nhiễu, không chặn."
+    }
+  ]
+}

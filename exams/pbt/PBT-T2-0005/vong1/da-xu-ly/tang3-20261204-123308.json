@@ -1,0 +1,40 @@
+{
+ "da_kiem": [
+  13,
+  29,
+  30,
+  55,
+  62,
+  71,
+  83
+ ],
+ "loi": [
+  {
+   "ma_muc": "G5",
+   "cau": 13,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Vượt số lượt thoại quy định (5 so với 1–4); sửa bằng cách gộp lượt cuối như ghi ở mục loi, đáp án ③ vẫn suy ra được từ lời nữ. / Hội thoại có 5 lượt, vượt quy định 1–4 lượt của nhóm 13–16. Bỏ lượt cuối của nữ ('네, 점심은 각자 도시락을 싸 오세요.') vì chỉ lặp lại ý đã rõ; khi đó người nam hỏi '도시락을 싸 오는 거죠?' là lượt 4 và vẫn đủ căn cứ cho đáp án ③ (có thể đổi lượt 4 của nam thành 'ㅇㅇ 점심은 각자 도시락을 싸 오는 거죠?' kèm câu trả lời gộp vào lượt nữ 3 nếu cần).",
+   "sua": "Vượt số lượt thoại quy định (5 so với 1–4); sửa bằng cách gộp lượt cuối như ghi ở mục loi, đáp án ③ vẫn suy ra được từ lời nữ. / Hội thoại có 5 lượt, vượt quy định 1–4 lượt của nhóm 13–16. Bỏ lượt cuối của nữ ('네, 점심은 각자 도시락을 싸 오세요.') vì chỉ lặp lại ý đã rõ; khi đó người nam hỏi '도시락을 싸 오는 거죠?' là lượt 4 và vẫn đủ căn cứ cho đáp án ③ (có thể đổi lượt 4 của nam thành 'ㅇㅇ 점심은 각자 도시락을 싸 오는 거죠?' kèm câu trả lời gộp vào lượt nữ 3 nếu cần)."
+  },
+  {
+   "ma_muc": "G5",
+   "cau": 13,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Hội thoại câu 13 có 5 lượt thoại (nữ, nam, nữ, nam, nữ), vượt quy định 1–4 lượt của nhóm 13–16; lượt cuối của nữ lặp gần nguyên văn câu hỏi của nam. [A nêu, người phân xử đồng ý]",
+   "sua": "Gộp lượt cuối vào lượt trước: nữ nói '...세 시간쯤이면 내려와요. 점심은 각자 도시락을 싸 오세요.' và nam kết '그렇군요. 그럼 저도 갈게요.' (còn 4 lượt, bỏ câu hỏi 'sao 오는 거죠?')."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D6",
+   "cau": 83,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '모두' chỉ có ở phương án ④ là phương án sai; nó làm ④ lộ là sai chứ không làm lộ đáp án đúng ①; ① không chứa từ tuyệt đối nên không bị suy ngược. Mục này lại là mềm (G9). / '모두' nằm ở phương án ④ là phương án sai, không phải đáp án đúng; không làm lộ đáp án ①. Ba phương án còn lại sai rõ về nghĩa, đáp án vẫn duy nhất."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-04",
+  "ket_luan": "không đạt"
+ }
+}

@@ -1,0 +1,57 @@
+{
+  "part": "nghe-a",
+  "da_soan": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0070 nghe-a",
+    "tung_nhom": ["1-3", "4-8", "9-12", "13-16", "17-20", "21-22", "23-24", "25-26", "27-28", "29-30"],
+    "final": "--final: exit 0; 30 câu; 0 lỗi cấu trúc, 15 ghi chú từ ngoài kho trong hạn mức; ngữ pháp 0 CHẶN, 0 CẢNH BÁO; J1 0 cặp nghi ngờ ở ngưỡng 0.45 so với 62 đề, gồm 3 đề đang soạn song song.",
+    "tu_ngoai_kho": {
+      "3": ["유자"],
+      "9": ["톱"],
+      "11": ["줄자"],
+      "12": ["뚜껑"],
+      "14": ["미끄럼틀"],
+      "16": ["칠하다"],
+      "19": ["승강기"],
+      "21-22": ["가락"],
+      "23-24": ["껍데기"],
+      "27-28": ["구슬", "납작", "튀어나오다"],
+      "29-30": ["굵기", "멀쩡", "잡아당기다"]
+    },
+    "tu_thu_phuong_an": "Đã thử từng phương án theo quyết định cuối, thứ tự hành động và lời nguồn; sửa phương án 21.③ thành 똑같은 부분만 để không mơ hồ với hát cùng bài nhưng khác bè. Mỗi VOICE/HÌNH có fence riêng. Đáp án và mức khó theo khung.",
+    "hinh": "8 tranh loại A (hai cảnh riêng, cùng người và quần áo trong mỗi cảnh), 4 đồ thị cột có đủ dữ liệu và Chuỗi. Chưa sinh ảnh."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "Sắp ba đồ chơi gỗ theo quyết định thay đổi vị trí",
+    "2": "Gói riêng bánh lớn mang về và bánh nhỏ ăn ngay",
+    "3": "Biểu đồ tỷ lệ chọn bốn loại trà",
+    "4": "Đáp lại đề nghị nhận kéo để cất",
+    "5": "Nhận mượn đĩa tạm vì đơn giao chậm",
+    "6": "Nhẹ nhõm khi cọ không hỏng vì nước",
+    "7": "Xin ý kiến khách bằng ảnh khi đổi màu hoa",
+    "8": "Cảm ơn sau khi được giúp khiêng hộp",
+    "9": "Đóng cưa vào hộp trước khi chuyển lớp",
+    "10": "Gói cốc trong giấy trước đóng đơn",
+    "11": "Kiểm thước dây trước ghi người mượn",
+    "12": "Kiểm màu nắp lọ so với đơn hàng",
+    "13": "Quy trình nhuộm và làm khô vải",
+    "14": "Thông báo đóng sớm phòng bóng ở sân chơi trong nhà",
+    "15": "Bản tin chợ đổi tem và hỗ trợ người mới",
+    "16": "Phỏng vấn người thắng đua thuyền giấy",
+    "17": "Thống nhất một nơi ghi lịch hẹn",
+    "18": "Chia dụng cụ theo công đoạn trước mua thêm",
+    "19": "Thông báo giờ thang máy ngừng phục vụ cụ thể",
+    "20": "Phỏng vấn thợ may về thử vận động khi mặc áo",
+    "21-22": "Tập nghe bè khác trước hát chung",
+    "23-24": "Nhờ giao và lắp tủ kính thuê để trưng bày vỏ sò",
+    "25-26": "Phục hồi tranh theo căn cứ và giữ khả năng sửa về sau",
+    "27-28": "Đổi kẹp tóc phù hợp lúc làm việc",
+    "29-30": "Nghề kiểm lực chịu đựng của dây và chặn lô không đạt"
+  },
+  "limitations": [
+    "Chưa chạy evals độc lập, media, upload hay Telegram theo phạm vi giao việc.",
+    "part-check --final không chạy extra toàn đề; bước gộp cần kiểm đa dạng và ngưỡng phân bố ở cấp toàn đề.",
+    "Các từ ngoài kho đã được máy đối chiếu và nằm trong hạn mức; chưa tra từ điển để xác nhận cấp riêng cho từng từ."
+  ]
+}

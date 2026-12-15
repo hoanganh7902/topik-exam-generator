@@ -1,0 +1,19 @@
+{
+  "reviewer": "Điều phối, không phải vai evals",
+  "at": "2026-12-11T11:24:55+07:00",
+  "writing_j1": {
+    "source": "scheduled_runner part-check0055viet --final sau sửa parser tự luận",
+    "questions": 4,
+    "compared_exams": 47,
+    "suspicious_pairs": 0,
+    "tests": "250testsPASS"
+  },
+  "formatting": {
+    "questions": [
+      93,
+      94,
+      95
+    ],
+    "change": "Đổi nhãn<보기> thànhblockquote cho câu cho sẵn để inkhung; chữHàn/đápánkhôngđổi. Đãsyncparts/doc-b vàde-nhap trướcEVALS, scripts51voice/20hình/58.7phút, structure0."
+  }
+}

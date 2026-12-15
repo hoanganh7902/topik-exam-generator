@@ -1,0 +1,267 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "D5",
+   "cau": 14,
+   "muc": "GHI CHÚ",
+   "mo_ta": "[mềm] người duyệt đề nghị sửa: Ba nhiễu cùng C5, vi phạm quy tắc 'ít nhất 2 chiến lược'. Sửa: đổi ③ thành phương án C3 trái nội dung, ví dụ '분리수거 요일은 이전과 같아서 바뀌지 않는다', ghi lại nhãn C3. (A)",
+   "sua": "Ba nhiễu cùng C5, vi phạm quy tắc 'ít nhất 2 chiến lược'. Sửa: đổi ③ thành phương án C3 trái nội dung, ví dụ '분리수거 요일은 이전과 같아서 바뀌지 않는다', ghi lại nhãn C3. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 16,
+   "muc": "GHI CHÚ",
+   "mo_ta": "[mềm] người duyệt đề nghị sửa: Ba nhiễu cùng C5. Sửa: đổi ① thành C3 trái nội dung, ví dụ '손님들은 아침에는 거의 빵을 사러 오지 않는다' (không dùng ④), ghi lại nhãn C3. (A)",
+   "sua": "Ba nhiễu cùng C5. Sửa: đổi ① thành C3 trái nội dung, ví dụ '손님들은 아침에는 거의 빵을 사러 오지 않는다' (không dùng ④), ghi lại nhãn C3. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 59,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Điểm giống 0.72 với câu 59 đề 0002: cùng dạng quảng cáo mua lại/bán sách cũ. Đổi sang sản phẩm/dịch vụ khác (ví dụ đổi đồ chơi, sửa giày, mượn dụng cụ) và đáp án khác. (B)",
+   "sua": "Điểm giống 0.72 với câu 59 đề 0002: cùng dạng quảng cáo mua lại/bán sách cũ. Đổi sang sản phẩm/dịch vụ khác (ví dụ đổi đồ chơi, sửa giày, mượn dụng cụ) và đáp án khác. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Điểm giống 0.65 với câu 59 đề 0009: cùng ý tưởng quảng cáo dịch vụ sửa chữa; cần đổi dịch vụ và đáp án, đồng thời sửa lỗi \"고장 난 곳\" (xem lỗi A5 câu 60). (B)",
+   "sua": "Điểm giống 0.65 với câu 59 đề 0009: cùng ý tưởng quảng cáo dịch vụ sửa chữa; cần đổi dịch vụ và đáp án, đồng thời sửa lỗi \"고장 난 곳\" (xem lỗi A5 câu 60). (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 77,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Điểm giống 0.58 với câu 77 đề 0009; tình huống mẹ-con, mẹ để lại giấy ghi chú và đáp án \"미안하다\" là mô-típ dễ trùng; nên đổi quan hệ nhân vật hoặc tình huống (ví dụ bạn bè, hàng xóm) và đáp án cảm xúc. (B)",
+   "sua": "Điểm giống 0.58 với câu 77 đề 0009; tình huống mẹ-con, mẹ để lại giấy ghi chú và đáp án \"미안하다\" là mô-típ dễ trùng; nên đổi quan hệ nhân vật hoặc tình huống (ví dụ bạn bè, hàng xóm) và đáp án cảm xúc. (B)"
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 4,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ① '네, 낮에도 뛰지 못하게 하겠습니다' là lời đáp lịch sự, đồng ý với đề nghị 'nhẹ tiếng sau 10 giờ đêm' (chỉ là hứa quá mức). Người học có thể bảo vệ được ① như đáp án thứ hai cùng với ④. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi ① thành phương án sai rõ, ví dụ '아니요, 밤에는 아이들이 마음대로 뛰어도 돼요' (A3 sai chiều), hoặc '네, 위층으로 이사 온 지 오래됐어요' không liên quan."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 60,
+   "muc": "CHẶN",
+   "mo_ta": "Lớp chữ [2] \"고장 난 곳을 가져오세요\": \"곳\" là nơi chốn, không thể \"mang đến\" (가져오다); tiếng Hàn sai/rất gượng, dạy cách nói sai. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành \"고장 난 것을 가져오세요. 그날 바로 고쳐 드려요\" (hoặc \"고장 난 물건을 ...\"); giữ \"바퀴\" làm gợi ý để đáp án vẫn suy ra được là 자전거 수리."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 67,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ③ (나)-(라)-(다)-(가) còn bảo vệ yếu được: (다) \"또\" nối thêm sau lý do (라), rồi (가) \"그러므로\" kết luận chung. Đáp án ④ tự nhiên hơn nhưng chênh lệch không lớn. [B nêu, người phân xử đồng ý]",
+   "sua": "Cho (다) có dấu hiệu rõ là ý bổ sung sau kết luận, ví dụ \"그리고 빨래를 마친 뒤 헹굼을 한 번 더 하면 ...\" hoặc đổi (가) thành câu cần 그러므로 trực tiếp sau (라) bằng nội dung \"그러므로 세제는 설명서에 적힌 양만\" kèm \"(라)의 내용\" ngay trước; hoặc bỏ \"또\" ở (다) và thêm tiền ngữ chỉ về (가)."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 83,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ① và ③ viết \"신 맛\" (tách chữ) trong khi đoạn viết đúng \"신맛\"; \"신맛\" là một từ ghép, lỗi chính tả trong phương án và không nhất quán. [B nêu, người phân xử đồng ý]",
+   "sua": "Sửa \"신 맛\" thành \"신맛\" ở ① và ③."
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 85,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đoạn nói \"파란색이나 초록색 방에 있으면 ... 시간이 천천히 흐르는 것처럼 느껴진다\": nghiên cứu thường nêu ngược lại (màu lạnh làm thời gian thấy ngắn hơn, màu ấm làm thấy dài hơn), dữ kiện đáng ngờ. [B nêu, người phân xử đồng ý]",
+   "sua": "Bỏ vế về thời gian, ví dụ \"파란색이나 초록색 방에 있으면 마음이 차분해진다\"."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 87,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nội dung trùng với Nghe 33-34 (vũ điệu ong mật: gần thì múa vòng tròn, xa thì đi thẳng, chia sẻ vị trí hoa); thí sinh đã nghe nên câu 87 lộ đáp án, và vi phạm không trùng chủ đề giữa các nhóm. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi chủ đề đoạn 87 sang chủ đề khoa học tự nhiên khác (ví dụ loài vật hay thực vật khác) và đổi lại đáp án tương ứng."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 94,
+   "muc": "CHẶN",
+   "mo_ta": "Câu chèn \"이런 것들은 모양과 크기가 제각각이어서 값을 정확히 따지기 어려웠다.\" đặt được ở ㉠ (tiền ngữ \"곡식이나 천\", sau đó \"그러나 이 방식은...불편\" vẫn mạch lạc) lẫn ㉢ (tiền ngữ \"조개껍데기나 작은 금속 조각\", đáp án). Hai vị trí cùng bảo vệ được nên đáp án ① và ③ đều hợp lý; nhãn nhiễu ① \"chưa có tiền ngữ\" sai vì \"곡식이나 천\" là tiền ngữ hợp lệ. [B nêu, người phân xử đồng ý]",
+   "sua": "Làm câu chèn chỉ về đúng nhóm ở ㉢, ví dụ \"조개껍데기나 금속 조각 같은 것도 모양과 크기가 제각각이어서 값을 정확히 따지기 어려웠다.\" (hoặc \"이런 물건들\" kèm 조개껍데기); kiểm lại ㉠ không còn nhận được câu này."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '이웃' (75, 76, 91) là từ thông dụng gắn với chủ đề đời sống; ba câu khác nhau về dạng, nên lặp lại không làm lộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu 3 là câu chọn đồ thị; chiến lược nhiễu đã ghi đủ trong khối [HÌNH] (J5), nên không cần dòng 'Nhiễu:' riêng. Ba đồ thị sai đều sai xác định được so với voice. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm giống chỉ 0.46, thấp; tình huống mất thẻ rồi khóa thẻ là chủ đề rất chung, đáp án (viết đơn khóa thẻ) khác tình huống cụ thể; chưa đến mức cùng ý. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[mục mềm, ghi nhận không chặn; nên sửa nếu tiện] Ba nhiễu cùng C5, vi phạm quy tắc 'ít nhất 2 chiến lược'. Sửa: đổi ③ thành phương án C3 trái nội dung, ví dụ '분리수거 요일은 이전과 같아서 바뀌지 않는다', ghi lại nhãn C3. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 16,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[mục mềm, ghi nhận không chặn; nên sửa nếu tiện] Ba nhiễu cùng C5. Sửa: đổi ① thành C3 trái nội dung, ví dụ '손님들은 아침에는 거의 빵을 사러 오지 않는다' (không dùng ④), ghi lại nhãn C3. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 46,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu hỏi về cách nói, họ K chỉ K5 dùng được cho dạng này; ba nhiễu mô tả ba cách nói khác nhau và đều sai xác định được. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 83,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"모두\" ở ② là nhiễu sai rõ; các phương án khác cũng có từ cực đoan (아예 ở ①, 똑같은 ở ④), đáp án ③ không bị lộ nhờ từ tuyệt đối. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 84,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"모두\" ở ② và \"모든 ... 꼭\" ở ④ cùng có, đáp án ③ không có từ tuyệt đối nhưng ① cũng \"훨씬 더\", nên không tạo dấu hiệu lộ đáp án rõ. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 86,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"전혀\" ở ④ và \"곧바로\" ở ③ cùng cực đoan; ② là câu bám sát đoạn, không lộ qua từ tuyệt đối. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 91,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"모두\" ở ① đi cùng \"가장 중요하다\", ④ cũng cực đoan \"먼저\"; đáp án ② là ý chính ở câu cuối, không bị lộ bởi từ tuyệt đối. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 101,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"모두 사라지고\" ở ① là nhiễu sai rõ; ③ và ④ cũng khẳng định mạnh (많이 쓸수록, 자연스러운), đáp án ② nêu \"~수 있다\" nên lộ nhẹ nhưng chấp nhận được (mục mềm). (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-04",
+  "ket_luan": "không đạt"
+ }
+}

@@ -1,0 +1,73 @@
+{
+  "part": "doc-a",
+  "ma_de": "PBT-T2-0061",
+  "so_cau_phang": "55-79 (Đọc 1-25)",
+  "da_soan": [
+    "Nhóm 55-56", "Nhóm 57-58", "Nhóm 59-62", "Nhóm 63-66", "Nhóm 67-69",
+    "Nhóm 70-72", "Nhóm 73-74", "Nhóm 75-76", "Nhóm 77-78", "Nhóm 79"
+  ],
+  "checks": {
+    "b5_check_structure (--cau doc:1-25, thư mục tạm)": "0 lỗi CHẶN; 6 ghi chú (câu 75 độ dài so với mức khó khung do lệch nhãn nhóm chung; từ ngoài kho trong giới hạn: 한산, 윗, 낡다)",
+    "b5_check_extra": "0 CHẶN thật của phần này; còn 1 CHẶN C6 'thiếu câu đo 80-104' chỉ vì thư mục tạm chưa có doc-b; 2 CẢNH BÁO J3 (câu 73, 75) do dòng lệnh chuẩn '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.' lặp ở từng câu của nhóm dùng chung (giống cách đề đạt trước, giữ nguyên văn câu lệnh)",
+    "b5_check_grammar": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú (đã bỏ mẫu 'ㄴ다며' ở câu 75)",
+    "b1_da_dung.py kiem": "Không có đáp án nào trùng từ 2 đề trở lên ở cùng nhóm (đã đổi câu 59, 61, 62 sau khi phát hiện 열쇠 복사 trùng 2 đề)",
+    "b5_check_part (J1)": "Lần cuối: 0 cặp nghi ngờ so với 53 đề trong sổ (gồm 5 đề đang soạn song song)",
+    "b5_check_mo_ho (--phan doc-a)": "0 lỗi CHẶN cho 67-69",
+    "b5_check_nhan": "0 mục (nhãn chiến lược đủ, mỗi câu có từ 2 chiến lược khác nhau trừ nhóm F chỉ ghi chú)",
+    "phân bố đáp án phần này": "đúng cột dap_an_dung của khung.tsv (①×8, ②×6, ③×4, ④×7); phân bố cả phần Đọc chỉ kiểm được sau khi gộp doc-b"
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": "62 (thang máy ngừng chạy) vs PBT-T2-0002",
+      "quyet_dinh": "Viết lại",
+      "ly_do": "Cùng tình huống và cùng đáp án (kiểm tra thang máy). Đổi sang thông báo ngừng cấp nước, đáp án 물 공급 중단 chưa đề nào dùng."
+    },
+    {
+      "cau": "59 (cho mượn ô) vs PBT-T2-0009; sau đó 59 (đổi sách) vs PBT-T2-0012",
+      "quyet_dinh": "Viết lại hai lần",
+      "ly_do": "Hai lần đầu cùng dịch vụ với đề cũ. Cuối cùng dùng dịch vụ giữ quần áo trái mùa (옷 보관), 0 đề dùng."
+    },
+    {
+      "cau": "61 (sao chìa khóa) vs PBT-T2-0013",
+      "quyet_dinh": "Viết lại",
+      "ly_do": "Cùng đáp án 열쇠 복사 và cùng ý với đề cũ; đổi sang sửa giày (신발 수선), chưa đề nào dùng làm đáp án."
+    },
+    {
+      "cau": "59 ↔ 60 so với PBT-T2-0012",
+      "quyet_dinh": "Chỉ trùng bề mặt, không còn sau khi đổi 59",
+      "ly_do": "Cặp này xuất hiện vì cấu trúc khung quảng cáo tương tự; sau khi đổi nội dung 59, lần kiểm cuối 0 cặp."
+    }
+  ],
+  "chu_de": {
+    "55": "nhập sai mật khẩu thẻ (ngữ pháp điều kiện, tài chính cá nhân)",
+    "56": "mạng chậm làm video dừng (ngữ pháp nguyên nhân, công nghệ đời thường)",
+    "57": "ghi sẵn đồ cần mua khi đi chợ (-곤 하다, mua sắm)",
+    "58": "giá dầu tăng kéo theo cước giao hàng (-ㄹ 수밖에 없다, kinh tế đời sống)",
+    "59": "quảng cáo dịch vụ giữ quần áo trái mùa",
+    "60": "quảng cáo tủ giữ hàng giao ở cổng chung cư",
+    "61": "quảng cáo sửa giày mòn gót",
+    "62": "thông báo ngừng cấp nước theo khung giờ",
+    "63": "thông báo hoàn tiền khi tiết kiệm điện (hình thông báo)",
+    "64": "đồ thị cột số khách của siêu thị theo khung giờ",
+    "65": "bài báo ngắn: trạm sạc xe điện mới trong bãi đỗ xe của làng",
+    "66": "bài báo: ngân hàng hiện lại tên người nhận khi chuyển tiền qua ứng dụng",
+    "67": "sắp xếp: viết sổ chi tiêu và cách duy trì (vấn đề, giải pháp, kết quả)",
+    "68": "sắp xếp: chợ truyền thống vắng khách và chỗ nghỉ (kinh tế vùng, mạch nguyên nhân kết quả)",
+    "69": "sắp xếp: gọi trung tâm dịch vụ sửa tủ lạnh (mạch thời gian)",
+    "70": "điền: điểm tích lũy ở siêu thị và chi tiêu thừa",
+    "71": "điền: tính năng tự lưu tài liệu và bản sao lưu",
+    "72": "điền: nhãn hiệu chung của nông sản địa phương và tiêu chuẩn",
+    "73-74": "đoạn chung: bán theo gói ở siêu thị có lợi hay không (câu 73 liên từ 반대로, câu 74 chủ đề)",
+    "75-76": "đoạn chung: chi nhánh ngân hàng trong làng đóng cửa, xe nhân viên đến mỗi thứ Tư",
+    "77-78": "tùy bút: lương đầu tiên mua túi cho mẹ (tâm trạng 섭섭하고 어색하다; câu 78 chi tiết)",
+    "79": "tiêu đề báo: sửa nhà trống thành chỗ ở, khách du lịch làng nông thôn tăng gấp đôi"
+  },
+  "limitations": [
+    "Chưa kiểm cùng nghe-a/nghe-b/viet/doc-b và chưa chạy b5_check_chu_de toàn đề; chưa kiểm phân bố đáp án toàn phần Đọc vì chưa có doc-b.",
+    "Câu 67-69, 73, 75: máy không xác định được hai đáp án; đã tự thử từng phương án nhiễu (ghi trong Nhiễu), cần người giải độc lập ở evals vòng 1.",
+    "Từ ngoài kho giáo trình trong giới hạn nhóm: 한산 (68), 윗 (74, 76, 78), 낡다 (77, 78), 가격표 (77, 78), tất cả không nằm ở chỗ trống hoặc phương án đáp án.",
+    "Câu 79 viết tách 빈 집 (thay vì 빈집) trong tiêu đề và phương án để tránh từ ngoài kho 빈집 ở phương án.",
+    "Câu 64 đồ thị loại E cần b7_make_chart_images.py dựng; câu 59-63 là hình chữ loại B cần b7_make_text_images.py; chưa dựng media.",
+    "Cảnh báo J3 ở câu 73, 75 là dòng lệnh chuẩn lặp ở từng câu của nhóm dùng chung, giữ nguyên theo design-guide."
+  ]
+}

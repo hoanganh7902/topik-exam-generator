@@ -1,0 +1,43 @@
+{
+ "part": "doc-a",
+ "da_soan": "Đọc 1–25 (câu phẳng 55–79), 10 nhóm; câu 79 nằm trong khối '## Nhóm 79–81' (doc-b nối tiếp từ 80)",
+ "checks": {
+  "b5_check_structure doc:1-25": "0 lỗi (ghi chú: câu 63 khung 'dễ' nhưng chữ 51 thuộc khoảng 'vừa' vì khung hình)",
+  "b5_check_extra": "0 CHẶN thuộc phần này (CHẶN C6 chỉ do thiếu doc-b); 2 cảnh báo J3 là câu lệnh chuẩn bắt buộc; ghi chú B3 4 từ ngoài kho (발자국, 보관소, 손바닥, 윗)",
+  "b5_check_grammar": "0 CHẶN, 0 cảnh báo",
+  "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+  "b5_check_part": "0 cặp nghi ngờ J1",
+  "b5_check_mo_ho": "0 lỗi CHẶN"
+ },
+ "nghi_ngo_j1": [],
+ "chu_de": {
+  "55": "mưa làm hủy dã ngoại",
+  "56": "sau giờ học ra sân",
+  "57": "căng thẳng khi phát biểu",
+  "58": "học nhạc cụ hay sai",
+  "59": "quảng cáo cho thuê nhạc cụ",
+  "60": "quảng cáo lịch treo tường",
+  "61": "quảng cáo đèn đọc sách gắn sách",
+  "62": "thông báo gia hạn đăng ký học tập thực tế",
+  "63": "thông báo đồ thất lạc ở nhà sinh viên",
+  "64": "bảng số ngày mưa ba thành phố",
+  "65": "hình dấu chân ở hành lang trường",
+  "66": "lớp kịch thiếu nhi trong kỳ nghỉ",
+  "67": "sắp xếp: hơi nước đọng cửa sổ mùa đông",
+  "68": "sắp xếp: kịch bóng lớp học",
+  "69": "sắp xếp: dây đàn dày mỏng và chỉnh âm",
+  "70": "mở cửa sổ lớp học",
+  "71": "mây giữ nhiệt ban đêm",
+  "72": "nhạc công đường phố và tiếng vỗ tay",
+  "73-74": "ghi chép khi nghe giảng",
+  "75-76": "gió biển và gió đất",
+  "77-78": "tùy bút: đọc thơ ở trung tâm văn hóa dưới tuyết",
+  "79": "tiêu đề: dời giờ diễn tránh nóng"
+ },
+ "limitations": [
+  "Chưa chạy evals; câu sắp xếp/điền tự giải lại nhưng chưa có người giải độc lập",
+  "Cảnh báo J3 về câu lệnh chuẩn là bắt buộc theo design-guide",
+  "Câu 63 chữ 51 thuộc khoảng 'vừa' dù khung 'dễ' (chỉ ghi chú)",
+  "Từ ngoài kho nhẹ: 발자국, 보관소, 손바닥, 윗(trong 윗글)"
+ ]
+}

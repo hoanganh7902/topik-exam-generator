@@ -1,0 +1,28 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 79,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 79,
+   "muc": "CHẶN",
+   "mo_ta": "Tiêu đề báo \"빈 교실의 변신, 마을 사람 모이는 작업실으로\" sai chính tả/ngữ pháp rõ: 작업실 kết thúc bằng patchim ㄹ nên trợ từ phải là '로', không phải '으로'. Đề dạy cách viết sai.",
+   "sua": "Sửa tiêu đề thành \"빈 교실의 변신, 마을 사람 모이는 작업실로\" (có thể giữ đúng dạng này ở mọi chỗ xuất hiện, kể cả bản PDF và bộ thẻ)."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A10",
+  "cau": 93,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A10",
+   "cau": 93,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu cho sẵn \"이렇게 파란 선만 따라 걷다 보니 ... 사람이 늘었다.\" đặt vào ㉡ là hợp nhất, nhưng đặt vào ㉢ (sau \"물론 ... 이동은 편해졌다.\", trước \"하지만 스스로 길을 판단하는 능력은...\") vẫn đọc được vì 이렇게 vẫn quy về 파란 선 ở hai câu trước và 하지만 vẫn nối được; có nguy cơ hai vị trí cùng hợp lý.",
+   "sua": "Làm ㉢ sai rõ hơn: ví dụ thêm vào câu ㉢-trước nội dung nhượng bộ trọn vẹn mà 이렇게 không thể quy về, hoặc đổi câu cho sẵn để chỉ hợp ngay sau câu tả 파란 선 (ví dụ nhắc rõ 'chỉ nhìn màn hình' như phản ứng trực tiếp của câu đó)."
+  }
+ }
+]

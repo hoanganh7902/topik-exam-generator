@@ -1,0 +1,33 @@
+# Báo cáo câu cùng ý: PBT-T2-0002
+
+Ngưỡng lọc: 0.45. Số câu đề này: 100. Số đề trong sổ để so: 5.
+
+## So với PBT-T2-0001
+
+Cặp nghi ngờ: 0. Giới hạn cùng ý: tối đa 20 câu (20% của 100).
+
+Việc cần làm: đọc từng cặp, đánh dấu cặp CÙNG Ý (cùng tình huống, cùng thông tin, cùng đáp án đúng). Nếu số cặp cùng ý > 20 thì viết lại các câu cùng ý của đề này (chỉ câu đó).
+
+## So với PBT-T2-0003
+
+Cặp nghi ngờ: 0. Giới hạn cùng ý: tối đa 20 câu (20% của 100).
+
+Việc cần làm: đọc từng cặp, đánh dấu cặp CÙNG Ý (cùng tình huống, cùng thông tin, cùng đáp án đúng). Nếu số cặp cùng ý > 20 thì viết lại các câu cùng ý của đề này (chỉ câu đó).
+
+## So với PBT-T2-0004
+
+Cặp nghi ngờ: 0. Giới hạn cùng ý: tối đa 20 câu (20% của 100).
+
+Việc cần làm: đọc từng cặp, đánh dấu cặp CÙNG Ý (cùng tình huống, cùng thông tin, cùng đáp án đúng). Nếu số cặp cùng ý > 20 thì viết lại các câu cùng ý của đề này (chỉ câu đó).
+
+## So với PBT-T2-0005
+
+Cặp nghi ngờ: 0. Giới hạn cùng ý: tối đa 20 câu (20% của 100).
+
+Việc cần làm: đọc từng cặp, đánh dấu cặp CÙNG Ý (cùng tình huống, cùng thông tin, cùng đáp án đúng). Nếu số cặp cùng ý > 20 thì viết lại các câu cùng ý của đề này (chỉ câu đó).
+
+## So với PBT-T2-0006
+
+Cặp nghi ngờ: 0. Giới hạn cùng ý: tối đa 20 câu (20% của 100).
+
+Việc cần làm: đọc từng cặp, đánh dấu cặp CÙNG Ý (cùng tình huống, cùng thông tin, cùng đáp án đúng). Nếu số cặp cùng ý > 20 thì viết lại các câu cùng ý của đề này (chỉ câu đó).

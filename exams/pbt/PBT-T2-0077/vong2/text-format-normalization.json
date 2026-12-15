@@ -1,0 +1,125 @@
+{
+  "at": "2026-12-15T09:02:25+07:00",
+  "reason": "renderer rejected unnumbered positional Korean field labels",
+  "question_scope": [
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "source_text_unchanged": true,
+  "semantic_labels_63_retained": true,
+  "mapping": [
+    {
+      "question": 59,
+      "layers": [
+        {
+          "source_label": "위",
+          "text": "뜨거운 냄비, 맨손으로 잡지 마세요!",
+          "source_text": "뜨거운 냄비, 맨손으로 잡지 마세요!"
+        },
+        {
+          "source_label": "가운데",
+          "text": "손잡이에 이것만 끼우세요.",
+          "source_text": "손잡이에 이것만 끼우세요."
+        },
+        {
+          "source_label": "아래",
+          "text": "열은 막고 손은 편하게! 벗겨서 씻을 수도 있어요.",
+          "source_text": "열은 막고 손은 편하게! 벗겨서 씻을 수도 있어요."
+        }
+      ]
+    },
+    {
+      "question": 60,
+      "layers": [
+        {
+          "source_label": "위",
+          "text": "씻고 남은 물이 비누를 녹이나요?",
+          "source_text": "씻고 남은 물이 비누를 녹이나요?"
+        },
+        {
+          "source_label": "가운데",
+          "text": "아래 구멍으로 물이 쏙!",
+          "source_text": "아래 구멍으로 물이 쏙!"
+        },
+        {
+          "source_label": "아래",
+          "text": "비누는 올려 두고 물은 내려보내세요.",
+          "source_text": "비누는 올려 두고 물은 내려보내세요."
+        }
+      ]
+    },
+    {
+      "question": 61,
+      "layers": [
+        {
+          "source_label": "위",
+          "text": "요리책을 보며 두 손으로 요리하세요!",
+          "source_text": "요리책을 보며 두 손으로 요리하세요!"
+        },
+        {
+          "source_label": "가운데",
+          "text": "펼친 책이 넘어지지 않게 세워 드립니다.",
+          "source_text": "펼친 책이 넘어지지 않게 세워 드립니다."
+        },
+        {
+          "source_label": "아래",
+          "text": "보고 싶은 높이에 맞추면 준비 끝!",
+          "source_text": "보고 싶은 높이에 맞추면 준비 끝!"
+        }
+      ]
+    },
+    {
+      "question": 62,
+      "layers": [
+        {
+          "source_label": "위",
+          "text": "연주 전에 확인하세요",
+          "source_text": "연주 전에 확인하세요"
+        },
+        {
+          "source_label": "본문",
+          "text": "소리가 이상하거나 줄에 문제가 있는 악기를 살펴 드립니다.",
+          "source_text": "소리가 이상하거나 줄에 문제가 있는 악기를 살펴 드립니다."
+        },
+        {
+          "source_label": "본문",
+          "text": "종류와 상태를 적어 다음 주까지 신청하세요.",
+          "source_text": "종류와 상태를 적어 다음 주까지 신청하세요."
+        },
+        {
+          "source_label": "아래",
+          "text": "연주를 가르치는 수업은 아닙니다.",
+          "source_text": "연주를 가르치는 수업은 아닙니다."
+        }
+      ]
+    },
+    {
+      "question": 63,
+      "layers": [
+        {
+          "source_label": "제목",
+          "text": "입구 지붕 청소",
+          "source_text": "입구 지붕 청소"
+        },
+        {
+          "source_label": "일시",
+          "text": "일시: 6월 12일 오전 9~11시",
+          "source_text": "6월 12일 오전 9~11시"
+        },
+        {
+          "source_label": "안내",
+          "text": "안내: 청소 중 뒤쪽 문 이용",
+          "source_text": "청소 중 뒤쪽 문 이용"
+        },
+        {
+          "source_label": "비가 오면",
+          "text": "비가 오면: 다음 날 같은 시간",
+          "source_text": "다음 날 같은 시간"
+        }
+      ]
+    }
+  ]
+}

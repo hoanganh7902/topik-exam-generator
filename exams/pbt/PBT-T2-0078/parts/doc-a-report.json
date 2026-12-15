@@ -1,0 +1,36 @@
+{
+  "part": "doc-a",
+  "da_soan": {"tu_cau": 55, "den_cau": 79, "so_cau": 25, "tep": "parts/doc-a.md"},
+  "checks": {
+    "tung_nhom": "Đã gọi scheduled_runner.py part-check ngay sau từng nhóm 55–56, 57–58, 59–62, 63–66, 67–69, 70–72, 73–74, 75–76, 77–78, 79; sửa mọi lỗi trước nhóm tiếp theo.",
+    "final": {"lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0078 doc-a --final", "exit_code": 0, "cau": 25, "loi_cau_truc": 0, "ghi_chu_cau_truc": 7, "chan_ngu_phap": 0, "canh_bao_ngu_phap": 2, "loi_sap_xep": 0, "cap_nghi_ngo_j1": 0, "so_de_doi_chieu_j1": 77},
+    "canh_bao_ngu_phap": [
+      {"cau": 71, "mau": "은+쪽", "nhan_dinh_soan": "부드러운 쪽 là tính từ định ngữ chỉ bên được bọc bằng vải mềm; hai lựa chọn đã xác định trong câu trước. Chờ eval độc lập."},
+      {"cau": 77, "mau": "느냐고", "nhan_dinh_soan": "남아 있느냐고 물었다 là câu hỏi gián tiếp hỏi sợi chỉ còn hay không. Chờ eval độc lập."}
+    ],
+    "ghi_chu_do_dai_75": "Máy báo mức khó nhóm là khó nhưng khung riêng câu75 là vừa, mục tiêu144–158; đoạn đo149 chữ Hàn, đúng mục tiêu. Điều phối xác nhận máy lấy mức cao nhất từ nhóm_chung21–22 trùng giữa kỹ năng; không sửa khung.",
+    "tu_giai": {"67": "다→가→라→나: hỏng vải→quyết định giữ ghế→thay vải→kết quả; đã thử đủ bốn phương án.", "68": "다→라→가→나: chọn hạt→dán→bất lợi mất thời gian→하지만 ưu điểm; đã thử đủ bốn phương án.", "69": "다→가→라→나: mua treo→phát hiện chạm đất→rút ngắn→treo lại; đã thử đủ bốn phương án.", "cac_cau_con_lai": "Tự đối chiếu đủ bốn phương án; lý do loại từng nhiễu nằm ngay sau câu. Đây là tự kiểm người soạn, không phải giải mù độc lập."},
+    "tra_tu_ngoai_kho": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "ghi_chu_cap": "Sơ/trung/cao của KRDICT chỉ tham khảo, không đồng nhất exact TOPIK1–6. Chỉ lấy mục từ, nghĩa, cấp và link; không dùng ví dụ.",
+      "bang_dan_chung": [
+        {"tu_may_bao": "옥상", "cau": [63], "tu_tieng_Han": "옥상", "id": "22046", "nghia_id": "1", "nghia": "Sân thượng: phần mái phẳng của tòa nhà được làm để sử dụng.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22046"},
+        {"tu_may_bao": "낡다", "cau": [67,77], "tu_tieng_Han": "낡다", "id": "36846", "nghia_id": "1", "nghia": "Cũ, sờn vì đồ vật đã được dùng lâu; không chọn nghĩa2 cổ hủ.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846"},
+        {"tu_may_bao": "커튼", "cau": [69], "tu_tieng_Han": "커튼", "id": "72166", "nghia_id": "1", "nghia": "Rèm vải treo che cửa sổ/cửa; không chọn nghĩa2 màn sân khấu.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72166"},
+        {"tu_may_bao": "껍데기", "cau": [70], "tu_tieng_Han": "껍데기", "id": "64328", "nghia_id": "1", "nghia": "Vỏ cứng bao bên ngoài sò hay trứng.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64328"},
+        {"tu_may_bao": "나란히", "cau": [70], "tu_tieng_Han": "나란히", "id": "16302", "nghia_id": "2", "nghia": "Các đường hoặc mặt nằm song song; ở đây chỉ các gờ dài trên vỏ.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302"},
+        {"tu_may_bao": "매끈", "cau": [70], "tu_tieng_Han": "매끈하다", "id": "57479", "nghia_id": "1", "nghia": "Nhẵn, không có chỗ gồ ghề; máy tách gốc 매끈 từ 매끈한.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57479"},
+        {"tu_may_bao": "맺히다", "cau": [75], "tu_tieng_Han": "맺히다", "id": "55405", "nghia_id": "2", "nghia": "Chất lỏng tạo thành giọt nhỏ đọng lại; không phải nghĩa kết quả hay tình cảm đọng trong lòng.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55405"},
+        {"tu_may_bao": "물방울", "cau": [75], "tu_tieng_Han": "물방울", "id": "56309", "nghia_id": "1", "nghia": "Giọt nước nhỏ, tròn.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56309"},
+        {"tu_may_bao": "가닥", "cau": [77], "tu_tieng_Han": "가닥", "id": "28118", "nghia_id": "2", "nghia": "Đơn vị đếm sợi hoặc dây; trong 실 한 가닥.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28118"},
+        {"tu_may_bao": "혼잣말", "cau": [77], "tu_tieng_Han": "혼잣말", "id": "87198", "nghia_id": "1", "nghia": "Lời độc thoại, nói một mình không có người nghe.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=87198"},
+        {"tu_may_bao": "분도", "cau": [57], "tu_tieng_Han": "분", "id": "70891", "nghia_id": "1", "nghia": "Phút, một phần sáu mươi giờ; lỗi tách trợ từ 도. Đã đổi phân đoạn thành 분이, final không còn báo.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70891"}
+      ],
+      "chua_xac_minh_trong_ban_cuoi": [],
+      "tu_da_bo_khi_sua": ["두드리다", "덮개", "공구", "저울", "숲길", "이곳", "누리", "색칠", "알갱이", "버티다", "꼬다", "느슨", "단단히", "되뇌다", "멀쩡", "실로", "경연", "쓸모"]
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {"55": "Chuẩn bị áo quần trước khi ngủ", "56": "Âm lượng nhỏ nên không nghe rõ", "57": "Chưa đầy mười phút đến trạm xe", "58": "Bổ sung năng lực vẽ và hát", "59": "Khăn lau nhạc cụ", "60": "Túi giữ nhiệt bình trà", "61": "Giá cuộn dây điện", "62": "Đăng ký chụp đồ vật lưu niệm", "63": "Lịch chăm vườn mái", "64": "Bảng lựa chọn đồ mượn chung", "65": "Lớp nhuộm vải bằng vỏ hành", "66": "Trạm nghỉ đường mòn", "67": "Thay vải bọc ghế", "68": "Tranh xếp hạt", "69": "Lắp và rút ngắn rèm", "70": "Vai trò gờ trên vỏ sò", "71": "Độ mềm ảnh hưởng cảm nhận trọng lượng", "72": "Bố trí bộ phận khi nhận diện khuôn mặt", "73–74": "Học nặn hình bằng bột qua mô phỏng", "75–76": "Quan sát giọt nước trên lá sau mưa", "77–78": "Người đóng sách tiếc vì bỏ sợi chỉ của người cha", "79": "Hội thi đồ dùng giấy chú trọng tính thực dụng"},
+  "limitations": ["Chưa làm evals giải mù hoặc duyệt bản ngữ độc lập; không tự ghi kết quả reviewer.", "Chưa tạo media, PDF, upload Miwiz hoặc Telegram.", "Hai cảnh báo ngữ pháp được ghi để evaluator độc lập xem xét; không thay chuẩn hoặc cơ chế kiểm.", "J1 máy không có cặp nghi ngờ, nên không có cặp cần giải trình bề mặt."]
+}

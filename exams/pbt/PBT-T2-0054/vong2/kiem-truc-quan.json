@@ -1,0 +1,543 @@
+{
+  "exam": "PBT-T2-0054",
+  "reviewer": "Codex điều phối, xem thực tế từng PNG bằng view_image",
+  "reviewed_at": "2026-12-11T10:53:00+07:00",
+  "status": "PASS_VISUAL",
+  "source_sha256": "839ba37aeb063da2dbd1847d902607ee4db94b3e47e428a3b3424d273a7f66a4",
+  "images": [
+    {
+      "file": "1_1.png",
+      "sha256": "3b7d832539b0c520b1ca010d8e4d735d80355be7b0bc1553fbd3613033c12ade",
+      "result": "PASS",
+      "note": "Hai người nghỉ trên tấm mat dưới cầu thang; không vận chuyển."
+    },
+    {
+      "file": "1_2.png",
+      "sha256": "36196e27c868bb414ee38e1a2a7395481358430bc63e104a930518be1b2b011d",
+      "result": "PASS",
+      "note": "Chỉ nam mang mat lên, nữ đứng tay không; nhiễu khác rõ."
+    },
+    {
+      "file": "1_3.png",
+      "sha256": "a0b4dc17dc3f3b0ba62412162631cfc00b15dab9b156eec480bd16327df1e4f0",
+      "result": "PASS",
+      "note": "Hai người mang ghế, không có mat. AI vẽ hai ghế thay vì một ghế chung; đối tượng đo vẫn sai rõ, không ảnh hưởng duy nhất④."
+    },
+    {
+      "file": "1_4.png",
+      "sha256": "015f5a6096d4bc07d0b56523125619bee1b0048a21a18f0834605afb42d70ca4",
+      "result": "PASS",
+      "note": "Hai người cùng mang mat dựng đứng lên cầu thang, nam đầu cao/nữ đầu thấp, có khoảng hở tường. Duy nhất④ khớp voice."
+    },
+    {
+      "file": "2_1.png",
+      "sha256": "5d29babdfc872d4008edf63234d938a14d26c438dac172c1ed9b3f5d3d0749f0",
+      "result": "PASS",
+      "note": "Hộp lớn trên hộp nhỏ, hai nắp đóng; đảo thứ tự."
+    },
+    {
+      "file": "2_2.png",
+      "sha256": "55817af95dd65971b083fa29049da3932366f7b7b2c1c6d3f0a343a81cf476c5",
+      "result": "PASS",
+      "note": "Chậu hoa xếp trên kệ; hộp công cụ ở sàn không xếp; khác đối tượng."
+    },
+    {
+      "file": "2_3.png",
+      "sha256": "0c9f39d8809ce1157eb7653b29c7193c31c3dd017a99809312dd0d6a3a0dc3fe",
+      "result": "PASS",
+      "note": "Hộp nhỏ đặt trên hộp lớn, cả hai đóng. Duy nhất③ khớp voice."
+    },
+    {
+      "file": "2_4.png",
+      "sha256": "f899990d6d69f488dd37989c895b998dcb09a291c51acf6808590422e536deb1",
+      "result": "PASS",
+      "note": "Hai hộp mở ở sàn, lấy dụng cụ; khác yêu cầu đóng và xếp."
+    },
+    {
+      "file": "3_1.png",
+      "sha256": "b826ddc2e3c1f67262ee4336778c5446690deb74ffaf00d954bbc0aea420338e",
+      "result": "PASS",
+      "note": "40/30/20/10; nhãn rõ, đúng kịch bản nhiễu."
+    },
+    {
+      "file": "3_2.png",
+      "sha256": "2ce8554245f23c19b18c93d468b2adf58c5d857b4a724275a3d4e59b8d96941e",
+      "result": "PASS",
+      "note": "40/20/30/10; duy nhất② khớp voice; tiêu đề/đơn vị rõ."
+    },
+    {
+      "file": "3_3.png",
+      "sha256": "6ce5c8b08559b0a8a4543e3416e246c38803f7853a8ddccfc4477ef2caf7590a",
+      "result": "PASS",
+      "note": "30/20/40/10; đúng nhiễu."
+    },
+    {
+      "file": "3_4.png",
+      "sha256": "435caf1330fb75996c3acfd5d2c14477e8bb79dde1210174849c5cdf372d7544",
+      "result": "PASS",
+      "note": "40/10/30/20; đúng nhiễu."
+    },
+    {
+      "file": "51_email.png",
+      "sha256": "30259ff4f7ffda1c17095ebb0daa74f278bf38bc3f5a3461ec8983b938538750",
+      "result": "PASS",
+      "note": "Đã xem lại sau sửa renderer: tiêu đề trong thanh, người nhận riêng, xuống dòng sau lời gửi; không còn literal backslash-n; đủ hai chỗ trống và câu cuối, không cắt chữ."
+    },
+    {
+      "file": "53_chart.png",
+      "sha256": "ca47ddba6f33eb447d6a490fa9fc9e9459a6fc4f16cffafc2e009d1b9fd049e4",
+      "result": "PASS",
+      "note": "Đủ hai chuỗi20–39/60+, cặp60/35,25/50,15/15; chữ/legend không chồng. Mô tả400người và cách khảo sát in trong đoạn đề riêng, không phải chữ trên plot."
+    },
+    {
+      "file": "59.png",
+      "sha256": "25779d3ec8db93b332822593ec8aa3f25500746972c2b8a79cdaa3b3d48bfdcf",
+      "result": "PASS",
+      "note": "Đủ3dòng quảng cáo khăn, chữ Hàn rõ và nguyên văn."
+    },
+    {
+      "file": "60.png",
+      "sha256": "b7acd887319ba6ffe3da9c4ed93714fb8a50b5f7975f223f58314af87fffa39d",
+      "result": "PASS",
+      "note": "Đủ3dòng quảng cáo lược, không cắt/chồng chữ."
+    },
+    {
+      "file": "61.png",
+      "sha256": "5692d99196f5fa5f6cc2c0cb71b853625dbf466d66e889847bdb42a65909b398",
+      "result": "PASS",
+      "note": "Đủ3dòng nút áo, chữ rõ."
+    },
+    {
+      "file": "62.png",
+      "sha256": "3a44f8e0b27b156c710b38276b6b858dfc50d660782e70de05401740d48de4ad",
+      "result": "PASS",
+      "note": "Đủ3dòng găng tay, dòng cuối thu nhỏ vừa khung vẫn đọc rõ."
+    },
+    {
+      "file": "63.png",
+      "sha256": "1949d8e8ae4d0c3fe3dd7642c44e7a295234bcc195bc86953a9d062d9242c1a7",
+      "result": "PASS",
+      "note": "Đủ5lớp chữ:30giây,online,1–7/6,miễnphí,phátởlốivào."
+    },
+    {
+      "file": "64.png",
+      "sha256": "fdf7b95e951a691d7d3d033e336f332116fc4d239100b6f10a295911c92e944f",
+      "result": "PASS",
+      "note": "Nhãn và cột45/30/15/10 đúng, không tràn."
+    }
+  ],
+  "rejected_then_repaired": [
+    {
+      "file": "51_email.png",
+      "reason": "Literal backslash-n và vị trí tiêu đề sai",
+      "repair": "Renderer xử lý newline và vị trí trên,trái; 249testsPASS; native runner dựng lại riêng51 vàPDF. Nội dung đề không đổi."
+    }
+  ],
+  "pdf_pages": [
+    {
+      "pdf": "dap-an-doc.pdf",
+      "pdf_sha256": "4fdf199ba8a959ec6b251c4532a163970e8303b0aa2cba29ed08f873f4d2e5a2",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/dap-an-doc/page-1.png",
+      "render_sha256": "a0d2f007cace9e30715bbade77d218031f68a4f0d5cda9d873d4fec61d78afcb",
+      "result": "PASS",
+      "note": "Bảng50đápán/điểm rõ, mãđề đúng, không cắt ô."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "8a37cbcf2b6f0c7afa3bfbb3e2ed47548b4fdd80e4557a83b4a4b765e760469f",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/dap-an-nghe-viet/page-1.png",
+      "render_sha256": "d262259dc8a7380e0aa25c2e81863f6fa23f7b48474cba6a60fc86cb2212d281",
+      "result": "PASS",
+      "note": "BảngNghe50đápán, mẫu51–54 và2bảngbarem đủ, xuống dòng trong khung, không chồng/cắt."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "8a37cbcf2b6f0c7afa3bfbb3e2ed47548b4fdd80e4557a83b4a4b765e760469f",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/dap-an-nghe-viet/page-2.png",
+      "render_sha256": "57c8a4f4eccdabc59e23a6e3ce836cd4aaa3d972fc75ff5437c4e246b9dc3103",
+      "result": "PASS",
+      "note": "BảngNghe50đápán, mẫu51–54 và2bảngbarem đủ, xuống dòng trong khung, không chồng/cắt."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "8a37cbcf2b6f0c7afa3bfbb3e2ed47548b4fdd80e4557a83b4a4b765e760469f",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/dap-an-nghe-viet/page-3.png",
+      "render_sha256": "fd4f5d19cf306f140648ab71fe8a20a10d17949404290d927e27fc6cded2d6c3",
+      "result": "PASS",
+      "note": "BảngNghe50đápán, mẫu51–54 và2bảngbarem đủ, xuống dòng trong khung, không chồng/cắt."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "8a37cbcf2b6f0c7afa3bfbb3e2ed47548b4fdd80e4557a83b4a4b765e760469f",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/dap-an-nghe-viet/page-4.png",
+      "render_sha256": "e329f5af75104304a06f5a9d34198134c9c91d64a8c3696e260dba77b24e3f0b",
+      "result": "PASS",
+      "note": "BảngNghe50đápán, mẫu51–54 và2bảngbarem đủ, xuống dòng trong khung, không chồng/cắt."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-01.png",
+      "render_sha256": "372a442ca047c9f7aca28e82b8677cb4dd05ac78757a77eba19fc6f77af21584",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-02.png",
+      "render_sha256": "483758c9f83ec746b03d3cded028804f65f1fce6007eeb6feee8153ec5ef8d59",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-03.png",
+      "render_sha256": "3144a9512a784d431a5f770972b56697941908bc25cc0d851aebd3db2a68e103",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-04.png",
+      "render_sha256": "6b1430ccc39ac5661cc7c90393ec11f6c7aefb38888e1f0299a8d91e91a90268",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-05.png",
+      "render_sha256": "06261aa94e50c8f8135c68f1538da615fc024bec6c2ea195efe6ae5ee5148f40",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-06.png",
+      "render_sha256": "e0274b2c6dc600e011d1feab5b66f98f13588ecb99589fae7797fee52be87ec0",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-07.png",
+      "render_sha256": "f4a9215b191b2f5656c4f8e0af2c80b23981acc1a6107fb4e1cdde9c6a425c34",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-08.png",
+      "render_sha256": "4e67dffcef83039e2c29996bc74606bbcdacf0f52a8504173c7134f6c624f973",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-09.png",
+      "render_sha256": "d24a94c1070eebc8637c2281abacfbd7e81f517abc8af6523b664c3a8c3a7bca",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-10.png",
+      "render_sha256": "52ed84db81034addbe41797c9bd2ec3c5800afb16ba04f06406421ed38152ff9",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 11,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-11.png",
+      "render_sha256": "e9cd053aaa06a26e2658efa3ecd06cfd396da892b8c3faf5796076c827339108",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 12,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-12.png",
+      "render_sha256": "c180aca0ba5378ed6559e24a0a9fc780ee97bf0e9c2a4ad601e79412c3b6a9bc",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 13,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-13.png",
+      "render_sha256": "3b844e507faf10889a54d11bb49ddf86696934e67edb7c056dc917d9515e0ef4",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 14,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-14.png",
+      "render_sha256": "3e9777e4ff3e14c6c96f0ad15e4fa0662fb6ebece3559c10e5b57f799b45f214",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "2cab8fb4e5d62e903ad9478b9a41dc2aa235354910ccddf82887311ea54ab0fa",
+      "page": 15,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-doc/page-15.png",
+      "render_sha256": "8b68e21aa62facc0d3ecf30a52570b88a0294c62004c25485aaf2906ca2401ce",
+      "result": "PASS",
+      "note": "Đọc1–50 đúngsốthật; hình chữ/biểuđồ rõ, đoạn chung/câu hỏi/phươngán không cắt; nhấn/gạchchân giữ."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-01.png",
+      "render_sha256": "cb5ee1180f6a525f38fa4d424a4c8b7647d911a1f774faf00098698746833e00",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-02.png",
+      "render_sha256": "59a6fc798da8561d4e8a2999f1217f739edcd1904d3990a86dbc6f5aa6f558e0",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-03.png",
+      "render_sha256": "88338b728c91b001772f0fc0ad6a150536f14cba10e8a2e5341ce2146b88cb4d",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-04.png",
+      "render_sha256": "f1fff4d236a3b733675f3cea18287bb422fbb40b8dc0c9dce9c766c7ebca3ede",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-05.png",
+      "render_sha256": "9e450f514122a32d895cdf47693053f139126d310f9c96bc7a802751c50968a4",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-06.png",
+      "render_sha256": "aaa674a310a8047b551be7416dadd261462d882f19fd69c5634646c0bb54183a",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-07.png",
+      "render_sha256": "d0dc9ec0cd0c89330bbc770fedec3d06de6e8f695016bedc022d03e4eaf31b96",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-08.png",
+      "render_sha256": "50725b542f06ec51ff065c064cb2da742d2dc021680ff9dfd1ba1369c829015f",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-09.png",
+      "render_sha256": "42712a6d613628a30c3b17505f3610c756f724ee878d0afe617a1c6157b943e9",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-10.png",
+      "render_sha256": "60720bf31e4c9b602c16f3ede4af173e856294d27b875d1a0dd1f9e33f88db1e",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 11,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-11.png",
+      "render_sha256": "18b4131f773e25e9608d80377b7828838e9d90590c37745330011acca1c2cc01",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 12,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-12.png",
+      "render_sha256": "2296bd37a8d1d5c925f67babfe675ad654bf5e9de5f6890ee6f1a017b43b4db0",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 13,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-13.png",
+      "render_sha256": "2cce4d542ba3d53b5b190beeb4e7deefa65e5d7ebffa97ee3d020a28396a5915",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 14,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-14.png",
+      "render_sha256": "68a3673a187c78dcd5b0003199c4087a792a4bceb30265e1fa7ea02c5f847d34",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "b455ea7fc511fd628bb2cd6c0d442735b0f529475b57e6ab8e666225f248c0fc",
+      "page": 15,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/de-thi-nghe-viet/page-15.png",
+      "render_sha256": "2b43be0e02349818fe32db68201989550e12eca77d39dca66a658515d8a74237",
+      "result": "PASS",
+      "note": "Nghe1–50,Viết51–54 đủ; lưới tranh①–④ đúngthứtự; emailđãsửa; bảngbiểu53và400người inđủ; ôviết vừa trang."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "07ddc1a319b015c819f4337c2df4100da528edae9cbbc5d34400f0b67d8dbe70",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/script-nghe/page-1.png",
+      "render_sha256": "42c568a973281ea8a2318c47411e93c23cfd752cdb8ee8084eebf127b9ee1963",
+      "result": "PASS",
+      "note": "Scriptđủ1–50, đoạnchung/lờithoại và đápán rõ, không cắt chữ; đoạnlặp31–50 là cáchxuất hiệnhành, nội dungkhớp."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "07ddc1a319b015c819f4337c2df4100da528edae9cbbc5d34400f0b67d8dbe70",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/script-nghe/page-2.png",
+      "render_sha256": "5d7d02c85017b54bfe10c2d708557ef2952dcc515c82c83ad52b7d7657e966f4",
+      "result": "PASS",
+      "note": "Scriptđủ1–50, đoạnchung/lờithoại và đápán rõ, không cắt chữ; đoạnlặp31–50 là cáchxuất hiệnhành, nội dungkhớp."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "07ddc1a319b015c819f4337c2df4100da528edae9cbbc5d34400f0b67d8dbe70",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/script-nghe/page-3.png",
+      "render_sha256": "a1f1aae6125803308a683382a68236169e176df5124a03c935634181106e46e9",
+      "result": "PASS",
+      "note": "Scriptđủ1–50, đoạnchung/lờithoại và đápán rõ, không cắt chữ; đoạnlặp31–50 là cáchxuất hiệnhành, nội dungkhớp."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "07ddc1a319b015c819f4337c2df4100da528edae9cbbc5d34400f0b67d8dbe70",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/script-nghe/page-4.png",
+      "render_sha256": "f6d91fc38b05f55a43044906842b15e20e3afa98aa148b1358ca7499d4f2f80d",
+      "result": "PASS",
+      "note": "Scriptđủ1–50, đoạnchung/lờithoại và đápán rõ, không cắt chữ; đoạnlặp31–50 là cáchxuất hiệnhành, nội dungkhớp."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "07ddc1a319b015c819f4337c2df4100da528edae9cbbc5d34400f0b67d8dbe70",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/script-nghe/page-5.png",
+      "render_sha256": "64a1347b3599a44b652a7d071fe12f34e99598a03df224d86a28d9d6d087d76f",
+      "result": "PASS",
+      "note": "Scriptđủ1–50, đoạnchung/lờithoại và đápán rõ, không cắt chữ; đoạnlặp31–50 là cáchxuất hiệnhành, nội dungkhớp."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "07ddc1a319b015c819f4337c2df4100da528edae9cbbc5d34400f0b67d8dbe70",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/script-nghe/page-6.png",
+      "render_sha256": "4636485450be681b4f4550b5774673b2e401d4bf7253dd7a471e3a5a9df4501d",
+      "result": "PASS",
+      "note": "Scriptđủ1–50, đoạnchung/lờithoại và đápán rõ, không cắt chữ; đoạnlặp31–50 là cáchxuất hiệnhành, nội dungkhớp."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "07ddc1a319b015c819f4337c2df4100da528edae9cbbc5d34400f0b67d8dbe70",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/script-nghe/page-7.png",
+      "render_sha256": "c5f6ac76a9758e6847ce3113f04286fcd731618adf0c5be187af97452946eb7e",
+      "result": "PASS",
+      "note": "Scriptđủ1–50, đoạnchung/lờithoại và đápán rõ, không cắt chữ; đoạnlặp31–50 là cáchxuất hiệnhành, nội dungkhớp."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "07ddc1a319b015c819f4337c2df4100da528edae9cbbc5d34400f0b67d8dbe70",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/script-nghe/page-8.png",
+      "render_sha256": "d101e1323e2461f0385b368fef0c743ba4fec30d39a05b15e3498b637417af00",
+      "result": "PASS",
+      "note": "Scriptđủ1–50, đoạnchung/lờithoại và đápán rõ, không cắt chữ; đoạnlặp31–50 là cáchxuất hiệnhành, nội dungkhớp."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "07ddc1a319b015c819f4337c2df4100da528edae9cbbc5d34400f0b67d8dbe70",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0054/script-nghe/page-9.png",
+      "render_sha256": "1c3effd4291cf579ebf1136cc16e71149dd4fb7976a256582e52a5ad74aeca8e",
+      "result": "PASS",
+      "note": "Scriptđủ1–50, đoạnchung/lờithoại và đápán rõ, không cắt chữ; đoạnlặp31–50 là cáchxuất hiệnhành, nội dungkhớp."
+    }
+  ],
+  "limitations": [
+    "Chưa nghe bằng tai M5; không khẳng định đã nghe.",
+    "Chưa có dữ liệu làm bài thật U3."
+  ],
+  "api_verification": {
+    "path": "exams/pbt/PBT-T2-0054/vong2/api-verification.json",
+    "result": "PASS",
+    "note": "Runnerpublish gọi verify_full thật;legacyU1warning trongb9khôngthaythếreceiptAPI này."
+  }
+}

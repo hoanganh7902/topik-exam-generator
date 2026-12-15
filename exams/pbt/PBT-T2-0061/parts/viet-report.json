@@ -1,0 +1,21 @@
+{
+  "part": "viet",
+  "da_soan": "câu 51-54 (Nhóm 51, 52, 53, 54)",
+  "checks": {
+    "b5_check_structure (viet:51-54)": "0 lỗi, 0 ghi chú",
+    "b5_check_extra": "0 CHẶN, 0 CẢNH BÁO",
+    "b5_check_grammar": "0 CHẶN, 0 CẢNH BÁO",
+    "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ",
+    "b5_check_mo_ho": "không có lỗi chắc chắn",
+    "do_dai": "câu 53 đáp án mẫu 274 ký tự (cả dấu cách), trong 200-300; câu 54 đáp án mẫu 670 ký tự, trong 600-700 (đếm bằng script)"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "thông báo dời lịch trải nghiệm hái dâu ở làng nông thôn (kinh tế vùng)",
+    "52": "đặt bộ phát Wi-Fi đúng chỗ (công nghệ đời thường)",
+    "53": "biểu đồ cột: điều lo ngại khi chuyển từ thành thị về nông thôn (kinh tế vùng)",
+    "54": "giáo dục tài chính từ nhỏ (tài chính cá nhân)"
+  },
+  "limitations": "Chưa có người giải độc lập kiểm đáp án mẫu; đã tránh chủ đề thanh toán/thẻ/phiếu mua hàng vì các phần Nghe A và Đọc đã dùng. Ảnh 51 (loại D) và 53 (loại E) chưa tạo (ngoài phạm vi)."
+}

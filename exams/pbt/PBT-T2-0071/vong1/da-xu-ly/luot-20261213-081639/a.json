@@ -1,0 +1,43 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54],
+  "loi": [
+    {"ma_muc":"G3","cau":3,"muc":"CHẶN","mo_ta":"Lời đọc dùng '십 병 적었고' và '십오 병이 팔렸습니다' khi đếm số chai nhỏ. Đây không phải cách đọc mẫu nên dạy cho người học; cần dùng 열 병 và 열다섯 병. Không quy mọi số Hán Hàn trước 병 đều sai: 사십 병 có thể được dùng khi báo số thống kê.","sua":"Đổi thành '딸기 잼이 마흔 병으로 가장 많았습니다. 사과 잼은 딸기 잼보다 열 병 적었고 포도 잼은 사과 잼의 절반인 열다섯 병이 팔렸습니다.' Giữ nguyên số liệu và đáp án ②."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"자리 ở câu 20 chỉ chỗ nghỉ cầu thang; ở 21–22 chỉ vị trí biểu diễn trong cùng một đoạn chung. Hai mục tiêu và tình huống độc lập; lặp từ phổ thông này không cho phép suy đáp án giữa các nhóm."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"Cảnh báo 다시 là lặp phó từ thông dụng, không phải lặp một dữ kiện đáp án độc quyền; các đoạn trích trong gói về rạp mở lại, máy in và sửa bản thảo có nội dung khác nhau. Chỉ việc lặp 다시 không làm lộ đáp án hay tạo lỗi nội dung."},
+    {"ma_muc":"B5","cau":2,"quyet_dinh":"chấp nhận","ly_do":"다 만 다음에는 là 다 + 말다 (cuộn) ở dạng định ngữ 만 + 다음에; ㄹ lược trước ㄴ là đúng. Không phải một mẫu ngữ pháp lạ 다+말; phù hợp lời chỉ dẫn cuộn vải."},
+    {"ma_muc":"D5","cau":3,"quyet_dinh":"chấp nhận","ly_do":"Ba bảng sai có nguyên nhân riêng: đảo dâu/táo, lấy nửa số dâu, và đổi ít hơn thành nhiều hơn. Cùng nhãn J5 không tạo hai đáp án; chỉ bảng ② có 40–30–15."},
+    {"ma_muc":"G3","cau":3,"quyet_dinh":"chấp nhận","ly_do":"Riêng 사십 병 trong báo cáo thống kê có thể chấp nhận; không có quy tắc tuyệt đối mọi số Hán Hàn đều cấm trước đơn vị đếm. Online 가나다 của 국립국어원 cũng giải thích cách dùng 삼십 개/사십 개 theo tập quán: https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=310435 . Quyết định này không xóa yêu cầu sửa 십/십오 ở cùng câu."},
+    {"ma_muc":"G3","cau":3,"quyet_dinh":"sửa","ly_do":"Đổi 십오 병 thành 열다섯 병 và đồng thời 십 병 적었고 thành 열 병 적었고 để lời đọc số chai nhỏ đúng mẫu đếm trong tài liệu dạy tiếng Hàn. Có thể đổi 사십 thành 마흔 cho đồng bộ; số liệu 40/30/15 không đổi. Đối chiếu bảng số thuần Hàn + đơn vị đếm của giáo trình chính thức EPS-TOPIK: https://www.eps.go.kr/exam/The_Standard_Textbook_of_EPS-TOPIK.pdf ."},
+    {"ma_muc":"B5","cau":6,"quyet_dinh":"chấp nhận","ly_do":"사서 드릴게요 là 사다 + 아/어서 + 드리다, hứa mua sách để đền với lối nói khiêm nhường. Tự nhiên, đúng quan hệ người mượn/người cho mượn và nằm trong TOPIK II."},
+    {"ma_muc":"D6","cau":15,"quyet_dinh":"chấp nhận","ly_do":"모두 최근에 만들어졌다 sai do đoạn nghe nói hiện vật dùng từ hai trăm năm trước. Không chỉ từ 모두 khiến sai; đáp án ② vẫn phải xác nhận lịch thuyết minh cuối tuần."},
+    {"ma_muc":"D5","cau":16,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu C4 sai ở ba dữ kiện độc lập: vải mới/áo cũ, có/không học an toàn, chỉ người lớn/cả trẻ em. Không phương án nào cạnh tranh được với nguồn học từ mẹ ở ②."},
+    {"ma_muc":"D6","cau":16,"quyet_dinh":"chấp nhận","ly_do":"항상 새 천 trái lời dùng quần áo thời nhỏ; bỏ 항상 vẫn sai. Từ tuyệt đối không phải đầu mối duy nhất và ② khớp rõ nguồn truyền dạy."},
+    {"ma_muc":"D6","cau":17,"quyet_dinh":"chấp nhận","ly_do":"언제나 두껍게 là ý đối lập có dụng ý với việc chọn độ dày tùy cách dùng. Thay đổi độ dày mới là nội dung đo; không có căn cứ cho ③."},
+    {"ma_muc":"D6","cau":19,"quyet_dinh":"chấp nhận","ly_do":"모두 없애 버리다 là đề xuất loại trái chua hoàn toàn không được người nam đưa ra. ① mới tóm được lợi ích thử trước để giảm thất vọng, không chỉ nhận diện từ 모두."},
+    {"ma_muc":"D6","cau":19,"quyet_dinh":"chấp nhận","ly_do":"반드시 사게 해야 한다 đưa nghĩa bắt buộc mua không có trong lời người nam; đoạn còn thừa nhận khách có thể chỉ thử. ① được chứng minh bằng lời kết chứ không bởi thiếu từ tuyệt đối."},
+    {"ma_muc":"D6","cau":21,"quyet_dinh":"chấp nhận","ly_do":"모두 xuất hiện ở cả ③ sai và ④ đúng. Phải phân biệt giải pháp kéo xa máy quay với đổi vị trí; từ này không làm lộ đáp án."},
+    {"ma_muc":"J3","cau":22,"quyet_dinh":"chấp nhận","ly_do":"들은 내용과 같은 것을 고르십시오 là câu lệnh thi cố định phải giữ, không phải nội dung lấy từ giáo trình. Đoạn đổi hàng biểu diễn và đáp án thời điểm trước bài thứ hai là nội dung riêng."},
+    {"ma_muc":"D5","cau":23,"quyet_dinh":"chấp nhận","ly_do":"Dù cùng B3, các nhiễu lần lượt là đổi ngày, xin lại thư chưa nhận, và khiếu nại sai tên đồng nghiệp; tất cả khác hành vi hỏi chuyển quyền sử dụng thiệp ở ③."},
+    {"ma_muc":"J3","cau":24,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng chỉ là câu lệnh chuẩn; nội dung hai giấy dùng vào cửa/nhận quà và các mốc thời gian không phải đoạn giáo trình bị chép."},
+    {"ma_muc":"J3","cau":26,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh cố định được phép lặp. Nội dung tận dụng vết nứt gỗ thành cánh chim không bị cảnh báo chứng minh là sao chép."},
+    {"ma_muc":"J3","cau":28,"quyet_dinh":"chấp nhận","ly_do":"Cảnh báo chỉ khớp chỉ dẫn nghe, không khớp hội thoại thay thể thức thi đấu; phải giữ nguyên câu lệnh đúng quy định."},
+    {"ma_muc":"D5","cau":29,"quyet_dinh":"chấp nhận","ly_do":"Cùng B3 nhưng nhiễu là ba nghề khác nhau: lái tàu, sửa bên trong tàu, phục vụ vé; các thao tác kiểm đường ray xác định duy nhất nghề ①."},
+    {"ma_muc":"J3","cau":30,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh đọc hiểu nội dung nghe là mẫu chung bắt buộc. Dữ kiện chụp cùng hướng để so sánh thay đổi của đường ray là nội dung riêng."},
+    {"ma_muc":"J3","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Chỉ câu lệnh chuẩn trùng, không phải bài giảng in bằng đá; không cần viết lại câu lệnh."},
+    {"ma_muc":"J3","cau":36,"quyet_dinh":"chấp nhận","ly_do":"Chỉ dẫn cố định không phải sao chép nội dung. Câu hỏi kiểm thứ tự nhận sách trước quan sát trăng có đủ căn cứ riêng."},
+    {"ma_muc":"D6","cau":38,"quyet_dinh":"chấp nhận","ly_do":"전혀 보지 못한다 phủ định chính lời 박쥐도 눈으로 볼 수 있지만. Đây là lỗi nội dung rõ của nhiễu ②; phương án ① vẫn cần hiểu thời gian âm phản hồi."},
+    {"ma_muc":"J3","cau":38,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh nghe chung là nguyên văn phải giữ; đoạn giải thích định vị bằng âm và phân biệt giác quan không bị chứng minh sao chép."},
+    {"ma_muc":"B5","cau":39,"quyet_dinh":"chấp nhận","ly_do":"활용하고 계시다고요 là lối nhắc lại thông tin đã nghe để xác nhận khi mở phỏng vấn; -다고요 kết hợp kính ngữ 계시다 đúng, phù hợp TOPIK II."},
+    {"ma_muc":"B5","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn với 39: 계시다고요 dùng dẫn lại điều nghe được về khách mời, sau đó hỏi ảnh hưởng tới ôn thi. Không sai kính ngữ hoặc vượt cấp 6."},
+    {"ma_muc":"J3","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Cảnh báo trùng câu lệnh chứ không phải nội dung học bản đồ; câu lệnh chuẩn cần giữ."},
+    {"ma_muc":"J3","cau":42,"quyet_dinh":"chấp nhận","ly_do":"Đây là câu lệnh chuẩn chung. Dữ kiện cảm xúc đi cùng ký ức âm nhạc nằm trong bài giảng riêng, không bị chứng minh sao chép."},
+    {"ma_muc":"J3","cau":45,"quyet_dinh":"chấp nhận","ly_do":"Chỉ dẫn nghe cố định không phải nội dung giáo trình. Lập luận điều kiện ma sát và chuyển động hộp là đối tượng câu hỏi, không có bằng chứng trùng bài."},
+    {"ma_muc":"J3","cau":47,"quyet_dinh":"chấp nhận","ly_do":"Giữ câu lệnh chuẩn; nội dung phân biệt đối thoại sáng tác với ghi chép lịch sử không phải phần bị trùng trong cảnh báo."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"chấp nhận","ly_do":"도구여야 합니다 là 도구 + 이다 + -어야 하다, với 이+어 rút thành 여. Nghĩa phải là công cụ phù hợp lập luận; không phải mẫu vượt TOPIK II."},
+    {"ma_muc":"J3","cau":49,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh cố định được giữ nguyên; đoạn mục tiêu nhỏ và mối liên hệ với mục tiêu cuối là nội dung riêng."},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"chấp nhận","ly_do":"도구여야 합니다 ở đoạn dùng chung là kết cấu danh từ + 이어야 하다 chuẩn, diễn tả điều kiện cần; phù hợp trình độ 3–6 và văn phong bài giảng."}
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

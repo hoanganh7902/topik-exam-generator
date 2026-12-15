@@ -1,0 +1,26 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "runner": "scheduled_runner.py part-check PBT-T2-0065 viet",
+    "tung_nhom": "51-51, 52-52, 53-53, 54-54: đều 0 lỗi, 0 ghi chú ở lần kiểm cuối; mẫu 54 ban đầu 599 ký tự, đã bổ sung câu kết và kiểm lại",
+    "final": "--final: cấu trúc 0 lỗi/0 ghi chú; ngữ pháp 0 CHẶN/0 CẢNH BÁO/0 ghi chú; J1 0 cặp nghi ngờ, so với 57 đề, gồm 3 đề đang soạn song song",
+    "ky_tu_mau": {"53": 227, "54": 637},
+    "cach_dem": "Theo b5_check_structure.py: bỏ xuống dòng và khoảng trắng giáp xuống dòng; giữ dấu cách trong câu và dấu câu",
+    "do_thi_53": "Tròn; 400 người, mỗi người một lựa chọn; 40+30+20+10=100%; tỷ số lớn nhất/nhỏ nhất=4",
+    "tu_ra_soat": "51 và 52 mỗi chỗ có một mẫu và hai biến thể một câu; 51 email chỉ xuất hiện trong hình D; 53 không thêm thông tin ngoài đồ thị; 54 trả lời đủ hiện trạng, vấn đề và biện pháp cho cá nhân/nhà giáo dục; không có phương án, VOICE hay Nhiễu"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư điện tử tuyển người đọc thử kịch bản, góp ý trước khi diễn viên tập; nộp trước ngày sửa",
+    "52": "Não giảm phản ứng với âm thanh lặp ổn định; đổi cao độ/khoảng cách tiếng cảnh báo để thu hút chú ý",
+    "53": "Lý do chọn học nghề: kỹ năng tìm việc, nâng cao năng lực công việc, chuyển nghề, sở thích",
+    "54": "Kiên nhẫn khi học kỹ năng: kỳ vọng kết quả nhanh, nền tảng yếu và nản chí; mục tiêu nhỏ cùng hướng dẫn theo giai đoạn"
+  },
+  "limitations": [
+    "Chỉ tự kiểm phần Viết; chưa giải mù hoặc duyệt bản ngữ độc lập",
+    "Chưa tạo media/PDF, chưa evals, chưa upload hoặc thông báo Telegram",
+    "J1 là phép lọc tương đồng, không thay thế duyệt nội dung độc lập"
+  ],
+  "completed_at": "2026-12-12T00:00:14Z"
+}

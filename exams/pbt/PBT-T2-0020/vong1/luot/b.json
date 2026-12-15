@@ -1,0 +1,36 @@
+{
+ "da_kiem": [55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104],
+ "loi": [
+  {"ma_muc":"A2","cau":69,"muc":"CHẶN","mo_ta":"Có hai đáp án hợp lý. Đáp án (나)-(가)-(라)-(다) nhưng (나)-(가)-(다)-(라) cũng đọc tự nhiên: '물이 끓기 시작하면 불을 줄이고 십 분쯤 더 삶는다. 그러면 껍질이 잘 벗겨지고 달걀 속도 부드럽게 익는다. 다 삶은 달걀은 건져서 바로 찬물에 담가 식힌다.' Còn ở đáp án, (다) '그러면 ... 달걀 속도 부드럽게 익는다' đứng sau bước ngâm nước lạnh lại gượng, vì ngâm nước lạnh làm trứng ngừng chín chứ không làm 'chín mềm'.","sua":"Sửa (다) để chỉ nối được sau (라): ví dụ '그러면 껍질이 잘 벗겨져서 먹기 좋다.' (bỏ ý 'chín mềm'). Hoặc bỏ 그러면 và sửa (라) thành 찬물 rồi (다) '이렇게 하면 껍질이 잘 벗겨진다.' Sau đó kiểm lại nhiễu ③ G3."},
+  {"ma_muc":"A5","cau":86,"muc":"CẢNH BÁO","mo_ta":"Câu cuối '다만 냉장고에서 녹인 고기를 바로 익혀 먹는 경우에는 다시 얼려도 문제가 없다' phi logic: đã nấu để ăn ngay thì không còn việc đông lại, và nó mâu thuẫn với ý các câu trước (đông lại lần hai làm vi khuẩn tăng). Dễ dạy hiểu sai cách bảo quản. Đáp án ② vẫn duy nhất.","sua":"Đổi thành '다만 냉장고에서 녹인 고기라도 푹 익힌 뒤에는 다시 얼려도 문제가 없다.' và giữ nhiễu ④ (어떤 경우에도) là sai, hoặc bỏ hẳn câu cuối và bỏ lý do C6 của ④."},
+  {"ma_muc":"A5","cau":103,"muc":"CẢNH BÁO","mo_ta":"Văn bản gượng và lộ đáp án: '따라서 통로를 만들 때에는 ( ). 평소에 동물이 다니던 길목을 조사하여 그 자리에 통로를 놓고 ... 해야 하기 때문이다.' Câu sau lặp gần nguyên văn đáp án ① và kết thúc bằng '-기 때문이다' tuần hoàn (phải ... vì phải ...), nên thí sinh chỉ cần chép lại.","sua":"Đổi câu sau thành ý bổ sung khác đáp án, ví dụ '입구에 풀과 나무를 심어 숲처럼 이어지게 하는 것도 중요하다.' (không có -기 때문이다)."},
+  {"ma_muc":"B1","cau":85,"muc":"CẢNH BÁO","mo_ta":"'벼루', '먹을 간다', '먹물' là từ chuyên biệt của thư pháp, có thể vượt cấp 3-6 và đòi hỏi kiến thức văn hóa đặc thù, trong câu gắn nhãn 'dễ'. Câu hỏi là liên từ nên không cản việc giải.","sua":"Nếu muốn giữ chủ đề thì đổi '벼루에 물을 붓고 먹을 간다' thành cách nói phổ thông như '먹물을 만든다', hoặc đổi chủ đề sang việc đời sống (pha cà phê đậm nhạt)."},
+  {"ma_muc":"E1","cau":101,"muc":"GHI CHÚ","mo_ta":"'현금 없는 사회를 좋아하는 목소리가 크다' hơi gượng; người bản ngữ nói '반기는/환영하는 목소리'.","sua":"Đổi '좋아하는' thành '반기는'."},
+  {"ma_muc":"J4","cau":85,"muc":"GHI CHÚ","mo_ta":"Trùng chủ đề trong cùng đề: 붓글씨 ở 85 và 91 (và Nghe 35-36), 공유 경제 ở 82 và 89, 재활용 ở 84 và 90. Đáp án đúng liên tiếp: 67-69 đều ④, 70-72 đều ③, 96-98 đều ①.","sua":"Không bắt buộc; nếu sửa thì đổi chủ đề một câu và hoán đáp án."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D6","cau":70,"quyet_dinh":"chấp nhận","ly_do":"'모두' nằm ở phương án sai ②, đáp án đúng ③ không có từ tuyệt đối; ② vốn đã sai rõ theo nghĩa (đối nghĩa với 'tái hiện lại'), không tạo đáp án thứ hai."},
+  {"ma_muc":"D6","cau":74,"quyet_dinh":"chấp nhận","ly_do":"'반드시' ở phương án sai ④ đã sai theo nội dung (đề nghị tắt thông báo, không phản đối quảng cáo); từ tuyệt đối không làm lộ đáp án đúng ①."},
+  {"ma_muc":"D5","cau":76,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu cùng kiểu trái nội dung nhưng mỗi cái trái một chi tiết khác nhau, đều sai xác định được; thuộc mục mềm, không gây hai đáp án."},
+  {"ma_muc":"D6","cau":76,"quyet_dinh":"chấp nhận","ly_do":"'전혀' ở phương án sai ③, sai rõ do trái '하루에 한두 번 창문을 열어'; đáp án đúng ② là cách diễn đạt lại bình thường."},
+  {"ma_muc":"D6","cau":80,"quyet_dinh":"chấp nhận","ly_do":"'누구나' nằm trong đáp án ĐÚNG ③ và chỉ là diễn đạt lại nghĩa của '공개'; không làm lộ đáp án."},
+  {"ma_muc":"D6","cau":86,"quyet_dinh":"chấp nhận","ly_do":"'모두' ở phương án sai ③, sai rõ do trái '없어지지는 않는다'; đáp án đúng ② không dùng từ tuyệt đối. (Câu 86 vẫn bị lỗi khác, xem mục loi.)"},
+  {"ma_muc":"B5","cau":88,"quyet_dinh":"chấp nhận","ly_do":"'~는 쪽' (phía) là cấu trúc thông dụng, hợp cấp 3-6; ngữ pháp trong đoạn không vượt cấp. Mốc cấp 1-2 của gói là sai."},
+  {"ma_muc":"B5","cau":89,"quyet_dinh":"chấp nhận","ly_do":"'이용하는 쪽이' dùng '쪽' bình thường, hợp cấp 3-6."},
+  {"ma_muc":"B5","cau":90,"quyet_dinh":"chấp nhận","ly_do":"'버리는 때를' là định ngữ + danh từ bình thường (cấp 2-3); cảnh báo là nhận dạng nhầm; hợp cấp 3-6."},
+  {"ma_muc":"B5","cau":94,"quyet_dinh":"chấp nhận","ly_do":"'같은 종류여야 한다' (-(이)어야 하다) là ngữ pháp cấp 3, hợp cấp 3-6."},
+  {"ma_muc":"B5","cau":96,"quyet_dinh":"chấp nhận","ly_do":"'-잖니' là lời nói của người cha trong truyện, tự nhiên, không dạy sai; hợp cấp 3-6 (-잖아 là cấp 3)."},
+  {"ma_muc":"B5","cau":96,"quyet_dinh":"chấp nhận","ly_do":"'비어 있는 쪽' (trang trống) dùng '쪽' nghĩa trang/phía, từ thông dụng, hợp cấp 3-6."},
+  {"ma_muc":"B5","cau":96,"quyet_dinh":"chấp nhận","ly_do":"'그 빈 쪽에도' tương tự, không vượt cấp."},
+  {"ma_muc":"B5","cau":97,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn với câu 96: '-잖니' hợp cấp 3-6 trong văn truyện."},
+  {"ma_muc":"B5","cau":97,"quyet_dinh":"chấp nhận","ly_do":"'비어 있는 쪽' không vượt cấp 3-6."},
+  {"ma_muc":"B5","cau":97,"quyet_dinh":"chấp nhận","ly_do":"'그 빈 쪽에도' không vượt cấp 3-6."},
+  {"ma_muc":"B5","cau":98,"quyet_dinh":"chấp nhận","ly_do":"'시간을 줄이는 것이' là nhận dạng nhầm; ngữ pháp bình thường, hợp cấp 3-6."},
+  {"ma_muc":"B5","cau":99,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn với câu 98, cảnh báo nhầm, không vượt cấp 3-6."},
+  {"ma_muc":"B5","cau":102,"quyet_dinh":"chấp nhận","ly_do":"'피하려다' (-(으)려다(가), cấp 4) hợp cấp 3-6."},
+  {"ma_muc":"B5","cau":103,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn, '피하려다' hợp cấp 3-6."},
+  {"ma_muc":"D6","cau":103,"quyet_dinh":"chấp nhận","ly_do":"'모두' ở phương án sai ④, sai rõ do trái '풀과 나무를 심어'; đáp án đúng ① không có từ tuyệt đối."},
+  {"ma_muc":"B5","cau":104,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn, '피하려다' hợp cấp 3-6."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"
+}

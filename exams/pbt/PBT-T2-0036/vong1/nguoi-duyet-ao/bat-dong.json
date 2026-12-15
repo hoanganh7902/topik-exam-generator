@@ -1,0 +1,41 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 62,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 62,
+   "muc": "CHẶN",
+   "mo_ta": "Cụm `선물을 열고 남은 겉 종이` dùng sai khoảng cách chữ và không tự nhiên trong ngữ cảnh giấy gói quà; danh từ ghép phải là `겉종이`, còn cách gọi thông dụng ở đây là `포장지`.",
+   "sua": "Đổi thành `선물을 열고 남은 포장지를 모읍니다` hoặc ít nhất viết đúng `선물을 열고 남은 겉종이를 모읍니다`."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 77,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 77,
+   "muc": "CHẶN",
+   "mo_ta": "Cụm `전기 소리가 아니라` là lựa chọn từ sai khi đối lập tiếng chuông điện tử với tiếng chuông cơ học; người bản ngữ nói `전자음이 아니라`.",
+   "sua": "Đổi câu thành `전자음이 아니라 줄에 연결된 작은 종이 흔들리는 소리였다` và kiểm tra lại chi tiết bấm chuông có phù hợp với cơ chế nối dây hay không."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 88,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 88,
+   "muc": "CHẶN",
+   "mo_ta": "Cụm `벽에서 떼어 낸 사진처럼` có nghĩa là bức ảnh được lấy khỏi bức tường, không phải bức ảnh chụp màu tường; quan hệ nghĩa sai và làm câu rất gượng.",
+   "sua": "Đổi thành `벽을 찍은 사진처럼 그대로 남지 않기 때문이다`."
+  }
+ }
+]

@@ -1,0 +1,40 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54],
+  "loi": [
+    {
+      "ma_muc": "A3",
+      "cau": 28,
+      "muc": "CHẶN",
+      "mo_ta": "Hai đáp án đúng. Bài nghe: 남자 nói '다음 달 첫째 주 화요일 오후예요. 발표 전에 신입 사원들과 같이 점심도 먹을 거예요.' Phương án ③ '신입 사원들과 점심을 먹은 뒤에 발표를 한다' khớp đúng nội dung này (ăn trưa trước buổi trình bày), nên đúng cùng với đáp án khai báo ④ '남자가 발표 자료를 같이 만들어 줄 것이다'. Dòng Nhiễu cũng ghi nhầm ③ là C8 'đảo mạch thời gian' trong khi thứ tự ở ③ trùng với bài nghe.",
+      "sua": "Đổi phương án ③ thành sai rõ, ví dụ '발표를 한 뒤에 신입 사원들과 점심을 먹는다' (đảo thứ tự thật) và giữ nhãn C8; hoặc đổi thành '발표는 오전에 한다' (C5 đổi thời gian). Giữ ④ là đáp án."
+    },
+    {
+      "ma_muc": "G7",
+      "cau": 15,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Câu mở bài nghe '한 시는 다음 달부터 초등학교 앞 도로에...': 'tên thành phố hư cấu + 시는' khi chỉ nghe rất dễ bị nghe thành '한 시' (một giờ), người nghe không có chữ in sẽ không hiểu chủ ngữ câu đầu dù không tạo đáp án thứ hai.",
+      "sua": "Đổi mở đầu thành '시에서는 다음 달부터...' hoặc 'ㅇㅇ시청은 다음 달부터...' (không dùng tên thành phố một âm tiết đồng âm với giờ), hoặc 'ㅇㅇ시에서는' có tên hai âm tiết hư cấu."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'과정' là danh từ chung rất thường gặp (푸는 과정, 학습 과정, 자라는 과정), xuất hiện trong ba ngữ cảnh khác hẳn nhau ở các nhóm khác nhau; không lộ đáp án và không tạo trùng khuôn nội dung. B4 là mục về đa dạng từ khóa, không phải lỗi cứng."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 3,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu 3 là câu chọn đồ thị, không có phương án chữ nên không cần dòng 'Nhiễu:'; chiến lược nhiễu (J5, đảo số liệu) đã ghi đủ trong khối [HÌNH] cho ①③④. Cả ba đồ thị sai đều sai rõ so với lời đọc (40/30/20/10), đáp án ② duy nhất. D5 là mục mềm."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 47,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba nhiễu đều là phát biểu trái nội dung rõ ràng với bài nghe, mỗi cái trái một chi tiết khác nhau (nguồn người dùng xe, tiện cho người đi bộ, việc điều tra), không có phương án nào bảo vệ được; chỉ trùng nhãn C3. D5 là mục mềm, không đáng sửa nếu có nguy cơ tạo hai đáp án."
+    }
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

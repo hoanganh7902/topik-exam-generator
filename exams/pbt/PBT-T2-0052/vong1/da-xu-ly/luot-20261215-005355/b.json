@@ -1,0 +1,63 @@
+{
+  "da_kiem": [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104],
+  "loi": [
+    {
+      "ma_muc": "A10",
+      "cau": 97,
+      "muc": "CHẶN",
+      "mo_ta": "Đáp án ① khẳng định `청년은 예전에 받은 시계를 다른 도시에서 일하며 고쳤다`, nhưng thân bài chỉ nói anh ấy lấy chiếc đồng hồ cũ từng được tặng ra và `그동안 다른 도시에서 일하며 틈틈이 시계를 고쳤다`. Câu sau có thể chỉ hoạt động sửa đồng hồ nói chung; văn bản không xác định trực tiếp chiếc đồng hồ cũ đó đã được sửa trong thời gian làm việc ở thành phố khác.",
+      "sua": "Đổi phương án ① thành `청년은 다른 도시에서 일하면서도 틈틈이 시계를 고쳤다.` để khớp trực tiếp với thông tin trong bài và vẫn giữ đáp án ① duy nhất."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "D6",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`모두` xuất hiện ở cả phương án đúng ③ (`두 달 모두`) và nhiễu ④ (`네 종류 ... 모두`), nên không tạo dấu hiệu riêng để đoán đáp án. Đáp án ③ được xác định bằng số liệu 30/45 thấp nhất ở cả hai tháng."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 83,
+      "quyet_dinh": "sửa",
+      "ly_do": "`모두의 기준이 하나로 통일된다` dùng khẳng định tuyệt đối và làm nhiễu ③ bị loại quá nhanh. Có thể đổi thành `사람들의 기준이 저절로 같아진다` để vẫn sai rõ theo nội dung nhưng không dựa vào `모두`."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 84,
+      "quyet_dinh": "sửa",
+      "ly_do": "`누구나` tạo dấu hiệu tuyệt đối không cần thiết trong nhiễu ④. Đổi thành `얼마나 쉽게 만들 수 있는가이다` vẫn là tiêu chí sai so với mục đích giải thích của mô hình và tự nhiên hơn trong bộ phương án."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 85,
+      "quyet_dinh": "sửa",
+      "ly_do": "Phương án ② `지금의 식물을 모두 없애야 한다` vừa tuyệt đối vừa phi lý rõ, nên chất lượng nhiễu thấp. Đổi thành `한 장소에서 더 많은 꽃가루를 모아야 한다` sẽ vẫn sai vì bài yêu cầu so sánh nhiều địa điểm, nhưng hợp lý hơn để người thi phải đọc nội dung."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 97,
+      "quyet_dinh": "sửa",
+      "ly_do": "`모두` trong nhiễu ③ không cần thiết và làm phương án dễ bị loại. Có thể đổi thành `청년은 가게에 남은 시계를 가져가려고 찾아왔다` để giữ đúng ý nhiễu về mục đích đến cửa hàng mà không dùng từ tuyệt đối."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 98,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`( )에 들어갈 말로 가장 알맞은 것을 고르십시오` là câu lệnh chuẩn bắt buộc của dạng câu TOPIK, không phải nội dung sáng tạo được chép từ giáo trình. Đổi câu lệnh sẽ làm lệch khuôn đề mà không giảm rủi ro bản quyền thực chất."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 101,
+      "quyet_dinh": "sửa",
+      "ly_do": "`모두 알 수 있다` là khẳng định tuyệt đối khiến nhiễu ② lộ hơn cần thiết. Đổi thành `찬성자의 수를 적어 두면 동의 조건의 차이도 알 수 있다` vẫn sai rõ vì số người không cho biết điều kiện đồng ý, nhưng không dựa vào từ tuyệt đối."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 103,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây cũng là câu lệnh chuẩn của dạng điền chỗ trống trong TOPIK, không phải phần nội dung có tính sáng tạo của giáo trình. Giữ nguyên là phù hợp chuẩn đề."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

@@ -1,0 +1,31 @@
+{
+  "part": "nghe-b",
+  "da_soan": "Nghe câu 31-50, 10 nhóm (31-32 ... 49-50), đáp án đúng đúng khung.tsv",
+  "checks": {
+    "b5_check_structure (nghe:31-50)": "0 lỗi; 4 ghi chú từ ngoài kho (단단, 이곳, 불순) trong giới hạn",
+    "b5_check_extra": "0 CHẶN thật; CHẶN C6 (thiếu câu 1-30) là do bản tạm chỉ chứa phần nghe-b; còn cảnh báo J3 (câu lệnh 들은 내용과 같은 것을 trùng giáo trình, bắt buộc theo design-guide), B4 từ khóa '시간' còn ở 2 câu đã ở ngưỡng, F1 '총' (nghĩa 'tổng', không nhạy cảm)",
+    "b5_check_grammar": "0 CHẶN, 0 cảnh báo",
+    "b1_da_dung kiem": "Không có đáp án trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ J1 (so với 52 đề, có 4 đề đang soạn song song)",
+    "b5_check_mo_ho": "Không có lỗi (phần không có câu sắp xếp/chèn)",
+    "do_dai": "Đếm bằng b5_check_structure, nằm trong khoảng design-guide và khớp mức khó khung (không còn ghi chú lệch)"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31-32": "tranh luận: dùng nhà kho trống làm không gian làm việc thủ công cho thợ địa phương và dân (nghề thủ công vùng, xã hội)",
+    "33-34": "bài giảng: giấc ngủ của thanh thiếu niên và giờ vào học (giáo dục, sức khỏe)",
+    "35-36": "lời chào chính thức: khai mạc giải chạy cộng đồng (thể thao)",
+    "37-38": "giáo dưỡng: giờ ăn tối muộn (giấc ăn)",
+    "39-40": "đối thoại chuyên đề: tiền tệ địa phương (kinh tế)",
+    "41-42": "bài giảng: học lặp lại ngắt quãng (khoa học học tập)",
+    "43-44": "phim tài liệu: kiến và hạt giống trong rừng (sinh học rừng)",
+    "45-46": "bài giảng: thay đổi phép lịch sự khi vỗ tay ở buổi hòa nhạc (văn hóa)",
+    "47-48": "đối thoại chuyên đề: rừng nhỏ đô thị và chi phí quản lý (xã hội, môi trường)",
+    "49-50": "bài giảng: làm muối ở ruộng muối (nghề thủ công vùng, khoa học)"
+  },
+  "limitations": [
+    "Chưa nghe lại audio, chưa chạy evals; chưa kiểm tra chéo với các phần nghe-a, doc, viet của cùng đề (b5_check_chu_de chạy khi gộp).",
+    "Chưa có người giải độc lập từng câu; tự thử từng nhiễu, mỗi nhiễu đều có lý do sai ghi trong dòng Nhiễu.",
+    "Từ ngoài kho còn lại: 단단(하다), 이곳, 불순 ở lời thoại (không nằm ở phương án)."
+  ]
+}

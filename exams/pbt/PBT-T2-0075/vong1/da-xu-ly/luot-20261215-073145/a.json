@@ -1,0 +1,32 @@
+{
+  "da_kiem": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54],
+  "loi": [],
+  "quyet_dinh": [
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"상황 ở câu 21 là tình huống lối thoát bị chặn, câu 30 là điều kiện của người chăm vườn, câu 50 là tình huống giao tiếp minh họa. Đây là từ khái quát chung, không phải cùng nội dung hoặc một từ khóa giúp đoán đáp án ở ba câu."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"자신 ở câu 19, 32, 49 chỉ là đại từ phản thân: tốc độ hợp bản thân, giải thích ý kiến của mình, hành vi mình có thể thay đổi. Ba đáp án dựa vào ba quan hệ nghĩa khác nhau; đại từ không mang thông tin phân biệt đáp án."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"한계 ở câu 85 nói giới hạn tri thức của chuyên gia, câu 90 nói giới hạn khả năng nhận lời giúp đỡ, câu 102 nói giới hạn của dự báo khi điều kiện thay đổi. Đã đối chiếu các đáp án và ngữ cảnh; không lặp cùng nội dung đo hay cùng thông tin cần suy ra."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"함께 ở câu 76 mô tả nhiều con kiến xuất hiện, câu 89 là ghi nhận cả đóng góp ít thấy, câu 99 là xét cả ngữ cảnh. Đây là phó từ liên kết thông dụng, không phải từ khóa nội dung chung giữa các đáp án."},
+    {"ma_muc":"D5","cau":3,"quyet_dinh":"chấp nhận","ly_do":"Câu chọn bảng số liệu có ba nhiễu đổi số hợp lệ: ① đổi vải với cao su, ③ đổi cao su với da, ④ đổi tỷ lệ vải và da. Mỗi bảng sai xác định được so với 50–30–20; chỉ ② khớp. Cùng nhãn J5 là góp ý hình thức mềm, không tạo đáp án thứ hai."},
+    {"ma_muc":"G3","cau":3,"quyet_dinh":"chấp nhận","ly_do":"오십 명 là cách đọc số Hán Hàn chấp nhận được khi công bố thống kê số người. Không có quy tắc cấm tuyệt đối số Hán Hàn trước 명; ở đây nghĩa là 50 và khớp bảng, không gây nghe nhầm sang số khác."},
+    {"ma_muc":"G3","cau":3,"quyet_dinh":"chấp nhận","ly_do":"삼십 명 trong thông báo kết quả khảo sát đọc tự nhiên theo lối thống kê, biểu thị đúng 30 người chọn cao su; không bắt buộc đổi thành 서른 명 trong văn cảnh này."},
+    {"ma_muc":"G3","cau":3,"quyet_dinh":"chấp nhận","ly_do":"이십 명 là cách đọc thống kê hiểu rõ là 20 người còn lại chọn da, khớp tổng 100. 스무 명 cũng có thể dùng, nhưng 이십 명 không phải lỗi ngữ pháp hoặc sai số liệu."},
+    {"ma_muc":"D6","cau":25,"quyet_dinh":"chấp nhận","ly_do":"누구나 쓰기 쉽게 là đề xuất thiết kế máy dễ dùng, không tự thân phi lý hay sai vì tuyệt đối hóa. ① sai vì người nam bàn cách khảo sát kết hợp số đo và trải nghiệm, không đề xuất thiết kế máy. Chỉ nhìn 누구나 không loại được đáp án bằng mẹo."},
+    {"ma_muc":"D6","cau":26,"quyet_dinh":"chấp nhận","ly_do":"③ khẳng định tất yếu giữa ồn ban ngày và ban đêm trong khi lời nghe nêu thời điểm tạo khác biệt và ví dụ ngày yên, rạng sáng ồn. 반드시 phù hợp chức năng nhiễu khái quát sai; ④ có bằng chứng trực tiếp riêng, không cần dựa mẹo từ tuyệt đối."},
+    {"ma_muc":"B5","cau":31,"quyet_dinh":"chấp nhận","ly_do":"개인이 알아서 하도록 두면 dùng -도록 두다 với nghĩa để cá nhân tự lo. Cấu trúc mục đích/kết quả với 두다 đúng và phổ thông trong phạm vi TOPIK II, không vượt cấp 6."},
+    {"ma_muc":"B5","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Đoạn chung dùng 알아서 하도록 두면 đúng nghĩa để tự xử lý, có thể hiểu từ -도록 và 두다 thông dụng; không phải mẫu sai hoặc cấu trúc vượt TOPIK II."},
+    {"ma_muc":"J3","cau":34,"quyet_dinh":"chấp nhận","ly_do":"들은 내용과 같은 것을 고르십시오. là câu lệnh thi chuẩn phải giữ nguyên. Đoạn về sự thay đổi chuẩn đo và bốn phương án là nội dung riêng; trùng câu lệnh không phải sao chép ngữ liệu giáo trình."},
+    {"ma_muc":"J3","cau":36,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi bị trùng chỉ là câu lệnh chuẩn chọn nội dung đúng; không phải nội dung lời chào đầu khóa khắc gỗ hoặc phương án. Giữ nguyên câu lệnh theo quy định dự án."},
+    {"ma_muc":"D6","cau":37,"quyet_dinh":"chấp nhận","ly_do":"④ sai vì bài nói màu cánh giúp sinh tồn, không đề nghị bỏ lá khô để bảo vệ bướm. 모두 không phải lý do duy nhất để loại; bỏ 모두 vẫn không có căn cứ cho chủ trương dọn lá. Đáp án ② bao quát ý chính."},
+    {"ma_muc":"J3","cau":38,"quyet_dinh":"chấp nhận","ly_do":"Trùng 들은 내용과 같은 것을 고르십시오. là trùng câu lệnh cố định. Đoạn bướm gập cánh giống lá khô và câu hỏi chi tiết không phải chuỗi bị báo sao chép."},
+    {"ma_muc":"J3","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chọn nội dung khớp bắt buộc dùng chuẩn này. Cảnh báo không chỉ ra trùng ngữ liệu về cách nghe tiếng chim hoặc cân mức âm, nên không có lỗi J3 cần sửa."},
+    {"ma_muc":"D6","cau":41,"quyet_dinh":"chấp nhận","ly_do":"③ biến một tín hiệu mùi thành tín hiệu luôn quan trọng nhất, trái kết luận vai trò thông tin thay đổi theo chặng. 언제나 tạo nội dung nhiễu rõ ràng, không phải dấu hiệu hình thức duy nhất; ① và ④ cũng sai theo nội dung riêng."},
+    {"ma_muc":"J3","cau":42,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng là câu lệnh tiêu chuẩn, không phải kiến thức về các tín hiệu định hướng. Không diễn đạt lại câu lệnh vốn phải giữ nguyên."},
+    {"ma_muc":"B5","cau":45,"quyet_dinh":"chấp nhận","ly_do":"표면을 깨뜨리지 않도록 놓아야 한다 dùng -지 않도록 để nêu cách đặt sao cho không phá bề mặt. 놓다 là động từ thông thường, ghép đúng nghĩa và ngữ pháp trong trình độ TOPIK II."},
+    {"ma_muc":"J3","cau":45,"quyet_dinh":"chấp nhận","ly_do":"Cảnh báo trùng câu lệnh 들은 내용과 같은 것을 고르십시오. Không có bằng chứng trùng nội dung thí nghiệm kim; giữ câu lệnh chuẩn theo mục 7 chung.md."},
+    {"ma_muc":"J3","cau":47,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chung chọn nội dung đúng không phải ngữ liệu cần chống sao chép. Hội thoại bảo tồn đặc điểm điệu múa có câu hỏi và đáp án cụ thể riêng."},
+    {"ma_muc":"B5","cau":48,"quyet_dinh":"chấp nhận","ly_do":"지키려 한다 là dạng rút gọn đúng và phổ biến của 지키려고 한다, nghĩa là có ý giữ gìn; phù hợp văn viết phương án thái độ và nằm trong TOPIK II."},
+    {"ma_muc":"D6","cau":48,"quyet_dinh":"chấp nhận","ly_do":"③ sai cả ở 위험하다 lẫn 논의 자체를 거부한다: người nam không coi mọi thử nghiệm là nguy hiểm và đang đề nghị thảo luận. 모두 nhấn mạnh một quan điểm bị bác chứ không là đầu mối hình thức duy nhất; chỉ ④ phù hợp thái độ thận trọng nhưng chấp nhận thử mới."},
+    {"ma_muc":"J3","cau":49,"quyet_dinh":"chấp nhận","ly_do":"Trùng duy nhất câu lệnh chuẩn chọn nội dung khớp. Không phải trùng lập luận về lời xin lỗi hoặc hành vi khả thi, vì vậy không sửa câu lệnh."}
+  ],
+  "ket_luan": "đạt"
+}

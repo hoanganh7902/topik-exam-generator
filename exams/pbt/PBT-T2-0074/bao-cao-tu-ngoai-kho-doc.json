@@ -1,0 +1,583 @@
+{
+  "checked_at": "2026-12-15T06:25:49+07:00",
+  "source": "vocab/krdict_han_viet.jsonl",
+  "checked": 35,
+  "unmatched": [],
+  "evidence": [
+    {
+      "cau": 57,
+      "tu_tieng_Han": "엉뚱하다",
+      "id": "73904",
+      "sense_id": "3",
+      "nghia_tieng_Han": "사람이나 물건, 일 등이 현재의 일과 관계가 없다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "không liên quan",
+          "giai_nghia": "Con người, đồ vật hay việc... không có liên quan đến việc hiện tại."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73904",
+      "xu_ly": "giữ; máy trả gốc 엉뚱"
+    },
+    {
+      "cau": 59,
+      "tu_tieng_Han": "깔다",
+      "id": "32553",
+      "sense_id": "1",
+      "nghia_tieng_Han": "바닥에 펴 놓다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "trải",
+          "giai_nghia": "Mở ra đặt xuống mặt sàn."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32553",
+      "xu_ly": "giữ"
+    },
+    {
+      "cau": 60,
+      "tu_tieng_Han": "커튼",
+      "id": "72166",
+      "sense_id": "1",
+      "nghia_tieng_Han": "창이나 문을 가릴 수 있도록 그 위에 매달아 길게 늘어뜨린 천.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "rèm ",
+          "giai_nghia": "Miếng vải được treo dài từ trên xuống nhằm che cửa sổ hay cửa ra vào."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72166",
+      "xu_ly": "giữ trong hình; bỏ phương án ngoài kho"
+    },
+    {
+      "cau": 61,
+      "tu_tieng_Han": "찻잎",
+      "id": "78771",
+      "sense_id": "1",
+      "nghia_tieng_Han": "물을 부어 차를 우려 마실 수 있는 잎.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "lá chè, lá trà",
+          "giai_nghia": "Lá có thể uống được bằng cách đổ nước vào ngâm trà."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78771",
+      "xu_ly": "giữ"
+    },
+    {
+      "cau": 65,
+      "tu_tieng_Han": "쓰임",
+      "id": "600476",
+      "sense_id": "1",
+      "nghia_tieng_Han": "재료나 도구, 수단이 실제로 사용되는 곳. 또는 그 용도.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "sự sử dụng",
+          "giai_nghia": "Vật liệu, công cụ và phương tiện thực sự được sử dụng. Hoặc là mục đích sử dụng."
+        }
+      ],
+      "cap_krdict": "없음",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476",
+      "xu_ly": "giữ trong đoạn; phương án đổi sang 사용 방법"
+    },
+    {
+      "cau": 65,
+      "tu_tieng_Han": "이곳",
+      "id": "71130",
+      "sense_id": "2",
+      "nghia_tieng_Han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "nơi này",
+          "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+        }
+      ],
+      "cap_krdict": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+      "xu_ly": "giữ"
+    },
+    {
+      "cau": 68,
+      "tu_tieng_Han": "실",
+      "id": "14079",
+      "sense_id": "1",
+      "nghia_tieng_Han": "바느질을 하거나 옷감을 짜는 데 쓰려고 솜이나 털 등을 가늘고 길게 꼬아 만든 것.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "chỉ",
+          "giai_nghia": "Cái được làm bằng cách xe mảnh và dài bông hay lông để dùng vào việc may vá hay dệt vải."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14079",
+      "xu_ly": "giữ: 실+로 là bằng sợi chỉ, không phải trạng từ 실로"
+    },
+    {
+      "cau": 68,
+      "tu_tieng_Han": "실로",
+      "id": "14081",
+      "sense_id": "1",
+      "nghia_tieng_Han": "진짜로.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "thật ra",
+          "giai_nghia": "Thật sự."
+        }
+      ],
+      "cap_krdict": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14081",
+      "xu_ly": "không dùng nghĩa trạng từ này; máy phân tích nhầm 실+로"
+    },
+    {
+      "cau": 69,
+      "tu_tieng_Han": "당기다",
+      "id": "61381",
+      "sense_id": "1",
+      "nghia_tieng_Han": "무엇을 잡아 자기 쪽으로 가까이 오게 하다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "kéo ",
+          "giai_nghia": "Nắm cái gì đó và làm cho đến gần phía mình."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381",
+      "xu_ly": "giữ nghĩa kéo khóa, không dùng nghĩa thèm ăn"
+    },
+    {
+      "cau": 70,
+      "tu_tieng_Han": "나뭇잎",
+      "id": "38858",
+      "sense_id": "1",
+      "nghia_tieng_Han": "나무의 줄기나 가지에 달린 잎.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "lá cây",
+          "giai_nghia": "Những lá mọc ra từ thân hay cành cây."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38858",
+      "xu_ly": "giữ"
+    },
+    {
+      "cau": 70,
+      "tu_tieng_Han": "뼈대",
+      "id": "62106",
+      "sense_id": "2",
+      "nghia_tieng_Han": "건물 등을 짓는 데 기본이 되는 구조.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "sườn, khung",
+          "giai_nghia": "Cấu trúc cơ bản khi xây dựng tòa nhà..."
+        }
+      ],
+      "cap_krdict": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62106",
+      "xu_ly": "giữ cách ví von kết cấu khung đỡ của lá"
+    },
+    {
+      "cau": 70,
+      "tu_tieng_Han": "접히다",
+      "id": "77497",
+      "sense_id": "1",
+      "nghia_tieng_Han": "천이나 종이 등이 꺾여서 겹쳐지다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "được gấp, bị gập",
+          "giai_nghia": "Vải hay giấy được xếp lại thành lớp."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77497",
+      "xu_ly": "giữ nghĩa bị gập"
+    },
+    {
+      "cau": 75,
+      "tu_tieng_Han": "똑바르다",
+      "id": "53089",
+      "sense_id": "1",
+      "nghia_tieng_Han": "어느 쪽으로도 기울지 않고 곧다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "thẳng tắp, ngay ngắn",
+          "giai_nghia": "Thẳng đứng và không nghiêng về phía nào cả."
+        }
+      ],
+      "cap_krdict": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=53089",
+      "xu_ly": "giữ nghĩa đường thẳng"
+    },
+    {
+      "cau": 77,
+      "tu_tieng_Han": "멋쩍다",
+      "id": "54989",
+      "sense_id": "2",
+      "nghia_tieng_Han": "어색하고 쑥스럽다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "ngượng",
+          "giai_nghia": "Không tự nhiên và ngại ngùng."
+        }
+      ],
+      "cap_krdict": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54989",
+      "xu_ly": "giữ nghĩa ngượng, không dùng nghĩa vô duyên"
+    },
+    {
+      "cau": 59,
+      "tu_tieng_Han": "깔개",
+      "id": "38438",
+      "sense_id": "1",
+      "nghia_tieng_Han": "앉거나 눕기 위해 바닥에 까는 얇고 넓적한 물건.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "chiếu",
+          "giai_nghia": "Vật mỏng và rộng, được trải trên sàn nhà để nằm hoặc ngồi."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38438",
+      "xu_ly": "đã bỏ phương án; nghĩa từ điển thiên về chiếu ngồi/nằm"
+    },
+    {
+      "cau": 60,
+      "tu_tieng_Han": "집게",
+      "id": "78369",
+      "sense_id": "1",
+      "nghia_tieng_Han": "물건을 집는 데 쓰며 끝이 두 가닥으로 갈라진 도구.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "kìm, kẹp",
+          "giai_nghia": "Dụng cụ có phần cuối được chia làm hai thanh dùng để gắp đồ vật."
+        }
+      ],
+      "cap_krdict": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78369",
+      "xu_ly": "đã bỏ phương án; thay 고정 도구 trong kho"
+    },
+    {
+      "cau": 61,
+      "tu_tieng_Han": "거름",
+      "id": "26794",
+      "sense_id": "1",
+      "nghia_tieng_Han": "식물이 잘 자라도록 땅에 뿌리거나 섞는 물질.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "phân bón",
+          "giai_nghia": "Chất tan trong đất hoặc được rải xuống đất để cho thực vật lớn nhanh."
+        }
+      ],
+      "cap_krdict": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26794",
+      "xu_ly": "đã bỏ; nghĩa phân bón không phải dụng cụ lọc, máy tách sai 거름망"
+    },
+    {
+      "cau": 61,
+      "tu_tieng_Han": "거름망",
+      "id": "26796",
+      "sense_id": "1",
+      "nghia_tieng_Han": "찌꺼기나 건더기가 있는 액체에서 물만 빼고 찌꺼기를 걸러 내는 그물.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "cái rây, cái lưới",
+          "giai_nghia": "Cái lưới dùng để gạn phần cặn bã trong chất lỏng có cặn bã ra và lấy nước."
+        }
+      ],
+      "cap_krdict": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26796",
+      "xu_ly": "đã bỏ phương án; thay 차 도구 trong kho"
+    },
+    {
+      "cau": 61,
+      "tu_tieng_Han": "찻잔",
+      "id": "71798",
+      "sense_id": "1",
+      "nghia_tieng_Han": "차를 따라 마시는 잔.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "tách trà, chén trà",
+          "giai_nghia": "Tách để rót trà vào và uống."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71798",
+      "xu_ly": "đã bỏ phương án; thay 물병"
+    },
+    {
+      "cau": 60,
+      "tu_tieng_Han": "방석",
+      "id": "57929",
+      "sense_id": "1",
+      "nghia_tieng_Han": "방바닥, 의자, 소파 등에 앉을 때에 엉덩이 아래에 깔고 앉는 네모지거나 둥근 모양의 깔개.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "cái đệm ngồi, cái đệm ghế, tấm nệm ghế",
+          "giai_nghia": "Tấm trải hình tròn hoặc hình vuông trải xuống dưới mông khi ngồi trên sàn, ghế, ghế sô pha v.v...."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57929",
+      "xu_ly": "đã bỏ phương án; thay 의자"
+    },
+    {
+      "cau": 66,
+      "tu_tieng_Han": "첫날",
+      "id": "72056",
+      "sense_id": "1",
+      "nghia_tieng_Han": "어떤 일이 처음으로 시작되는 날.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "ngày đầu tiên, hôm đầu tiên",
+          "giai_nghia": "Ngày mà việc nào đó được bắt đầu lần đầu tiên."
+        }
+      ],
+      "cap_krdict": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72056",
+      "xu_ly": "đã bỏ trong phương án; thay 첫 수업"
+    },
+    {
+      "cau": 79,
+      "tu_tieng_Han": "등수",
+      "id": "49102",
+      "sense_id": "1",
+      "nghia_tieng_Han": "등급에 따라 정한 차례를 나타내는 숫자.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "số thứ tự",
+          "giai_nghia": "Con số thể hiện thứ tự đã định theo cấp bậc."
+        }
+      ],
+      "cap_krdict": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=49102",
+      "xu_ly": "đã bỏ phương án; thay 순위"
+    },
+    {
+      "cau": 77,
+      "tu_tieng_Han": "억울하다",
+      "id": "15095",
+      "sense_id": "1",
+      "nghia_tieng_Han": "잘못한 것도 없이 피해를 입어 속이 상하고 답답하다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "uất ức, oan ức",
+          "giai_nghia": "Đau lòng và bực bội vì không có gì sai mà phải chịu thiệt hại."
+        }
+      ],
+      "cap_krdict": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15095",
+      "xu_ly": "đã bỏ phương án; thay 자랑스럽다"
+    },
+    {
+      "tu_tieng_Han": "그을음",
+      "id": "33690",
+      "sense_id": "1",
+      "nghia_tieng_Han": "어떤 것이 불에 탈 때 연기에 섞여 나오는 검은 가루.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "bồ hóng",
+          "giai_nghia": "Bụi mịn đen do khói của một cái gì đó bị cháy."
+        }
+      ],
+      "grade_KRDICT": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33690",
+      "cau": [
+        87
+      ]
+    },
+    {
+      "tu_tieng_Han": "낡다",
+      "id": "36846",
+      "sense_id": "1",
+      "nghia_tieng_Han": "물건이 오래되어 허름하다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "cũ",
+          "giai_nghia": "Đồ vật lâu ngày sờn."
+        }
+      ],
+      "grade_KRDICT": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+      "cau": [
+        96,
+        97
+      ]
+    },
+    {
+      "tu_tieng_Han": "먹지",
+      "id": "54828",
+      "sense_id": "1",
+      "nghia_tieng_Han": "아래위로 종이를 대고 눌러 써서 복사를 하도록 만든 검은 칠을 묻힌 종이.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "giấy cacbon, giấy than",
+          "giai_nghia": "Loại giấy nhuộm mực được làm ra dùng để giữa một lớp giấy ở trên và ở dưới để khi viết lên thì có thể copy."
+        }
+      ],
+      "grade_KRDICT": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54828",
+      "cau": [
+        88
+      ]
+    },
+    {
+      "tu_tieng_Han": "멀쩡하다",
+      "id": "54972",
+      "sense_id": "1",
+      "nghia_tieng_Han": "흠이나 다친 곳 등이 없고 아주 온전하다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "lành lặn, nguyên vẹn",
+          "giai_nghia": "Rất ổn thỏa không có khiếm khuyết hay vết trầy xước nào."
+        }
+      ],
+      "grade_KRDICT": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54972",
+      "cau": [
+        86
+      ]
+    },
+    {
+      "tu_tieng_Han": "심지",
+      "id": "66192",
+      "sense_id": "1",
+      "nghia_tieng_Han": "초나 등잔 등에 불을 붙이기 위해 꼬아서 꽂은 실이나 헝겊.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "bấc, tim (đèn, nến)",
+          "giai_nghia": "Sợi chỉ hay miếng vải được quấn lại và gắn vào nến hoặc đèn... để thắp lửa."
+        }
+      ],
+      "grade_KRDICT": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66192",
+      "cau": [
+        87
+      ]
+    },
+    {
+      "tu_tieng_Han": "오래가다",
+      "id": "68087",
+      "sense_id": "1",
+      "nghia_tieng_Han": "상태나 현상이 긴 시간 동안 계속되다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "lâu, bền, dai ",
+          "giai_nghia": "Tình trạng hay hiện tượng được tiếp tục trong thời gian dài. "
+        }
+      ],
+      "grade_KRDICT": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=68087",
+      "cau": [
+        91
+      ]
+    },
+    {
+      "tu_tieng_Han": "외투",
+      "id": "69157",
+      "sense_id": "1",
+      "nghia_tieng_Han": "점퍼나 코트처럼 추위를 막기 위해 겉에 입는 옷.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "áo khoác ngoài ",
+          "giai_nghia": "Áo mặc bên ngoài để ngăn gió lạnh như áo khoác hay áo choàng. "
+        }
+      ],
+      "grade_KRDICT": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69157",
+      "cau": [
+        96,
+        97
+      ]
+    },
+    {
+      "tu_tieng_Han": "위안",
+      "id": "69702",
+      "sense_id": "1",
+      "nghia_tieng_Han": "위로하여 마음을 편하게 함. 또는 위로하여 마음을 편하게 해 주는 대상.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "sự giải khuây, sự khuây khoả",
+          "giai_nghia": "Việc an ủi và làm cho tâm trạng thoải mái. Hoặc là đối tượng an ủi và làm tâm trạng thoải mái."
+        }
+      ],
+      "grade_KRDICT": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69702",
+      "cau": [
+        95
+      ]
+    },
+    {
+      "tu_tieng_Han": "윗부분",
+      "id": "69591",
+      "sense_id": "1",
+      "nghia_tieng_Han": "전체 중에서 위에 해당하는 부분.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "phần trên",
+          "giai_nghia": "Bộ phận thuộc về phía trên trong số tổng thể."
+        }
+      ],
+      "grade_KRDICT": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69591",
+      "cau": [
+        94
+      ]
+    },
+    {
+      "tu_tieng_Han": "첫날",
+      "id": "72056",
+      "sense_id": "1",
+      "nghia_tieng_Han": "어떤 일이 처음으로 시작되는 날.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "ngày đầu tiên, hôm đầu tiên",
+          "giai_nghia": "Ngày mà việc nào đó được bắt đầu lần đầu tiên."
+        }
+      ],
+      "grade_KRDICT": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72056",
+      "cau": [
+        85
+      ]
+    },
+    {
+      "tu_tieng_Han": "판화",
+      "id": "82868",
+      "sense_id": "1",
+      "nghia_tieng_Han": "나무, 금속, 돌로 된 판에 그림을 새기고 색을 칠한 뒤에, 종이나 천을 대고 찍어 낸 그림.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "tranh khắc",
+          "giai_nghia": "Bức tranh được làm từ bản khắc bằng gỗ, kim loại hay đá được khắc tranh lên đó sau đó bôi màu và in lên giấy hay vải."
+        }
+      ],
+      "grade_KRDICT": "고급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82868",
+      "cau": [
+        81
+      ]
+    },
+    {
+      "tu_tieng_Han": "회색",
+      "id": "73242",
+      "sense_id": "1",
+      "nghia_tieng_Han": "검은색과 흰색의 중간색으로, 재의 빛깔과 같은 색.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "màu xám tro",
+          "giai_nghia": "Màu giữa đen và trắng, giống như màu tro."
+        }
+      ],
+      "grade_KRDICT": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73242",
+      "cau": [
+        96,
+        97
+      ]
+    }
+  ]
+}

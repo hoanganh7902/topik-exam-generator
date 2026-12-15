@@ -1,0 +1,34 @@
+{
+  "exam": "PBT-T2-0072",
+  "checked_at": "2026-12-13T09:24:25.555+07:00",
+  "repair_round": 1,
+  "entry": {
+    "tu": "자물쇠",
+    "id": "73552",
+    "grade": "중급",
+    "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73552",
+    "senses": [
+      {
+        "id": "1",
+        "ko": "열고 닫게 되어 있는 물건을 잠그는 장치.",
+        "vi": [
+          {
+            "tu_tuong_duong": "ổ khóa",
+            "giai_nghia": "Thiết bị khóa đồ vật mà có thể mở ra và đóng lại được."
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "ko": "총이나 대포 등에서 방아쇠가 당겨지지 않도록 고정시키는 장치.",
+        "vi": [
+          {
+            "tu_tuong_duong": "cái khóa cò",
+            "giai_nghia": "Thiết bị cố định cho cò súng hay đại bác không kéo được."
+          }
+        ]
+      }
+    ]
+  },
+  "status": "Nativecheck59hardoutsidevocab;actualoriginalrepairagentfollowuptryingdescriptivein-vocabphrase.NoexactTOPIKclaim."
+}

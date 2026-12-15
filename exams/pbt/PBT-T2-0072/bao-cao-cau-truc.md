@@ -1,0 +1,51 @@
+# Báo cáo cấu trúc: PBT-T2-0072
+
+Số câu đọc được: 104/104.
+
+## Lỗi
+
+(không có)
+
+## Ghi chú
+
+- câu 75 (Đọc 21): mức khó khung 'khó', độ dài 148 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 2: 1/1 từ vượt trần cho phép: 차곡차곡(ngoài kho)
+- câu 3: 1/1 từ vượt trần cho phép: 비빔국수(ngoài kho)
+- câu 12: 1/2 từ vượt trần cho phép: 커튼(ngoài kho)
+- câu 29: 1/4 từ vượt trần cho phép: 빗기다(ngoài kho)
+- câu 30: 1/4 từ vượt trần cho phép: 빗기다(ngoài kho)
+- câu 33: 2/5 từ vượt trần cho phép: 덮개(ngoài kho), 우체통(ngoài kho)
+- câu 34: 2/5 từ vượt trần cho phép: 덮개(ngoài kho), 우체통(ngoài kho)
+- câu 37: 1/5 từ vượt trần cho phép: 선명(ngoài kho)
+- câu 38: 1/5 từ vượt trần cho phép: 선명(ngoài kho)
+- câu 39: 1/7 từ vượt trần cho phép: 수수께끼(ngoài kho)
+- câu 40: 1/7 từ vượt trần cho phép: 수수께끼(ngoài kho)
+- câu 45: 1/5 từ vượt trần cho phép: 압력(ngoài kho)
+- câu 46: 1/5 từ vượt trần cho phép: 압력(ngoài kho)
+- câu 47: 1/4 từ vượt trần cho phép: 가락(ngoài kho)
+- câu 48: 1/4 từ vượt trần cho phép: 가락(ngoài kho)
+- câu 49: 1/10 từ vượt trần cho phép: 젖(ngoài kho)
+- câu 50: 1/10 từ vượt trần cho phép: 젖(ngoài kho)
+- câu 65 (Đọc 11): 1/2 từ vượt trần cho phép: 이곳(ngoài kho)
+- câu 68 (Đọc 14): 1/4 từ vượt trần cho phép: 굴리다(ngoài kho)
+- câu 70 (Đọc 16): 1/4 từ vượt trần cho phép: 덮다(ngoài kho)
+- câu 71 (Đọc 17): 1/4 từ vượt trần cho phép: 매끈(ngoài kho)
+- câu 77 (Đọc 23): 3/6 từ vượt trần cho phép: 객석(ngoài kho), 그제야(ngoài kho), 커튼(ngoài kho)
+- câu 79 (Đọc 25): 2/3 từ vượt trần cho phép: 잠자다(ngoài kho), 헌책(ngoài kho)
+- câu 82 (Đọc 28): 1/6 từ vượt trần cho phép: 손짓(ngoài kho)
+- câu 84 (Đọc 30): 1/6 từ vượt trần cho phép: 합주(ngoài kho)
+- câu 85 (Đọc 31): 1/6 từ vượt trần cho phép: 덮다(ngoài kho)
+- câu 87 (Đọc 33): 1/8 từ vượt trần cho phép: 심지(ngoài kho)
+- câu 88 (Đọc 34): 1/8 từ vượt trần cho phép: 처마(ngoài kho)
+- câu 89 (Đọc 35): 2/5 từ vượt trần cho phép: 그곳(ngoài kho), 쓸모(ngoài kho)
+- câu 90 (Đọc 36): 1/5 từ vượt trần cho phép: 개수(ngoài kho)
+- câu 93 (Đọc 39): 1/6 từ vượt trần cho phép: 제각각(ngoài kho)
+- câu 96 (Đọc 42): 3/24 từ vượt trần cho phép: 간판(ngoài kho), 그제야(ngoài kho), 저울(ngoài kho)
+- câu 97 (Đọc 43): 4/24 từ vượt trần cho phép: 간판(ngoài kho), 그제야(ngoài kho), 윗글(ngoài kho), 저울(ngoài kho)
+- câu 98 (Đọc 44): 2/8 từ vượt trần cho phép: 뜻대로(ngoài kho), 첫날(ngoài kho)
+- câu 99 (Đọc 45): 3/8 từ vượt trần cho phép: 뜻대로(ngoài kho), 윗글(ngoài kho), 첫날(ngoài kho)
+- câu 100 (Đọc 46): 2/12 từ vượt trần cho phép: 분주(ngoài kho), 윗글(ngoài kho)
+- câu 101 (Đọc 47): 2/12 từ vượt trần cho phép: 분주(ngoài kho), 윗글(ngoài kho)
+- câu 102 (Đọc 48): 2/14 từ vượt trần cho phép: 가령(ngoài kho), 윗(ngoài kho)
+- câu 103 (Đọc 49): 1/14 từ vượt trần cho phép: 가령(ngoài kho)
+- câu 104 (Đọc 50): 2/14 từ vượt trần cho phép: 가령(ngoài kho), 윗글(ngoài kho)

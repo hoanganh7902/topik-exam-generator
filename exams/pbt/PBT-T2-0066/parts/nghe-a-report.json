@@ -1,0 +1,23 @@
+{
+  "part": "nghe-a",
+  "da_soan": {"ma": "PBT-T2-0066", "cau": "1–30", "so_cau": 30, "tep": "parts/nghe-a.md"},
+  "checks": {
+    "tung_nhom": "Đã chạy runner part-check ngay sau từng nhóm 1–2, 3, 4–8, 9–12, 13–16, 17–20, 21–22, 23–24, 25–26, 27–28, 29–30; sửa mọi lỗi rồi kiểm lại nhóm trước khi đi tiếp.",
+    "final": "scheduled_runner.py part-check PBT-T2-0066 nghe-a --final: exit 0; 30 câu, 0 lỗi cấu trúc, không có ghi chú lệch độ dài mục tiêu.",
+    "tu_vung": "9 ghi chú, đều trong giới hạn và không nằm ở phương án: câu 5 뚜껑; 11 약도; 13 눌리다; 15 오르내리다, 호숫가; 20 놓아두다; 21–22 당기다, 수족관; 23–24 저희.",
+    "grammar": "0 CHẶN, 1 CẢNH BÁO câu 19: máy nhận mẫu 면+있 ở 나누면 있는 가위로도 충분해요. Tự rà: đây là điều kiện 나누면 + cụm định ngữ 있는 가위, không phải một cấu trúc 면+있 độc lập; câu tự nhiên, giữ để reviewer quyết định.",
+    "j1": "0 cặp nghi ngờ ở ngưỡng 0.45, đối chiếu 58 đề trong sổ, gồm 3 đề đang soạn song song.",
+    "tu_giai": "Đã tự giải từng câu và ba nhiễu, rà vai nam/nữ, trình tự trước–sau, trợ từ và thì. Không có câu chèn/sắp xếp trong phạm vi này. Các khối VOICE/HÌNH có fence riêng; đoạn chung ghi đủ cặp câu; 12 khối HÌNH gồm 8 tranh A và 4 đồ thị E."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "Đưa chổi qua hàng rào", "2": "Nhấc hộp khỏi xe đẩy", "3": "Khảo sát chọn bìa lịch",
+    "4": "Mượn khăn lau kính mờ", "5": "Nhờ mở nắp chai", "6": "Xin giảm tiếng nhạc", "7": "Cảm ơn giữ ghế", "8": "Hẹn đo áo",
+    "9": "Lấy số thứ tự trước vào quầy", "10": "Rửa khay bánh", "11": "Gửi địa chỉ mới", "12": "Dán nhãn hộp",
+    "13": "Gói hoa khô có giấy đỡ", "14": "Thông báo lau kính", "15": "Tin sân khấu nổi", "16": "Phỏng vấn người làm giấy",
+    "17": "Giữ ấm tay khi làm việc ngoài trời", "18": "Người mới thử bản đồ và góp ý", "19": "Chia thứ tự hoạt động để dùng chung kéo", "20": "Đặt đĩa nhạc đứng để bảo quản",
+    "21–22": "Lịch vệ sinh bể cá phải xét tình trạng cá", "23–24": "Hỏi dịch vụ gói và gửi gương",
+    "25–26": "Người sửa chuông phục hồi âm qua ký ức người dùng", "27–28": "Đề nghị dùng chung quầy chợ", "29–30": "Nghề khảo sát chất lượng không khí nhà kho"
+  },
+  "limitations": ["Chưa thực hiện evals độc lập, media, PDF, upload hoặc Telegram theo phạm vi giao việc.", "J1 là kiểm máy; 0 nghi ngờ không thay thế duyệt nội dung và giải mù."]
+}

@@ -1,0 +1,144 @@
+{
+  "created_at": "2026-12-10T13:21:14.439344",
+  "exams": [
+    "PBT-T2-0044",
+    "PBT-T2-0045",
+    "PBT-T2-0046",
+    "PBT-T2-0047",
+    "PBT-T2-0048"
+  ],
+  "workflow": "draft -> full evals -> media/PDF -> Miwiz -> every-card verification",
+  "status": "complete",
+  "max_concurrent_agents": 2,
+  "theme_plan": {
+    "0044": [
+      "phục chế kỹ thuật",
+      "công cụ đo",
+      "ký ức cộng đồng",
+      "sửa nhạc cụ",
+      "bảo vệ đất"
+    ],
+    "0045": [
+      "du lịch không rào cản",
+      "âm thanh đô thị",
+      "vật liệu tái dùng",
+      "học nghề người lớn"
+    ],
+    "0046": [
+      "giống cây bản địa",
+      "an toàn bến tàu",
+      "thủ công giấy",
+      "truyền nghề gia đình",
+      "thiết kế ánh sáng"
+    ],
+    "0047": [
+      "bản đồ xúc giác",
+      "sửa đồ gia dụng",
+      "nhịp sống theo mùa",
+      "bảo quản hạt giống",
+      "ký hiệu công cộng"
+    ],
+    "0048": [
+      "bộ sưu tập địa chất",
+      "vải tự nhiên",
+      "vườn trên cao",
+      "nghiên cứu mùi hương",
+      "hợp tác liên thế hệ"
+    ]
+  },
+  "drafts_complete": 5,
+  "early_media_complete": [
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "verified_exams": [
+    "PBT-T2-0044",
+    "PBT-T2-0045",
+    "PBT-T2-0046",
+    "PBT-T2-0047",
+    "PBT-T2-0048"
+  ],
+  "completed_at": "2026-12-10T17:55:59.100678",
+  "proofs": [
+    {
+      "exam": "PBT-T2-0044",
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verified_at": "2026-12-10T14:28:06+0700",
+      "urls": {
+        "nv": "https://miwiz.net/lesson/pbt-t2-0044-de-tham-khao-so-44-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56534",
+        "doc": "https://miwiz.net/lesson/pbt-t2-0044-de-tham-khao-so-44-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56535"
+      }
+    },
+    {
+      "exam": "PBT-T2-0045",
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verified_at": "2026-12-10T17:41:59+0700",
+      "urls": {
+        "nv": "https://miwiz.net/lesson/pbt-t2-0045-de-tham-khao-so-45-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56542",
+        "doc": "https://miwiz.net/lesson/pbt-t2-0045-de-tham-khao-so-45-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56543"
+      }
+    },
+    {
+      "exam": "PBT-T2-0046",
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verified_at": "2026-12-10T17:12:12+0700",
+      "urls": {
+        "nv": "https://miwiz.net/lesson/pbt-t2-0046-de-tham-khao-so-46-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56544",
+        "doc": "https://miwiz.net/lesson/pbt-t2-0046-de-tham-khao-so-46-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56545"
+      }
+    },
+    {
+      "exam": "PBT-T2-0047",
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verified_at": "2026-12-10T17:45:07+0700",
+      "urls": {
+        "nv": "https://miwiz.net/lesson/pbt-t2-0047-de-tham-khao-so-47-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56546",
+        "doc": "https://miwiz.net/lesson/pbt-t2-0047-de-tham-khao-so-47-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56547"
+      }
+    },
+    {
+      "exam": "PBT-T2-0048",
+      "cards": {
+        "nghe": 50,
+        "viet": 4,
+        "doc": 50
+      },
+      "verified_at": "2026-12-10T17:54:45+0700",
+      "urls": {
+        "nv": "https://miwiz.net/lesson/pbt-t2-0048-de-tham-khao-so-48-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56550",
+        "doc": "https://miwiz.net/lesson/pbt-t2-0048-de-tham-khao-so-48-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56551"
+      }
+    }
+  ],
+  "total_cards": 520,
+  "total_lessons": 10,
+  "automated_tests": 217,
+  "visual_review": "All choice illustrations and PDF page renders reviewed; corrected inline image descriptions.",
+  "limitations": [
+    "Audio has not been listened to in full by a human."
+  ],
+  "fixes": [
+    "PDF writing editorial metadata excluded",
+    "Inline scene descriptions parsed; missing scene descriptions rejected",
+    "Duplicate upload URLs rejected before uploading"
+  ]
+}

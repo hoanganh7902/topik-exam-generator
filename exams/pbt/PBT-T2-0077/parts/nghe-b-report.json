@@ -1,0 +1,471 @@
+{
+  "part": "nghe-b",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "thoi_diem": "2026-12-15T01:10:34.827729+00:00",
+    "nhom": "10/10 nhóm được kiểm ngay sau khi soạn; sửa hết lỗi cứng trước nhóm kế",
+    "lenh_cuoi": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0077 nghe-b --final",
+    "structure": {
+      "loi": 0,
+      "ghi_chu": 14,
+      "noi_dung_ghi_chu": "Từ ngoài kho trong hạn mức từng nhóm; không có từ ngoài kho trong phương án; không còn ghi chú độ dài."
+    },
+    "do_dai_chu_Han": {
+      "31–32": 211,
+      "33–34": 258,
+      "35–36": 259,
+      "37–38": 241,
+      "39–40": 270,
+      "41–42": 288,
+      "43–44": 289,
+      "45–46": 244,
+      "47–48": 312,
+      "49–50": 283
+    },
+    "khung": "20/20 số câu, điểm, mức khó, đáp án đúng khớp khung; tất cả độ dài thuộc miền mục tiêu",
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 4,
+      "chi_tiet": [
+        {
+          "cau": [
+            45,
+            46
+          ],
+          "mau": "는+데+들",
+          "nhan_dinh": "Cụm 만드는 데 드는 diễn đạt chi phí nguyên liệu cần để làm vách; không phải hậu tố số nhiều 들."
+        },
+        {
+          "cau": [
+            49,
+            50
+          ],
+          "mau": "려+하",
+          "nhan_dinh": "없애려 하기보다 là cấu trúc ý định + so sánh; giữ vì tự nhiên, máy chưa tìm trong giáo trình."
+        }
+      ]
+    },
+    "J1": {
+      "cap_nghi_ngo": 0,
+      "nguong": 0.45,
+      "so_de_so_sanh": 76
+    },
+    "tu_thu_dap_an": "Đối chiếu từng phương án với chính đoạn nghe; mỗi câu có một đáp án đúng, ba nhiễu có lý do cụ thể, ít nhất hai mã chiến lược/câu."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31–32": "Tranh luận ưu tiên sách chữ nổi theo mục đích học chữ, thay vì chỉ tối đa hóa lượng sách âm thanh",
+    "33–34": "Lịch sử khóa cửa: bất tiện của cách trước thúc đẩy cách sau, chìa khóa vẫn hữu dụng khi mất điện",
+    "35–36": "Khai mạc trao giải viết thư; đổi người đọc thư để giữ riêng tư",
+    "37–38": "Chim giữ ấm bằng lớp không khí và đổi vị trí khi tụ lại",
+    "39–40": "Thử âm nhạc qua nhạc cụ gõ: phản ứng với nhau, chuẩn bị trình diễn hai cỡ trống",
+    "41–42": "Chuyển động cát phụ thuộc tiếp xúc hạt và ngưỡng nghiêng",
+    "43–44": "Làm ô giấy: kiểm độ uốn tre, phết dầu sau khi khô, giữ cân bằng vật liệu",
+    "45–46": "Cấu trúc tổ ong: so sánh hình dạng và tiết kiệm vật liệu vách",
+    "47–48": "Bảo tồn trò ô ăn quan bằng trải nghiệm liên thế hệ kết hợp công cụ số",
+    "49–50": "So sánh kết quả và so sánh quá trình; kiểm hiệu quả qua hành động còn lại"
+  },
+  "tu_ngoai_kho": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "luu_y": "Cấp sơ/trung/cao KRDICT chỉ tham khảo; không tương đương exact TOPIK 1–6. Không lấy ví dụ từ điển.",
+    "bang_dan_chung": [
+      {
+        "tu_tieng_Han": "가두다",
+        "id": "14835",
+        "nghia_id": "2",
+        "nghia_Han": "물 등의 액체를 한곳에 모여 있게 하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "chứa, đựng, tích trữ",
+            "giai_nghia": "Làm cho chất lỏng như nước… tụ lại một chỗ."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14835",
+        "trang_thai": "đã bỏ khỏi đề"
+      },
+      {
+        "tu_tieng_Han": "구부리다",
+        "id": "35048",
+        "nghia_id": "1",
+        "nghia_Han": "한쪽으로 굽히다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "gập, bẻ cong",
+            "giai_nghia": "Làm cong về một phía."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=35048",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "굵기",
+        "id": "33703",
+        "nghia_id": "1",
+        "nghia_Han": "물건의 둘레나 너비가 큰 정도.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "độ rộng lớn, mức to lớn",
+            "giai_nghia": "Mức độ to lớn về chiều rộng hay chu vi của đồ vật."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33703",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "기울기",
+        "id": "600315",
+        "nghia_id": "1",
+        "nghia_Han": "기울어진 정도.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "độ nghiêng",
+            "giai_nghia": "Độ nghiêng."
+          }
+        ],
+        "cap_KRDICT": "없음",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600315",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "깃털",
+        "id": "83298",
+        "nghia_id": "1",
+        "nghia_Han": "새의 몸을 덮고 있는 털.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "lông vũ",
+            "giai_nghia": "Lông phủ trên phần thân chim."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83298",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "나란히",
+        "id": "16302",
+        "nghia_id": "1",
+        "nghia_Han": "줄을 선 모양이 나오고 들어간 곳이 없이 고르고 가지런하게.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ngay ngắn, ngay hàng thẳng lối",
+            "giai_nghia": "Hình ảnh đứng xếp hàng thẳng tắp không nhô ra thụt vào."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "낭독",
+        "id": "25831",
+        "nghia_id": "1",
+        "nghia_Han": "글을 소리 내어 읽음.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "việc đọc thành tiếng",
+            "giai_nghia": "Việc đọc bài thành tiếng."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=25831",
+        "trang_thai": "đã bỏ khỏi đề"
+      },
+      {
+        "tu_tieng_Han": "두드리다",
+        "id": "67476",
+        "nghia_id": "1",
+        "nghia_Han": "소리가 나도록 잇따라 치거나 때리다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "gõ",
+            "giai_nghia": "Đập hoặc đánh liên hồi để phát ra tiếng."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "벌집",
+        "id": "59084",
+        "nghia_id": "1",
+        "nghia_Han": "벌이 알을 낳고 먹이와 꿀을 저장하며 생활하는, 육각형 모양의 방이 여러 개 모인 집.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "tổ ong",
+            "giai_nghia": "Tổ nơi ong đẻ trứng, dự trữ thức ăn và mật cũng như sinh sống, do nhiều ngăn có hình lục giác gộp lại."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59084",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "비탈",
+        "id": "60177",
+        "nghia_id": "1",
+        "nghia_Han": "언덕, 길 등이 수평을 이루지 않고 기울어진 곳.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "nơi dốc",
+            "giai_nghia": "Nơi ngọn đồi, con đường... không bằng phẳng mà nghiêng."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60177",
+        "trang_thai": "đã bỏ khỏi đề"
+      },
+      {
+        "tu_tieng_Han": "뼈대",
+        "id": "62106",
+        "nghia_id": "2",
+        "nghia_Han": "건물 등을 짓는 데 기본이 되는 구조.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sườn, khung",
+            "giai_nghia": "Cấu trúc cơ bản khi xây dựng tòa nhà..."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62106",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "삼각",
+        "id": "61631",
+        "nghia_id": "1",
+        "nghia_Han": "세 개의 모서리가 있는 세모 모양.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "tam giác ",
+            "giai_nghia": "Hình có ba cạnh tạo thành ba góc. "
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61631",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "수평",
+        "id": "64958",
+        "nghia_id": "1",
+        "nghia_Han": "표면이 기울지 않고 평평한 상태.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sự nằm ngang ",
+            "giai_nghia": "Trạng thái bề mặt không nghiêng mà bằng phẳng.  "
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64958",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "시상",
+        "id": "85246",
+        "nghia_id": "1",
+        "nghia_Han": "잘한 일이나 뛰어난 성적을 칭찬하는 상장, 상품, 상금 등을 줌.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sự trao giải thưởng, sự trao phần thưởng",
+            "giai_nghia": "Việc tặng giấy khen, phần thưởng hay tiền thưởng, khen ngợi thành tích xuất sắc hoặc việc làm tốt."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=85246",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "악보",
+        "id": "66510",
+        "nghia_id": "1",
+        "nghia_Han": "음악의 곡조를 여러 가지 글자나 음표 등을 써서 기록한 것.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bản nhạc, nhạc phổ",
+            "giai_nghia": "Việc viết nhiều chữ và ký hiệu rồi ghi lại giai điệu của nhạc."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66510",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "알갱이",
+        "id": "66757",
+        "nghia_id": "2",
+        "nghia_Han": "작고 동그랗고 단단한 물질.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "hạt, hột",
+            "giai_nghia": "Vật chất nhỏ, tròn và cứng."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66757",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "우열",
+        "id": "93474",
+        "nghia_id": "1",
+        "nghia_Han": "나음과 못함.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ưu liệt, trội kém, cao thấp, tốt xấu",
+            "giai_nghia": "Sự ưu việt và thấp kém."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=93474",
+        "trang_thai": "đã bỏ khỏi đề"
+      },
+      {
+        "tu_tieng_Han": "육각형",
+        "id": "70883",
+        "nghia_id": "1",
+        "nghia_Han": "여섯 개의 선분으로 둘러싸인 평면 도형.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "hình lục giác",
+            "giai_nghia": "Hình có mặt phẳng được bao quanh bởi sáu cạnh."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70883",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "입자",
+        "id": "73455",
+        "nghia_id": "1",
+        "nghia_Han": "물질을 이루는 아주 작은 크기의 물체.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "lập tử, phân tử ",
+            "giai_nghia": "Vật thể có kích thước rất nhỏ tạo nên vật chất. "
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73455",
+        "trang_thai": "đã bỏ khỏi đề"
+      },
+      {
+        "tu_tieng_Han": "저희",
+        "id": "71231",
+        "nghia_id": "1",
+        "nghia_Han": "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "chúng tôi, chúng em, chúng con",
+            "giai_nghia": "Từ người nói dùng để chỉ bản thân hoặc nhiều người trong đó có cả mình khi xưng hô với người có vai vế lớn hơn mình."
+          }
+        ],
+        "cap_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "철회",
+        "id": "77361",
+        "nghia_id": "1",
+        "nghia_Han": "이미 제출했던 것이나 주장했던 것을 다시 거두어들이거나 취소함.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sự thu hồi, sự rút lại",
+            "giai_nghia": "Sự hủy bỏ hay thu lại điều đã chủ trương hay điều đã đề xuất."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77361",
+        "trang_thai": "đã bỏ khỏi đề"
+      },
+      {
+        "tu_tieng_Han": "학설",
+        "id": "83826",
+        "nghia_id": "1",
+        "nghia_Han": "학술적 문제에 대하여 주장하고 내세우는 이론.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "học thuyết",
+            "giai_nghia": "Lý thuyết đưa ra và chủ trương về vấn đề mang tính học thuật."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83826",
+        "trang_thai": "đã bỏ khỏi đề"
+      },
+      {
+        "tu_tieng_Han": "휘어지다",
+        "id": "87793",
+        "nghia_id": "1",
+        "nghia_Han": "곧은 것이 구부러지다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "trở nên lượn vòng, trở nên uốn cong",
+            "giai_nghia": "Cái thẳng trở nên cong."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=87793",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "흘러내리다",
+        "id": "89255",
+        "nghia_id": "1",
+        "nghia_Han": "물 등이 높은 곳에서 낮은 곳으로 흐르거나 떨어지다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "chảy xuống ",
+            "giai_nghia": "Nước chảy hoặc rơi từ chỗ cao xuống chỗ chấp. "
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89255",
+        "trang_thai": "giữ trong đoạn nghe; không nằm trong phương án"
+      },
+      {
+        "tu_tieng_Han": "육각",
+        "id": null,
+        "trang_thai": "chưa xác minh mục từ độc lập: không có trong JSONL; máy tách từ 육각형",
+        "doi_chieu": "Nguyên từ 육각형 id 70883, nghĩa 1: hình lục giác, đã tra đúng nghĩa. Không gán cấp TOPIK hay cấp KRDICT cho riêng mảnh 육각."
+      }
+    ],
+    "da_thay": "Các từ ngoài kho bị máy bắt trong phương án đã thay bằng diễn đạt trong kho. 가두다 bỏ để tránh dùng nghĩa tích chứa chất lỏng cho không khí.",
+    "chua_xac_minh": [
+      "육각 là mảnh phân tích của 육각형, không có mục từ độc lập trong nguồn; giữ từ đầy đủ 육각형 với bằng chứng đúng id/nghĩa."
+    ]
+  },
+  "limitations": [
+    "Chưa chạy evals độc lập/giải mù; tự kiểm không thay reviewer.",
+    "Chưa tạo media, PDF, upload hay gửi Telegram.",
+    "Kiểm máy và J1 áp dụng phần 31–50; kiểm chủ đề và phân bố chiến lược toàn đề do điều phối thực hiện.",
+    "Các cảnh báo ngữ pháp còn giữ để reviewer xem; mảnh 육각 chưa có chứng cứ mục từ độc lập."
+  ]
+}

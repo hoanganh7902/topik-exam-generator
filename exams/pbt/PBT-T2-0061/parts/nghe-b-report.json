@@ -1,0 +1,32 @@
+{
+  "part": "nghe-b",
+  "da_soan": "Nghe 31-50 (10 nhóm: 31-32, 33-34, 35-36, 37-38, 39-40, 41-42, 43-44, 45-46, 47-48, 49-50), đáp án khớp khung.tsv, độ dài voice đo bằng script (244, 274, 248, 263, 259, 286, 260, 297, 312, 285 chữ Hàn) đều trong khoảng.",
+  "checks": {
+    "b5_check_structure nghe:31-50": "0 lỗi; 2 ghi chú (염전 ngoài kho ở câu 43-44, trong giới hạn)",
+    "b5_check_extra": "0 CHẶN thuộc phần này (CHẶN C6 chỉ do thư mục tạm không có Nghe 1-30); cảnh báo còn lại là J3 câu lệnh chuẩn trùng giáo trình (đúng quy định); B4/D6 đã sửa",
+    "b5_check_grammar": "0 CHẶN, 7 cảnh báo mẫu ít gặp (자는 데에는, 려 하다, 다는 듯, 다는 분)",
+    "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ (so với 53 đề, gồm 5 đề đang soạn song song)",
+    "b5_check_mo_ho": "không áp dụng (phần Nghe, không có sắp xếp/chèn)",
+    "dap_an_dai_nhat": "đáp án đúng không là phương án dài nhất ở câu nào (kiểm bằng script tạm)",
+    "429": 0
+  },
+  "nghi_ngo_j1": "Không có cặp nghi ngờ.",
+  "chu_de": {
+    "31-32": "tranh luận về mở rộng nơi dùng tiền địa phương (kinh tế vùng)",
+    "33-34": "bài nói về dịch vụ đăng ký thuê bao định kỳ (mua sắm, dịch vụ)",
+    "35-36": "lời chào khai trương trung tâm hỗ trợ khởi nghiệp trẻ",
+    "37-38": "chương trình giáo dưỡng: thói quen tiết kiệm từ khoản nhỏ (tài chính cá nhân)",
+    "39-40": "đối thoại chuyên đề: lớp smartphone cho người cao tuổi (công nghệ đời thường); câu 39 hỏi nội dung SAU đoạn nghe",
+    "41-42": "bài giảng: bản đồ là kết quả của sự chọn lọc thông tin",
+    "43-44": "phim tài liệu: ruộng muối và thời tiết (công nghiệp địa phương)",
+    "45-46": "bài giảng: học phân tán so với nhồi nhét (giáo dục)",
+    "47-48": "đối thoại chuyên đề: giao dịch đồ cũ và thói quen tiêu dùng",
+    "49-50": "bài giảng: hiện tượng đảo nhiệt đô thị (khoa học)"
+  },
+  "limitations": [
+    "Từ ngoài kho: 염전, 저수지 (câu 43-44), 길바닥 (49-50), 출발점 (35-36), trong giới hạn; 염전 là từ chủ đề, không nằm ở phương án đáp án.",
+    "Chưa kiểm cùng Nghe A/Viết/Đọc của đề (chỉ kiểm riêng phần Nghe B trong thư mục tạm); chưa chạy b5_check_chu_de toàn đề.",
+    "Chưa có hình/âm thanh; không chạy evals; câu 39 chọn cách hỏi 'sau' (뒤)."
+  ]
+}

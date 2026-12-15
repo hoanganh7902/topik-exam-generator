@@ -1,0 +1,22 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "per_group": {"51": "0 lỗi, 0 ghi chú", "52": "0 lỗi, 0 ghi chú", "53": "0 lỗi, 0 ghi chú", "54": "0 lỗi, 0 ghi chú sau sửa"},
+    "final_runner": "part-check PBT-T2-0054 viet --final: exit 0; cấu trúc 0 lỗi, 0 ghi chú; ngữ pháp 0 CHẶN, 0 CẢNH BÁO, 0 ghi chú; J1 0 cặp nghi ngờ",
+    "sample_characters_whitespace_normalized": {"53": 249, "54": 635},
+    "manual": "51 và 52: mỗi chỗ một câu, mỗi chỗ có một mẫu và hai biến thể; 53: hai nhóm 200 người, mỗi chuỗi 100%, số liệu và mẫu khớp; 54: mẫu trả lời đủ lợi ích, rào cản, biện pháp bằng văn xuôi trang trọng. Không có phương án, VOICE hoặc Nhiễu.",
+    "structure_note": "Bộ kiểm nhận nhầm từ 아니다 là đuôi 니다; đã diễn đạt lại thành 적절하지 않다, không sửa bộ kiểm."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư hỏi mượn phông nền trắng chụp ảnh và hẹn trả vào chiều thứ Tư",
+    "52": "Rèn kiên nhẫn bằng thời gian chờ ngắn và lặp lại đều đặn",
+    "53": "Vị trí ghế công viên được hai nhóm tuổi lựa chọn: bóng cây, cạnh hồ, gần cửa vào",
+    "54": "Chia sẻ sai sót trong tập thể: lợi ích, tâm lý e ngại, điều kiện trao đổi công bằng"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn; chưa làm evals độc lập, media, gộp đề hoặc upload.",
+    "J1 runner in: so với 0 đề trong sổ, trong đó 3 đề đang soạn song song. Vì vậy không coi 0 cặp nghi ngờ là bằng chứng đã so sánh toàn bộ kho lịch sử."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "exam": "PBT-T2-0057",
+  "images": [
+    {
+      "file": "2_1.png",
+      "result": "PASS",
+      "sha256": "ed2f57652a39f877dcae5ca98826b5b9de3c1101a10977ca5bd60e9e92e4c8e4",
+      "note": "Woman opens umbrella outside: wrong action"
+    },
+    {
+      "file": "2_2.png",
+      "result": "PASS",
+      "sha256": "84dbf30b104938aed115c7dadfd0bacc2454cf53a37a824a92587f55d888df9c",
+      "note": "Woman folds umbrella well inside: wrong location"
+    },
+    {
+      "file": "2_3.png",
+      "result": "PASS",
+      "sha256": "47fd8f3aba4ca84b5cc54d59cc47a159dc8a49612e508837707bde6fe300a605",
+      "note": "Man folds umbrella outside: wrong person"
+    },
+    {
+      "file": "2_4.png",
+      "result": "PASS",
+      "sha256": "44060cc67a67fce2ebc82883f54015d85e73004c2591c56bd945fb083c146557",
+      "note": "Woman folds umbrella outside, water outside, man inside: correct④"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "1_1.png,1_2.png and set1",
+      "reason": "Cảnh chung overwritten by Cảnh, losing declared common characters and layout. Regenerate set1 after parser fix; draft unchanged."
+    }
+  ],
+  "pdf_pages_seen": []
+}

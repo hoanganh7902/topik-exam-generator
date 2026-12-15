@@ -1,0 +1,773 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 56,
+   "muc": "CHẶN",
+   "mo_ta": "Ngoài ④ 읽은 다음에, ③ đọc thành 책을 다 읽더라도 친구에게 돌려줄 거예요 đúng ngữ pháp và có nghĩa dù đọc hết vẫn trả bạn. Câu độc lập không ràng buộc ý thứ tự để loại nghĩa nhượng bộ. [B nêu, người phân xử đồng ý]",
+   "sua": "Thay nhiễu ③ 읽더라도 bằng 읽자마자에 (hình thức không ghép được); hoặc viết lại ngữ cảnh và bộ nhiễu để chỉ ④ ghép đúng nghĩa và cấu trúc."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 94,
+   "muc": "CHẶN",
+   "mo_ta": "③ ㉡ cũng bảo vệ được: sau câu phát hiện 문서, chèn 이 두 번째 자료를 확인한 뒤...고치기로 했다, rồi câu 문서에는... giải thích chi tiết tài liệu, sau đó kể việc sửa. Không có ràng buộc buộc chi tiết phải được kể trước quyết định, nên ② ㉢ chưa duy nhất. [B nêu, người phân xử đồng ý]",
+   "sua": "Ràng buộc phần sau: đổi câu ngay sau ㉢ thành 이 결정을 실행에 옮겨 그는 전시 설명에서 꽃을 꽂았다는 단정을 빼고 조리 도구일 가능성과 그 근거를 덧붙였다; đồng thời thay câu cho sẵn thành 구멍으로 물을 뺐다는 이 구체적인 설명을 확인한 뒤 연구자는 처음 설명을 고치기로 했다. Giải lại cả bốn vị trí để xác nhận chỉ ㉢ hợp lệ."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “함께” là từ thông dụng trong những ngữ cảnh khác nhau được liệt kê; việc lặp bề mặt từ không đồng nghĩa lặp manh mối giải cùng một câu. Không thấy cơ chế suy ra đáp án câu khác chỉ từ từ này; chấp nhận cảnh báo đếm từ, không yêu cầu đổi máy móc. (A)"
+  },
+  {
+   "ma_muc": "G3",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “이십 명” là cách đọc số Hán Hàn dùng được khi báo cáo thống kê trang trọng. Không bắt buộc thay bằng số thuần Hàn trong bản thông báo kết quả này; số lượng khớp đồ thị ② và không tạo nghe nhầm đáp án. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 4,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 5,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 6,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 7,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “가져왔으니 버리세요” dùng quá khứ + -(으)니 chỉ lý do, không phải một mẫu ghép vượt cấp. Câu đúng ngữ pháp dù là phản ứng sai ngữ cảnh; phù hợp phạm vi cấp 3–6. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 10,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “모두” phân biệt in toàn bộ với yêu cầu chỉ in thử một tờ trước; đây là khác biệt hành động có thật. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Buổi sáng toàn màu xám là giờ dọn vệ sinh, không phải mọi giờ đều có đội khác đặt; “모두” không phải căn cứ duy nhất loại ④. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 15,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 16,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 17,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 18,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 19,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 19,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “반드시” trái nguy cơ phải bỏ phụ tùng khi đơn hàng thay đổi, được nêu trực tiếp. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 20,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “-는다는데” dẫn lời đã nghe để hỏi ý kiến, đúng trong “떨어지기도 한다는데”; đây là cấu trúc trung cấp phù hợp TOPIK II, không áp trần cấp 2. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 20,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 20,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “전혀” trái đề xuất cho xem thay đổi của chính mình; không cần bỏ từ này để tạo nhiễu tốt hơn. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 21,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 21,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “언제나” phủ nhận nhu cầu khác nhau giữa các phòng; quan điểm nam đã bác cách chia đều. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 23,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 25,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “누구나” trái đoạn người có lực tay yếu khó dùng nút cần lực quá mạnh. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 27,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 29,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 31,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 31,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “모두” nằm trong phương án đòi học toàn bộ công việc nhà máy trước tham quan, vốn không được đề xuất. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “없애려 한다” là -(으)려고 하다 rút gọn thành -(으)려 하다, biểu đạt ý định hợp lệ và trong phạm vi cấp 3–6. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 33,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “전혀” trái mô tả bề mặt phản chiếu hình xung quanh; đáp án ④ còn có căn cứ riêng về bóng đổ. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 35,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 37,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 41,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 41,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “반드시” trái giới hạn làm nhám quá mức có thể gây bất lợi. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 43,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 44,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ② “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 46,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ① “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “항상” trái ví dụ thông tin nhập chậm và hàng hỏng chưa được phản ánh; phải nghe mới biết các ví dụ. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 48,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 48,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “전혀” trái việc cần đối chiếu số hệ thống với hàng thật; nam thừa nhận lợi ích nhưng không tuyệt đối hóa. Chấp nhận: có thể làm nhiễu dễ hơn nhưng không sai tính duy nhất hay tự lộ toàn bộ đáp án. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ③ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] “들은 내용과 같은 것을 고르십시오.” là câu lệnh tiêu chuẩn của dạng bài, phải giữ nguyên; trùng công thức hướng dẫn không chứng minh chép nội dung giáo trình. Văn bản và phương án câu này có nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 50,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa cả ba nhiễu: không có phương án thứ hai bảo vệ được; đáp án ④ “)” phù hợp nội dung đã đọc. Cảnh báo chỉ đếm nhãn chiến lược không phải lỗi cứng; theo quy tắc hiệu chỉnh không bắt buộc đổi nhiễu chỉ để tăng số nhãn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ② nói lúc nào cũng thấy rõ, trái với 보일 듯 말 듯; ③ nói không muốn nhìn, khác hẳn khả năng nhìn. Từ tuyệt đối không tạo đáp án thứ hai. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 63,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Thông báo giới hạn 15명 nên ④ nói không giới hạn và 누구나 바로 들어간다 sai về dữ kiện, không chỉ vì 누구나. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đoạn cho phép xem ảnh ở 홈페이지 không cần đến nơi; 반드시 방문해야 한다 đảo trực tiếp điều kiện tiếp cận. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 70,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④ tô màu toàn bộ hoa văn không phải cách nhận biết thay đổi do mòn; bỏ 모두 vẫn sai về hành động. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 72,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ③ giữ bí mật nơi lá mọc không đáp ứng việc kiểm tra vị trí và ánh sáng; 모두 không phải căn cứ duy nhất loại nhiễu. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 73,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng TOPIK, không phải sao chép nội dung bài học; chung.md mục 7 yêu cầu giữ nguyên câu lệnh. Không cần thay. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 74,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đoạn phân biệt ngày chụp và ngày in; ② khẳng định luôn là ngày chụp trái chính trọng tâm. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 75,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ③ quên hết dữ kiện không phải hậu quả được kể; sai ở nghĩa 잊다 so với nhận diện nhầm, không riêng 모두. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 75,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng TOPIK, không phải sao chép nội dung bài học; chung.md mục 7 yêu cầu giữ nguyên câu lệnh. Không cần thay. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 76,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④ nói kiểm tra danh sách và bảng tên ngay từ đầu, trái thứ tự phát hiện sau khi công bố. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 77,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Bộ dò cắt nhầm 하고 자의: 하고 là nối động từ 하다, 자의 là danh từ 자 (thước) + 의; không phải đuôi mục đích -고자. Hoàn toàn phù hợp cấp 3–6. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 78,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Bộ dò cắt nhầm 하고 자의: 하고 là nối động từ 하다, 자의 là danh từ 자 (thước) + 의; không phải đuôi mục đích -고자. Hoàn toàn phù hợp cấp 3–6. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 84,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ② coi vết đậm nào cũng là chữ trái ví dụ 얼룩 bị nhận nhầm; lượng từ phản ánh chính sự khái quát sai cần đo. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 85,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① chỉ chọn âm lớn và ④ xóa đoạn im đều không kiểm soát vị trí/điều kiện ghi; bỏ 항상 hay 모두 vẫn không đúng. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 86,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 알아보려 했다/남기려 했다 dùng -(으)려 하다 chỉ ý định, cấu trúc thông dụng phù hợp TOPIK II cấp 3–6; cảnh báo áp trần cấp 2 không phù hợp đề này. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 86,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① mô tả quần áo thường ngày tự mặc trái nhóm lễ phục và đồ dùng chung trong đoạn. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 87,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 얼었다 녹으면서 틈이 là -(으)면서 nối quá trình tan rồi danh từ 틈 làm chủ ngữ, không có cấu trúc riêng 으면서+틈; phù hợp cấp 3–6. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 87,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① dấu nứt biến mất ngay trái cơ chế nứt rộng hơn qua thời gian; 언제나 không phải dấu hiệu duy nhất. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 88,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ③ xóa dữ liệu trái yêu cầu giữ nguồn và niên đại; ④ đồng nhất cách đọc trái khả năng âm đọc khác nhau được nêu. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 89,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① xóa sạch giá trị nghiên cứu cũ trái câu 무의미했다고 말할 수는 없다; ③ quy thay đổi giải thích cho thay đổi vật thể trái việc có dữ liệu mới. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 90,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④ vứt hạt trước khi nảy mầm trái khuyến nghị chờ thời gian thích hợp; sai cả hành động, không riêng 모두. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 91,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① biết kết quả hiện tại không đủ biết khó khăn của người xưa; lượng từ 모두 biểu đạt chính sai lầm suy luận bị bác bỏ. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 92,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④ phủ nhận mọi ích lợi của bảng đặt xa cây trái giải pháp vừa thông tin vừa bảo vệ cây. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 알아보려 했다/남기려 했다 dùng -(으)려 하다 chỉ ý định, cấu trúc thông dụng phù hợp TOPIK II cấp 3–6; cảnh báo áp trần cấp 2 không phù hợp đề này. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ③ luôn tự hào trái chi tiết 투정을 부리기도 했었다; đối chiếu được bằng chứng trong truyện. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng TOPIK, không phải sao chép nội dung bài học; chung.md mục 7 yêu cầu giữ nguyên câu lệnh. Không cần thay. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 99,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ② luôn do nung lửa trái các khả năng dính chất khác/đất; đây là đối lập nội dung cần đo. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 100,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① xóa người nổi tiếng trái 명시 유명한 사람을 지우는 방향이 아니라; sai ở lập trường được gán. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① bắt buộc một cách biến mất trái chủ trương phối hợp hai cách; 반드시 không tự nó quyết định đáp án. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng TOPIK, không phải sao chép nội dung bài học; chung.md mục 7 yêu cầu giữ nguyên câu lệnh. Không cần thay. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 104,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④ chỉ chọn một cách trái phối hợp; ① luôn đủ kích thước/độ dày trái 충분히 전달되지 않을 수 있다. Cả hai sai có căn cứ trực tiếp. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-10",
+  "ket_luan": "không đạt"
+ }
+}

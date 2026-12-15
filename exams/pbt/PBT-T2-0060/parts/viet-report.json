@@ -1,0 +1,24 @@
+{
+  "part": "viet",
+  "da_soan": "Nhóm 51, 52, 53, 54 (số câu phẳng 51–54), đủ đáp án mẫu, biến thể chấp nhận, lỗi thường gặp, ý chính cho thẻ Miwiz",
+  "checks": {
+    "b5_check_structure (viet:51-54)": "0 lỗi, 0 ghi chú (mẫu câu 53 = 280 ký tự, câu 54 trong 600–700)",
+    "b5_check_extra": "0 CHẶN, 0 CẢNH BÁO",
+    "b5_check_grammar": "0 CHẶN, 0 CẢNH BÁO",
+    "b1_da_dung kiem": "không có đáp án trùng nhiều đề (Viết tự luận)",
+    "b5_check_part": "0 cặp nghi ngờ J1 (so với 52 đề)",
+    "b5_check_mo_ho": "0 lỗi chắc chắn (không có câu sắp xếp/chèn trong phần Viết)"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "thông báo hiến máu trong trường (loại D, thông báo; sức khỏe)",
+    "52": "đom đóm: ánh sáng lạnh và ô nhiễm ánh sáng (sinh học)",
+    "53": "đồ thị cột lý do đến chợ truyền thống (loại E, có Chuỗi:)",
+    "54": "nông nghiệp đô thị: ý nghĩa, khó khăn, giải pháp"
+  },
+  "limitations": [
+    "Chưa có người giải độc lập; câu 52 ㉡ chỉ nhắc ánh sáng nên đáp án duy nhất, nhưng cần reviewer xác nhận.",
+    "Chưa tạo ảnh/media, chưa chạy evals; chưa kiểm chéo chủ đề toàn đề (b5_check_chu_de chạy khi gộp).",
+    "Chủ đề 51–54 ít bám miền sức khỏe/rừng/thủ công vì các phần khác đã dùng; chỉ 51 (hiến máu) và 52 (đom đóm) chạm miền này."
+  ]
+}

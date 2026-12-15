@@ -1,0 +1,51 @@
+{
+  "part": "doc-a",
+  "da_soan": {"exam": "PBT-T2-0076", "range": "55-79", "count": 25, "file": "exams/pbt/PBT-T2-0076/parts/doc-a.md"},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0076 doc-a",
+    "groups_checked": ["55-56", "57-58", "59-62", "63-66", "67-69", "70-72", "73-74", "75-76", "77-78", "79-79"],
+    "structure_blockers": 0,
+    "grammar_blockers": 0,
+    "ambiguity_machine_blockers": 0,
+    "j1_remaining_pairs": 0,
+    "manual_order_review": {
+      "67": "Chỉ 나-가-다-라: chuẩn bị giấy rồi dán ảnh, viết ngày/đục lỗ rồi mới luồn dây. Đã thử cả bốn lựa chọn.",
+      "68": "Chỉ 가-다-나-라: lắp máy rồi lấy dữ liệu, phân tích ảnh rồi kết luận. 이 사진들 cần ảnh ở 다, 이처럼 tổng kết cả bằng chứng 나. Đã thử cả bốn lựa chọn.",
+      "69": "Chỉ 나-가-다-라: khiếu nại rồi khảo sát, xác định hướng rồi sửa đường, cuối cùng mới có lợi ích. Đã thử cả bốn lựa chọn."
+    },
+    "notes": [
+      "64: bảng loại E không chịu giới hạn chữ văn bản theo design-guide; máy báo 30 chữ thuộc dễ. Mức khó dựa trên bốn loại món, hai ngày và ba phép đối chiếu số liệu; không tự thay độ khó KHUNG.",
+      "62: 읽어 주실 분 và 참여할 분 là kính ngữ/định ngữ thông dụng; bộ kiểm chưa nhận mẫu 시+ᆯ+분 và ᆯ+분, để reviewer độc lập kiểm.",
+      "71: 이동하면서 씨 phân tích thành mẫu 면서+씨, nhưng 씨 ở đây là danh từ hạt, không phải đuôi ngữ pháp."
+    ],
+    "vocabulary_source": "vocab/krdict_han_viet.jsonl; chỉ trích mục từ, id, nghĩa, cấp tham khảo và link; không dùng ví dụ",
+    "vocabulary_evidence": [
+      {"machine": "잼", "question": 65, "word": "잼", "id": "73979", "sense_id": "1", "meaning": "Mứt: thực phẩm làm bằng cách cho đường vào hoa quả rồi đun cạn.", "grade": "중급", "status": "giữ trong văn bản, không phải phương án", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73979"},
+      {"machine": "은은", "question": 70, "word": "은은하다", "id": "24043", "sense_id": "3", "meaning": "Mùi hoặc vị thoang thoảng, phảng phất, không đậm mạnh.", "grade": "고급", "status": "giữ 은은한 trong văn bản, không phải nghĩa ánh sáng hay âm thanh", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24043"},
+      {"machine": "뜨개", "question": 73, "word": "뜨개질", "id": "53927", "sense_id": "1", "meaning": "Việc dùng tay đan áo, găng tay bằng chỉ hoặc len.", "grade": "중급", "status": "giữ 뜨개질 trong đoạn; máy cắt thành 뜨개; không tìm thấy mục 독 lập 뜨개", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=53927"},
+      {"machine": "올려다보다", "question": 77, "word": "올려다보다", "id": "22101", "sense_id": "1", "meaning": "Ngẩng đầu nhìn lên phía trên.", "grade": "중급", "status": "giữ; nhân vật nhìn cửa sổ, không dùng nghĩa ngưỡng mộ", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22101"},
+      {"machine": "단단", "question": 60, "word": "단단하다", "id": "28370", "sense_id": "2", "meaning": "Cứng cáp, vững chắc, không yếu mỏng.", "grade": "중급", "status": "đã thay bằng 튼튼하게", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28370"},
+      {"machine": "당신", "question": 62, "word": "당신", "id": "30200", "sense_id": "1", "meaning": "Ông/bà/anh/chị: đại từ chỉ người nghe, hơi kính trọng.", "grade": "중급", "status": "đã thay bằng 여러분", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30200"},
+      {"machine": "샐러드", "question": 64, "word": "샐러드", "id": "62921", "sense_id": "1", "meaning": "Sa lát, món rau hoặc quả trộn xốt.", "grade": "초급", "status": "đã thay bằng 죽", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62921"},
+      {"machine": "찍히다", "question": 68, "word": "찍히다", "id": "37218", "sense_id": "4", "meaning": "Được chụp/quay bằng máy ảnh; không phải bị chặt/cứa của mục đồng âm 79623.", "grade": "중급", "status": "đã thay cách viết bằng 보였다", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37218"},
+      {"machine": "나뭇잎", "question": 71, "word": "나뭇잎", "id": "38858", "sense_id": "1", "meaning": "Lá mọc ở thân hoặc cành cây.", "grade": "중급", "status": "đã thay bằng 나무의 잎", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38858"},
+      {"machine": "저울", "question": 72, "word": "저울", "id": "25014", "sense_id": "1", "meaning": "Cái cân, dụng cụ đo trọng lượng.", "grade": "중급", "status": "đã thay bằng 실제로 측정한 값", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=25014"},
+      {"machine": "나뭇조각", "question": 70, "word": "나뭇조각", "id": "17933", "sense_id": "1", "meaning": "Mảnh/mẩu gỗ cắt nhỏ.", "grade": "중급", "status": "đã thay bằng 나무 조각", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17933"},
+      {"machine": "옅다", "question": 75, "word": "옅다", "id": "68552", "sense_id": "4", "meaning": "Màu sắc nhạt hơn bình thường; không dùng nghĩa nước nông.", "grade": "고급", "status": "đã thay bằng 연해지다", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=68552"},
+      {"machine": "걸이", "question": 61, "word": "걸이", "id": null, "sense_id": null, "meaning": null, "grade": null, "status": "không tìm thấy mục từ độc lập đúng chữ trong kho KRDICT; chưa xác minh, đã loại 장갑 걸이 và thay 장갑 받침", "link": null}
+    ],
+    "grade_limit": "Cấp sơ/trung/cao KRDICT chỉ là tham khảo; không gán hay tuyên bố exact TOPIK 1–6."
+  },
+  "nghi_ngo_j1": [
+    {"question": 59, "other_exam": "PBT-T2-0057", "other_question": 61, "initial_score": 0.60, "decision": "cùng ý; đã viết lại", "change": "Loại quảng cáo vật chèn dưới cửa giữ mở khi gió. Thay bằng thanh chống an toàn tựa tay nắm và sàn, ngăn cửa bị đẩy mở từ bên ngoài. Khác mục đích, nguyên lý đặt vật, chi tiết suy luận và đáp án đúng. Kiểm lại toàn phần: 0 cặp nghi ngờ."}
+  ],
+  "chu_de": {
+    "55": "Đang ăn cơm nóng thì bỏng lưỡi", "56": "Phòng rộng đủ gia đình ở", "57": "Ngủ sớm nhằm dậy sớm", "58": "Suy đoán số lần xem phim", "59": "Thanh chống cửa an toàn từ phía trong", "60": "Hộp giữ kính", "61": "Giá phơi găng tay", "62": "Tình nguyện đọc lời dẫn triển lãm", "63": "Lịch kiểm chuông báo cháy", "64": "Bảng lựa chọn loại bữa trưa", "65": "Lớp làm mứt", "66": "Lắp đèn đường", "67": "Làm lịch treo ảnh gia đình", "68": "Máy chụp tự động quan sát động vật", "69": "Cải tạo lối đi theo hướng người đi bộ", "70": "Tận hưởng mùi gỗ", "71": "Màu quả hỗ trợ phát tán hạt", "72": "Kỳ vọng kích thước ảnh hưởng cảm giác trọng lượng", "73-74": "Đan khăn: tìm sự nghỉ ngơi trong quá trình", "75-76": "Quan sát đá bên suối và để nguyên vị trí", "77-78": "Người giao báo bất ngờ thấy mình trong tranh", "79": "Hội thi trang trí đèn đóng đăng ký sớm"
+  },
+  "limitations": [
+    "Chưa thực hiện evals/giải mù/reviewer độc lập; tự thử đáp án không thay thế các vai này.",
+    "Chưa tạo media, PDF, upload hay thông báo Telegram; chỉ soạn và kiểm phần được giao.",
+    "J1 máy đối chiếu 75 đề trong sổ, không phát hiện phần đang soạn song song; kiểm trùng toàn đề/toàn lô vẫn thuộc bước điều phối.",
+    "Không đọc đề cũ nguyên bản, giáo trình, reviewer hoặc bí mật; chỉ xem cặp trích do công cụ J1 trả về theo yêu cầu."
+  ]
+}

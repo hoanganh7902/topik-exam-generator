@@ -1,0 +1,470 @@
+{
+  "part": "doc-b",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "time": "2026-12-13T07:51:20.808824+07:00",
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0071 doc-b",
+    "nhom_da_check": [
+      "80-81",
+      "82-85",
+      "86-88",
+      "89-92",
+      "93-95",
+      "96-97",
+      "98-99",
+      "100-101",
+      "102-104"
+    ],
+    "final": {
+      "exit_code": 0,
+      "cau_truc_loi": 0,
+      "cau_truc_ghi_chu": 15,
+      "ngu_phap_chan": 0,
+      "ngu_phap_canh_bao": 3,
+      "mo_ho_loi_chac_chan": 0,
+      "J1_cap_nghi_ngo": 0,
+      "J1_nguong": 0.45,
+      "J1_so_de": 63,
+      "J1_de_dang_soan": 3
+    },
+    "ngu_phap_canh_bao": [
+      {
+        "cau": [
+          92
+        ],
+        "mau": "ᆫ다며",
+        "xu_ly": "Giữ gián tiếp dẫn lời, không thấy trong giáo trình là cảnh báo chưa phải lỗi."
+      },
+      {
+        "cau": [
+          98,
+          99
+        ],
+        "mau": "려+하",
+        "xu_ly": "Giữ cấu trúc 의도 하려 하기보다 đúng ngữ cảnh, cần reviewer độc lập."
+      }
+    ],
+    "do_dai_han_theo_parser": {
+      "80": 21,
+      "81": 20,
+      "82": 152,
+      "83": 152,
+      "84": 139,
+      "85": 153,
+      "86": 142,
+      "87": 177,
+      "88": 159,
+      "89": 171,
+      "90": 137,
+      "91": 179,
+      "92": 172,
+      "93": 205,
+      "94": 187,
+      "95": 207,
+      "96": 411,
+      "97": 411,
+      "98": 302,
+      "99": 302,
+      "100": 360,
+      "101": 360,
+      "102": 332,
+      "103": 332,
+      "104": 332
+    },
+    "thu_tung_vi_tri_chen": {
+      "93": "㉠ duy nhất: 이와 달리 nối 나무/금속; 그래서 nối truyền nhiệt nhanh với bỏng; đã thử ㉡㉢㉣, xem Nhiễu.",
+      "94": "㉢ duy nhất: 처음에는팔 giới thiệu đo; 그런데 tạo chênh lệch; 이런차이 cần đứng sau; đã thử mọi vị trí.",
+      "95": "㉢ duy nhất: 바로이장면 nối cảnh tắt đèn trước lúc thuật lại nội tâm con; đã thử mọi vị trí."
+    },
+    "tu_ngoai_kho_krdict": [
+      {
+        "tu_tieng_Han": "산골",
+        "id": "62181",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "구석진 깊은 산속.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "miền sơn cước, miền núi",
+            "giai_nghia": "Trong núi sâu hẻo lánh."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62181",
+        "cau": [
+          81
+        ],
+        "doi_chieu": "산골"
+      },
+      {
+        "tu_tieng_Han": "초록",
+        "id": "80522",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "노란색과 파란색의 중간색으로, 짙은 풀과 같은 색.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "xanh lục, xanh lá cây",
+            "giai_nghia": "Màu giữa vàng và xanh, giống như màu cỏ đậm."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=80522",
+        "cau": [
+          83
+        ],
+        "doi_chieu": "초록: màu xanh, không phải 초록 80521 nghĩa tóm tắt"
+      },
+      {
+        "tu_tieng_Han": "잡아당기다",
+        "id": "24754",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "잡아서 자기 앞쪽으로 끌다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "lôi kéo",
+            "giai_nghia": "Nắm lấy và kéo về phía trước."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24754",
+        "cau": [
+          87
+        ],
+        "doi_chieu": "잡아당기다"
+      },
+      {
+        "tu_tieng_Han": "프린터",
+        "id": "84506",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "컴퓨터의 출력 결과를 종이에 인쇄하는 기계.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "máy in ",
+            "giai_nghia": "Máy in kết quả công suất của máy tính lên giấy. "
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=84506",
+        "cau": [
+          87
+        ],
+        "doi_chieu": "máy in máy tính gia đình"
+      },
+      {
+        "tu_tieng_Han": "널다",
+        "id": "42812",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "볕을 쬐거나 바람을 쐬어 말리기 위하여 펼쳐 놓다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "phơi",
+            "giai_nghia": "Trải rộng ra phơi nắng hay hong gió để làm khô."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42812",
+        "cau": [
+          88
+        ],
+        "doi_chieu": "máy báo 너 nhưng ngữ cảnh là 널다: phơi; không dùng đại từ 너 64390 hoặc số bốn 너 92077"
+      },
+      {
+        "tu_tieng_Han": "그곳",
+        "id": "17207",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "앞에서 이미 이야기한 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi đó, chỗ đó",
+            "giai_nghia": "Từ chỉ nơi đã nói đến ở phía trước."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207",
+        "cau": [
+          90
+        ],
+        "doi_chieu": "nơi đã nhắc: phòng dùng chung"
+      },
+      {
+        "tu_tieng_Han": "성급하다",
+        "id": "63089",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "차분하거나 침착하지 않고 급하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nóng vội, vội vàng",
+            "giai_nghia": "Không bình tĩnh hay điềm tĩnh mà gấp gáp."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63089",
+        "cau": [
+          95
+        ],
+        "doi_chieu": "máy báo gốc 성급"
+      },
+      {
+        "tu_tieng_Han": "낡다",
+        "id": "36846",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "물건이 오래되어 허름하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "cũ",
+            "giai_nghia": "Đồ vật lâu ngày sờn."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+        "cau": [
+          96,
+          97
+        ],
+        "doi_chieu": "vé tàu cũ, không phải tư tưởng cổ hủ"
+      },
+      {
+        "tu_tieng_Han": "뻐근하다",
+        "id": "61635",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "가슴이 어떤 느낌으로 꽉 차서 터질 듯하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nặng nề, bức bối ",
+            "giai_nghia": "Lồng ngực căng đầy bởi cảm giác nào đó nên như muốn vỡ tung. "
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61635",
+        "cau": [
+          96,
+          97
+        ],
+        "doi_chieu": "máy báo gốc 뻐근; cảm giác ngực đầy vì xúc động"
+      },
+      {
+        "tu_tieng_Han": "덮다",
+        "id": "67468",
+        "nghia_id": "4",
+        "nghia_tieng_Han": "펼쳐져 있는 책 등을 닫다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "gập lại",
+            "giai_nghia": "Đóng cuốn sách đang mở lại."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468",
+        "cau": [
+          98,
+          99
+        ],
+        "doi_chieu": "gập công책; không phải phủ che hay giấu sự thật"
+      },
+      {
+        "tu_tieng_Han": "초안",
+        "id": "79619",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "원고나 문서 등을 처음 대강 적음. 또는 그 원고나 문서.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bản thảo",
+            "giai_nghia": "Việc viết đại khái lần đầu những cái như văn bản hay bài viết. Hoặc văn bản, bài viết đó."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79619",
+        "cau": [
+          98,
+          99
+        ],
+        "doi_chieu": "bản viết đầu, không chọn nghĩa 2 kế hoạch"
+      },
+      {
+        "tu_tieng_Han": "세밀하다",
+        "id": "70179",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "자세하고 빈틈이 없이 꼼꼼하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tỉ mỉ, cặn kẽ",
+            "giai_nghia": "Chi tiết và kĩ càng không có sơ hở. "
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70179",
+        "cau": [
+          102,
+          103,
+          104
+        ],
+        "doi_chieu": "máy báo gốc 세밀"
+      },
+      {
+        "tu_may_bao": "켜지다",
+        "cau": [
+          96,
+          97
+        ],
+        "trang_thai": "da_doi_chieu_co_so_khong_co_muc_exact",
+        "ghi_chu": "Không có mục exact 켜지다 trong kho KRDICT cục bộ. Đối chiếu cơ sở 켜다 72168 nghĩa 2 bật thiết bị điện, phù hợp câu 불빛이 켜지고 있었다. Dạng dẫn xuất biểu thị đèn được bật/sáng; không giả là tra exact.",
+        "muc_exact_trong_kho_cuc_bo": false,
+        "dan_chung_co_so": [
+          {
+            "tu_tieng_Han": "켜다",
+            "id": "72168",
+            "nghia_id": "2",
+            "nghia_tieng_Han": "전기 제품 등을 작동하게 만들다.",
+            "nghia_tieng_Viet": [
+              {
+                "tu_tuong_duong": "bật",
+                "giai_nghia": "Làm cho các thiết bị điện tử hoạt động."
+              }
+            ],
+            "grade_krdict": "초급",
+            "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72168"
+          }
+        ]
+      },
+      {
+        "tu_may_bao": "윗글",
+        "cau": [
+          97,
+          99,
+          100,
+          101,
+          104
+        ],
+        "trang_thai": "da_doi_chieu_co_so_khong_co_muc_exact",
+        "ghi_chu": "Không có mục exact 윗글 trong kho KRDICT cục bộ. Đối chiếu cấu tạo 위 71462 nghĩa 7 phần nội dung ở trước + 글 59226 nghĩa 1 bài viết; phù hợp bài văn ở phía trên. Giữ nguyên câu hỏi và câu lệnh chuẩn bắt buộc; không giả là tra exact từ ghép.",
+        "muc_exact_trong_kho_cuc_bo": false,
+        "dan_chung_co_so": [
+          {
+            "tu_tieng_Han": "위",
+            "id": "71462",
+            "nghia_id": "7",
+            "nghia_tieng_Han": "글 등에서 앞에 말한 내용.",
+            "nghia_tieng_Viet": [
+              {
+                "tu_tuong_duong": "như trên",
+                "giai_nghia": "Nội dung đã nói ở phần trước trong bài viết v.v..."
+              }
+            ],
+            "grade_krdict": "초급",
+            "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71462"
+          },
+          {
+            "tu_tieng_Han": "글",
+            "id": "59226",
+            "nghia_id": "1",
+            "nghia_tieng_Han": "생각이나 일 등의 내용을 글자로 나타낸 것.",
+            "nghia_tieng_Viet": [
+              {
+                "tu_tuong_duong": "bài viết, đoạn viết, bài văn",
+                "giai_nghia": "Cái thể hiện bằng chữ nội dung công việc hay suy nghĩ v.v ..."
+              }
+            ],
+            "grade_krdict": "초급",
+            "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59226"
+          }
+        ]
+      },
+      {
+        "tu_may_bao": "윗",
+        "cau": [
+          102
+        ],
+        "trang_thai": "da_doi_chieu_co_so_khong_co_muc_exact",
+        "ghi_chu": "Không có mục exact 윗 trong kho KRDICT cục bộ. Đây là tín hiệu tách từ trong 윗글, đối chiếu cơ sở 위 71462 nghĩa 7 và 글 59226 nghĩa 1; không diễn giải là từ vựng nội dung khác và không giả tra exact.",
+        "muc_exact_trong_kho_cuc_bo": false,
+        "dan_chung_co_so": [
+          {
+            "tu_tieng_Han": "위",
+            "id": "71462",
+            "nghia_id": "7",
+            "nghia_tieng_Han": "글 등에서 앞에 말한 내용.",
+            "nghia_tieng_Viet": [
+              {
+                "tu_tuong_duong": "như trên",
+                "giai_nghia": "Nội dung đã nói ở phần trước trong bài viết v.v..."
+              }
+            ],
+            "grade_krdict": "초급",
+            "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71462"
+          },
+          {
+            "tu_tieng_Han": "글",
+            "id": "59226",
+            "nghia_id": "1",
+            "nghia_tieng_Han": "생각이나 일 등의 내용을 글자로 나타낸 것.",
+            "nghia_tieng_Viet": [
+              {
+                "tu_tuong_duong": "bài viết, đoạn viết, bài văn",
+                "giai_nghia": "Cái thể hiện bằng chữ nội dung công việc hay suy nghĩ v.v ..."
+              }
+            ],
+            "grade_krdict": "초급",
+            "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59226"
+          }
+        ]
+      }
+    ],
+    "luu_y_cap": "Grade KRDICT sơ/trung/cao chỉ tham khảo, không nhận là exact TOPIK 1–6.",
+    "bo_sung_nguon_time": "2026-12-13T07:53:06.023739+07:00",
+    "bo_sung_nguon": "Đã đối chiếu đủ cả ba tín hiệu còn lại với lemma + ID + nghĩa cụ thể; không sửa nội dung nên giữ kết quả part-check final trước đó. Grade KRDICT không quy đổi thành TOPIK."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "đội sửa cầu nhỏ nối lại đường",
+    "81": "sân khấu lưu động đến miền núi",
+    "82": "xác định ưu tiên theo mục tiêu",
+    "83": "màu lá vốn có lộ ra",
+    "84": "hỏi cả quá trình suy nghĩ",
+    "85": "khoảng trống làm nổi thông tin",
+    "86": "trình tự dùng đá mài",
+    "87": "khởi động máy in",
+    "88": "khoảng cách khi phơi quần áo",
+    "89": "nhận diện tình huống gây chi tiêu",
+    "90": "riêng tư trong phòng dùng chung",
+    "91": "du lịch đem quyền và lợi ích cho dân",
+    "92": "giới hạn lời đùa theo người nghe",
+    "93": "vật liệu truyền nhiệt ở nồi",
+    "94": "đo từ cánh tay đến chuẩn chung",
+    "95": "chuyển điểm nhìn cha sang con",
+    "96-97": "vé tàu cũ gợi nhớ em",
+    "98-99": "bản nháp để kiểm và phát triển suy nghĩ",
+    "100-101": "giá trị và giới hạn bảng xếp hạng",
+    "102-104": "duy trì ngôn ngữ bằng sử dụng sống"
+  },
+  "limitations": [
+    "Chỉ soạn và tự kiểm, chưa evals giải mù/reviewer bản ngữ độc lập.",
+    "Chưa media, PDF, upload hoặc Telegram; không sửa khung hay de-nhap.",
+    "Ba tín hiệu 켜지다/윗글/윗 không có mục từ exact trong KRDICT cục bộ; đã xác minh nghĩa cơ sở, chỉ ghi bằng chứng dẫn xuất/ghép, không suy cấp TOPIK.",
+    "J1 máy không có cặp nghi ngờ; không đọc đề cũ hoặc giáo trình để tự so sánh."
+  ]
+}

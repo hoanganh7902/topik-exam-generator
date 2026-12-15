@@ -1,0 +1,43 @@
+{
+  "part": "doc-b",
+  "da_soan": {"tu": 80, "den": 104, "so_cau": 25, "file": "parts/doc-b.md"},
+  "checks": {
+    "tung_nhom": "Đã chạy scheduled_runner.py part-check sau mỗi nhóm; sửa hết lỗi trước khi sang nhóm sau.",
+    "final": "scheduled_runner.py part-check PBT-T2-0058 doc-b --final: exit 0",
+    "structure": {"loi": 0, "ghi_chu": 16, "noi_dung_ghi_chu": "Từ ngoài kho trong đoạn, tất cả nằm trong hạn mức từng nhóm; không có từ ngoài kho trong phương án."},
+    "do_dai": "Đã kiểm bằng runner; không còn độ dài ngoài khoảng hoặc lệch do_dai_muc_tieu.",
+    "grammar": {"chan": 0, "canh_bao": 0, "ghi_chu": 0},
+    "mo_ho_cau_truc": "Không có lỗi chắc chắn.",
+    "j1": {"cap_nghi_ngo": 0, "nguong": 0.45, "so_de_so_sanh": 50, "de_dang_soan": 3},
+    "tu_giai": "Đã tự đối chiếu đáp án và từng nhiễu. Câu 93 chỉ ㉣ có cùng lúc tiền ngữ 같은 박자 và hậu ngữ 그 소리. Câu 94 chỉ ㉠ cung cấp phép trừ cho 이렇게 구한 값. Câu 95 chỉ ㉠ cung cấp giới hạn địa điểm cho 이런 장소의 제한. Các vị trí còn lại làm mất tiền ngữ hoặc ngắt chuỗi liên kết; lý do từng phương án nằm trong Nhiễu.",
+    "tu_ngoai_kho_trong_doan": ["이곳", "단단", "찍히다", "당기다", "멀쩡", "원문", "끌어당기다", "나란히", "단서", "박자", "톱", "저울", "그곳", "묵직", "쇳조각", "갈리다", "가령", "열거"]
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "Khôi phục chuyến tàu nhỏ ở làng",
+    "81": "Lớp đọc kịch cuối tuần",
+    "82": "Tương phản màu giúp tìm vật",
+    "83": "Chuông giờ kết nối nhịp sống cộng đồng",
+    "84": "Cảm giác nóng lạnh và tốc độ truyền nhiệt",
+    "85": "Dấu chân phụ thuộc tính chất đất",
+    "86": "Đường truyền tải và điểm cố định cầu dây",
+    "87": "Ghi chú lề lẫn vào bản chép tay",
+    "88": "Dụng cụ mang sợi ngang khi dệt",
+    "89": "Trải nghiệm chơi giúp hiểu cách áp dụng luật",
+    "90": "Ghi điều chưa biết thành câu hỏi học tập",
+    "91": "Bản đồ vẽ tay thể hiện trải nghiệm cá nhân",
+    "92": "Nhận diện và chia sẻ công việc thầm lặng",
+    "93": "Nhịp kéo cưa của hai người",
+    "94": "Trừ khối lượng hộp khi cân vật",
+    "95": "Phê bình giới hạn góc kể của đồ vật",
+    "96–97": "Người phụ việc lần đầu được giao chìa khóa xưởng",
+    "98–99": "Giữ dấu vết lựa chọn và thay đổi trong quá trình tạo kết quả",
+    "100–101": "Chuẩn bị và tổ chức cuộc họp ngắn để ra quyết định",
+    "102–104": "Giải thích quy tắc để khách mới tự áp dụng"
+  },
+  "limitations": [
+    "Đây là tự kiểm bản soạn, chưa phải kết quả evals độc lập.",
+    "Máy kiểm mơ hồ chỉ bắt lỗi cấu trúc; đáp án duy nhất vẫn cần người giải mù xác nhận.",
+    "Chưa tạo media, chưa gộp de-nhap.md, không upload và không gửi Telegram."
+  ]
+}

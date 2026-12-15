@@ -1,0 +1,254 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "J1",
+   "cau": 62,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Điểm giống 0.68 với câu 62 của PBT-T2-0011 (cao, thông báo đổi tuyến buýt dạng 'đối tượng + nội dung'). Nên đổi loại thông tin (ví dụ chủ đề khác như tạm dừng thu gom rác hoặc đóng cửa thư viện) và đáp án đúng. (B)",
+   "sua": "Điểm giống 0.68 với câu 62 của PBT-T2-0011 (cao, thông báo đổi tuyến buýt dạng 'đối tượng + nội dung'). Nên đổi loại thông tin (ví dụ chủ đề khác như tạm dừng thu gom rác hoặc đóng cửa thư viện) và đáp án đúng. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 67,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Điểm giống 0.62 với câu 67 của PBT-T2-0009 (cùng khung nguyên nhân, hậu quả, cách xử lý, bước tiếp). Đổi tình huống và thông tin cần sắp xếp, không chỉ đổi cách diễn đạt. (B)",
+   "sua": "Điểm giống 0.62 với câu 67 của PBT-T2-0009 (cùng khung nguyên nhân, hậu quả, cách xử lý, bước tiếp). Đổi tình huống và thông tin cần sắp xếp, không chỉ đổi cách diễn đạt. (B)"
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 1,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhân viên nói \"단추도 같이 달아 드릴게요\" nên tranh ② (nhân viên đang khâu cúc áo) có thể bị người nghe chọn; tranh ① chỉ là lúc khách chỉ vết bẩn nên hai tranh cùng bảo vệ được. [A nêu, người phân xử đồng ý]",
+   "sua": "Bỏ việc khâu cúc khỏi lời nhân viên (chỉ nói về vết bẩn và hai ngày) hoặc đổi tranh ② sang hành động không được nhắc trong hội thoại."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 2,
+   "muc": "CHẶN",
+   "mo_ta": "Lời nữ khách \"머리는 자르고 나서 감을게요\" vừa gượng (không liền với câu trước \"요즘 자꾸 눈을 찔러서요\") vừa nhắc rõ việc gội đầu nên tranh ② (nữ khách nằm gội đầu) có thể bị chọn; đáp án có nguy cơ không duy nhất. [A nêu, người phân xử đồng ý]",
+   "sua": "Bỏ câu \"머리는 자르고 나서 감을게요\"; kết thúc bằng lời liền mạch như \"요즘 자꾸 눈을 찔러서요. 그 정도면 될 것 같아요.\" (không nhắc gội đầu, sấy tóc hay trả tiền)."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 49,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "\"지구에서 백 년 거리에 있는 별\" (cả lời nghe và phương án ②) là cách nói gượng: khoảng cách không tính bằng \"năm\"; người học dễ bắt chước nói sai (đúng: 빛이 지구에 닿는 데 백 년이 걸리는 별 / 백 광년). [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành \"빛이 지구에 닿는 데 백 년이 걸리는 별이 있다면\" ở lời nghe, và ② thành \"빛이 지구에 닿는 데 백 년이 걸리는 별은 백 년 뒤에야 우리 눈에 보이기 시작한다.\""
+  },
+  {
+   "ma_muc": "A8",
+   "cau": 53,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đáp án mẫu viết \"해마다 꾸준히 늘었다\" nhưng số liệu chỉ có các mốc 2015, 2017, 2019, 2021, 2023 (cách hai năm), nên \"해마다\" không có căn cứ từ tài liệu. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành \"꾸준히 늘었다\" hoặc \"조사 시기마다 늘었다\"; cập nhật Ý chính nếu cần."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 54,
+   "muc": "CHẶN",
+   "mo_ta": "Đáp án mẫu mở bài chép nguyên câu dẫn của đề: \"최근 인공지능 기술이 우리의 일상과 여러 산업에 빠르게 도입되고 있다.\" trong khi câu lệnh cấm \"문제를 그대로 옮겨 쓰지 마시오\" và mục Lỗi thường gặp cũng nêu \"chép lại đề\". Bài mẫu tự vi phạm quy tắc chấm. Độ dài mẫu chỉ khoảng 602 ký tự (tính cả dấu cách), sát cận dưới 600. [A nêu, người phân xử đồng ý]",
+   "sua": "Viết lại câu mở bài bằng lời khác (ví dụ \"인공지능은 어느새 우리 생활과 여러 분야에 깊숙이 자리 잡았다.\") và thêm khoảng 1–2 câu ở thân bài để bài mẫu dài khoảng 630–670 ký tự; cập nhật \"Ý chính\" nếu cần."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 55,
+   "muc": "CHẶN",
+   "mo_ta": "Câu '아무리 바빠도 아침은 거르지 ( ).' không có chủ ngữ. Phương án ③ '않나 봐요' đúng ngữ pháp và hợp nghĩa ('dù bận cũng không bỏ bữa sáng thì phải', nói về người khác), nên ② '않으려고 해요' và ③ cùng bảo vệ được. Ghi chú nhiễu 'sai chức năng với chủ ngữ là người nói' không có căn cứ trong câu vì câu không nêu chủ ngữ. [B nêu, người phân xử đồng ý]",
+   "sua": "Thêm chủ ngữ ngôi thứ nhất để loại ③, ví dụ '저는 아무리 바빠도 아침은 거르지 ( ).' (③ '않나 봐요' khi đó sai vì người nói không phỏng đoán về chính mình), hoặc đổi ③ thành phương án sai rõ như '않을 걸 그랬어요'."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 63,
+   "muc": "CHẶN",
+   "mo_ta": "Thông báo ghi '공사 중에는 숲속 놀이터를 이용해 주세요'. Phương án ② '공사 중에도 놀이터를 이용할 수 있다' cũng đúng theo nghĩa rộng (vẫn dùng được sân chơi, là sân chơi khác), còn ③ '숲속 놀이터로 가야 한다' lại mạnh hơn lời nhờ '이용해 주세요'. Hai đáp án cùng bảo vệ được. [B nêu, người phân xử đồng ý]",
+   "sua": "Sửa ② thành phương án sai xác định, ví dụ '공사 중에는 이 놀이터를 이용할 수 없다' hoặc '공사 중에는 놀이터를 이용할 수 없다' mâu thuẫn rõ hơn là '(이 놀이터)' và đổi ③ thành '공사 기간에는 숲속 놀이터를 이용할 수 있다'."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 69,
+   "muc": "CHẶN",
+   "mo_ta": "Đáp án ③ (가)-(다)-(라)-(나) gượng ở '이때' của (라) đứng sau (다) '연락 없이 기다리게 하면...' (ví dụ '십 분쯤 늦어요' không nối với việc không liên lạc). Phương án ② (가)-(다)-(나)-(라) mạch tự nhiên hơn: (나) '도착 시간을 정확히 알려 주면' rồi (라) '이때 ... 이유보다 시간을 먼저 말하는 것이 좋다'. Hai đáp án cùng hợp lý, thậm chí ② tự nhiên hơn đáp án. [B nêu, người phân xử đồng ý]",
+   "sua": "Viết lại (라) và (나) để chỉ có một thứ tự đúng, ví dụ đổi (라) thành câu không có '이때' mà có tiền ngữ chỉ định trỏ rõ vào (다), hoặc đổi (나) thành câu bắt đầu bằng 그러면/그렇게 phụ thuộc vào (라) để (나) không đứng trước (라)."
+  },
+  {
+   "ma_muc": "A3",
+   "cau": 104,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhiễu ③ '직장인이 저녁에 갈 곳이 없어서 다른 도시로 이사를 간다' gần với câu gốc '문을 연 곳이 없다 보니 사람들은 일찍 집으로 돌아가거나 다른 도시로 떠난다' nên bảo vệ được một phần; chỉ khác '이사' và 'phần nhỏ người'. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi ③ thành nhiễu sai rõ, ví dụ '직장인은 낮에 여유가 많아서 저녁에 갈 곳을 찾지 않는다'."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"여러\" là định từ chức năng thông dụng, không phải từ khóa nội dung. (A)"
+  },
+  {
+   "ma_muc": "D8",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nhãn \"khác\" là nhóm gộp nhiều loại chỗ trống thực tế khác nhau chứ không phải một loại duy nhất, nên tỉ lệ 53% không chứng minh thiếu đa dạng; tôi chưa đọc phần Đọc để xác minh từng chỗ. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu 3 là câu chọn đồ thị; chiến lược nhiễu đã ghi trong khối [HÌNH] (J5), nên thiếu dòng \"Nhiễu:\" chỉ là khác định dạng; nghĩa các đồ thị sai (đảo thứ hạng, sai số) xác định được. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"모두\" ở phương án sai ① (mục mềm G9); đáp án đúng ④ không bị lộ vì ② ③ không có từ tuyệt đối và ① sai rõ (người nam không đồng ý hoàn toàn). (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"모두\" ở nhiễu ② là mục mềm; đáp án đúng ④ dùng \"도 있다\" tự nhiên, ① ③ sai rõ, không có hai đáp án. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"항상\" ở nhiễu ④ là mục mềm (G9); ① ③ cũng sai rõ bằng nội dung trái chứ không chỉ nhờ từ tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"모두\" ở nhiễu ③ là mục mềm; nhiễu ④ cũng có \"아무런 ... 않는다\" mang tính tuyệt đối nên không riêng lộ ③, đáp án ② vẫn duy nhất. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 46,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Với câu hỏi cách nói/phương thức trình bày, thư viện chỉ có K5 làm chiến lược áp dụng; ba nhiễu khác nhau rõ về nghĩa (phê phán, kể kinh nghiệm, so sánh hai ý) và đều sai xác định được. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] \"항상\" ở nhiễu ③ là mục mềm; ③ sai rõ so với \"짧게는 몇 년, 길게는 수천 년\"; câu 49 được sửa riêng ở lỗi A5 (cách nói \"백 년 거리\"). (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 80,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm giống chỉ 0.45; tiêu đề về xe buýt tự lái thử nghiệm, khác chủ đề với câu 81 đề PBT-T2-0002, trùng chỉ ở khuôn dạng tiêu đề tin tức 'X, Y몰려' của họ L, không phải cùng ý. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-04",
+  "ket_luan": "không đạt"
+ }
+}

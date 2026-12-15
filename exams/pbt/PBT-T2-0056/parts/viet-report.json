@@ -1,0 +1,29 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "part_check_tung_nhom": {
+      "51-51": "0 lỗi, 0 ghi chú",
+      "52-52": "0 lỗi, 0 ghi chú",
+      "53-53": "0 lỗi, 0 ghi chú",
+      "54-54": "0 lỗi, 0 ghi chú"
+    },
+    "part_check_final": "Thành công; cấu trúc 0 lỗi, 0 ghi chú; ngữ pháp 0 CHẶN, 0 CẢNH BÁO, 0 ghi chú; không có câu Đọc cần kiểm mơ hồ",
+    "j1": "0 cặp nghi ngờ ở ngưỡng 0.45; đối chiếu 48 đề, gồm 3 đề đang soạn song song",
+    "b1_da_dung": "Không có đáp án nào trùng nhiều đề trong 48 đề T2",
+    "do_dai_dap_an_mau": {"53": 242, "54": 655},
+    "do_dai_quy_uoc": "Đếm cả dấu cách, dấu câu và xuống dòng; nằm trong khoảng 200–300 và 600–700",
+    "tu_ra": "51: hai chỗ trống lần lượt đổi ngày bắt đầu thuê và hỏi cách nộp giấy, không đổi thời hạn thuê. 52: chuyển nhìn xa đối lập với nhìn màn hình gần; khó chịu kéo dài cần tìm nguyên nhân. 53: bốn tỷ lệ cộng 100%, nguyên nhân có sẵn trong tài liệu. 54: trả lời đủ ý nghĩa, nguyên nhân và phương pháp bằng văn nghị luận; không chép đề. Viết tự luận nên không có bốn phương án hoặc Nhiễu theo khuôn riêng trong SKILL."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Email đề nghị đổi ngày bắt đầu thuê trang phục sân khấu, hỏi nộp giấy thay đổi qua email",
+    "52": "Nghỉ mắt sau khi tập trung nhìn gần và tìm nguyên nhân khi khó chịu kéo dài",
+    "53": "Biểu đồ tròn cơ cấu mục đích tham gia lớp thủ công; lý do mục đích làm quà phổ biến nhất",
+    "54": "Xây dựng lòng tin qua những hành động nhỏ được thực hiện đều đặn"
+  },
+  "limitations": [
+    "Chưa chạy evals hoặc reviewer độc lập; đây là báo cáo tự kiểm phần soạn.",
+    "Chưa tạo hoặc xem media, PDF; chưa upload và chưa gửi Telegram."
+  ]
+}

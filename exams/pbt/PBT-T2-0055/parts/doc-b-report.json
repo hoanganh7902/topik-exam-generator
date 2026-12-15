@@ -1,0 +1,17 @@
+{
+  "part": "doc-b",
+  "da_soan": {"ma_de": "PBT-T2-0055", "cau": "80-104", "so_cau": 25, "file": "parts/doc-b.md"},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0055 doc-b --final",
+    "exit_code": 0,
+    "structure": {"loi": 0, "ghi_chu": 19, "ghi_chu_noi_dung": "Từ ngoài kho trong đoạn nằm trong mức cho phép; phương án không còn từ vượt trần. Độ dài sau sửa không còn ghi chú lệch bậc khung."},
+    "grammar": {"chan": 0, "canh_bao": 3, "xu_ly": ["Câu 82: 는 쪽 là định ngữ + danh từ chỉ phía/vật được so sánh, phù hợp hai vật cùng kích thước.", "Câu 96 và 97 cùng đoạn: 있느냐는 물음 là dẫn câu hỏi gián tiếp làm định ngữ cho 물음, phù hợp lời hỏi của người lắp máy."]},
+    "mo_ho_cau_chen": {"loi_chac_chan": 0, "tu_giai": {"93": "Chỉ ㉢ nối hiện tượng bào gỗ có mùi trở lại với nguyên nhân thành phần hương thoát ra, rồi 이렇게 나온 성분 ở câu sau.", "94": "Chỉ ㉠ đưa độ cao tầm mắt làm tiền ngữ cho 이 높이; các vị trí sau khiến 이 높이 xuất hiện trước độ cao được định nghĩa.", "95": "Chỉ ㉠ giới thiệu hai màu đỏ/xanh và hai vai anh/em ngay trước 이 두 색; ba vị trí còn lại đều để đại từ này xuất hiện khi chưa có hai màu."}},
+    "tu_giai_dien": "Đã thử độc lập các phương án 82-85, 98, 103; mỗi câu có một lựa chọn khớp cả ý trước và ý sau. Dòng Nhiễu ghi lý do cụ thể.",
+    "j1": {"cap_nghi_ngo": 0, "nguong": 0.45, "so_de_so_sanh": 47, "de_dang_soan_song_song": 3},
+    "a5_d6": "Đã rà trợ từ, chủ ngữ và thời của truyện quá khứ; phương án không dựa vào 모두/항상/반드시/무조건 để lộ sai. 모두 ở đáp án 81 diễn đạt tiếp nhận đã kết thúc theo tiêu đề."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {"80": "Bến phà mở lại, rút ngắn đường đi làm", "81": "Lớp múa bóng hết chỗ ngay ngày tiếp nhận đầu", "82": "Ước lượng khoảng cách bằng thay đổi vị trí mắt", "83": "Âm vang trong hang", "84": "Ý nghĩa quy ước màu bản đồ", "85": "Mép giấy và cảm giác đau", "86": "Keo hồ tự nhiên và độ ẩm", "87": "Sưu tập mẫu đất và lưu trạng thái ban đầu", "88": "Lịch sử công dụng giỏ đan", "89": "Học qua thao tác có dự đoán và kiểm chứng", "90": "Lưu âm thanh lời kể", "91": "Nghề chỉnh dây đàn", "92": "Quy tắc chia sẻ đồ", "93": "Mùi gỗ sau khi bào", "94": "Chiều cao và khoảng cách khi treo tranh", "95": "Phê bình quy ước đổi vai bằng khăn", "96-97": "Người giữ quầy vé xem cuốn sổ khi kết thúc công việc", "98-99": "Hỏi lại để cùng hiểu đúng", "100-101": "Tên phòng cần thể hiện chức năng", "102-104": "Ghi nguồn kiến thức để tiếp tục kiểm chứng"},
+  "limitations": ["Chưa thực hiện giải mù hay reviewer độc lập; các kiểm này không phải ĐẠT EVALS VÒNG 1.", "Không tạo media, không gộp de-nhap.md, không upload, không gửi Telegram.", "J1 là đối chiếu máy ở ngưỡng 0.45, không chứng minh tuyệt đối không trùng ý."]
+}

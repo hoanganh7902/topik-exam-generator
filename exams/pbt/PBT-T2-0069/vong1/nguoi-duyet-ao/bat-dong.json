@@ -1,0 +1,15 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "H4",
+  "cau": 2,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "H4",
+   "cau": 2,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lời thoại nam là người bán nhận gói (상자에 넣어 드릴까요?), nữ là khách yêu cầu gói. Nhưng mô tả cả bốn tranh ghi nữ đeo tạp dề gói hoa và nam là khách. Người thực hiện thao tác bị đảo giới so với âm thanh; cần đồng bộ trước dựng hình.",
+   "sua": "Đổi nhãn người nói trong [VOICE] câu 2: câu hỏi của người bán sang 여자, lời yêu cầu của khách sang 남자 để khớp nữ gói và nam khách trong cả bốn tranh; hoặc đổi đồng bộ giới/vai người trong cả bốn mô tả hình. Giữ chỉ một tranh gói phần dưới đúng yêu cầu."
+  }
+ }
+]

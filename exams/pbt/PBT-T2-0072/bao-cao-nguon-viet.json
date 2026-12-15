@@ -1,0 +1,107 @@
+{
+  "exam": "PBT-T2-0072",
+  "checked_at": "2026-12-13T09:06:30.865+07:00",
+  "entries": [
+    {
+      "tu": "새롭다",
+      "id": "29029",
+      "matched": true
+    },
+    {
+      "tu": "기증하다",
+      "id": "38019",
+      "matched": true
+    },
+    {
+      "tu": "운반하다",
+      "id": "68924",
+      "matched": true
+    },
+    {
+      "tu": "쉽다",
+      "id": "66314",
+      "matched": true
+    },
+    {
+      "tu": "자연스럽다",
+      "id": "69512",
+      "matched": true
+    },
+    {
+      "tu": "공구",
+      "id": "22609",
+      "matched": true
+    },
+    {
+      "tu": "이렇다",
+      "id": "71157",
+      "matched": true
+    },
+    {
+      "tu": "전반적",
+      "id": "25299",
+      "matched": true
+    },
+    {
+      "tu": "가깝다",
+      "id": "65200",
+      "matched": true
+    },
+    {
+      "tu": "이기적",
+      "id": "71612",
+      "matched": true
+    },
+    {
+      "tu": "때문",
+      "id": "64555",
+      "matched": true
+    },
+    {
+      "tu": "수락하다",
+      "id": "64943",
+      "matched": true
+    },
+    {
+      "tu": "불가능하다",
+      "id": "71048",
+      "matched": true
+    },
+    {
+      "tu": "구체적",
+      "id": "60098",
+      "matched": true
+    },
+    {
+      "tu": "캠핑",
+      "id": "83129",
+      "matched": true
+    },
+    {
+      "tu": "어리다",
+      "id": "74176",
+      "matched": true
+    },
+    {
+      "tu": "센터",
+      "id": "74826",
+      "matched": true
+    },
+    {
+      "tu": "모르다",
+      "id": "29712",
+      "matched": true
+    },
+    {
+      "tu": "누구",
+      "id": "62078",
+      "matched": true
+    }
+  ],
+  "limitations": [
+    "Chưa evals độc lập, tạo media, xuất PDF hoặc đăng Miwiz; không tự ghi kết quả reviewer.",
+    "Từ vựng phần Viết chưa được runner quét hình thái tự động; đã đối chiếu danh sách lemma thủ công và ghi dẫn chứng từng mục được phát hiện.",
+    "주민센터, 운동용품, 캠핑용품 không có mục nguyên khối trong KRDICT JSONL; có dẫn chứng thành phần như bảng, chưa xác minh mục nguyên khối.",
+    "Chưa tự đối chiếu dạng câu 53/54 với đề liền trước vì phạm vi giao việc không cho đọc đề cũ; đã theo đúng phân công cột và ý nghĩa/nguyên nhân/phương pháp."
+  ]
+}

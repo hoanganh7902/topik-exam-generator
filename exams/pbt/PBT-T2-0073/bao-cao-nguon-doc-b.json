@@ -1,0 +1,174 @@
+{
+  "exam": "PBT-T2-0073",
+  "checked_at": "2026-12-13T09:47:42.125+07:00",
+  "entries": [
+    {
+      "tu": "그곳",
+      "id": "17207",
+      "matched": true
+    },
+    {
+      "tu": "메우다",
+      "id": "16106",
+      "matched": true
+    },
+    {
+      "tu": "지시",
+      "id": "27822",
+      "matched": true
+    },
+    {
+      "tu": "낡다",
+      "id": "36846",
+      "matched": true
+    },
+    {
+      "tu": "쓰임",
+      "id": "600476",
+      "matched": true
+    },
+    {
+      "tu": "몸체",
+      "id": "54765",
+      "matched": true
+    },
+    {
+      "tu": "신중히",
+      "id": "91266",
+      "matched": true
+    },
+    {
+      "tu": "겉면",
+      "id": "31339",
+      "matched": true
+    },
+    {
+      "tu": "물방울",
+      "id": "56309",
+      "matched": true
+    },
+    {
+      "tu": "임의",
+      "id": "72650",
+      "matched": true
+    },
+    {
+      "tu": "가두다",
+      "id": "14835",
+      "matched": true
+    },
+    {
+      "tu": "끌어당기다",
+      "id": "16270",
+      "matched": true
+    },
+    {
+      "tu": "내려놓다",
+      "id": "59468",
+      "matched": true
+    },
+    {
+      "tu": "두드리다",
+      "id": "67476",
+      "matched": true
+    },
+    {
+      "tu": "묵직하다",
+      "id": "57533",
+      "matched": true
+    },
+    {
+      "tu": "붙들다",
+      "id": "24547",
+      "matched": true
+    },
+    {
+      "tu": "새삼",
+      "id": "63349",
+      "matched": true
+    },
+    {
+      "tu": "쓸모",
+      "id": "66472",
+      "matched": true
+    },
+    {
+      "tu": "이곳",
+      "id": "71130",
+      "matched": true
+    },
+    {
+      "tu": "짓누르다",
+      "id": "77696",
+      "matched": true
+    },
+    {
+      "tu": "단단하다",
+      "id": "28370",
+      "matched": true
+    },
+    {
+      "tu": "머금다",
+      "id": "55429",
+      "matched": true
+    },
+    {
+      "tu": "밀어내다",
+      "id": "56372",
+      "matched": true
+    },
+    {
+      "tu": "철거",
+      "id": "77973",
+      "matched": true
+    },
+    {
+      "tu": "또다시",
+      "id": "52122",
+      "matched": true
+    }
+  ],
+  "base_form_evidence": {
+    "for": "윗글/윗fixedcanonicalexamcommands",
+    "exact_compound_found": false,
+    "note": "Baseformsupportonly;notexactcompounddictionaryclaim.",
+    "entries": [
+      {
+        "tu": "글",
+        "id": "59226",
+        "grade": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59226",
+        "sense": [
+          {
+            "id": "1",
+            "ko": "생각이나 일 등의 내용을 글자로 나타낸 것.",
+            "vi": [
+              {
+                "tu_tuong_duong": "bài viết, đoạn viết, bài văn",
+                "giai_nghia": "Cái thể hiện bằng chữ nội dung công việc hay suy nghĩ v.v ..."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tu": "위",
+        "id": "71462",
+        "grade": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71462",
+        "sense": [
+          {
+            "id": "7",
+            "ko": "글 등에서 앞에 말한 내용.",
+            "vi": [
+              {
+                "tu_tuong_duong": "như trên",
+                "giai_nghia": "Nội dung đã nói ở phần trước trong bài viết v.v..."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

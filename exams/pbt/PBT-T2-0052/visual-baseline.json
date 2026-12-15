@@ -1,0 +1,12 @@
+{
+  "draft_sha256": "b68f9cbafa19186db6603366f69d9c8ce997f8e3f1ce6d28c18b7815776eea90",
+  "purpose": "Appearance continuity from inspected images; preserve local actions and answer key",
+  "groups": [
+    {
+      "question": 2,
+      "reference": "2_2.png",
+      "reference_sha256": "b1baf1ec31f494a4fa687b1aabf3953ea388ae328a0c3b120269395d5e41b9b1",
+      "appearance": "Same man dark short hair GREEN shirt and brown trousers, woman ponytail PURPLE shirt black trousers; same wood table, same forearm-length white model sailboat with pointed bow LEFT and square stern RIGHT, ONE triangular WHITE sail centered on one mast. Paint color must ALWAYS BE BLUE, never green; paint can and brush paint BLUE. Same boat dimensions/sail geometry in all options. Local actions override people placement:2_1manLEFT holdsbow;womanRIGHT paintsBLUE onSAIL, hullwhite;2_2manLEFT holdsbow,womanRIGHT paintsBLUE lower sternRIGHT, sailWHITE;2_3womanLEFT holdsbow,manRIGHT paintsBLUE lower sternRIGHT,sailWHITE;2_4womanLEFT paintsBLUE lower pointedbowLEFT,manRIGHT holds squaresternRIGHT,sailWHITE. No arrows/text/symbols/panels. Preserve exactly those distinct local actions and colors. SPECIAL CRITICAL for2_4: DO NOT COPY positions of reference. Swap the people: WOMAN ON IMAGE LEFT and MAN ON IMAGE RIGHT. Woman paints POINTED LEFT BOW at left tip blue. Man holds SQUARE RIGHT STERN at right end. White sail leans LEFT, mast at center. Blue painted patch LEFT only, RIGHT stern still WHITE. It must clearly differ from2_2whichhasblueRIGHTstern. Exactlyone image scene."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "tung_nhom": "51, 52, 53, 54: đều 0 lỗi, 0 ghi chú ở lần kiểm cuối",
+    "final": "scheduled_runner.py part-check PBT-T2-0067 viet --final: exit 0",
+    "structure": "4 câu: 0 lỗi, 0 ghi chú",
+    "grammar": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+    "j1": "0 cặp nghi ngờ; ngưỡng 0.45; so 59 đề, gồm 3 đề đang soạn song song",
+    "do_dai_mau": {"53": 265, "54": 610},
+    "cach_dem": "Theo structure: bỏ ngắt dòng giữa đoạn, giữ dấu cách và dấu câu trong đoạn",
+    "tu_ra": "51: mỗi chỗ một câu, xin phép quay và xin chỉ chỗ ngồi; 52: phát hiện phần chưa hiểu và kết luận cách ôn; 53: đủ 8 tỷ lệ, hai mốc thời gian, hai địa bàn, nguyên nhân; 54: đủ lợi ích, hạn chế, quan điểm và căn cứ",
+    "luu_y_kiem_may": "Lần kiểm đầu câu 54 nhận nhầm 아니다 là đuôi 니다; đã diễn đạt lại thành 보장하지는 못한다, không sửa script hoặc chuẩn"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Email xin quay hướng dẫn dùng máy dệt để ôn và hỏi vị trí ngồi khi được phép",
+    "52": "Tự giải thích bằng lời mình để gọi lại thông tin, nối kiến thức và phát hiện chỗ chưa hiểu",
+    "53": "Bảng chọn túi vải/hộp thực phẩm ở hai khu dân cư năm 2023 và 2026; nguyên nhân là cơ sở rửa chung và giảm giá",
+    "54": "Công bằng khi phân chia cơ hội: niềm tin, giới hạn của cùng một tiêu chí, xem xét rào cản và công khai tiêu chuẩn"
+  },
+  "limitations": [
+    "Chỉ tự kiểm phần Viết; chưa có giải mù hoặc duyệt bản ngữ độc lập.",
+    "Không tạo media, evals, upload hoặc Telegram.",
+    "Kiểm J1 bằng máy không thay thế đánh giá trùng ý độc lập."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104],
+  "loi": [
+    {
+      "ma_muc": "A4",
+      "cau": 5,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② ‘오늘 가방에 다시 넣어 두셨군요’ gắn A7 (lặp ý). Cơ chế sai chính là gán việc người nam đã làm cho người nữ qua kính ngữ ‘두셨군요’; phần giải thích cũng xác nhận sai chủ thể. Đây phù hợp A5 (sai ngôi) hơn là chỉ lặp ý đã nói.",
+      "sua": "Đổi nhãn nhiễu ② sang A5 và giữ giải thích sai chủ thể; không cần đổi phương án."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 19,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② ‘발표할 때에는 친구의 얼굴만 보아야 한다’ gắn D1, nhưng D1 đòi hỏi chi tiết đúng mà không phải ý chính. Lời nghe không hề yêu cầu chỉ nhìn mặt bạn; từ ‘만’ biến phương án thành suy diễn sai, không phải chi tiết đúng.",
+      "sua": "Gắn D5 cho nhiễu ② và giải thích rằng việc luyện ánh mắt không có nghĩa chỉ nhìn mặt bạn."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 20,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ④ ‘자료를 만드는 직원의 수를 줄이는 것이 좋다’ gắn D4 (quá hẹp/rộng). Giảm số nhân viên tạo tài liệu không phải một phạm vi hẹp hơn của ý chia sẻ tài liệu; đây là giải pháp khác được suy ra từ từ khóa ‘직원/자료’.",
+      "sua": "Đổi nhãn ④ sang D5, mô tả lỗi suy ra việc giảm nhân sự từ vấn đề tiếp cận tài liệu."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 38,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ① ‘물에 오래 잠겨 있어서 둥근 모양으로 부풀게 된다’ gắn C8. Phương án thay cơ chế mài mòn bằng ngâm nước làm nở; nó không đảo nguyên nhân với kết quả hay đảo thứ tự như định nghĩa C8.",
+      "sua": "Gắn C7 (suy diễn sai cơ chế từ việc đá ở trong nước) hoặc C3 và điều chỉnh lời giải thích tương ứng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 42,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② ‘배경으로 음악을 들으면 일의 즐거움이 줄어든다’ gắn C8. Phương án đổi tác động từ giúp làm việc vui hơn sang giảm niềm vui, tức trái nội dung; không đảo quan hệ nhân quả hoặc thứ tự.",
+      "sua": "Đổi nhãn ② sang C3 và giữ phần giải thích chiều tác động bị nói ngược."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 48,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ① ‘기존 방식의 유지를 고집한다’ gắn K2 (cảm xúc đúng hướng nhưng sai mức độ). Người nam chấp nhận ý tưởng mới và đề nghị bổ sung điều kiện; cố giữ cách cũ là đổi lập trường, không phải tăng mức độ cùng một cảm xúc. Nhiễu ② cũng gắn K5 trong câu hỏi về thái độ, trong khi thư viện giới hạn K5 cho câu hỏi về cách nói.",
+      "sua": "Đổi ① sang K1; với ②, mô tả và gắn cơ chế trái lập trường thận trọng, hoặc thiết kế lại thành một thái độ đúng hướng nhưng quá mạnh để dùng K2."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 64,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ④ ‘아침을 택한 비율은 집 안이 집 밖보다 이십 퍼센트 높았다’ gắn C8, nhưng bảng chỉ bị đảo chiều so sánh 25 và 45; không có quan hệ nhân quả hoặc diễn tiến thời gian để đảo.",
+      "sua": "Đổi nhãn ④ sang C3 (chiều so sánh trái bảng) hoặc C5 (đổi số liệu/đối tượng so sánh), giữ căn cứ 25% và 45%."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 77,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ③ ‘답답하다’ gắn K3 nhưng giải thích là ‘해결 전 막막함을 밑줄 시점에 옮겼다’. Đây là cảm xúc trước đó của chính ‘나’, không phải cảm xúc của nhân vật khác theo định nghĩa K3.",
+      "sua": "Đổi nhãn ③ sang K4 và nêu rằng cảm xúc có thể hợp tình huống gặp lỗi ban đầu nhưng không khớp thời điểm được bạn giúp giải quyết."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 97,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ③ ‘지휘자는 그에게 노래를 그만둔 이유를 설명하라고 했다’ gắn C2 (chi tiết thật bị gán sai). Trong đoạn không có người nào yêu cầu giải thích lý do nghỉ hát; ‘누구도 왜 이제 왔느냐고 묻지 않았다’ còn nhấn mạnh không bị chất vấn. Đây không phải chuyển một chi tiết có thật sang nhân vật khác.",
+      "sua": "Đổi nhãn ③ sang C4, hoặc C3 nếu giải thích theo hướng đối lập với sự đón nhận không chất vấn; bỏ mô tả như thể có hành động yêu cầu giải thích trong bài."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 100,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② ‘소음을 줄이려는 입주자들의 요구가 지나치다고 비판한다’ gắn K3, nhưng đoạn không trình bày nhân vật/người nói khác có thái độ phê phán yêu cầu yên tĩnh để chuyển sang tác giả. Nhiễu sai vì gán cho tác giả một lập trường không có, thay vì lấy thái độ của người khác.",
+      "sua": "Gắn K4 nếu coi đó là thái độ có thể có trong tranh luận nhưng không khớp đoạn, hoặc viết lại nhiễu để cơ chế lấy thái độ của nhân vật khác thực sự hiện diện."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 104,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② ‘작성자가 지적의 근거를 질문하는 것은 수정 책임을 넘기는 행동이다’ gắn C2. Đoạn nói trực tiếp ‘수정 책임을 평가자에게 넘기는 일이 아니라’; phương án phủ nhận lời giải thích này, không chuyển một chi tiết thật sang nhân vật hoặc sự kiện khác.",
+      "sua": "Đổi nhãn ② sang C3 và giải thích đây là khẳng định ngược mệnh đề phủ định rõ trong đoạn."
+    }
+  ]
+}

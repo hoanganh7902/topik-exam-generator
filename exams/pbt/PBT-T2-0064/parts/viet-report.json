@@ -1,0 +1,31 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "part_check_tung_nhom": {
+      "51-51": "0 lỗi, 0 ghi chú",
+      "52-52": "0 lỗi, 0 ghi chú",
+      "53-53": "0 lỗi, 0 ghi chú",
+      "54-54": "0 lỗi, 0 ghi chú"
+    },
+    "part_check_final": "exit 0; cấu trúc 4 câu: 0 lỗi, 0 ghi chú; ngữ pháp: 0 CHẶN, 0 CẢNH BÁO, 0 ghi chú; J1: 0 cặp nghi ngờ, ngưỡng 0.45, so với 56 đề, trong đó 3 đề đang soạn song song",
+    "dem_ky_tu_script": {
+      "phuong_phap": "Python chuẩn đọc Đáp án mẫu tới Lỗi thường gặp; gom khoảng trắng thành một dấu cách, tính cả dấu cách và dấu câu",
+      "53": 294,
+      "54": 658
+    },
+    "tu_ra_soat": "51 có văn bản email chỉ xuất hiện một lần trong hình D, hai chỗ trống gắn với đổi ngày nhận và hỏi giờ; 52 phân biệt tắt màn hình với chủ động chuyển chú ý; cả 51 và 52 có hai biến thể cho từng chỗ trống. 53 đủ đối tượng, hai năm, đơn vị, bốn số liệu và hai nguyên nhân gắn đúng nhóm tuổi trong hình E. 54 trả lời đủ ba gợi ý, không chép lại câu hỏi, có quan điểm và căn cứ. Không có phương án hoặc nhãn Nhiễu trong phần tự luận.",
+    "da_dang": "Điều phối xác nhận metadata 0063: câu53 đồ thị cột, câu54 dạng ý nghĩa/lý do khó/phương pháp. 0064 dùng bảng và đổi câu54 sang lợi ích/hạn chế/quan điểm có căn cứ theo ưu tiên design-guide trong lời giao, vẫn giữ chủ đề từ chối lịch sự. Không đọc nội dung đề cũ."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Email xin lùi ngày nhận bộ mẫu màu từ thứ ba sang thứ năm, hỏi giờ đến nhận",
+    "52": "Chủ động chuyển chú ý sang môi trường xung quanh sau khi tìm hình trên màn hình",
+    "53": "Bảng khảo sát số lần tự nấu ăn mỗi tuần của tuổi 20 và tuổi 50 năm 2021/2025; chi phí ăn ngoài và con ra ở riêng",
+    "54": "Lợi ích và hạn chế của từ chối lịch sự; quan điểm ưu tiên rõ ràng đồng thời tôn trọng người nhờ"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn, chưa phải evals độc lập.",
+    "Chưa tạo hoặc kiểm trực quan media/PDF; chưa upload hoặc gửi thông báo."
+  ]
+}

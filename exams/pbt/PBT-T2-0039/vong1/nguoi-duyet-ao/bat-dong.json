@@ -1,0 +1,28 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "A8",
+  "cau": 41,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "A8",
+   "cau": 41,
+   "muc": "CHẶN",
+   "mo_ta": "Lời đọc chung 41–42 nói '같은 양을 써도 내부 구조에 따라 무게와 강도가 달라질 수 있습니다'. Với cùng lượng cùng vật liệu, đổi bố trí không làm đổi khối lượng; ví dụ cột rỗng phía sau thực tế giảm lượng vật liệu. Điều này mâu thuẫn ngay trong giải thích nguyên lý giảm khối lượng.",
+   "sua": "Đổi câu trên thành '같은 재료를 쓰더라도 내부 구조를 바꾸면 적은 양으로 충분한 강도를 얻을 수 있습니다.' Giữ giải thích cột rỗng và giới hạn hướng lực; rà lại câu hỏi mở đầu để tránh gợi ý giảm khối lượng mà không giảm lượng cùng vật liệu."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 96,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 96,
+   "muc": "CHẶN",
+   "mo_ta": "Đoạn chung câu 96–97 có “아버지의 편지를 꺼그의 문 옆에 놓고 사진을 찍었다”. “꺼그의” là chuỗi sai chính tả, thiếu động từ 꺼내 và làm sai liên kết với 그 문.",
+   "sua": "Thay bằng “아버지의 편지를 꺼내 그 문 옆에 놓고 사진을 찍었다.”"
+  }
+ }
+]

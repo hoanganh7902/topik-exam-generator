@@ -1,0 +1,341 @@
+{
+  "exam": "PBT-T2-0074",
+  "reviewed_at": "2026-12-15T06:33:54+07:00",
+  "reviewer": "root_topic_review_not_independent_evals",
+  "decisions": [
+    {
+      "warning": " - CẢNH BÁO: nhóm 4–8 và nhóm 13–16 dùng chung 5 danh từ đặc trưng: 생일, 선물, 정도, 주문, 친구",
+      "decision": "surface_overlap",
+      "reason": "Thiệp sinh nhật gửi bạn khác việc đặt lược làm quà và tiêu chí thi xếp đá; không chung dữ kiện quyết định."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 4–8 và nhóm 17–20 dùng chung 4 danh từ đặc trưng: 가게, 불편, 생일, 외국",
+      "decision": "surface_overlap",
+      "reason": "Phản hồi nhờ trông quầy/thiệp khác tư vấn xếp hàng và giữ liên lạc; sinh nhật/ngoại quốc chỉ bối cảnh."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 4–8 và nhóm 27–28 dùng chung 3 danh từ đặc trưng: 내일, 도착, 오전",
+      "decision": "surface_overlap",
+      "reason": "Ngày mai và buổi sáng định lịch học khác đảo trình tự đón khách do đèn đang kiểm."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 4–8 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 수업, 오전, 오후",
+      "decision": "surface_overlap",
+      "reason": "Giờ học vẽ trong đối thoại khác lịch kiểm cầu thang và lớp gấp vải trong thông báo."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 4–8 và nhóm 96–97 dùng chung 4 danh từ đặc trưng: 가게, 도착, 소매, 주문",
+      "decision": "surface_overlap",
+      "reason": "Đổi cỡ áo thuê vì tay dài khác sửa áo kỷ vật cho trẻ; cùng từ tay áo nhưng hành vi và cảm xúc đo khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 9–12 và nhóm 59–62 dùng chung 4 danh từ đặc trưng: 무대, 바닥, 서랍, 창문",
+      "decision": "surface_overlap",
+      "reason": "Lấy hộp/lấy chìa khóa khác quảng cáo đồ lọc trà/thuê áo; đồ vật nền không đồng chủ đề."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 9–12 và nhóm 67–69 dùng chung 3 danh từ đặc trưng: 상자, 서랍, 책상",
+      "decision": "surface_overlap",
+      "reason": "Hành động lấy hộp đang rơi khác trình tự làm ngăn tủ; không hỏi cùng thông tin."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 13–16 và nhóm 17–20 dùng chung 4 danh từ đặc trưng: 생일, 이름, 조금, 지금",
+      "decision": "surface_overlap",
+      "reason": "Sinh nhật/lời liên lạc không tạo lại nội dung làm lược hay mở bể bơi; tên và hiện tại là từ thông dụng."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 13–16 và nhóm 23–24 dùng chung 5 danh từ đặc trưng: 구입, 금요일, 아침, 일요일, 토요일",
+      "decision": "surface_overlap",
+      "reason": "Lịch mượn lều khác lịch thi đá/mở bể bơi; ngày tuần là chi tiết định thời gian."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 13–16 và nhóm 33–34 dùng chung 3 danh từ đặc trưng: 대신, 소리, 지금",
+      "decision": "surface_overlap",
+      "reason": "Dấu câu phát triển theo in ấn khác sửa hướng loa; cùng âm thanh không cùng mục tiêu."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 13–16 và nhóm 39–40 dùng chung 3 danh từ đặc trưng: 설치, 신청, 장치",
+      "decision": "surface_overlap",
+      "reason": "Lớp đọc kịch không sân khấu khác cuộc thi đá và loa công cộng; thiết bị là bối cảnh."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 13–16 và nhóm 43–44 dùng chung 3 danh từ đặc trưng: 속도, 시설, 작업",
+      "decision": "surface_overlap",
+      "reason": "Làm muối theo thời tiết khác nghề làm lược và xử lý loa; tốc độ/cơ sở/công việc là chung bề mặt."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 13–16 và nhóm 63–66 dùng chung 10 danh từ đặc trưng: 공원, 금요일, 사흘, 신청, 이름, 이번, 점검, 주민",
+      "decision": "surface_overlap",
+      "reason": "Kiểm cầu thang/lớp gấp vải/vườn gia vị khác loa/bể bơi/thi đá/lược; điều kiện tham gia và lịch hoàn toàn khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 13–16 và nhóm 79–81 dùng chung 4 danh từ đặc trưng: 대신, 대회, 마을, 이번",
+      "decision": "surface_overlap",
+      "reason": "Tiêu đề phục hồi bậc đá/triển lãm/thi đồ chơi khác thi đá và loa; không dùng cùng sự kiện."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 13–16 và nhóm 100–101 dùng chung 4 danh từ đặc trưng: 개인, 대신, 대회, 의견",
+      "decision": "surface_overlap",
+      "reason": "Thi đá chấm độ bền và hình khác nghị luận cân bằng cạnh tranh–cộng tác; không chung tiêu chí thông tin."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 17–20 và nhóm 31–32 dùng chung 5 danh từ đặc trưng: 관리, 나중, 보관, 수확, 지금",
+      "decision": "surface_overlap",
+      "reason": "Phơi ớt cần thoáng khí khác giữ đa dạng hạt giống bằng chia chi phí; quy trình khác chính sách bảo tồn."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 17–20 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 부담, 불편, 조금",
+      "decision": "surface_overlap",
+      "reason": "Kiên nhẫn có giới hạn khác ghi chi tiêu/giữ liên lạc/xếp hàng/phơi nông sản; không chung lập luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 17–20 và nhóm 93–95 dùng chung 4 danh từ đặc trưng: 공기, 아래쪽, 양쪽, 행동",
+      "decision": "surface_overlap",
+      "reason": "Thông gió phơi ớt khác vận động khi ngáp và lực cầu vòm; từ không khí/chuyển động không làm cùng hiện tượng."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 17–20 và nhóm 96–97 dùng chung 3 danh từ đặc trưng: 가게, 보관, 조심",
+      "decision": "surface_overlap",
+      "reason": "Cửa hàng xếp hàng khác tiệm sửa áo; lưu giữ chỉ là từ nền."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 17–20 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 숫자, 자료, 하루",
+      "decision": "surface_overlap",
+      "reason": "Ghi nguyên nhân chi tiêu cá nhân khác hạn chế chỉ tiêu số khi đánh giá tư vấn; dữ liệu tiền khác chất lượng hoạt động."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 23–24 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 금요일, 오후, 토요일",
+      "decision": "surface_overlap",
+      "reason": "Thứ sáu mượn lều khác thứ sáu hạn đăng ký lớp gấp vải; điều kiện và hoạt động khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 25–26 và nhóm 45–46 dùng chung 3 danh từ đặc trưng: 원래, 형태, 회복",
+      "decision": "surface_overlap",
+      "reason": "Phục chế khung ảnh giữ dấu lịch sử khác đàn hồi của cao su/thước; 회복/형태 là từ chung nhưng bản chất khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 25–26 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 새것, 안전, 예전",
+      "decision": "surface_overlap",
+      "reason": "Phục chế khung ảnh khác bảo quản đũa/đèn dầu/giấy than; không cùng sản phẩm hay thông tin."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 27–28 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 오전, 점검, 진행",
+      "decision": "surface_overlap",
+      "reason": "Kiểm đèn khiến đảo lịch tiếp khách khác đóng cầu thang theo ngày; kiểm là động từ bối cảnh."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 27–28 và nhóm 96–97 dùng chung 3 danh từ đặc trưng: 도착, 부탁, 입구",
+      "decision": "surface_overlap",
+      "reason": "Khách công ty đến phòng đón khác trẻ đến tiệm sửa áo; thời điểm đến không chung mục tiêu đo."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 29–30 và nhóm 59–62 dùng chung 3 danh từ đặc trưng: 고정, 그릇, 바닥",
+      "decision": "surface_overlap",
+      "reason": "Thùng gỗ bảo vệ gốm khi vận chuyển khác kẹp rèm và lọc trà; giữ cố định có chức năng khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 29–30 và nhóm 96–97 dùng chung 3 danh từ đặc trưng: 도착, 안쪽, 전체",
+      "decision": "surface_overlap",
+      "reason": "Thùng gỗ theo hình sản phẩm khác vá áo kỷ vật; phần trong/toàn bộ là từ mô tả chung."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 31–32 và nhóm 33–34 dùng chung 3 danh từ đặc trưng: 비용, 지금, 환경",
+      "decision": "surface_overlap",
+      "reason": "Giống cây hợp đất và chia việc khác in ấn định chuẩn dấu câu; môi trường/chi phí không chung thông điệp."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 31–32 và nhóm 49–50 dùng chung 3 danh từ đặc trưng: 의견, 주장, 현재",
+      "decision": "surface_overlap",
+      "reason": "Bảo tồn giống bằng phân công khác tạo câu hỏi mở; từ ý kiến/lập luận thuộc phương án thái độ."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 31–32 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 기관, 다양, 대상",
+      "decision": "surface_overlap",
+      "reason": "Đa dạng hạt giống khác giá trị tư vấn không đo bằng lượt; cơ quan không cùng chính sách."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 31–32 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 비난, 의견, 주장",
+      "decision": "surface_overlap",
+      "reason": "Thừa nhận ngân sách và chia việc khác cạnh tranh thành tích có kênh cộng tác; thái độ thảo luận không đồng vấn đề."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 31–32 và nhóm 102–104 dùng chung 5 danh từ đặc trưng: 근거, 기관, 나중, 다양, 인정",
+      "decision": "surface_overlap",
+      "reason": "Bảo tồn giống khác ngoại lệ quy tắc có tiêu chí công khai; không cùng loại quyết định."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 33–34 và nhóm 82–85 dùng chung 4 danh từ đặc trưng: 글자, 독자, 정리, 환경",
+      "decision": "surface_overlap",
+      "reason": "Lịch sử dấu câu khác tương phản chữ đậm và chuẩn bị câu hỏi; chữ/độc giả là bối cảnh chung, cơ chế khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 35–36 và nhóm 39–40 dùng chung 4 danh từ đặc trưng: 소개, 작품, 진행자, 참여",
+      "decision": "surface_overlap",
+      "reason": "Khai mạc thi may khác hướng dẫn đọc kịch và minh họa sắc thái giọng; không chung hoạt động."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 35–36 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 바느질, 안전, 활용",
+      "decision": "surface_overlap",
+      "reason": "May tận dụng vải khác gấp vải không khâu và an toàn cầu thang; phương pháp và mục tiêu khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 35–36 và nhóm 79–81 dùng chung 3 danh từ đặc trưng: 대회, 아이디어, 작품",
+      "decision": "surface_overlap",
+      "reason": "Thi may chấm tiết kiệm vải khác tiêu đề thi đồ chơi khen ý tưởng; cùng tổ chức thi nhưng không chung tiêu chí."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 35–36 và nhóm 89–92 dùng chung 5 danh từ đặc trưng: 개선, 사용법, 서로, 장점, 활용",
+      "decision": "surface_overlap",
+      "reason": "Khai mạc thi may khác cẩn thận có ưu tiên/thất bại nhỏ/liên thế hệ/nhận lời khen; từ sử dụng/ưu điểm không trùng chủ đề."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 35–36 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 대회, 서로, 참여",
+      "decision": "surface_overlap",
+      "reason": "Nói mở đầu thi may khác bài nghị luận tổ chức cạnh tranh; không dùng lại lời chào hay kết luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 35–36 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 반영, 서로, 소개",
+      "decision": "surface_overlap",
+      "reason": "Dùng vải tiết kiệm khác quản trị ngoại lệ theo căn cứ; 반영/서로 thuộc bối cảnh diễn đạt."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 39–40 và nhóm 59–62 dùng chung 3 danh từ đặc trưng: 공연, 무대, 설치",
+      "decision": "surface_overlap",
+      "reason": "Đọc kịch bằng giọng không cần sân khấu khác cho thuê trang phục và kẹp rèm; không chung dịch vụ."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 41–42 và nhóm 53–53 dùng chung 3 danh từ đặc trưng: 반면, 시선, 주변",
+      "decision": "surface_overlap",
+      "reason": "Chiếu sáng đổi cảm giác không gian khác chọn loại chỗ ngồi thư viện; vật liệu và số liệu không chung."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 41–42 và nhóm 82–85 dùng chung 4 danh từ đặc trưng: 느낌, 시선, 전체, 주변",
+      "decision": "surface_overlap",
+      "reason": "Ánh sáng trên trần/tường khác tương phản chữ đậm trên thông báo; cảm nhận không gian khác dẫn mắt vào thông tin."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 45–46 và nhóm 49–50 dùng chung 5 danh từ đặc trưng: 나열, 범위, 조건, 주장, 청중",
+      "decision": "surface_overlap",
+      "reason": "Khái niệm đàn hồi qua ví dụ khác khái niệm câu hỏi mở; cách nói và điều kiện là dạng câu chung."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 47–48 và nhóm 54–54 dùng chung 4 danh từ đặc trưng: 가치, 반복, 자체, 중단",
+      "decision": "surface_overlap",
+      "reason": "Nghề đan giỏ phải luyện bên thợ khác kiên nhẫn có tiêu chí dừng; nhắc lặp lại nhưng mục tiêu nghề khác thái độ nỗ lực."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 47–48 và nhóm 79–81 dùng chung 4 danh từ đặc trưng: 마무리, 작품, 전시, 중단",
+      "decision": "surface_overlap",
+      "reason": "Đan giỏ với luyện tay khác triển lãm tranh khắc/khôi phục bậc đá/thi đồ chơi; không cùng kỹ thuật."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 47–48 và nhóm 100–101 dùng chung 6 danh từ đặc trưng: 마련, 부정, 비난, 요구, 자체, 중단",
+      "decision": "surface_overlap",
+      "reason": "Truyền nghề cần thực hành khác thiết kế hoạt động để cạnh tranh không át học hỏi; hỗ trợ là từ chung."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 47–48 và nhóm 102–104 dùng chung 6 danh từ đặc trưng: 결정, 마련, 반복, 보완, 요구, 인정",
+      "decision": "surface_overlap",
+      "reason": "Kỹ năng đan không chuyển bằng video khác ngoại lệ thủ tục công khai; lý lẽ thừa nhận rồi bổ sung là cấu trúc chung."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 49–50 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 대화, 전문가, 질문",
+      "decision": "surface_overlap",
+      "reason": "Câu hỏi mở cho phép kể trải nghiệm khác kiến thức nền giúp hỏi chuyên gia rõ hơn; chỗ hỏi đo loại câu, không quá trình chuẩn bị."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 49–50 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 대화, 사실, 질문, 활용",
+      "decision": "surface_overlap",
+      "reason": "Câu hỏi mở khác vai trò hỏi đáp liên thế hệ và kiểm căn cứ lời khen; không hỏi cùng kết luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 49–50 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 사실, 조건, 허용",
+      "decision": "surface_overlap",
+      "reason": "Điều kiện chờ trả lời khác điều kiện công khai ngoại lệ; 허용/조건 chỉ là từ lập luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 54–54 và nhóm 89–92 dùng chung 6 danh từ đặc trưng: 근거, 노력, 발견, 사실, 성공, 지속",
+      "decision": "surface_overlap",
+      "reason": "Kiên nhẫn theo tiến triển khác cẩn thận theo rủi ro, thất bại nhỏ, liên thế hệ và lời khen; tiêu chí đánh giá khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 54–54 và nhóm 100–101 dùng chung 8 danh từ đặc trưng: 개인, 노력, 능력, 목표, 보장, 자체, 중단, 한계",
+      "decision": "surface_overlap",
+      "reason": "Giới hạn kiên nhẫn khác giới hạn thi đua theo thứ hạng; cá nhân/nỗ lực không làm chung hiện trạng."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 54–54 và nhóm 102–104 dùng chung 5 danh từ đặc trưng: 개인, 근거, 반복, 사실, 조건",
+      "decision": "surface_overlap",
+      "reason": "Lựa chọn tiếp tục luyện tập khác ngoại lệ thủ tục có trách nhiệm; căn cứ trong hai quyết định khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 70–72 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 신호, 정보, 주변",
+      "decision": "surface_overlap",
+      "reason": "Gân lá/mùi/khoảng trống lưu trữ khác thiết kế chữ/chuẩn bị câu hỏi/ấn tượng đầu; thông tin và tín hiệu là từ chung."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 70–72 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 냄새, 물질, 편리",
+      "decision": "surface_overlap",
+      "reason": "Nhận dạng mùi dùng trí nhớ khác đũa/đèn/giấy than; mùi ở đũa chỉ dấu bảo quản, không cơ chế nhận dạng."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 77–78 và nhóm 96–97 dùng chung 5 danh từ đặc trưng: 가게, 봉투, 입구, 초조, 할아버지",
+      "decision": "surface_overlap",
+      "reason": "Người bán hạt dẻ nhận ra khách khác thợ may cảm thấy có ích; ông và cửa tiệm là nhân vật nền, tình huống/cảm xúc khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 79–81 và nhóm 100–101 dùng chung 5 danh từ đặc trưng: 공개, 대신, 대회, 순위, 중단",
+      "decision": "surface_overlap_after_semantic_review",
+      "reason": "Đã đọc lại79 và100–101:79 giải thích sự kiện thi đồ chơi thay thứ hạng bằng khen ý tưởng;100–101 vẫn công nhận tác dụng thi đua và đề xuất kênh học hỏi bên cạnh. Hai kết luận về cách vận hành khác nhau, không câu nào cung cấp thông tin chọn đáp án câu kia. Giữ ghi chú chung bối cảnh thi đua; không coi là cùng câu hỏi hoặc cùng thông tin. Đây là quyết định điều phối về chủ đề, không gán cho reviewer."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 82–85 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 대화, 만남, 질문, 행동",
+      "decision": "surface_overlap_after_semantic_review",
+      "reason": "Đọc lại82–85 và89–92: chuẩn bị kiến thức để hỏi chuyên gia/chờ đối phương nghĩ khác chia vai dạy-học liên thế hệ và hỏi căn cứ lời khen. Các đoạn cùng lĩnh vực giao tiếp nhưng có điều kiện, vấn đề và kết luận riêng; không lặp tình huống thông tin cần hiểu. Giữ ghi chú cân bằng chủ đề, không cần sửa nội dung."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 86–88 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 아래, 전달, 주의",
+      "decision": "surface_overlap",
+      "reason": "Bảo quản đồ dùng khác ưu tiên kiểm yếu tố quan trọng và lời khen; chú ý/truyền đạt không chung sản phẩm."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 89–92 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 노력, 다양, 정확",
+      "decision": "surface_overlap",
+      "reason": "Cẩn thận ưu tiên yếu tố ảnh hưởng kết quả khác số liệu không phản ánh chất lượng tư vấn; đều đánh giá nhưng đối tượng/giải pháp khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 89–92 và nhóm 102–104 dùng chung 8 danh từ đặc trưng: 근거, 기록, 다양, 무시, 사례, 사실, 서로, 절차",
+      "decision": "surface_overlap",
+      "reason": "Ghi lý do ngoại lệ khác cẩn thận, thất bại nhỏ, liên thế hệ và lời khen; ví dụ/căn cứ là từ luận chung."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 98–99 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 노력, 전부, 활동",
+      "decision": "surface_overlap",
+      "reason": "Chỉ số tư vấn khác cạnh tranh trong hoạt động học; không dùng cùng cơ chế hoặc giải pháp."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 98–99 và nhóm 102–104 dùng chung 4 danh từ đặc trưng: 공정, 기관, 기준, 다양",
+      "decision": "surface_overlap",
+      "reason": "Đánh giá chỉ số tư vấn khác quản trị ngoại lệ; công bằng/cơ quan/tiêu chí không cùng lập luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 100–101 và nhóm 102–104 dùng chung 6 danh từ đặc trưng: 개인, 공개, 마련, 서로, 요구, 운영",
+      "decision": "surface_overlap",
+      "reason": "Tạo hoạt động cộng tác bên cạnh thi đua khác quy tắc ngoại lệ minh bạch; hai cấu trúc tổ chức khác mục đích và dữ kiện."
+    }
+  ],
+  "additional_concerns": [
+    {
+      "questions": [
+        25,
+        26,
+        96,
+        97
+      ],
+      "detail": "Khung ảnh giữ dấu lịch sử và áo kỷ vật có thể cùng giá trị bảo tồn ký ức, dù bối cảnh/mục tiêu khác. Cần đọc nội dung/native xem khi đánh giá chủ đề.",
+      "decision": "surface_overlap_after_semantic_review",
+      "reason": "Phỏng vấn25–26 hỏi nguyên tắc cân bằng chức năng và dấu lịch sử của khung ảnh; tiểu thuyết96–97 hỏi niềm vui có ích sau giúp đứa trẻ và chi tiết vật liệu sẵn. Cùng giá trị kỷ niệm nhưng mục tiêu, câu chuyện, thông tin và kết luận riêng, không lặp đề. Giữ ghi chú liên hệ chủ đề; không tự nhận reviewer đã xét riêng cặp này."
+    }
+  ],
+  "note": "Đã xét từng64cảnh báo và thêm1liên hệ ngữ nghĩa; không thay thế bốn vai evals. Mọi ghi chú giữ lại, không sửa báo cáo reviewer."
+}

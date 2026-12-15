@@ -1,0 +1,39 @@
+{
+  "part": "nghe-b",
+  "da_soan": "31–50: 20 câu, 10 cặp dùng chung đoạn nghe",
+  "checks": {
+    "tung_nhom": "Đã chạy part-check trực tiếp sau từng cặp 31–32 đến 49–50; sửa hết lỗi trước cặp tiếp theo.",
+    "final_command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0058 nghe-b --final",
+    "exit_code": 0,
+    "structure": "0 lỗi; 14 ghi chú từ ngoài kho trong lời nghe, đều trong trần cho phép. Phương án không còn từ vượt trần. Độ dài từng đoạn đã kiểm bằng runner, sửa cả các đoạn tuy không CHẶN nhưng lệch khoảng mục tiêu.",
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 3,
+      "quyet_dinh": [
+        "Câu 42: 든 쪽 là định ngữ quá khứ của 들다 kết hợp danh từ 쪽; ngữ pháp hợp lệ. Phương án này sai nội dung vì thân nghiêng về phía đối diện.",
+        "Câu 47–48: 보여 주려 합니다 là dự định thực hiện hoạt động năm nay; hợp với kế hoạch được trình bày. Hai cảnh báo cùng một đoạn nghe dùng chung."
+      ]
+    },
+    "j1": "0 cặp nghi ngờ, ngưỡng 0.45; so với 50 đề trong sổ, gồm 3 đề đang soạn song song.",
+    "tu_giai": "Đã đối chiếu từng đáp án với đoạn nghe và thử độc lập cả ba nhiễu; lý do cụ thể cùng mã họ D/K/B/C/E/N nằm sau mỗi câu. Câu 39: chỉ phương án ② nối đúng lời báo trước về trình tự sử dụng video; ①/③ đã nói, ④ trái kế hoạch giữ lớp trực tiếp.",
+    "a5_d6": "Đã rà chủ thể, trợ từ, thì theo mốc 지난해/올해; nhiễu chứa 제한/전부/혼자 hoặc phủ định đều có chi tiết bác bỏ cụ thể trong lời nghe, không chỉ dựa dấu hiệu tuyệt đối."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31–32": "Tranh luận về phân bổ quyền đặt dụng cụ thể thao theo thứ tự hay cơ hội công bằng",
+    "33–34": "Bài giảng về sự thay đổi cách đóng nút chai",
+    "35–36": "Phát biểu khai mạc đội khảo sát cây lâu năm",
+    "37–38": "Chương trình giáo dưỡng về rễ giúp cây leo bám tường",
+    "39–40": "Đại đàm về ghi hình động tác nghề trước lớp truyền dạy",
+    "41–42": "Bài giảng về vị trí đồ mang theo, trọng tâm và tư thế",
+    "43–44": "Phim tài liệu về hành vi và nơi sống của tôm vùng nước cạn",
+    "45–46": "Bài giảng về phân tích ảnh ghi chuyển động theo khoảng thời gian/khoảng cách",
+    "47–48": "Đại đàm về giới thiệu luồng công việc qua các bộ phận cho nhân viên mới",
+    "49–50": "Bài giảng về giá trị thông tin của dấu vá trên đồ vải cổ"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn, không thay giải mù hoặc reviewer độc lập của evals vòng 1.",
+    "Chưa tạo media, nghe audio, dựng PDF, evals, upload Miwiz hoặc gửi Telegram theo phạm vi giao việc.",
+    "Các ghi chú từ ngoài kho trong lời nghe vẫn được giữ trong mức cho phép: 뚜껑, 마개, 밀랍; 줄기; 대면; 양손; 물살, 수염, 얕다, 포식자; 저희; 가령, 덧대다, 메우다."
+  ]
+}

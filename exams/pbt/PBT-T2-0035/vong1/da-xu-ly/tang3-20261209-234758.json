@@ -1,0 +1,712 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "A2",
+   "cau": 56,
+   "muc": "CHẶN",
+   "mo_ta": "③붙이거나 tạo câu hợp nghĩa và đúng ngữ pháp 사진을 붙이거나 친구에게 보내 줄 거예요, chọn dán ảnh hoặc gửi cho bạn; nguồn không bắt buộc dán rồi gửi nên có đáp án thứ hai. [B nêu, người phân xử đồng ý]",
+   "sua": "Thêm căn cứ trình tự hoặc đổi nhiễu③ để lựa chọn đó không thể bảo vệ, giữ đáp án① và độ dài khung."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `다시` ở các câu Đọc 78, 84, 87 là phó từ thông dụng và không mang cùng một ý đáp án; không có căn cứ lỗi cấp đề. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Dù cùng họ J5, ba nhiễu sai theo ba quan hệ số liệu phân biệt: đổi vị trí 50%, hoán đổi 20/30%, và tạo thêm nhóm 10%; mỗi phương án sai xác định được. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 4,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `가져다 버리다` là kết hợp nối động tác thông dụng, hoàn toàn trong trần TOPIK II cấp 3–6; đây còn là nhiễu sai rõ về tình huống. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 20,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cấu trúc danh hóa trong `함께 심어 볼 분` là ngữ pháp định ngữ cơ bản và phù hợp cấp 3–6, không vượt trần TOPIK II. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 21,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so trực tiếp nguồn PBT-T2-0034 câu 21: nguồn bàn cách tổ chức hội chợ câu lạc bộ theo sở thích, còn câu này bàn miễn phí thời gian tập ván trên nước; ngữ liệu, ý chính và đáp án đều khác. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `-(으)려 하다` trong phương án nhiễu là mẫu ý định thông dụng ở TOPIK II cấp 3–6, không có lý do thay bằng mẫu cấp 1–2. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn PBT-T2-0034 câu 22 hỏi việc bố trí câu lạc bộ theo phòng học; câu hiện tại hỏi thời điểm bắt đầu tính phí ván trên nước. Dữ kiện và đáp án đúng khác hẳn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `들은 내용과 같은 것을 고르십시오.` là câu lệnh chuẩn bắt buộc của dạng TOPIK, không phải nội dung cần diễn đạt lại. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 23,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 23 là khách đổi tấm vải bị xuyên sáng; câu này hỏi khả năng thay đổi bề ngoài hộp nhạc làm quà. Hoạt động, đồ vật và đáp án đúng đều khác. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 24 xác nhận khách muốn vải dày hơn; câu này xác nhận muốn ghi ngày lên hộp nhạc. Không trùng dữ kiện hay ý đáp án. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng nghe hiểu nội dung và phải giữ nguyên theo khung TOPIK. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 25,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 25 nói điều chỉnh quai giỏ theo cách sử dụng; câu này nói chọn thông tin làng theo nhu cầu thực tế của người mới đến. Chủ đề và luận điểm khác. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 26 xác nhận khách có thể đổi độ dài quai giỏ; câu này xác nhận đã hỏi cư dân cũ cách giải quyết khó khăn. Nội dung đúng không trùng. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh trùng vì là lệnh chuẩn của kỳ thi, không phải sao chép ngữ liệu hay đáp án. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 27,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 27 thuyết phục tổ chức buổi hướng dẫn dùng máy có thực hành; câu này thuyết phục kiểm tra trước chiều cao con chữ in. Đối tượng, hành động và mục đích cụ thể khác. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `-(으)려 하다` là mẫu ý định phù hợp người học TOPIK II cấp 3–6; hơn nữa nằm trong nhiễu sai rõ. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 28 đúng ở việc người nam nhận dẫn buổi hướng dẫn; câu này đúng ở việc người nam trực tiếp đo chiều cao con chữ. Không cùng ý hay cùng đáp án nội dung. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `들은 내용과 같은 것을 고르십시오.` là lệnh chuẩn cần giữ, không thuộc nội dung sáng tác. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 29,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 29 nhận diện người thiết kế khảo sát ý kiến; câu này nhận diện người làm giày theo chân khách. Nghề, ngữ liệu và đáp án đúng khác. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 30 nói thử trước câu hỏi khảo sát để kiểm tra cách diễn đạt; câu này nói thử đi sau khi làm giày để kiểm tra độ thoải mái. Mục tiêu thông tin khác. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Sự trùng lặp chỉ nằm ở câu lệnh chuẩn của dạng bài, phải giữ nguyên. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 31,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 31 cân bằng ý nghĩa đời sống và tác hại của tiếng ồn đô thị; câu này yêu cầu số hóa âm thanh đồng thời xây hệ thống ghi bối cảnh. Luận điểm khác hoàn toàn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `모두 포기한다` mô tả đúng một thái độ cực đoan trái rõ với việc người nam chỉ bổ sung giải pháp; đáp án đúng ① còn được xác định bằng toàn bộ diễn tiến, không chỉ nhờ từ tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 32 thừa nhận lo ngại rồi đưa tiêu chí theo nơi và thời gian cho tiếng ồn; câu hiện tại thừa nhận nguy cơ chậm số hóa rồi đưa cách ghi phần biết/chưa biết. Cùng loại câu thái độ nhưng lập luận và giải pháp thực tế khác. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 33,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `보내는 쪽/받는 쪽` là cách danh hóa bằng định ngữ rất thông dụng và nằm trong trần cấp 3–6. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 33,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 33 nói lý do cần chuẩn đo chiều dài chung; câu này nói điều kiện để tín hiệu xúc giác truyền thông tin. Chủ đề, khái niệm trung tâm và đáp án khác. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cấu trúc `-는 쪽` trong bài nghe dùng tự nhiên và không vượt trình độ TOPIK II cấp 3–6. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `언제나 정확히` là khẳng định tuyệt đối bị bài nghe bác bỏ bằng điều kiện vị trí; ba nhiễu còn lại cũng sai độc lập, nên không làm lộ đáp án duy nhất ④. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 34 đúng ở việc kích thước cơ thể khác nhau gây sai khác đo lường; câu này đúng ở việc dùng số lần và khoảng cách rung để phân biệt tín hiệu. Không cùng ý. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh là lệnh chuẩn TOPIK, được phép và cần giữ nguyên. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 35,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 35 là lời cảm ơn nghệ nhân đã giữ nghề và chia sẻ kinh nghiệm; câu này giới thiệu đặc điểm vườn mái mới và chào khách. Mục đích phát ngôn khác. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `전혀 반영하지 않았다` sai trực tiếp vì lời nghe nói đã phản ánh đề xuất chỗ ngồi; các phương án khác cũng có sai lệch riêng, không tạo mẹo duy nhất. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 36 đúng ở việc hồ sơ giúp học phán đoán khi chế tác; câu này đúng ở việc kiểm tra tải trọng và thoát nước trước khi làm vườn. Dữ kiện không trùng. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là lệnh chuẩn của câu hỏi nội dung, không phải câu văn cần biến đổi. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 37,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Danh từ `여지` trong `여지를 주다` là từ và kết hợp thông dụng ở trình độ trung-cao cấp, phù hợp cấp 3–6. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 37,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 37 cảnh báo ký ức do mùi gợi lên có thể khác sự thật; câu này khuyên xét tính chất tin nhắn và hoàn cảnh người nhận khi chờ phản hồi. Ý chính khác. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `여지를 주다` phù hợp TOPIK II cấp 3–6 và được dùng đúng nghĩa cho người khác khoảng suy xét. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 38 xác nhận trải nghiệm lúc ngửi liên quan nội dung ký ức; câu này xác nhận tin gấp nên ghi thời hạn cần trả lời. Không cùng dữ kiện hay đáp án. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Trùng câu lệnh chuẩn không cấu thành sao chép nội dung. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `오해하지 않도록 하려는 거죠` gồm mẫu mục đích và ý định quen thuộc, phù hợp cấp 3–6 và tự nhiên trong hội thoại. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `오류를 모두 고치는 과정` sai cả về hành động lẫn mục tiêu vì đoạn nói giải thích quy tắc biểu đạt, không sửa bản đồ; từ `모두` không phải căn cứ duy nhất. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 39 nối sang cách hiển thị thay đổi điều kiện đo trên màn hình dữ liệu; câu này nối sang cách đọc ranh giới chòm sao trên một khu vực bản đồ cổ. Nội dung tiếp diễn khác. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mẫu `-(으)려는 것` là ngữ pháp mục đích/ý định trong trần TOPIK II cấp 3–6. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phương án thêm `현재 보이는 별을 모두` trái trực tiếp chủ trương không bổ sung sao không có trong bản đồ; không gây nhập nhằng đáp án ③. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 40 nói tấm phản quang làm số nhiệt độ một điểm cao; câu này nói triển lãm giải thích khác biệt quy tắc biểu đạt giữa bản đồ cổ và trời hiện tại. Ý đúng khác. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh là thành phần cố định của đề TOPIK và phải giữ nguyên. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 41,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 41 yêu cầu nêu phạm vi đã xác nhận và phần chưa biết trong tin khoa học; câu này yêu cầu chọn vật liệu theo điều kiện phát/ phản xạ ánh sáng. Luận điểm khác. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 42 đúng ở việc kết quả một nhiệt độ không áp dụng cho mọi nhiệt độ; câu này đúng ở cơ chế vật liệu phản xạ trả ánh sáng bên ngoài. Không trùng thông tin. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Lệnh hỏi nội dung giống nhau vì cùng dạng chuẩn, không cần và không được tùy ý diễn đạt lại. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 43,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 43 nói công việc bảo tồn đa dạng hạt giống; câu này nói thay đổi tính chất vật liệu bằng cách xử lý bề mặt. Chủ đề và đáp án trung tâm khác. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 44,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `반드시 물질이 다르기 때문이다` trái dữ kiện mở đầu hai tấm cùng vật liệu; đáp án ② vẫn được xác định bằng nội dung, không chỉ từ tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 44,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 44 đúng ở việc có thể trồng lại để lấy hạt mới; câu này đúng ở việc cùng vật liệu nhưng dạng bề mặt làm nước lan khác. Không cùng ý. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `전혀 다른 색` sai cụ thể vì ví dụ yêu cầu màu gần với màu trời; các nhiễu khác cũng sai độc lập, đáp án ③ không lộ bằng từ tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 45 nói phóng to hoa văn xúc giác thì phải giải thích kích thước đã đổi; câu này nói họa sĩ thay đổi ranh giới màu để điều hướng ánh nhìn. Dữ kiện đúng khác. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `들은 내용과 같은 것을 고르십시오.` là câu lệnh chuẩn, không phải phần ngữ liệu bị sao chép. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 46,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 46 dùng tình huống cụ thể để giải thích điều kiện truyền đạt bằng mô hình; câu này dùng ví dụ xử lý ranh giới màu để giải thích hiệu ứng thị giác. Cùng loại phương thức thuyết minh nhưng ví dụ, cơ chế và đối tượng khác. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 47 nói phải tính hư hại tích lũy do nhiều lượt tham quan; câu này nói cần quy ước hành vi cụ thể ở không gian chung có thú nuôi. Nội dung đúng khác. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Sự giống nhau chỉ là câu lệnh cố định của dạng bài TOPIK. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 48,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `전면 금지하려 한다` dùng mẫu ý định phổ biến và nằm trong trần cấp 3–6; phương án này còn sai rõ với lập trường người nam. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 48,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 48 cân bằng nhu cầu vận hành với ưu tiên bảo tồn; câu này đồng cảm với sự bất tiện rồi tìm giải pháp hành vi khả thi. Cùng dạng thái độ cân bằng nhưng đối tượng, căn cứ và giải pháp khác. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `언제나 곧바로` trái trực tiếp giải thích rằng người đọc dễ tự bổ sung chữ bị thiếu; các lựa chọn còn lại cũng sai về nội dung, nên không tạo mẹo đáp án. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 49 đúng ở việc tạm dừng để so động tác với mục tiêu; câu này đúng ở việc người hiệu đính tách đọc mạch nội dung và kiểm tra ký hiệu. Ý đúng không trùng. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là lệnh chuẩn của dạng nghe hiểu nội dung, phải giữ nguyên. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 50,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguồn câu 50 nêu giới hạn của quan niệm luyện tập phổ biến rồi dùng ví dụ đề xuất cách dừng; câu này đối chiếu thói quen đọc thường ngày với thái độ đọc chuyên môn của người hiệu đính. Phương thức lập luận và ví dụ không trùng. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 평평하게 trái chi tiết cố ý giữ đồi và cát;②③ cũng sai bằng chi tiết riêng không nhờ từ tuyệt đối. Đây là đối lập được đo trong nguồn. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 71,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ③모두 외운다 mở rộng việc dễ hiểu quan hệ thành nhớ hết không cần đọc, nguồn chỉ nói bớt thời gian tìm; sai do mức suy ra vượt nguồn. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 73,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:đọc mục lục theo mục đích, chỗ trống tương phản với đọc tiểu thuyết;34:trồng cây khác nhu cầu nước trong chậu ngăn. Cả đoạn và quan hệ nội dung khác. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 73,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Nguyên văn câu lệnh bắt buộc điền chỗ trống, không phải nội dung sao chép giáo trình; giữ lệnh chuẩn. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 74,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:quyết định thứ tự đọc theo mục tiêu/văn loại;34:chậu nhiều ngăn cho cây khác tính chất. Hai chủ đề và đáp án khác. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 75,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:người chạy lại dùng lịch ngày duy trì và cụm 마음을 다잡고;34:học nhạc chia đoạn luyện, đáp án 조금씩 나누어서. Không cùng cách giải/quá trình. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 75,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Lệnh chuẩn điền chỗ trống phải lặp theo guide; nội dung luyện chạy và lựa chọn là mới. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 76,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:ghi ngày chạy vào lịch;34:chia phần luyện nhạc làm giảm sai. Hai dữ kiện kiểm tra khác. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 77,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:đọc lại thư thầy cũ và cảm kích;34:đón bạn mười năm ở ga và vui mừng. Tâm trạng, tình huống và căn cứ khác. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 78,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:thư giúp lấy lại tinh thần;34:chuẩn bị trà ấm cho bạn. Không cùng chi tiết hay đáp án. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 80,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ②모두 사라졌다 đảo sự xuất hiện trên sân khấu thành biến mất;①③ cũng sai mà không có từ tuyệt đối. Không tạo một quy tắc lộ khóa. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 82,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 필요했던 셈이다 tổng kết một nhu cầu đã được nhận ra qua sự việc, cú pháp đúng và phù hợp T2; không áp gợi ý hạ về cấp2. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 85,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④모두 무시하는 đối lập trực tiếp việc tìm ngoại lệ để hiểu điều kiện; các nhiễu①②sai vì chỉ nhắc học thuộc/bắt chước. Từ này diễn đạt một sai lầm cụ thể. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 86,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 빛이 들어오는 쪽 là định ngữ -는 bổ nghĩa danh từ 쪽, ngữ pháp cơ bản được dùng đúng để chỉ hướng; không vượt T2. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 88,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④모두 알 수 있다 gán khả năng thấy toàn bộ thời gian cho số thành phẩm, trái dữ kiện thời gian quan sát không hiện ra từ số lượng. Cần hiểu sự phân biệt hai loại thời gian. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 91,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ①모두 바꾸어야 và②누구나 알고 모두 là khái quát hóa trái nguồn: có thể giữ tên và giải thích vì có người thấy lạ. Câu đúng④không dựa riêng vào một từ;③cũng sai không chứa dấu hiệu đó. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 95,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 전하려 한 là cấu trúc ý định quá khứ -(으)려 하다 đúng trong phê bình lựa chọn diễn đạt của tác giả; phù hợp cấp3–6. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 96,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 뜻밖이라는 듯 là tổ hợp -라는 듯 chỉ vẻ như ngạc nhiên, đúng với phản ứng của người coi cửa khi được nhận ra; phù hợp văn kể T2. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 96,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:người coi cửa rạp thấy công việc được khán giả ghi nhận;34:người làm khung về nhà được cha an ủi. Nhân vật, cảnh và nguồn cảm xúc khác. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cùng đoạn96, 뜻밖이라는 듯 diễn đạt dáng vẻ, không phải ngữ pháp ngoài trình độ T2; chi tiết đối chiếu ở97rõ. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:nghe kỷ niệm ấm từ khán giả từng được hướng dẫn;34:cha muốn đặt ảnh gia đình vào khung con làm. Chi tiết suy được khác. (B)"
+  },
+  {
+   "ma_muc": "F1",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 총 trong 총 개방 시간 nghĩa là tổng số giờ mở cửa; hoàn toàn không nói súng hay bạo lực. Đây là đồng hình từ bị máy bắt nhầm. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:giờ thư viện xét ai dùng lúc nào;34:tiêu chuẩn bao bì xét đa dạng hàng và vận chuyển. Đối tượng, điều kiện và nội dung điền khác. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ câu hỏi chuẩn ( )에 들어갈 말로..., không chép đoạn lập luận về giờ thư viện. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 99,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:phân bổ giờ mở cửa theo đời sống người dùng/nhân lực;34:chọn kích thước bao bì cân bằng hàng/vận tải. Luận đề khác. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 100,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 제외하려 한다 là ý định loại bỏ, đúng ngữ pháp trong một phương án sai về thái độ tác giả; T2 không có trần cấp2. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 100,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:phê phán đồng nhất số bình luận với chất lượng dịch vụ;34:phê phán định giá chăm sóc chỉ theo thu nhập trước đó. Đối tượng/sai lầm cần nhận ra khác. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 101,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ①반드시 한 번씩 chỉ mỗi người viết đúng một lần, trái khả năng một người để nhiều phản hồi; đây là điều kiện sai của số đếm chứ không lỗi ngôn ngữ. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 101,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:cùng số bình luận có thể khác số người/tình huống;34:cùng chăm sóc có thể bị định giá khác theo nghề trước. Dữ kiện và đáp án cụ thể khác. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 102,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ②언제나 정확하다 khẳng định ưu thế độ chính xác mà đoạn đã phủ định, còn①đúng nói vai trò sơ phác trong tiến trình số. Không suy khóa chỉ từ từ tuyệt đối. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 102,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:giải thích vai trò vẽ tay trong thiết kế số;34:đề xuất điều kiện lựa chọn dịch vụ công. Mục đích và lĩnh vực khác. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:giữ suy nghĩ mở để cùng thử khả năng;34:dùng dịch vụ theo cách mình có thể. Chỗ trống, luận cứ và đáp án khác. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh chuẩn điền chỗ trống, giữ nguyên như guide; nội dung về phác thảo số là mới. (B)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 104,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã so ngữ liệu và đáp án với0034, không kết luận từ điểm1.00 của câu hỏi chuẩn. 35:phác thảo thô cho thấy còn sửa được và mời đề xuất;34:đăng ký trực tuyến tiện với người này nhưng khó người khác. Chi tiết kiểm tra khác. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-09",
+  "ket_luan": "không đạt"
+ }
+}

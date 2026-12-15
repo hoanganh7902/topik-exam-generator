@@ -1,0 +1,35 @@
+{
+  "part": "doc-a",
+  "da_soan": [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0070 doc-a",
+    "tung_nhom": ["55-56: đạt", "57-58: đạt", "59-62: đạt", "63-66: đạt", "67-69: đạt", "70-72: đạt", "73-74: đạt", "75-76: đạt", "77-78: đạt", "79-79: đạt"],
+    "final": "exit 0; cấu trúc 0 lỗi, 5 ghi chú từ vựng; ngữ pháp 0 CHẶN, 1 CẢNH BÁO; mơ hồ 0 lỗi chắc chắn; J1 0 cặp nghi ngờ ở ngưỡng 0.45, so 62 đề, gồm 3 đề đang soạn song song",
+    "thoi_diem_utc": "2026-12-13 00:00:56 UTC",
+    "sua_cau72": "Chỉ sửa câu 72: đã kiểm native --cau 72-72 rồi --final, cả hai exit 0; final vẫn 0 lỗi cấu trúc, 0 CHẶN ngữ pháp, 1 CẢNH BÁO câu 66. Không sửa câu 70/71 hoặc khung.",
+    "rootfinding": {"nguon":"đối chiếu thực của điều phối trước gộp, không phải EVALS", "cap":"PBT-T2-0070 câu 72 và PBT-T2-0069 câu 72", "phat_hien":"bản lớp bọc quả trùng ý, cùng nhóm; máy J1 không nêu cặp", "xu_ly":"đã bỏ toàn bộ tình huống lớp bọc quả; soạn lại về rãnh tay cầm chống trượt khi tay ướt, kết luận xét chức năng hình dạng trong tình huống sử dụng; không đọc đề 0069", "trang_thai":"đã viết lại; chờ đánh giá độc lập"},
+    "grammar_note": "Câu 66 모집하려 했으나: ý định ban đầu tuyển trẻ em rồi mở cho người lớn. Máy chưa thấy mẫu 려+하 trong giáo trình; chưa có reviewer xác nhận.",
+    "tu_thu_dap_an": "Đã thử bốn lựa chọn mỗi câu. 67: 가 kiếm tre→다 làm sạch/cắt→라 đánh dấu/khoan→나 thử tiếng. 68: 다 tiếng lạ→가 thấy dây giãn→라 thay→나 thử lại. 69: 나 nhu cầu→라 làm mái→가 giẫm vườn→다 dựng rào. Các nhiễu có tiền ngữ hoặc bước thời gian sai đã ghi tại câu.",
+    "tra_tu": {
+      "nguon": "vocab/krdict_han_viet.jsonl; lọc đồng thời tu_tieng_Han và id, chỉ xuất mục từ/nghĩa/cấp/link; không dùng ví dụ",
+      "quy_uoc_cap": "초급/중급/고급 là nhãn tham khảo KRDICT, không quy đổi thành cấp TOPIK 1–6",
+      "bang_dan_chung": [
+        {"tu_tieng_Han":"이곳","id":"71130","nghia_id":"2","nghia":"nơi vừa được nói đến; đại từ chỉ phòng đợi mới ở câu 65","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130","xu_ly":"giữ trong nội dung, nằm trong hạn mức 2 từ"},
+        {"tu_tieng_Han":"첫날","id":"72056","nghia_id":"1","nghia":"ngày một việc bắt đầu lần đầu; ngày bắt đầu tập ở câu 71","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72056","xu_ly":"giữ trong nội dung, nằm trong hạn mức 4 từ"},
+        {"tu_tieng_Han":"그물","id":"36405","nghia_id":"1","nghia":"lưới đan bằng dây/chỉ","cap":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36405","xu_ly":"đã bỏ khi viết lại toàn bộ câu 72 theo rootfinding"},
+        {"tu_tieng_Han":"잡아당기다","id":"24754","nghia_id":"1","nghia":"nắm lấy và kéo về phía mình","cap":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24754","xu_ly":"đã bỏ khi viết lại toàn bộ câu 72 theo rootfinding"},
+        {"tu_tieng_Han":"파이다","id":"82433","nghia_id":"1","nghia":"lỗ/hốc được tạo ra; câu 72 dùng phần lõm dạng rãnh trên tay cầm, không phải nghĩa 3 khoét vải/giấy","cap":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82433","xu_ly":"đã tra đúng mục; giữ trong nội dung câu 72, 1/4 từ ngoài kho được phép"},
+        {"tu_tieng_Han":"악보","id":"66510","nghia_id":"1","nghia":"bản nhạc ghi giai điệu bằng chữ/ký hiệu; bản nhạc bị gió lật câu 75","cap":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66510","xu_ly":"giữ trong nội dung, 1/4 từ được phép"},
+        {"tu_tieng_Han":"빈집","id":"60553","nghia_id":"1","nghia":"nhà trống không có người sinh sống; tiêu đề câu 79, không dùng nghĩa 2 tạm thời cả nhà đi ra ngoài","cap":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60553","xu_ly":"giữ trong tiêu đề, 1/3 từ được phép; phương án dùng 사람이 살지 않는 집"},
+        {"tu_tieng_Han":"가까스로","id":"28055","nghia_id":"1","nghia":"rất vất vả, khó khăn mới làm được","cap":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28055","xu_ly":"máy từng báo ở phương án câu 57; đã thay 힘들게"},
+        {"tu_tieng_Han":"남김없이","id":"90982","nghia_id":"1","nghia":"tất cả, không bỏ sót một thứ nào","cap":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90982","xu_ly":"máy từng báo ở phương án câu 58; đã thay 모두 다"},
+        {"tu_tieng_Han":"두드리다","id":"67476","nghia_id":"1","nghia":"gõ liên tiếp để tạo âm thanh","cap":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476","xu_ly":"máy từng báo ở phương án câu 76; đã thay 흔들다"},
+        {"tu_tieng_Han":"재촉","id":"74364","nghia_id":"1","nghia":"liên tục yêu cầu làm nhanh, thúc giục","cap":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74364","xu_ly":"máy từng báo ở phương án câu 78; đã đổi cách diễn đạt sang 시키다"},
+        {"tu_tieng_Han":"헤엄치다","id":"86984","nghia_id":"1","nghia":"di chuyển tay chân hoặc vây để tiến trong nước, bơi","cap":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=86984","xu_ly":"máy từng báo ở phương án câu 78; đã thay 수영하다"}
+      ]
+    }
+  },
+  "nghi_ngo_j1": [{"cap":"0070 câu 72 / 0069 câu 72", "nguon":"điều phối", "ket_luan":"bản lớp bọc quả trùng ý", "xu_ly":"đã thay toàn bộ câu 72; xem checks.rootfinding"}],
+  "chu_de": {"55":"đang định lên xe thì nghe gọi", "56":"dù đọc vẫn không nhớ kết sách", "57":"tìm nhà không khó", "58":"chuẩn bị đủ thức ăn", "59":"khăn lau kính", "60":"giá đỡ ô", "61":"thìa đo lượng", "62":"thuê lò nung", "63":"giờ thi giọng hợp xướng", "64":"bảng thời gian phơi quần áo", "65":"phòng chờ bến phà", "66":"lớp múa rối mở cho người lớn", "67":"làm ống sáo", "68":"thay dây đàn", "69":"dựng chòi và ngăn đường giẫm vườn", "70":"cảm xúc khi bị phản bác", "71":"gắn tập thể dục vào thời điểm sinh hoạt", "72":"rãnh tay cầm chống trượt: đánh giá hình dạng theo chức năng sử dụng", "73-74":"quan sát biến đổi mây", "75-76":"gió làm âm thanh ở cửa sân khấu", "77-78":"học nổi khi tập bơi", "79":"nhà không người ở dự thi trang trí cửa sổ"},
+  "limitations": ["Chưa có giải mù/reviewer độc lập; máy không chứng minh duy nhất đáp án.", "Chưa media/evals/upload/Telegram; không sửa khung hoặc de-nhap.", "Còn cảnh báo ngữ pháp câu 66 và ghi chú từ ngoài kho trong hạn mức; dẫn chứng từng mục đã ghi ở checks.tra_tu."]
+}

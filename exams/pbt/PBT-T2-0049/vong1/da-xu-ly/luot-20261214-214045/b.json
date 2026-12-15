@@ -1,0 +1,120 @@
+{
+  "da_kiem": [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104],
+  "loi": [
+    {
+      "ma_muc": "A7",
+      "cau": 84,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Cụm '냄새가 나기 쉬운 물건' không khớp chính xác với ý quần áo dễ bị ám mùi từ hộp; '냄새가 나다' dễ được hiểu là bản thân đồ vật phát ra/có mùi.",
+      "sua": "Đổi thành '냄새가 배기 쉬운 물건' để diễn đạt rõ vật dễ bị ám mùi."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 90,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Đoạn đầu giới thiệu 자료 có số người lên xuống ở từng ga nhưng sau đó dùng '운행표 옆에'; '운행표' thường gợi bảng/lịch chạy tàu, nên liên kết với dữ liệu hành khách hơi lệch.",
+      "sua": "Đổi '운행표 옆에' thành '운행 자료 옆에' hoặc gọi rõ bảng số người lên xuống."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 93,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Câu chèn '이 두 줄의 발자국은 한 줄이 바람을 맞고 다른 줄은 보호판 뒤에 놓이도록 나누어 두었다' truyền được ý nhưng cấu trúc chủ đề '두 줄의 발자국은 ... 나누어 두었다' gượng.",
+      "sua": "Viết tự nhiên hơn, chẳng hạn '두 줄 가운데 한 줄은 바람을 맞게 하고 다른 한 줄은 보호판 뒤에 놓았다.'"
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 97,
+      "muc": "CHẶN",
+      "mo_ta": "Trong văn bản dùng chung câu 96–97, ghi chú '아이 책장, 상자 나무로 만들 것' dùng cụm '상자 나무' không tự nhiên và không diễn đạt rõ ý 'gỗ còn lại sau khi làm thùng' mà phần sau và đáp án ④ dựa vào.",
+      "sua": "Đổi ghi chú thành cách rõ và đúng như '아이 책장, 상자를 만들고 남은 나무로 만들 것'."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "D6",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'두 해 모두' là phạm vi so sánh tự nhiên của phương án ④; số liệu cho thấy phương án sai rõ vì năm 2024 천 mới ít nhất, nên từ tuyệt đối không tạo đáp án thứ hai hay làm lộ đáp án."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'상태와 관계없이 모두 교체했다' là một phát biểu khái quát sai có chủ ý, đối lập trực tiếp với việc dùng lại 기와 không vỡ; cách diễn đạt tự nhiên và căn cứ bác bỏ đầy đủ."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 70,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'물을 모두 빼고 기다리는' là hành động sai rõ so với giải pháp đặt hộp điều ước; '모두' thuộc nội dung hành động chứ không phải dấu hiệu hình thức đủ để suy ra đáp án."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 72,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án '고무를 모두 없애자' sai rõ vì đoạn nói vẫn giữ cao su dưới dạng nhiều chấm nhỏ; từ tuyệt đối tạo đối lập nội dung hợp lý và không gây mơ hồ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 73,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'( )에 들어갈 말로 가장 알맞은 것을 고르십시오.' là câu lệnh chuẩn cố định của dạng TOPIK, cần giữ nguyên văn; việc trùng câu lệnh giáo trình không phải sao chép nội dung câu hỏi."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 75,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống, không phải nội dung tình huống hay phương án được chép lại; không nên diễn đạt lại câu lệnh."
+    },
+    {
+      "ma_muc": "B8",
+      "cau": 82,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trong '오랜 세월 동안', '세월' là danh từ Hán Hàn nghĩa là thời gian/năm tháng, không phải số thuần Hàn '세' đi với đơn vị '월'; cảnh báo tách từ sai."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 86,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở phương án ③, '검은 표면을 모두 벗겨 낸 후' là chi tiết sai xác định được vì bài chỉ tách một mảnh nhỏ và ghi địa điểm trước; '모두' không làm thay đổi tính duy nhất của đáp án."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 86,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở phương án ④, '반드시 같은 곳에 떨어진 것' là suy luận tuyệt đối hóa sai từ thành phần của đá; đây là nhiễu tự nhiên và bị bác bỏ rõ, không phải tín hiệu hình thức bất hợp lý."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 90,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'생활을 모두 알 수 있다' là khái quát quá mức có chủ ý, trái trực tiếp với câu '숫자만으로는 ... 이해하기 어렵다'; từ tuyệt đối phù hợp chiến lược nhiễu và không tạo mơ hồ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 98,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu bị gắn trùng là câu lệnh chuẩn của dạng TOPIK và phải giữ nguyên; nội dung văn bản, chỗ trống và phương án không chép nguyên văn giáo trình."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 103,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'( )에 들어갈 말로 가장 알맞은 것을 고르십시오.' là nhãn dạng bài chuẩn, không phải dữ liệu nội dung cần sáng tạo lại, nên trùng câu lệnh không phải lỗi."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 104,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở phương án ④, '반드시 ... 지역의 넓이' nêu một định nghĩa tuyệt đối sai của xác suất mưa; văn bản định nghĩa rõ xác suất là khả năng trong điều kiện tương tự nên phương án sai xác định được."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 104,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở phương án ①, '누구나 같은 행동' bị bác bỏ trực tiếp bởi ví dụ hai người có hoàn cảnh khác nhau hành động khác nhau; cách tuyệt đối hóa là nhiễu nội dung hợp lý, không làm lộ đáp án."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

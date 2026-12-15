@@ -1,0 +1,45 @@
+[
+ {
+  "loai": "quyet_dinh",
+  "ma_muc": "A2",
+  "cau": 73,
+  "A": {
+   "ma_muc": "A2",
+   "cau": 73,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "Cảnh báo nói về phương án ④ \"그리고\", nhưng bản trích hiện tại đã đổi ④ thành \"왜냐하면\" (nguyên nhân, không nối được với \"그렇게 버려진\" và câu trước không cần giải thích), nên không còn phương án thứ hai bảo vệ được. Ba nhiễu ①③④ đều sai xác định được; \"하지만\" là đáp án duy nhất (tiện lợi nhưng vứt đi gây hại)."
+  },
+  "B": {
+   "ma_muc": "A2",
+   "cau": 73,
+   "quyet_dinh": "sửa",
+   "ly_do": "Trong bản trích hiện tại phương án ④ đã là \"왜냐하면\" (không còn \"그리고\"), nên chỗ này của gói đã được xử lý; nhưng vấn đề gốc (đối lập không có chỉ báo, đáp án sai vẫn bảo vệ được) còn ở phương án ① \"그래서\". Cần làm đối lập lộ rõ hơn ở câu trước chỗ trống hoặc thay ① bằng liên từ sai rõ."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A10",
+  "cau": 69,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A10",
+   "cau": 69,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ② (나)-(가)-(다)-(라) có thể bảo vệ yếu: (가) \"예를 들어\" đọc được như ví dụ cho (나) (tưới nước quan trọng), rồi (다) \"그런데\" chuyển ý. \"그런데\" sau ví dụ gượng nên đáp án ③ vẫn tốt hơn, nhưng không loại trừ hoàn toàn.",
+   "sua": "Sửa (가) để ví dụ phụ thuộc rõ vào ý \"khác nhau theo loài\" (ví dụ thêm \"이처럼\"/chủ ngữ gắn với (다)), hoặc để (다) không có \"그런데\" khiến phương án ② vô lý rõ hơn."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A10",
+  "cau": 73,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A10",
+   "cau": 73,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ① \"그래서\" vẫn bảo vệ được: \"…쉽게 쓰고 버려도 괜찮다고 생각한다. 그래서 그렇게 버려진 비닐봉지는 …썩지 않아 …부담이 된다\" đọc được như quan hệ hệ quả, vì \"그렇게 버려진\" đã tự nối với câu trước. Nhãn nhiễu nói \"sau 편리하다\" nhưng câu liền trước chỗ trống là \"버려도 괜찮다고 생각한다\", không phải \"편리하다\".",
+   "sua": "Làm đối lập lộ rõ ở câu trước chỗ trống (ví dụ \"…쉽게 쓰고 버려도 아무 문제가 없다고 생각한다.\") hoặc thay ① bằng liên từ sai rõ như \"그러므로\"; sửa lại nhãn nhiễu ① cho đúng câu liền trước."
+  }
+ }
+]

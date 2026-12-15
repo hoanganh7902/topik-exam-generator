@@ -1,0 +1,20 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54],
+  "loi": [
+    {"ma_muc":"A10","cau":24,"muc":"CẢNH BÁO","mo_ta":"Phương án ① '남자는 우산을 어제 도서관에 놓고 갔다고 확신하지 못한다' có thể bảo vệ được như đáp án thứ hai: người nam chỉ phát hiện mất ô khi về nhà rồi hỏi '혹시 들어온 게 있는지 확인해 주실 수 있나요?', tức không chắc đã để quên ở thư viện. Nhãn nhiễu 'người nam nhớ rõ đã học ở đó' không có trong lời đọc (anh ta chỉ nói đã học ở tầng hai).","sua":"Đổi ① sang câu sai xác định được, ví dụ '남자는 우산을 도서관 밖에서 잃어버렸다' (trái '도서관 이 층에서 공부를 했는데... 우산이 없어요'), hoặc '남자는 우산을 이미 찾았다'."},
+    {"ma_muc":"A8","cau":44,"muc":"CẢNH BÁO","mo_ta":"Lời đọc câu 43-44: '여름에는 해가 높이 떠서 햇빛이 비스듬히 들어오기 때문에 처마가 그늘을 만들어' - mùa hè mặt trời cao, nắng chiếu gần thẳng đứng; 'chếch' mới là mùa đông, nên '비스듬히' gây hiểu sai về dữ kiện và mâu thuẫn nhẹ với câu sau về mùa đông.","sua":"Đổi thành '햇빛이 위에서 내리쬐기 때문에' hoặc bỏ '비스듬히'; không ảnh hưởng đáp án 44①."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'생활' xuất hiện trong 18 ('생활 속에서'), 39 ('생활 습관'), 46 ('생활 속 예') ở ba dạng bài và ba chủ đề khác nhau, không làm lộ đáp án; từ rất phổ thông ở cấp 3-6."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'다시' là từ phổ thông (câu 100 là '다시 쓰는 용기'), nằm ở các chủ đề khác nhau; không tạo đáp án thứ hai."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'만드' là gốc động từ rất phổ thông ('만드는', '만들어'), xuất hiện tự nhiên ở 72, 99, 103; không phải từ khóa phân biệt đáp án."},
+    {"ma_muc":"D8","cau":null,"quyet_dinh":"chấp nhận","ly_do":"Là tỉ lệ phân loại của script (nhóm 'khác' là gộp các loại chỗ trống ít gặp); không ảnh hưởng chất lượng hay đáp án, các câu điền tôi đã đọc (55-56, 70-76) đa dạng về dạng."},
+    {"ma_muc":"D5","cau":3,"quyet_dinh":"chấp nhận","ly_do":"Câu 3 là câu chọn đồ thị, dòng chiến lược nhiễu nằm trong khối [HÌNH] ('Chiến lược nhiễu (cả câu): J5...'), nên không thiếu; ba đồ thị sai đều sai xác định được so với lời đọc."},
+    {"ma_muc":"D5","cau":12,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm (D5). Ba phương án sai (trả tiền, gọi điện, mua máy) đều sai rõ so với việc nữ sắp làm (viết đơn); chỉ lặp nhãn N4, không ảnh hưởng đáp án."},
+    {"ma_muc":"J1","cau":12,"quyet_dinh":"sửa","ly_do":"Tình huống 'đổi gói cước, được đưa đơn rồi mượn bút viết' rất khuôn mẫu; điểm giống 0.56 và mô hình tầng 2 đã kết luận cùng ý. Sửa: đổi bối cảnh (ví dụ nữ đến thư viện làm lại thẻ mượn sách, nam đưa mẫu đăng ký) và đổi đáp án tương ứng, không chỉ đổi cách diễn đạt."},
+    {"ma_muc":"B5","cau":31,"quyet_dinh":"chấp nhận","ly_do":"'더 비싼 쪽' (danh từ chỉ phía/lựa chọn) là cách dùng thông dụng, hợp cấp 3-6; cảnh báo 'cấp 2' của gói không áp dụng cho TOPIK II."},
+    {"ma_muc":"B5","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn lời đọc với câu 31; '쪽' là từ thông dụng, hợp cấp 3-6."},
+    {"ma_muc":"G3","cau":35,"quyet_dinh":"chấp nhận","ly_do":"'이천 명' là cách đọc đúng: số từ hàng trăm trở lên đi với 명 dùng số Hán Hàn (이천 명, 백 명); chỉ số nhỏ dưới 100 mới dùng số thuần Hàn. Cảnh báo là báo nhầm."}
+  ],
+  "ket_luan": "đạt có chỉnh sửa"
+}

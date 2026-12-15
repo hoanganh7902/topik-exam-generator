@@ -1,0 +1,80 @@
+{
+  "part": "doc-b",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "groups": "Đã chạy part-check sau từng nhóm, sửa lỗi trước nhóm tiếp theo.",
+    "final": "scheduled_runner.py part-check PBT-T2-0065 doc-b --final; exit 0",
+    "structure": {
+      "loi": 0,
+      "ghi_chu": 19,
+      "do_dai_muc_tieu": "Không còn ghi chú lệch khoảng mục tiêu; đúng khung đáp án/độ khó."
+    },
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 0,
+      "ghi_chu": 0
+    },
+    "mo_ho": "0 lỗi chắc chắn; tự thử bốn vị trí câu 93–95 và từng phương án điền; lý do ghi trong Nhiễu.",
+    "J1": {
+      "nghi_ngo": 0,
+      "so_de": 57,
+      "dang_soan_song_song": 3
+    },
+    "manual": "Tự rà trợ từ/chủ ngữ, thì kể quá khứ, quan hệ điều kiện và các nhiễu tuyệt đối. Không ghi kết quả thay reviewer."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "trao hạt giống",
+    "81": "rạp bóng nhỏ",
+    "82": "bề mặt hang và độ vang",
+    "83": "mã nhịp chớp đèn",
+    "84": "so sánh mực trên cùng giấy",
+    "85": "vết xước và thao tác dùng gốm",
+    "86": "độ dày màng lọc",
+    "87": "lớp bề mặt tượng đồng",
+    "88": "hình dạng hạt cát",
+    "89": "bảo tồn tiếng địa phương trong ngữ cảnh",
+    "90": "giới hạn xếp hạng tác phẩm",
+    "91": "dấu sửa bản thảo tay",
+    "92": "xác nhận nghĩa yêu cầu giữa nghề",
+    "93": "vệt sóng suy khoảng cách",
+    "94": "mùi dẫn thời đại trong trưng bày",
+    "95": "phê bình tác phẩm trò chơi trao quyền đổi luật",
+    "96–97": "tiểu thuyết học việc sửa nhạc cụ nhận thư khách",
+    "98–99": "bản ghi lỗi, điều kiện và lo ngại công khai",
+    "100–101": "đổi thiết bị theo nhu cầu thực",
+    "102–104": "giao trách nhiệm kèm quyền và thông tin"
+  },
+  "limitations": [
+    "Chưa giải mù/duyệt bản ngữ/evals vòng 1; chưa tạo media/upload/Telegram.",
+    "19 ghi chú cấu trúc là từ ngoài kho trong hạn mức cho phép, chủ yếu từ văn cảnh; không có từ ngoài kho ở phương án bị chặn.",
+    "Nhãn Câu lệnh đặt một lần mỗi nhóm; câu hỏi trong nhóm dùng chung đặt nguyên văn dưới từng câu, không lặp nhãn để tương thích runner."
+  ],
+  "run_time": "2026-12-12 Asia/Ho_Chi_Minh"
+}

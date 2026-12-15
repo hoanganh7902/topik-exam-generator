@@ -1,0 +1,51 @@
+{
+  "part": "nghe-b",
+  "da_soan": {"cau": "31-50", "so_cau": 20, "so_nhom": 10, "tep": "parts/nghe-b.md"},
+  "checks": {
+    "tung_nhom": "Đã chạy scheduled_runner.py part-check trực tiếp ngay sau từng nhóm và sửa hết lỗi cấu trúc trước nhóm sau.",
+    "final_command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0055 nghe-b --final",
+    "final_exit_code": 0,
+    "structure": {"loi": 0, "ghi_chu_tu_ngoai_kho": 10, "phuong_an_ngoai_kho": 0},
+    "do_dai_chu_han": {"31-32": 204, "33-34": 281, "35-36": 259, "37-38": 240, "39-40": 272, "41-42": 268, "43-44": 292, "45-46": 294, "47-48": 309, "49-50": 303},
+    "do_dai": "Đếm bằng Perl Unicode trên VOICE, bỏ nhãn người nói; mọi nhóm nằm đúng khoảng mục tiêu khung và giới hạn design-guide.",
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 11,
+      "tu_kiem": [
+        {"cau": [32, 49, 50], "mau": "려+하", "nhan_dinh": "중단하려 한다 và 드러내려 한 diễn tả ý định, kết hợp đúng và phù hợp T2; giữ để reviewer đánh giá độc lập."},
+        {"cau": [35, 36], "mau": "ᆫ+중", "nhan_dinh": "바쁜 중에도 là hoàn cảnh nhượng bộ tự nhiên trong lời chào chính thức."},
+        {"cau": [35, 36], "mau": "고+조", "nhan_dinh": "Máy ghép đuôi nối 나누고 với danh từ 조 ở mệnh đề tiếp theo; 조를 정하다 là phân nhóm, không phải mẫu ngữ pháp 고조."},
+        {"cau": [37, 38], "mau": "어+만들", "nhan_dinh": "따라 만드는 là theo mẫu rồi làm; kết hợp động từ tự nhiên, không có lỗi trợ từ/thì."},
+        {"cau": [37, 38], "mau": "는+쪽", "nhan_dinh": "홈이 있는 쪽 chỉ phía có rãnh, định ngữ bổ nghĩa danh từ 쪽 đúng."}
+      ]
+    },
+    "tu_ngoai_kho_noi_dung": [
+      {"nhom": "31-32", "tu": "넘어오다", "nghia": "Âm thanh truyền từ khu này sang khu khác; 1/4 từ cho phép."},
+      {"nhom": "33-34", "tu": "멀쩡", "nghia": "Bên ngoài còn nguyên vẹn; 1/5 từ cho phép."},
+      {"nhom": "37-38", "tu": "물방울", "nghia": "Giọt nước; 1/5 từ cho phép."},
+      {"nhom": "43-44", "tu": "내려앉다, 머금다, 줄기, 지탱, 틔우다", "nghia": "Đậu xuống, giữ nước, thân cây, chống đỡ, nảy mầm; 5/8 từ cho phép, không nằm trong phương án."},
+      {"nhom": "45-46", "tu": "서운", "nghia": "Hụt hẫng vì không được xem biểu diễn; 1/5 từ cho phép."}
+    ],
+    "tu_giai": "Đã giải lại cả 20 câu và đối chiếu 60 nhiễu với lời nghe. 39 chỉ báo trước việc xin đồng ý công khai ảnh; 45 phân biệt lịch sự kiện và ý nghĩa trải nghiệm; 47 đồng ý mục tiêu nhưng yêu cầu điều kiện thực hiện. Không có câu chèn/sắp xếp trong phần này.",
+    "nguon_va_dinh_dang": "Đúng tranh luận/bài giảng/phát biểu/giáo dưỡng/đại đàm/tài liệu theo từng nhóm. Mỗi VOICE có fence riêng, ghi đủ khoảng câu. Không cần HÌNH hoặc VIẾT. Câu 44 dùng 들은 내용으로 맞는 것을; giới thiệu 37-48 đúng nguồn."
+  },
+  "nghi_ngo_j1": {"so_cap": 0, "nguong": 0.45, "so_de_so_sanh": 47, "de_dang_soan_song_song": 3, "quyet_dinh": "Không có cặp nghi ngờ cần phân xử."},
+  "chu_de": {
+    "31-32": "Phân chia khu yên tĩnh và khu trò chuyện trong phòng nghỉ công cộng",
+    "33-34": "Chuẩn bị và uốn gấp tre trong nghề thủ công truyền thống",
+    "35-36": "Phát biểu khai mạc đội cư dân đo lượng nước suối",
+    "37-38": "Điều chỉnh cấu trúc rãnh của lá khi làm vật liệu giữ nước mưa",
+    "39-40": "Lưu kho ảnh gia đình, giữ tệp sao và xin đồng ý công khai",
+    "41-42": "Vai trò của tín hiệu mùi suy yếu trong việc tìm đường của kiến",
+    "43-44": "Cây tận dụng khe đá và nước để sống trên vách đá",
+    "45-46": "Phân biệt ký ức trải nghiệm cá nhân với lịch sự kiện được kiểm chứng",
+    "47-48": "Điều kiện về khối lượng việc và phân ca để thực hiện giờ nghỉ",
+    "49-50": "Vết sửa trong bản thảo cho thấy quá trình lựa chọn sáng tác"
+  },
+  "limitations": [
+    "Chưa chạy evals độc lập; các nhận định ngữ pháp trên là tự kiểm của người soạn.",
+    "Chưa tạo kịch bản tệp audio toàn đề, media hoặc PDF; chưa upload và chưa gửi Telegram.",
+    "Chưa tra từ điển hay gán cấp chính thức cho các từ ngoài kho; đã kê nghĩa và số lượng theo giới hạn, dành cho reviewer xem xét.",
+    "Chỉ sửa nghe-b.md và báo cáo JSON phần được giao; không sửa de-nhap.md hoặc khung.tsv."
+  ]
+}

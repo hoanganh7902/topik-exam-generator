@@ -1,0 +1,54 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "part_check_nhom": {
+      "51-51": "0 lỗi, 0 ghi chú",
+      "52-52": "0 lỗi, 0 ghi chú",
+      "53-53": "0 lỗi, 0 ghi chú; mẫu 274 ký tự",
+      "54-54": "0 lỗi, 0 ghi chú; mẫu 604 ký tự sau sửa"
+    },
+    "part_check_final": {
+      "exit_code": 0,
+      "structure": "4 câu, 0 lỗi, 0 ghi chú",
+      "grammar": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+      "j1": "0 cặp nghi ngờ, ngưỡng 0.45, so với 77 đề trong sổ và 0 đề đang soạn song song"
+    },
+    "sample_characters_including_spaces_and_punctuation": {"53": 274, "54": 604},
+    "sample_count_method": "Dùng đúng cách đếm của b5_check_structure.py: bỏ xuống dòng và khoảng trắng giáp xuống dòng trong phần Đáp án mẫu, giữ dấu cách và dấu câu còn lại.",
+    "self_review": {
+      "51": "Mỗi chỗ một câu, đủ một mẫu và hai biến thể. ㉠ nối sau 회원 여러분께 để nhờ hỗ trợ; ㉡ hỏi tham dự buổi chuẩn bị thứ Bảy, khác với ngày khai mạc tuần sau.",
+      "52": "㉠ tìm đáp án trong lúc đọc; ㉡ vẫn đọc phần còn lại để hiểu toàn văn. Có hai câu sau làm căn cứ và một mẫu cùng hai biến thể cho mỗi chỗ.",
+      "53": "Biểu đồ cột có hai chuỗi 2021/2026, ba hình thức, đủ sáu số và nguyên nhân riêng của mỗi hình thức. Mẫu dùng đủ dữ liệu, nêu ba nguyên nhân, kết luận mức tăng lớn nhất 120 người thuộc trực tuyến. Không thêm ý kiến cá nhân.",
+      "54": "Đoạn dẫn và ba gợi ý; mẫu có mở, lợi ích, hạn chế, tiêu chí cân bằng và kết luận. Viết văn xuôi -ㄴ/는다, không sao chép đoạn dẫn.",
+      "machine_false_positive_fixed": "Lượt đầu câu 54 có cấu trúc phủ định 것은 아니다. Bộ kiểm nhận nhầm đuôi 니다; đã diễn đạt lại bằng 보장하지는 않는다 và kiểm lại đạt, không sửa script."
+    },
+    "vocabulary_full_text_kiwi": {
+      "runtime": "/usr/bin/python3 3.9.6; kiwipiepy từ .runtime/topik-macos-py39/lib",
+      "scope": "Toàn văn parts/viet.md, gồm đề dẫn, hình, dữ liệu, mẫu, biến thể và ý chính tiếng Hàn; không chỉ từ chuyên biệt.",
+      "reference": "vocab/vocab_final.tsv, cấp cộng dồn 1–6",
+      "content_tags": ["NNG", "NP", "VV", "VA", "VX", "MAG", "MM", "XR"],
+      "method": "Tokenize toàn văn từng nhóm; giữ từ nội dung theo KEEP của bộ kiểm dự án, chỉ token có chữ Hàn; thêm 다 cho VV/VA/VX rồi đối chiếu từng lemma trực tiếp với kho. Không miễn trừ danh từ ghép để giảm số ngoài kho.",
+      "by_question": [
+        {"question": 51, "morph_tokens": 522, "content_tokens": 109, "unique_lemmas": 54, "outside": [], "above_level_6": []},
+        {"question": 52, "morph_tokens": 430, "content_tokens": 131, "unique_lemmas": 70, "outside": [], "above_level_6": []},
+        {"question": 53, "morph_tokens": 603, "content_tokens": 180, "unique_lemmas": 52, "outside": [], "above_level_6": []},
+        {"question": 54, "morph_tokens": 721, "content_tokens": 261, "unique_lemmas": 130, "outside": [], "above_level_6": []}
+      ],
+      "krdict_evidence_table": [],
+      "krdict_note": "Không còn từ ngoài kho theo quét toàn văn; vì vậy không có mục cần đối chiếu KRDICT hoặc chưa xác minh. Không suy cấp TOPIK từ nhãn KRDICT."
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư nhờ hội viên hỗ trợ phân loại và sắp đặt triển lãm tem",
+    "52": "Đặt câu hỏi trước khi đọc giúp định hướng nhưng vẫn cần đọc toàn văn",
+    "53": "So sánh người tham gia ba hình thức tình nguyện 2021/2026 và ba nguyên nhân",
+    "54": "Giá trị, giới hạn của việc ghi lại mọi trải nghiệm và tiêu chí cân bằng"
+  },
+  "limitations": [
+    "Chưa có evals độc lập, giải mù hoặc duyệt bản ngữ; không tự ghi kết quả các vai đó.",
+    "Chưa tạo hay xem media/PDF, chưa upload và không gửi Telegram.",
+    "Bộ kiểm cấu trúc không tự quét từ Viết; đã bổ sung quét Kiwi toàn văn theo phương pháp từ nội dung của dự án."
+  ]
+}

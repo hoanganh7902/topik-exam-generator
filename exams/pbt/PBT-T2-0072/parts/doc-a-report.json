@@ -1,0 +1,45 @@
+{
+  "part": "doc-a",
+  "da_soan": {"ma": "PBT-T2-0072", "cau": "55-79", "so_cau": 25, "tep": "parts/doc-a.md", "thoi_diem_utc": "2026-12-13 01:53:19 UTC"},
+  "checks": {
+    "lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0072 doc-a --final",
+    "tung_nhom": ["55-56", "57-58", "59-62", "63-66", "67-69", "70-72", "73-74", "75-76", "77-78", "79-79"],
+    "ket_qua_cuoi": {"exit_code": 0, "cau_truc_loi": 0, "cau_truc_ghi_chu": 7, "ngu_phap_chan": 0, "ngu_phap_canh_bao": 3, "mo_ho_loi_chac_chan": 0, "j1_cap_nghi_ngo": 0, "j1_nguong": 0.45, "j1_so_de": 64, "j1_de_dang_soan": 3},
+    "ghi_chu_do_dai": "Máy ghi câu 75 mức khó nhóm 'khó', 148 chữ thuộc khoảng vừa. Khung 75 và 76 đều yêu cầu 144–158 chữ; đoạn 148 chữ đáp ứng mục tiêu khung. Không nâng độ dài ra ngoài mục tiêu để xóa ghi chú mềm.",
+    "ngu_phap_can_duyet": [
+      {"cau": 62, "mau": "ᆯ+분", "nhan_dinh": "일할 분: định ngữ tương lai bổ nghĩa danh từ kính ngữ 분, không phải lỗi chắc chắn."},
+      {"cau": 74, "mau": "려면+만들", "nhan_dinh": "알려면 만드는 방법부터: ranh giới giữa mệnh đề điều kiện và tân ngữ 만드는 방법, không phải một cấu trúc nối mới."},
+      {"cau": 75, "mau": "서", "nhan_dinh": "재서는 부족하다: định ngữ điều kiện/giới hạn về việc chỉ đo một chỗ; cần người duyệt độc lập xác nhận trong evals."}
+    ],
+    "tu_thu_sap_xep": [
+      {"cau": 67, "thu_tu": "나-다-라-가", "loai_het_nhieu": "② treo trước đóng vít; ③ quyết định sau cố định; ④ kiểm xong trước cố định."},
+      {"cau": 68, "thu_tu": "다-가-나-라", "loai_het_nhieu": "① 그래서 chưa có nguyên nhân; ② 그 자리 chưa có chỗ trống; ③ 교체를 마친 trước thay."},
+      {"cau": 69, "thu_tu": "라-나-가-다", "loai_het_nhieu": "① trả lời trước vấn đề; ② 그 조언 chưa có tiền ngữ; ③ 이렇게 trước thao tác tạo chênh lệch chiều cao."}
+    ],
+    "nguon_tu_dien": "vocab/krdict_han_viet.jsonl; lọc mục từ chính xác, đối chiếu cả tu_tieng_Han, id và id nghĩa; chỉ lấy mục từ/nghĩa/cấp/link, không dùng ví dụ.",
+    "cap_tu_dien": "초급/중급/고급 là nhãn KRDICT tham khảo, không khẳng định tương ứng exact TOPIK 1–6.",
+    "bang_dan_chung_tu_ngoai_kho": [
+      {"cau": [65], "may_neu": "이곳", "tu_tieng_Han": "이곳", "id": "71130", "id_nghia": "2", "nghia": "Nơi vừa nói đến phía trước (전시관).", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130"},
+      {"cau": [68], "may_neu": "굴리다", "tu_tieng_Han": "굴리다", "id": "37550", "id_nghia": "1", "nghia": "Làm cho lăn (kéo thử va li sau thay bánh).", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37550"},
+      {"cau": [70], "may_neu": "덮다", "tu_tieng_Han": "덮다", "id": "67468", "id_nghia": "4", "nghia": "Gập cuốn sách đang mở lại, không phải nghĩa phủ/chôn giấu.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468"},
+      {"cau": [71], "may_neu": "매끈", "tu_tieng_Han": "매끈하다", "id": "57479", "id_nghia": "1", "nghia": "Trơn nhẵn, không có chỗ gồ ghề (bề mặt giấy).", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57479", "ghi_chu": "Máy tách thân 매끈; mục từ đầy đủ là 매끈하다, không lấy nghĩa 2 chỉ vẻ ngoài con người."},
+      {"cau": [77], "may_neu": "객석", "tu_tieng_Han": "객석", "id": "22484", "id_nghia": "1", "nghia": "Ghế dành cho khán giả trong rạp/sân diễn.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22484"},
+      {"cau": [77], "may_neu": "그제야", "tu_tieng_Han": "그제야", "id": "37145", "id_nghia": "1", "nghia": "Phải đến lúc ấy mới (sau lời bạn nhắc).", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37145"},
+      {"cau": [77], "may_neu": "커튼", "tu_tieng_Han": "커튼", "id": "72166", "id_nghia": "2", "nghia": "Màn che sân khấu, không phải nghĩa 1 rèm cửa sổ.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72166"},
+      {"cau": [79], "may_neu": "잠자다", "tu_tieng_Han": "잠자다", "id": "57314", "id_nghia": "2", "nghia": "Đồ vật bị bỏ không, không được sử dụng; sách không đọc, không phải ngủ sinh học.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57314"},
+      {"cau": [79], "may_neu": "헌책", "tu_tieng_Han": "헌책", "id": "86467", "id_nghia": "1", "nghia": "Sách ai đó đã đọc hoặc sử dụng.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=86467"}
+    ],
+    "tu_da_thay_khi_tu_kiem": [
+      {"tu": "누리집", "xu_ly": "Không tìm thấy mục từ chính xác trong JSONL, chưa xác minh; đã thay bằng 홈페이지 trong khối hình câu 63."},
+      {"tu": "자물쇠", "id": "73552", "id_nghia": "1", "cap_krdict": "중급", "nghia": "Ổ khóa, thiết bị khóa vật có thể đóng mở.", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73552", "xu_ly": "Đã bỏ khỏi phương án câu 59 vì kiểm máy không cho từ ngoài kho trong phương án; dùng 번호 열쇠."},
+      {"tu": "서운", "tu_tieng_Han": "서운하다", "id": "62892", "id_nghia": "1", "cap_krdict": "중급", "nghia": "Không thỏa mãn vì không như suy nghĩ.", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62892", "xu_ly": "Đã thay nhiễu bằng 화나다."},
+      {"tu": "한곳", "id": "84097", "id_nghia": "1", "cap_krdict": "중급", "nghia": "Cùng một nơi.", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=84097", "xu_ly": "Đã dùng cụm một vị trí 한 곳, đúng nghĩa cần đo, không dùng từ 합성 한곳."},
+      {"tu": "잠금", "xu_ly": "Không tìm thấy mục từ chính xác, chưa xác minh; đã bỏ phương án thử 잠금 장치."},
+      {"tu": "단단", "xu_ly": "Không có mục từ chính xác trong lượt tra; đã bỏ 단단하게 để đạt mục tiêu độ dài câu 67, không còn trong bản bàn giao."},
+      {"tu": "비가/부다", "xu_ly": "Không có mục từ chính xác trong lượt tra, không dùng nghĩa đồng âm suy đoán; đổi ngữ cảnh câu 58 thành 눈이 오는데도, kiểm lại 0 lỗi/0 ghi chú."}
+    ]
+  },
+  "nghi_ngo_j1": {"ket_qua": "0 cặp nghi ngờ do máy nêu; không có cặp cần giải trình bề mặt hoặc viết lại.", "ghi_chu": "Hai câu 59 và 68 cùng nhắc va li nhưng khác dạng đo và ý: chức năng ổ khóa so với chuỗi thay bánh; không dùng lại tình huống hoặc đáp án."},
+  "chu_de": {"55": "Sự việc ngay sau khi ra khỏi nhà", "56": "Ăn trước để tập buổi tối", "57": "Dự định đi núi", "58": "Đi biển dù tuyết", "59": "Quảng cáo khóa số va li", "60": "Quảng cáo hộp bút", "61": "Quảng cáo miếng giữ ấm tai", "62": "Tuyển người thêu khăn", "63": "Lịch mượn phòng thu", "64": "Bảng người chọn giờ tắm", "65": "Mở cửa nơi trưng bày cá sông", "66": "Lớp viết thư tay", "67": "Lắp chuông cửa", "68": "Thay bánh xe va li", "69": "Cắm hoa khô ít bông", "70": "Nói lại điều đã học để tìm phần chưa hiểu", "71": "Bề mặt tiếp xúc và độ trượt", "72": "Kiểm đất khi chăm cây trong bóng râm", "73-74": "Nhật ký thử món để hiểu khẩu vị", "75-76": "So thời điểm sóng đến nhiều vị trí", "77-78": "Lần đầu diễn kịch và lá thư đạo cụ", "79": "Tiêu đề đổi sách cũ"},
+  "limitations": ["Chưa thực hiện evals giải mù/đọc nội dung/bản ngữ độc lập; tự thử đáp án không thay thế evals.", "Ba cảnh báo ngữ pháp dò mẫu và ghi chú độ khó nhóm 75 vẫn được lưu nguyên, không tự ghi là reviewer đã chấp nhận.", "Chưa tạo media, PDF, upload hoặc Telegram; phần soạn chỉ có mô tả hình.", "Không thay khung, de-nhap, script, tiêu chuẩn hoặc file ngoài hai đầu ra được giao."]
+}

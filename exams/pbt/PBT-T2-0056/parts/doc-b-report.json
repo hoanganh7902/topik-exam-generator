@@ -1,0 +1,47 @@
+{
+  "part": "doc-b",
+  "da_soan": {"cau_phang": "80-104", "doc": "26-50", "so_cau": 25},
+  "checks": {
+    "runner": "scheduled_runner.py part-check PBT-T2-0056 doc-b --final",
+    "tung_nhom": "Đã kiểm ngay sau từng nhóm và sửa lỗi trước nhóm kế tiếp.",
+    "structure": {"loi": 0, "ghi_chu": 18, "noi_dung": "Ghi chú từ ngoài kho trong đoạn, đều trong số lượng cho phép; không còn từ ngoài kho ở phương án."},
+    "grammar": {"chan": 0, "canh_bao": 4, "tu_ra": [
+      {"cau": 82, "mau": "ᆫ+쪽", "nhan_xet": "난 쪽: định ngữ quá khứ của 나다 bổ nghĩa cho 쪽; dấu chân đã xuất hiện, phù hợp ngữ cảnh."},
+      {"cau": 95, "mau": "었+으리라는", "nhan_xet": "전했으리라는: phỏng đoán điều lẽ ra tác phẩm có thể truyền đạt khi cắt bớt cảnh quá khứ; dùng trong phê bình."},
+      {"cau": "96-97", "mau": "었+다는+듯", "nhan_xet": "기다리고 있었다는 듯했다: người kể suy từ việc ông chỉ kệ trống; một đoạn dùng chung được máy ghi cảnh báo ở cả hai câu."}
+    ]},
+    "mo_ho": "Máy không phát hiện lỗi chắc chắn; người soạn đã thử bốn vị trí độc lập, lý do từng nhiễu H nằm trong đề. Câu 93: 틈→물이 참→이렇게 고인 물 배출. Câu 94: 이름만의 한계→빛에 따른 차이→이런 차이. Câu 95: 결정 순간의 과거 삽입→약속과 선택 충돌→이런 충돌.",
+    "j1": {"nghi_ngo": 0, "nguong": 0.45, "so_de": 48, "dang_soan_song_song": 3},
+    "do_dai_noi_dung_han": {"80":21,"81":22,"82":121,"83":152,"84":126,"85":160,"86":158,"87":176,"88":145,"89":137,"90":178,"91":124,"92":153,"93":197,"94":213,"95":187,"96-97":428,"98-99":301,"100-101":323,"102-104":361},
+    "do_dai_phuong_an": "Đã đếm bằng han_len của parser dự án; trung bình từng câu đều trong giới hạn design-guide, câu 93-95 là ký hiệu vị trí.",
+    "a5_d6": "Đã rà chủ ngữ, trợ từ, mốc quá khứ; các nhiễu có phạm vi tuyệt đối được bác bằng chi tiết trực tiếp trong đoạn. Đã sửa các mã D để khớp thư viện chiến lược."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80":"Lớp làm diều coi trọng tự nghĩ cách làm",
+    "81":"Giảm bậc thang, tăng đường dốc thoải lên đồi",
+    "82":"Phân biệt dấu chân đi qua và đi vòng khi tìm đường",
+    "83":"Chú thích bổ sung nét vẽ chưa thể hiện rõ",
+    "84":"Độ ẩm trong hộp gỗ bảo quản giấy",
+    "85":"Tính cả im lặng khi đọc tiết tấu",
+    "86":"Hai chức năng trong và ngoài vỏ cây",
+    "87":"Mái sáng màu phản xạ nắng và tác động của bẩn",
+    "88":"Vị trí dấu nổi thống nhất trên bình chất tẩy",
+    "89":"Thông báo dễ hiểu nhờ thứ tự thông tin hành động",
+    "90":"Lịch sử lược theo công dụng thực tế và xã hội",
+    "91":"Giữ dấu sử dụng không cản trở chức năng đồ vật",
+    "92":"Chọn ví dụ thể hiện quan hệ với khái niệm giảng dạy",
+    "93":"Thử bề mặt giày trong điều kiện khô và ướt",
+    "94":"Sổ tay màu ghi cả điều kiện ánh sáng",
+    "95":"Phê bình truyện đan xen hai thời điểm và sự lặp cảnh",
+    "96-97":"Cháu trả hộp nhạc, biết ông giữ hình vẽ chứ không chờ tiếng nhạc",
+    "98-99":"Khám phá giác quan trong trải nghiệm chậm",
+    "100-101":"Quy tắc bảo đảm cơ hội lên tiếng cho người mới",
+    "102-104":"Thử trước hướng dẫn với người mới, quan sát chỗ vướng để sửa"
+  },
+  "limitations": [
+    "Chưa có giải mù và reviewer độc lập; đây là tự kiểm của vai soạn, không phải kết quả evals.",
+    "Không tạo media, gộp de-nhap, upload hoặc Telegram; chỉ viết phần doc-b và báo cáo JSON được giao.",
+    "Không đọc đề mẫu cũ, đề thật hoặc giáo trình; đối chiếu J1 do công cụ dự án thực hiện."
+  ]
+}

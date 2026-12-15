@@ -1,0 +1,157 @@
+{
+  "da_kiem": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 65,
+      "muc": "CHẶN",
+      "mo_ta": "Câu mở đầu viết sai tiểu từ: '한 가게이 나무 그릇을 무료로 고쳐 준다.'; '가게이' không đúng chính tả/ngữ pháp.",
+      "sua": "Đổi '한 가게이' thành '한 가게가'."
+    },
+    {
+      "ma_muc": "A8",
+      "cau": 94,
+      "muc": "CHẶN",
+      "mo_ta": "Đoạn văn nói '모든 평가가 제출된 다음' nên có nhiều 평가액, nhưng ngay sau đó lại gọi '두 금액의 차이' mà không xác định một 평가액 duy nhất hay cách gộp các 평가액. Số lượng đối tượng so sánh không nhất quán.",
+      "sua": "Nếu có nhiều chuyên gia, đổi thành '예상 가격과 각 평가액의 차이는 평가가 틀렸다는 증거로 쓰지 않았다.'; nếu chỉ có một chuyên gia thì sửa '모든 평가' thành cách nói số ít nhất quán."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B4",
+      "cau": 66,
+      "quyet_dinh": "sửa",
+      "ly_do": "'함께' xuất hiện trong đáp án đúng của ba câu 66, 83, 91, vượt giới hạn hai lần và có thể trở thành dấu hiệu lặp. Có thể sửa đáp án ③ câu 83 thành '화면 속 모습도 살펴야 한다' để giữ nguyên nghĩa và tính tự nhiên."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'사용하던 줄' dùng định ngữ hồi tưởng '-던' tự nhiên, phổ biến và phù hợp phạm vi TOPIK II cấp 3–6; không có cấu trúc vượt cấp hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'두 해 모두' buộc người làm kiểm tra tổng của cả hai năm; đây là điều kiện số liệu có thể đúng hoặc sai sau khi tính, không tự làm lộ đáp án ③."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 80,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'모두 바꾸었다' là chi tiết cụ thể nhưng sai vì tiêu đề nói kế hoạch giảm ghế được xem xét lại, không nói đổi vị trí. Từ tuyệt đối này không tạo đáp án thứ hai và cũng không đủ để suy ra đáp án ② nếu không hiểu tiêu đề."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 84,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phương án ④ sai ở chính hành động loại bỏ thắc mắc của độc giả, trái với luận điểm phải nêu giới hạn của mức chắc chắn. '모두' chỉ làm rõ phạm vi của phương án sai, không lộ đáp án đúng."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 86,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'반드시 같아야 한다' đối lập trực tiếp với ý cùng một khu vực vẫn nhấn mạnh thông tin khác nhau theo mục đích. Đây là nhiễu kiểm tra hiểu nội dung, không phải dấu hiệu hình thức đủ để chọn đáp án."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 88,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'항상 높아지게 된다' là cách khái quát sai từ chi tiết vật liệu nhẹ; người làm vẫn phải hiểu quan hệ giữa phần tiếp giáp và độ bền. Đáp án ① vẫn duy nhất."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 91,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Văn bản tự nêu trường hợp '모든 말을 표준어로 바꾸면' để bác bỏ việc xóa hết nét địa phương, nên '모두 없애야 한다' là phương án đảo nghĩa có căn cứ, không phải từ tuyệt đối gắn tùy tiện."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 92,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Bài yêu cầu tách quan sát và diễn giải chứ không xóa diễn giải; '모두 지워야 한다' là cách diễn đạt chính xác của sự cực đoan bị bài bác. Không làm đáp án ③ lộ qua hình thức."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 93,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở dạng chèn câu, ba vị trí sai cùng thuộc lỗi liên kết H3 là tự nhiên. Mỗi vị trí vẫn sai vì lý do cục bộ khác nhau về tiền ngữ '이 이동 시간', trình tự giải thích và vị trí kết luận; đáp án ㉠ duy nhất."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 94,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba vị trí sai đều thuộc H3 nhưng phá mạch theo những cách khác nhau: thiếu tiền ngữ cho '이렇게', đảo thứ tự giấu/mở phong bì hoặc đặt giải pháp sau phần đánh giá. Riêng lỗi nhất quán số lượng trong đoạn được ghi ở mục A8."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 95,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Các vị trí sai cùng là lỗi liên kết nhưng có căn cứ riêng: '그런 설명' phải nối câu đầu và '이 갑작스러운 침묵' phải có cảnh cuối truyện làm tiền ngữ. Chỉ ㉠ giữ được cả hai mối nối."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 99,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'가족 모두의 물건을 모아야 한다' thêm một yêu cầu không hề có trong bài; '모두' thuộc nội dung sai cụ thể chứ không phải mẹo duy nhất để loại phương án."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 101,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Bài nêu rõ có loại tệp mà chương trình hỗ trợ không đọc được, nên phương án '모두 읽을 수 있다' là phép đảo nghĩa trực tiếp. Từ tuyệt đối phù hợp với nội dung cần kiểm tra và không làm đáp án ④ mất tính đo hiểu."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

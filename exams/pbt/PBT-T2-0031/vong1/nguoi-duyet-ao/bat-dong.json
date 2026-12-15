@@ -1,0 +1,54 @@
+[
+ {
+  "loai": "loi",
+  "ma_muc": "A3",
+  "cau": 1,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "A3",
+   "cau": 1,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lời thoại: nam chỉ từ xa '저기 무인 접수기에서 이름을 입력하세요. 그다음에 이름을 부르면 진료실로...', nữ chốt '그럼 지금 바로 갈게요' (chưa tới máy). Tranh ④ vẽ nữ đã đứng ở máy và nam đứng cạnh chỉ màn hình, còn tranh ① (nữ ngồi chờ cầm phiếu số) khớp bước '이름을 부르면' mà nam cũng nói. Tùy cách hiểu thời điểm, người nghe có thể bảo vệ ① hoặc ④.",
+   "sua": "Làm lời thoại khớp tranh ④: đổi lượt nam thành '제가 접수기 앞에서 도와 드릴게요. 이쪽으로 오세요.' và nữ '아, 그럼 같이 가 주세요.'; hoặc bỏ nhắc bước chờ gọi tên ('이름을 부르면...') để tranh ① không còn hợp lý."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 12,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 12,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Lượt đầu của nam '처방전 주세요. 약은 사흘 치네요.' nhận xét số ngày thuốc ngay khi mới xin đơn, trước khi nữ nói '여기 있어요': thứ tự gượng, người học bắt chước kiểu nói tự mâu thuẫn.",
+   "sua": "Tách thành: 남자 '처방전 주세요.' / 여자 '여기 있어요.' / 남자 '약은 사흘 치네요. 그런데 약은...' (chuyển câu hỏi của nữ xuống lượt sau), giữ nguyên đáp án ②."
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A5",
+  "cau": 21,
+  "nguoi_neu": "A",
+  "loi": {
+   "ma_muc": "A5",
+   "cau": 21,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Nhóm 21–22, lượt nữ: '그럼 지원금을 아예 주지 않을까요? 지원이 없으면 참여하려는 마음이 줄어들 텐데요.' Nghĩa đen '주지 않을까요' là đề nghị không cấp, nhưng vế sau lại phản đối việc không cấp: tự mâu thuẫn, gượng. Còn làm phương án ③ '여자는 지원금이 필요 없다고 했다' dễ gây nghe nhầm.",
+   "sua": "Đổi thành '그럼 지원금을 아예 주지 말자는 말씀이세요? 지원이 없으면 참여하려는 마음이 줄어들 텐데요.'"
+  }
+ },
+ {
+  "loai": "loi",
+  "ma_muc": "A8",
+  "cau": 95,
+  "nguoi_neu": "B",
+  "loi": {
+   "ma_muc": "A8",
+   "cau": 95,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu chèn định nghĩa '숨결 번역' bằng 'ー이라고 한다' như một thuật ngữ có thật, nhưng đây là từ do đề tự đặt; người học có thể tưởng là thuật ngữ dịch thuật chuẩn. Ngoài ra '이처럼' ở ㉢ chỉ vào câu liền trước ('문장의 리듬이 어느새 눈에 익기 시작했다') vốn không mô tả phương pháp dịch nên mối nối hơi lỏng (đáp án ③ vẫn duy nhất).",
+   "sua": "Đổi thành cách nói mô tả không gọi là thuật ngữ, ví dụ '단어보다 문장의 흐름을 살려 옮긴 번역이었다' và sửa câu sau thành '이런 번역 덕분에 ...'; hoặc thêm câu liền trước ㉢ nói rõ người dịch giữ nhịp câu để '이처럼' có tiền ngữ."
+  }
+ }
+]

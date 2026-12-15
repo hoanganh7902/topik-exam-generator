@@ -1,0 +1,58 @@
+{
+  "part": "doc-a",
+  "da_soan": "55-79 (25 câu); nhóm cuối ghi 79–81 để ghép với phần doc-b",
+  "checks": {
+    "checked_at_utc": "2026-12-12T00:44:37Z",
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0066 doc-a",
+    "tung_nhom": ["55-56", "57-58", "59-62", "63-66", "67-69", "70-72", "73-74", "75-76", "77-78", "79-79"],
+    "structure_final": "25 câu, 0 lỗi; 12 ghi chú từ ngoài kho, tất cả trong hạn mức nguồn; không còn từ ngoài kho trong phương án",
+    "grammar_final": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+    "mo_ho_cau_truc_final": "Không có lỗi chắc chắn; máy không chứng minh tính duy nhất của đáp án",
+    "j1_final": "0 cặp nghi ngờ; ngưỡng 0.45; so với 58 đề, gồm 3 đề đang soạn song song",
+    "tu_giai": "Đã thử cả bốn phương án các câu sắp xếp và điền; lý do sai riêng từng nhiễu ghi trong đề. 67: làm khô→xếp→dán→phủ; 68: thiếu chỗ→không thể bỏ giá→làm giá treo→kết quả; 69: định nghĩa→cách thu→dòng chảy→sử dụng. 70: so sánh khả năng thấy hướng; 71: độ rộng thích hợp thay vì chỉ nới rộng; 72: đá cần chỗ chuyển động. 73: quan hệ kết quả có lợi; 75: thay mẫu tạo dịp tìm nét mới.",
+    "a5_d6": "Đã rà trợ từ/chủ ngữ và thì quá khứ; không dùng từ tuyệt đối làm dấu hiệu loại nhiễu. 모두 ở đáp án 79 diễn giải 빈자리 없어.",
+    "tu_ngoai_kho_trong_nguon": {
+      "58": ["창밖"],
+      "59": ["쓱쓱"],
+      "63": ["누리집", "원두"],
+      "65": ["나루터", "운항"],
+      "66": ["재봉틀"],
+      "67": ["덮다"],
+      "69": ["수액"],
+      "70": ["깃발", "펴지다"],
+      "71": ["이곳"],
+      "72": ["양손", "자갈"],
+      "77-78": ["눌리다", "달그락", "뚜껑", "뭉치다"]
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "걷다가 집을 지나친 상황",
+    "56": "불을 켠 뒤 방이 밝아진 결과",
+    "57": "배운 지: 학습을 시작한 이후의 기간",
+    "58": "자꾸: 창밖을 여러 번 보는 행동",
+    "59": "신발 솔 광고",
+    "60": "창문 틈의 바람을 막는 테이프 광고",
+    "61": "벨트 광고",
+    "62": "부채 수리 안내",
+    "63": "커피 원두 교환 신청 안내",
+    "64": "메모 도구 선호 비율 그래프",
+    "65": "나루터 배의 운항 경로 변경 기사",
+    "66": "바느질 모임의 남은 천 판매 기사",
+    "67": "말린 꽃을 종이에 붙이는 과정",
+    "68": "바닥 공간 부족을 해결하는 벽걸이 책장",
+    "69": "수액의 정의와 채취 방식",
+    "70": "깃발로 바람 방향 확인",
+    "71": "전시실 길의 폭과 작품 관람",
+    "72": "자갈 소리를 위한 돌의 이동 공간",
+    "73-74": "봉투 메모로 편지 분류와 검색",
+    "75-76": "그릴 대상 교체와 표현 방법 확대",
+    "77-78": "첫 소포 포장과 파손을 염려하는 마음",
+    "79": "초 만들기 강좌의 추가 모집까지 마감"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn, chưa phải evals độc lập hoặc ĐẠT EVALS VÒNG 1.",
+    "Không tạo media, không gộp de-nhap.md, không upload và không gửi Telegram.",
+    "Kiểm J1 theo độ tương đồng máy có giới hạn; không có nghi ngờ vượt ngưỡng để cần phân xử cặp cụ thể."
+  ]
+}

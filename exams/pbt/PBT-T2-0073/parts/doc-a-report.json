@@ -1,0 +1,39 @@
+{
+  "part": "doc-a",
+  "da_soan": "55–79, đủ 25 câu; chỉ ghi parts/doc-a.md và báo cáo JSON này",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0073 doc-a",
+    "tung_nhom": {"55-56": "0 lỗi", "57-58": "0 lỗi", "59-62": "0 lỗi", "63-66": "0 lỗi", "67-69": "0 lỗi", "70-72": "0 lỗi", "73-74": "0 lỗi", "75-76": "0 lỗi", "77-78": "0 lỗi", "79-79": "0 lỗi"},
+    "final": {"exit_code": 0, "cau": 25, "loi_cau_truc": 0, "ghi_chu_cau_truc": 10, "chan_ngu_phap": 0, "canh_bao_ngu_phap": 2, "mo_ho_may": "Không có lỗi chắc chắn", "j1": "0 cặp nghi ngờ; ngưỡng 0.45; 65 đề, trong đó 3 đề đang soạn song song"},
+    "canh_bao": [
+      "Câu 64 hình bảng chỉ tính 35 chữ Hàn; giữ mức khó bằng so sánh cả bốn nơi và hai thời điểm, phương án chênh lệch đòi đối chiếu số liệu.",
+      "Câu 56 곤: máy không thấy trong giáo trình; cấu trúc -곤 하다 diễn đạt thói quen đi cùng 자주; cần duyệt bản ngữ độc lập.",
+      "Câu 62 시+ㄹ+분: kính ngữ trong lời mời 모집; không phải lỗi chắc chắn, cần duyệt bản ngữ độc lập."
+    ],
+    "tu_giai_sap_xep": {"67": "나→가→라→다; tiền ngữ 종이, đo trước 잰 길이, cắt trước 자른 종이", "68": "라→가→다→나; lỗ trước 이 구멍, nối trước 연결을 마친, bật trước 그 불빛", "69": "나→라→가→다; quyết định lắp, đánh dấu trước 표시한, cố định trước 달고 나서; đã thử cả bốn phương án"},
+    "tra_tu": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "quy_uoc": "Đã tra từng mục từ ngoài kho bản cuối, chỉ đọc mục từ/nghĩa/cấp/link, không đọc ví dụ. Cấp KRDICT là tham khảo, không gán exact TOPIK 1–6. Chọn cả tu_tieng_Han và id để loại đồng âm.",
+      "bang_dan_chung": [
+        {"tu_tieng_Han": "덮다", "id": "67468", "nghia_id": "1", "nghia": "Trùm, che: phủ vật khác lên để che vật được bảo vệ", "trinh_do": "중급", "cau": [59], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=67468"},
+        {"tu_tieng_Han": "심지", "id": "66192", "nghia_id": "1", "nghia": "Bấc, tim đèn/nến; không chọn 66195 tâm ý", "trinh_do": "고급", "cau": [66], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=66192"},
+        {"tu_tieng_Han": "향초", "id": "601263", "nghia_id": "1", "nghia": "Nến có thêm hương để phát mùi thơm khi cháy; không chọn 601262 hương và nến nghi lễ", "trinh_do": "중급", "cau": [66], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=601263"},
+        {"tu_tieng_Han": "걸쇠", "id": "25583", "nghia_id": "1", "nghia": "Then sắt hình ㄱ dùng khóa cửa; không chọn nghĩa chốt súng hay giá đỡ nồi", "trinh_do": "고급", "cau": [69], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=25583"},
+        {"tu_tieng_Han": "단단히", "id": "42162", "nghia_id": "3", "nghia": "Chặt, chắc, không lỏng lẻo: cố định chốt bằng vít", "trinh_do": "고급", "cau": [69], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=42162"},
+        {"tu_tieng_Han": "뚜껑", "id": "54161", "nghia_id": "1", "nghia": "Nắp, vung che miệng đồ đựng", "trinh_do": "중급", "cau": [71,73,74], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=54161"},
+        {"tu_tieng_Han": "부피", "id": "26783", "nghia_id": "1", "nghia": "Thể tích, độ lớn không gian vật chiếm giữ", "trinh_do": "고급", "cau": [71], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=26783"},
+        {"tu_tieng_Han": "찐빵", "id": "79670", "nghia_id": "1", "nghia": "Bánh hấp chín bằng hơi, có nhân đậu đỏ hoặc tương tự", "trinh_do": "없음", "cau": [73,74], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=79670"},
+        {"tu_tieng_Han": "그곳", "id": "17207", "nghia_id": "2", "nghia": "Nơi đã nhắc trước: chỗ người hàng xóm chuyển đến", "trinh_do": "초급", "cau": [77,78], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=17207"},
+        {"tu_tieng_Han": "문득", "id": "15409", "nghia_id": "1", "nghia": "Bất chợt xuất hiện suy nghĩ/cảm giác, ở đây ký ức tiếng gọi", "trinh_do": "중급", "cau": [77,78], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=15409"},
+        {"tu_tieng_Han": "가점", "id": "601292", "nghia_id": "1", "nghia": "Điểm cộng, cho thêm điểm khi đánh giá", "trinh_do": "없음", "cau": [79], "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?nation=vie&ParaWordNo=601292"}
+      ],
+      "chua_xac_minh_ban_cuoi": [],
+      "muc_da_loai_khi_sua": ["안감 (đã tra 23297 nghĩa 2 vải lót bên trong đồ vật; bỏ khi đổi sản phẩm câu 59)", "상점가 → 시장", "알아맞히다 → 알 수 있었다", "후련하다 → 편안하다", "외형 → 겉모습", "좁아지다 → 줄어들다", "그제야 → 그러자", "납작 → 이상하다"]
+    }
+  },
+  "nghi_ngo_j1": [
+    {"cap": "PBT-T2-0073 câu 59 ↔ PBT-T2-0067 câu 61", "lan_dau": "điểm 0.59, cùng đáp án 악기 가방 và thông điệp lớp lót bảo vệ khi mang đàn", "quyet_dinh": "CÙNG Ý, đã viết lại", "sua": "Tấm phủ chống bụi khi nhạc cụ đặt yên sau buổi chơi; bỏ lớp lót, quai mang và chức năng vận chuyển. Đáp án 악기 보호 천.", "kiem_lai": "final 0 cặp nghi ngờ"}
+  ],
+  "chu_de": {"55": "Cửa khóa và buộc chờ bên ngoài", "56": "Thói quen quên kính", "57": "Khuynh hướng đi bộ", "58": "Quán ăn chật khách", "59": "Tấm phủ bảo vệ nhạc cụ khỏi bụi", "60": "Khay làm đá", "61": "Bàn chải giày", "62": "Tìm người làm hoa giấy", "63": "Kiểm tra mái che chỗ nghỉ", "64": "Thời gian tìm chỗ đỗ xe", "65": "Vườn bướm mái kính", "66": "Lớp làm nến thơm", "67": "Bọc sách", "68": "Làm đèn pin", "69": "Lắp chốt cửa kho", "70": "Thời gian âm vang đo khoảng cách", "71": "Nhiệt độ và độ giãn vật liệu", "72": "Gọi tên cảm xúc", "73-74": "Bánh hấp và chờ đủ thời gian", "75-76": "Dấu chân trên tuyết, tránh kết luận vội", "77-78": "Nhớ người hàng xóm đã chuyển đi", "79": "Thi thiết kế ghế ưu tiên tiện nghi"},
+  "limitations": ["Chưa evals độc lập, chưa tự ghi kết quả reviewer.", "Chưa tạo media/PDF, chưa upload/Telegram; đúng phạm vi chỉ soạn phần.", "Máy không chứng minh đơn nghĩa; cần người giải mù và bản ngữ duyệt.", "Hai cảnh báo ngữ pháp và ghi chú hình bảng 64 còn cần reviewer quyết định; không tự coi là pass evals."]
+}

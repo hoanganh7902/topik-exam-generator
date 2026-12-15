@@ -1,0 +1,56 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54],
+  "loi": [
+    {
+      "ma_muc": "A2",
+      "cau": 5,
+      "muc": "CHẶN",
+      "mo_ta": "Sau câu hỏi '작업복 주머니에 넣어 드린 장갑도 가져오셨나요?', ngoài ③, phương án ④ '깨끗하게 빨아서 가져왔어요.' cũng trả lời tự nhiên rằng đã giặt và mang găng tay tới. Tiếng Hàn cho phép lược '장갑을', lấy vật quy chiếu từ ngay câu hỏi. Việc trước đó đã nói giặt quần áo không khiến ④ bắt buộc chỉ lặp lại chuyện quần áo. Vì vậy có phương án thứ hai bảo vệ được.",
+      "sua": "Thay ④ bằng câu rõ ràng không xác nhận/giải quyết việc trả găng tay, ví dụ '작업복 대여료는 얼마인가요?'. Giữ ③ làm lời xác nhận duy nhất và cập nhật lý do nhiễu tương ứng."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 51,
+      "muc": "GHI CHÚ",
+      "mo_ta": "'사진 뒤에 세울 흰색 배경' đặt phông sau bức ảnh thay vì sau người được chụp. Ngữ cảnh mượn phông vẫn rõ; đây là góp ý diễn đạt, không chặn.",
+      "sua": "Có thể đổi thành '촬영할 때 쓸 흰색 배경', đồng bộ với lớp chữ trong hình email."
+    }
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"[Nghe: 시간] Ở 18 là ghi thời điểm thực hiện thói quen; 36 là cùng giờ quan sát bóng; 37 là hệ thống thời gian bên trong cây; 47 là buổi học tiếp theo. Từ chung không mã hóa cùng một nội dung đáp án và không cho phép chọn đúng các câu khác."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"[Nghe: 필요한] 28 nói khả năng lấy đồ cần dùng; 33 nói phán đoán trong nhuộm vải; 39 nói điều kiện gieo trồng. 필요한 là định ngữ phổ biến, không phải một từ khóa nội dung lặp lại có thể thay việc hiểu từng đoạn."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"[Nghe: 함께] 27 là rủ cùng tham gia; 31 là ghi âm kèm hoàn cảnh; 37 là hiểu chuyển động cùng cơ chế bên trong. Nghĩa quan hệ khác nhau; sự lặp 함께 không tiết lộ đáp án."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"[Đọc: 방문자] Theo cảnh báo, từ lặp chỉ đối tượng khách thăm; 102 và 104 còn cùng một đoạn. Việc lặp tên đối tượng không tạo quy tắc chọn phương án. Không có căn cứ nội dung để buộc đổi từ chỉ nhằm né đếm tần suất."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"[Đọc: 특징] Đây là danh từ khái quát chỉ đặc điểm, không tự xác định đặc điểm nào hay chủ trương nào đúng. Cảnh báo tần suất ở 90, 91, 100 không chứng minh lặp ý đáp án hoặc lộ đáp án; chấp nhận ở cấp cảnh báo thống kê."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"[Đọc: 함께] Đây là trạng từ quan hệ thông dụng. Việc xuất hiện ở 58, 72, 74, 86, 101 không phải bản thân một đáp án nội dung. Chưa có dấu hiệu từ này cho phép chọn đúng độc lập với văn bản; không buộc thay chỉ vì số lần đếm."},
+    {"ma_muc":"D5","cau":3,"quyet_dinh":"chấp nhận","ly_do":"Đây là câu đối chiếu số liệu biểu đồ. Ba nhiễu lần lượt đổi số máy hút bụi/nồi cơm, đổi quạt/nồi cơm, và đổi máy hút bụi/bàn là; cả ba sai xác định được bằng đoạn nghe. Không cần tạo lỗi ngoài số liệu chỉ để đổi nhãn J5; D5 là mục mềm."},
+    {"ma_muc":"B5","cau":9,"quyet_dinh":"chấp nhận","ly_do":"가져다 놓다 là chuỗi động từ tự nhiên chỉ mang vật đến rồi đặt xuống. 가져다 놓을게요 đúng về ý và ngữ pháp, nằm trong khả năng TOPIK II cấp 3–6; kết quả tách 어다+놓 không chứng minh vượt trần."},
+    {"ma_muc":"D6","cau":22,"quyet_dinh":"chấp nhận","ly_do":"③ sai vì chuyển việc chia sách ra nhiều hộp thành bỏ sách ra khỏi lô. Kể cả bỏ 모두, phương án vẫn sai; từ này không phải dấu hiệu duy nhất để loại. ② được xác nhận trực tiếp bởi 번호는 제가 붙일게요."},
+    {"ma_muc":"J3","cau":22,"quyet_dinh":"chấp nhận","ly_do":"'들은 내용과 같은 것을 고르십시오.' là câu lệnh chuẩn bắt buộc, không phải nội dung bài học được sao chép. Giữ nguyên để bảo đảm nhất quán hình thức đề."},
+    {"ma_muc":"J3","cau":24,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi bị khớp chỉ là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải phần hội thoại bản đồ xúc giác hay phương án; không cần diễn đạt lại câu lệnh."},
+    {"ma_muc":"B5","cau":25,"quyet_dinh":"chấp nhận","ly_do":"'챙겨 가려는 분들' là -(으)려는 định ngữ chỉ ý định bổ nghĩa cho danh từ kính trọng 분. Tự nhiên trong phỏng vấn thông báo, phù hợp cấp 3–6; không phải một mẫu vượt trần chỉ vì máy ghép với 분."},
+    {"ma_muc":"B5","cau":26,"quyet_dinh":"chấp nhận","ly_do":"Trong đoạn chung 25–26, '종이를 챙겨 가려는 분들' dùng -(으)려는 + danh từ đúng và thông dụng. Nghĩa người định mang giấy đến hoàn toàn rõ, không vượt cấp 6."},
+    {"ma_muc":"J3","cau":26,"quyet_dinh":"chấp nhận","ly_do":"Khớp '들은 내용과 같은 것을 고르십시오.' là khớp câu lệnh chuẩn, không đủ căn cứ coi nội dung tái chế giấy bị chép từ giáo trình."},
+    {"ma_muc":"J3","cau":28,"quyet_dinh":"chấp nhận","ly_do":"Câu bị khớp là câu lệnh chuẩn hỏi thông tin trùng đoạn nghe; không phải lời thoại về cuộc thi sắp xếp hành lý. Giữ nguyên câu lệnh."},
+    {"ma_muc":"J3","cau":30,"quyet_dinh":"chấp nhận","ly_do":"'들은 내용과 같은 것을 고르십시오.' là câu lệnh chuẩn có thể lặp giữa đề và giáo trình, không chứng minh sao chép nội dung thiết kế đường leo."},
+    {"ma_muc":"J3","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Máy chỉ phát hiện câu lệnh chuẩn; đoạn mô tả quyết định khi nhuộm vải và câu hỏi nội dung không bị cảnh báo chép. Không thay câu lệnh."},
+    {"ma_muc":"B5","cau":35,"quyet_dinh":"chấp nhận","ly_do":"'살펴보려 합니다' dùng -(으)려 하다 chỉ ý định xem xét. Hợp văn cảnh phát biểu mở đầu điều tra, đúng ngữ pháp và trong phạm vi TOPIK II."},
+    {"ma_muc":"B5","cau":36,"quyet_dinh":"chấp nhận","ly_do":"Đoạn chung dùng '이제는 ... 살펴보려 합니다' để nêu mục tiêu điều tra. -(으)려 하다 là cấu trúc ý định phổ biến, không vượt trình độ cấp 3–6."},
+    {"ma_muc":"J3","cau":36,"quyet_dinh":"chấp nhận","ly_do":"Cảnh báo chỉ trùng câu lệnh '들은 내용과 같은 것을 고르십시오.'. Đây là hình thức chuẩn, không phải phần dữ kiện quan sát bóng cây cần viết lại."},
+    {"ma_muc":"J3","cau":38,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn hỏi thông tin đúng không phải nội dung độc quyền của giáo trình. Không có đoạn thực nghiệm bị nêu là chép, nên chấp nhận cảnh báo này."},
+    {"ma_muc":"D6","cau":39,"quyet_dinh":"chấp nhận","ly_do":"④ nói về ý kiến thay tất cả hạt giống, trái lời báo trước sẽ giải thích điều kiện tạo hạt mới cho hai loại. Dù bỏ 모두, nó vẫn không nối được với lời cuối; không phải mẹo chọn chỉ bằng từ tuyệt đối."},
+    {"ma_muc":"D6","cau":40,"quyet_dinh":"chấp nhận","ly_do":"④ bịa bước tiêu hủy hạt trước khi thu hạt mới, trong khi đoạn nói gieo một phần hạt còn lại. Sai về hành động và quy trình, không chỉ ở 모두; ① có căn cứ rõ."},
+    {"ma_muc":"J3","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi bị báo trùng chỉ là câu lệnh chuẩn hỏi thông tin đúng, không phải đoạn phỏng vấn về ngân hàng hạt giống. Không đổi câu lệnh chuẩn."},
+    {"ma_muc":"D6","cau":42,"quyet_dinh":"chấp nhận","ly_do":"모두 cần thiết để biến một ví dụ người nhớ núi thành khẳng định toàn bộ nhóm. Đoạn nêu rõ người khác nhớ phòng bà, nên nhiễu sai bằng đối chiếu trải nghiệm; không có đáp án thứ hai."},
+    {"ma_muc":"J3","cau":42,"quyet_dinh":"chấp nhận","ly_do":"'들은 내용과 같은 것을 고르십시오.' là câu lệnh chuẩn lặp hợp lệ; không có căn cứ xem việc sử dụng câu lệnh này là sao chép nội dung bài giảng mùi và ký ức."},
+    {"ma_muc":"G3","cau":43,"quyet_dinh":"chấp nhận","ly_do":"'오랜 세월에 걸쳐' dùng danh từ 세월 nghĩa là thời gian/năm tháng, không phải số thuần Hàn 세 đứng trước đơn vị tháng 월. Cách viết và cách đọc 세월 đều đúng; đây là nhận diện nhầm ranh giới từ."},
+    {"ma_muc":"J3","cau":45,"quyet_dinh":"chấp nhận","ly_do":"Đây chỉ là trùng câu lệnh chuẩn nghe rồi chọn nội dung đúng. Nội dung về hỏi nghệ nhân và điều chỉnh lực không bị chứng minh sao chép; giữ nguyên câu lệnh."},
+    {"ma_muc":"B5","cau":47,"quyet_dinh":"chấp nhận","ly_do":"'관찰하는 조에도' là mệnh đề định ngữ hiện tại 관찰하는 bổ nghĩa 조 (nhóm), sau đó gắn trợ từ 에도. Đây là tổ hợp đúng, không phải mẫu ngữ pháp lạ hay vượt cấp."},
+    {"ma_muc":"J3","cau":47,"quyet_dinh":"chấp nhận","ly_do":"Máy khớp đúng câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải đoạn chia nhóm học thực hành. Không cần thay hình thức câu hỏi."},
+    {"ma_muc":"B5","cau":48,"quyet_dinh":"chấp nhận","ly_do":"Trong đoạn 47–48, '관찰하는 조' đơn giản là nhóm đang quan sát. Định ngữ -는 + danh từ 조 và 에도 dùng đúng ngữ pháp, phù hợp cấp 3–6."},
+    {"ma_muc":"J3","cau":49,"quyet_dinh":"chấp nhận","ly_do":"Phần bị khớp là câu lệnh chung, không phải nội dung phân tích dấu mòn trên dụng cụ. Câu lệnh chuẩn được dùng nguyên văn là hợp lệ."},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"chấp nhận","ly_do":"'모두 폐기하려 한다' dùng -(으)려 하다 chỉ ý định. Ngữ pháp đúng và trong phạm vi TOPIK II; phương án sai vì gán thái độ muốn hủy bỏ kết quả cho người nói, không phải vì cấu trúc này."},
+    {"ma_muc":"D6","cau":50,"quyet_dinh":"chấp nhận","ly_do":"③ gán cho người nói sự mất tin tưởng và ý định hủy kết quả, trong khi người nói khuyến nghị ghi dấu vết và đối chiếu tư liệu. Nhiễu vẫn sai khi bỏ 모두, nên không buộc sửa từ tuyệt đối."}
+  ],
+  "ket_luan": "không đạt"
+}

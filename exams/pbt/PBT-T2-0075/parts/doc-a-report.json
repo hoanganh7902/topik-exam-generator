@@ -1,0 +1,323 @@
+{
+  "part": "doc-a",
+  "da_soan": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "checks": {
+    "nhom_da_kiem": [
+      "55-56",
+      "57-58",
+      "59-62",
+      "63-66",
+      "67-69",
+      "70-72",
+      "73-74",
+      "75-76",
+      "77-78",
+      "79-79"
+    ],
+    "final": {
+      "command": "scheduled_runner.py part-check PBT-T2-0075 doc-a --final",
+      "exit_code": 0,
+      "structure_errors": 0,
+      "structure_notes": 13,
+      "grammar_blockers": 0,
+      "grammar_warnings": 2,
+      "ambiguity_blockers": 0,
+      "j1_pairs": 0,
+      "j1_threshold": 0.45,
+      "j1_exam_count": 75
+    },
+    "ghi_chu": [
+      "Mọi độ dài nội dung trong khoảng design-guide; các khoảng mục tiêu đã điều chỉnh, nhóm 77–78 là 303 chữ Hàn.",
+      "Câu 77 máy quy mức khó theo từ vựng là khó nhưng độ dài thuộc vừa; nhãn dễ theo khung vì cảm xúc được gợi trực tiếp bằng trống vắng và không còn người đón mình.",
+      "Câu 73–74 máy cảnh báo định ngữ 기울어진 쪽; đây là định ngữ chỉ phía bị nghiêng, chưa tự tuyên bố đã qua bản ngữ.",
+      "Giới hạn từ ngoài kho đều trong trần; không để từ ngoài kho trong phương án.",
+      "Đã tự thử cả bốn hoán vị 67–69: 67 다가라나, 68 나가라다, 69 가다라나; tiền ngữ và mạch thao tác loại từng nhiễu.",
+      "꿰매다 đã tra KRDICT id 37785 nghĩa 1 là khâu vá chỗ rách; đã thay bằng 바느질하다 để đúng nghĩa may túi mới."
+    ],
+    "bang_dan_chung_tu_ngoai_kho": [
+      {
+        "tu_may_neu": "뚜껑",
+        "tu_tieng_Han": "뚜껑",
+        "id": "54161",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "그릇이나 상자, 펜 등의 열린 윗부분을 덮거나 막는 물건.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nắp, vung",
+            "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161"
+      },
+      {
+        "tu_may_neu": "촘촘",
+        "tu_tieng_Han": "촘촘하다",
+        "id": "78837",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "틈이나 간격이 매우 좁거나 작다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "san sát, sin sít",
+            "giai_nghia": "Khe hở hay khoảng cách rất hẹp hoặc nhỏ."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78837"
+      },
+      {
+        "tu_may_neu": "사탕",
+        "tu_tieng_Han": "사탕",
+        "id": "57306",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "엿이나 설탕을 졸여서 입에 넣기 좋은 크기로 만든 딱딱하고 단 과자.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "kẹo",
+            "giai_nghia": "Loại thức ăn ngọt, cứng được làm bằng đường hay mạch nha cô đặc với độ lớn vừa cho vào miệng ăn."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57306"
+      },
+      {
+        "tu_may_neu": "벽돌",
+        "tu_tieng_Han": "벽돌",
+        "id": "58177",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "집이나 건물 등을 짓는 데 쓰는 네모난 돌.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "gạch, đá xây tường",
+            "giai_nghia": "Đá có bốn cạnh dùng để xây tòa nhà hay nhà ở."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58177"
+      },
+      {
+        "tu_may_neu": "이곳",
+        "tu_tieng_Han": "이곳",
+        "id": "71130",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi này",
+            "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130"
+      },
+      {
+        "tu_may_neu": "나란히",
+        "tu_tieng_Han": "나란히",
+        "id": "16302",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "선이나 면이 서로 평행하게.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "song song",
+            "giai_nghia": "Đường thẳng hay mặt phẳng song hành với nhau."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302"
+      },
+      {
+        "tu_may_neu": "망원경",
+        "tu_tieng_Han": "망원경",
+        "id": "15922",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "멀리 있는 물체를 크고 분명하게 볼 수 있도록 만든 기구.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "kính viễn vọng, kính phóng đại, ống nhòm",
+            "giai_nghia": "Dụng cụ được làm ra để có thể nhìn những vật ở xa to và rõ."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15922"
+      },
+      {
+        "tu_may_neu": "나뭇잎",
+        "tu_tieng_Han": "나뭇잎",
+        "id": "38858",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "나무의 줄기나 가지에 달린 잎.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "lá cây",
+            "giai_nghia": "Những lá mọc ra từ thân hay cành cây."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38858"
+      },
+      {
+        "tu_may_neu": "잡아당기다",
+        "tu_tieng_Han": "잡아당기다",
+        "id": "24754",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "잡아서 자기 앞쪽으로 끌다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "lôi kéo",
+            "giai_nghia": "Nắm lấy và kéo về phía trước."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24754"
+      },
+      {
+        "tu_may_neu": "덮다",
+        "tu_tieng_Han": "덮다",
+        "id": "67468",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "trùm, che",
+            "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468"
+      },
+      {
+        "tu_may_neu": "물러서다",
+        "tu_tieng_Han": "물러서다",
+        "id": "56201",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "있던 자리에서 뒷걸음으로 피하여 몸을 서다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "đứng lùi lại",
+            "giai_nghia": "Từ chỗ vốn có, tránh và đứng lùi về sau."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56201"
+      },
+      {
+        "tu_may_neu": "간판",
+        "tu_tieng_Han": "간판",
+        "id": "16219",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "가게나 기관 등의 이름을 써서 사람들의 눈에 잘 띄게 건물의 밖에 걸거나 붙이거나 세우는 판.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bảng hiệu",
+            "giai_nghia": "Bảng ghi tên của cửa hiệu hay cơ quan…, được treo, gắn hoặc dựng ngoài tòa nhà để dễ đập vào mắt của mọi người."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16219"
+      },
+      {
+        "tu_may_neu": "그곳",
+        "tu_tieng_Han": "그곳",
+        "id": "17207",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "앞에서 이미 이야기한 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi đó, chỗ đó",
+            "giai_nghia": "Từ chỉ nơi đã nói đến ở phía trước."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207"
+      },
+      {
+        "tu_may_neu": "반기다",
+        "tu_tieng_Han": "반기다",
+        "id": "15444",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "그리던 사람을 만나거나 좋은 일이 생겼을 때 기뻐하며 대하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "hân hoan, mừng rỡ",
+            "giai_nghia": "Phấn khởi khi gặp được người mong nhớ hay có việc tốt xảy ra."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15444"
+      },
+      {
+        "tu_may_neu": "자물쇠",
+        "tu_tieng_Han": "자물쇠",
+        "id": "73552",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "열고 닫게 되어 있는 물건을 잠그는 장치.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ổ khóa",
+            "giai_nghia": "Thiết bị khóa đồ vật mà có thể mở ra và đóng lại được."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73552"
+      }
+    ],
+    "chua_xac_minh_tu_ngoai_kho": [],
+    "ghi_chu_phan_cap": "Nhãn sơ/trung/cao của KRDICT chỉ tham khảo, không quy đổi thành exact TOPIK 1–6."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "ngữ pháp đồng thời khi ăn",
+    "56": "dự định lên xe bị gián đoạn",
+    "57": "cấu trúc tìm địa điểm",
+    "58": "đủ lượng đồ ăn đã chuẩn bị",
+    "59": "túi giặt giày",
+    "60": "giá giữ vung nồi",
+    "61": "lưới bảo vệ rau",
+    "62": "kiểm kê đạo cụ sân khấu",
+    "63": "lịch bảo trì tủ sách",
+    "64": "tỷ lệ chọn giờ tập thể dục",
+    "65": "lớp làm kẹo",
+    "66": "phòng trưng bày gạch",
+    "67": "làm ống nhòm giấy",
+    "68": "đóng khung lá khô",
+    "69": "may túi nhỏ",
+    "70": "chức năng bảo vệ của vỏ cây",
+    "71": "làm mát do bay hơi",
+    "72": "tốc độ nói tùy độ quen nội dung",
+    "73-74": "con quay và cân bằng khối lượng",
+    "75-76": "quan sát kiến tha bánh",
+    "77-78": "người thợ khóa nghỉ việc, cảm giác cô đơn",
+    "79": "tiêu đề hội thi gói quà"
+  },
+  "limitations": [
+    "Chưa giải mù hoặc duyệt bản ngữ độc lập; không ghi thay kết quả evals.",
+    "Chưa tạo hoặc xem media/PDF; chưa upload và chưa gửi Telegram.",
+    "Không đọc đề cũ; kết quả so trùng dựa trên công cụ được giao."
+  ]
+}

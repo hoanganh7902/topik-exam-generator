@@ -1,0 +1,18 @@
+{
+  "draft_sha256": "00e4403f12aa02cf2a252e8d79240b3ebfd192a9ce2c914af6edb5268ae05bba",
+  "purpose": "Appearance continuity from inspected images; preserve local actions and answer key",
+  "groups": [
+    {
+      "question": 1,
+      "reference": "1_1.png",
+      "reference_sha256": "4e2eff5e6458bd71bb814a6471c7614992b0eb3bcb8d2ee380700636fd90acd5",
+      "appearance": "Same woman low BLACK ponytail, YELLOW long-sleeve top, GRAY long trousers, BLACK shoes. Not cream or beige shirt, not navy trousers, no white shoes. Same brown double-door open wardrobe on RIGHT, high horizontal rail; white open square box onfloorLEFT, ONE long GREEN belted robe. Same robe in all variants. Preserve local actions:1_1foldedrobeabovebox;1_2robeheapedatwardrobebottom,railEMPTY;1_3womanhangsrobe onhangerfromrail,hemclearlyabovebottom,boxEMPTY;1_4robeliesHORIZONTALLY onTOPofwardrobe,wardrobeinsideEMPTY,boxEMPTY. No arrows/text/symbols/panels."
+    },
+    {
+      "question": 2,
+      "reference": "2_1.png",
+      "reference_sha256": "d3d13525f2ee81a3cc507217a1c214efbd5d165ebf627234a1164729e7e31145",
+      "appearance": "Same man short BLACK hair, LIGHT BLUE long-sleeve shirt, BROWN trousers, WHITE shoes. Never creamshirt or graytrousers. Same stage BLUE curtains, lightwood floor, same simple brown woodenchair with horizontal slats and ONE small black cylindrical lowstand spotlight. Fixed FRONT VIEW, left/right by viewer. Preserve local action:2_1lightRIGHTofchair shinesCHAIR;2_2lightLEFTofchair pointsDOWNfloor,chairUNLIT;2_3lightDIRECTLYCENTERinFRONTofchair shinesCHAIR;2_4lightLEFTofchair shinesCHAIRSEAT. Natural pale yellow light only,no arrows/lines/text/symbols/panels. Mankneelswithonekneeandonefootonsfloor adjustinglightwithbothhands."
+    }
+  ]
+}

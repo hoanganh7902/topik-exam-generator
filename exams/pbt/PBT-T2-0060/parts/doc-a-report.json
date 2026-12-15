@@ -1,0 +1,43 @@
+{
+  "part": "doc-a",
+  "da_soan": "Đọc 1-25 (câu phẳng 55-79): nhóm 55-56, 57-58, 59-62, 63-66, 67-69, 70-72, 73-74, 75-76, 77-78, 79; đáp án, mức khó, điểm đúng khung.tsv; độ dài đúng do_dai_muc_tieu theo b5_check_structure",
+  "checks": {
+    "b5_check_structure doc:1-25": "0 lỗi; ghi chú từ ngoài kho trong giới hạn cho phép (겉감, 캔, 껍데기, 옹기, 알갱이, 단단, 시력, 놋그릇, 겉면, 손등, 적시다, 탁하다, 꾸러미, 문득); vài ghi chú mức khó theo độ dài (72, 73, 75) để vòng 2 xem xét",
+    "b5_check_extra": "0 CHẶN thuộc phần này (đã đổi câu 62 khỏi từ cấm '담배'); CHẶN C6 duy nhất do chưa có phần Đọc B (câu 80-104); đã bỏ '모두' ở câu 72",
+    "b5_check_grammar": "0 CHẶN, 5 CẢNH BÁO mẫu ngữ pháp không thấy trong giáo trình (câu 75 '는 일이다', 77-78 '두고 나가기', '떠올리며') chấp nhận được",
+    "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ J1 (ngưỡng 0.45, 52 đề trong sổ)",
+    "b5_check_mo_ho": "0 lỗi (câu sắp xếp 67-69); đã tự giải lại từng hoán vị nhiễu, mỗi nhiễu sai vì đại từ/liên từ thiếu tiền ngữ hoặc đảo mạch"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "uống nước thường xuyên (sức khỏe)",
+    "56": "nấu canh bị mặn",
+    "57": "mưa bất chợt khi phơi vải nhuộm",
+    "58": "quán ngữ 발이 넓다 (chuyển nhà)",
+    "59": "quảng cáo gối cao thấp điều chỉnh được (giấc ngủ)",
+    "60": "quảng cáo trải nghiệm làm giấy",
+    "61": "thông báo bữa sáng ở nhà ăn trường",
+    "62": "thông báo phân loại rác khu phố",
+    "63": "thông báo trải nghiệm nhuộm tự nhiên (loại C)",
+    "64": "đồ thị cột lượng rau theo nhóm tuổi (loại E, có Chuỗi:)",
+    "65": "bài báo: dân đảo làm đồ trang sức từ vỏ sò",
+    "66": "bài báo: lớp học đánh răng ở trường tiểu học",
+    "67": "sắp xếp: chum sành onggi giữ thực phẩm",
+    "68": "sắp xếp: mắt mờ, đo kính, thói quen nghỉ mắt",
+    "69": "sắp xếp: cách đánh bóng đồ đồng thau",
+    "70": "thực phẩm theo mùa",
+    "71": "rửa tay đúng cách",
+    "72": "ánh sáng và giấc ngủ",
+    "73-74": "thông gió phòng mùa đông",
+    "75-76": "làm muối ở làng ven biển",
+    "77-78": "tùy bút: nắm cơm mẹ để lại (bữa sáng)",
+    "79": "tiêu đề báo: trải nghiệm nhuộm làng nhỏ kín lịch kỳ nghỉ"
+  },
+  "limitations": [
+    "Chưa tạo media, chưa xem ảnh; HÌNH loại C/E chỉ ghi lớp chữ và số liệu",
+    "Bỏ chủ đề thể thao, rừng, tre theo yêu cầu (khác nghe-a); nhiều câu thuộc sức khỏe/giấc ăn và thủ công vùng nhưng mỗi câu một tình huống riêng",
+    "Mức khó thực tế vài câu (72, 73, 75) lệch nhẹ theo độ dài so với khung, chờ reviewer đánh giá",
+    "Không đọc đề thật/giáo trình/báo cáo reviewer; không chạy evals; chưa nhóm Đọc B nên b5_check_extra C6 báo thiếu 80-104"
+  ]
+}

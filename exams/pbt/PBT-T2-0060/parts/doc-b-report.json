@@ -1,0 +1,43 @@
+{
+  "part": "doc-b",
+  "da_soan": "Đọc 26-50 (câu phẳng 80-104): nhóm 80-81, 82-85, 86-88, 89-92, 93-95, 96-97, 98-99, 100-101, 102-104; đáp án, mức khó, điểm đúng khung.tsv; độ dài nằm trong khoảng do_dai_muc_tieu (đếm bằng b5_check_structure; nhóm chèn câu tính cả câu <보기>)",
+  "checks": {
+    "b5_check_structure doc:26-50": "0 lỗi; chỉ còn ghi chú từ ngoài kho trong giới hạn cho phép và vài ghi chú mức khó theo độ dài (câu 87, 90) để vòng 2 xem xét",
+    "b5_check_extra": "0 CHẶN và 0 CẢNH BÁO thuộc phần này; CHẶN C6 duy nhất do bản kiểm tạm chỉ có phần Đọc B nên thiếu câu đo 55-79 (phần doc-a); đã bỏ 반드시/모두 khỏi phương án, đáp án dài nhất 9/22 câu",
+    "b5_check_grammar": "0 CHẶN, 2 CẢNH BÁO mẫu không thấy trong giáo trình (câu 86 '게 두', 92 '려 한다'... đã sửa dạng sau; còn '느슨하게 두면') chấp nhận được",
+    "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ J1 (ngưỡng 0.45, 52 đề trong sổ, 4 đề đang soạn song song)",
+    "b5_check_mo_ho": "0 lỗi (chèn câu 93-95); đã tự giải: câu 93 '이 무늬' chỉ hợp sau lần đầu xuất hiện '무늬'; câu 94 mọi vị trí sau ㉠ làm '이 방향' mất tiền ngữ; câu 95 '세 가지' chỉ đủ sau ㉢ (ba thông tin: tư thế, lỗi thường gặp, luyện thở)"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "tiêu đề báo: lớp bóng bàn làng, người đăng ký tăng gấp đôi (thể thao)",
+    "81": "tiêu đề báo: ếch trong rừng tăng trở lại (sinh học rừng)",
+    "82": "thợ da làm giày/túi: làm ẩm da đúng lượng (nghề thủ công)",
+    "83": "chim gõ kiến và tổ cho các loài khác (sinh học rừng)",
+    "84": "khởi động trước khi tập (sức khỏe)",
+    "85": "ăn chậm để no sớm (giờ ăn)",
+    "86": "thêu tay: độ dày chỉ, lực tay (nghề thủ công)",
+    "87": "vận động viên bắn cung: quy trình chuẩn bị cố định (thể thao)",
+    "88": "nấm và sợi nấm phân giải gỗ chết (sinh học rừng)",
+    "89": "cây trong rừng trao đổi tín hiệu mùi khi bị sâu cắn (sinh học rừng)",
+    "90": "thở ra dài để giảm căng thẳng (sức khỏe)",
+    "91": "thủ công rơm: tái dùng vật liệu thừa (nghề thủ công)",
+    "92": "tôn trọng phán quyết của trọng tài (thể thao)",
+    "93": "vòng tuổi của cây (chèn câu, sinh học rừng)",
+    "94": "thợ khắc bát gỗ nhìn thớ gỗ (chèn câu, nghề thủ công)",
+    "95": "đánh giá sách nhập môn bơi (chèn câu dạng phê bình, thể thao)",
+    "96-97": "tiểu thuyết: người bệnh tập đi lại sau chấn thương, cậu bé chống nạng (sức khỏe)",
+    "98-99": "hành lang sinh thái cho động vật (sinh học rừng)",
+    "100-101": "đánh giá độ tin cậy của video thông tin sức khỏe trên mạng (sức khỏe)",
+    "102-104": "truyền nghề thủ công địa phương: tách trải nghiệm và đào tạo truyền nghề (nghề thủ công vùng)"
+  },
+  "limitations": [
+    "Không có HÌNH/VOICE trong phần này (Đọc chữ); chưa chạy evals hay tạo media",
+    "Đã tránh trùng chủ đề với nghe-a (tre, chạy, ứng dụng đếm bước, giờ thể dục), nghe-b (giấc ngủ, hạt giống, muối, rừng đô thị) và doc-a (nhuộm, vỏ sò, onggi, muối, giấc ngủ) nhưng chưa chạy b5_check_chu_de toàn đề",
+    "Câu chèn 93-95 và các câu điền dài (82-85, 98, 103) cần người giải độc lập xác nhận chỉ có một đáp án",
+    "Mức khó thực tế câu 87 và 90 lệch nhẹ theo độ dài so với khung, chờ reviewer",
+    "Ngữ pháp còn 2 cảnh báo mẫu ngoài giáo trình ('게 두' ở câu 86 và dạng '려 한다' ở câu 92 đã bỏ); từ ngoài kho nằm trong giới hạn, không nằm ở phương án đáp án",
+    "Câu 96-97 là tiểu thuyết về tập đi sau chấn thương, đã giữ trung tính, không y tế nặng"
+  ]
+}

@@ -1,0 +1,52 @@
+# Báo cáo cấu trúc: PBT-T2-0056
+
+Số câu đọc được: 104/104.
+
+## Lỗi
+
+(không có)
+
+## Ghi chú
+
+- câu 64 (Đọc 10): mức khó khung 'vừa', độ dài 36 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 1: 1/1 từ vượt trần cho phép: 나란히(ngoài kho)
+- câu 8: 1/1 từ vượt trần cho phép: 저쪽(ngoài kho)
+- câu 10: 2/2 từ vượt trần cho phép: 줄자(ngoài kho), 커튼(ngoài kho)
+- câu 11: 1/2 từ vượt trần cho phép: 그거(ngoài kho)
+- câu 16: 3/4 từ vượt trần cho phép: 깔다(ngoài kho), 찬장(ngoài kho), 포개다(ngoài kho)
+- câu 27: 1/4 từ vượt trần cho phép: 그거(ngoài kho)
+- câu 28: 1/4 từ vượt trần cho phép: 그거(ngoài kho)
+- câu 37: 4/5 từ vượt trần cho phép: 깃털(ngoài kho), 방수(ngoài kho), 부리(ngoài kho), 흐트러지다(ngoài kho)
+- câu 38: 4/5 từ vượt trần cho phép: 깃털(ngoài kho), 방수(ngoài kho), 부리(ngoài kho), 흐트러지다(ngoài kho)
+- câu 43: 1/8 từ vượt trần cho phép: 집게(ngoài kho)
+- câu 44: 1/8 từ vượt trần cho phép: 집게(ngoài kho)
+- câu 45: 1/5 từ vượt trần cho phép: 갈림길(ngoài kho)
+- câu 46: 1/5 từ vượt trần cho phép: 갈림길(ngoài kho)
+- câu 49: 1/10 từ vượt trần cho phép: 그럴듯하다(ngoài kho)
+- câu 50: 1/10 từ vượt trần cho phép: 그럴듯하다(ngoài kho)
+- câu 59 (Đọc 5): 1/1 từ vượt trần cho phép: 굵기(ngoài kho)
+- câu 60 (Đọc 6): 1/1 từ vượt trần cho phép: 방울(ngoài kho)
+- câu 62 (Đọc 8): 1/1 từ vượt trần cho phép: 장날(ngoài kho)
+- câu 65 (Đọc 11): 1/2 từ vượt trần cho phép: 차도(ngoài kho)
+- câu 69 (Đọc 15): 1/4 từ vượt trần cho phép: 모형(ngoài kho)
+- câu 70 (Đọc 16): 1/4 từ vượt trần cho phép: 튀어나오다(ngoài kho)
+- câu 71 (Đọc 17): 1/4 từ vượt trần cho phép: 갓(ngoài kho)
+- câu 79 (Đọc 25): 1/3 từ vượt trần cho phép: 낡다(ngoài kho)
+- câu 81 (Đọc 27): 1/3 từ vượt trần cho phép: 완만(ngoài kho)
+- câu 82 (Đọc 28): 2/6 từ vượt trần cho phép: 단서(ngoài kho), 맴돌다(ngoài kho)
+- câu 83 (Đọc 29): 4/6 từ vượt trần cho phép: 가려지다(ngoài kho), 갈리다(ngoài kho), 도면(ngoài kho), 칸막이(ngoài kho)
+- câu 84 (Đọc 30): 2/6 từ vượt trần cho phép: 단단히(ngoài kho), 뚜껑(ngoài kho)
+- câu 85 (Đọc 31): 2/6 từ vượt trần cho phép: 악보(ngoài kho), 짜임(ngoài kho)
+- câu 86 (Đọc 32): 4/8 từ vượt trần cho phép: 껍데기(ngoài kho), 띠(ngoài kho), 양분(ngoài kho), 얕다(ngoài kho)
+- câu 87 (Đọc 33): 1/8 từ vượt trần cho phép: 빼내다(ngoài kho)
+- câu 88 (Đọc 34): 2/8 từ vượt trần cho phép: 돌출(ngoài kho), 제각각(ngoài kho)
+- câu 90 (Đọc 36): 2/5 từ vượt trần cho phép: 나란히(ngoài kho), 쓰임(ngoài kho)
+- câu 91 (Đọc 37): 2/5 từ vượt trần cho phép: 긁히다(ngoài kho), 옅다(ngoài kho)
+- câu 92 (Đọc 38): 1/5 từ vượt trần cho phép: 짚다(ngoài kho)
+- câu 93 (Đọc 39): 4/6 từ vượt trần cho phép: 굴곡(ngoài kho), 돌기(ngoài kho), 밑면(ngoài kho), 빼내다(ngoài kho)
+- câu 94 (Đọc 40): 1/6 từ vượt trần cho phép: 전등(ngoài kho)
+- câu 96 (Đọc 42): 7/24 từ vượt trần cho phép: 그거(ngoài kho), 내려놓다(ngoài kho), 너(ngoài kho), 두어(ngoài kho), 뚜껑(ngoài kho), 망가뜨리다(ngoài kho), 움켜쥐다(ngoài kho)
+- câu 97 (Đọc 43): 7/24 từ vượt trần cho phép: 그거(ngoài kho), 내려놓다(ngoài kho), 너(ngoài kho), 두어(ngoài kho), 뚜껑(ngoài kho), 망가뜨리다(ngoài kho), 움켜쥐다(ngoài kho)
+- câu 102 (Đọc 48): 3/14 từ vượt trần cho phép: 가려지다(ngoài kho), 결함(ngoài kho), 되돌아가다(ngoài kho)
+- câu 103 (Đọc 49): 3/14 từ vượt trần cho phép: 가려지다(ngoài kho), 결함(ngoài kho), 되돌아가다(ngoài kho)
+- câu 104 (Đọc 50): 3/14 từ vượt trần cho phép: 가려지다(ngoài kho), 결함(ngoài kho), 되돌아가다(ngoài kho)

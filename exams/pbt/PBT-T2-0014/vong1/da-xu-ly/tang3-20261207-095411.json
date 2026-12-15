@@ -1,0 +1,367 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "F2",
+   "cau": 1,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Địa danh thật vi phạm mục 8: đổi '제주도로' thành '고향으로' rồi tạo lại audio. (A)",
+   "sua": "Địa danh thật vi phạm mục 8: đổi '제주도로' thành '고향으로' rồi tạo lại audio. (A)"
+  },
+  {
+   "ma_muc": "F2",
+   "cau": 23,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Như trên; sửa cùng lúc lời đọc dòng thứ hai (사흘 전에 그 지역에 도착했는데). (A)",
+   "sua": "Như trên; sửa cùng lúc lời đọc dòng thứ hai (사흘 전에 그 지역에 도착했는데). (A)"
+  },
+  {
+   "ma_muc": "F2",
+   "cau": 24,
+   "muc": "CHẶN",
+   "mo_ta": "người duyệt ảo yêu cầu sửa CẢNH BÁO: Phương án ② đổi '부산 지역' thành '친구가 사는 지역'. (A)",
+   "sua": "Phương án ② đổi '부산 지역' thành '친구가 사는 지역'. (A)"
+  },
+  {
+   "ma_muc": "F2",
+   "cau": 1,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Địa danh thật: '이 상자를 제주도로 보내려고 해요' (design-guide chung.md mục 8 cấm địa danh có thật). [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi '제주도로' thành '고향으로' (hoặc '다른 도시로'); tạo lại audio câu 1."
+  },
+  {
+   "ma_muc": "F2",
+   "cau": 23,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Địa danh thật '부산' trong lời đọc câu 23-24 (hai lần: '부산에 있는 친구에게', '사흘 전에 부산에 도착했는데'). [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành '먼 지역에 있는 친구에게' và '사흘 전에 그 지역에 도착했는데'; tạo lại audio."
+  },
+  {
+   "ma_muc": "F2",
+   "cau": 24,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Phương án ② '소포는 아직 부산 지역에 도착하지 않았다' dùng địa danh thật. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi thành '소포는 아직 친구가 사는 지역에 도착하지 않았다' (khớp chỗ sửa ở câu 23)."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 33,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu 33-34 (sao chổi) và câu 82 (Đọc) cùng chủ đề; đáp án 82 ④ '꼬리가 짧아지다가 결국 사라진다' lặp gần nguyên văn câu cuối đoạn nghe ('꼬리도 점점 짧아지다가 결국 사라집니다'), mà đoạn đọc 82 không nêu trực tiếp ý này. Thí sinh nghe trước nên lộ đáp án 82. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi chủ đề câu 82 sang đề tài khác (đồng thời giảm trùng đề tài), hoặc đổi chủ đề đoạn nghe 33-34."
+  },
+  {
+   "ma_muc": "D7",
+   "cau": 52,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Đoạn 52 (nhựa 'khó phân hủy', vỡ thành mảnh nhỏ, vi nhựa vào cá, ảnh hưởng sức khỏe) trùng ý với đoạn Đọc 100-101 ('작은 알갱이로 부서진다', 미세 플라스틱, 밥상) và Nghe 39-40; đáp án ㉠ '부서진다' xuất hiện nguyên văn ở câu 100 và nội dung ㉡ là đáp án 101 ③. Đề tài nhựa lặp ba lần trong một đề. [A nêu, người phân xử đồng ý]",
+   "sua": "Đổi đề tài đoạn viết 52 sang chủ đề khác (không phải nhựa/vi nhựa), giữ dạng điền ㉠㉡ và cấu trúc đáp án."
+  },
+  {
+   "ma_muc": "A10",
+   "cau": 69,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Thứ tự ② (가)-(나)-(라)-(다) đọc được: (나) '그래서 우리는 국숫집에 들어가...' nối tự nhiên ngay sau (가) '옛 친구를 만났다'; (라) '한눈에 알아볼 수 있었다' chèn sau như lời bổ sung. Đáp án ① hợp hơn nhưng ② không sai rõ, có nguy cơ hai đáp án. [B nêu, người phân xử đồng ý]",
+   "sua": "Làm (나) phụ thuộc vào (라), ví dụ '서로를 알아본 우리는 국숫집에 들어가 반갑게 이야기를 나누었다', để (라) bắt buộc đứng trước (나) và ② bị loại rõ."
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 87,
+   "muc": "CẢNH BÁO",
+   "mo_ta": "Câu '앞에서 나는 새가 공기의 흐름을 만들어 ... 힘을 덜 쓰게 해 주기 때문이다' đứng sau '한 번에 수백 킬로미터를 가기도 한다', nên '때문이다' bị đọc thành giải thích cho quãng bay xa, không phải cho đội hình chữ V. Mạch nguyên nhân bị đứt, tiếng Hàn gượng. [B nêu, người phân xử đồng ý]",
+   "sua": "Chuyển '한 번에 수백 킬로미터를 가기도 한다.' lên trước câu 'V 자 모양으로 줄지어 난다', hoặc đặt câu '... 때문이다' ngay sau câu chữ V. Đáp án ② và phương án ④ vẫn đúng/sai như cũ."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '오래' (64, 81, 104) gồm cả '오래' trong từ ghép, không phải cùng một từ khóa; chấp nhận. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đáp án dài nhất ở câu chủ đề, điền khoảng trống, thái độ là thường gặp ở đề thật; phương án sai cũng dài tương đương, không thấy thí sinh đoán được chỉ nhờ độ dài. Đây là mục mềm (G9). (A)"
+  },
+  {
+   "ma_muc": "G5",
+   "cau": 2,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Bốn lượt thoại cần thiết để loại các tranh nhiễu (hỏi, kiểm tra vết ố, hỏi xử lý, hẹn ngày); chỉ lệch nhẹ khung, không ảnh hưởng đáp án. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu có chiến lược nhiễu J5 ghi trong khối [HÌNH]; script không thấy dòng 'Nhiễu:' vì đây là câu chọn đồ thị. Dữ liệu ba đồ thị sai khác rõ với lời đọc. (A)"
+  },
+  {
+   "ma_muc": "G3",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '이백 명' đúng chuẩn: số từ 100 trở lên dùng số Hán Hàn với 명 (thuần Hàn chỉ đến 99). Không phải lỗi. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 4,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '모두' nằm ở phương án sai ②, tự nhiên trong nội dung; đáp án đúng ① không bị lộ. (A)"
+  },
+  {
+   "ma_muc": "G5",
+   "cau": 10,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Sáu lượt thoại hợp lý để có đủ đảo ngược (một giờ, mười hai giờ rưỡi, ảnh, số điện thoại); chỉ lệch nhẹ khung, đáp án vẫn duy nhất. (A)"
+  },
+  {
+   "ma_muc": "G5",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Năm lượt thoại tự nhiên, nội dung rõ, đáp án ② duy nhất. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 16,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '항상' ở phương án sai ③, tự nhiên; không lộ đáp án ④. (A)"
+  },
+  {
+   "ma_muc": "G5",
+   "cau": 18,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Năm lượt thoại cần cho tranh luận hai chiều; đáp án ③ vẫn duy nhất. (A)"
+  },
+  {
+   "ma_muc": "G5",
+   "cau": 21,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Năm lượt thoại nhưng đoạn vẫn ngắn, cùng phục vụ câu 22; không ảnh hưởng đáp án. (A)"
+  },
+  {
+   "ma_muc": "G5",
+   "cau": 23,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Tám lượt thoại là hội thoại gọi tổng đài có logic từng bước; lệch khung nhưng đáp án ③ rõ. (A)"
+  },
+  {
+   "ma_muc": "G5",
+   "cau": 25,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Bốn lượt thoại cho phỏng vấn ngắn, đáp án ③ duy nhất. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 31,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '작은 등만' là danh từ '등' (đèn), không phải mẫu ngữ pháp '은+등'; cảnh báo sai. Trình độ cấp 3–6 phù hợp. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 31,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '전혀' ở phương án sai ②; tự nhiên. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '전혀' ở phương án sai ①; tự nhiên. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 37,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '차가 많이 오는 쪽의' dùng '쪽' (phía) rất thường gặp, hợp cấp 3–6; cảnh báo là false positive. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Như câu 37, '쪽' là danh từ thông dụng. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '바뀌는 쪽으로' dùng '쪽' thông dụng, hợp trình độ. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '항상' ở phương án sai ③; tự nhiên. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 48,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '책임지는 쪽으로' thông dụng; không vượt cấp. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 76,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Ba nhiễu cùng C3 nhưng mỗi cái trái một chi tiết khác nhau, đều sai rõ. Mục mềm. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 90,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '-(으)려 하다' là mẫu cấp 3–4, nằm trong cấp 3–6 của đề TOPIK II. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 92,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '모두' nằm ở phương án sai ③ và là phương án cực đoan sai rõ; đáp án ① không có từ tuyệt đối nên không lộ qua từ này. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 96,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '-(으)려던' (ý định dang dở) là mẫu cấp 4–5, hợp cấp 3–6. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cùng đoạn văn với câu 96, '-(으)려던' hợp cấp 3–6. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Thiếu dòng Nhiễu là lỗi hình thức; về nghĩa ①②③ đều sai rõ so với đoạn truyện và ④ khớp 단골의 발길이 뜸해졌다. Không ảnh hưởng đáp án. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 101,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Ba nhiễu cùng C3 nhưng trái ba chi tiết khác nhau, sai rõ. Mục mềm. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 101,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '모두' ở phương án sai ① (cực đoan, trái 'ít có cách vớt lên'); đáp án ③ dùng 'có thể' nên không lộ. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '누구나' cùng phương án sai ③, lý do như trên. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-07",
+  "ket_luan": "không đạt"
+ }
+}

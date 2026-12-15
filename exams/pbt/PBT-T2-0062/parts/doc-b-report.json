@@ -1,0 +1,42 @@
+{
+ "part": "doc-b",
+ "da_soan": "Đọc 26–50 (câu phẳng 80–104), 9 nhóm: 80–81, 82–85, 86–88, 89–92, 93–95, 96–97, 98–99, 100–101, 102–104; khối đầu bắt đầu bằng '## Nhóm 80–81'",
+ "checks": {
+  "b5_check_structure doc:26-50": "0 lỗi, 13 ghi chú (từ ngoài kho nằm trong giới hạn cho phép của nhóm; không còn ghi chú lệch mức khó)",
+  "b5_check_extra": "0 CHẶN thuộc phần này (CHẶN C6 chỉ do thiếu câu 55–79 của doc-a trong bản kiểm riêng); 2 cảnh báo J3 là câu lệnh chuẩn bắt buộc",
+  "b5_check_grammar": "0 CHẶN, 0 cảnh báo",
+  "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+  "b5_check_part": "0 cặp nghi ngờ J1 (so với 54 đề, gồm 6 đề đang soạn song song)",
+  "b5_check_mo_ho": "0 lỗi CHẶN; đã tự giải lại từng câu chèn 93–95: mỗi vị trí nhiễu bị loại vì thiếu tiền ngữ (이 사실, 이 때문에, 한 것이다, 그런데/그래서) hoặc cắt cặp nguyên nhân–kết quả"
+ },
+ "nghi_ngo_j1": [],
+ "chu_de": {
+  "80": "tiêu đề: hoa xuân nở sớm, sự kiện hoa dời lịch (khí hậu)",
+  "81": "tiêu đề: ngày miễn phí vé ở rạp nhỏ, thanh thiếu niên đông",
+  "82": "điền: đồng hồ mặt trời, đọc hướng bóng thay vì độ dài",
+  "83": "điền: hợp xướng, nghe giọng người bên cạnh để hòa âm",
+  "84": "điền: công khai chi tiêu hội phí câu lạc bộ",
+  "85": "điền: giảm đồ ăn thừa bữa trưa trường bằng cách tự chọn lượng",
+  "86": "nội dung khớp: câu lạc bộ sửa sách thư viện, ghi ngày sửa",
+  "87": "nội dung khớp: pansori, người đánh trống và tiếng đệm",
+  "88": "nội dung khớp: câu lạc bộ đọc sách tranh cho học sinh tiểu học",
+  "89": "chủ đề: đọc đúng xác suất mưa trong dự báo thời tiết",
+  "90": "chủ đề: vai trò điều phối của chủ nhiệm câu lạc bộ",
+  "91": "chủ đề: ghi hình biểu diễn nghệ thuật và giá trị diễn giải lại",
+  "92": "chủ đề: học sinh tham gia lập nội quy trường",
+  "93": "chèn câu: nguyên nhân bốn mùa (trục nghiêng của Trái Đất)",
+  "94": "chèn câu: gian hàng câu lạc bộ ở hội chào tân sinh viên, hoạt động trải nghiệm",
+  "95": "chèn câu: cảm nhận về buổi múa không nhạc",
+  "96-97": "văn học: trao chìa khóa phòng câu lạc bộ cho đàn em",
+  "98-99": "nghị luận: điểm trung bình lớp và thay đổi của từng học sinh",
+  "100-101": "nghị luận: phát sóng trực tuyến buổi diễn và rạp nhỏ",
+  "102-104": "nghị luận: thu gom nước mưa ở trường và đề nghị hỗ trợ chi phí"
+ },
+ "limitations": [
+  "Chưa chạy evals, chưa có người giải độc lập cho câu chèn/điền; chỉ tự giải lại",
+  "b5_check_chu_de chưa chạy vì cần đề đã gộp; chủ đề được đối chiếu thủ công với report của nghe-a, nghe-b, doc-a (tránh ondol, đảo nhiệt, bãi triều, ôn cách quãng, kính thiên văn, kịch, kịch bóng, tuyết/thơ, hơi nước đọng, gió biển)",
+  "Từ ngoài kho nằm ở đoạn văn (không ở phương án): 개화, 북적, 화음, 강수, 부스, 부원, 객석, 또렷, 발끝, 삐걱, 상패, 낡다, 넘겨주다, 그제야, 밀어내다, 윗글; 'từ ngoài giáo trình' cần ghi vào báo cáo khi gộp",
+  "Câu 80–81 (tiêu đề) và 82, 84, 85 chưa đối chiếu độ dài với từng mức dễ bằng người; độ dài lấy theo script",
+  "Chủ đề 82 (đồng hồ mặt trời) và 93 (mùa) cùng mảng thiên văn nhẹ, 91 và 100 cùng mảng nghệ thuật biểu diễn nhưng khác tình huống"
+ ]
+}

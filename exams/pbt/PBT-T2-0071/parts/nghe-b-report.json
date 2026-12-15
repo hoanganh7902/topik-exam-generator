@@ -1,0 +1,352 @@
+{
+  "part": "nghe-b",
+  "da_soan": {
+    "ma": "PBT-T2-0071",
+    "cau": "31–50",
+    "so_cau": 20,
+    "so_nhom": 10,
+    "voice_dung_chung": 10,
+    "do_dai_da_dem": [
+      {
+        "nhom": "31–32",
+        "chu_Han": 234
+      },
+      {
+        "nhom": "33–34",
+        "chu_Han": 279
+      },
+      {
+        "nhom": "35–36",
+        "chu_Han": 289
+      },
+      {
+        "nhom": "37–38",
+        "chu_Han": 242
+      },
+      {
+        "nhom": "39–40",
+        "chu_Han": 282
+      },
+      {
+        "nhom": "41–42",
+        "chu_Han": 236
+      },
+      {
+        "nhom": "43–44",
+        "chu_Han": 272
+      },
+      {
+        "nhom": "45–46",
+        "chu_Han": 298
+      },
+      {
+        "nhom": "47–48",
+        "chu_Han": 256
+      },
+      {
+        "nhom": "49–50",
+        "chu_Han": 308
+      }
+    ]
+  },
+  "checks": {
+    "tung_nhom": "10/10 nhóm đã gọi trực tiếp scheduled_runner.py part-check --cau và sửa đến exit 0 trước nhóm tiếp",
+    "final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0071 nghe-b --final",
+      "exit_code": 0,
+      "structure_errors": 0,
+      "vocab_notes": 8,
+      "grammar_blockers": 0,
+      "grammar_warnings": 4,
+      "j1_pairs": 0,
+      "j1_threshold": 0.45,
+      "j1_exams": 63,
+      "j1_parallel_exams": 3
+    },
+    "grammar_review": [
+      {
+        "cau": "39–40",
+        "mau": "다고요",
+        "decision": "Giữ dạng xác nhận thông tin đã nghe, tự nhiên trong lời dẫn 대담; cảnh báo thiếu đối chiếu giáo trình, không phải lỗi ngữ pháp."
+      },
+      {
+        "cau": "49–50",
+        "mau": "여야+하",
+        "decision": "Giữ 도구여야 합니다 = 도구이어야 합니다, vị ngữ danh từ bắt buộc; cảnh báo đối chiếu, không phải lỗi ngữ pháp."
+      }
+    ],
+    "manual_self_solve": "Thử từng lựa chọn: mỗi câu có một đáp án dựa vào VOICE; lý do của cả ba nhiễu ghi ngay tại câu. Câu39 chỉ chuyển tiếp tới nội dung 문항; các lựa chọn còn lại đã nói, không định hướng, hoặc bị bác.",
+    "vocab_source": "vocab/krdict_han_viet.jsonl",
+    "vocab_evidence": [
+      {
+        "tu_tieng_Han": "머금다",
+        "id": "55429",
+        "sense_id": "2",
+        "nghia_tieng_Han": "눈물 같은 액체 등을 흘리지 않고 지니다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngăn (dòng lệ), chứa(nước)",
+            "giai_nghia": "Không làm chảy chất lỏng như nước mắt… mà giữ lại."
+          }
+        ],
+        "trinh_do_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55429",
+        "status": "giữ trong VOICE; ngoài kho nhưng trong giới hạn nhóm"
+      },
+      {
+        "tu_tieng_Han": "몰려가다",
+        "id": "56017",
+        "sense_id": "2",
+        "nghia_tieng_Han": "구름 등이 한꺼번에 한 방향으로 가다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "kéo đi, ùa đi",
+            "giai_nghia": "Mây... cùng lúc bay đi một hướng."
+          }
+        ],
+        "trinh_do_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56017",
+        "status": "giữ trong VOICE; ngoài kho nhưng trong giới hạn nhóm"
+      },
+      {
+        "tu_tieng_Han": "박쥐",
+        "id": "57350",
+        "sense_id": "1",
+        "nghia_tieng_Han": "주로 동굴이나 숲에 살며 밤에 활동하고 쥐와 비슷하게 생겨서 날아다니는 동물.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "con dơi",
+            "giai_nghia": "Động vật bay lượn, có hình dạng giống như con chuột, thường sống chủ yếu trong các hang động hoặc cánh rừng và hoạt động về đêm."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57350",
+        "status": "giữ trong VOICE; ngoài kho nhưng trong giới hạn nhóm"
+      },
+      {
+        "tu_tieng_Han": "습지",
+        "id": "65898",
+        "sense_id": "1",
+        "nghia_tieng_Han": "습기가 많아 늘 축축한 땅.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "vùng đất ẩm",
+            "giai_nghia": "Đất có độ ẩm cao và luôn ẩm ướt."
+          }
+        ],
+        "trinh_do_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65898",
+        "status": "giữ trong VOICE; ngoài kho nhưng trong giới hạn nhóm"
+      },
+      {
+        "tu_tieng_Han": "쓸모없다",
+        "id": "66474",
+        "sense_id": "1",
+        "nghia_tieng_Han": "쓸 만한 가치가 없다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "vô dụng, không có giá trị",
+            "giai_nghia": "Không có giá trị đáng dùng."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66474",
+        "status": "giữ trong VOICE; ngoài kho nhưng trong giới hạn nhóm"
+      },
+      {
+        "tu_tieng_Han": "이곳",
+        "id": "71130",
+        "sense_id": "2",
+        "nghia_tieng_Han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi này",
+            "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+        "status": "giữ trong VOICE; ngoài kho nhưng trong giới hạn nhóm"
+      },
+      {
+        "tu_tieng_Han": "적시다",
+        "id": "84543",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물 등의 액체를 묻혀 젖게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "làm ướt, làm ẩm, dấp nước",
+            "giai_nghia": "Vấy lên chất lỏng như nước..., làm cho ướt."
+          }
+        ],
+        "trinh_do_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=84543",
+        "status": "giữ trong VOICE; ngoài kho nhưng trong giới hạn nhóm"
+      },
+      {
+        "tu_tieng_Han": "조항",
+        "id": "76029",
+        "sense_id": "1",
+        "nghia_tieng_Han": "법률이나 규정 등의 낱낱의 항목.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "điều khoản ",
+            "giai_nghia": "Từng hạng mục của luật pháp hay quy định... "
+          }
+        ],
+        "trinh_do_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=76029",
+        "status": "giữ trong VOICE; ngoài kho nhưng trong giới hạn nhóm"
+      }
+    ],
+    "vocab_removed_evidence": [
+      {
+        "tu_tieng_Han": "농지",
+        "id": "45256",
+        "sense_id": "1",
+        "nghia_tieng_Han": "농사를 짓는 땅.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "đất nông nghiệp",
+            "giai_nghia": "Đất làm nông."
+          }
+        ],
+        "trinh_do_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=45256",
+        "status": "đã thay hoặc bỏ khỏi bản cuối"
+      },
+      {
+        "tu_tieng_Han": "망원경",
+        "id": "15922",
+        "sense_id": "1",
+        "nghia_tieng_Han": "멀리 있는 물체를 크고 분명하게 볼 수 있도록 만든 기구.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "kính viễn vọng, kính phóng đại, ống nhòm",
+            "giai_nghia": "Dụng cụ được làm ra để có thể nhìn những vật ở xa to và rõ."
+          }
+        ],
+        "trinh_do_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15922",
+        "status": "đã thay hoặc bỏ khỏi bản cuối"
+      },
+      {
+        "tu_tieng_Han": "물속",
+        "id": "56395",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물의 속.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "trong nước, dưới nước",
+            "giai_nghia": "Bên trong nước."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56395",
+        "status": "đã thay hoặc bỏ khỏi bản cuối"
+      },
+      {
+        "tu_tieng_Han": "시력",
+        "id": "65996",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물체를 볼 수 있는 눈의 능력.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "thị lực",
+            "giai_nghia": "Khả năng nhìn thấy sự vật của mắt."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65996",
+        "status": "đã thay hoặc bỏ khỏi bản cuối"
+      },
+      {
+        "tu_tieng_Han": "저희",
+        "id": "71231",
+        "sense_id": "1",
+        "nghia_tieng_Han": "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chúng tôi, chúng em, chúng con",
+            "giai_nghia": "Từ người nói dùng để chỉ bản thân hoặc nhiều người trong đó có cả mình khi xưng hô với người có vai vế lớn hơn mình."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231",
+        "status": "đã thay hoặc bỏ khỏi bản cuối"
+      },
+      {
+        "tu_tieng_Han": "철회",
+        "id": "77361",
+        "sense_id": "1",
+        "nghia_tieng_Han": "이미 제출했던 것이나 주장했던 것을 다시 거두어들이거나 취소함.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự thu hồi, sự rút lại",
+            "giai_nghia": "Sự hủy bỏ hay thu lại điều đã chủ trương hay điều đã đề xuất."
+          }
+        ],
+        "trinh_do_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77361",
+        "status": "đã thay hoặc bỏ khỏi bản cuối"
+      }
+    ],
+    "vocab_missing_removed": [
+      {
+        "tu_tieng_Han": "상반",
+        "status": "Không có mục từ khớp chính xác trong kho KRDICT; đã bỏ, thay bằng 반대되는 trong phương án46 và kiểm máy đạt."
+      }
+    ],
+    "vocab_grade_note": "초급/중급/고급 của KRDICT chỉ tham khảo; không quy đổi thành cấp TOPIK1–6."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": [
+    {
+      "cau": "31–32",
+      "chu_de": "Tranh luận trình tự dùng ví dụ và điều kiện áp dụng trong chương trình phổ biến pháp luật"
+    },
+    {
+      "cau": "33–34",
+      "chu_de": "Bản in đá: đặc tính nước–dầu, nét vẽ và phổ biến tranh"
+    },
+    {
+      "cau": "35–36",
+      "chu_de": "Khai mạc lễ hội ngắm trăng, sách hướng dẫn trước quan sát"
+    },
+    {
+      "cau": "37–38",
+      "chu_de": "Dơi định hướng bằng phản hồi âm thanh; môi trường và giác quan"
+    },
+    {
+      "cau": "39–40",
+      "chu_de": "Dạy địa lý qua bản đồ học sinh và chuyển sang ví dụ đề kiểm tra"
+    },
+    {
+      "cau": "41–42",
+      "chu_de": "Ký ức âm nhạc gắn với trải nghiệm cá nhân"
+    },
+    {
+      "cau": "43–44",
+      "chu_de": "Đầm lầy điều tiết nước và giới hạn xử lý chất ô nhiễm"
+    },
+    {
+      "cau": "45–46",
+      "chu_de": "Ma sát, quán tính, so sánh cùng tốc độ trên hai bề mặt"
+    },
+    {
+      "cau": "47–48",
+      "chu_de": "Phân biệt đối thoại hư cấu và ghi chép trong nghệ thuật kể sử"
+    },
+    {
+      "cau": "49–50",
+      "chu_de": "Mục tiêu nhỏ phải liên kết đích cuối; đối chiếu bảng dữ liệu và dọn bàn"
+    }
+  ],
+  "limitations": [
+    "Chưa thực hiện evals giải mù hoặc đọc bản ngữ độc lập; tự kiểm không thay reviewer.",
+    "Chưa tạo media, PDF, upload hoặc gửi Telegram.",
+    "Chỉ ghi nội dung nghe-b.md và báo cáo nghe-b-report.json; không sửa khung hay de-nhap.",
+    "Tám mục từ giữ trong VOICE ngoài kho đã tra đúng mục từ và nghĩa; không có mục giữ lại chưa xác minh."
+  ],
+  "checked_at": "2026-12-13T00:41:25.073Z"
+}

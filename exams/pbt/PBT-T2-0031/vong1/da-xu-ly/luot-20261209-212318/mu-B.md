@@ -1,0 +1,25 @@
+# Nhận xét thô vòng 1 (đọc mù) - bản B, câu 55-104
+
+- 55: "빌린 채 한 장도 못 읽었어요" đúng ngữ pháp, hơi gượng nhưng chấp nhận. 56 ổn.
+- 57-58: ổn, đáp án duy nhất.
+- 59-62: ổn. 62 "이용 예약 안내" hơi lệch vì chữ nói "신청", nhưng đủ suy.
+- 63: ① "이사는 주말에도 할 수 있다" không bị phản bác chặt (chỉ thang máy chở đồ cấm cuối tuần, việc dọn nhà vẫn có thể bằng cách khác). Nghi nhẹ A2.
+- 64: ② "등산 동호회는 7월에 회원이 가장 많았다" nghi hai cách hiểu: so thời điểm (52 ở tháng 4 -> sai) hoặc so các câu lạc bộ trong tháng 7 (47 cao nhất -> đúng). Nghi A2/A10.
+- 65-66: ổn, dễ.
+- 67: ④ (다)-(라)-(나)-(가) có thể bảo vệ: (라) kết quả -> (나) "그래서" hệ quả -> (가) "이처럼" tổng kết. Nghi hai đáp án.
+- 68: ổn. 69: ổn (② yếu hơn).
+- 70-72: ổn. 72 phương án nhiễu ③ vô lý (ghi chú).
+- 73-76: ổn.
+- 77-78: ổn; "시큰하다", "가늠" ở mức cao nhưng nằm trong văn bản.
+- 79-81: ổn; 81 đáp án dài nhất, có "4년에 한 번" lộ nhẹ từ câu 84.
+- 82-85: ổn.
+- 86: các phương án dùng "이 표시" thay cho "절기", gượng (mềm).
+- 87: ổn.
+- 88: câu mở đầu "경기장에서 관중이 차례로 일어났다 앉으며 '파도타기 응원'은 어떻게 시작될까" cấu trúc câu gượng, thiếu "만드는".
+- 89-91: ổn.
+- 92: khẳng định "여러 나라가 교류하면서 ... 칠 일 주기가 널리 쓰이게 되었다" là giải thích lịch sử đơn giản hóa/không chắc chắn (nghi A8).
+- 93: ổn, ㉡ duy nhất. 94: có tên thật "교황 그레고리오 13세" (người thật, tôn giáo) - nghi F. 95: ổn.
+- 96-97: ổn.
+- 98-101: ổn.
+- 102-104: ổn.
+- Ghi chú chung: chủ đề lịch/dịch thuật lặp nhiều (mềm).

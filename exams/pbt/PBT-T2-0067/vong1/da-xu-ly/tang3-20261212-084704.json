@@ -1,0 +1,298 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 65,
+   "muc": "CHẶN",
+   "mo_ta": "Cụm `가게이 문을 닫은 밤에도` dùng sai trợ từ sở hữu: `가게이` không thể bổ nghĩa cho `문` trong cấu trúc này. [B nêu, người phân xử đồng ý]",
+   "sua": "Sửa thành `가게의 문을 닫은 밤에도` hoặc tự nhiên hơn là `가게가 문을 닫은 밤에도`."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 번호 ở 12 là mã máy, 19 là số liên lạc, 31 là mã nhận đồ thất lạc. Ba chức năng và ba thao tác khác nhau; không phải một từ mục tiêu được hỏi lặp lại. / chấp nhận: 사이 ở 30 chỉ khoảng giữa các lần kiểm tra, 37 là quan hệ cân bằng ánh sáng–nước, 44 là khoảng giữa các cá thể rêu. Từ quan hệ thông dụng này không làm trùng nội dung đo. / chấp nhận: 시간 ở 14 đo thời lượng kiểm tra, 16 đo thời gian sản xuất tăng, 18 bàn việc chia buổi luyện tập. Đáp án dựa ba thông tin khác nhau, không chỉ nhận diện cùng từ 시간. / chấp nhận: 연습 ở 17 gắn tiêu chí chọn giày, 18 gắn phân bố thời gian tập hát, 22 là thời điểm mặc đồ diễn. Không lặp cùng ý hoặc cùng yêu cầu giải. / chấp nhận: Cảnh báo cấp đề về 기록 thuộc phần Đọc: đối chiếu riêng các đáp án được cảnh báo, 74 là so sánh ghi chép dài hạn để nhận ra cây lớn, 103 là bối cảnh của tư liệu, 104 là cách hiểu sự khác biệt giữa tư liệu. 기록 là danh từ chung; ba câu không cùng đo một mục từ. Quyết cảnh báo cấp đề này không thay lượt duyệt nội dung phần Đọc của bản B. (A)"
+  },
+  {
+   "ma_muc": "G3",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 사십 명 là cách đọc số Hán Hàn chấp nhận được trong lời tường thuật số liệu thống kê; không bắt buộc chỉ được đọc 마흔 명. Số 40 khớp cột và không có cách hiểu khác. / chấp nhận: 삼십 명 dùng được khi báo cáo kết quả khảo sát. Thống kê 30 người cùng 40, 15, 15 nhất quán, không sai đơn vị hoặc gây đáp án thứ hai. / chấp nhận: 십오 명 dùng được trong văn cảnh số liệu chính thức, không phải lỗi ngữ pháp. 십오 được xác nhận thêm bởi quan hệ 파란색의 절반 nên nghĩa 15 rõ. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 6,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 사러 갈게요 kết hợp đuôi mục đích -(으)러 với 가다 đúng ngữ pháp cơ bản, dưới trần cấp 6. Phương án sai do lạc tình huống, không do mẫu câu sai. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 không phải căn cứ duy nhất để loại ③: hôm nay chỉ kiểm tra, việc thay diễn ra sáng mai. Dù bỏ 모두 thì phương án vẫn sai bởi mốc 오늘. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 21,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 고쳐 주실 분 là định ngữ kính ngữ -(으)실 bổ nghĩa 분, phù hợp người sửa trang phục; không phải mẫu vượt cấp hay sai cấu tạo. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 고쳐 주실 분이 여섯 시에 오시니까 dùng kính ngữ nhất quán cho người đến sửa đồ. Định ngữ và đuôi nguyên nhân đều nằm trong trình độ TOPIK II. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh chuẩn phải giữ nguyên, không phải nội dung hội thoại sao chép. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phần trùng chỉ là câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오.; không phải đoạn hỏi về phòng ghi âm bị sao chép. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là chỉ dẫn chung cố định; đoạn trồng nấm và các chi tiết độ ẩm vẫn là nội dung riêng. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 27,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 그렇게 놓았는데 gồm trạng từ 그렇게 và 놓다, không phải một kết hợp ngữ pháp mới 게+놓. Cách nói đặt bàn như vậy tự nhiên, phù hợp cấp 3–6. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 그렇게 놓았는데 chỉ cách bố trí bàn vừa được giải thích; 그렇게 là trạng từ hoàn chỉnh, 놓았는데 đúng hình thái quá khứ nối ý, không vượt trần. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi bị đánh dấu là câu lệnh chuẩn nhận diện thông tin đúng; phải giữ nguyên, không liên quan việc trùng tình huống bố trí bàn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là chỉ dẫn chuẩn của dạng câu, không phải câu nội dung về kiểm tra màu vải sao chép. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오. trùng; không có bằng chứng sao chép đoạn giải thích đèn dầu từ cảnh báo này. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 보며 만드는 사람에게 질문할 수 있다 phân tích là 제작 과정을 보며 + 만드는 사람에게 질문하다; -(으)며 nối hành động xem và hỏi đúng ngữ pháp, không có mẫu vượt trần 며+만들. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu bị nhận diện trùng là chỉ dẫn chuẩn 들은 내용과 같은 것을 고르십시오., không phải nội dung phát biểu khai mạc. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Giữ nguyên câu lệnh chuẩn nhận diện thông tin đúng; không cần diễn đạt lại chỉ dẫn chỉ vì xuất hiện trong giáo trình. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 설치하는 데 드는 돈 là định ngữ cho danh từ phụ thuộc 데 kết hợp 들다 theo nghĩa tốn chi phí; đúng ngữ pháp, vừa trình độ TOPIK II, không phải mẫu lạ 는+데+들. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 설치하는 데 드는 돈 diễn đạt tiền cần để xây lối đi tự nhiên, đúng khoảng cách 데 và trong trần cấp 6. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오.; không phải tình huống đường dốc hoặc các dữ kiện bị sao chép. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh 들은 내용과 같은 것을 고르십시오. phải giữ nguyên theo dạng đề; việc trùng câu chỉ dẫn không tạo lỗi nội dung. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Về nghĩa, ② trái điều kiện cùng vật liệu/độ dày, ③ trái kết quả thử lực lặp, ④ trái cách tách nguyên nhân hỏng. Cả ba đều sai rõ, không tạo đáp án thứ hai; việc cùng nhãn C3 là ghi chú mềm, không cần đổi nội dung chỉ để thay nhãn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ câu lệnh chuẩn bị đánh dấu trùng; nội dung phân biệt dây đứt với nút tuột không bị chứng minh sao chép. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là chỉ dẫn cố định; việc lặp lại không phải trùng nội dung dạy đọc biển cảnh báo. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Giữ câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오.; chuỗi cố định này không phải bằng chứng trùng đoạn về ký ức của tiếng chuông. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 62,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `움직여 주실 분` là cấu trúc định ngữ kính ngữ tự nhiên, thông dụng và phù hợp trình độ TOPIK II cấp 3–6; không vượt trần và không sai ngữ pháp. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 64,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `지난해와 올해 모두` diễn đạt chính xác việc cùng một nhóm đứng cao nhất ở cả hai năm. Từ `모두` cần cho nghĩa của phương án, không tạo dấu hiệu hình thức đủ để lộ đáp án. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `처음 묶은 쪽` là tổ hợp định ngữ với danh từ phụ thuộc `쪽`, tự nhiên và thuộc ngữ pháp thông dụng trong phạm vi TOPIK II cấp 3–6. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 77,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] `앉은 쪽에서는` dùng `쪽` để chỉ phía chỗ người kể đang ngồi, tự nhiên trong văn cảnh và không vượt trình độ cấp 3–6. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-12",
+  "ket_luan": "không đạt"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "part": "viet",
+ "da_soan": "Viết 51–54 (4 nhóm), câu phẳng 51–54",
+ "checks": {
+  "b5_check_structure viet:51-54": "0 lỗi, 0 ghi chú; mẫu 53 dài 239 ký tự, mẫu 54 dài 607–613 ký tự",
+  "b5_check_extra": "0 CHẶN, 0 cảnh báo",
+  "b5_check_grammar": "0 CHẶN, 0 cảnh báo",
+  "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+  "b5_check_part": "0 cặp nghi ngờ J1",
+  "b5_check_mo_ho": "0 lỗi chắc chắn (không có câu sắp xếp/chèn)"
+ },
+ "nghi_ngo_j1": [],
+ "chu_de": {
+  "51": "thư điện tử đổi giờ lớp thư pháp ở trung tâm văn hóa (ngôn ngữ/văn hóa)",
+  "52": "hiệu ứng ấn tượng đầu tiên (tâm lý)",
+  "53": "đồ thị cột 2 chuỗi: mục đích dùng xe đạp công cộng 2019 so với 2024 (giao thông)",
+  "54": "đọc văn học cổ điển: ý nghĩa, lý do khó đọc, cách khuyến khích (văn học)"
+ },
+ "limitations": "Chưa chạy b5_check_chu_de toàn đề (cần gộp các phần). Mức khó câu Viết không khai báo trong khung. Chưa có người giải độc lập kiểm đáp án mẫu; chưa tạo media/evals."
+}

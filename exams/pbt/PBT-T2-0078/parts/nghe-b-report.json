@@ -1,0 +1,384 @@
+{
+  "part": "nghe-b",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "runner": "scheduled_runner.py part-check PBT-T2-0078 nghe-b",
+    "tung_nhom": "Đã chạy trực tiếp ngay sau từng nhóm; sửa hết lỗi chặn trước khi sang nhóm sau.",
+    "final": {
+      "exit_code": 0,
+      "cau": 20,
+      "structure_errors": 0,
+      "structure_notes": 16,
+      "grammar_chan": 0,
+      "grammar_canh_bao": 6,
+      "j1_pairs": 0,
+      "j1_threshold": 0.45,
+      "j1_so_de": 77
+    },
+    "do_dai_chu_Han": {
+      "31–32": 251,
+      "33–34": 281,
+      "35–36": 246,
+      "37–38": 264,
+      "39–40": 278,
+      "41–42": 258,
+      "43–44": 274,
+      "45–46": 273,
+      "47–48": 305,
+      "49–50": 302
+    },
+    "doi_chieu_khung": "20 câu đúng điểm, mức khó, đáp án; 10 đoạn đúng khoảng do_dai_muc_tieu.",
+    "tu_thu_dap_an": "Đã rà từng phương án; nhiễu nêu căn cứ sai riêng, không có sắp xếp/chèn trong phạm vi.",
+    "grammar_warning_review": [
+      {
+        "cau": [
+          32,
+          49,
+          50
+        ],
+        "mau": "려+하",
+        "nhan_dinh": "Dạng -(으)려고 하다 rút gọn trước 하다, phù hợp ngữ cảnh dự định; máy không thấy trong danh mục giáo trình, không phải lỗi chặn."
+      },
+      {
+        "cau": [
+          47,
+          48
+        ],
+        "mau": "면서+등 và ᆯ+등",
+        "nhan_dinh": "등 là danh từ đèn trong sự kiện; không phải mẫu liệt kê -등. Cần reviewer độc lập xác nhận ở evals."
+      }
+    ],
+    "tra_tu": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "객석",
+          "id": "22484",
+          "nghia_id": "1",
+          "nghia_Han": "극장이나 경기장 등에서 입장객 혹은 관람객들이 앉는 자리.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "ghế khách, ghế khán giả",
+              "giai_nghia": "Chỗ khách tham quan hoặc tham dự ngồi ở những nơi như rạp hát hoặc sân thi đấu. "
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22484",
+          "cau": "35-36"
+        },
+        {
+          "tu_tieng_Han": "구부리다",
+          "id": "35048",
+          "nghia_id": "1",
+          "nghia_Han": "한쪽으로 굽히다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "gập, bẻ cong",
+              "giai_nghia": "Làm cong về một phía."
+            }
+          ],
+          "grade_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=35048",
+          "cau": "43-44"
+        },
+        {
+          "tu_tieng_Han": "굵기",
+          "id": "33703",
+          "nghia_id": "1",
+          "nghia_Han": "물건의 둘레나 너비가 큰 정도.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "độ rộng lớn, mức to lớn",
+              "giai_nghia": "Mức độ to lớn về chiều rộng hay chu vi của đồ vật."
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33703",
+          "cau": "43-44"
+        },
+        {
+          "tu_tieng_Han": "당기다",
+          "id": "61381",
+          "nghia_id": "1",
+          "nghia_Han": "무엇을 잡아 자기 쪽으로 가까이 오게 하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "kéo ",
+              "giai_nghia": "Nắm cái gì đó và làm cho đến gần phía mình."
+            }
+          ],
+          "grade_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381",
+          "cau": "43-44"
+        },
+        {
+          "tu_tieng_Han": "돌려보내다",
+          "id": "92526",
+          "nghia_id": "1",
+          "nghia_Han": "사람이나 물건을 본래 있던 곳으로 도로 가게 하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "gửi về",
+              "giai_nghia": "Cho người hay đồ vật về lại nơi vốn có."
+            }
+          ],
+          "grade_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=92526",
+          "cau": "37, đã thay"
+        },
+        {
+          "tu_tieng_Han": "뭉치다",
+          "id": "57121",
+          "nghia_id": "3",
+          "nghia_Han": "한 덩어리가 되게 하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "làm thành khối, làm thành cục",
+              "giai_nghia": "Làm thành một khối. "
+            }
+          ],
+          "grade_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57121",
+          "cau": "45-46"
+        },
+        {
+          "tu_tieng_Han": "밀어내다",
+          "id": "56372",
+          "nghia_id": "1",
+          "nghia_Han": "강제로 자리나 직위에서 물러나게 하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "cách chức, đuổi việc",
+              "giai_nghia": "Cưỡng chế cho rời khỏi vị trí hay chức vụ."
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56372",
+          "cau": "45-46, đã thay"
+        },
+        {
+          "tu_tieng_Han": "부력",
+          "id": "59632",
+          "nghia_id": "1",
+          "nghia_Han": "액체나 기체 속에 있는 물체를 위로 떠오르게 하는 힘.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sức nổi",
+              "giai_nghia": "Sức mạnh làm nổi vật thể trong chất khí hay chất lỏng lên trên."
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59632",
+          "cau": "45-46"
+        },
+        {
+          "tu_tieng_Han": "부피",
+          "id": "26783",
+          "nghia_id": "1",
+          "nghia_Han": "물체가 차지하는 공간의 크기.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "thể tích",
+              "giai_nghia": "Độ lớn của không gian mà vật thể chiếm giữ."
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26783",
+          "cau": "45-46"
+        },
+        {
+          "tu_tieng_Han": "상반되다",
+          "id": "61712",
+          "nghia_id": "1",
+          "nghia_Han": "서로 반대가 되거나 어긋나게 되다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "bị tương phản, bị trái ngược",
+              "giai_nghia": "Bị đối lập hay trở nên trái nhau."
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61712",
+          "cau": "46, đã thay"
+        },
+        {
+          "tu_tieng_Han": "알갱이",
+          "id": "66757",
+          "nghia_id": "2",
+          "nghia_Han": "작고 동그랗고 단단한 물질.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "hạt, hột",
+              "giai_nghia": "Vật chất nhỏ, tròn và cứng."
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66757",
+          "cau": "37-38"
+        },
+        {
+          "tu_tieng_Han": "엮다",
+          "id": "67622",
+          "nghia_id": "1",
+          "nghia_Han": "끈이나 실 등의 여러 가닥을 이리저리 걸어 묶어서 어떤 물건을 만들다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "kết, bện, đan",
+              "giai_nghia": "Buộc nhiều sợi chỉ hoặc dây vào rồi làm thành cái gì đó."
+            }
+          ],
+          "grade_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67622",
+          "cau": "43-44"
+        },
+        {
+          "tu_tieng_Han": "이곳",
+          "id": "71130",
+          "nghia_id": "2",
+          "nghia_Han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "nơi này",
+              "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+            }
+          ],
+          "grade_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+          "cau": "43-44"
+        },
+        {
+          "tu_tieng_Han": "입자",
+          "id": "73455",
+          "nghia_id": "1",
+          "nghia_Han": "물질을 이루는 아주 작은 크기의 물체.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "lập tử, phân tử ",
+              "giai_nghia": "Vật thể có kích thước rất nhỏ tạo nên vật chất. "
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73455",
+          "cau": "41-42"
+        },
+        {
+          "tu_tieng_Han": "접히다",
+          "id": "77497",
+          "nghia_id": "1",
+          "nghia_Han": "천이나 종이 등이 꺾여서 겹쳐지다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "được gấp, bị gập",
+              "giai_nghia": "Vải hay giấy được xếp lại thành lớp."
+            }
+          ],
+          "grade_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77497",
+          "cau": "39-40"
+        },
+        {
+          "tu_tieng_Han": "회수",
+          "id": "88141",
+          "nghia_id": "1",
+          "nghia_Han": "내주었거나 빌려주었던 것을 도로 거두어들임.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sự thu hồi, sự gom lại",
+              "giai_nghia": "Sự lấy lại cái đã cho hoặc cái đã cho mượn."
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=88141",
+          "cau": "47-48"
+        },
+        {
+          "tu_tieng_Han": "흘려보내다",
+          "id": "89260",
+          "nghia_id": "1",
+          "nghia_Han": "흘러가도록 내버려 두다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "trôi đi, lãng quên ",
+              "giai_nghia": "Để mặc cho chảy đi. "
+            }
+          ],
+          "grade_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89260",
+          "cau": "47-48"
+        },
+        {
+          "tu_tieng_Han": "희미하다",
+          "id": "88511",
+          "nghia_id": "1",
+          "nghia_Han": "분명하지 못하고 흐릿하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "mờ nhạt, nhạt nhoà",
+              "giai_nghia": "Không được rõ ràng mà mờ ảo."
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=88511",
+          "cau": "33-34"
+        }
+      ],
+      "chua_xac_minh_nghia_giu_lai": [],
+      "luu_y": "Grade sơ/trung/cao KRDICT chỉ tham khảo, không quy thành exact TOPIK 1–6. 희미 là kết quả tách XR được đối chiếu 희미하다; 상반 là kết quả tách XR, đã thay bằng 서로 다른. 회수 dùng id 88141 thu hồi, không nhầm id 600896 số lần.",
+      "thay_tu": [
+        {
+          "tu": "밀어내다",
+          "ly_do": "Mục từ 56372 chỉ có nghĩa ép rời chức vụ, không chứng minh nghĩa vật lý của đoạn. Đã thay bằng 물체가 옆으로 민 물 và 물을 옆으로 밀 수 있어."
+        },
+        {
+          "tu": "돌려보내다",
+          "ly_do": "Từ ngoài kho ở phương án; đã thay bằng ý chỉ thực hiện thí nghiệm ngoài tự nhiên."
+        },
+        {
+          "tu": "상반",
+          "ly_do": "Từ ngoài kho ở phương án; thay bằng 서로 다른."
+        }
+      ]
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31-32": "Đọc truyện trực tiếp cho người già kết hợp bản ghi, giữ trao đổi hai chiều",
+    "33-34": "Tranh ghi vị trí sao: lịch sử quan sát, mục đích và cách định niên đại",
+    "35-36": "Khai mạc hội thi kể chuyện, trao đổi cảm nhận sau toàn bộ phần trình bày",
+    "37-38": "Cá đổi màu do nhiều điều kiện, kiểm soát ánh sáng trong thí nghiệm",
+    "39-40": "Biểu diễn gấp giấy qua chuyển động cơ thể, báo trước phần minh họa",
+    "41-42": "Nhiệt độ ảnh hưởng tốc độ âm, giữ khoảng cách khi đo thời gian",
+    "43-44": "Nghề dệt chiếu: độ ẩm vật liệu và điều chỉnh lực tay",
+    "45-46": "Lực nổi qua ví dụ tàu sắt có khoảng rỗng",
+    "47-48": "Bảo tồn lễ hội đèn nước bằng cách nối dây thu đèn",
+    "49-50": "Mục tiêu nhỏ phải nối với đích lớn, điều chỉnh bước hành động"
+  },
+  "limitations": [
+    "Chưa chạy evals độc lập hoặc kết luận ĐẠT EVALS VÒNG 1.",
+    "Chưa tạo media, PDF, upload Miwiz hoặc thông báo Telegram theo phạm vi giao việc.",
+    "16 ghi chú cấu trúc là từ ngoài kho trong lời nghe, đều trong số lượng cho phép; 15 mục từ giữ lại có dẫn chứng đúng nghĩa KRDICT.",
+    "Không dùng grade KRDICT để khẳng định cấp TOPIK chính xác."
+  ],
+  "written_at": "2026-12-15T01:41:58.154591+00:00"
+}

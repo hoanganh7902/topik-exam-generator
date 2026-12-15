@@ -1,0 +1,33 @@
+{
+  "da_kiem": [
+    55, 56, 57, 58, 59, 60, 61, 62, 63, 64,
+    65, 66, 67, 68, 69, 70, 71, 72, 73, 74,
+    75, 76, 77, 78, 79, 80, 81, 82, 83, 84,
+    85, 86, 87, 88, 89, 90, 91, 92, 93, 94,
+    95, 96, 97, 98, 99, 100, 101, 102, 103, 104
+  ],
+  "loi": [
+    {
+      "ma_muc": "A7",
+      "cau": 91,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Cụm ‘공공시설의 이동 시간을 정할 때’ không tự nhiên và chưa chỉ rõ loại thời gian nào được ấn định. Phần sau lại ghép ‘통로’, ghế nghỉ và ‘신호를 기다리는 시간’, nên quan hệ giữa việc điều chỉnh thời gian chờ tín hiệu với khả năng di chuyển của người đi chậm chưa rõ.",
+      "sua": "Nếu chỉnh ở lượt sau, nên xác định thống nhất bối cảnh là thiết kế môi trường di chuyển trong không gian công cộng; thay cụm mở đầu bằng cách nói rõ như ‘공공 공간의 이동 환경을 설계할 때’ và nói cụ thể thời gian tín hiệu nào cần kéo dài hoặc điều chỉnh. Đây là góp ý về độ tự nhiên, không làm đáp án ① mất tính duy nhất."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B5",
+      "cau": 57,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mẫu ‘-(으)ㄹ 듯하다’ là cách phỏng đoán tự nhiên, thông dụng ở trình độ trung cấp và hoàn toàn nằm trong phạm vi TOPIK II cấp 3–6. Trong câu này ‘날릴 수 있을 듯하다’ tương đương rõ với ‘날릴 수 있을 것 같다’, không gây sai ngữ pháp hay vượt trần."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "‘모두’ cần thiết để phát biểu về cả hai nhóm 화분, không phải từ tuyệt đối làm lộ đáp án. Đồ thị cho thấy ở cả hai nhóm, ‘낮’ mới là tỉ lệ thấp nhất, nên phương án ③ sai bằng dữ kiện cụ thể và đáp án ② vẫn duy nhất."
+    }
+  ],
+  "ket_luan": "đạt"
+}

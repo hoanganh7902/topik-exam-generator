@@ -1,0 +1,39 @@
+{
+  "part": "nghe-b",
+  "da_soan": "31–50; 10 nhóm dùng chung 10 khối VOICE; đúng khung điểm, đáp án và độ dài mục tiêu",
+  "checks": {
+    "tung_nhom": "Đã chạy scheduled_runner.py part-check ngay sau từng nhóm và sửa hết lỗi trước nhóm kế tiếp.",
+    "final": "scheduled_runner.py part-check PBT-T2-0056 nghe-b --final: exit 0; structure 0 lỗi, grammar 0 CHẶN; J1 0 cặp nghi ngờ với 48 đề trong sổ, gồm 3 đề đang soạn song song.",
+    "grammar_warnings": [
+      "Câu 41: 예측하려 했다 là dạng định làm/dự định ở quá khứ đúng ngữ pháp trong phương án nhiễu; không phải lỗi trợ từ hoặc thì.",
+      "Câu 45: 같은 쪽 là cụm định ngữ thông dụng; phương án sai về hướng di chuyển, không sai ngữ pháp."
+    ],
+    "tu_ngoai_kho_trong_nguon": {
+      "37–38": ["깃털", "방수", "부리", "흐트러지다"],
+      "43–44": ["집게"],
+      "45–46": ["갈림길"],
+      "49–50": ["그럴듯하다"]
+    },
+    "tu_vung_phuong_an": "0 từ vượt trần/ngoài kho theo kiểm máy; các từ ngoài kho trong nguồn đều nằm trong giới hạn nhóm.",
+    "tu_giai": "Đã đối chiếu từng đáp án với nguồn, ghi lý do cụ thể cho cả ba nhiễu bằng mã đúng họ; không có câu chèn hoặc sắp xếp trong phần này. Câu 39 suy ra phần tiếp theo bằng lời hẹn nghe mẫu ghi âm ở cuối, không chọn nội dung đã nói.",
+    "a5_d6": "Đã rà chủ ngữ, trợ từ, thì theo mốc thời gian. Không dùng 모두/항상/반드시/무조건 để tạo nhiễu dễ lộ."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31–32": "Tranh luận thời điểm mở cửa sân tập; thử mở sớm theo ngày.",
+    "33–34": "Bài giảng nguyên lý đòn bẩy trong công cụ cổ.",
+    "35–36": "Phát biểu chào mừng nhóm khảo sát trần nhà cũ.",
+    "37–38": "Chương trình giáo dưỡng về cấu trúc và dầu chống nước của lông chim.",
+    "39–40": "Đối thoại về thu thập lời gọi đồ dùng địa phương trong ngữ cảnh thực tế.",
+    "41–42": "Bài giảng cách chia ngày bằng biến đổi tự nhiên trước khi đồng hồ phổ biến.",
+    "43–44": "Phim tài liệu mô tả cua kiếm ăn và trú ẩn trong bùn.",
+    "45–46": "Bài giảng ghi dấu đường đi và hướng trở về bằng mốc cố định.",
+    "47–48": "Đối thoại ưu nhược điểm sân chơi có người giám sát, giới hạn can thiệp.",
+    "49–50": "Bài giảng phục dựng thứ tự nét vẽ và giới hạn của chứng cứ còn lại."
+  },
+  "limitations": [
+    "Chưa chạy evals độc lập/giải mù/duyệt bản ngữ; tự kiểm không thay thế các vai này.",
+    "Không tạo media, PDF, upload hoặc Telegram theo phạm vi giao việc.",
+    "Chỉ sửa nghe-b.md và nghe-b-report.json; không sửa đề nháp chung hoặc phần khác."
+  ]
+}

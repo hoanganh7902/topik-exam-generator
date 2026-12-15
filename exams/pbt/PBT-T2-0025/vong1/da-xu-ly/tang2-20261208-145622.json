@@ -1,0 +1,45 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  23,
+  24,
+  51,
+  67,
+  78,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "J4",
+   "cau": 2,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Câu 1 và câu 2 cùng nhóm 1–2 đều là tình huống khách nhờ nhân viên cửa hàng sửa đồ, và đều dùng tranh nhiễu 'khách đưa thẻ trả tiền cho nhân viên' (tranh ② của cả hai câu). Hai câu na ná về khuôn.",
+   "sua": "Có thể đổi một trong hai tranh nhiễu ② sang hành động khác (ví dụ câu 2: nhân viên đưa hộp đựng kính cho khách). Không bắt buộc."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 24,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Dòng Nhiễu ghi ③ là 'C5 (đổi thời gian: tuần thứ ba của tháng sau)', nhưng phương án ③ ghi '이번 주 토요일' (tuần này), không phải tuần thứ ba. Nhãn mô tả không khớp chữ phương án; chữ phương án vẫn sai rõ ràng nên không ảnh hưởng đáp án.",
+   "sua": "Sửa dòng Nhiễu thành 'C5 (đổi thời gian: tuần này thay vì tuần sau của tuần đã đặt)'."
+  },
+  {
+   "ma_muc": "A4",
+   "cau": 104,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Phương án ④ '운전자 대부분이 ... 찬성하고 있다' gắn nhãn C3 (trái nội dung '많은 운전자가 반대하는'). Bài chỉ nói 'nhiều tài xế phản đối', không nói rõ đa số phản đối, nên ④ sai vì không có căn cứ hơn là mâu thuẫn trực tiếp. Không tạo hai đáp án đúng vì ② được bài nói thẳng.",
+   "sua": "Có thể đổi nhãn thành C4 (không có trong bài / quá mức) hoặc đổi ④ thành '운전자 대부분이 ... 반대하고 있다'. Không bắt buộc."
+  },
+  {
+   "ma_muc": "D3",
+   "cau": 78,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Khung gắn 'khó' nhưng cả ba phương án nhiễu ①②④ trái trực tiếp với một câu rõ trong bài ('집에 와서 영수증을 보니', '처음에는 ... 넘기려고 했다', '환하게 웃으며'), nên mức thực khá dễ. Nhóm 77–78 chỉ có một đòn bẩy nên chỉ ghi nhận, không đề nghị làm khó hơn.",
+   "sua": "Không cần sửa."
+  }
+ ],
+ "quyet_dinh": []
+}

@@ -1,0 +1,34 @@
+{
+  "part": "nghe-b",
+  "da_soan": {"tu_cau": 31, "den_cau": 50, "so_cau": 20, "so_nhom": 10},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0070 nghe-b",
+    "tung_nhom": "Đã kiểm trực tiếp sau mỗi nhóm 31–32 đến 49–50; sửa hết lỗi cấu trúc, độ dài và từ ngoài kho trong phương án trước khi soạn nhóm tiếp theo.",
+    "final": {"exit_code": 0, "cau_kiem": "31–50", "loi_cau_truc": 0, "ghi_chu_cau_truc": 0, "ngu_phap_chan": 0, "ngu_phap_canh_bao": 6, "j1_nghi_ngo": 0},
+    "tu_vung": "Đã dùng kết quả tra kho tự động của part-check; thay toàn bộ mục máy báo ngoài kho, kể cả trong lời nghe. Lượt final không còn ghi chú từ vựng.",
+    "ngu_phap_can_duyet": [
+      {"cau": [31, 32], "mau": "ᆫ다는+데", "ngu_canh": "그분들 자리를 먼저 확보해야 한다는 데는 동의합니다.", "nhan_dinh_nguoi_soan": "Danh hóa mệnh đề bằng 데 + 는; giữ cho reviewer độc lập xem xét, không tự đánh dấu pass."},
+      {"cau": [45, 46], "mau": "게+놓", "ngu_canh": "다른 쪽 끝은 바늘에 닿게 놓았습니다.", "nhan_dinh_nguoi_soan": "Diễn đạt đặt để đầu thanh chạm kim chỉ; giữ cho reviewer độc lập."},
+      {"cau": [45, 46], "mau": "던+쪽", "ngu_canh": "바늘이 처음 있던 쪽으로 돌아갑니다.", "nhan_dinh_nguoi_soan": "Định ngữ hồi tưởng vị trí ban đầu; giữ cho reviewer độc lập."}
+    ],
+    "tu_giai": "Đã thử từng phương án; câu 39 hỏi nội dung sau được neo ở câu báo chuyển ý cuối; các phương án sai có mã chiến lược và lý do riêng. Không có câu sắp xếp/chèn trong phạm vi này."
+  },
+  "nghi_ngo_j1": {"so_cap": 0, "pham_vi": "62 đề trong sổ, bao gồm 3 đề đang soạn song song", "nguong": 0.45, "ghi_chu": "Máy không nêu cặp cần đối chiếu; không đọc đề cũ, đề mẫu hay đề thật."},
+  "chu_de": {
+    "31–32": "Tranh luận về lớp chữ nổi riêng cho gia đình và thử mỗi tháng một lần",
+    "33–34": "Vai trò của nón qua các thời kỳ: bảo vệ, dấu hiệu xã hội, thể hiện cá nhân",
+    "35–36": "Khai mạc liên hoan nhạc cụ; điều kiện trải nghiệm và thay người biểu diễn",
+    "37–38": "Cấu trúc hạt có cánh và cách rơi giúp phát tán",
+    "39–40": "Thiết kế trò chơi hợp tác; chia thông tin bằng lời và sửa quy tắc lượt nói",
+    "41–42": "Cảm nhận màu sắc tùy bối cảnh màu xung quanh",
+    "43–44": "Phim tài liệu nhà sàn ven sông và kinh nghiệm thích nghi mực nước",
+    "45–46": "Giãn nở kim loại; thí nghiệm thanh kim loại và khe nối cầu",
+    "47–48": "Khu đọc ngoài giờ; điều kiện xử lý sự cố và thử vận hành",
+    "49–50": "Giả thuyết khoa học; kiểm soát điều kiện và chấp nhận chứng cứ ngược"
+  },
+  "limitations": [
+    "Chưa chạy evals độc lập; 6 cảnh báo ngữ pháp còn cần reviewer xem xét.",
+    "Chưa kiểm tỷ lệ nhiễu, đa dạng và thời lượng audio ở cấp toàn đề sau gộp.",
+    "Không tạo media, upload, Telegram, hay tác nhân con; không sửa khung hoặc de-nhap."
+  ]
+}

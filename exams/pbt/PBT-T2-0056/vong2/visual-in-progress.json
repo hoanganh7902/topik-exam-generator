@@ -1,0 +1,42 @@
+{
+  "exam": "PBT-T2-0056",
+  "status": "REPAIR_MEDIA_REQUIRED",
+  "at": "2026-12-11T12:45:46.948786+07:00",
+  "accepted_images": [
+    "1_1.png",
+    "1_2.png",
+    "1_3.png",
+    "1_4.png",
+    "2_1.png",
+    "2_2.png",
+    "2_3.png",
+    "2_4.png",
+    "3_1.png",
+    "3_2.png",
+    "3_3.png",
+    "3_4.png",
+    "51_email.png",
+    "53_mucdich.png",
+    "60_ad.png",
+    "61_ad.png",
+    "62_notice.png",
+    "64_chart.png",
+    "59_ad.png"
+  ],
+  "rejected_images": [
+    {
+      "file": "59_ad.png",
+      "reason": "AI vẽ đầu người bị cắt, không phải cuộn sợi trong kịch bản; raw đã sai."
+    },
+    {
+      "file": "63_notice.png",
+      "reason": "AI vẽ nền đen/cửa hàng thay giấy trơn trắng, chữ đen khó đọc; yêu cầu tạo lại."
+    },
+    {
+      "file": "63_notice.png",
+      "reason": "Sau regen vẫnđen: PNGrawcolor6cóalpha,trướcđâyconvertRGBtrựctiếp. Bảnnhápyêucầugiấytrơntoànbộ,khôngminhhọa."
+    }
+  ],
+  "pdf_review": "Chưa xem; đã render45trang nhưng sẽ dựng/render lại sau sửaảnh trước khi xem toàn bộ.",
+  "repair_implementation": "FlattenalphaonwhitechoAI; fullblanknoticekhônggọiAI,tạoPNGtrắngbằngcode,tựwrapđủchữ;khôngsửadraftV1"
+}

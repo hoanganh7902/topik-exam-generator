@@ -1,0 +1,12 @@
+{
+  "exam": "PBT-T2-0071",
+  "reviewed_at": "2026-12-13T08:43:30.452+07:00",
+  "rejected": {
+    "1_3.png": "Roundmirror instead of baseline oval.",
+    "1_4.png": "Rectangularmirror instead of baseline oval.",
+    "2_2.png": "Clothgreen instead of baseline navy and extra unfoldedmat beneath roll.",
+    "2_3.png": "Extra unfoldedmat underroll.",
+    "2_4.png": "Clothgreen instead of baseline navy."
+  },
+  "action": "Fixgenericstableprops/quantity/palette interpretation; native scopedregenfiveimages, keepapprovedquestions."
+}

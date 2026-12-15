@@ -1,0 +1,36 @@
+{
+  "part": "doc-b",
+  "da_soan": {"tu": 80, "den": 104, "so_cau": 25},
+  "checks": {
+    "tung_nhom": "Đã chạy part-check ngay sau mỗi nhóm 80-81,82-85,86-88,89-92,93-95,96-97,98-99,100-101,102-104; sửa hết lỗi trước nhóm tiếp theo.",
+    "final": "scheduled_runner.py part-check PBT-T2-0057 doc-b --final: exit 0; 25 câu, 0 lỗi cấu trúc; ngữ pháp 0 CHẶN/0 CẢNH BÁO; mơ hồ cấu trúc không có lỗi chắc chắn; J1 0 cặp nghi ngờ với 49 đề, gồm 3 đề đang soạn song song.",
+    "do_dai": "Đã đo bằng runner; không còn ghi chú lệch khoảng độ dài theo mức khó khung.",
+    "tu_ngoai_kho": {"80": ["점포"], "82": ["버티다"], "84": ["물방울", "시야"], "85": ["나란"], "86": ["등대", "바닷바람"], "87": ["눌리다", "접히다"], "90": ["덮다"], "92": ["낡다"], "93": ["그곳", "앨범"], "94": ["들여오다"], "96": ["내려놓다", "당기다", "문틈", "소절", "악보", "창밖"], "98": ["끝없이", "버전"], "102": ["무관", "짚다"]},
+    "tu_ngoai_kho_ghi_chu": "13 ghi chú, tất cả trong hạn mức nội dung, không còn từ ngoài kho trong phương án. Các từ là từ đời sống/phổ thông, nghĩa được làm rõ trong đoạn.",
+    "tu_giai": "Đã đối chiếu từng đáp án với dữ kiện và giải thích cả ba nhiễu. Câu 93 chỉ ㉡ nối vấn đề xếp theo ngày với 이 새 기준; 94 chỉ ㉢ đặt phép tính sau hai lần đo và trước 이렇게 얻은 비율; 95 chỉ ㉠ giới thiệu hồi âm vắng mặt trước 이 답장의 부재. Các vị trí khác thiếu tiền ngữ hoặc đảo quan hệ giải thích. Đã rà chủ ngữ/trợ từ và quá khứ ở văn kể. Không dùng nhiễu dựa vào từ tuyệt đối để lộ sai."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "Phố dùng cửa hàng trống làm chợ đồ cũ",
+    "81": "Mở sân trường vào buổi tối",
+    "82": "Nhịp thay đổi chú ý khi lên kế hoạch làm việc",
+    "83": "Đường vườn quanh co tạo chuỗi trải nghiệm cảnh",
+    "84": "Hơi nước ngưng trên kính lạnh",
+    "85": "Dấu kéo công cụ trên kim loại cho biết cách chế tác",
+    "86": "Công việc ban ngày của người giữ đèn biển",
+    "87": "Cấu trúc sợi giấy giữ nếp gấp",
+    "88": "Giỏ cá miệng thu hẹp và khe thoát nước",
+    "89": "Trách nhiệm phân biệt dữ kiện và diễn giải khi kể chuyện người khác",
+    "90": "Tự đặt câu hỏi tìm lỗ hổng hiểu biết",
+    "91": "Thiết kế không gian cho người đi chậm",
+    "92": "Giá trị sửa chữa gắn với quan hệ người-vật",
+    "93": "Đổi thứ tự ảnh album từ ngày chụp sang trải nghiệm địa điểm",
+    "94": "Đo độ co vải để tính kích thước cắt",
+    "95": "Phê bình tiểu thuyết thư không có hồi đáp",
+    "96-97": "Người mẹ trở lại phòng luyện hát sau mười năm và cảm giác được đón nhận",
+    "98-99": "Giữ phiên bản quan trọng và lý do sửa để lưu quá trình quyết định",
+    "100-101": "Quy định giờ sinh hoạt dựa trên lịch sống khác nhau",
+    "102-104": "Phản hồi có căn cứ cụ thể và phù hợp mục đích văn bản"
+  },
+  "limitations": ["Chỉ tự kiểm phần được giao, chưa evals độc lập.", "Không tạo media, không gộp de-nhap, không upload, không Telegram.", "Máy kiểm mơ hồ không chứng minh đáp án duy nhất; đã tự thử từng phương án nhưng vẫn cần giải mù độc lập.", "Không truy cập từ điển ngoài dự án; các từ ngoài kho giữ nguyên trong hạn mức và được liệt kê để reviewer xem."]
+}

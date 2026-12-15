@@ -1,0 +1,44 @@
+{
+  "part": "nghe-b",
+  "da_soan": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0074 nghe-b",
+    "tung_nhom": "Đã gọi --cau cho đủ 10 nhóm; kết quả cuối mỗi nhóm 0 lỗi. Các lỗi độ dài và từ ngoài kho ở phương án đã sửa rồi kiểm lại.",
+    "final": {"exit_code": 0, "structure_errors": 0, "structure_notes": 14, "grammar_blockers": 0, "grammar_warnings": 7, "j1_pairs": 0, "compared_exams": 73},
+    "do_dai_hangul_khong_nhan_nguoi_noi": {"31-32": 216, "33-34": 280, "35-36": 250, "37-38": 247, "39-40": 261, "41-42": 265, "43-44": 271, "45-46": 287, "47-48": 321, "49-50": 308},
+    "do_dai": "Đếm máy bằng biểu thức [가-힣] trong từng VOICE, bỏ nhãn 남자/여자. Tất cả đúng khoảng design-guide và dải mục tiêu KHUNG.",
+    "tu_giai": "Đã thử cả bốn phương án từng câu, đối chiếu căn cứ VOICE; các nhiễu đều có mã và lý do loại riêng. Không thay thế giải mù độc lập.",
+    "grammar_notes": [
+      {"cau": [44], "pattern": "려+하", "reason": "오려 하면: -(으)려 하다 chỉ dấu hiệu mưa sắp đến; không phải lỗi kết hợp từ."},
+      {"cau": [47, 48], "pattern": "라는+데", "reason": "자료라는 데에는 동의합니다: mệnh đề định ngữ trước danh từ phụ thuộc 데, thừa nhận nhận định; chính tả cách đúng."},
+      {"cau": [47], "pattern": "려+하", "reason": "없애려 한다: -(으)려 하다 chỉ ý định, nằm trong nhiễu có căn cứ sai về nội dung."},
+      {"cau": [48], "pattern": "려+하", "reason": "보완하려 하고 있다: ý định bổ sung phương án, đúng thái độ có điều kiện của nam."},
+      {"cau": [49, 50], "pattern": "는+여지", "reason": "목적에 맞는 여지를 주는 일: 맞는 là định ngữ của 여지, không phải một đuôi ngữ pháp riêng 는+여지."}
+    ],
+    "vocab_source": "vocab/krdict_han_viet.jsonl",
+    "vocab_policy": "Tra mục từ cùng id và nghĩa theo ngữ cảnh; chỉ lưu mục từ/nghĩa/cấp/link, không ví dụ. Cấp 초급/중급/고급 của KRDICT là tham khảo, không quy đổi exact TOPIK 1–6. Các từ này chỉ ở VOICE, không trong đáp án cuối.",
+    "vocab_evidence": [
+      {"machine_word": "쉼표", "cau": [33,34], "tu_tieng_Han": "쉼표", "id": "65263", "sense_id": "1", "meaning_ko": "언어에서, 잠시 쉬는 부분을 나타내는 문장 부호.", "meaning_vi": "Dấu phẩy thể hiện chỗ tạm dừng trong ngôn ngữ.", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65263"},
+      {"machine_word": "쓰임", "cau": [33,34], "tu_tieng_Han": "쓰임", "id": "600476", "sense_id": "1", "meaning_ko": "재료나 도구, 수단이 실제로 사용되는 곳. 또는 그 용도.", "meaning_vi": "Công dụng, nơi hoặc mục đích sử dụng.", "grade": "없음", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476"},
+      {"machine_word": "남김없이", "cau": [35,36], "tu_tieng_Han": "남김없이", "id": "90982", "sense_id": "1", "meaning_ko": "하나도 빼지 않고 모두 다.", "meaning_vi": "Toàn bộ, không bỏ sót chút nào.", "grade": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90982"},
+      {"machine_word": "한곳", "cau": [35,36], "tu_tieng_Han": "한곳", "id": "84097", "sense_id": "1", "meaning_ko": "같은 곳.", "meaning_vi": "Cùng một chỗ.", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=84097"},
+      {"machine_word": "그곳", "cau": [41,42], "tu_tieng_Han": "그곳", "id": "17207", "sense_id": "2", "meaning_ko": "앞에서 이미 이야기한 곳을 가리키는 말.", "meaning_vi": "Chỗ đã nhắc trước: phía trên bàn ăn.", "grade": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207"},
+      {"machine_word": "아늑", "cau": [41,42], "tu_tieng_Han": "아늑하다", "id": "90526", "sense_id": "1", "meaning_ko": "따뜻하고 부드럽게 감싸 안기듯 편안하고 조용한 느낌이 있다.", "meaning_vi": "Êm ấm, thoải mái và yên tĩnh như được ôm ấp.", "grade": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90526"},
+      {"machine_word": "윗부분", "cau": [41,42], "tu_tieng_Han": "윗부분", "id": "69591", "sense_id": "1", "meaning_ko": "전체 중에서 위에 해당하는 부분.", "meaning_vi": "Phần phía trên trong tổng thể.", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69591"},
+      {"machine_word": "얕다", "cau": [43,44], "tu_tieng_Han": "얕다", "id": "14329", "sense_id": "1", "meaning_ko": "위에서 밑바닥까지 또는 겉에서 속까지의 거리가 짧다.", "meaning_vi": "Nông, khoảng cách từ trên đến đáy ngắn.", "grade": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14329"},
+      {"machine_word": "일터", "cau": [43,44], "tu_tieng_Han": "일터", "id": "73085", "sense_id": "1", "meaning_ko": "일을 하는 곳.", "meaning_vi": "Nơi làm việc.", "grade": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73085"},
+      {"machine_word": "구부리다", "cau": [45,46], "tu_tieng_Han": "구부리다", "id": "35048", "sense_id": "1", "meaning_ko": "한쪽으로 굽히다.", "meaning_vi": "Bẻ hoặc uốn cong về một phía.", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=35048"},
+      {"machine_word": "단단", "cau": [45,46], "tu_tieng_Han": "단단하다", "id": "28370", "sense_id": "1", "meaning_ko": "사물이 어떤 힘에 의해 모양이 변하지 않을 정도로 딱딱하다.", "meaning_vi": "Rắn chắc, khó biến đổi hình dạng do lực.", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28370"},
+      {"machine_word": "당기다", "cau": [45,46], "tu_tieng_Han": "당기다", "id": "61381", "sense_id": "1", "meaning_ko": "무엇을 잡아 자기 쪽으로 가까이 오게 하다.", "meaning_vi": "Nắm và kéo vật về phía mình; ở đây kéo dây cao su.", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381"},
+      {"machine_word": "탄성", "cau": [45,46], "tu_tieng_Han": "탄성", "id": "81447", "sense_id": "1", "meaning_ko": "물체에 외부에서 힘을 가하면 부피와 모양이 바뀌었다가, 그 힘을 없애면 본디의 모양으로 되돌아가려 하는 성질.", "meaning_vi": "Tính đàn hồi, trở lại hình dạng ban đầu sau khi bỏ lực; không phải 탄성 id 81450 là tiếng than/thán phục.", "grade": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81447"},
+      {"machine_word": "펴지다", "cau": [45,46], "tu_tieng_Han": "펴지다", "id": "81993", "sense_id": "3", "meaning_ko": "굽은 것이 곧게 되다. 또는 움츠리거나 오므라든 것이 벌어지게 되다.", "meaning_vi": "Vật cong trở nên thẳng, duỗi ra.", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81993"},
+      {"machine_word": "엮다", "cau": [47,48], "tu_tieng_Han": "엮다", "id": "67622", "sense_id": "1", "meaning_ko": "끈이나 실 등의 여러 가닥을 이리저리 걸어 묶어서 어떤 물건을 만들다.", "meaning_vi": "Đan, bện nhiều sợi để tạo đồ vật.", "grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67622"},
+      {"machine_word": "가령", "cau": [49,50], "tu_tieng_Han": "가령", "id": "16412", "sense_id": "2", "meaning_ko": "예를 들어.", "meaning_vi": "Ví dụ như.", "grade": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16412"},
+      {"machine_word": "재촉", "cau": [49,50], "tu_tieng_Han": "재촉하다", "id": "74365", "sense_id": "1", "meaning_ko": "어떤 일을 빨리하도록 자꾸 요구하다.", "meaning_vi": "Thúc giục làm nhanh việc gì; ở đây giục câu trả lời. Máy tách gốc 재촉; danh từ cùng nghĩa là 재촉 id 74364, nghĩa 1.", "grade": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74365"}
+    ],
+    "unverified_vocab": []
+  },
+  "nghi_ngo_j1": {"pairs": [], "result": "0 cặp nghi ngờ khi --final; không có cặp cần giải trình."},
+  "chu_de": {"31-32": "Lưu giữ hạt giống địa phương, chia chi phí và công việc", "33-34": "Lịch sử dấu câu gắn với cách đọc và in sách", "35-36": "Khai mạc hội thi may, tiêu chí tận dụng vải và an toàn", "37-38": "Sự di chuyển của mây theo độ cao và gió", "39-40": "Tổ chức buổi đọc kịch, mời minh họa diễn xuất", "41-42": "Bố trí ánh sáng và cảm nhận không gian", "43-44": "Một ngày lao động của người làm muối", "45-46": "Đàn hồi và giới hạn hồi phục hình dạng", "47-48": "Bảo tồn nghề đan giỏ bằng luyện tập cùng thợ", "49-50": "Vai trò câu hỏi mở và điều kiện đón nhận câu trả lời"},
+  "limitations": ["Chưa evals độc lập, chưa giải mù, chưa duyệt bản ngữ.", "Chưa tạo media, chưa nghe audio, chưa xuất PDF hoặc upload Miwiz/Telegram.", "Không đọc đề cũ, giáo trình, reviewer hay bí mật; so trùng bằng runner.", "Không tự quy đổi cấp KRDICT thành cấp TOPIK. Có 14 ghi chú cấu trúc về từ ngoài kho trong hạn mức và 7 cảnh báo ngữ pháp cần reviewer xét.", "Không giao thêm tác nhân, không sửa script/chuẩn/quyền hoặc phần đề khác."]
+}

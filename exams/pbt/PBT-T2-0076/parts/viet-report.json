@@ -1,0 +1,89 @@
+{
+  "part": "viet",
+  "ma_de": "PBT-T2-0076",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "tung_nhom": {
+      "51-51": "0 lỗi, 0 ghi chú",
+      "52-52": "0 lỗi, 0 ghi chú",
+      "53-53": "0 lỗi, 0 ghi chú",
+      "54-54": "0 lỗi, 0 ghi chú"
+    },
+    "final": "0 lỗi cấu trúc; ngữ pháp 0 CHẶN, 0 CẢNH BÁO, 0 ghi chú; J1 0 cặp nghi ngờ trên 75 đề",
+    "do_dai_mau": {
+      "53": {
+        "ky_tu_bao_gom_dau_cach_va_dau_cau": 275,
+        "sau_chuan_hoa_khoang_trang": 275
+      },
+      "54": {
+        "ky_tu_bao_gom_dau_cach_va_dau_cau": 621,
+        "sau_chuan_hoa_khoang_trang": 618
+      }
+    },
+    "vocab": {
+      "runtime": "/usr/bin/python3 native 3.9, thư viện .runtime/topik-macos-py39/lib, Kiwi",
+      "pham_vi": "TOÀN VĂN viet.md: câu lệnh, hình, văn bản, đáp án mẫu, biến thể, lỗi và ý chính; các tag nội dung NNG NP VV VA VX MAG MM XR",
+      "nguon_kho": "vocab/vocab_final.tsv",
+      "so_muc_tu_noi_dung_phan_biet": 250,
+      "ngoai_kho": [
+        "대면",
+        "친밀"
+      ],
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "대면",
+          "id": "57848",
+          "sense_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "sự đối diện",
+              "giai_nghia": "Việc gặp và nhìn mặt trực tiếp."
+            }
+          ],
+          "cap_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57848",
+          "dung_trong_de": "대면 수업 = lớp học gặp mặt trực tiếp",
+          "ket_luan": "Đúng nghĩa ngữ cảnh; cấp KRDICT chỉ tham khảo, không suy thành exact TOPIK 1–6."
+        },
+        {
+          "tu_tieng_Han": "친밀",
+          "id": "81339",
+          "sense_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "sự thân mật",
+              "giai_nghia": "Sự rất gần gũi và thân nhau."
+            }
+          ],
+          "cap_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81339",
+          "dung_trong_de": "친밀도 = mức độ thân mật của người nói và người nghe",
+          "ket_luan": "Đúng nghĩa ngữ cảnh; cấp KRDICT chỉ tham khảo, không suy thành exact TOPIK 1–6."
+        }
+      ],
+      "chua_xac_minh": [],
+      "ghi_chu": "Quét thô từng hình thái, không loại từ ghép bằng phỏng đoán; 친밀 là gốc của 친밀도. Hai từ ngoài kho giữ lại có nghĩa đúng; runner mặc định bỏ quét Viết nên kết quả được bổ sung riêng."
+    },
+    "tu_kiem_noi_dung": "51 hỏi tìm sổ và giữ hộ tới lúc đến lấy; 52 hiểu và tự diễn đạt giúp ghi nhớ, không coi mọi thao tác viết tay đều có tác dụng; 53 số liệu 3 mốc x 3 chuỗi khớp mẫu và nguyên nhân; 54 trả lời đủ ưu điểm, vấn đề, điều kiện sử dụng, không đồng nhất giao tiếp gián tiếp với giao tiếp trực tuyến."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư nhờ tìm và giữ sổ học bị để quên ở phòng đọc",
+    "52": "Cơ chế hiểu và chọn lọc khi viết tay hỗ trợ ghi nhớ",
+    "53": "Đồ thị đường ba năm: học trực tuyến dựng video, nấu ăn, chơi nhạc cụ và nguyên nhân",
+    "54": "Ưu nhược điểm của cách diễn đạt gián tiếp, điều kiện để tránh hiểu lầm"
+  },
+  "limitations": [
+    "Chưa giải mù hoặc duyệt bản ngữ độc lập; không ghi thay kết quả evals.",
+    "Chưa tạo/xem ảnh hoặc PDF; chưa media/upload/Telegram.",
+    "Khung phần Viết để trống mức khó và đáp án; giữ tiêu đề tự luận và đúng điểm 10/10/30/50.",
+    "J1 máy không đánh giá đầy đủ độ trùng ý; không có cặp máy nghi ngờ để phân tích riêng.",
+    "Câu 51 về vật thất lạc khác mục tiêu nghị luận giá trị ghi chép ở phần Đọc; câu 52 đo cơ chế ghi nhớ của viết tay, không nghị luận giá trị lưu trữ ghi chép."
+  ]
+}

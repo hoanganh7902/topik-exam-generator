@@ -1,0 +1,17 @@
+{
+  "exam": "PBT-T2-0075",
+  "at": "2026-12-15T07:50:33+07:00",
+  "result": "rejected",
+  "files": [
+    "1_1.png",
+    "1_2.png",
+    "1_3.png",
+    "1_4.png",
+    "2_1.png",
+    "2_2.png",
+    "2_3.png",
+    "2_4.png"
+  ],
+  "cause": "Parser silently ignored Tranh ①–④ local action labels; prompts contained shared scene only. Observed q1 allwashing variants and no correctinsidebrush; q2 vacuum instead of folding/rolling/carrying/chair movement.",
+  "action": "Fix parser support numbered label without changing approved draft or standards; test all; regenerate eight assets via fixed runner; re-view final images/PDFs."
+}

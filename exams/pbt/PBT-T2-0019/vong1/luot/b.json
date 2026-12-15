@@ -1,0 +1,24 @@
+{"da_kiem": [55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104],
+ "loi": [
+  {"ma_muc":"A5","cau":81,"muc":"CHẶN","mo_ta":"Cả bốn phương án lặp lỗi chính tả/ngữ pháp '소리을' (phải là '소리를'): ① '옛 소리을', ② '옛 소리을', ③ '소리을 가르치는', ④ '사라질 뻔한 소리을'. Dạy viết sai cho người học.","sua":"Sửa mọi '소리을' thành '소리를'."},
+  {"ma_muc":"A5","cau":94,"muc":"CHẶN","mo_ta":"Câu ㉣ sau: '사진을 찍는 시간은 순식간으로 줄어들었다' sai, '순식간' đi với trợ từ '에'.","sua":"Đổi thành '순식간에 줄어들었다'."},
+  {"ma_muc":"A5","cau":102,"muc":"CHẶN","mo_ta":"Phương án ③ '갯벌과 갯벌을 되살리는 일' lặp từ vô nghĩa (giống lỗi thay chuỗi).","sua":"Đổi thành '갯벌을 되살리는 일을 제안하기 위해'."},
+  {"ma_muc":"A5","cau":103,"muc":"CHẶN","mo_ta":"Đáp án ③ '갯벌과 갯벌을 되살려 둑과 함께 쓰는 방법' lặp '갯벌과 갯벌을' vô nghĩa, tiếng Hàn sai.","sua":"Đổi thành '갯벌을 되살려 둑과 함께 쓰는 방법을 마련해야 한다'."},
+  {"ma_muc":"A5","cau":104,"muc":"CHẶN","mo_ta":"Phương án ② '갯벌과 갯벌만으로도 모든 피해를 막을 수 있다' lặp từ vô nghĩa.","sua":"Đổi thành '갯벌만으로도 모든 피해를 막을 수 있다'."},
+  {"ma_muc":"A3","cau":69,"muc":"CẢNH BÁO","mo_ta":"Phương án ② (다)-(가)-(나)-(라) bảo vệ được phần nào: 낯설다 → 그래서 눈에 익히자 → 특히 헤매기 쉽다 → 그러다 보면 편해진다; (라) '그러다 보면' có thể nối với (나) nên có nguy cơ hai đáp án.","sua":"Đổi (라) thành câu gắn rõ với lời khuyên, ví dụ '이렇게 하나씩 익히다 보면 어느새 ...', hoặc đổi (나) để '특히' không đứng sau lời khuyên được."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":57,"quyet_dinh":"sửa","ly_do":"Câu gạch chân '이 식당은 음식이 맛있을 뿐만 아니라 값도 싸요' giống y hệt câu ở PBT-T2-0018 (de-nhap dòng 909); đổi tình huống và thông tin, ví dụ '이 가방은 가볍을 뿐만 아니라...' hoặc chủ đề khác, rồi sửa đáp án ②/phương án tương ứng."},
+  {"ma_muc":"D5","cau":61,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; cả ba nhiễu cùng B1 nhưng đều sai rõ và xác định được (không phải sắp đặt đồ, chuyển nhà, dọn dẹp)."},
+  {"ma_muc":"D5","cau":76,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu C3 đều trái nội dung rõ ràng, đáp án duy nhất."},
+  {"ma_muc":"D5","cau":78,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu C3 đều sai rõ so với đoạn văn, đáp án duy nhất."},
+  {"ma_muc":"D6","cau":82,"quyet_dinh":"chấp nhận","ly_do":"'모두' nằm ở phương án sai, không lộ đáp án đúng; phương án ② sai theo mạch đoạn (đoạn nói tận dụng chỗ chứa)."},
+  {"ma_muc":"B8","cau":83,"quyet_dinh":"chấp nhận","ly_do":"Báo nhầm: '일일이' là phó từ ('một cách từng cái'), không phải số Hán Hàn đi với '명'."},
+  {"ma_muc":"D6","cau":83,"quyet_dinh":"chấp nhận","ly_do":"'항상' ở phương án sai ② nên không lộ đáp án ③; ② sai rõ."},
+  {"ma_muc":"D6","cau":89,"quyet_dinh":"chấp nhận","ly_do":"'반드시' ở phương án sai ③, sai rõ do đoạn nói có thể trả ở nơi khác."},
+  {"ma_muc":"B5","cau":96,"quyet_dinh":"chấp nhận","ly_do":"Chuẩn đúng là cấp 3–6; '-느냐고' và '-어야겠네' hợp trình độ này (truyện ngắn), tự nhiên."},
+  {"ma_muc":"B5","cau":97,"quyet_dinh":"chấp nhận","ly_do":"Chuẩn đúng là cấp 3–6; '-느냐고', '-어야겠네', '-겠느냐고' hợp trình độ này."},
+  {"ma_muc":"D6","cau":103,"quyet_dinh":"chấp nhận","ly_do":"'모두 없애고' ở phương án sai ②, sai rõ (đối nghĩa với đoạn), không lộ đáp án; lỗi lặp '갯벌과 갯벌' của câu này được ghi riêng ở mục A5."},
+  {"ma_muc":"D5","cau":104,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu C3 đều trái đoạn văn rõ ràng, đáp án duy nhất (lỗi lặp '갯벌과 갯벌' ở ② ghi riêng ở A5)."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

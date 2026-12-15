@@ -1,0 +1,110 @@
+{
+  "part": "doc-b",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "tung_nhom": "Đã chạy trực tiếp scheduled_runner.py part-check sau mỗi nhóm; sửa hết lỗi rồi mới sang nhóm sau.",
+    "final": "scheduled_runner.py part-check PBT-T2-0054 doc-b --final: thành công",
+    "structure": {
+      "loi": 0,
+      "ghi_chu": 14,
+      "do_dai_chu_han": {
+        "80": 11,
+        "81": 24,
+        "82": 156,
+        "83": 167,
+        "84": 146,
+        "85": 147,
+        "86": 150,
+        "87": 164,
+        "88": 179,
+        "89": 153,
+        "90": 173,
+        "91": 157,
+        "92": 175,
+        "93": 179,
+        "94": 212,
+        "95": 185,
+        "96": 422,
+        "97": 422,
+        "98": 295,
+        "99": 295,
+        "100": 328,
+        "101": 328,
+        "102": 373,
+        "103": 373,
+        "104": 373
+      },
+      "ghi_chu_noi_dung": "14 ghi chú là từ ngoài kho trong đoạn/câu lệnh, đều trong giới hạn; không có từ vượt trần ở phương án."
+    },
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 0,
+      "ghi_chu": 0
+    },
+    "mo_ho_cau_chen": {
+      "chan_cau_truc": 0,
+      "tu_giai": "93 chỉ ㉠ giới thiệu làm ướt trước 이렇게 물을 바른; 94 chỉ ㉣ có tiền ngữ nơi ấm đã chuyển tới, rồi nối nguyên nhân với 그 결과; 95 chỉ ㉠ giới thiệu lựa chọn bỏ đi trước 그 선택. Đã thử cả bốn vị trí từng câu."
+    },
+    "j1": {
+      "so_cap_nghi_ngo": 0,
+      "nguong": 0.45,
+      "so_de_so_sanh": 46,
+      "de_dang_soan_song_song": 3
+    },
+    "dap_an_da_dung": "b1_da_dung.py kiem PBT-T2-0054 doc-b: 25 câu, không đáp án nào trùng nhiều đề (so 45 đề T2)."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "Khôi phục đường nối làng",
+    "81": "Biểu diễn đọc kịch bằng giọng nói",
+    "82": "Bản đồ ký ức theo trải nghiệm cá nhân",
+    "83": "Bảo tồn cách diễn giải ký hiệu âm nhạc",
+    "84": "Hiệu ứng khán giả tùy độ thành thạo",
+    "85": "Độ bền vật liệu cầu dưới lực lặp",
+    "86": "Chọn ngôn ngữ biển báo qua khảo sát",
+    "87": "Bản sao hiện vật cho phép sờ, công khai khác vật liệu",
+    "88": "Ước lượng khách với tỷ lệ tái nhập",
+    "89": "Điều hòa tốc độ các công đoạn tập thể",
+    "90": "Dấu sợi giấy cho biết thao tác người thợ lịch sử",
+    "91": "Câu hỏi chú thích bảo tàng dẫn tới quan sát",
+    "92": "Khoảng trống trong thiết kế hỗ trợ thao tác",
+    "93": "In dấu vân gỗ lên giấy ẩm",
+    "94": "Tích nhiệt trong chuyển pha rắn/lỏng",
+    "95": "Phê bình kết truyện thiếu căn cứ hành động",
+    "96-97": "Tự học chỉnh dây đàn cùng cha, tự hào về thành quả",
+    "98-99": "Lưu lý do chọn điều kiện thí nghiệm để kiểm tra tính áp dụng",
+    "100-101": "Thay bao bì cần giữ nét nhận diện cho khách cũ",
+    "102-104": "Dấu màu và hình liên tục giúp khách đi bộ xác nhận lộ trình"
+  },
+  "limitations": [
+    "Đây là tự kiểm tác giả; chưa thay thế giải mù và duyệt bản ngữ độc lập ở evals.",
+    "Không tạo media/PDF, không gộp de-nhap, không upload hoặc Telegram.",
+    "J1 bằng máy không phát hiện được toàn bộ trường hợp trùng ý; không có cặp nghi ngờ để phân xử trong báo cáo này."
+  ]
+}

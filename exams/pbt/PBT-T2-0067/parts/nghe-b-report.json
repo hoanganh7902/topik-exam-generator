@@ -1,0 +1,21 @@
+{
+  "part": "nghe-b",
+  "da_soan": "31–50; 10 nhóm dùng chung lời nghe; 20 câu, 40 điểm",
+  "checks": {
+    "structure_tung_nhom": "Đã chạy runner part-check ngay sau mỗi nhóm, sửa lỗi trước khi soạn nhóm tiếp theo.",
+    "final": "part-check PBT-T2-0067 nghe-b --final: exit 0; cấu trúc 0 lỗi; ngữ pháp 0 CHẶN; J1 0 cặp nghi ngờ với 59 đề, gồm 3 đề đang soạn song song.",
+    "do_dai_chu_han": {"31–32":204,"33–34":283,"35–36":290,"37–38":267,"39–40":228,"41–42":288,"43–44":266,"45–46":301,"47–48":286,"49–50":282},
+    "do_dai_muc_tieu": "Tất cả nhóm đúng khoảng mục tiêu khung, đáp án và mức khó từng câu giữ nguyên khung.",
+    "grammar_warnings": [
+      {"cau":36,"mau":"며+만들","quyet_dinh":"chấp nhận","ly_do":"보며 만드는 사람에게 질문하다: người tham dự vừa xem quy trình vừa hỏi người chế tác; cùng chủ thể ẩn của 보며 và 질문하다, 만드는 bổ nghĩa 사람."},
+      {"cau":[39,40],"mau":"는+데+들","quyet_dinh":"chấp nhận","ly_do":"설치하는 데 드는 돈 là cấu trúc V-는 데 들다 chỉ chi phí cần cho việc lắp đặt; 데 là danh từ phụ thuộc, đã cách chữ đúng."}
+    ],
+    "tu_ngoai_kho_trong_loi_nghe": {"33–34":["덮개","심지"],"37–38":["양분"],"39–40":["옆문","휠체어"],"41–42":["바짝"],"43–44":["개체","덮개","이끼","초록빛"],"45–46":["굵기","당기다","매듭"],"49–50":["얽히다","증언"]},
+    "tu_vung": "14 ghi chú là từ ngoài kho trong lời nghe, đều nằm trong số lượng cho phép; không còn từ ngoài kho trong phương án theo kiểm máy. 심지 được định nghĩa ngay trong bài.",
+    "tu_giai": "Đã rà đáp án và cả ba nhiễu từng câu: không có đáp án thứ hai theo đoạn nghe. C39 cuối lời nam dự báo rõ bên chịu chi phí; các nhiễu là nội dung đã nói hoặc không nối lời kết. C47 phương án ③ bị bác bằng trường hợp không có đường vòng và phải nhờ nhân viên.",
+    "loai_nguon": "31 tranh luận 4 lượt; 33 bài giảng nữ; 35 phát biểu khai mạc nam; 37 giáo dưỡng nam hỏi/nữ giải thích; 39 đại đàm 2 lượt; 41 bài giảng nam; 43 phim tài liệu nữ; 45 bài giảng nữ; 47 đại đàm 2 lượt; 49 bài giảng nam. Có câu giới thiệu 37–50, mỗi VOICE có fence riêng."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {"31–32":"Xác minh người nhận vật thất lạc bằng nhiều cách","33–34":"Đèn dầu thay đổi hình dạng theo kỹ thuật và điều kiện sống","35–36":"Khai mạc ngày hội thủ công, trưng bày cả sản phẩm đang làm","37–38":"Góc lá cân bằng ánh sáng và lượng nước","39–40":"Không gian quay xe lăn trong dự án làm lối tiếp cận","41–42":"Khoảng trắng trong hội họa tạo hướng chuyển động và chỗ tưởng tượng","43–44":"Rêu nhận và giữ nước trên đá, chuẩn bị chỗ cho cây khác","45–46":"Phân biệt đứt dây và tuột nút, thử lực lặp lại","47–48":"Học biển cảnh báo gắn với lựa chọn hành động theo hoàn cảnh","49–50":"Ghi âm kèm trải nghiệm khác nhau để giữ ký ức tập thể"},
+  "limitations": ["Đây là tự kiểm phần soạn; chưa phải kết quả evals độc lập.","Không tạo hoặc sửa de-nhap.md, không tạo media, không upload hoặc Telegram.","Kiểm máy J1 không thay thế đánh giá độc lập về trùng ý và độ tự nhiên." ]
+}

@@ -1,0 +1,68 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104],
+  "loi": [
+    {
+      "ma_muc": "A8",
+      "cau": 1,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Lượt đầu nói ‘열쇠가 떨어질 뻔했어요’ (suýt rơi, chưa rơi), nhưng lượt cuối lại gọi cùng chùm chìa khóa là ‘떨어진 열쇠’. Không có sự kiện rơi bổ sung giữa hai lượt nên trạng thái chìa khóa thiếu nhất quán. Tranh đúng ② vẫn xác định được từ hành động sửa túi áo mưa.",
+      "sua": "Giữ sự kiện suýt rơi và sửa lượt cuối thành ‘열쇠는 벌써 가방에 넣었어요.’; tranh ④ vẫn sai vì chìa khóa đã ở trong túi xách."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 25,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② ‘펜의 수리 기간을 줄이려면 여러 부품을 미리 모아야 한다’ được gắn D1 (chi tiết đúng nhưng không phải ý chính). Bài không nói người nam dự trữ phụ tùng để rút thời gian; đây là suy luận mới từ chi tiết chờ tìm phụ tùng, không phải chi tiết đúng của bài.",
+      "sua": "Đổi nhãn ② sang D5 và giải thích rằng phương án lấy chi tiết phụ tùng/thời gian để suy ra một nguyên tắc tăng tốc không được người nam nêu."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 26,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② ‘부품의 모양보다 수리 속도를 우선하고 있다’ được gắn C8, nhưng nó đảo ưu tiên/quan điểm của người nam, không đảo thứ tự sự kiện hay quan hệ nguyên nhân–kết quả theo định nghĩa C8.",
+      "sua": "Đổi nhãn ② thành C3: trái nội dung, vì người nam chấp nhận mất thời gian để tôn trọng ý nghĩa và lựa chọn của chủ bút."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 29,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ③ ‘동물이 먹는 사료를 연구하는 사람’ gắn B2, với lý do biến việc khen thưởng thành nghiên cứu thức ăn. Đoạn nghe chỉ nói ‘잘하면 칭찬하죠’, không nêu 사료 hay việc dùng thức ăn làm phần thưởng; vì vậy đây không phải lấy một từ phụ trong nội dung.",
+      "sua": "Đổi nhãn sang B1: cùng lĩnh vực nghề liên quan động vật nhưng không khớp hoạt động huấn luyện được mô tả."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 71,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ② ‘포장의 색이 바뀌어서’ được gắn F5 (từ có trong đoạn nhưng không hợp chỗ trống), trong khi đoạn không nhắc bao bì hoặc màu sắc. Nó sai vì đưa vào nguyên nhân ngoài thí nghiệm âm thanh, không vì dùng lại một từ của đoạn sai vị trí.",
+      "sua": "Đổi nhãn ② sang F1 và nêu rõ phương án đúng hình thức nhưng sai nghĩa/nguyên nhân theo thiết kế thí nghiệm."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 72,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ④ ‘잘게 잘라 통에 넣는다’ gắn F5, nhưng hành động cắt nhỏ không xuất hiện trong đoạn; chỉ ‘통에 넣어야 한다’ xuất hiện trong hướng dẫn cho trường hợp đã rửa. Cơ chế chính là lấy phần cất trong hộp có thật rồi thêm hành động cắt không được căn cứ, không phải một từ trong đoạn đặt sai vị trí.",
+      "sua": "Gắn F7 và giải thích rằng phần cho vào hộp có thể hợp việc bảo quản nhưng toàn phương án không đáp ứng mạch chưa ăn ngay thì chưa rửa ở câu sau."
+    },
+    {
+      "ma_muc": "E1",
+      "cau": 82,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ghép đáp án ② tạo ‘이렇게 눈의 위치를 바꾸면서 눈의 위치를 바꿔 살피는 것이 거리 판단에 도움이 된다.’ Hai vế lặp ngay cùng thao tác đổi vị trí mắt khiến câu kết gượng, dù nghĩa và đáp án vẫn rõ.",
+      "sua": "Giữ khung ‘이렇게 눈의 위치를 바꾸면서’ và đổi riêng đáp án ② thành ‘물체가 움직여 보이는 정도를 비교하는 것이’, hoặc rút phần cố định trước chỗ trống thành ‘이처럼’."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 82,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ① ‘물체의 실제 무게를 알아내는 것이’ gắn F5. Đoạn nói 크기 và 거리, không nói 무게; sự liên tưởng từ kích thước sang trọng lượng không phải từ đã có trong đoạn được đặt sai chỗ trống.",
+      "sua": "Đổi nhãn ① sang F1: thao tác có hình thức phù hợp nhưng không giúp khai thác dấu hiệu chuyển động được mô tả."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 85,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ③ ‘종이를 접은 횟수를 세어야 한다’ gắn F5 chỉ vì có 종이. Nội dung mang nghĩa quyết định ‘접은 횟수’ không được đoạn nhắc tới; phương án thêm biến không liên quan, chứ không dùng lại một ý trong đoạn sai vị trí.",
+      "sua": "Đổi nhãn sang F1 và giải thích số lần gấp giấy không phải một trong các điều kiện gây đau mà đoạn cung cấp."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+# Báo cáo cấu trúc: PBT-T2-0018
+
+Số câu đọc được: 104/104.
+
+## Lỗi
+
+(không có)
+
+## Ghi chú
+
+- câu 64 (Đọc 10): mức khó khung 'vừa', độ dài 19 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 77 (Đọc 23): mức khó khung 'khó', độ dài 278 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 98 (Đọc 44): mức khó khung 'vừa', độ dài 273 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 3: 1/1 từ vượt trần cho phép: 나들이(ngoài kho)
+- câu 10: 1/2 từ vượt trần cho phép: 교무실(ngoài kho)
+- câu 14: 1/4 từ vượt trần cho phép: 휠체어(ngoài kho)
+- câu 16: 1/4 từ vượt trần cho phép: 안장(ngoài kho)
+- câu 23: 1/2 từ vượt trần cho phép: 빨리다(ngoài kho)
+- câu 24: 1/2 từ vượt trần cho phép: 빨리다(ngoài kho)
+- câu 29: 3/4 từ vượt trần cho phép: 비스듬히(ngoài kho), 시들다(ngoài kho), 줄기(ngoài kho)
+- câu 30: 3/4 từ vượt trần cho phép: 비스듬히(ngoài kho), 시들다(ngoài kho), 줄기(ngoài kho)
+- câu 35: 3/7 từ vượt trần cho phép: 배움터(ngoài kho), 버티다(ngoài kho), 이곳(ngoài kho)
+- câu 36: 3/7 từ vượt trần cho phép: 배움터(ngoài kho), 버티다(ngoài kho), 이곳(ngoài kho)
+- câu 39: 2/7 từ vượt trần cho phép: 두드리다(ngoài kho), 저희(ngoài kho)
+- câu 40: 2/7 từ vượt trần cho phép: 두드리다(ngoài kho), 저희(ngoài kho)
+- câu 41: 2/5 từ vượt trần cho phép: 몸체(ngoài kho), 센서(ngoài kho)
+- câu 42: 2/5 từ vượt trần cho phép: 몸체(ngoài kho), 센서(ngoài kho)
+- câu 43: 2/8 từ vượt trần cho phép: 쓸모없다(ngoài kho), 이끼(ngoài kho)
+- câu 44: 2/8 từ vượt trần cho phép: 쓸모없다(ngoài kho), 이끼(ngoài kho)
+- câu 45: 4/5 từ vượt trần cho phép: 가도(ngoài kho), 벼루(ngoài kho), 원근법(ngoài kho), 책가도(ngoài kho)
+- câu 46: 4/5 từ vượt trần cho phép: 가도(ngoài kho), 벼루(ngoài kho), 원근법(ngoài kho), 책가도(ngoài kho)
+- câu 49: 1/10 từ vượt trần cho phép: 초록(ngoài kho)
+- câu 50: 1/10 từ vượt trần cho phép: 초록(ngoài kho)
+- câu 64 (Đọc 10): 1/2 từ vượt trần cho phép: 캠핑(ngoài kho)
+- câu 69 (Đọc 15): 1/4 từ vượt trần cho phép: 절임(ngoài kho)
+- câu 70 (Đọc 16): 1/4 từ vượt trần cho phép: 우체통(ngoài kho)
+- câu 77 (Đọc 23): 1/6 từ vượt trần cho phép: 벚꽃(ngoài kho)
+- câu 78 (Đọc 24): 1/6 từ vượt trần cho phép: 벚꽃(ngoài kho)
+- câu 80 (Đọc 26): 1/3 từ vượt trần cho phép: 메우다(ngoài kho)
+- câu 81 (Đọc 27): 1/3 từ vượt trần cho phép: 빈터(ngoài kho)
+- câu 84 (Đọc 30): 2/6 từ vượt trần cho phép: 선명(ngoài kho), 얽매이다(ngoài kho)
+- câu 86 (Đọc 32): 1/8 từ vượt trần cho phép: 가도(ngoài kho)
+- câu 87 (Đọc 33): 1/8 từ vượt trần cho phép: 줄기(ngoài kho)
+- câu 88 (Đọc 34): 7/8 từ vượt trần cho phép: 낙엽(ngoài kho), 땅속(ngoài kho), 머금다(ngoài kho), 스펀지(ngoài kho), 쓸리다(ngoài kho), 아랫마을(ngoài kho), 흘러내리다(ngoài kho)
+- câu 89 (Đọc 35): 2/5 từ vượt trần cho phép: 거창(ngoài kho), 두드리다(ngoài kho)
+- câu 90 (Đọc 36): 2/5 từ vượt trần cho phép: 가벼워지다(ngoài kho), 버티다(ngoài kho)
+- câu 91 (Đọc 37): 1/5 từ vượt trần cho phép: 되풀이(ngoài kho)
+- câu 93 (Đọc 39): 1/6 từ vượt trần cho phép: 눈금(ngoài kho)
+- câu 94 (Đọc 40): 1/6 từ vượt trần cho phép: 하인(ngoài kho)
+- câu 96 (Đọc 42): 4/24 từ vượt trần cho phép: 꼬깃꼬깃(ngoài kho), 이거(ngoài kho), 채다(ngoài kho), 퉁명(ngoài kho)
+- câu 97 (Đọc 43): 4/24 từ vượt trần cho phép: 꼬깃꼬깃(ngoài kho), 이거(ngoài kho), 채다(ngoài kho), 퉁명(ngoài kho)
+- câu 100 (Đọc 46): 1/12 từ vượt trần cho phép: 옥상(ngoài kho)
+- câu 101 (Đọc 47): 1/12 từ vượt trần cho phép: 옥상(ngoài kho)

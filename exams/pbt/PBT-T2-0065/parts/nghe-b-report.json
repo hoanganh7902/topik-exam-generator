@@ -1,0 +1,34 @@
+{
+  "part": "nghe-b",
+  "da_soan": {"ma_de": "PBT-T2-0065", "cau": "31–50", "so_cau": 20, "so_nhom": 10, "thoi_diem": "2026-12-12T06:46:37+07:00"},
+  "checks": {
+    "tung_nhom": "Đã chạy scheduled_runner.py part-check ngay sau mỗi nhóm; sửa lỗi rồi kiểm lại trước nhóm tiếp theo. Cả 10 nhóm đều 0 lỗi.",
+    "final": "scheduled_runner.py part-check PBT-T2-0065 nghe-b --final: exit 0; cấu trúc 0 lỗi, 16 ghi chú; ngữ pháp 0 CHẶN, 4 CẢNH BÁO; J1 0 cặp nghi ngờ trên 57 đề, gồm 3 đề đang soạn song song.",
+    "do_dai": "Mọi đoạn nghe nằm trong khoảng chuẩn và đúng nhánh độ dài mục tiêu của khung; không còn ghi chú lệch độ dài.",
+    "tu_vung": "Phương án không còn từ vượt trần. Ghi chú nội dung: 33–34 처마 (được định nghĩa); 35–36 물통, 이곳; 37–38 깎이다, 조금씩; 39–40 요령, 저희; 41–42 단서; 45–46 굵기; 47–48 공구, 그곳, 반기다; 49–50 증언. Mỗi nhóm đều dưới hoặc bằng hạn mức.",
+    "grammar_warnings": [
+      {"cau": "39–40", "mau": "었+던+분", "quyet_dinh": "Giữ để duyệt độc lập", "ly_do": "찍었던 분들의 필름 là định ngữ hồi tưởng về người từng quay phim gia đình; thì quá khứ phù hợp bối cảnh phim cũ."},
+      {"cau": "50", "mau": "ᆫ다며", "quyet_dinh": "Giữ để duyệt độc lập", "ly_do": "신뢰해야 한다며 dẫn lại lập trường giả định trong nhiễu; không phải lỗi kết hợp trợ từ."},
+      {"cau": "50", "mau": "려+하", "quyet_dinh": "Giữ để duyệt độc lập", "ly_do": "이해하려 하고 있다 diễn đạt chủ đích tiếp cận giá trị lời kể; phù hợp câu hỏi thái độ."}
+    ],
+    "tu_giai": "Đã đối chiếu từng phương án với bài nghe và ghi lý do sai riêng cho ba nhiễu mỗi câu; câu 39 chỉ phương án ① nối đúng lời báo trước về kiểm tra trạng thái phim. Không có câu sắp xếp/chèn/điền trong phần này.",
+    "nguon_va_nhan": "Đúng 4/1/1/2/2/1/1/1/2/1 lượt thoại theo nhóm; có giới thiệu đúng loại nguồn cho 37–48; mỗi VOICE có fence riêng, đủ khoảng câu; đáp án và mức khó khớp khung."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31–32": "Tranh luận giữ lựa chọn giấy khi thay cách nhận lại đồ ký gửi bằng mã điện thoại",
+    "33–34": "Bài giảng sự đổi vai trò của mái hiên từ bảo vệ tường tới ngăn nắng",
+    "35–36": "Phát biểu chào mừng cuộc thi gấp thuyền, nhấn mạnh trao đổi cách làm",
+    "37–38": "Chương trình giáo dưỡng diễn giải vân đá bằng dấu vết mài mòn và bối cảnh",
+    "39–40": "Đối thoại về dự án giữ phim gia đình gốc sau số hóa",
+    "41–42": "Bài giảng sự thiếu thông tin xung quanh khi ước lượng khoảng cách lúc tối",
+    "43–44": "Phim tài liệu ghi nhận thời điểm côn trùng xuất hiện để đọc biến đổi mùa",
+    "45–46": "Bài giảng ánh xạ đặc tính âm thanh vào vị trí và nét vẽ",
+    "47–48": "Đối thoại quản lý công cụ và hiển thị trạng thái mạng lưới trạm sửa xe đạp",
+    "49–50": "Bài giảng giá trị khác biệt giữa lời kể nhân chứng và bối cảnh trải nghiệm"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn; chưa có giải mù, đọc nội dung hay duyệt bản ngữ độc lập.",
+    "Không tạo media, chạy evals, gộp de-nhap, upload Miwiz hoặc gửi Telegram."
+  ]
+}

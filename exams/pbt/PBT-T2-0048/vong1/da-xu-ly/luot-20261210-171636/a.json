@@ -1,0 +1,779 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "loi": [
+    {
+      "ma_muc": "A10",
+      "cau": 29,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Đáp án ② gọi «돌 전시 자료», nhưng lời nghe chỉ nói «조각들», bề mặt, cân nặng và hồ sơ; chất liệu đá chưa được xác nhận. Các nhiễu khác loại trừ được nhưng đáp án chứa dữ kiện thêm.",
+      "sua": "Nêu «이 돌 조각들을 보며» ở câu mở đầu, hoặc bỏ 돌 trong phương án ②."
+    },
+    {
+      "ma_muc": "A10",
+      "cau": 44,
+      "muc": "CHẶN",
+      "mo_ta": "Lời nghe «안전 상태를 확인하고 특징을 남기기로 했습니다» chỉ xác nhận đã quyết định. Đáp án ③ «안전 상태를 확인했다» lại khẳng định đã thực hiện; không lựa chọn nào hoàn toàn được lời nghe xác nhận.",
+      "sua": "Đổi ③ thành «작업장 정비에서는 안전 상태를 확인하고 의자의 특징을 남기기로 했다.»"
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «그럼», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «기준», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «따라», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «물건», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «설명», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «의자», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «재료», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «전시», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «정원», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «조건», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «체험», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «함께», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «흔적», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «이동», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2. Với phần Đọc ngoài phân công 1–54, chỉ chấp nhận cảnh báo thống kê cấp đề này, không khẳng định đã thẩm định nội dung các câu Đọc."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «이용», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2. Với phần Đọc ngoài phân công 1–54, chỉ chấp nhận cảnh báo thống kê cấp đề này, không khẳng định đã thẩm định nội dung các câu Đọc."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «정보», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2. Với phần Đọc ngoài phân công 1–54, chỉ chấp nhận cảnh báo thống kê cấp đề này, không khẳng định đã thẩm định nội dung các câu Đọc."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «필요한», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2. Với phần Đọc ngoài phân công 1–54, chỉ chấp nhận cảnh báo thống kê cấp đề này, không khẳng định đã thẩm định nội dung các câu Đọc."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ở cảnh báo «함께», số lần lặp tự nó không chứng minh lộ đáp án: đây là từ chức năng hoặc từ chủ đề thông dụng, không phải cấu trúc chỉ xuất hiện ở đáp án đúng. Không cần thay từ chỉ để đạt ngưỡng đếm 2. Với phần Đọc ngoài phân công 1–54, chỉ chấp nhận cảnh báo thống kê cấp đề này, không khẳng định đã thẩm định nội dung các câu Đọc."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": null,
+      "quyet_dinh": "sửa",
+      "ly_do": "[Nghe] đáp án đúng là phương án dài nhất ở 30/49 câu (61%). Tỷ lệ tập trung này tạo mẹo chọn phương án dài nhất ở cấp đề. Cần rút gọn các đáp án tóm tắt và bổ sung chi tiết hợp lý cho một phần nhiễu, rồi kiểm lại tính duy nhất; không chỉ thay từ tuyệt đối máy móc. Với phần Đọc chỉ quyết vấn đề thống kê được gói cung cấp, để người duyệt Đọc xác định câu sửa."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": null,
+      "quyet_dinh": "sửa",
+      "ly_do": "[Đọc] đáp án đúng là phương án dài nhất ở 22/43 câu (51%). Tỷ lệ tập trung này tạo mẹo chọn phương án dài nhất ở cấp đề. Cần rút gọn các đáp án tóm tắt và bổ sung chi tiết hợp lý cho một phần nhiễu, rồi kiểm lại tính duy nhất; không chỉ thay từ tuyệt đối máy móc. Với phần Đọc chỉ quyết vấn đề thống kê được gói cung cấp, để người duyệt Đọc xác định câu sửa."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 2,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ chăn vào giỏ, gối giữ trên sofa; phương án ③ đưa cả gối vào giỏ trái yêu cầu, nên 모두 có chức năng phân biệt nội dung. từ tuyệt đối '모두' ở phương án ③: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 3,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Các số 20/30/50 phân biệt được từng bảng, không có bảng đúng thứ hai. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 4,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ lời mừng vì tài liệu hữu ích đáp lại việc đã nhận sách. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 5,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nữ chỉ rảnh chiều; hủy hẹn sáng, chụp năm ngoái và đuổi đi đều không được dẫn nhập. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 5,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nữ chỉ rảnh chiều; hủy hẹn sáng, chụp năm ngoái và đuổi đi đều không được dẫn nhập. từ tuyệt đối '모두' ở phương án ②: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 6,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Buộc lại đầu dây đáp ứng lời khuyên; mượn túi, bán vải và bịt lỗ không phải việc được nói tới. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 7,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đóng cửa bật quạt đáp lại lo bụi; các lựa chọn khác không giải quyết lý do đó. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nhờ báo lúc tranh thẳng phù hợp việc phối hợp chỉnh tranh; bán tranh, xây tường và cấm xuống không có căn cứ. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nhờ báo lúc tranh thẳng phù hợp việc phối hợp chỉnh tranh; bán tranh, xây tường và cấm xuống không có căn cứ. từ tuyệt đối '모두' ở phương án ①: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nữ kiểm số/tên trước; rửa đã làm, chuyển do nam làm, xóa danh sách trái nhiệm vụ. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 10,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«그늘이 드는 쪽» là định ngữ hiện tại + danh từ chỉ phía, dùng thông thường, phù hợp TOPIK II cấp 3–6."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 10,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nữ chụp bóng chiều; không cất kho, trả ghế hay chuyển chậu thay nam. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chọn vải còn tốt; không cắt thêm, không đổi phí, phần thiếu do nam bổ sung. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 12,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Kiểm ngày trong khi chờ máy; không sao chép ngay, hủy đăng ký hay mang máy. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«가져오실 분» ghép kính ngữ -시- và định ngữ -(으)ㄹ với 분, đúng khi hướng dẫn người tham gia, trong trần cấp 3–6."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Người chưa có vải được dùng vải lớp; không đòi kinh nghiệm, vải dày hay trả phí hai lần. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Người chưa có vải được dùng vải lớp; không đòi kinh nghiệm, vải dày hay trả phí hai lần. từ tuyệt đối '반드시' ở phương án ②: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Lớp giữ giờ và chuyển trong nhà; không đóng một tháng, cấm cả người chăm cây hay hủy lớp. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Lớp giữ giờ và chuyển trong nhà; không đóng một tháng, cấm cả người chăm cây hay hủy lớp. từ tuyệt đối '모두' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 15,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nhãn mới thêm nơi phát hiện và đặc điểm; không bỏ tên, bỏ câu hỏi hay bắt học thuộc. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 15,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nhãn mới thêm nơi phát hiện và đặc điểm; không bỏ tên, bỏ câu hỏi hay bắt học thuộc. từ tuyệt đối '전혀' ở phương án ③: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 16,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Vai hướng dẫn thay đổi theo công việc; không cố định người già, cấm thanh niên hay chỉ coi tốc độ. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 16,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Vai hướng dẫn thay đổi theo công việc; không cố định người già, cấm thanh niên hay chỉ coi tốc độ. từ tuyệt đối '항상' ở phương án ①: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«놓을지도 봐야» là câu hỏi gián tiếp -(으)ㄹ지; «그늘이 없는 쪽» là định ngữ + 쪽. Cả hai đều bình thường ở trình độ trung cấp, không vượt cấp 6."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«놓을지도 봐야» là câu hỏi gián tiếp -(으)ㄹ지; «그늘이 없는 쪽» là định ngữ + 쪽. Cả hai đều bình thường ở trình độ trung cấp, không vượt cấp 6."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đặt ghế theo nơi thực sự ngồi được; ba nhiễu tuyệt đối hóa số lượng hoặc phủ nhận vị trí. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đặt ghế theo nơi thực sự ngồi được; ba nhiễu tuyệt đối hóa số lượng hoặc phủ nhận vị trí. từ tuyệt đối '전혀' ở phương án ③: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 18,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nêu lý do bảo vệ và bản sao thay thế; không bỏ lý do, cho sờ mọi vật hay phủ nhận tò mò. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 18,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nêu lý do bảo vệ và bản sao thay thế; không bỏ lý do, cho sờ mọi vật hay phủ nhận tò mò. từ tuyệt đối '모두' ở phương án ③: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 19,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phân vải theo tiêu chí sử dụng; không cấm xem màu, đồng nhất công dụng hay coi khó tìm là tốt. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 19,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phân vải theo tiêu chí sử dụng; không cấm xem màu, đồng nhất công dụng hay coi khó tìm là tốt. từ tuyệt đối '항상' ở phương án ③: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 20,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Xác nhận kỳ vọng khác nhau; không đồng nhất kỳ vọng, bỏ qua kỳ vọng hay đòi đáp ứng tuyệt đối. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 20,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Xác nhận kỳ vọng khác nhau; không đồng nhất kỳ vọng, bỏ qua kỳ vọng hay đòi đáp ứng tuyệt đối. từ tuyệt đối '전혀' ở phương án ②: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 20,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Xác nhận kỳ vọng khác nhau; không đồng nhất kỳ vọng, bỏ qua kỳ vọng hay đòi đáp ứng tuyệt đối. từ tuyệt đối '반드시' ở phương án ①: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 21,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Giữ liên kết logic dù viết ngắn; không bỏ liên kết, thêm từ khó hay phủ nhận quan sát trẻ đọc. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 22,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nữ đã rút ngắn câu; không nối dài, trẻ học thuộc hay xóa hết nhân quả. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 22,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nữ đã rút ngắn câu; không nối dài, trẻ học thuộc hay xóa hết nhân quả. từ tuyệt đối '모두' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 22,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 23,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nam hỏi điều kiện trước đăng ký; không báo hỏng, thương lượng xây dựng hay tính tiền ăn. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 24,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cấm nấu bằng lửa; phòng trong nhà đặt riêng, bàn không chắn lối, rác tự mang đi. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 24,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cấm nấu bằng lửa; phòng trong nhà đặt riêng, bàn không chắn lối, rác tự mang đi. từ tuyệt đối '모두' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 24,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«쓰던 분» dùng -던 hồi tưởng thói quen đã dùng; 분 kính trọng người kể, đúng ngữ cảnh và hợp trung cấp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Kinh nghiệm dùng có nguồn giúp hiểu vật; không đủ một người để khái quát, vứt dấu mòn hay tách lời kể khỏi vật. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đoạn chung «실제로 쓰던 분» dùng định ngữ hồi tưởng -던 + 분 kính trọng, phù hợp cấp 3–6."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Giữ nguồn người kể; không bỏ vật, khẳng định một kinh nghiệm duy nhất hay chưa hỏi nguyên nhân mòn. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 27,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trưng bày theo cách làm và hợp tác; không xóa tên, loại người già hay sửa tuổi. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 27,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trưng bày theo cách làm và hợp tác; không xóa tên, loại người già hay sửa tuổi. từ tuyệt đối '모두' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Giữ tên tác giả; không bán hết, đồng nhất tác phẩm hay chỉ chọn người già. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Giữ tên tác giả; không bán hết, đồng nhất tác phẩm hay chỉ chọn người già. từ tuyệt đối '모두' ở phương án ①,②: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 29,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chỉ nghề quản lý hiện vật phù hợp so sánh bề mặt, cân nặng và hồ sơ; ba nghề còn lại không được nói tới. Riêng chất liệu 돌 thiếu xác nhận, ghi riêng A10. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Không chỉ chọn màu đẹp; không nói nguồn không quan trọng, hình giống chắc cùng loại hay xóa số. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Không chỉ chọn màu đẹp; không nói nguồn không quan trọng, hình giống chắc cùng loại hay xóa số. từ tuyệt đối '반드시' ở phương án ②: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Bảo vệ và giữ dấu thời gian; không bắt khôi phục màu, bỏ bảo vệ hay vứt đồ cũ. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Bảo vệ và giữ dấu thời gian; không bắt khôi phục màu, bỏ bảo vệ hay vứt đồ cũ. từ tuyệt đối '항상' ở phương án ②: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Bảo vệ và giữ dấu thời gian; không bắt khôi phục màu, bỏ bảo vệ hay vứt đồ cũ. từ tuyệt đối '모두' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nam thừa nhận lo ngại rồi phân biệt bảo vệ với phục hồi; không chỉ trích, né kết luận hay đổi hết ý. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nam thừa nhận lo ngại rồi phân biệt bảo vệ với phục hồi; không chỉ trích, né kết luận hay đổi hết ý. từ tuyệt đối '모두' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 33,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Vai trò mùi và lưu ý quan sát; không giá nước hoa, xếp tên hoa hay diệt hết côn trùng. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 33,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Vai trò mùi và lưu ý quan sát; không giá nước hoa, xếp tên hoa hay diệt hết côn trùng. từ tuyệt đối '모두' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mùi thay đổi theo điều kiện/thời điểm; không chỉ ở hoa, không hái nhiều lá, không bất biến. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mùi thay đổi theo điều kiện/thời điểm; không chỉ ở hoa, không hái nhiều lá, không bất biến. từ tuyệt đối '반드시' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 35,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Hướng dẫn quy tắc và trải nghiệm khai trương; không giá bán, xin lỗi đóng cửa hay tuyển dụng. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 36,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trả dụng cụ về quầy; không tự chuyển chậu, cố định địa điểm hay cho trẻ chạy lối đi. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 36,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trả dụng cụ về quầy; không tự chuyển chậu, cố định địa điểm hay cho trẻ chạy lối đi. từ tuyệt đối '절대' ở phương án ③: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 36,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 37,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chăm theo tính chất vải; không đồng nhất cùng màu, chỉ phơi nắng hay bỏ nhãn. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 37,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chăm theo tính chất vải; không đồng nhất cùng màu, chỉ phơi nắng hay bỏ nhãn. từ tuyệt đối '반드시' ở phương án ①: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 38,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cùng màu có thể hút nước/khô khác nhau; không gấp ướt lâu, luôn khô tức thì trong râm hay thiếu hướng dẫn phơi. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 38,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cùng màu có thể hút nước/khô khác nhau; không gấp ướt lâu, luôn khô tức thì trong râm hay thiếu hướng dẫn phơi. từ tuyệt đối '전혀' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 38,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 39,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Lời mở đầu nhắc khảo sát vườn đô thị; không có quy tắc tưới đồng nhất, thông báo mọi cây chết hay bỏ hồ sơ. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 40,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Có vườn tắc thoát nước; không tưới vô điều kiện, phủ nhận gió hay tác dụng hồ sơ. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 40,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Có vườn tắc thoát nước; không tưới vô điều kiện, phủ nhận gió hay tác dụng hồ sơ. từ tuyệt đối '무조건' ở phương án ①: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 40,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 41,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So sánh cần điều kiện/tiêu chí; không bất biến dưới mọi ánh sáng, kết tội ngay hay loại mọi kinh nghiệm. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 41,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "So sánh cần điều kiện/tiêu chí; không bất biến dưới mọi ánh sáng, kết tội ngay hay loại mọi kinh nghiệm. từ tuyệt đối '반드시' ở phương án ①: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 42,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cùng ánh sáng làm tiêu chí rõ; không bỏ hồ sơ hay so ở hai nơi sáng tối. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 42,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 43,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ghế thay đổi theo cơ thể/công việc; không cùng chiều cao, vô nghĩa hay chỉ đo hình. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 44,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba nhiễu đều trái đoạn: không kéo chân đồng nhất, người làm biết nguyên nhân, nhóm có ghi dấu sửa. Tuy nhiên đáp án ③ đổi quyết định thành việc đã làm, ghi A10 riêng. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 44,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba nhiễu đều trái đoạn: không kéo chân đồng nhất, người làm biết nguyên nhân, nhóm có ghi dấu sửa. Tuy nhiên đáp án ③ đổi quyết định thành việc đã làm, ghi A10 riêng. từ tuyệt đối '모두' ở phương án ④: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 44,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Ba nhiễu đều trái đoạn: không kéo chân đồng nhất, người làm biết nguyên nhân, nhóm có ghi dấu sửa. Tuy nhiên đáp án ③ đổi quyết định thành việc đã làm, ghi A10 riêng. từ tuyệt đối '전혀' ở phương án ②: dấu tuyệt đối làm nhiễu dễ hơn nhưng sai do đối chiếu nội dung; chưa phải một đáp án thứ hai hay sai ngữ pháp."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 45,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Vật lạ với người nghe cần giải thích thêm; không mọi thế hệ giống nhau, bỏ ý chính hay chỉ theo kinh nghiệm diễn giả. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 45,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 46,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đưa giới hạn quan niệm bằng ví dụ rồi đề xuất cách chọn; không số liệu, công kích hay trình tự ngày. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 47,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nam kiểm sự tiếp nối quan hệ; không chỉ người già dạy, chỉ đếm vật hay bỏ lời kể. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 47,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 48,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«확인하려 한다» dùng -(으)려 하다 biểu thị ý định, ngữ pháp trung cấp quen thuộc, không vượt trần TOPIK II."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 48,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Nam thừa nhận giới hạn một sự kiện và theo dõi quá trình; không xác nhận tuyệt đối, bi quan hay làm người hỏi xấu hổ. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Mòn có thể do cọ khi lưu kho; không chắc một cách dùng, bỏ chứng cứ khác hay đồng nhất quan sát/diễn giải. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "«들은 내용과 같은 것을 고르십시오.» là câu lệnh chuẩn, mục 7 yêu cầu giữ nguyên; không phải sao chép nội dung hội thoại. Thay câu lệnh sẽ trái quy định."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Khuyên cân nhắc chứng cứ khác; không giữ cách hiểu bất chấp chứng cứ, phủ nhận mọi ký ức hay chỉ so giá. Việc cùng nhãn chiến lược không tạo lỗi nghĩa; theo hiệu chỉnh, không đòi đổi nhãn hay tăng khó."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

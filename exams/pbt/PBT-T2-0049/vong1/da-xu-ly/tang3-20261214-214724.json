@@ -1,0 +1,36 @@
+{
+ "da_kiem": [
+  27,
+  28,
+  34,
+  65,
+  96,
+  97
+ ],
+ "loi": [],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi bị báo trùng là câu lệnh chuẩn ‘들은 내용과 같은 것을 고르십시오.’; đây là công thức yêu cầu chọn nội dung phù hợp, không phải lời thoại hay tình huống sao chép. Quy tắc yêu cầu giữ nguyên câu lệnh. Hội thoại thu dây bằng nút bấm và bốn phương án đủ dữ kiện, chỉ ① đúng. / `들은 내용과 같은 것을 고르십시오.` là câu lệnh cố định, phổ biến của dạng nghe TOPIK chứ không phải nội dung tình huống được chép lại. Đoạn thoại, dữ kiện và các phương án của câu 28 đều riêng, tự nhiên và cho đáp án duy nhất."
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ‘모두’ trong ① không tự khiến phương án sai; phải đối chiếu với lời nghe ‘크기가 같은 벽돌들이 발견됐는데’ mới xác định phát biểu kích thước đều khác nhau là trái nội dung. Từ này có chức năng định lượng rõ và không tạo đáp án thứ hai. ② được xác nhận trực tiếp bởi việc so sánh thành phần đất; ③ và ④ biến điều chưa xác định thành kết luận. / Phương án ① dùng `모두` nhưng sai rõ theo dữ kiện `크기가 같은 벽돌들이 발견됐다`; từ tuyệt đối này không tự làm lộ đáp án vì ③ và ④ cũng dùng các khẳng định chắc chắn `확정되었다`, `밝혀졌다` trái trực tiếp với lời đọc."
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phần trùng chỉ là câu lệnh chuẩn ‘들은 내용과 같은 것을 고르십시오.’, không đủ cơ sở kết luận sao chép nội dung. Không cần đổi câu lệnh. Đoạn nghiên cứu dấu vết trên gạch cùng các lựa chọn có nghĩa nhất quán và đáp án ② duy nhất. / `들은 내용과 같은 것을 고르십시오.` là câu lệnh chuẩn của dạng bài, không phải phần nội dung kiểm tra được sao chép. Lời đọc về dấu vết trên gạch và bốn phương án có nội dung riêng; đáp án ② có căn cứ trực tiếp và duy nhất."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-14",
+  "ket_luan": "đạt"
+ }
+}

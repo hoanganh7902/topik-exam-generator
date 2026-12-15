@@ -1,0 +1,48 @@
+{
+  "part": "nghe-a",
+  "da_soan": "Câu 1–30 (10 nhóm: 1–3, 4–8, 9–12, 13–16, 17–20, 21–22, 23–24, 25–26, 27–28, 29–30), khớp điểm, mức khó, đáp án và dải độ dài của khung.tsv",
+  "checks": {
+    "b5_check_structure nghe:1-30": "0 lỗi, 3 ghi chú (từ ngoài kho trong giới hạn cho phép: 망원경 câu 2, 앨범 câu 13, 가려지다 câu 15); đáp án, điểm, độ dài trong dải design-guide",
+    "b5_check_extra": "0 CHẶN thuộc phần này; CHẶN C6 chỉ do thiếu câu 31–50 (phần khác); 5 cảnh báo J3 do câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오 bắt buộc nguyên văn; đã sửa D6, B4 và G5 (số lượt thoại)",
+    "b5_check_grammar": "0 CHẶN, 0 cảnh báo",
+    "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ J1 (ngưỡng 0.45, so với 54 đề, gồm 6 đề đang soạn song song)",
+    "b5_check_mo_ho": "không áp dụng (phần Nghe A không có câu sắp xếp/chèn)",
+    "do_dai": "đếm bằng b5_check_structure (dải khung và design-guide), điều chỉnh qua nhiều vòng cho tới 0 lỗi"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "quầy mượn trả sách thư viện trường, gửi ba lô (tranh)",
+    "2": "dựng kính thiên văn trên sân thượng buổi quan sát sao (tranh)",
+    "3": "số ngày nắng nóng của thành phố trong bốn năm (đồ thị cột)",
+    "4": "xin lỗi nộp báo cáo câu lạc bộ muộn",
+    "5": "nhờ phụ trách ánh sáng cho buổi diễn nhưng trùng giờ tập",
+    "6": "đại hội thể thao gặp mưa, chờ dự báo",
+    "7": "tài liệu cũ chỉ đọc tại phòng đọc, xin sao chép",
+    "8": "an ủi vì điểm thi thấp",
+    "9": "chọn sách cho câu lạc bộ đọc sách bằng bỏ phiếu",
+    "10": "mượn ghế cho vở kịch của câu lạc bộ",
+    "11": "chọn vị trí lắp nhiệt kế ngoài sân trường",
+    "12": "áp phích cuộc thi hợp xướng",
+    "13": "lịch chụp ảnh album tốt nghiệp",
+    "14": "thông báo tuần tư vấn phụ huynh",
+    "15": "tin nguyệt thực",
+    "16": "phỏng vấn giáo viên phụ trách phát thanh trường",
+    "17": "chọn câu lạc bộ theo sở thích hay theo lợi ích tuyển dụng",
+    "18": "chiến dịch dùng cốc cá nhân ở trường",
+    "19": "đọc ngắn mỗi ngày hay đọc dồn cuối tuần",
+    "20": "phỏng vấn nhà thiên văn nghiệp dư",
+    "21-22": "giới hạn nhiệt độ điều hòa lớp học",
+    "23-24": "gọi điện đổi ngày xem kịch",
+    "25-26": "phỏng vấn đạo diễn vở kịch khán giả tham gia",
+    "27-28": "đề xuất chia giờ dùng phòng câu lạc bộ",
+    "29-30": "phỏng vấn giáo viên thư viện trường (hỏi nghề)"
+  },
+  "limitations": [
+    "Chưa có evals, chưa nghe lại audio, chưa kiểm tranh/đồ thị thực tế; thứ tự tệp tranh a1–a4 và g1–g4 khớp đáp án trong bản nháp nhưng chưa kiểm bằng hình.",
+    "Từ ngoài kho giáo trình trong lời thoại (ghi chú B3): 가려지다, 망원경, 밤하늘, 별자리, 성적표, 앨범, 온도계, 접이식, 체육복, 학생회실; không có từ ngoài kho nằm ở phương án đáp án.",
+    "Câu 9 dùng tên hư cấu 민수. Câu 2 là câu duy nhất có nhiều chi tiết tranh (vị trí kính, bản đồ, đèn pin), cần kiểm kỹ khi AI vẽ.",
+    "Không chạy b5_check_chu_de (cần đề đã gộp); chủ đề phần này khác nhau từng nhóm theo tự kiểm, chưa đối chiếu với nghe-b và các phần khác.",
+    "Cảnh báo J3 (câu lệnh chép nguyên văn) và CHẶN C6 (thiếu 31–50) là hiệu ứng của câu lệnh chuẩn và của việc chỉ kiểm riêng phần này."
+  ]
+}

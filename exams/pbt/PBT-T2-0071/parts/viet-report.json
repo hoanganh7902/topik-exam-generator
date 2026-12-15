@@ -1,0 +1,36 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "part_check_tung_nhom": {"51": "0 lỗi, 0 ghi chú", "52": "0 lỗi, 0 ghi chú", "53": "0 lỗi, 0 ghi chú", "54": "0 lỗi, 0 ghi chú"},
+    "part_check_final": "0 lỗi, 0 ghi chú",
+    "grammar": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+    "j1": "0 cặp nghi ngờ; ngưỡng 0.45; đối chiếu 63 đề, gồm 3 đề đang soạn song song",
+    "do_dai_mau_ca_dau_cach_va_dau_cau": {"53": 262, "54": 618},
+    "tu_vung": {
+      "phuong_phap": "Kiwi native Python 3.9, đối chiếu từ loại KEEP của b5_check_structure với vocab/vocab_final.tsv; quét toàn bộ nội dung tiếng Hàn của phần Viết, gồm hình, đề và mẫu. Kiểm cấu trúc chuẩn bỏ qua từ vựng phần Viết nên đã thực hiện lượt quét riêng chỉ đọc.",
+      "ngoai_kho": ["완성도", "풀이"],
+      "bang_dan_chung_krdict": [
+        {"tu_tieng_Han": "완성도", "id": "68514", "nghia_id": "1", "nghia_viet": "độ hoàn thiện, độ hoàn hảo; mức độ công việc đạt được về chất lượng", "trinh_do_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=68514", "ngu_canh": "과제의 완성도: chất lượng hoàn thiện bài tập, câu 54", "xu_ly": "Giữ vì đúng nghĩa và có chứng cứ; nằm trong mẫu nghị luận, không phải đáp án điền câu 51–52"},
+        {"tu_tieng_Han": "풀이", "id": "83642", "nghia_id": "2", "nghia_viet": "sự giải, lời giải, bài giải; việc tìm ra kết quả của một bài toán", "trinh_do_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83642", "ngu_canh": "친구에게 풀이 방법을 알려 주다: chia sẻ cách giải bài, câu 54", "xu_ly": "Giữ vì đúng nghĩa và có chứng cứ; không dùng nghĩa 1 giải nghĩa chung"}
+      ],
+      "chua_xac_minh": [],
+      "luu_y": "Cấp sơ/trung/cao KRDICT chỉ để tham khảo, không quy thành cấp TOPIK chính xác. Hai từ vẫn được ghi nhận ngoài kho dự án."
+    },
+    "tu_kiem_noi_dung": "51: vai hỗ trợ phát nước, giới hạn xe buýt buộc hỏi tham gia từ 8 giờ; 52: đối lập đọc nhanh/chậm, kết luận điều chỉnh theo nội dung; 53: đủ sáu số liệu, cho phép nhiều lựa chọn, nguyên nhân gắn riêng ba hoạt động; 54: đủ ưu điểm, nhược điểm, ý kiến có căn cứ, văn xuôi -ㄴ/는다, ba đoạn. Không có phương án/nhiễu/VOICE của phần trắc nghiệm.",
+    "dinh_dang": "Mỗi khối HÌNH có code fence riêng, bảng có Chuỗi trước Số liệu, hai câu 51–52 mỗi chỗ một mẫu và hai biến thể."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư xin làm người phát nước hỗ trợ giải chạy; hỏi đến muộn vì chuyến xe buýt đầu tiên",
+    "52": "Đọc chậm để hiểu liên hệ giữa câu; điều chỉnh tốc độ tùy loại nội dung",
+    "53": "Tỷ lệ ba loại hoạt động tình nguyện năm 2022/2025 và nguyên nhân thay đổi",
+    "54": "Lợi ích và giới hạn của cạnh tranh học tập; đánh giá tiến bộ cá nhân và hợp tác"
+  },
+  "limitations": [
+    "Chỉ soạn parts/viet.md và parts/viet-report.json; chưa gộp đề, chưa evals độc lập, media, PDF hoặc đăng Miwiz.",
+    "Máy kiểm J1 không phát hiện cặp nghi ngờ; đây không thay thế các vai evals độc lập.",
+    "Dạng ba gợi ý câu 54 là ưu điểm/nhược điểm/ý kiến có căn cứ theo lời giao việc; không đọc đề liền trước nên việc đối chiếu dạng giữa hai đề liên tiếp do điều phối xác nhận.",
+    "Lượt gọi đầu kiểm câu 51 từ chối fence có nhãn text; đã đổi về ba backtick thuần, chạy lại đạt."
+  ]
+}

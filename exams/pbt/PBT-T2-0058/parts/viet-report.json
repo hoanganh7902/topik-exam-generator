@@ -1,0 +1,25 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "runner": "scheduled_runner.py part-check PBT-T2-0058 viet",
+    "tung_nhom": {"51-51": "0 lỗi, 0 ghi chú", "52-52": "0 lỗi, 0 ghi chú", "53-53": "0 lỗi, 0 ghi chú", "54-54": "0 lỗi, 0 ghi chú"},
+    "final": "0 lỗi cấu trúc, 0 CHẶN ngữ pháp, 0 CẢNH BÁO, 0 ghi chú; J1: 0 cặp nghi ngờ với 50 đề (3 đề đang soạn song song)",
+    "do_dai_mau": {"53": 242, "54": 634, "quy_uoc": "Tính cả dấu cách/dấu câu, bỏ xuống dòng như b5_check_structure.py"},
+    "tu_ra": "51–52: mỗi chỗ một câu, một mẫu và hai biến thể; nội dung và đuôi câu phù hợp. 53: đủ bốn số liệu, hai nguyên nhân, đảo thứ hạng và chênh lệch 20→40 phút. 54: trả lời đủ ý nghĩa, nguyên nhân ngại hỏi, phương pháp; ba đoạn văn xuôi trang trọng. Không áp dụng phương án nhiễu cho tự luận.",
+    "dinh_dang_pdf": "VIẾT viết trực tiếp, HÌNH 51 và 53 có fence riêng; 51 ghi xem hình để tránh lặp thân email. Không tạo PDF/media."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Email đề nghị nhận lại tác phẩm mô hình đã gửi triển lãm và nhờ đóng gói an toàn",
+    "52": "Đổi vị trí ngồi giữa các hoạt động học nhóm để tiếp xúc ý kiến mọi thành viên",
+    "53": "Bảng thời gian hoạt động ngoài trời của 20대/60대 năm 2018/2025 và nguyên nhân thay đổi",
+    "54": "Vai trò câu hỏi trong giao tiếp: ý nghĩa, nguyên nhân ngại hỏi, cách hỏi để hiểu nhau"
+  },
+  "limitations": [
+    "Chưa evals vòng 1; tự kiểm không thay kết quả giải mù/reviewer.",
+    "Chưa tạo hay xem media/PDF, chưa upload hoặc gửi Telegram.",
+    "Không có câu sắp xếp/chèn trong phần này; kiểm mơ hồ Đọc không áp dụng.",
+    "Không đọc đề thật, giáo trình, đề mẫu cũ hoặc kết quả reviewer khác."
+  ]
+}

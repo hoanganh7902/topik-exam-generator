@@ -1,0 +1,38 @@
+{
+  "part": "nghe-b",
+  "da_soan": "31–50 (20 câu, 10 nhóm)",
+  "checked_at_utc": "2026-12-12 00:31:53 UTC",
+  "checks": {
+    "tung_nhom": "Đã chạy part-check trực tiếp sau từng nhóm; sửa hết lỗi trước nhóm tiếp theo. Cả 10 nhóm đều đạt 0 lỗi.",
+    "final": "scheduled_runner.py part-check PBT-T2-0066 nghe-b --final: exit 0; structure 0 lỗi, grammar 0 CHẶN, J1 0 cặp nghi ngờ.",
+    "do_dai_voice_chu_han": {"31–32":245,"33–34":234,"35–36":232,"37–38":263,"39–40":270,"41–42":260,"43–44":274,"45–46":302,"47–48":315,"49–50":303},
+    "khung": "Điểm, mức khó, đáp án và dải độ dài mục tiêu đúng khung.tsv; đủ khối VOICE riêng, 3–4 lượt cho 31–32, 2 lượt cho 37–40 và 47–48, độc thoại cho các nhóm còn lại.",
+    "grammar_warnings": [
+      {"cau":"31–32","mau":"한다는데","quyet_dinh":"Giữ: trích tin rồi nêu đánh giá của người nữ, cấu trúc tự nhiên; cảnh báo không thấy trong kho không phải lỗi ngữ pháp."},
+      {"cau":"43–44","mau":"젖은 쪽","quyet_dinh":"Giữ: định ngữ quá khứ chỉ trạng thái phía đã được làm ướt; đối lập phần khô và phần ướt."},
+      {"cau":"50","mau":"한다며","quyet_dinh":"Giữ: diễn đạt nội dung lời kêu gọi trong phương án nhiễu, tự nhiên về cú pháp."}
+    ],
+    "tu_ngoai_kho": "14 ghi chú theo câu (tính lặp ở cặp dùng chung); không vượt hạn mức nguồn, không còn từ ngoài kho trong phương án. Gồm 가람 (địa danh hư cấu 가람터), 구간, 부피, 통째, 갈고리, 성가시다, 전례, 정차, 회색, 선명, 짙어지다, 희미, 제멋대로.",
+    "tu_giai": "Đã đối chiếu từng phương án với nguồn, ghi lý do và mã họ nhiễu. Câu 39: nguồn công bố sẽ giải thích cách có kinh phí; ba nhiễu đều là nội dung đã trình bày. Không có câu sắp xếp/chèn/điền trong phần này.",
+    "nguon": "33–34 dùng tình huống thiết kế trong lớp học để tránh khẳng định không có căn cứ về nguồn gốc lịch sử thực của mọi bàn gấp. 41–42 đo tương phản sáng nền, 43–44 đo thay đổi tán xạ khi bề mặt đá ướt: hai cơ chế và câu hỏi riêng."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31–32":"Tranh luận giới hạn chụp ảnh theo khu vực tại di tích hư cấu 가람터",
+    "33–34":"Bài giảng về việc thiết kế bàn gấp theo nhu cầu di chuyển và độ vững",
+    "35–36":"Phát biểu chúc mừng trao giải kể chuyện dân gian",
+    "37–38":"Chương trình giáo dưỡng về quả có móc bám lông thú để phát tán hạt",
+    "39–40":"Đối thoại chuyên đề nối lại xe đêm, chuyển sang nguồn kinh phí",
+    "41–42":"Bài giảng tương phản độ sáng theo nền",
+    "43–44":"Tài liệu giải thích đá ướt có màu đậm hơn",
+    "45–46":"Bài giảng chọn bố cục hình theo quan hệ thời gian/phân loại",
+    "47–48":"Đối thoại giữ sân chơi: sai lệch khảo sát chỉ vào giờ học",
+    "49–50":"Bài giảng sự thay đổi của ngôn ngữ ký hiệu theo môi trường sử dụng"
+  },
+  "limitations": [
+    "Chưa evals độc lập, giải mù hoặc duyệt bản ngữ; không tự ghi kết quả các vai đó.",
+    "Chưa tạo media, nghe audio, xem PDF, upload hoặc gửi Telegram.",
+    "J1 so với 58 đề, gồm 3 đề đang soạn song song; 0 cặp ở ngưỡng 0.45 không bảo đảm tuyệt đối không trùng ý.",
+    "Không đọc đề thật, giáo trình, đề mẫu cũ, bí mật hoặc kết quả reviewer của đề khác."
+  ]
+}

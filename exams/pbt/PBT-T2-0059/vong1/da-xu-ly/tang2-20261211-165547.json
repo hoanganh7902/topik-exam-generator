@@ -1,0 +1,64 @@
+{
+ "da_kiem": [
+  3,
+  4,
+  25,
+  26,
+  32,
+  37,
+  47,
+  54,
+  57,
+  66,
+  67,
+  76,
+  79,
+  86,
+  88,
+  93,
+  96,
+  97,
+  98,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "A9",
+   "cau": 66,
+   "muc": "GHI CHÚ",
+   "mo_ta": "[mềm] Logic tình huống không khớp: màn hình đặt NGAY TẠI '택시 정류장' nhưng lại hiển thị '가까운 정류장까지의 거리'; và người dân đang ở '근처 가게에서 쉬다가 차례에 맞추어 나올 수 있다' thì không thấy được màn hình đặt ở trạm, đoạn cũng không nói có cơ chế xếp lượt (차례). Đáp án ② vẫn duy nhất nhưng tình huống phi lý.",
+   "sua": "Ví dụ: '한 도시가 ... 택시 정류장 주변 가게와 건물 입구에 안내 화면을 설치했다. 화면에는 정류장에 기다리는 사람 수와 예상 대기 시간이 표시된다. 시민은 근처 가게에서 쉬다가 ...' và sửa phương án ② tương ứng ('화면을 보면 정류장의 대기 인원과 대기 시간을 알 수 있다')."
+  },
+  {
+   "ma_muc": "J4",
+   "cau": 67,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Câu 67 và câu 93 cùng một ý: trước đây xem '종이 지도' tìm đường, nay điện thoại chỉ đường thay thế ('예전에는 낯선 곳에서 종이 지도를 보며 길을 찾았다' / '예전에는 낯선 도시에서 길을 찾으려면 종이 지도를 펴 놓고'). Không lộ đáp án nhưng trùng chủ đề trong cùng đề.",
+   "sua": "Đổi chủ đề câu 67 (ví dụ: từ sổ ghi chép giấy sang ứng dụng lịch, hoặc từ máy ảnh phim sang điện thoại)."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 67,
+   "muc": "GHI CHÚ",
+   "mo_ta": "'전화에 길 안내 기능이 생기면서', '전화가 꺼질 때' dùng '전화' trơn để chỉ điện thoại di động, hơi gượng.",
+   "sua": "Đổi thành '휴대 전화' (ít nhất ở lần xuất hiện đầu trong (가))."
+  },
+  {
+   "ma_muc": "A7",
+   "cau": 4,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Người nam vốn đã định xếp hàng và nhờ người nữ xếp cùng ('같이 줄을 서 주실래요?'); đáp án '그럼 제가 줄을 설게요' hơi thiếu ý vì việc anh tự xếp hàng không phải điều mới.",
+   "sua": "'아, 그렇군요. 그럼 저 혼자 줄을 서 볼게요.'"
+  },
+  {
+   "ma_muc": "A5",
+   "cau": 54,
+   "muc": "GHI CHÚ",
+   "mo_ta": "Bài mẫu viết '학교 생활'; theo 표준국어대사전 '학교생활' là một từ ghép, viết liền.",
+   "sua": "'학교생활도 더 즐거워질 것이다'."
+  }
+ ],
+ "quyet_dinh": []
+}

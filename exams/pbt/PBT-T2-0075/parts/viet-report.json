@@ -1,0 +1,105 @@
+{
+  "part": "viet",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "thoi_diem": "2026-12-15T00:11:29.632297+00:00",
+    "part_check_tung_nhom": "51, 52, 53, 54: lần kiểm cuối từng nhóm 0 lỗi, 0 ghi chú",
+    "part_check_final": {
+      "structure_errors": 0,
+      "structure_notes": 0,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "grammar_notes": 0,
+      "j1_suspected_pairs": 0,
+      "j1_threshold": 0.45,
+      "j1_exam_count": 75
+    },
+    "sample_characters": {
+      "53": 246,
+      "54": 614
+    },
+    "pie_totals": {
+      "20대": 100,
+      "50대": 100
+    },
+    "vocabulary": {
+      "method": "Kiwi native Python 3.9, quét toàn file gồm đề, hình, mẫu và biến thể; KEEP NNG NP VV VA VX MAG MM XR, thêm 다 cho VV VA VX; đối chiếu vocab_final.tsv",
+      "unique_lemmas": 254,
+      "outside_retained": {
+        "구간": [
+          {
+            "tag": "NNG",
+            "context": "다. 한 사람이 자기 구간을 제대로 달리지 못하"
+          }
+        ]
+      },
+      "krdict_evidence": [
+        {
+          "tu_tieng_Han": "구간",
+          "id": "37649",
+          "meaning_id": "1",
+          "nghia_tieng_Han": "어떤 지점과 다른 지점과의 사이.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "đoạn (đường), khúc (sông)",
+              "giai_nghia": "Khoảng cách giữa địa điểm nào đó với địa điểm khác. "
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37649",
+          "xu_ly": "Giữ ở ẩn dụ đoạn chạy tiếp sức trong mẫu 54; không ở chỗ trống."
+        },
+        {
+          "tu_tieng_Han": "무심코",
+          "id": "55676",
+          "meaning_id": "1",
+          "nghia_tieng_Han": "아무런 생각이나 의도가 없이.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "một cách vô tâm",
+              "giai_nghia": "Không có bất kì suy nghĩ hay ý định nào."
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55676",
+          "xu_ly": "Đã thay bằng từ/cụm trong kho để đáp án điền không có từ ngoài kho."
+        },
+        {
+          "tu_tieng_Han": "저희",
+          "id": "71231",
+          "meaning_id": "1",
+          "nghia_tieng_Han": "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "chúng tôi, chúng em, chúng con",
+              "giai_nghia": "Từ người nói dùng để chỉ bản thân hoặc nhiều người trong đó có cả mình khi xưng hô với người có vai vế lớn hơn mình."
+            }
+          ],
+          "trinh_do": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231",
+          "xu_ly": "Đã thay bằng từ/cụm trong kho để đáp án điền không có từ ngoài kho."
+        }
+      ],
+      "grade_note": "Nhãn KRDICT sơ/trung/cao chỉ tham khảo, không phải cấp TOPIK 1–6.",
+      "unverified": []
+    },
+    "self_review": "Mỗi chỗ 51–52 là một câu, mỗi chỗ có hai biến thể. Câu 53 đủ hai nhóm tuổi và dự báo; không thêm số liệu. Câu 54 trả lời đủ ba gợi ý, văn xuôi, có mở/thân/kết. Barem theo mục 5."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư hỏi cửa hàng sách đăng ký gian hàng hội sách và tiền điện",
+    "52": "Đổi tay trong việc đơn giản giúp chú ý động tác; khởi đầu an toàn",
+    "53": "Hai biểu đồ tròn lý do mua đồ cũ của nhóm 20/50 tuổi và dự báo",
+    "54": "Cân bằng trách nhiệm cá nhân với phối hợp làm việc tập thể"
+  },
+  "limitations": [
+    "Chưa qua giải mù, đọc nội dung hay hai lượt reviewer độc lập; không tự ghi evals.",
+    "Chưa tạo/xem media hoặc PDF; chưa upload Miwiz hay gửi Telegram.",
+    "J1 tự động so sánh phần Viết cho 0 cặp, không phải chứng nhận duy nhất về ngữ nghĩa."
+  ]
+}

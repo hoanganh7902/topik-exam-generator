@@ -1,0 +1,31 @@
+{
+  "part": "nghe-b",
+  "da_soan": "Nhóm 31–32 đến 49–50 (câu 31–50, 10 nhóm, 20 câu)",
+  "checks": {
+    "b5_check_structure_tung_nhom": "10 nhóm, 0 lỗi CHẶN (sau khi cắt/sửa độ dài và từ ngoài kho ở phương án)",
+    "b5_check_structure_31-50": "0 lỗi, 14 ghi chú (từ ngoài kho nằm trong lời thoại, không ở phương án)",
+    "b5_check_extra": "CHẶN C6 duy nhất là thiếu câu 1-30 (phần nghe-a, ngoài phạm vi); 8 cảnh báo J3 là câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오 (cố định theo design-guide)",
+    "b5_check_grammar": "0 CHẶN, 0 CẢNH BÁO",
+    "b1_da_dung_kiem": "không có đáp án trùng ≥2 đề cùng nhóm; đáp án đúng khớp khung.tsv",
+    "b5_check_part": "0 cặp nghi ngờ J1 (ngưỡng 0.45, so với 54 đề, gồm 6 đề đang soạn song song)",
+    "b5_check_mo_ho": "không áp dụng (phần không có câu sắp xếp/chèn)"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31-32": "tranh luận về chế độ đặt chỗ ngồi phòng đọc thư viện trường",
+    "33-34": "bài giảng thiên văn: ánh sao là ánh sáng xuất phát từ lâu",
+    "35-36": "lời khai mạc buổi diễn của câu lạc bộ kịch",
+    "37-38": "chương trình giáo dưỡng: đảo nhiệt đô thị (khí hậu)",
+    "39-40": "đối thoại chuyên đề: mở sân trường cho cư dân buổi tối",
+    "41-42": "bài giảng: ôn tập cách quãng giúp nhớ lâu",
+    "43-44": "phim tài liệu: bãi triều làm nơi nghỉ cho chim di cư",
+    "45-46": "bài giảng: cách đọc khảo sát hiệu quả kinh tế của lễ hội địa phương",
+    "47-48": "đối thoại chuyên đề: trải nghiệm nghề nghiệp ở trường cấp hai",
+    "49-50": "bài giảng: nguyên lý sưởi sàn ondol"
+  },
+  "limitations": [
+    "Độ dài đã đếm bằng script (b5_check_structure), nằm trong khoảng design-guide; câu 31 (mục tiêu ngắn ≤219) ở mức vừa trên ngưỡng thấp của khoảng, các câu còn lại theo khung.",
+    "Từ ngoài kho chỉ ở lời thoại (별빛, 부원, 옥상, 갯지렁이, 영양분...), đã tránh ở phương án; cần ghi vào 'từ ngoài giáo trình' khi gộp.",
+    "Chưa kiểm cross-part với nghe-a bằng b5_check_chu_de (làm khi gộp); chưa nghe audio, chưa evals."
+  ]
+}

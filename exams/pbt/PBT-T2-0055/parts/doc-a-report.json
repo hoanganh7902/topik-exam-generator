@@ -1,0 +1,17 @@
+{
+  "part": "doc-a",
+  "da_soan": {"tu_cau": 55, "den_cau": 79, "so_cau": 25, "file": "parts/doc-a.md"},
+  "checks": {
+    "part_check_tung_nhom": "Đã chạy ngay sau mỗi nhóm; các lỗi cấu trúc được sửa và chạy lại trước nhóm kế tiếp.",
+    "part_check_final": {"command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0055 doc-a --final", "exit_code": 0, "structure_errors": 0, "structure_notes": 11, "grammar_blockers": 0, "grammar_warnings": 0, "mo_ho_structure_errors": 0, "J1_suspected_pairs": 0, "J1_exams_compared": 47, "J1_parallel_exams": 3},
+    "da_dung": "25 câu so với 46 đề T2; không có đáp án trùng từ hai đề cùng nhóm trở lên.",
+    "do_dai": "Đếm bằng part-check; các câu 67–79 có độ dài nằm đúng dải khung ngắn/vừa/dài. Các nhóm đầu đúng giới hạn của design-guide; nội dung hình được kiểm theo loại hình.",
+    "tu_giai_sap_xep": {"67": "라나가다: phải có chim tới trước hạt rơi, rồi mới giữ nguyên hạt chờ chim về; các nhiễu đảo nhân quả, tiền ngữ hoặc thời gian.", "68": "가나다라: phủ tờ thứ hai trước khi nhắc 두 장; đóng hộp trước 이렇게 닫은 상자; các nhiễu phá thứ tự vật hoặc trạng thái.", "69": "다라나가: 그 생각 nhận giả thuyết màu tường; 새 색 phải sau sơn; 그 의자들 phải sau phát hiện ghế cản cửa."},
+    "tu_giai_dien": "70 cần cả trạng thái thân thể và hai ví dụ; 71 chỉ âm thanh là biến thí nghiệm; 72 phân biệt bảo quản chưa rửa và rửa lượng sắp ăn; 73 그렇다고 ngăn suy diễn sai từ chờ đợi sang không hành động; 75 mục đích đường về được câu trước xác nhận.",
+    "A5_D6": "Đã rà trợ từ, chủ thể và thì theo thời gian; không dùng nhiễu mang 모두/항상/반드시/무조건 để lộ sai do tuyệt đối hóa.",
+    "tu_ngoai_kho_trong_gioi_han": {"60": ["뚜껑"], "65": ["옥상", "이곳"], "66": ["첫날"], "68": ["덮다", "뚜껑"], "70": ["가령"], "72": ["골라내다"], "74": ["윗글"], "75": ["갈림길", "분필"], "76": ["갈림길", "분필", "윗글"], "77": ["그제야", "낡다"], "78": ["그제야", "낡다", "윗글"]}
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {"55": "khả năng nâng hộp nặng", "56": "điều kiện hoãn dã ngoại vì mưa", "57": "ý định đổi giày sai cỡ", "58": "không thể tới trường vì sốt", "59": "vật buộc tóc", "60": "hộp chia ngăn chứa đồ may vá", "61": "đệm nhỏ tựa lưng ghế", "62": "thông báo lớp làm lót bàn", "63": "ngày đổi sách nấu ăn", "64": "phương tiện đến lớp tối", "65": "vườn trên mái hội quán", "66": "khóa kể chuyện", "67": "chim tìm lại hạt sau gió", "68": "cất tranh giấy", "69": "thử màu tường và nhận ra ghế làm phòng hẹp", "70": "ghi cảm nhận cơ thể sau tập", "71": "âm thanh nhai ảnh hưởng cảm nhận độ tươi", "72": "độ ướt và bảo quản trái cây", "73-74": "chờ thay đổi nhưng vẫn chăm sóc", "75-76": "đánh dấu đường về và xóa dấu sau điều tra", "77-78": "trả ảnh cũ cho hàng xóm và nhẹ nhõm khi bà trở về", "79": "tăng thời gian nhận trả đồ tại nhà văn hóa"},
+  "limitations": ["Chưa evals/giải mù độc lập; tự giải không thay evals.", "Chưa tạo hoặc kiểm trực quan media; chưa upload hoặc Telegram.", "11 ghi chú từ ngoài kho đều trong giới hạn nhóm, kể cả từ câu lệnh chuẩn 윗글.", "Không đọc đề thật, giáo trình, đề mẫu hay kết quả reviewer đề khác; J1 chỉ qua công cụ kiểm sổ."]
+}

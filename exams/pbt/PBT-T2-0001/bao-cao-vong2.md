@@ -18,12 +18,12 @@ Phần máy chỉ kiểm các điều đo được. Các mục ở cuối báo c
 | M8 | GHI CHÚ | 59_usan.png: OCR khớp thấp ở 1 dòng (가볍고 튼튼해서 가방에 쏙). Chữ do code vẽ từ bản nháp nên đúng theo cách dựng; OCR nhiễu khi lẫn chữ Latin |
 | M8 | GHI CHÚ | 64_yoga.png: OCR khớp thấp ở 5 dòng (문화 센터 요가 수업; 반 / 요일 / 시간 / 수강료; 초급반 / 월, 수 / 오전 10시 ; 중급반 / 화, 목 / 오후 7시 /; 주말반 / 토 / 오전 11시 / 3). Chữ do code vẽ từ bản nháp nên đúng theo cách dựng; OCR nhiễu khi lẫn chữ Latin |
 | M9 | GHI CHÚ | hai tệp đề in đủ câu, đủ phương án, không lọt chữ ghi chú soạn |
-| U1 | GHI CHÚ | tiêu đề bài học đúng: [PBT-T2-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK II 읽기 |
+| U1 | GHI CHÚ | tiêu đề bài học đúng: [PBT-T2-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK II 읽기 - Đọc |
 | U1 | GHI CHÚ | chế độ hiển thị: Công khai |
 | U1 | GHI CHÚ | trang PDF hiện trong bài (7 khung vẽ đang tải) |
 | U1 | GHI CHÚ | Bộ thẻ liên quan đủ 1 bộ |
 | U1 | GHI CHÚ | dap-an-doc.pdf tải về đúng dung lượng tệp gốc (23026 byte) |
-| U1 | GHI CHÚ | tiêu đề bài học đúng: [PBT-T2-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK II 듣기 · 쓰기 |
+| U1 | GHI CHÚ | tiêu đề bài học đúng: [PBT-T2-0001] Đề tham khảo số 1 - 한국어능력시험 TOPIK II 듣기 · 쓰기 - Nghe + Viết |
 | U1 | GHI CHÚ | chế độ hiển thị: Công khai |
 | U1 | GHI CHÚ | trang PDF hiện trong bài (7 khung vẽ đang tải) |
 | U1 | GHI CHÚ | Bộ thẻ liên quan đủ 2 bộ |

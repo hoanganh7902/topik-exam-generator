@@ -1,0 +1,633 @@
+{
+  "part": "doc-b",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "lenh": "scheduled_runner.py part-check PBT-T2-0077 doc-b --final",
+    "tung_nhom": "Đã chạy ngay sau từng nhóm và sửa hết lỗi trước nhóm sau.",
+    "structure": {
+      "errors": 0,
+      "notes": 16,
+      "ghi_chu": "16 ghi chú từ ngoài kho; tất cả trong số lượng cho phép. Không còn ghi chú lệch khoảng độ dài khung."
+    },
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 3,
+      "chi_tiet": [
+        {
+          "cau": 85,
+          "mau": "여야+하",
+          "nhan_dinh": "의사여야 한다 là danh từ + 이다 điều kiện bắt buộc hợp ngữ cảnh; cảnh báo không thấy trong kho, không phải sai ngữ pháp."
+        },
+        {
+          "cau": 92,
+          "mau": "려+하",
+          "nhan_dinh": "채우려 한다 là ý định trong hành động lấp khoảng im lặng, phù hợp."
+        },
+        {
+          "cau": 94,
+          "mau": "ᆫ+판",
+          "nhan_dinh": "떨어진 판: 판 là danh từ tấm phẳng trong mô tả cấu trúc, không phải thành ngữ -(으)ㄴ 판."
+        }
+      ]
+    },
+    "mo_ho": {
+      "chan": 0,
+      "tu_thu": {
+        "93": "Chỉ ㉠ đặt định nghĩa tỷ lệ trước 이 비율; các vị trí còn lại để đại từ tỷ lệ không có tiền ngữ.",
+        "94": "Chỉ ㉢ khép chuỗi 곡면→이 곡면→이처럼 분산된 힘.",
+        "95": "Chỉ ㉡ khép chuỗi 빈 의자→그 빈 의자/어머니→그 어머니. Đã siết lại để người mẹ không thể có tiền ngữ ở vị trí sai."
+      }
+    },
+    "J1": {
+      "pairs": 0,
+      "threshold": 0.45,
+      "reference_exam_count": 76,
+      "parallel_exam_count": 0
+    },
+    "da_dung": "Đã đọc bảng 76 đề; không dùng lại cảm xúc ngắn 감격스럽다/그립다/미안하다/뿌듯하다/안도하다 của nhóm 42-43; đáp án mô tả tình huống cụ thể.",
+    "vocab": {
+      "source": "vocab/krdict_han_viet.jsonl",
+      "grade_note": "KRDICT sơ/trung/cao chỉ tham khảo, không suy ra exact TOPIK1–6.",
+      "evidence": [
+        {
+          "tu_tieng_Han": "쓸모없다",
+          "id": "66474",
+          "sense_id": "1",
+          "cau": [
+            82
+          ],
+          "nghia_tieng_Han": "쓸 만한 가치가 없다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "vô dụng, không có giá trị",
+              "giai_nghia": "Không có giá trị đáng dùng."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66474"
+        },
+        {
+          "tu_tieng_Han": "성실히",
+          "id": "64389",
+          "sense_id": "1",
+          "cau": [
+            84
+          ],
+          "nghia_tieng_Han": "태도나 행동이 진실하고 정성스럽게.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "một cách thành thật, một cách chân thành ",
+              "giai_nghia": "Thái độ hay hành động chân thật và đúng đắn, chân tình."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64389"
+        },
+        {
+          "tu_tieng_Han": "굵기",
+          "id": "33703",
+          "sense_id": "1",
+          "cau": [
+            86
+          ],
+          "nghia_tieng_Han": "물건의 둘레나 너비가 큰 정도.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "độ rộng lớn, mức to lớn",
+              "giai_nghia": "Mức độ to lớn về chiều rộng hay chu vi của đồ vật."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33703"
+        },
+        {
+          "tu_tieng_Han": "뾰족하다",
+          "id": "62006",
+          "sense_id": "1",
+          "cau": [
+            86
+          ],
+          "nghia_tieng_Han": "물체의 끝이 가늘고 날카롭다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "nhọn, sắc",
+              "giai_nghia": "Phần cuối của vật thể mảnh và sắc."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62006"
+        },
+        {
+          "tu_tieng_Han": "일관",
+          "id": "72287",
+          "sense_id": "1",
+          "cau": [
+            90
+          ],
+          "nghia_tieng_Han": "한 가지 태도나 방법 등이 처음부터 끝까지 변하지 않고 꼭 같음.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự nhất quán",
+              "giai_nghia": "Việc một thái độ hay phương pháp nào đó v.v... không thay đổi và giống nhau từ đầu chí cuối."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72287"
+        },
+        {
+          "tu_tieng_Han": "단단하다",
+          "id": "28370",
+          "sense_id": "1",
+          "cau": [
+            93
+          ],
+          "nghia_tieng_Han": "사물이 어떤 힘에 의해 모양이 변하지 않을 정도로 딱딱하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "rắn chắc, chắc chắn",
+              "giai_nghia": "Vững chắc đến mức hình dạng sự vật không bị thay đổi bởi sức mạnh nào đó."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28370"
+        },
+        {
+          "tu_tieng_Han": "부피",
+          "id": "26783",
+          "sense_id": "1",
+          "cau": [
+            93
+          ],
+          "nghia_tieng_Han": "물체가 차지하는 공간의 크기.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thể tích",
+              "giai_nghia": "Độ lớn của không gian mà vật thể chiếm giữ."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26783"
+        },
+        {
+          "tu_tieng_Han": "빈틈없다",
+          "id": "60563",
+          "sense_id": "1",
+          "cau": [
+            93
+          ],
+          "nghia_tieng_Han": "어떤 것이 빠져 있거나 어떤 부분이 비어 있지 않다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "kín kẽ, dày đặc, chật ních",
+              "giai_nghia": "Không có cái nào đó bị sót hoặc bộ phận nào đó bị trống. "
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60563"
+        },
+        {
+          "tu_tieng_Han": "곡면",
+          "id": "27570",
+          "sense_id": "1",
+          "cau": [
+            94
+          ],
+          "nghia_tieng_Han": "공이나 원기둥의 겉면과 같이 평평하지 않은 굽은 면.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "mặt cong",
+              "giai_nghia": "Mặt cong không phẳng giống như quả bóng hay mặt ngoài của cột tròn."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=27570"
+        },
+        {
+          "tu_tieng_Han": "껍데기",
+          "id": "64328",
+          "sense_id": "1",
+          "cau": [
+            94
+          ],
+          "nghia_tieng_Han": "달걀이나 조개 등의 겉을 싸고 있는 단단한 물질.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "vỏ",
+              "giai_nghia": "Vật cứng bao quanh bên ngoài của con sò hay trứng."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64328"
+        },
+        {
+          "tu_tieng_Han": "두드리다",
+          "id": "67476",
+          "sense_id": "1",
+          "cau": [
+            94
+          ],
+          "nghia_tieng_Han": "소리가 나도록 잇따라 치거나 때리다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "gõ",
+              "giai_nghia": "Đập hoặc đánh liên hồi để phát ra tiếng."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476"
+        },
+        {
+          "tu_tieng_Han": "버티다",
+          "id": "14497",
+          "sense_id": "6",
+          "cau": [
+            94
+          ],
+          "nghia_tieng_Han": "무게나 압력 등을 견디다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "chịu",
+              "giai_nghia": "Chịu đựng sức nặng hay áp lực."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497"
+        },
+        {
+          "tu_tieng_Han": "비켜나다",
+          "id": "60937",
+          "sense_id": "3",
+          "cau": [
+            95
+          ],
+          "nghia_tieng_Han": "어떤 문제나 사건 등의 핵심이나 중심에서 벗어나다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "xa rời, lạc đề, lệch trọng tâm",
+              "giai_nghia": "Lệch khỏi tâm điểm hay trọng tâm của vấn đề hay sự kiện... nào đó."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60937"
+        },
+        {
+          "tu_tieng_Han": "공구",
+          "id": "22609",
+          "sense_id": "1",
+          "cau": [
+            96,
+            97
+          ],
+          "nghia_tieng_Han": "톱, 망치, 송곳 등 물건을 만들거나 고치는 데에 쓰는 기구나 도구.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "công cụ",
+              "giai_nghia": "Dụng cụ hay đồ dùng dùng trong việc sửa chữa hoặc làm đồ đạc như búa, cưa, mũi khoan v.v..."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22609"
+        },
+        {
+          "tu_tieng_Han": "낡다",
+          "id": "36846",
+          "sense_id": "1",
+          "cau": [
+            96,
+            97
+          ],
+          "nghia_tieng_Han": "물건이 오래되어 허름하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "cũ",
+              "giai_nghia": "Đồ vật lâu ngày sờn."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846"
+        },
+        {
+          "tu_tieng_Han": "딸리다",
+          "id": "50517",
+          "sense_id": "1",
+          "cau": [
+            96,
+            97
+          ],
+          "nghia_tieng_Han": "어떤 것에 매이거나 붙어 있다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bị gắn, bị đeo",
+              "giai_nghia": "Bị ràng buộc hoặc dính vào cái nào đó."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=50517"
+        },
+        {
+          "tu_tieng_Han": "새삼",
+          "id": "63349",
+          "sense_id": "1",
+          "cau": [
+            96,
+            97
+          ],
+          "nghia_tieng_Han": "이미 느끼거나 알고 있었지만 다시 새롭게.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "một cách mới mẻ",
+              "giai_nghia": "Đã cảm nhận hoặc biết đến nhưng lại mới mẻ. "
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63349"
+        },
+        {
+          "tu_tieng_Han": "선명하다",
+          "id": "44897",
+          "sense_id": "1",
+          "cau": [
+            96,
+            97
+          ],
+          "nghia_tieng_Han": "뚜렷하고 분명하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "rõ rệt, rõ nét, rõ ràng",
+              "giai_nghia": "Rõ ràng và phân minh."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=44897"
+        },
+        {
+          "tu_tieng_Han": "짚다",
+          "id": "37048",
+          "sense_id": "2",
+          "cau": [
+            96,
+            97
+          ],
+          "nghia_tieng_Han": "이마나 머리 등을 손으로 가볍게 누르며 대다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "ấn vào, sờ vào",
+              "giai_nghia": "Ấn nhẹ nhàng lên trán hoặc đầu bằng tay."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37048"
+        },
+        {
+          "tu_tieng_Han": "쪼그리다",
+          "id": "77988",
+          "sense_id": "2",
+          "cau": [
+            96,
+            97
+          ],
+          "nghia_tieng_Han": "팔다리를 접거나 모아서 몸을 작게 옴츠리다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "khom, bó",
+              "giai_nghia": "Gập hoặc thu chân tay lại và co thân người nhỏ lại."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77988"
+        },
+        {
+          "tu_tieng_Han": "개수",
+          "id": "26573",
+          "sense_id": "1",
+          "cau": [
+            98,
+            99
+          ],
+          "nghia_tieng_Han": "하나씩 세는 물건의 수.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "số cái",
+              "giai_nghia": "Số lượng đồ vật được đếm từng cái một."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26573"
+        },
+        {
+          "tu_tieng_Han": "들어맞다",
+          "id": "51119",
+          "sense_id": "2",
+          "cau": [
+            100,
+            101
+          ],
+          "nghia_tieng_Han": "어떤 것에 잘 맞거나 어울리다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "hợp, phù hợp",
+              "giai_nghia": "Rất đúng hay hợp với cái nào đó."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=51119"
+        },
+        {
+          "tu_tieng_Han": "지시",
+          "id": "27822",
+          "sense_id": "2",
+          "cau": [
+            100,
+            101
+          ],
+          "nghia_tieng_Han": "무엇을 하라고 시킴. 또는 그 내용.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự chỉ thị, chỉ thị",
+              "giai_nghia": "Sự sai bảo làm việc gì đó. Hoặc nội dung đó. "
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=27822"
+        },
+        {
+          "tu_tieng_Han": "떠넘기다",
+          "id": "53762",
+          "sense_id": "1",
+          "cau": [
+            102,
+            103,
+            104
+          ],
+          "nghia_tieng_Han": "자기가 할 일이나 책임을 다른 사람에게 억지로 미루다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "đổ, đẩy, đùn đẩy",
+              "giai_nghia": "Cố tình đẩy cho người khác trách nhiệm hay việc mình làm."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=53762"
+        }
+      ],
+      "stem_mapping": {
+        "뾰족": "뾰족하다 62006 nghĩa1 đúng dạng 뾰족하고; có cả phó từ 뾰족 61999 nghĩa1 tương ứng",
+        "단단": "단단하다 28370 nghĩa1",
+        "선명": "선명하다 44897 nghĩa1"
+      },
+      "sense_notes": {
+        "공구": "Chọn dụng cụ 22609, loại mục mua chung 600510.",
+        "딸리다": "Chọn gắn/dính kéo theo 50517 nghĩa1 trong 종이가 딸려 나오다; không dùng mục bắt theo 50518 hay thiếu hụt 600944.",
+        "짚다": "37048 nghĩa2: đưa tay áp/đỡ vùng cơ thể, ở đây 허리를 짚다; không chọn nghĩa đoán/chỉ ra.",
+        "비켜나다": "60937 nghĩa3: lệch khỏi trọng tâm, dùng ẩn dụ chi tiết phụ ở trung tâm tác phẩm."
+      },
+      "removed_after_lookup": [
+        {
+          "term": "기공(기공률)",
+          "lookup": "Chỉ có 38752 công nhân kỹ thuật và 38753 khởi công, không đúng nghĩa lỗ rỗng.",
+          "action": "Thay toàn bộ thuật ngữ bằng mô tả tỷ lệ thể tích khoảng trống, không gán sai đồng âm."
+        },
+        {
+          "term": "큰불",
+          "lookup": "Không thấy mục từ chính xác trong kho KRDICT đã đọc.",
+          "action": "Đổi thành 화재 có trong kho dự án."
+        }
+      ],
+      "unverified_retained": [],
+      "discarded_option_evidence": [
+        {
+          "tu_tieng_Han": "그곳",
+          "id": "17207",
+          "sense_id": "2",
+          "trinh_do_KRDICT": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207",
+          "nghia_tieng_Han": "앞에서 이미 이야기한 곳을 가리키는 말.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "nơi đó, chỗ đó",
+              "giai_nghia": "Từ chỉ nơi đã nói đến ở phía trước."
+            }
+          ],
+          "action": "Đã tra, vẫn loại khỏi phương án vì vượt kho phương án; thay bằng 골목"
+        },
+        {
+          "tu_tieng_Han": "적시다",
+          "id": "84543",
+          "sense_id": "1",
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=84543",
+          "nghia_tieng_Han": "물 등의 액체를 묻혀 젖게 하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "làm ướt, làm ẩm, dấp nước",
+              "giai_nghia": "Vấy lên chất lỏng như nước..., làm cho ướt."
+            }
+          ],
+          "action": "Đã tra, vẫn loại khỏi phương án vì vượt kho phương án; thay bằng 담그다"
+        },
+        {
+          "tu_tieng_Han": "벅차다",
+          "id": "58356",
+          "sense_id": "2",
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58356",
+          "nghia_tieng_Han": "기쁘거나 희망에 차서 가슴이 뿌듯하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "tràn ngập",
+              "giai_nghia": "Tâm trạng tràn đầy niềm vui hay niềm hy vọng."
+            }
+          ],
+          "action": "Đã tra, vẫn loại khỏi phương án vì vượt kho phương án; thay bằng 기쁘고 마음이 놓이다"
+        },
+        {
+          "tu_tieng_Han": "우쭐",
+          "id": "69401",
+          "sense_id": "2",
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69401",
+          "nghia_tieng_Han": "자신 있게 뽐내는 모양.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "một cách ngúng nguẩy",
+              "giai_nghia": "Hình ảnh tự kiêu một cách đầy tự tin."
+            }
+          ],
+          "action": "Đã tra, vẫn loại khỏi phương án vì vượt kho phương án; thay bằng 자랑스럽다"
+        },
+        {
+          "tu_tieng_Han": "무한히",
+          "id": "55199",
+          "sense_id": "1",
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55199",
+          "nghia_tieng_Han": "수나 양, 크기, 공간이나 시간의 끝이나 제한이 없이.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "một cách vô hạn",
+              "giai_nghia": "Không có kết thúc hay hạn chế về số hay lượng, kích thước, không gian hay thời gian."
+            }
+          ],
+          "action": "Đã tra, vẫn loại khỏi phương án vì vượt kho phương án; thay bằng 계속"
+        }
+      ],
+      "discarded_option_note": "낡다 ở phương án97 đã được thay 오래되다; nghĩa đồ cũ của 낡다36846 vẫn có dẫn chứng trong evidence vì được giữ trong đoạn chung96–97."
+    },
+    "nguon_C1": "Câu95 là cảm nghĩ/phê bình một vở kịch, có nhận xét tác dụng chi tiết chiếc ghế trống đối với cảm xúc tác phẩm."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "phục hồi con ngõ hoa",
+    "81": "lớp đọc chữ ban đêm",
+    "82": "giá trị dấu vết bản nháp",
+    "83": "học qua đối thoại",
+    "84": "minh bạch chi tiêu và câu hỏi",
+    "85": "ranh giới hỗ trợ/can thiệp",
+    "86": "chọn kim khâu theo chỉ/vải",
+    "87": "túi thơm và bảo quản",
+    "88": "màn che sân khấu",
+    "89": "tự kiểm và cập nhật mục kiểm",
+    "90": "quyền sửa ý kiến theo bằng chứng",
+    "91": "bảo tồn ký ức khác biệt",
+    "92": "lắng nghe khoảng im lặng",
+    "93": "tỷ lệ khoảng rỗng vật liệu",
+    "94": "cấu trúc vỏ trứng",
+    "95": "phê bình vai trò chi tiết phụ trong kịch",
+    "96-97": "người sửa xe tìm lại dụng cụ của cha",
+    "98-99": "giản đơn hướng đến giảm gánh nặng người dùng",
+    "100-101": "hiệu quả và giới hạn của mẫu nghiệp vụ",
+    "102-104": "điều kiện tự quyết và trách nhiệm lựa chọn"
+  },
+  "limitations": [
+    "Chưa giải mù hoặc đọc bản ngữ độc lập; các phép thử của người soạn không thay evals.",
+    "Chưa gộp toàn đề, chưa kiểm trùng chủ đề giữa các phần bằng bản gộp.",
+    "Không tạo media, PDF, upload hoặc gửi Telegram; không thay file ngoài hai file được giao.",
+    "Không có dữ liệu log quản trị toàn máy để xác nhận số lỗi429 ngoài tác vụ này; không gặp429 trong công cụ đã gọi."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "runtime": "/usr/bin/python3, native Python 3.9; Kiwi từ .runtime/topik-macos-py39/lib",
+    "part_check_tung_nhom": {
+      "51-51": "0 lỗi, 0 ghi chú",
+      "52-52": "0 lỗi, 0 ghi chú",
+      "53-53": "0 lỗi, 0 ghi chú",
+      "54-54": "0 lỗi, 0 ghi chú sau sửa độ dài mẫu từ 589 lên 620 ký tự"
+    },
+    "part_check_final": "0 lỗi cấu trúc, 0 ghi chú; ngữ pháp 0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+    "J1": "0 cặp nghi ngờ, ngưỡng 0.45; so với 77 đề, trong đó 1 đề đang soạn song song",
+    "do_dai_mau_tinh_ca_dau_cach_va_dau_cau_khong_tinh_xuong_dong": {"53": 248, "54": 620},
+    "mau_51_52": "Mỗi chỗ có một câu chuẩn và hai biến thể, mỗi phương án đúng một câu; tự thử thay từng câu vào văn cảnh.",
+    "barem": "51/52: 5+5; 53: 7+7+16; 54: 12+12+26; mức A–F dẫn đúng mục 5 của chuẩn.",
+    "do_thi": "Parser gốc b7_make_chart_images.parse/validate xác nhận hai biểu đồ tròn, mỗi biểu đồ tổng 100%; số liệu 2015 60/30/10 và 2025 25/35/40; hai nguyên nhân nằm trong lớp chữ của ảnh 2025. Chỉ parse/validate, chưa tạo media.",
+    "quet_tu_vung": {
+      "pham_vi": "Toàn văn viet.md: câu lệnh, văn bản, mọi lớp chữ trong hình, mẫu và biến thể; quét Kiwi, chỉ xét token có chữ Hàn; đối chiếu toàn bộ vocab/vocab_final.tsv.",
+      "tags": ["NNG", "NNP", "NP", "VV", "VA", "VX", "MAG", "MM", "XR"],
+      "chuan_hoa": "VV/VA/VX thêm 다; không bỏ qua từ ngoài kho bằng gộp hay tách danh từ.",
+      "tu_ngoai_kho": ["얽히다", "공급원", "빼곡히", "죄책감", "게으름"],
+      "nguon_doi_chieu": "vocab/krdict_han_viet.jsonl; chỉ đọc mục từ, id, nghĩa, cấp và link, không trích ví dụ",
+      "dan_chung": [
+        {
+          "tu_tieng_Han": "얽히다", "id": "66966", "nghia_id": "2",
+          "nghia_Han": "무엇에 이리저리 관련이 되다.",
+          "nghia_Viet": "Trở nên có liên quan chỗ này chỗ khác với cái gì đó.",
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66966",
+          "vi_tri": "51 mẫu ㉡: 물건에 얽힌 사연; chọn nghĩa liên quan, không phải nghĩa 1 dây bị quấn rối"
+        },
+        {
+          "tu_tieng_Han": "공급원", "id": "22627", "nghia_id": "1",
+          "nghia_Han": "필요한 것을 마련해 주는 원천.",
+          "nghia_Viet": "nguồn cung cấp",
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22627",
+          "vi_tri": "53 câu lệnh, tài liệu, tiêu đề và mẫu; nguồn cung cấp điện"
+        },
+        {
+          "tu_tieng_Han": "빼곡히", "id": "61512", "nghia_id": "1",
+          "nghia_Han": "빈 공간이 없이 가득하게.",
+          "nghia_Viet": "kín mít, chật ních",
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61512",
+          "vi_tri": "54 mẫu: kế hoạch lấp kín lịch"
+        },
+        {
+          "tu_tieng_Han": "죄책감", "id": "90812", "nghia_id": "1",
+          "nghia_Han": "저지른 죄나 잘못에 대하여 책임을 느끼는 마음.",
+          "nghia_Viet": "cảm giác tội lỗi, cảm giác có trách nhiệm liên đới",
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90812",
+          "vi_tri": "54 mẫu: cảm giác có lỗi mỗi khi nghỉ"
+        },
+        {
+          "tu_tieng_Han": "게으름", "id": "28434", "nghia_id": "1",
+          "nghia_Han": "움직이거나 일하기를 싫어하는 태도나 버릇.",
+          "nghia_Viet": "sự lười biếng, sự biếng nhác",
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28434",
+          "vi_tri": "54 mẫu: không coi nghỉ ngơi là lười biếng"
+        }
+      ],
+      "chua_xac_minh": [],
+      "luu_y": "KRDICT sơ/trung/cao chỉ để tham khảo, không quy đổi thành cấp TOPIK 1–6. Năm từ được giữ vì thông dụng và phù hợp ngữ cảnh; toàn bộ ngoài kho đã có dẫn chứng đúng mục từ và nghĩa."
+    },
+    "loi_429": 0
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thông báo thu thập đồ vật cho phòng lưu kỷ niệm trường, giữ vật và gửi kèm câu chuyện.",
+    "52": "Chia nhiệm vụ lớn thành bước nhỏ tạo thành công và sự tự tin.",
+    "53": "Hai biểu đồ tròn cơ cấu nguồn cung điện một khu phố 2015/2025, nguyên nhân đóng một phần nhà máy than và hỗ trợ điện mặt trời tại nhà.",
+    "54": "Hiện trạng áp lực luôn bận rộn, hậu quả và giải pháp cá nhân/nơi làm việc; không bàn về so sánh bản thân, thời gian chờ hoặc thói quen tự kiểm."
+  },
+  "limitations": [
+    "Chưa qua giải mù hoặc duyệt bản ngữ/evals độc lập; không tự điền kết quả reviewer.",
+    "Chưa tạo hay kiểm trực quan ảnh/PDF; chưa upload Miwiz hay gửi Telegram.",
+    "Máy quét trùng ý dựa ngưỡng 0.45, không chứng minh tuyệt đối không trùng về ngữ nghĩa.",
+    "Chỉ ghi viet.md và viet-report.json; kiểm chuẩn của runner tự tạo bản sao trong .runtime/part-checks."
+  ]
+}

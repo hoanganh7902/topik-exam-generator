@@ -1,0 +1,546 @@
+{
+  "exam": "PBT-T2-0058",
+  "reviewer": "root actual image inspection",
+  "reviewed_at": "2026-12-11T14:14:31.515691+07:00",
+  "status": "PASS_VISUAL",
+  "source_sha256": "01331e98c65dc7f62e13f7f8fba59282c99c6e0c81d30a1272a2f70a91dd1fee",
+  "images": [
+    {
+      "file": "1_1.png",
+      "sha256": "7f3d6497ee6356c7aece1d43187bba497fe9557e4aa6e8b7ba8fe6bc28ce5d71",
+      "result": "PASS",
+      "note": "Wrong male/window vase placement."
+    },
+    {
+      "file": "1_2.png",
+      "sha256": "3e43f2bec54f95dacabe1f96d5c2089bbbe17f834c968157ffeb88f480c8b9fc",
+      "result": "PASS",
+      "note": "Correct② female places vase on low table before sofa; male clearing books."
+    },
+    {
+      "file": "1_3.png",
+      "sha256": "e5dcb280c04457f5d26d99b0dbb017a8a7ee8b09a0aae90bc6d70c704a877d62",
+      "result": "PASS",
+      "note": "Wrong sofa cushion location."
+    },
+    {
+      "file": "1_4.png",
+      "sha256": "1f190f7e0d16c8402091613c8a447ef6ad5b4b5d0d7547dab36d94505d6a458b",
+      "result": "PASS",
+      "note": "Wrong object: books on table."
+    },
+    {
+      "file": "2_1.png",
+      "sha256": "85777d614727b37b01fbcf765fa71de4585cba6337d7cc4634f592b6be24fd09",
+      "result": "PASS",
+      "note": "Wrong action: male lifts suitcase off floor."
+    },
+    {
+      "file": "2_2.png",
+      "sha256": "5b8a1decf186f372f5c3a467a7fd3bf0d45402ead9aa9c2392a491d0b6ed991c",
+      "result": "PASS",
+      "note": "Wrong subjects: female holds door/male pulls."
+    },
+    {
+      "file": "2_3.png",
+      "sha256": "8a708b7392227f37f79544256493a381c662bf4225ebc9399cb6c7620d134a90",
+      "result": "PASS",
+      "note": "Wrong posture/action: horizontal suitcase pushed."
+    },
+    {
+      "file": "2_4.png",
+      "sha256": "04838db23e659850c90fad7ef799be45f6241e040677813d2e332cf33f353c13",
+      "result": "PASS",
+      "note": "Correct④ male holds door inside/female pulls upright wheeled suitcase outside."
+    },
+    {
+      "file": "3_1.png",
+      "sha256": "42b2ee965da3226341ff8aefe316977381a284b9a11a53e6ee739955906e5919",
+      "result": "PASS",
+      "note": "30/50/20 distractor."
+    },
+    {
+      "file": "3_2.png",
+      "sha256": "76b57ab8010037cfd2d4ad14f2b8c08bd8cb627a4b6fc8958777836ca388dfc3",
+      "result": "PASS",
+      "note": "50/20/30 distractor."
+    },
+    {
+      "file": "3_3.png",
+      "sha256": "1acf39b74237ebeb2bb70575a0b03722f046cadd693d7d84c5641251ea5f6d4e",
+      "result": "PASS",
+      "note": "20/30/50 distractor."
+    },
+    {
+      "file": "3_4.png",
+      "sha256": "b3c92d3f8e4c091e482d6859d3fe01df3f1762ac577d4a29bee8c0c4fa42845c",
+      "result": "PASS",
+      "note": "Correct④ paper50/cloth30/plastic20."
+    },
+    {
+      "file": "51_email.png",
+      "sha256": "9d730eb98736c59797b4e6aaa1bf4e23e63386642a2f2dd6d9a48031aba55b46",
+      "result": "PASS",
+      "note": "Complete return email and two atomic blanks readable."
+    },
+    {
+      "file": "53_table.png",
+      "sha256": "09692f81457415bd30b3d46e32e6a70fab89c57417f282ee000693e92086c923",
+      "result": "PASS",
+      "note": "2018/2025 age20s70/40 age60s50/80 minutes readable."
+    },
+    {
+      "file": "59_ad.png",
+      "sha256": "ddcf012ec714e78f97029e24b346ede485eac156238c32886aa76314ea0bfe52",
+      "result": "PASS",
+      "note": "Transparent-lid shoebox; source text complete."
+    },
+    {
+      "file": "60_ad.png",
+      "sha256": "f577c4cfd3c49a2811d0d3afec485b0017b9a54e5b3473955e63574a482876d0",
+      "result": "PASS",
+      "note": "Soft glasses pouch; source text complete."
+    },
+    {
+      "file": "61_ad.png",
+      "sha256": "a7c38040323fd58f6581b535684dd2200cd36c4c73f5f414fce2982741d3ad2d",
+      "result": "PASS",
+      "note": "Spill-protection tablecloth; source text complete."
+    },
+    {
+      "file": "62_notice.png",
+      "sha256": "c4a644bf7d8772ad632b92c48edc9e53b31242e496b737e80c5820bef2f75425",
+      "result": "PASS",
+      "note": "Classroom privacy curtain source text complete."
+    },
+    {
+      "file": "63_notice.png",
+      "sha256": "820f989e8c06774f172785725b9c4030422508467a9b7f10487290750117c275",
+      "result": "PASS",
+      "note": "Collection boxes/clean bottles, no metal, June8–12 2–5pm, next-month village model; readable."
+    },
+    {
+      "file": "64_chart.png",
+      "sha256": "134cb17c934f52838fd485f1455adcda5c6bc6f90800d693351ab5e801598c7d",
+      "result": "PASS",
+      "note": "Morning15/40/30/15 afternoon30/25/20/25,5/10/15/20min legend clear."
+    }
+  ],
+  "pdf_pages": [
+    {
+      "pdf": "dap-an-doc.pdf",
+      "pdf_sha256": "a7bc9530b0115d002271278bfb8ba59324686487e11b633041448af7c81a62fe",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/dap-an-doc/page-1.png",
+      "render_sha256": "48d150fb72a9122e190e626ea22219e2e9f72f497caba726c381fdec6f20c3b5",
+      "result": "PASS",
+      "note": "Complete answer key readable."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "b735dd684038a9d1b90350fe9cdfcae2aa9f92e6549c025f22649c2f905b3342",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/dap-an-nghe-viet/page-1.png",
+      "render_sha256": "7c3e5dcfd7828be0a3475ca07c2303d4a5fb47b3ba40d837ef47f272aa2bbbcc",
+      "result": "PASS",
+      "note": "Listening answers, writing samples and rubric readable."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "b735dd684038a9d1b90350fe9cdfcae2aa9f92e6549c025f22649c2f905b3342",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/dap-an-nghe-viet/page-2.png",
+      "render_sha256": "e64a5b11dd6954a3e21fe52ca8c4b2aaccdb1f507b9ebeec07f0562a2ff9c69c",
+      "result": "PASS",
+      "note": "Listening answers, writing samples and rubric readable."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "b735dd684038a9d1b90350fe9cdfcae2aa9f92e6549c025f22649c2f905b3342",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/dap-an-nghe-viet/page-3.png",
+      "render_sha256": "7e75c1a04e1d6c4dc193df49f97bd0223a1e27f72ca1a7905f70bfcb63ed14c7",
+      "result": "PASS",
+      "note": "Listening answers, writing samples and rubric readable."
+    },
+    {
+      "pdf": "dap-an-nghe-viet.pdf",
+      "pdf_sha256": "b735dd684038a9d1b90350fe9cdfcae2aa9f92e6549c025f22649c2f905b3342",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/dap-an-nghe-viet/page-4.png",
+      "render_sha256": "ea260c4864cd64c93a5135d6c367c00d11c04dd3312579a0f392f64b63e2d437",
+      "result": "PASS",
+      "note": "Listening answers, writing samples and rubric readable."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-01.png",
+      "render_sha256": "c3b5e9d84222cd9c6039e3cf565d8327dbd122d90b0681ad93a4dc8c458e1cff",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-02.png",
+      "render_sha256": "325cdd84eaca93bd5e779280bf6baf5b8ce9922cada07ff87a532cc1afb27beb",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-03.png",
+      "render_sha256": "4762acaed4bc42b65dc9e59a8acdb733fa60b32a901355675a4e8d4dc6b18fb7",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-04.png",
+      "render_sha256": "a022935275d0f3217cfa77c2bd810e8ad652a2a9a8193a2b6cf18489e77e337c",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-05.png",
+      "render_sha256": "22c2d467f1add5db62bb743b7f948cdc2abac8cd985edb98d8ddf8b82d8770eb",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-06.png",
+      "render_sha256": "5167d59eac1b952c2ac9c556c100c8ae859e75dda505cf176eba6a2ed0efd089",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-07.png",
+      "render_sha256": "03a19aff1065501bf2e055e04058f0ee74271d3fe36cecd532d25a9a9dc2f527",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-08.png",
+      "render_sha256": "0eaa955944a7d9a1fdd2a8e093ba0c034a284b9070be1d6fd837e20de2d4dd96",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-09.png",
+      "render_sha256": "db83352bf7a598be3bb157579967b712485eabd76828722e32ad67ff6113b178",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-10.png",
+      "render_sha256": "741793147d4d0b08ff2f320f70eef721f06428669f240034e13c926acc0cf582",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 11,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-11.png",
+      "render_sha256": "b644e8c12a90e4655d486f53db5e023018a73e7e191b84da5918b1a1834add1d",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 12,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-12.png",
+      "render_sha256": "c05961e1feb7e0ab0f4bdafd5bf614d59facf33e2c8859e62343755cd0843eaa",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 13,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-13.png",
+      "render_sha256": "c032301bf41a3a284e3a3bc0c0968eec1f42095ca9af5d3ed9404d2a290a9fcd",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 14,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-14.png",
+      "render_sha256": "7b2fb43c3d22e3b78b9e8b245e33a6f705972287fab4899b5095c8cfe9ef007e",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 15,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-15.png",
+      "render_sha256": "c6070cd8ea54d2e74bacb114711c217bf4eb1caae1c1d3472fd1f7b74258e1d6",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-doc.pdf",
+      "pdf_sha256": "addcd7d302984d4534bd3d60d9c9c8ef305b631431ffc7ab8b68767033cb770c",
+      "page": 16,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-doc/page-16.png",
+      "render_sha256": "d6d76389d0dfb71cff56a580acfdf28b8220a0496694c6000131bfd39e248c6c",
+      "result": "PASS",
+      "note": "Underlines/shared passages/placement marks/choices readable; vegetable paragraph page14 checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-01.png",
+      "render_sha256": "a5522d5dcd81f5f3d2d61f11e487942fc78864fe15ba5b9530d2e4ea6b025eaf",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-02.png",
+      "render_sha256": "d3a6502f96ac703d97b982e26e92187487a4956c1488023b786e658b71069055",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-03.png",
+      "render_sha256": "518657b941d1d1bddfafeabb05e3a9bc5f9a8e0006b70afd78973ec4e5eb35ce",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-04.png",
+      "render_sha256": "00aa308187ef336ce7ad1e7efa07796e00ad425378410f04363e35ba4e640971",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-05.png",
+      "render_sha256": "42e684b62a6c52ffc1c4e2fe87c4db25a2aad2db0489bf5f1422a3e22fca789b",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-06.png",
+      "render_sha256": "fb09486281052d1a7c7023d79a394f269fed3a69c67d9797c6ef55aba8fdc513",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-07.png",
+      "render_sha256": "1d406f7db3dc3e7229ba0b6eeb447ad489be0a03301fd32e6b57df5f96760af3",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-08.png",
+      "render_sha256": "8a683a17075901c5f305a6a750764b67195430622fa484646f350d563f58113c",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-09.png",
+      "render_sha256": "7388557449dd0c15e2484926b3e49befea03e71009c1ecfd466e37ef4c1d09c8",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-10.png",
+      "render_sha256": "b426f6dabb26de22568addf30011c6973e3deb5b50a07d19de9d7d2f2f68e39c",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 11,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-11.png",
+      "render_sha256": "b3d226573b2e7b0b63d22d2a2606fe75dbbec7c4ba41e366bc8e92a40df1bb7f",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 12,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-12.png",
+      "render_sha256": "d193eb3a456d50943ebcaa0e36eca6602f2b17b6cf1146a7e2b23517595fb106",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 13,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-13.png",
+      "render_sha256": "f14b9a91a46cb0762923da84a1888c0cd8ee6042949201cde76d1a07a977bde9",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "de-thi-nghe-viet.pdf",
+      "pdf_sha256": "fd0ccdd683d6e235357065eef08efcb4a35a7810416316fddc13f3ea4e3d5404",
+      "page": 14,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/de-thi-nghe-viet/page-14.png",
+      "render_sha256": "6ce758fd214eda1ed1bffbf2de0e670c719098e1090b18d91fdeea0e6e7b9926",
+      "result": "PASS",
+      "note": "Grids/writing readable, page13 survey500/two supplied causes/allvalues checked, no answer leakage."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 1,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-01.png",
+      "render_sha256": "d24db46fe87e72673d14c509dba518392e6cbe111130d7d50517a013b5951e08",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 2,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-02.png",
+      "render_sha256": "784ec26e0d9ecb54f8b8f9b13b8bf7d1304c74138d7d1191d438de21bb068bdc",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 3,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-03.png",
+      "render_sha256": "e89168e81a75dd181466ae9893356c52d8d88ea6770b4eaa692174f9181b63ce",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 4,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-04.png",
+      "render_sha256": "1ead243c52acf945d7878224d558d516cddc2c0a4a10d18ec50fb88f7a1878bd",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 5,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-05.png",
+      "render_sha256": "f5d51e852519439934b062b9950f85edd79289e5cca5969e6083e06ea0ba309a",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 6,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-06.png",
+      "render_sha256": "7db74c8448ddfa797191fae92c14e17bca0df59718aec264978ed518f60f566e",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 7,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-07.png",
+      "render_sha256": "b95e76b961bfe63099664b9e7336d7b8cafc14e6e3a158cf464b00fdbfd99ad8",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 8,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-08.png",
+      "render_sha256": "3110ecc06b865b057b1b855722b50bd3a8213f52644072f37cbc20b43d01d2fc",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 9,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-09.png",
+      "render_sha256": "4fc35a4aae25de8a0b1115f3f3fdbb25c7d4cfd4e01cc1c34f61708501e113cb",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    },
+    {
+      "pdf": "script-nghe.pdf",
+      "pdf_sha256": "eb4c56bb32023071721702453f4ee8596b78562bb0b8734cdb9954916ee3e572",
+      "page": 10,
+      "render": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/visual-review/PBT-T2-0058/script-nghe/page-10.png",
+      "render_sha256": "3e15ed030dee9f5cb2c5702a183049f0da1da632d495ea87c86e4d19a9afe2d3",
+      "result": "PASS",
+      "note": "Complete listening script and answer labels readable, no clipping; actually viewed two-page batches."
+    }
+  ],
+  "rejected_then_repaired": [],
+  "notes": [
+    "Question1 book clearing visibly in progress; correct vase location clear.",
+    "Minor trouser/flower decorative variations do not determine answer."
+  ],
+  "limitations": [
+    "M5 audio not listened to by ear; machine checks only.",
+    "U3 no learner response data."
+  ],
+  "api_verification": "api-verification.json"
+}

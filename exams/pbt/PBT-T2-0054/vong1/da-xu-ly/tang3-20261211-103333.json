@@ -1,0 +1,50 @@
+{
+ "da_kiem": [
+  5,
+  70,
+  72,
+  75,
+  82,
+  83,
+  89,
+  90,
+  91,
+  92,
+  98,
+  99
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 75,
+   "muc": "CHẶN",
+   "mo_ta": "Câu `가장자리에 놓이는 조각에는 한쪽이 직선이므로` có quan hệ chủ-vị sai/không tự nhiên: với `조각에는`, không thể nói trực tiếp `한쪽이 직선이다` theo nghĩa một cạnh của mảnh ghép là đường thẳng. [B nêu, người phân xử đồng ý]",
+   "sua": "Sửa thành `가장자리에 놓이는 조각은 한쪽 면이 직선이므로` hoặc `가장자리에 놓이는 조각에는 한쪽에 직선인 면이 있으므로`."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D6",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 ở ④ thể hiện chính sự đối lập mà đoạn văn giải thích: ghi mọi suy nghĩ như nhật ký khác với lưu căn cứ chọn điều kiện. ④ còn sai ở 순서 없이 và mục đích ghi suy nghĩ cá nhân; ①, ② không dùng 모두 nhưng cũng sai theo lập luận. Từ này không tự xác định được đáp án ③ và không tạo phương án đúng thứ hai. / Từ `모두` không tự nó làm lộ đáp án; phương án ④ sai dựa trên đối chiếu trực tiếp với câu `개인의 생각을 빠짐없이 옮긴 일기와는 다르다`, còn phương án ③ khớp đầy đủ với ý phải ghi căn cứ chọn điều kiện."
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phần trùng được báo là câu lệnh chuẩn '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.', không phải nội dung bài đọc hay tình huống sao chép. Mục 7 của quy tắc chung yêu cầu giữ nguyên câu lệnh. Không có căn cứ sửa câu lệnh hoặc quy kết trùng nội dung từ dấu hiệu này. / `( )에 들어갈 말로 가장 알맞은 것을 고르십시오.` là câu lệnh chuẩn, cố định của dạng câu TOPIK, không phải nội dung sáng tạo của giáo trình; diễn đạt lại sẽ làm sai quy tắc giữ nguyên câu lệnh."
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 99,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ③ sai vì suy ra người nghiên cứu sau không cần xem xét điều kiện mới, trái với mục đích lưu căn cứ để quyết định khi dụng cụ thay đổi; bỏ 모두 cũng vẫn sai. ① và ② có căn cứ loại riêng, còn ④ tóm đúng luận điểm. 모두 mô tả kiểu ghi toàn bộ suy nghĩ đã được bài phân biệt với hồ sơ nghiên cứu, không làm mất tính duy nhất của đáp án. / Phương án ③ không sai chỉ vì có `모두` mà còn đảo hẳn luận điểm: văn bản phân biệt hồ sơ căn cứ với nhật ký ghi mọi ý nghĩ và khẳng định cần kiểm tra điều kiện mới. Vì vậy đáp án ④ vẫn được xác định bằng nội dung, không phải bằng dấu hiệu tuyệt đối."
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-11",
+  "ket_luan": "không đạt"
+ }
+}

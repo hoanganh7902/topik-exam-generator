@@ -1,0 +1,24 @@
+{
+ "da_kiem": [55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104],
+ "loi": [
+  {"ma_muc":"A5","cau":60,"muc":"CHẶN","mo_ta":"Lớp chữ [2] \"고장 난 곳을 가져오세요\": \"곳\" là nơi chốn, không thể \"mang đến\" (가져오다); tiếng Hàn sai/rất gượng, dạy cách nói sai.","sua":"Đổi thành \"고장 난 것을 가져오세요. 그날 바로 고쳐 드려요\" (hoặc \"고장 난 물건을 ...\"); giữ \"바퀴\" làm gợi ý để đáp án vẫn suy ra được là 자전거 수리."},
+  {"ma_muc":"A3","cau":94,"muc":"CHẶN","mo_ta":"Câu chèn \"이런 것들은 모양과 크기가 제각각이어서 값을 정확히 따지기 어려웠다.\" đặt được ở ㉠ (tiền ngữ \"곡식이나 천\", sau đó \"그러나 이 방식은...불편\" vẫn mạch lạc) lẫn ㉢ (tiền ngữ \"조개껍데기나 작은 금속 조각\", đáp án). Hai vị trí cùng bảo vệ được nên đáp án ① và ③ đều hợp lý; nhãn nhiễu ① \"chưa có tiền ngữ\" sai vì \"곡식이나 천\" là tiền ngữ hợp lệ.","sua":"Làm câu chèn chỉ về đúng nhóm ở ㉢, ví dụ \"조개껍데기나 금속 조각 같은 것도 모양과 크기가 제각각이어서 값을 정확히 따지기 어려웠다.\" (hoặc \"이런 물건들\" kèm 조개껍데기); kiểm lại ㉠ không còn nhận được câu này."},
+  {"ma_muc":"A3","cau":67,"muc":"CẢNH BÁO","mo_ta":"Phương án ③ (나)-(라)-(다)-(가) còn bảo vệ yếu được: (다) \"또\" nối thêm sau lý do (라), rồi (가) \"그러므로\" kết luận chung. Đáp án ④ tự nhiên hơn nhưng chênh lệch không lớn.","sua":"Cho (다) có dấu hiệu rõ là ý bổ sung sau kết luận, ví dụ \"그리고 빨래를 마친 뒤 헹굼을 한 번 더 하면 ...\" hoặc đổi (가) thành câu cần 그러므로 trực tiếp sau (라) bằng nội dung \"그러므로 세제는 설명서에 적힌 양만\" kèm \"(라)의 내용\" ngay trước; hoặc bỏ \"또\" ở (다) và thêm tiền ngữ chỉ về (가)."},
+  {"ma_muc":"A8","cau":85,"muc":"CẢNH BÁO","mo_ta":"Đoạn nói \"파란색이나 초록색 방에 있으면 ... 시간이 천천히 흐르는 것처럼 느껴진다\": nghiên cứu thường nêu ngược lại (màu lạnh làm thời gian thấy ngắn hơn, màu ấm làm thấy dài hơn), dữ kiện đáng ngờ.","sua":"Bỏ vế về thời gian, ví dụ \"파란색이나 초록색 방에 있으면 마음이 차분해진다\"."},
+  {"ma_muc":"A5","cau":83,"muc":"CẢNH BÁO","mo_ta":"Phương án ① và ③ viết \"신 맛\" (tách chữ) trong khi đoạn viết đúng \"신맛\"; \"신맛\" là một từ ghép, lỗi chính tả trong phương án và không nhất quán.","sua":"Sửa \"신 맛\" thành \"신맛\" ở ① và ③."},
+  {"ma_muc":"D7","cau":87,"muc":"CẢNH BÁO","mo_ta":"Nội dung trùng với Nghe 33-34 (vũ điệu ong mật: gần thì múa vòng tròn, xa thì đi thẳng, chia sẻ vị trí hoa); thí sinh đã nghe nên câu 87 lộ đáp án, và vi phạm không trùng chủ đề giữa các nhóm.","sua":"Đổi chủ đề đoạn 87 sang chủ đề khoa học tự nhiên khác (ví dụ loài vật hay thực vật khác) và đổi lại đáp án tương ứng."},
+  {"ma_muc":"J4","cau":66,"muc":"GHI CHÚ","mo_ta":"Chủ đề chợ trao đổi đồ (나눔 장터) trùng với Nghe 25-26; câu 91 và 75-76 cùng chủ đề hàng xóm/chào hỏi.","sua":"Nếu có lượt sửa thì đổi chủ đề của 66 hoặc 91."},
+  {"ma_muc":"A5","cau":72,"muc":"GHI CHÚ","mo_ta":"Phương án ④ \"일부러 보여 주려고\" + \"있다\" sai ngữ pháp rõ nên quá dễ loại.","sua":"Đổi ④ thành cụm đúng ngữ pháp như \"일부러 무시하고\"."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"J1","cau":59,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.72 với câu 59 đề 0002: cùng dạng quảng cáo mua lại/bán sách cũ. Đổi sang sản phẩm/dịch vụ khác (ví dụ đổi đồ chơi, sửa giày, mượn dụng cụ) và đáp án khác."},
+  {"ma_muc":"J1","cau":60,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.65 với câu 59 đề 0009: cùng ý tưởng quảng cáo dịch vụ sửa chữa; cần đổi dịch vụ và đáp án, đồng thời sửa lỗi \"고장 난 곳\" (xem lỗi A5 câu 60)."},
+  {"ma_muc":"J1","cau":77,"quyet_dinh":"sửa","ly_do":"Điểm giống 0.58 với câu 77 đề 0009; tình huống mẹ-con, mẹ để lại giấy ghi chú và đáp án \"미안하다\" là mô-típ dễ trùng; nên đổi quan hệ nhân vật hoặc tình huống (ví dụ bạn bè, hàng xóm) và đáp án cảm xúc."},
+  {"ma_muc":"D6","cau":83,"quyet_dinh":"chấp nhận","ly_do":"\"모두\" ở ② là nhiễu sai rõ; các phương án khác cũng có từ cực đoan (아예 ở ①, 똑같은 ở ④), đáp án ③ không bị lộ nhờ từ tuyệt đối."},
+  {"ma_muc":"D6","cau":84,"quyet_dinh":"chấp nhận","ly_do":"\"모두\" ở ② và \"모든 ... 꼭\" ở ④ cùng có, đáp án ③ không có từ tuyệt đối nhưng ① cũng \"훨씬 더\", nên không tạo dấu hiệu lộ đáp án rõ."},
+  {"ma_muc":"D6","cau":86,"quyet_dinh":"chấp nhận","ly_do":"\"전혀\" ở ④ và \"곧바로\" ở ③ cùng cực đoan; ② là câu bám sát đoạn, không lộ qua từ tuyệt đối."},
+  {"ma_muc":"D6","cau":91,"quyet_dinh":"chấp nhận","ly_do":"\"모두\" ở ① đi cùng \"가장 중요하다\", ④ cũng cực đoan \"먼저\"; đáp án ② là ý chính ở câu cuối, không bị lộ bởi từ tuyệt đối."},
+  {"ma_muc":"D6","cau":101,"quyet_dinh":"chấp nhận","ly_do":"\"모두 사라지고\" ở ① là nhiễu sai rõ; ③ và ④ cũng khẳng định mạnh (많이 쓸수록, 자연스러운), đáp án ② nêu \"~수 있다\" nên lộ nhẹ nhưng chấp nhận được (mục mềm)."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"
+}

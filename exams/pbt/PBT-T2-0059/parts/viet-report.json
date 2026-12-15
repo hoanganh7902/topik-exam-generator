@@ -1,0 +1,25 @@
+{
+  "part": "viet",
+  "da_soan": "Câu 51–54 (4 nhóm đơn): 51 thông báo hình loại D, 52 đoạn chữ, 53 đồ thị cột loại E có Chuỗi (2 chuỗi), 54 nghị luận ba gợi ý; đều có đáp án mẫu, lỗi thường gặp, ý chính cho thẻ Miwiz",
+  "checks": {
+    "b5_check_structure viet:51-54": "0 lỗi, 0 ghi chú",
+    "b5_check_extra": "0 CHẶN, 0 CẢNH BÁO",
+    "b5_check_grammar": "0 CHẶN, 0 CẢNH BÁO",
+    "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+    "b5_check_part (J1)": "0 cặp nghi ngờ (51 đề trong sổ)",
+    "b5_check_mo_ho": "0 lỗi CHẶN (Viết không có câu sắp xếp/chèn)",
+    "do_dai": "câu 53 mẫu 237 ký tự (200–300); câu 54 mẫu 617 ký tự (600–700); đếm bằng script, không tính xuống dòng"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "thông báo đổi giờ xe buýt đường dài do tuyết (giao thông)",
+    "52": "lịch sử tem thư (người nhận trả phí -> người gửi dán tem)",
+    "53": "mục đích đi tàu điện đô thị ngày thường và cuối tuần (E cột, hai chuỗi, tổng mỗi chuỗi 100%)",
+    "54": "giới hạn số khách vào điểm du lịch (ưu điểm, vấn đề, cách vận hành)"
+  },
+  "limitations": [
+    "Đã đổi chủ đề 51, 52, 53 sau khi grep các phần khác (nghe-a, nghe-b, doc-a, doc-b) để tránh trùng: biển/ven biển, tủ lạnh, bản đồ/dẫn đường, thuê xe, đèn giao thông.",
+    "Doc-a có biểu đồ phương tiện (có chữ 고속버스) và nghe-a có 관광 열차: trùng từ, không trùng tình huống; điều phối xem lại nếu muốn tránh hoàn toàn.",
+    "Chưa tự giải độc lập bằng người; chưa tạo media; chưa chạy evals."
+  ]
+}

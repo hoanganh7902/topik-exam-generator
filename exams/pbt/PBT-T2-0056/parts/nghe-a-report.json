@@ -1,0 +1,56 @@
+{
+  "part": "nghe-a",
+  "da_soan": "1–30; đủ 30 câu, các nhóm 1–3, 4–8, 9–12, 13–16, 17–20 và năm cặp 21–30",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0056 nghe-a",
+    "tung_nhom": "Đã kiểm ngay sau từng nhóm, sửa lỗi trước khi soạn nhóm sau; tất cả nhóm cuối cùng 0 lỗi.",
+    "final": "--final: cấu trúc 0 lỗi, 7 ghi chú; ngữ pháp 0 CHẶN, 3 CẢNH BÁO; J1 0 cặp nghi ngờ khi so 48 đề, gồm 3 đề đang soạn song song.",
+    "khung": "Đã kiểm bằng runner: điểm, mức khó, đáp án và độ dài; cuối cùng không còn ghi chú lệch khoảng độ dài mục tiêu.",
+    "tu_ngoai_kho": {
+      "1": ["나란히"],
+      "8": ["저쪽"],
+      "10": ["줄자", "커튼"],
+      "11": ["그거"],
+      "16": ["깔다", "찬장", "포개다"],
+      "27–28": ["그거"]
+    },
+    "ghi_chu_tu_vung": "Các từ máy đánh dấu đều ở lời nghe, trong hạn mức từng nhóm; không có lỗi từ vượt trần trong phương án. Chưa tra từ điển để gán cấp riêng cho những mục ngoài kho này.",
+    "ngu_phap": "Ba cảnh báo là mẫu định ngữ 는+쪽 tại câu 1 và voice chung 29–30. Giữ vì là định ngữ chỉ hướng/phía: chỗ đưa chân vào dép và phía khán giả ngồi. Đã rà chủ ngữ, trợ từ, mốc quá khứ và trình tự công việc.",
+    "tu_giai": "Đã đối chiếu đáp án với lời nghe, tự bác từng nhiễu và ghi lý do cùng mã chiến lược. Hành động 9–12 phân biệt việc đã xong, việc của nam, đề xuất bị đổi và kết luận cuối; nguồn 13–16, 20, 25–26, 29–30 đúng loại cố định.",
+    "media_script": "Có 25 khối VOICE, gồm 20 câu độc lập và 5 đoạn chung; từng VOICE/HÌNH có fence riêng. Có 8 mô tả tranh A và đủ 4 bảng số liệu đồ thị E. Không sinh media."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "Sắp hai đôi dép ở cửa, hướng đưa chân vào dép",
+    "2": "Treo khăn ướt trên thanh ở bể bơi, giữ khoảng cách và đặt túi trên ghế",
+    "3": "Khảo sát số giờ sử dụng đèn bàn trong ngày",
+    "4": "Xin mượn thang lấy hộp trên cao",
+    "5": "Chọn điểm đón khách đến trễ để tránh đi lạc nhau",
+    "6": "Quên phiếu gửi đồ, xác nhận bằng ngày gửi",
+    "7": "Đề nghị lùi giờ ăn tối",
+    "8": "Nhờ chuyển ghế ra khỏi lối đi",
+    "9": "Gửi ảnh tập thể đã thống nhất lựa chọn",
+    "10": "Đo chiều dài cửa sổ trước khi mua vải rèm",
+    "11": "Mượn xe kéo để chuyển hộp nặng",
+    "12": "Phân giấy màu theo màu thay vì theo kích thước",
+    "13": "Đối thoại về phương thức trả tiền và giặt chăn ở phòng giặt",
+    "14": "Thông báo đóng đường giữa sân để sửa mặt đường",
+    "15": "Bản tin mở triển lãm động vật bằng đất sét và lịch hoạt động trải nghiệm",
+    "16": "Phỏng vấn cách xếp và cầm đồ thủy tinh",
+    "17": "Giảm hành lý bằng cách bỏ vật có sẵn ở nơi ở",
+    "18": "Đổi lượt làm việc nhà để hiểu công sức của nhau",
+    "19": "Hỏi rõ điều kiện trả đồ trước khi ký hợp đồng thuê",
+    "20": "Phỏng vấn cách tập trung và tự tóm tắt khi dùng tài liệu âm thanh",
+    "21–22": "Chia thông tin sổ liên lạc thành các ô riêng theo loại",
+    "23–24": "Đổi phiếu đồ uống bị phát nhầm giữa nước quả và trà",
+    "25–26": "Bưu tá miền núi đổi thứ tự ghé nhà theo giờ sinh hoạt của người nhận",
+    "27–28": "Yêu cầu ghi ngày kết thúc trực tiếp thay vì số ngày tính từ lúc bắt đầu",
+    "29–30": "Nghề đo lượng ánh sáng trên sân khấu, kiểm lại sau khi chỉnh đèn"
+  },
+  "limitations": [
+    "Chưa có evals độc lập; kết quả tự kiểm không thay cho giải mù và reviewer.",
+    "Chưa tạo hoặc xem ảnh, PDF, audio; chưa nghe audio bằng tai.",
+    "Không sửa de-nhap.md/khung.tsv hay các phần khác; không upload và không Telegram.",
+    "Không đọc đề thật, giáo trình, đề mẫu cũ hoặc kết quả reviewer đề khác. J1 dùng bộ kiểm tự động của dự án."
+  ]
+}

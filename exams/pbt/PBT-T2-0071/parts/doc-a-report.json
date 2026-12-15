@@ -1,0 +1,58 @@
+{
+  "part": "doc-a",
+  "da_soan": {"ma": "PBT-T2-0071", "cau_phang": "55–79", "cau_doc": "1–25", "so_cau": 25, "tep": "parts/doc-a.md"},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0071 doc-a",
+    "tung_nhom": [
+      {"cau": "55-56", "loi_cuoi": 0},
+      {"cau": "57-58", "loi_cuoi": 0},
+      {"cau": "59-62", "loi_cuoi": 0},
+      {"cau": "63-66", "loi_cuoi": 0},
+      {"cau": "67-69", "loi_cuoi": 0},
+      {"cau": "70-72", "loi_cuoi": 0},
+      {"cau": "73-74", "loi_cuoi": 0},
+      {"cau": "75-76", "loi_cuoi": 0},
+      {"cau": "77-78", "loi_cuoi": 0},
+      {"cau": "79", "loi_cuoi": 0}
+    ],
+    "final": {"exit_code": 0, "cau": 25, "loi_cau_truc": 0, "ghi_chu_tu_ngoai_kho": 10, "ghi_chu_do_dai": 0, "ngu_phap_chan": 0, "ngu_phap_canh_bao": 2, "mo_ho_chan_may": 0, "j1_cap_nghi_ngo": 0, "j1_so_de_so_sanh": 63, "j1_de_dang_soan_song_song": 3},
+    "ngu_phap_canh_bao": [
+      {"cau": 62, "mau": "ᆯ+분", "xu_ly": "Giữ: 만들 분 là định ngữ tương lai + danh từ kính trọng chỉ người, đúng văn phong tuyển người."},
+      {"cau": 62, "mau": "며+만들", "xu_ly": "Giữ: 가능하며 만드는 법을 알려 드립니다 nối điều kiện được ứng tuyển với việc hướng dẫn cách làm; không phải cấu trúc riêng 며+만들."}
+    ],
+    "tu_giai": {
+      "67": "나 tạo hình chữ → 라 chuyển hình đảo lên gỗ → 가 khắc theo đường đã chuyển → 다 thử dấu hoàn chỉnh. Đã thử đủ bốn phương án; chỉ ④ giữ tiền ngữ và thời gian.",
+      "68": "다 duỗi dây → 가 uốn đầu → 라 bọc đầu đã uốn → 나 kiểm móc hoàn chỉnh bằng túi. Đã thử đủ bốn phương án; chỉ ③ giữ các bước.",
+      "69": "라 xác định bắc → 나 thấy kim chỉ hộp → 다 mở hộp tìm sắt → 가 dọn hộp rồi thử lại. Đã thử đủ bốn phương án; chỉ ② đúng.",
+      "cac_cau_khac": "Đã thay lần lượt bốn phương án vào ngữ cảnh hoặc đối chiếu từng phương án với văn bản. Mỗi câu ghi ba lý do loại riêng trong Nhiễu; chưa thay thế giải mù độc lập."
+    },
+    "tra_tu": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "cach_doi_chieu": "Khớp tu_tieng_Han, id mục từ và id nghĩa; chỉ dùng mục từ, nghĩa, trình độ và link. Không dùng ví dụ để soạn.",
+      "luu_y_cap": "Trình độ 초급/중급/고급 của KRDICT chỉ là tham khảo; không suy thành exact TOPIK 1–6.",
+      "bang_dan_chung": [
+        {"cau": [59], "tu_tieng_Han": "밟히다", "id": "57998", "nghia_id": "1", "nghia": "bị đạp, bị giẫm; bị đặt dưới chân và giẫm lên", "nghia_trong_cau": "dây điện bị giẫm", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57998"},
+        {"cau": [60], "tu_tieng_Han": "돌돌", "id": "48254", "nghia_id": "2", "nghia": "vòng vòng; vật nhỏ được cuốn tròn thành nhiều lớp", "nghia_trong_cau": "cuộn túi đựng cọ lại", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48254"},
+        {"cau": [63], "tu_tieng_Han": "겉면", "id": "31339", "nghia_id": "1", "nghia": "mặt ngoài; mặt nhìn thấy hoặc ở ngoài đồ vật", "nghia_trong_cau": "mặt ngoài phong bì chứa đất", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=31339"},
+        {"cau": [67], "tu_tieng_Han": "찍히다", "id": "37218", "nghia_id": "2", "nghia": "được hằn lên, đóng lên, in lên do tì vào mặt phẳng và ấn xuống", "nghia_trong_cau": "tên được đóng lên giấy bằng con dấu; không dùng mục đồng âm 79623 nghĩa bị chặt/cứa", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37218"},
+        {"cau": [67], "tu_tieng_Han": "파내다", "id": "82167", "nghia_id": "1", "nghia": "đào lấy, bới lấy; đào lấy thứ nằm bên trong", "nghia_trong_cau": "lấy bớt phần gỗ theo đường để khắc chữ", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82167"},
+        {"cau": [68], "tu_tieng_Han": "구부리다", "id": "35048", "nghia_id": "1", "nghia": "gập, bẻ cong; làm cong về một phía", "nghia_trong_cau": "uốn cong đầu dây móc", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=35048"},
+        {"cau": [68], "tu_tieng_Han": "버티다", "id": "14497", "nghia_id": "6", "nghia": "chịu; chịu đựng sức nặng hoặc áp lực", "nghia_trong_cau": "móc chịu trọng lượng của túi", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497"},
+        {"cau": [68], "tu_tieng_Han": "철사", "id": "81894", "nghia_id": "1", "nghia": "dây thép, dây kim loại; dây mảnh làm bằng sắt", "nghia_trong_cau": "dây của móc áo được uốn lại", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81894"},
+        {"cau": [71], "tu_tieng_Han": "살아남다", "id": "16737", "nghia_id": "1", "nghia": "sống sót, còn sống; giữ được mạng sống trong tình huống suýt chết", "nghia_trong_cau": "hạt sống qua điều kiện khô thiếu nước", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16737"},
+        {"cau": [73,74], "tu_tieng_Han": "산길", "id": "15674", "nghia_id": "1", "nghia": "đường núi; lối đi trong núi", "nghia_trong_cau": "đường của chuyến đi bộ", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15674"},
+        {"cau": [77,78], "tu_tieng_Han": "구겨지다", "id": "43493", "nghia_id": "1", "nghia": "bị nhàu nát, bị nhăn nhúm; có vết nhăn xuất hiện", "nghia_trong_cau": "vải bị nhăn khi tập may, không phải nghĩa tinh thần bị tổn thương", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=43493"},
+        {"cau": [77,78], "tu_tieng_Han": "첫날", "id": "72056", "nghia_id": "1", "nghia": "ngày đầu tiên; ngày việc nào đó bắt đầu lần đầu", "nghia_trong_cau": "ngày đầu học may", "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72056"}
+      ],
+      "chua_xac_minh": [],
+      "tu_da_thay": [{"cau": 70, "tu": "알림", "ly_do": "Không có mục từ độc lập khớp trong KRDICT cục bộ; đã thay bằng 안내/전화 trong kho rồi kiểm lại final."}],
+      "gioi_han": "12 mục ngoài kho còn dùng đều ở văn bản/hình trong hạn mức từng nhóm; không có từ ngoài kho trong phương án của bản cuối."
+    }
+  },
+  "nghi_ngo_j1": {"so_cap": 0, "nguong": 0.45, "xu_ly": "Final-check không nêu cặp nghi ngờ nên không có cặp cần phân xử bề mặt/cùng ý."},
+  "chu_de": {
+    "55": "thói quen uống nước ngay sau mở mắt", "56": "bỏ ớt để trẻ ăn được", "57": "đọc sách trên xe vì muốn biết kết", "58": "chỉ làm việc suốt ngày đông khách",
+    "59": "ống bọc gom dây điện", "60": "túi cuộn đựng cọ", "61": "miếng chống trượt dán sàn phòng tắm", "62": "tuyển nhân viên làm mô hình tàu", "63": "giờ tiếp nhận mẫu đất khô", "64": "số lượt dùng hai sân chơi", "65": "kéo dài giờ chuyến buýt cuối", "66": "thi ảnh cận cảnh vật nhỏ", "67": "làm con dấu", "68": "uốn móc treo từ móc áo", "69": "thử la bàn gần hộp sắt", "70": "tự nhớ trước khi máy nhắc", "71": "hạt đợi nước trong môi trường khô", "72": "thành thạo điều khiển xe đạp", "73-74": "đi bộ chậm để cảm nhận hành trình", "75-76": "suy hành vi động vật qua dấu vết", "77-78": "tự hoàn thành túi trong buổi học may", "79": "dân giúp rạp cũ mở cửa lại"
+  },
+  "limitations": ["Chỉ soạn và tự kiểm phần doc-a; chưa thực hiện evals độc lập, media, PDF hoặc số hóa Miwiz.", "Máy không chứng minh được tính duy nhất theo ngữ nghĩa; đã tự thử đủ phương án, vẫn cần giải mù và người duyệt bản ngữ theo luồng chính.", "Bản cuối còn hai cảnh báo ngữ pháp mềm tại câu 62; lý do giữ nêu trong checks.", "Nhóm tiêu đề 79–81 chỉ có câu 79 trong phần này; phần doc-b cung cấp 80–81 để bộ gộp nối nhóm."]
+}

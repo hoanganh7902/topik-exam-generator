@@ -1,0 +1,496 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 80,
+   "muc": "CHẶN",
+   "mo_ta": "Các phương án ①, ②, ③ đều viết sai trợ từ trong cụm '설계도을'; '설계도' kết thúc bằng nguyên âm nên không thể đi với '을'. [B nêu, người phân xử đồng ý]",
+   "sua": "Đổi cả ba chỗ '설계도을' thành '설계도를'."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 사례 ở câu 43 là trường hợp chuyển thể, câu 46 là cách phân tích ví dụ, câu 50 là ví dụ giả định để xét lại thông niệm. Từ chung không cho biết đáp án nếu chưa hiểu nội dung và không làm ba bài đo cùng một luận điểm. / chấp nhận: 조건 ở câu 23 chỉ điều kiện thuê, câu 31 chỉ điều kiện đi bộ, câu 34 chỉ tham số tốc độ trong mô hình. Ba nghĩa ngữ cảnh khác nhau, không lộ đáp án chéo. / chấp nhận: 직접 ở câu 20 là thử dụng cụ, câu 21 là đối chiếu hàng thực nhận, câu 45 là tìm đường nổi. Đây là phó từ thông dụng, thông tin cần đo và phương án sai khác nhau nên sự lặp không gây lỗi nội dung. / chấp nhận: 상자 ở câu 61 là đối tượng cho thuê, câu 64 là đơn vị phân loại trong biểu đồ, câu 76 gắn trách nhiệm rửa và chuyển hộp. Chỉ trùng danh từ dụng cụ, không cho phép lấy đáp án bài này giải bài kia; số liệu và hành động đều cần đọc riêng. / chấp nhận: 함께 ở 81 chỉ trưng bày hai góc ảnh, ở 91 chỉ hòa tấu, ở 99 chỉ ghi kèm bối cảnh địa phương và ở 101 chỉ công bố kèm ghi chép môi trường. Phó từ quan hệ phổ biến không phải cùng một từ khóa nội dung dẫn tới cùng suy luận. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Ba biểu đồ sai đều hoán đổi số liệu nhưng lần lượt đảo cặp một/tháng ba, tháng ba/sáu và một/sáu. Chỉ biểu đồ ② khớp đủ 50–30–20; không có đáp án cạnh tranh. Đa dạng nhãn chiến lược là mục mềm. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 4,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 nằm trong cấu trúc phủ định bộ phận 모두 같지는 않아요, không phải khẳng định tuyệt đối. Phương án ③ sai vì không đáp đề nghị đổi nắp, còn ④ tiếp nhận đúng mong muốn chỉ đổi nắp. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 17,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 ở ② tạo đối lập nội dung có chủ đích với 자주 신는 것만 và 나머지를 옮기는. Người nghe cần nhận ra chủ trương chia nơi cất; từ này không tạo đáp án thứ hai. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh cố định của dạng bài, phải giữ; nội dung kiểm hàng và bộ phận thử miễn phí riêng biệt, không có bằng chứng sao chép ngữ liệu. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỗ trùng chỉ là câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오.; dữ kiện thuê mười giá đỡ phải báo trước ba ngày là nội dung riêng, không phải bằng chứng sao chép bài. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh 들은 내용과 같은 것을 고르십시오. là khuôn bắt buộc. Đoạn sửa dây giày và lịch thứ ba/thứ sáu có thông tin riêng; không sửa câu lệnh chỉ vì trùng khuôn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cảnh báo chỉ trúng câu lệnh chuẩn, không trúng lời thoại về tập di chuyển bàn bằng dấu sàn. Giữ câu lệnh và nội dung hiện tại. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① bị bác do thời điểm 오늘 so với 어제 받은 것들 trong lời nghe, không chỉ vì 모두. ② khớp chính xác cách lấy năm mẫu theo ngày sản xuất. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là chỉ dẫn dạng bài. Nội dung thử khóa kéo, lấy mẫu theo ngày và lưu hồ sơ không nằm trong chuỗi bị cảnh báo sao chép. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 반드시 ở ③ diễn đạt đúng quan niệm mà bài phủ nhận trực tiếp: kết quả khác nhau không đủ nói một cái sai. ① có căn cứ riêng về trình chiếu hai điều kiện tốc độ, không thể chọn chỉ bằng dấu hiệu tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh dạng nghe hiểu phải giữ. Bài giải thích giới hạn mô hình chuyển động có ngữ liệu và đáp án riêng. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 35,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 뒷면이 입구를 향하게 놓았습니다 dùng -게 với 놓다 để nói cách bố trí mặt sau hướng cửa; ngữ pháp kết quả/bố trí tự nhiên và nằm trong khả năng TOPIK II, không phải cấu trúc vượt cấp 6. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Trong đoạn chung, 뒷면이 입구를 향하게 놓았습니다 diễn đạt bố trí đồ vật theo hướng nhất định, cấu trúc -게 놓다 đúng và phù hợp cấp 3–6; không có lỗi ngữ pháp do chuỗi máy tách 게+놓. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Câu lệnh 들은 내용과 같은 것을 고르십시오. thuộc định dạng chung. Không phải sao chép đoạn diễn văn khai mạc triển lãm đồ gỗ. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 37,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① sai vì đề xuất thay mọi cách diễn đạt bằng tiếng hiện đại, trong khi người nói yêu cầu đọc trong hoàn cảnh lịch sử. 모두 làm rõ phạm vi sai này; đáp án ④ tóm tắt đủ quan điểm, các nhiễu khác cũng cần nội dung để loại. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi trùng là câu lệnh chuẩn nghe hiểu, không phải ví dụ 넉넉하다 hoặc cách ghi quan hệ người viết/người nhận. Không có căn cứ J3 đối với ngữ liệu. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① sai về thay mép và tương thích nồi cũ, ③ sai về lực cầm, ④ sai về hướng nước. Dù cùng nhãn đảo nghĩa, ba chi tiết khác nhau đều bị lời nghe bác rõ; chỉ ② đúng. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ trùng câu lệnh chuẩn; đoạn thiết kế nắp nồi và các chi tiết tương thích, tay cầm, nước đọng có nội dung độc lập. Giữ nguyên chỉ dẫn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 들은 내용과 같은 것을 고르십시오. là câu lệnh cố định, không phải sao chép lời giảng về ánh sáng và phản xạ tường. Không sửa câu lệnh. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 43,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 신발을 버리려다 다시 품에 안는 mô tả định bỏ rồi chuyển hành động, -려다 là dạng rút gọn hợp lệ của -려고 하다가; phù hợp TOPIK II, không vượt cấp 6. / chấp nhận: 그 차이를 건너려 했다 dùng -(으)려 하다 để nói ý định/nỗ lực chuyển tải giữa hai phương tiện nghệ thuật. Cấu trúc đúng, nghĩa rõ qua đoạn trước và phù hợp TOPIK II. (A)"
+  },
+  {
+   "ma_muc": "G3",
+   "cau": 43,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 세월 là danh từ 歲月 nghĩa là năm tháng trong 오랜 세월, không phải số thuần Hàn 세 cộng đơn vị tháng 월. Không có cách đọc số sai. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 44,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 버리려다 다시 품에 안는 ở đoạn chung sử dụng -려다 đúng để diễn đạt định vứt nhưng lại ôm vào lòng; mẫu trung cấp, không phải lỗi hay vượt trần TOPIK II. / chấp nhận: 건너려 했다 là -(으)려 하다 diễn đạt nỗ lực/ý định của tác phẩm chuyển thể. Ngữ pháp hợp lệ, nội dung giải thích được trong đoạn chung, không vượt cấp 6. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 44,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 xuất hiện ngay ở đáp án đúng ③ và khớp 처음에는 생각을 모두 대사로 옮겼다. Do đó không phải dấu hiệu loại phương án tuyệt đối; người nghe phải phân biệt lúc đầu với sau luyện tập. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① nói xóa hết câu hướng dẫn, trái với 문장 옆에 설명을 붙였다. Sai ở thao tác xóa/thêm có chứng cứ, còn 모두 chỉ mở rộng phạm vi; đáp án ③ được nêu trực tiếp. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cảnh báo trúng câu lệnh cố định nghe hiểu; không có bằng chứng sao chép ngữ liệu hướng dẫn tiếp cận bằng cảm giác. Giữ nguyên câu lệnh. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 46,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ② viện ý kiến chuyên gia, ③ so thống kê và ④ thú nhận lỗi đều là các cách nói khác nhau không có trong bài; ① phân tích trường hợp cụ thể đúng. Cùng nhãn K5 không tạo lỗi về nghĩa, đa dạng chiến lược là mục mềm. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① sai về bắt buộc tên, ② sai về bỏ kiểm tra, ③ sai về xóa ảnh chưa xác định. Cả ba có chi tiết đối lập rõ trong lời nghe; chỉ ④ đúng, không cần sửa vì cùng nhãn C3. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 반드시 ở ① đối lập đúng với 이름을 꼭 적으라고 하지 않고. Đây là chi tiết yêu cầu bắt buộc được kiểm, không phải suy đoán dựa vào từ tuyệt đối; ④ khớp yêu cầu nơi và giờ. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chỉ trùng câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오.; phần thu thập ảnh côn trùng, địa điểm/thời gian và xác minh chuyên gia là ngữ liệu riêng. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ② sai về tính độc lập của nguồn, ③ sai về việc bỏ sổ giao dịch, ④ sai về tiêu chí chọn sách nổi tiếng. Ba luận điểm khác nhau đều bị bác trong đoạn, chỉ ① khớp cách lập bảng nguồn. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi cảnh báo chỉ là câu lệnh nghe hiểu chuẩn, không chứng minh sao chép ví dụ ba cuốn sách và cách kiểm nguồn. Giữ chỉ dẫn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 50,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① phóng đại thành tích, ② mượn uy quyền học giả và ③ khuyên ngừng nghiên cứu là ba cách triển khai không có; ④ đúng với ví dụ giả định và trình tự điều tra. Nhãn K5 chung không làm nhiễu đúng hoặc gây mơ hồ. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 62,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '가져가실 분께' là cách dùng định ngữ kính ngữ tự nhiên; mẫu -(으)실 분 nằm trong khả năng đọc TOPIK II cấp 3–6. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 64,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '두 달 모두' buộc người đọc đối chiếu cả hai tháng và phương án sai trực tiếp theo số liệu; từ '모두' không làm lộ đáp án đúng. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '열린 쪽으로' là kết hợp định ngữ với danh từ phụ thuộc '쪽' rất thông dụng, đúng ngữ pháp và không vượt cấp 6. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 69,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '혼자 맞추려던 것을 그만두고' dùng -려던 để nói ý định đang có rồi từ bỏ; tự nhiên, đúng ngữ pháp và phù hợp TOPIK II. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 70,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cảnh báo tách nhầm '그러자 통' thành mẫu '자+통'; ở đây '그러자' là liên từ và '통' là danh từ, câu hoàn toàn bình thường. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 70,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '모두 섞어서 한곳에' là một phương án nhiễu có nghĩa tự nhiên nhưng trái giải pháp chia thức ăn theo lúc ăn; không phải dấu hiệu hình thức làm lộ đáp án. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 72,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '손잡이가 전혀 보이지 않는지' là tiêu chí hình thức có thể khiến người học nhầm với quấn dày; nó sai vì bài yêu cầu kiểm tra cảm giác cầm, không làm lộ đáp án đúng. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 73,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn cố định của dạng điền chỗ trống TOPIK, không phải nội dung câu hỏi bị sao chép; cần giữ nguyên câu lệnh. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 74,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Phương án ④ dùng '모두' để diễn đạt chủ trương xóa toàn bộ, đối lập rõ với ngoại lệ mà bài nêu; đây là sai lệch nội dung có căn cứ, không chỉ sai vì từ tuyệt đối. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 75,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng điền chỗ trống TOPIK và phải giữ nguyên; không phải câu văn nội dung sao chép từ giáo trình. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 80,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '설계도을 모두 버리게 되었다' diễn đạt việc vứt toàn bộ bản phác thảo, là một cách hiểu đảo chiều hợp lý của tiêu đề; '모두' không tự nó làm lộ đáp án. Lỗi trợ từ '설계도을' được ghi riêng ở mục A5. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 82,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '착한 쪽과 나쁜 쪽으로 나누다' là cách diễn đạt tự nhiên để nói chia nhân vật thành hai phía tốt/xấu; đúng trình độ TOPIK II. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 85,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '보기 좋게 하려는 데만 있지 않다' là cấu trúc mục đích kết hợp với '데' đúng và phổ biến ở trình độ trung-cao cấp. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 88,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: Phương án ① tuyệt đối hóa bằng '모두' đúng với kiểu nhiễu bác bỏ điều kiện ngoại lệ '여러 번 다시 접은 편지도'; vẫn cần hiểu bài mới loại được. / chấp nhận: Phương án ④ dùng '반드시' để khẳng định bắt buộc tách thư và phong bì, trái trực tiếp chi tiết dùng chính giấy thư làm phong bì; từ tuyệt đối không gây mơ hồ hay lộ đáp án. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 92,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '언제나 자세해야 한다' là phương án nhiễu tự nhiên về hình minh họa nhưng không liên quan yêu cầu giữ đúng tỉ lệ; không thể loại chỉ bằng từ '언제나' nếu chưa hiểu đoạn. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 93,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Dù ba nhiễu cùng thuộc H3, mỗi vị trí sai có lý do liên kết khác nhau và chỉ ㉠ tạo được tiền đề cho '이렇게 한꺼번에'; đáp án vẫn duy nhất. Đây là mục mềm về đa dạng chiến lược. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 94,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '보이지 않던 원인이 ... 있었던 셈이다' dùng -던 và -던 셈이다 tự nhiên để tổng kết phát hiện; phù hợp trình độ cấp 3–6. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 94,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Ba vị trí nhiễu cùng nhãn H3 nhưng đều bị loại bằng quan hệ tiền chỉ của '이 느린 시계' và trật tự quan sát–điều chỉnh; đáp án ㉠ rõ và duy nhất. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 95,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '정답을 제시하려 한다' là cấu trúc -(으)려 하다 rất thông dụng, đúng ngữ pháp và nằm trong trình độ TOPIK II. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 96,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: '쓸 데가 없다' là cụm cố định phổ biến với nghĩa không có chỗ/công dụng để dùng, không vượt trần cấp 6. / chấp nhận: '있느냐고도 ... 물어본 적이 없었다' là câu hỏi gián tiếp đúng chuẩn, tự nhiên trong văn kể và phù hợp người học trung-cao cấp. (B)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 96,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Các nhiễu cảm xúc cùng họ K4 nhưng đều bị loại rõ bằng ngữ cảnh tự trách và hành động bỏ cuộc hẹn để đi cùng mẹ; '미안하다' là đáp án duy nhất. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: '쓸 데가 없다' trong đoạn dùng chung là cụm đúng, phổ biến và phù hợp trình độ TOPIK II. / chấp nhận: Mẫu nghi vấn gián tiếp '있느냐고' trong đoạn dùng chung đúng ngữ pháp và không vượt cấp 6. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '규칙을 하나로 정리하려 한다' là cấu trúc diễn đạt ý định/khuynh hướng bình thường, đúng và phù hợp TOPIK II. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.' là câu lệnh chuẩn của dạng bài, cần giữ nguyên và không phải nội dung sao chép. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 99,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mẫu -(으)려 하다 trong '정리하려 한다' ở đoạn dùng chung là ngữ pháp thông dụng, không vượt cấp 6. (B)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 100,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '지식이 줄어든다며 ... 반대한다' dùng -다며 để dẫn lại lý do/lập trường; đúng ngữ pháp và phù hợp câu hỏi thái độ ở cấp cao. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 100,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] '무조건 주장한다' là phần sai trọng tâm của phương án ② vì tác giả không bảo vệ kết quả đầu tiên vô điều kiện; đây là nhiễu nội dung hợp lý, không lộ đáp án. (B)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn bắt buộc của dạng điền chỗ trống TOPIK, không phải nội dung câu hỏi chép lại từ nguồn. (B)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 104,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: '반드시 이유를 표시해야 한다' là cách tuyệt đối hóa điều mà đoạn văn phủ định bằng quyền bỏ trống; phương án sai có căn cứ rõ và không làm lộ đáp án. / chấp nhận: '언제나 ... 무관심' là sự khái quát hóa trái câu mở đầu và câu sau; người đọc vẫn phải hiểu nội dung mới xác định sai, nên không phải dấu hiệu hình thức đơn thuần. (B)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-14",
+  "ket_luan": "không đạt"
+ }
+}

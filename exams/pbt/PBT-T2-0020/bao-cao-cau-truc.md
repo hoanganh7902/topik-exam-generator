@@ -1,0 +1,52 @@
+# Báo cáo cấu trúc: PBT-T2-0020
+
+Số câu đọc được: 104/104.
+
+## Lỗi
+
+(không có)
+
+## Ghi chú
+
+- câu 72 (Đọc 18): mức khó khung 'vừa', độ dài 105 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 77 (Đọc 23): mức khó khung 'khó', độ dài 267 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 12: 2/2 từ vượt trần cho phép: 덜덜(ngoài kho), 핸들(ngoài kho)
+- câu 16: 1/4 từ vượt trần cho phép: 시들다(ngoài kho)
+- câu 25: 2/5 từ vượt trần cho phép: 원장(ngoài kho), 저희(ngoài kho)
+- câu 26: 2/5 từ vượt trần cho phép: 원장(ngoài kho), 저희(ngoài kho)
+- câu 27: 1/4 từ vượt trần cho phép: 저희(ngoài kho)
+- câu 28: 1/4 từ vượt trần cho phép: 저희(ngoài kho)
+- câu 29: 2/4 từ vượt trần cho phép: 단단(ngoài kho), 도려내다(ngoài kho)
+- câu 30: 2/4 từ vượt trần cho phép: 단단(ngoài kho), 도려내다(ngoài kho)
+- câu 31: 1/4 từ vượt trần cho phép: 그거(ngoài kho)
+- câu 32: 1/4 từ vượt trần cho phép: 그거(ngoài kho)
+- câu 33: 2/5 từ vượt trần cho phép: 냉장(ngoài kho), 실온(ngoài kho)
+- câu 34: 2/5 từ vượt trần cho phép: 냉장(ngoài kho), 실온(ngoài kho)
+- câu 35: 1/7 từ vượt trần cho phép: 서예(ngoài kho)
+- câu 36: 1/7 từ vượt trần cho phép: 서예(ngoài kho)
+- câu 43: 3/8 từ vượt trần cho phép: 날갯짓(ngoài kho), 번식(ngoài kho), 브이(ngoài kho)
+- câu 44: 3/8 từ vượt trần cho phép: 날갯짓(ngoài kho), 번식(ngoài kho), 브이(ngoài kho)
+- câu 47: 1/4 từ vượt trần cho phép: 그날그날(ngoài kho)
+- câu 48: 1/4 từ vượt trần cho phép: 그날그날(ngoài kho)
+- câu 49: 1/10 từ vượt trần cho phép: 깔다(ngoài kho)
+- câu 50: 1/10 từ vượt trần cho phép: 깔다(ngoài kho)
+- câu 63 (Đọc 9): 1/2 từ vượt trần cho phép: 누리집(ngoài kho)
+- câu 66 (Đọc 12): 1/2 từ vượt trần cho phép: 이곳(ngoài kho)
+- câu 67 (Đọc 13): 2/4 từ vượt trần cho phép: 꼭지(ngoài kho), 단단히(ngoài kho)
+- câu 69 (Đọc 15): 1/4 từ vượt trần cho phép: 벗겨지다(ngoài kho)
+- câu 73 (Đọc 19): 1/2 từ vượt trần cho phép: 알림(ngoài kho)
+- câu 74 (Đọc 20): 1/2 từ vượt trần cho phép: 알림(ngoài kho)
+- câu 77 (Đọc 23): 3/6 từ vượt trần cho phép: 내려놓다(ngoài kho), 둘러앉다(ngoài kho), 집밥(ngoài kho)
+- câu 78 (Đọc 24): 3/6 từ vượt trần cho phép: 내려놓다(ngoài kho), 둘러앉다(ngoài kho), 집밥(ngoài kho)
+- câu 82 (Đọc 28): 1/6 từ vượt trần cho phép: 드릴(ngoài kho)
+- câu 85 (Đọc 31): 1/6 từ vượt trần cho phép: 벼루(ngoài kho)
+- câu 92 (Đọc 38): 1/5 từ vượt trần cho phép: 나란히(ngoài kho)
+- câu 94 (Đọc 40): 1/6 từ vượt trần cho phép: 멀쩡(ngoài kho)
+- câu 95 (Đọc 41): 2/6 từ vượt trần cho phép: 낡다(ngoài kho), 손짓(ngoài kho)
+- câu 96 (Đọc 42): 7/24 từ vượt trần cho phép: 낡다(ngoài kho), 너(ngoài kho), 슬며시(ngoài kho), 안장(ngoài kho), 앞니(ngoài kho), 앨범(ngoài kho), 주무(ngoài kho)
+- câu 97 (Đọc 43): 7/24 từ vượt trần cho phép: 낡다(ngoài kho), 너(ngoài kho), 슬며시(ngoài kho), 안장(ngoài kho), 앞니(ngoài kho), 앨범(ngoài kho), 주무(ngoài kho)
+- câu 98 (Đọc 44): 1/8 từ vượt trần cho phép: 새치기(ngoài kho)
+- câu 99 (Đọc 45): 1/8 từ vượt trần cho phép: 새치기(ngoài kho)
+- câu 102 (Đọc 48): 2/14 từ vượt trần cho phép: 갈라놓다(ngoài kho), 길목(ngoài kho)
+- câu 103 (Đọc 49): 2/14 từ vượt trần cho phép: 갈라놓다(ngoài kho), 길목(ngoài kho)
+- câu 104 (Đọc 50): 2/14 từ vượt trần cho phép: 갈라놓다(ngoài kho), 길목(ngoài kho)

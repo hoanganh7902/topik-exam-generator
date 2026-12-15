@@ -1,0 +1,23 @@
+{
+ "part": "viet",
+ "da_soan": "Viết câu phẳng 51–54 (4 nhóm: 51 thư điện tử, 52 đoạn giải thích, 53 đồ thị cột hai chuỗi, 54 nghị luận); đáp án mẫu 53 dài 268 ký tự, 54 dài 642 ký tự (đếm bằng script, gồm dấu cách)",
+ "checks": {
+  "b5_check_structure viet:51-54": "0 lỗi, 0 ghi chú",
+  "b5_check_extra": "0 CHẶN, 0 cảnh báo (chạy trên bản tạm chỉ có phần Viết)",
+  "b5_check_grammar": "0 CHẶN, 0 cảnh báo, 0 ghi chú (chạy cả đề tạm chỉ có phần Viết; script không hỗ trợ --cau cho T2)",
+  "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+  "b5_check_part": "0 cặp nghi ngờ J1",
+  "b5_check_mo_ho": "0 lỗi chắc chắn (câu Viết không có phương án)"
+ },
+ "nghi_ngo_j1": [],
+ "chu_de": {
+  "51": "thư điện tử đổi lịch buổi diễn quốc nhạc, hoàn tiền (nghệ thuật biểu diễn)",
+  "52": "sương mù hình thành do đêm trời quang, gió yếu (khí hậu)",
+  "53": "đồ thị cột tỷ lệ tham gia chương trình sau giờ học 2019 so với 2024 (nhà trường)",
+  "54": "ánh sáng nhân tạo ban đêm và bầu trời sao (thiên văn, môi trường)"
+ },
+ "limitations": [
+  "Chưa chạy evals, chưa có người giải độc lập; câu 51/52 có nhiều biến thể chấp nhận được nên barem cần người chấm xem lại.",
+  "Chủ đề 53 (chương trình sau giờ học) và 54 (bầu trời sao) có thể gần Nghe 33-34 (thiên văn) ở mức miền đề, không cùng tình huống."
+ ]
+}

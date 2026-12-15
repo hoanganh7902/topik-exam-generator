@@ -1,0 +1,305 @@
+[
+ {
+  "ma_muc": "B4",
+  "cau": null,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] từ '다른' là từ khóa đáp án đúng của 3 câu (15, 23, 45); tối đa 2",
+  "tang": 1,
+  "sua": "Đổi từ khóa ở các câu thừa."
+ },
+ {
+  "ma_muc": "B4",
+  "cau": null,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] từ '시간' là từ khóa đáp án đúng của 4 câu (17, 25, 33, 34); tối đa 2",
+  "tang": 1,
+  "sua": "Đổi từ khóa ở các câu thừa."
+ },
+ {
+  "ma_muc": "B3",
+  "cau": null,
+  "muc": "GHI CHÚ",
+  "mo_ta": "[Nghe] 7 từ ngoài kho giáo trình: 낙지 (câu 43,44; KRDICT 중급); 룸 (câu 10; KRDICT không có); 밤하늘 (câu 33; KRDICT 중급); 방바닥 (câu 49,50; KRDICT 중급); 배송비 (câu 23,24; KRDICT 중급); 이곳 (câu 43,44; KRDICT 초급); 회원권 (câu 11; KRDICT 중급)",
+  "tang": 1,
+  "sua": "Chỉ để biết: ghi vào báo cáo từ ngoài giáo trình."
+ },
+ {
+  "ma_muc": "D8",
+  "cau": null,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] loại chỗ trống 'khác' chiếm 6/13 câu (46%), tối đa 40%",
+  "tang": 1,
+  "sua": "Đổi loại chỗ trống ở một số câu."
+ },
+ {
+  "ma_muc": "B3",
+  "cau": null,
+  "muc": "GHI CHÚ",
+  "mo_ta": "[Đọc] 27 từ ngoài kho giáo trình: 간판 (câu 102,103,104; KRDICT 중급); 건반 (câu 96,97; KRDICT 중급); 계량기 (câu 62; KRDICT 고급); 계산대 (câu 90; KRDICT 중급); 굵기 (câu 88; KRDICT 고급); 꽃밭 (câu 85; KRDICT 중급); 꿀벌 (câu 85; KRDICT 중급); 낡다 (câu 81,96,97; KRDICT 중급); 돋보기 (câu 86; KRDICT 중급); 되풀이 (câu 102,103,104; KRDICT 중급); 뚜껑 (câu 96,97; KRDICT 중급); 바코드 (câu 88; KRDICT 고급); 벗겨지다 (câu 96,97; KRDICT 중급); 부시다 (câu 102,103,104; KRDICT 고급); 비가 (câu 58; KRDICT không có); 빈집 (câu 80; KRDICT 중급); 사이사이 (câu 93; KRDICT 고급); 선인장 (câu 69; KRDICT 중급); 수도사 (câu 86; KRDICT 고급); 쓸모 (câu 98,99,100,101; KRDICT 고급); 어지럽히다 (câu 102,103,104; KRDICT 고급); 연구비 (câu 101; KRDICT 중급); 음악실 (câu 96,97; KRDICT không có); 이끌리다 (câu 102,103,104; KRDICT 고급); 자루 (câu 60; KRDICT 고급); 저희 (câu 61; KRDICT 초급); 전등 (câu 100,101; KRDICT 고급)",
+  "tang": 1,
+  "sua": "Chỉ để biết: ghi vào báo cáo từ ngoài giáo trình."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 75,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 75 (Đọc 21): mức khó khung 'khó', độ dài 150 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 10,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 10: 1/2 từ vượt trần cho phép: 룸(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 43,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 43: 2/8 từ vượt trần cho phép: 낙지(ngoài kho), 이곳(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 44,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 44: 2/8 từ vượt trần cho phép: 낙지(ngoài kho), 이곳(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 58,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 58 (Đọc 4): 1/1 từ vượt trần cho phép: 비가(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 60,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 60 (Đọc 6): 1/1 từ vượt trần cho phép: 자루(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 61,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 61 (Đọc 7): 1/1 từ vượt trần cho phép: 저희(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 80,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 80 (Đọc 26): 1/3 từ vượt trần cho phép: 빈집(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 81,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 81 (Đọc 27): 1/3 từ vượt trần cho phép: 낡다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 85,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 85 (Đọc 31): 2/6 từ vượt trần cho phép: 꽃밭(ngoài kho), 꿀벌(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 86,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 86 (Đọc 32): 1/8 từ vượt trần cho phép: 돋보기(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 88,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 88 (Đọc 34): 2/8 từ vượt trần cho phép: 굵기(ngoài kho), 바코드(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 96,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 96 (Đọc 42): 4/24 từ vượt trần cho phép: 건반(ngoài kho), 낡다(ngoài kho), 뚜껑(ngoài kho), 벗겨지다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 97,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 97 (Đọc 43): 4/24 từ vượt trần cho phép: 건반(ngoài kho), 낡다(ngoài kho), 뚜껑(ngoài kho), 벗겨지다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 98,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 98 (Đọc 44): 1/8 từ vượt trần cho phép: 쓸모(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 99,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 99 (Đọc 45): 1/8 từ vượt trần cho phép: 쓸모(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 100,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 100 (Đọc 46): 2/12 từ vượt trần cho phép: 쓸모(ngoài kho), 전등(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 101,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 101 (Đọc 47): 2/12 từ vượt trần cho phép: 쓸모(ngoài kho), 전등(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 102,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 102 (Đọc 48): 5/14 từ vượt trần cho phép: 간판(ngoài kho), 되풀이(ngoài kho), 부시다(ngoài kho), 어지럽히다(ngoài kho), 이끌리다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 103,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 103 (Đọc 49): 5/14 từ vượt trần cho phép: 간판(ngoài kho), 되풀이(ngoài kho), 부시다(ngoài kho), 어지럽히다(ngoài kho), 이끌리다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 104,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 104 (Đọc 50): 5/14 từ vượt trần cho phép: 간판(ngoài kho), 되풀이(ngoài kho), 부시다(ngoài kho), 어지럽히다(ngoài kho), 이끌리다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 96,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 96 (Đọc 42): mẫu '어야+겠+구나' không thấy trong giáo trình: …“그럼 졸업식 전까지는 소리를 맞춰 놓아야겠구나.…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 97,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 97 (Đọc 43): mẫu '어야+겠+구나' không thấy trong giáo trình: …“그럼 졸업식 전까지는 소리를 맞춰 놓아야겠구나.…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D5",
+  "cau": 3,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu không có dòng \"Nhiễu:\"",
+  "tang": 1,
+  "sua": "Thêm dòng Nhiễu: ghi chiến lược của từng phương án sai.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D5",
+  "cau": 65,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C5); quy tắc: ít nhất 2 chiến lược khác nhau",
+  "tang": 1,
+  "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D5",
+  "cau": 101,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+  "tang": 1,
+  "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D5",
+  "cau": 104,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+  "tang": 1,
+  "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 8,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 8: mức khó khung 'vừa', độ dài 61 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 82,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 82 (Đọc 28): mức khó khung 'vừa', độ dài 150 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "B5",
+  "cau": 82,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "câu 82 (Đọc 28): mẫu '려+하' không thấy trong giáo trình: …이자가 오르면 사람들이 돈을 쓰기보다 은행에 맡기려 하…",
+  "tang": 1,
+  "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+  "trang_thai": "chấp nhận"
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 68,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 68 (Đọc 14): mức khó khung 'vừa', độ dài 116 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 69,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 69 (Đọc 15): mức khó khung 'vừa', độ dài 115 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ }
+]

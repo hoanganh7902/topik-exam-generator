@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-15T09:04:03+07:00",
+  "viewed": [
+    "1_1.png",
+    "1_2.png",
+    "1_3.png",
+    "1_4.png",
+    "2_1.png",
+    "2_2.png",
+    "2_3.png",
+    "2_4.png",
+    "51_notice.png"
+  ],
+  "result": "Q1 and51 acceptable; Q2_2 requires regeneration for woman trouser color consistency",
+  "observations": [
+    "Q1 upright small dishes on lower shelf only1",
+    "Q2 woman upperhandle,man lowerbase,wheelsclear only3;2 has roles reversed,4wheelsonstairs",
+    "51notice and two blanks legible",
+    "On detailed comparison, woman trousers in2_2 are dark while others beige; regenerate2_2 from unchanged prompt after V1PASS"
+  ],
+  "sha256": {
+    "1_1.png": "455a8ace5f1cb0d0662e15ddeaa574da9db5aa36cfd3269c1f188b3071eaed52",
+    "1_2.png": "02b6798743846826f8b478dd6903b19793080e488c8fc7ff5c37dbc2418d8faf",
+    "1_3.png": "7fb35d7adbb36e5ceabbd02289d0a667acf35b5a79a5e891f411d978837d0062",
+    "1_4.png": "29ff19eca79e1768ca90f74c85edbee9865b9843e96d2a1de2b7f75498274986",
+    "2_1.png": "78cc4ac40fed5e74a58d84e7e0fb9b8ccd5bc6beecd3b5d0a2462704d40df778",
+    "2_2.png": "8fbd36cbef449ff012eb847fca59403066b4f8dc3e9f059f07b8d6e0c16721e6",
+    "2_3.png": "f1e7caa3c239bf804c950c5fecd69b5a013e48b752d3b9d18d00b27aa2b6e3b0",
+    "2_4.png": "6542772f82795de09dd42acf8dcd13d635f71011904c34d75646c8284606e420",
+    "51_notice.png": "6032005f45f9527bfc9ab2d46cc639c63c22b4077948384fc9ffafbf39d78bb0"
+  },
+  "rejected": [
+    "2_2.png"
+  ]
+}

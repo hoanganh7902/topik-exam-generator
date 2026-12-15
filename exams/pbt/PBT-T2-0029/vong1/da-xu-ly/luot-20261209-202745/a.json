@@ -1,0 +1,26 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54],
+ "loi": [
+  {"ma_muc":"H4","cau":2,"muc":"GHI CHÚ","mo_ta":"Lời nói '어른 두 명이랑 아이 한 명' nhưng tranh đáp án chỉ có một người lớn và một bé trai; không tạo đáp án thứ hai.","sua":"Có thể thêm một người lớn vào tranh hoặc đổi lời thành '어른 한 명이랑 아이 한 명'."},
+  {"ma_muc":"A8","cau":14,"muc":"GHI CHÚ","mo_ta":"'지붕 공사 때문에 일 층 어린이 열람실을 이용하실 수 없습니다' hơi lệch logic (công trình mái đóng phòng tầng 1).","sua":"Đổi thành '바닥 공사' hoặc '시설 공사'."},
+  {"ma_muc":"A7","cau":40,"muc":"GHI CHÚ","mo_ta":"'밭이 상합니다' hơi gượng (thường '밭이 망가집니다'); '제도를 시험하고 있습니다' thường là '시범 운영하고 있습니다'.","sua":"Đổi hai chỗ này nếu có lượt sửa."},
+  {"ma_muc":"J4","cau":null,"muc":"GHI CHÚ","mo_ta":"Chủ đề thư viện (6, 10, 14, 18, 25-26, 54) và câu lạc bộ thể thao (3, 4, 8, 11, 15, 21-22, 27-28, 53) lặp nhiều; câu 25-26 và câu 54 cùng ý thư viện là không gian cộng đồng.","sua":"Không bắt buộc."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'처음' trong 15, 18, 39 mang ba nghĩa khác nhau (lần đầu tham gia, sách lần đầu xem, người mới làm nông), là từ thông dụng nên không lộ đáp án."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'생각' (96, 98, 99) là danh từ rất thông dụng, mỗi câu dùng trong bối cảnh khác nhau; không thành manh mối chọn đáp án."},
+  {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"'있게' (83, 99, 103) là dạng ngữ pháp, không phải từ khóa nội dung; không gây lộ đáp án."},
+  {"ma_muc":"D6","cau":null,"quyet_dinh":"sửa","ly_do":"Đáp án đúng là phương án dài nhất ở 68% câu Nghe là tín hiệu làm bài mẹo rõ, nhất là các câu 17-50 (ví dụ 25, 31, 32, 37, 45, 48, 50). Cần kéo dài vài nhiễu hoặc rút gọn đáp án đúng ở các câu này để độ dài tương đương; giữ nhiễu vẫn sai rõ."},
+  {"ma_muc":"B5","cau":31,"quyet_dinh":"chấp nhận","ly_do":"'고쳐 쓰려 해도' (-려 해도) thuộc trình độ trung cấp, hợp B1-C2 của TOPIK II; chuẩn 'cấp 1-2' trong gói không áp dụng cho đề này. Tự nhiên."},
+  {"ma_muc":"D6","cau":31,"quyet_dinh":"chấp nhận","ly_do":"'모두' ở nhiễu ① là lời tự nhiên của quan điểm người nữ, nhiễu sai rõ; không chỉ ra đáp án đúng (vấn đề độ dài đã xử lý ở mục D6 cấp đề)."},
+  {"ma_muc":"B5","cau":32,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn với câu 31, '려 하다' hợp trình độ B1-C2."},
+  {"ma_muc":"D6","cau":32,"quyet_dinh":"chấp nhận","ly_do":"'모두 동의하며' ở nhiễu ③ là cách nói thái độ tự nhiên, sai rõ vì nam nêu phản đối."},
+  {"ma_muc":"B5","cau":35,"quyet_dinh":"chấp nhận","ly_do":"'못하던 분들' (-던) là ngữ pháp cấp trung, hợp B1-C2; nghe tự nhiên trong bài phát biểu."},
+  {"ma_muc":"B5","cau":36,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn với câu 35, '-던' hợp trình độ."},
+  {"ma_muc":"D6","cau":37,"quyet_dinh":"chấp nhận","ly_do":"'무조건' ở nhiễu ② là kiểu nhiễu tuyệt đối hóa thường gặp, không lộ đáp án đúng; độ dài xử lý ở D6 cấp đề."},
+  {"ma_muc":"D5","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; cả ba nhiễu đều sai rõ so với lời đọc, đáp án ② duy nhất."},
+  {"ma_muc":"D5","cau":44,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu đều trái nội dung rõ, đáp án ③ duy nhất."},
+  {"ma_muc":"D6","cau":47,"quyet_dinh":"chấp nhận","ly_do":"'모두 바꾸어야' ở nhiễu ① là cách tuyệt đối hóa tự nhiên, sai rõ vì nam cho phép giữ thuật ngữ."},
+  {"ma_muc":"G5","cau":47,"quyet_dinh":"chấp nhận","ly_do":"Hội thoại 4 lượt (nữ-nam-nữ-nam) tự nhiên và gần đề thật hơn dạng 2 lượt; không ảnh hưởng đáp án. Người phân xử có thể quyết theo hướng dẫn thiết kế nhóm 47-48 nếu cần."},
+  {"ma_muc":"D6","cau":48,"quyet_dinh":"chấp nhận","ly_do":"'모두 없애야' ở nhiễu ③ tuyệt đối hóa hợp lý, sai rõ."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

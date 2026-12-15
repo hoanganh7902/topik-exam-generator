@@ -1,0 +1,851 @@
+{
+  "part": "doc-b",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0069 doc-b",
+    "tung_nhom": [
+      "80-81: 0 lỗi",
+      "82-85: 0 lỗi",
+      "86-88: 0 lỗi",
+      "89-92: 0 lỗi",
+      "93-95: 0 lỗi",
+      "96-97: 0 lỗi",
+      "98-99: 0 lỗi",
+      "100-101: 0 lỗi",
+      "102-104: 0 lỗi"
+    ],
+    "final": "exit 0; cấu trúc 25 câu: 0 lỗi; 12 ghi chú từ ngoài kho trong mức cho phép; không còn ghi chú lệch độ dài mục tiêu",
+    "grammar": "0 CHẶN, 0 CẢNH BÁO",
+    "mo_ho": "Không có lỗi chắc chắn theo script; tự thử mọi vị trí chèn 93–95, ghi tiền ngữ và liên kết trong Nhiễu",
+    "j1": "0 cặp nghi ngờ, ngưỡng 0.45; đối chiếu 61 đề, gồm 3 đề đang soạn song song",
+    "tu_ngoai_kho": {
+      "81": [
+        "낭송",
+        "후끈"
+      ],
+      "82": [
+        "지시"
+      ],
+      "83": [
+        "경사지다",
+        "알갱이",
+        "지탱",
+        "흘러내리다"
+      ],
+      "87": [
+        "꿰다",
+        "당기다",
+        "실의 (tách hình thái)",
+        "얽히다",
+        "재봉틀",
+        "팽팽"
+      ],
+      "88": [
+        "겹쳐지다",
+        "덮다",
+        "오목",
+        "이음"
+      ],
+      "90": [
+        "원문",
+        "정중"
+      ],
+      "91": [
+        "가려지다"
+      ],
+      "93": [
+        "밀려나다",
+        "밀어내다",
+        "쇳덩어리"
+      ],
+      "94": [
+        "단단"
+      ],
+      "95": [
+        "되풀이"
+      ],
+      "96": [
+        "쓸쓸",
+        "오르내리다",
+        "재촉"
+      ],
+      "98": [
+        "낡다"
+      ]
+    },
+    "tu_dien_ngoai_kho": {
+      "thoi_diem_utc": "2026-12-12T23:19:10.702348+00:00",
+      "phuong_phap": "Tra chính xác 29 chuỗi bị báo; chỉ lấy mục từ/nghĩa/cấp/link. Các gốc hình thái được đánh dấu riêng. Không lấy ví dụ hoặc câu mẫu.",
+      "gioi_han_cap": "trinh_do của bản lưu cục bộ chỉ là 초급/중급/고급, không phải cấp TOPIK 1–6 đã kiểm chứng; giữ nguyên nhãn nguồn, không tự nâng thành cấp chính xác.",
+      "ket_qua": [
+        {
+          "tu_bi_bao": "낭송",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "낭송",
+          "id": "26283",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "시나 문장 등을 소리 내어 읽음.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "việc ngâm nga, việc đọc thành tiếng",
+                  "giai_nghia": "Việc đọc thơ hay câu văn thành tiếng."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26283",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "후끈",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "후끈",
+          "id": "92005",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "2",
+              "nghia_tieng_Han": "흥분이나 긴장 등이 거세지는 모양.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "phừng phừng, hừng hực",
+                  "giai_nghia": "Hình ảnh hưng phấn hay căng thẳng, v.v. trở nên dữ dội."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=92005",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "지시",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "지시",
+          "id": "27822",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "2",
+              "nghia_tieng_Han": "무엇을 하라고 시킴. 또는 그 내용.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "sự chỉ thị, chỉ thị",
+                  "giai_nghia": "Sự sai bảo làm việc gì đó. Hoặc nội dung đó. "
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=27822",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "경사지다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "경사지다",
+          "id": "30561",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "바닥이 평평하지 않고 한쪽으로 기울어지다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "nghiêng, dốc ",
+                  "giai_nghia": "Mặt nền không bằng phẳng và nghiêng về một phía. "
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30561",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "알갱이",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "알갱이",
+          "id": "66757",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "2",
+              "nghia_tieng_Han": "작고 동그랗고 단단한 물질.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "hạt, hột",
+                  "giai_nghia": "Vật chất nhỏ, tròn và cứng."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66757",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "지탱",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "지탱",
+          "id": "77803",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "어떤 것을 버티거나 견디거나 유지함.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "sự giữ vững, sự giữ nguyên",
+                  "giai_nghia": "Sự chịu đựng hoặc kiên nhẫn hoặc duy trì y nguyên sự vật nào đó."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77803",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "흘러내리다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "흘러내리다",
+          "id": "89255",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "물 등이 높은 곳에서 낮은 곳으로 흐르거나 떨어지다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "chảy xuống ",
+                  "giai_nghia": "Nước chảy hoặc rơi từ chỗ cao xuống chỗ chấp. "
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89255",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "꿰다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "꿰다",
+          "id": "37786",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "구멍을 통해 실이나 끈 등을 한쪽에서 다른 쪽으로 나가게 하다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "xâu kim, xâu dây",
+                  "giai_nghia": "Luồn chỉ hay dây xuyên lỗ từ bên này qua bên kia."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37786",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "당기다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "당기다",
+          "id": "61381",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "무엇을 잡아 자기 쪽으로 가까이 오게 하다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "kéo ",
+                  "giai_nghia": "Nắm cái gì đó và làm cho đến gần phía mình."
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "nghia_tieng_Han": "어디에 매어져 있는 줄을 자기 쪽으로 당겨 팽팽하게 만들다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "kéo, lôi",
+                  "giai_nghia": "Kéo sợi dây đang cột vào đâu đó về phía mình và làm cho căng ra."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381",
+          "gioi_han": "Trong đề có dạng bị động 당겨질; bằng chứng là gốc 당기다, không coi đây là xác minh cấp riêng của dạng phái sinh.",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "실의",
+          "trang_thai": "canh_bao_tach_hinh_thai_khong_phai_tu_ngoai_kho_doc_lap",
+          "muc_tu_doi_chieu": "실",
+          "id": "14079",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "바느질을 하거나 옷감을 짜는 데 쓰려고 솜이나 털 등을 가늘고 길게 꼬아 만든 것.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "chỉ",
+                  "giai_nghia": "Cái được làm bằng cách xe mảnh và dài bông hay lông để dùng vào việc may vá hay dệt vải."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14079",
+          "gioi_han": "Lỗi tách hình thái: trong đề là 실 + 의 (của sợi chỉ). Không áp dụng mục 실의 65796 mang nghĩa thất vọng; tham khảo mục 실 14079.",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "얽히다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "얽히다",
+          "id": "66966",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "끈이나 줄 등이 이리저리 엇갈려서 묶이거나 감기다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "bị quấn rối, bị chằng chịt",
+                  "giai_nghia": "Dây hay sợi… bị chằng chéo chỗ này chỗ khác nên bị cột hay quấn lại.  "
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66966",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "재봉틀",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "재봉틀",
+          "id": "74671",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "바느질을 하는 기계.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "máy may",
+                  "giai_nghia": "Máy may."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74671",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "팽팽",
+          "trang_thai": "da_doi_chieu_muc_goc_hinh_thai",
+          "muc_tu_doi_chieu": "팽팽하다",
+          "id": "81077",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "물체가 늘어지지 않고 힘 있게 곧게 펴져 있다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "căng",
+                  "giai_nghia": "Vật thể không dài ra và duỗi mở thẳng ra một cách đầy sức lực."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81077",
+          "gioi_han": "Trong đề 팽팽하면 thuộc 팽팽하다; mục 팽팽 81074 mang nghĩa quay vòng không phù hợp.",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "겹쳐지다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "겹쳐지다",
+          "id": "30457",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "여러 사물이나 내용이 서로 한데 포개어지다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "bị chồng chất, bị chồng lên, bị chất đống, bị trùng lặp ",
+                  "giai_nghia": "Nhiều sự vật hoặc nội dung bị (được) xếp chồng lên nhau. "
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30457",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "덮다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "덮다",
+          "id": "67468",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "trùm, che",
+                  "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "오목",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "오목",
+          "id": "68176",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "가운데가 동글게 들어가 있는 모양.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "hình lòng chảo",
+                  "giai_nghia": "Hình ảnh mà phần giữa lõm tròn. "
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=68176",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "이음",
+          "trang_thai": "chua_xac_minh_day_du_nghia_hoac_cap_rieng",
+          "muc_tu_doi_chieu": "잇다",
+          "id": "24748",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "실, 끈, 조각 등의 두 끝을 매거나 붙여서 하나로 만들거나 물건 등을 맞대어 붙이다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "nối lại",
+                  "giai_nghia": "Cột hay gắn (chỉ, dây, mảnh..) lại thành một."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24748",
+          "gioi_han": "Không có mục chính xác 이음. Có căn cứ gốc 잇다 nghĩa nối và mục liên quan 이음새 72568 nghĩa trạng thái/hình dạng nối; chưa xác minh cấp riêng của danh từ 이음.",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "원문",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "원문",
+          "id": "69804",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "다른 곳에 옮겨 적거나 다른 나라 말로 바꾸거나 고치고 다듬은 글이 아닌 원래의 글.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "nguyên văn, bản gốc",
+                  "giai_nghia": "Đoạn văn nguyên bản không phải là đoạn văn đã được chỉnh sửa hoặc thay đổi sang một ngôn ngữ khác hay được sao chép lại từ một nơi khác."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69804",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "정중",
+          "trang_thai": "da_doi_chieu_muc_goc_hinh_thai",
+          "muc_tu_doi_chieu": "정중하다",
+          "id": "75916",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "태도나 분위기가 위엄 있고 점잖다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "trịnh trọng\t",
+                  "giai_nghia": "Thái độ hay bầu không khí uy nghiêm và trang trọng."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75916",
+          "gioi_han": "Không có mục chính xác 정중; quy về 정중하다 trong 정중한. Dữ liệu cục bộ ghi nghĩa trịnh trọng, không tách riêng mọi sắc thái lịch sự.",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "가려지다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "가려지다",
+          "id": "15320",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "무엇이 사이에 가려서 보이지 않게 되다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "bị che khuất, bị che lấp",
+                  "giai_nghia": "Trở nên không thấy được do cái gì đó che ở giữa."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15320",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "밀려나다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "밀려나다",
+          "id": "57421",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "어떤 자리에서 다른 곳으로 옮겨지거나 쫓겨나다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "bị đẩy lùi",
+                  "giai_nghia": "Bị di chuyển hay bị đuổi từ chỗ nào đó sang nơi khác."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57421",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "밀어내다",
+          "trang_thai": "chua_xac_minh_day_du_nghia_hoac_cap_rieng",
+          "muc_tu_doi_chieu": "밀어내다",
+          "id": "56372",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "강제로 자리나 직위에서 물러나게 하다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "cách chức, đuổi việc",
+                  "giai_nghia": "Cưỡng chế cho rời khỏi vị trí hay chức vụ."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56372",
+          "gioi_han": "Mục chính xác chỉ có nghĩa cưỡng chế rời chức/vị trí; không xác minh trực tiếp được nghĩa vật lý đẩy nước dùng trong đề. Mục 밀다 74177 nghĩa 1 hỗ trợ gốc đẩy nhưng không chứng minh cấp của cả từ ở nghĩa này.",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "쇳덩어리",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "쇳덩어리",
+          "id": "64113",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "쇠가 뭉쳐져서 된 덩어리.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "khối sắt",
+                  "giai_nghia": "Một khối được kết lại từ sắt."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64113",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "단단",
+          "trang_thai": "da_doi_chieu_muc_goc_hinh_thai",
+          "muc_tu_doi_chieu": "단단하다",
+          "id": "28370",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "7",
+              "nghia_tieng_Han": "확실하게 제대로 빈틈이 없다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "chặt chẽ",
+                  "giai_nghia": "Chắc chắn không có sơ hở."
+                }
+              ]
+            },
+            {
+              "id": "8",
+              "nghia_tieng_Han": "일의 기본 바탕이 튼튼하다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "vững chắc, vững vàng",
+                  "giai_nghia": "Nền tảng cơ bản của sự việc chắc chắn."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28370",
+          "gioi_han": "Không có mục chính xác 단단; quy về 단단하다 trong 단단해진다. Cấp chỉ tham khảo theo mục gốc.",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "되풀이",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "되풀이",
+          "id": "48236",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "같은 말이나 일을 자꾸 반복함. 또는 같은 일이 자꾸 일어남.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "(sự) lặp lại",
+                  "giai_nghia": "Việc cứ lặp lại lời nói hay việc giống nhau. Hoặc cùng một việc cứ xảy ra."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48236",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "쓸쓸",
+          "trang_thai": "da_doi_chieu_muc_goc_hinh_thai",
+          "muc_tu_doi_chieu": "쓸쓸하다",
+          "id": "16735",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "마음이 외롭고 허전하다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "đơn độc, cô quạnh",
+                  "giai_nghia": "Trong lòng cô độc và trống vắng."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16735",
+          "gioi_han": "Không có mục chính xác 쓸쓸; quy về 쓸쓸하다 trong 쓸쓸하게. Cấp chỉ tham khảo theo mục gốc.",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "오르내리다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "오르내리다",
+          "id": "21852",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "올라갔다 내려갔다 하다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "đi lên đi xuống, leo lên leo xuống",
+                  "giai_nghia": "Lên rồi lại xuống."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=21852",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "재촉",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "재촉",
+          "id": "74364",
+          "trinh_do_nguon": "고급",
+          "cap_tham_khao": "cao cấp, không quy đổi chính xác TOPIK 5/6",
+          "nghia": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "어떤 일을 빨리하도록 자꾸 요구함.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "sự thúc giục, sự hối thúc, sự giục giã",
+                  "giai_nghia": "Việc liên tục yêu cầu làm nhanh việc nào đó. "
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74364",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        },
+        {
+          "tu_bi_bao": "낡다",
+          "trang_thai": "da_doi_chieu_muc_tu_va_nghia",
+          "muc_tu_doi_chieu": "낡다",
+          "id": "36846",
+          "trinh_do_nguon": "중급",
+          "cap_tham_khao": "trung cấp, không quy đổi chính xác TOPIK 3/4",
+          "nghia": [
+            {
+              "id": "2",
+              "nghia_tieng_Han": "생각이나 제도 등이 시대에 맞지 않게 뒤떨어진 상태이다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "cũ rích, cổ hủ",
+                  "giai_nghia": "Suy nghĩ hay chế độ ở trạng thái lạc hậu không còn hợp thời."
+                }
+              ]
+            }
+          ],
+          "nguon_tep": "vocab/krdict_han_viet.jsonl",
+          "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+          "kiem_danh_tinh_muc_tu": "Khớp đồng thời id và tu_tieng_Han; đúng 1 mục trong bản lưu cục bộ."
+        }
+      ],
+      "dinh_chinh_danh_tinh": {
+        "phuong_phap": "Kiểm lại cả 29 dẫn chứng bằng cặp (id, tu_tieng_Han), không dùng id đơn lẻ vì thành ngữ có thể dùng chung id.",
+        "so_muc_da_kiem": 29,
+        "so_muc_khop_duy_nhat": 29,
+        "muc_da_sua": [
+          "실의"
+        ],
+        "ly_do": "실의 từng lấy nhầm thành ngữ cùng id 14079; đã thay bằng mục 실, nghĩa chỉ may/dệt, cấp nguồn 중급."
+      }
+    },
+    "da_dung": {
+      "lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/scripts/b1_da_dung.py kiem PBT-T2-0069 doc-b",
+      "exit_code": 0,
+      "so_cau": 25,
+      "so_de_doi_chieu": 61,
+      "nguong": "đã dùng ở từ 2 đề cùng nhóm",
+      "ket_qua": "Không có đáp án nào trùng nhiều đề."
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "Thử nghiệm xe vận hành bằng tay",
+    "81": "Sự hào hứng tham gia cuộc thi đọc thơ",
+    "82": "Giữ khả năng tự quyết khi dùng hướng dẫn tự động",
+    "83": "Mạng rễ giữ đất trước mưa",
+    "84": "Học ý nghĩa và cách điều chỉnh quy tắc qua trò chơi",
+    "85": "Điều kiện bảo quản theo loại hạt giống",
+    "86": "Đọc đồng hồ nước cộng dồn và nhận biết rò rỉ",
+    "87": "Hai sợi chỉ trong máy khâu và điều chỉnh trạng thái chỉ",
+    "88": "Bố trí mái ngói để dẫn nước mưa",
+    "89": "Môi trường cho người mới công khai và sửa sai",
+    "90": "Dịch thuật truyền quan hệ và ngữ cảnh",
+    "91": "Thiết kế cho người thuận tay trái mở rộng khả năng sử dụng",
+    "92": "Chia cả thực hiện lẫn trách nhiệm chuẩn bị công việc chăm sóc",
+    "93": "Lực đẩy lên và phần thể tích tàu chiếm trong nước",
+    "94": "Đối chiếu thư hứa hẹn với chứng cứ giao dịch trong nghiên cứu lịch sử",
+    "95": "Phê bình vai trò nhịp lặp trong cảm nhận chờ đợi của thơ",
+    "96-97": "Tiểu thuyết: người giao hàng nhận thư tri ân ở chuyến cuối",
+    "98-99": "Bảo vệ nghề sửa chữa để truyền tri thức kéo dài sử dụng tài nguyên",
+    "100-101": "Cảnh giác đồng nhất lượt xem với giá trị video",
+    "102-104": "Hỗ trợ hiểu, tìm kiếm và thiết bị để thực sự tiếp cận tri thức"
+  },
+  "limitations": [
+    "Chưa gộp toàn đề hoặc thực hiện evals; không tự ghi kết quả giải mù/reviewer.",
+    "Đã tra dữ liệu KRDICT cục bộ cho từng chuỗi ngoài kho. Cấp nguồn chỉ là sơ/trung/cao cấp, không phải cấp TOPIK chính xác. 이음 thiếu mục chính xác; 밀어내다 thiếu nghĩa vật lý trong mục lưu cục bộ; 실의 là lỗi tách hình thái. Chi tiết và giới hạn từng từ nằm trong checks.tu_dien_ngoai_kho.",
+    "Các kết luận về tính duy nhất là tự kiểm của người soạn và kiểm máy, vẫn cần người giải độc lập theo quy trình.",
+    "Không media, PDF, upload, Telegram hoặc tác nhân con."
+  ]
+}

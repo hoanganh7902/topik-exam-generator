@@ -1,0 +1,40 @@
+{
+  "da_kiem": [96, 97, 98, 99, 100, 101, 102, 103, 104],
+  "loi": [
+    {
+      "ma_muc": "A4",
+      "cau": 98,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Ba nhiễu đều ghi F2, nhưng ‘그 단어가 사전에 실린 순서도’, ‘그 문장을 외우는 데 걸린 시간도’, ‘그 말에 쓰인 글자의 수도’ đều ghép đúng ngữ pháp với 살펴야 한다. Chúng sai nội dung/văn cảnh, không phải đúng nghĩa nhưng sai hình thức như định nghĩa F2.",
+      "sua": "Đổi nhãn và lý giải sang F1 (đúng ngữ pháp, sai nghĩa theo văn cảnh); không cần đổi đáp án đúng."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 101,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ① ‘서로 다른 장점이 모두 나타난다’ được ghi C4 dù trái trực tiếp với ‘이런 차이가 나타나지 않는데도’; nhiễu ④ được ghi C5 dù không đổi số liệu, thời gian, địa điểm hay đối tượng mà suy ra sai hệ quả ‘같은 방식으로 평가할 수 있다’.",
+      "sua": "Ghi ① là C3 (hoặc C6 nếu nhấn mạnh 모두), ④ là C7; giữ nguyên phương án."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 102,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhãn E4 ở ‘공개하지 말아야 한다’, E2 ở phương án lịch sử thu thập dữ liệu, E3 ở phương án quy trình dự báo không khớp định nghĩa: không có khác loại văn bản, không có mục đích của nhân vật khác, và không có việc thay mục đích bằng hệ quả.",
+      "sua": "Ghi các nhiễu là E1 với lý do cụ thể: cấm công bố không phải đề xuất của tác giả; lịch sử thu thập không phải nội dung bài; giới thiệu quy trình dự báo độc lập với hành vi trái lập luận bài."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 103,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ④ ‘서로 다른 전망을 하나의 수치로 통일해야 한다’ ghi F2, nhưng câu đúng hình thức và chỉ không có căn cứ trong lập luận; không có lỗi trợ từ hay vĩ tố.",
+      "sua": "Đổi nhãn ④ sang F1, giải thích nội dung thống nhất con số không phù hợp văn cảnh."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 104,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhiễu ③ ‘처음에 했던 분석은 어떤 의미도 가질 수 없다’ ghi C4 (không được nhắc tới), nhưng bài trực tiếp phủ định kết luận này qua ‘처음의 분석이 무의미했다고 단정하기는 어렵다’.",
+      "sua": "Đổi nhãn ③ sang C3 (trái nội dung), hoặc C6 nếu giải thích trọng tâm tuyệt đối hóa ‘어떤 의미도’."
+    }
+  ]
+}

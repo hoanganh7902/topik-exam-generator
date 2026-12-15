@@ -1,0 +1,457 @@
+{
+  "exam": "PBT-T2-0064",
+  "reviewer": "root actual visual inspection",
+  "reviewed_at": "2026-12-12T06:53:26+07:00",
+  "status": "PASS",
+  "images": 20,
+  "pdf_pages": 46,
+  "pdfs": {
+    "de-thi-nghe-viet.pdf": 14,
+    "de-thi-doc.pdf": 17,
+    "dap-an-nghe-viet.pdf": 4,
+    "dap-an-doc.pdf": 1,
+    "script-nghe.pdf": 10
+  },
+  "method": "Viewed every image individually and every final PDF page rendered by pdftoppm at110dpi; no sampling.",
+  "rejected_initial_images": {
+    "1_3.png": "Apron navy instead of declared gray",
+    "2_2.png": "Shirts differ from declared green/beige",
+    "2_3.png": "Shirts differ from declared green/beige",
+    "2_4.png": "Shirts differ from declared green/beige"
+  },
+  "repair": "Parser now resolves Korean same-people/clothes reference from first option. 272 tests PASS. Four rejected files regenerated via fixed runner; all four actually viewed again.",
+  "notes": [
+    "Minor trouser tone variation remains; shirt colours match declared description, all four actions are clear, only option1 ofq2 matches audio.",
+    "Headline instructions split at25 and26–27 across author sections; exact wording and all3 questions retained, no answer impact.",
+    "Writing53 table retains both years, four values, survey population and both causes.",
+    "Audio machine checked51files56.0min; not listened fully by ear. U3 no examinee data."
+  ],
+  "files": [
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/1_1.png",
+      "sha256": "ed34e43ea7202ebbf675e9a4ca049e532d2ac40ec6807d334433c37453505d16",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/1_2.png",
+      "sha256": "7be6d6038ef3a45d5159e2094722ed9c1689601379ba74304a3c017c0bdd5a5d",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/1_3.png",
+      "sha256": "9bdb812aac2ab4b35b86c1b8e64f398c6e8dd59c22e23df4fcc19f609f2c0ad2",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/1_4.png",
+      "sha256": "fc6549f5a159f6c4c219d961594ff645584f6c2d78736a62fc3674e7708e7f8e",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/2_1.png",
+      "sha256": "27981ea2bd5b4794f87a11ecc19ff5d8c3a3706e03dd32f2f075d2be06d74490",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/2_2.png",
+      "sha256": "efae3a41e518c0584841c1d6226ef71a872a87534dc530e20d086d04ade13b75",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/2_3.png",
+      "sha256": "732791e498ef044bba98b889640b726c928df863706b63012e948d3a82dae3de",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/2_4.png",
+      "sha256": "adf2198b1be60b50eff3c22157b34fc3b44f8876a9aed63576ea029b79a21374",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/3_1.png",
+      "sha256": "87016fe66c8a9f073174e46d97cccd23e201770f30a46bcfda3d44c72b59e3d4",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/3_2.png",
+      "sha256": "49bfc79e6a81d7df2e4e81a971e4aca012c631835ecd1943560b4c9e114a3914",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/3_3.png",
+      "sha256": "9e728c1e36068a412e233113c321a843aae1166b135c3a76502e62a415cc368f",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/3_4.png",
+      "sha256": "5c95f34b5104111f1a6a23886b7796be8b9f9c84fbe7f5ef625971c64c723c01",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/51_email.png",
+      "sha256": "1069164d8ed2bd95a8139bda6d0e378c97456f6ee3889a24e14b6a12336a3e2e",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/53_table.png",
+      "sha256": "a3683e8cf55468e567370156542eeba58469e27f4801a4043e2eb41ac26c6d46",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/59_ad.png",
+      "sha256": "1b68c11d19348da0fc66b3b75df1808dec1157ef0f6570a6cdf267c9120f4276",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/60_ad.png",
+      "sha256": "9d9c1c57ec6c9fc5e1f221e158931047f9a3dcd81c3bfcad2a64fb557422c3ed",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/61_ad.png",
+      "sha256": "4ca30d48731652a81450db8e21be48512f8be87614672abb2e61de5f987db3cb",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/62_notice.png",
+      "sha256": "2524e92944aef47b7f6d147011eef9817443adb2efa71e870c49438584e2c512",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/63_notice.png",
+      "sha256": "bdedc7a3c96382a2970d7acd90387b95780da632f6957e9c27a085f073520f0c",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/images/64_chart.png",
+      "sha256": "ba2400a0ba3d0abbd9d542f41af3feb8e59d0b58b4138d9d5a0bd3db39a556dc",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/pdf/dap-an-doc.pdf",
+      "sha256": "00654b95c0820015a7e4778c637b95f015ff191bda05d4fff6e26e3f38b1de36",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/pdf/dap-an-nghe-viet.pdf",
+      "sha256": "34105d0066ac8b36b78485c6a0ef3dcd3afab546da69a7c53a798aaa612a992a",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/pdf/de-thi-doc.pdf",
+      "sha256": "a7c1a3fedc1905e9a2951a8eac825ac8fce53f267ecf86ff9b3b626e50f0841b",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/pdf/de-thi-nghe-viet.pdf",
+      "sha256": "224f6e61b0f12f3230f8cbef11b4e9cb9b625e80a77197072ab61aacd78fe245",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/pdf/script-nghe.pdf",
+      "sha256": "c671d3fea3209ca088d6ff307b05b9b40620ad2ec8665e13e918359b194a92f5",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/dap-an-doc-1.png",
+      "sha256": "3d7c6a4290b7ea13405a495b058f7fb1ef3988e1f66537937d43880c199f4cf7",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/dap-an-nghe-viet-1.png",
+      "sha256": "fdfc685e6ca2a97c43e01530c866e7134f45cdb81b2ebd9b722f953c4efe44a5",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/dap-an-nghe-viet-2.png",
+      "sha256": "2defd39281a45e62c889a551d0d3a755aca52d67f5835bc8c6fe4998881c59a5",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/dap-an-nghe-viet-3.png",
+      "sha256": "779077dc7ed3cbf70c1d3a7711c93237069de08de18b5a0629da8a802c4cea4d",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/dap-an-nghe-viet-4.png",
+      "sha256": "acdfde7f6e77718945a0371515061d3e1d78e452bde28e47c11c4ac60f9039bf",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-01.png",
+      "sha256": "e411e85005edc3b4d00bc69b0e84f0d32fabc16ddbc4206b46aea4a3b41e9cb6",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-02.png",
+      "sha256": "6e7d9095492f0f502a6ba1bebd49ec3639f4478a453e73a153a70c2378e0e06b",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-03.png",
+      "sha256": "82fbcdab050ae8f058f45873b214b86857f2b675484758bff2e4cc975990ab41",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-04.png",
+      "sha256": "5b64089d7618616ab7c93c91c6a5c722d2955b339f5015df4a66cf6740f6473a",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-05.png",
+      "sha256": "f62cafa78d242da24276a5d3e1764a52d68e4c24bffea834f6f9f5cbe9dee39e",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-06.png",
+      "sha256": "5c30b331b0243ff1cea83dae0c8a1a28c2d3664d96a2f18e3ab3db875529d658",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-07.png",
+      "sha256": "c24b0a458e4eef76ac367a81a47a87efc0e8a3166b6950d0a0e2ec6291ac52ea",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-08.png",
+      "sha256": "073bf895acf40f3a4d7ee9a27140b9ea23130357726320a72b8de78acfdab0b6",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-09.png",
+      "sha256": "0fef95a9c74babcfcba5c17d6ad0a1d9a417a0ef40e31c99d7f0e19672571626",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-10.png",
+      "sha256": "c02cc872810d0ddb37fe093d8aa98f70c5b2b32573a28044c5145b43107aca3d",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-11.png",
+      "sha256": "0ef6b2eb7f9d31f5bf43d5476b6994ac250e91961cb9e1424d22bcfb403fbb31",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-12.png",
+      "sha256": "33de7af23f20f52996fd58cd65b033cd9c166b1770db3f6bc08617419b31f0f4",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-13.png",
+      "sha256": "102e0a7fa2586915e7bf8c66453f1759f3b6e7d0a59120fd205e90dd942af642",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-14.png",
+      "sha256": "c7e71bb268989be48642b2dfdcffd9c000b6fa0d8d0d7caf6a9962aafe5663d7",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-15.png",
+      "sha256": "2fcbc8c18b5459ed9d8d77f984da33801e24064c94e7b8cba4423ab10ba28912",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-16.png",
+      "sha256": "65728c58a8cd63157edcf105917bbf03ace68af751cb6226366b4659ab4a0afc",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-doc-17.png",
+      "sha256": "a258e91dfc72a7ce1e1fc85e4a8df4abab60c9721778607f3e61e2c2d6d36d60",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-01.png",
+      "sha256": "b6af3390cc3d201e005ab8ecb00d1bedfbdb11904dfda2695196acf8b215a1df",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-02.png",
+      "sha256": "f73c5df2fcb436e8650769b67acafd28113e40ef09b00a69d89b1f2e1e101e3a",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-03.png",
+      "sha256": "a41ad0358903543690960e7e7f384189ea90cc51a4d2fa0e424e07ae003adc1f",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-04.png",
+      "sha256": "12f9f7f5976c5d3f4442f12dfe2d4b8dce6d6f80ca9b9d8af713fd1656231d30",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-05.png",
+      "sha256": "1d247c31d8175ab41812114160a9bce02198917e5d950b9b0becb6bb88ee4301",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-06.png",
+      "sha256": "bf4a1bb900f2427c4d249c62417797702023166d26b8482747d020d0c7516c12",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-07.png",
+      "sha256": "6c6a90819e1679f87497966e5ad119d75fd3b03c543a51b358584f1251c97f04",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-08.png",
+      "sha256": "e3349718cc09cfaaa7739c0c5d8a2b31cab347a0d69e8ee8bb37e303d844d94e",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-09.png",
+      "sha256": "aa8d3ffeec4e21d324a8cea4d25c78f45a3caa9b0e5678ce23917b9358c1d0c2",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-10.png",
+      "sha256": "ea8d3b99f416da79f5bc52d8da0f340affbc8b6b3f76a50bc6bfce73aba813da",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-11.png",
+      "sha256": "a8d1f41a10728b90f28b3ee579c9e06f97b4bc311885eb90837ab59d7b202fac",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-12.png",
+      "sha256": "e16aad43c043b25607b0ab2393e8cae9850d819349fe54d2c12f7e4a105d5887",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-13.png",
+      "sha256": "3feb067ee85956f603ae7b508264f6c16b49507ca94d0e2acd5507463ee60ff0",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/de-thi-nghe-viet-14.png",
+      "sha256": "8f3647c2b95e141a4ae66f2f9b8c27b6b346eb3e9698315862912f8c05bcdf06",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-01.png",
+      "sha256": "82d9f323374cc0a5b2dc696f2770e6d353c48f6f85bf9b33e60b700995cf952d",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-02.png",
+      "sha256": "4fc6bcd6a74ba9892d8d2248d87a7476cbe25b9377afa25f1f1984e351a760b3",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-03.png",
+      "sha256": "5bc1fba4ea8f5a373391816c1c1a104ab3f45921dfbef71fd47e8a675e183f45",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-04.png",
+      "sha256": "98abee9d8f43ce3b5ec90388dddbe2f39c1f7471688298da5a2268ca3f588a35",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-05.png",
+      "sha256": "8494a959aef8e04d4ab74f317d175f55c32a01cf76d0fb695136239a5d3f54a0",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-06.png",
+      "sha256": "679152c5beb4c24c2e0158cc62e1e8caedaf414d7e084beb0a3b4896ca5bdc90",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-07.png",
+      "sha256": "a83b336b0e889ba3571684199b0fa9a0f6087cf05f56321eda0ceedb73e50fab",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-08.png",
+      "sha256": "a63f1900fc80dbc427dba6509b81096b4b374f02876c8aa908d8d4452953f092",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-09.png",
+      "sha256": "5082a3719e0bc2ed6fd0397520912087d3df581aae0012366c19bdc7fa7ddf7f",
+      "visual_status": "PASS",
+      "viewed": true
+    },
+    {
+      "path": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T2-0064/vong2/pdf-render/script-nghe-10.png",
+      "sha256": "a66deacbe233ac0ed3448e9404387b99b891b6ba371315c06eb6f038755c9091",
+      "visual_status": "PASS",
+      "viewed": true
+    }
+  ]
+}

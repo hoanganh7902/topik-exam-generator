@@ -1,0 +1,334 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "loi": [
+    {
+      "ma_muc": "A4",
+      "cau": 1,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhãn J3 của ③ ('hộp bên phải thay vì trái') không mô tả sai đối tượng hoặc số người: cả hai tranh vẫn có cùng gương, hộp và hai nhân vật; chỉ khác vị trí tương đối.",
+      "sua": "Ghi cơ chế sai vị trí; nếu dùng J2 thì nêu rõ vị trí trong cùng bối cảnh, không gọi đây là sai đối tượng/số người."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 2,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① ('천을 작게 접어') và ④ ('바닥에 천을 펼치는') được gán J3 dù không đổi đối tượng hoặc số người; cơ chế sai nằm ở thao tác gấp/trải thay vì cuộn. ③ được gán J1 dù cuộn vải đúng, chỉ sai chỗ đặt.",
+      "sua": "Đổi ① và ④ sang J1; đổi ③ sang J2 (sàn thay vì ghế)."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 4,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '아침에 집을 비우시는군요' được gán A3, nhưng không có lỗi ghép 네/아니요 với chiều khẳng định/phủ định theo định nghĩa A3; đây là lời hiểu sai tình huống người nam có nhà.",
+      "sua": "Gán A6 và giải thích trái thông tin '아침에 집에 있는데', hoặc soạn lại nhiễu nếu muốn dùng A3 đúng định nghĩa."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 13,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '자기 강아지를 데려가야 입장할 수 있다' được gán C4 (không nhắc tới), trong khi lời nghe phủ định rõ điều kiện này bằng '없어도 갈 수 있어요'.",
+      "sua": "Đổi nhãn ① thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 14,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② đổi 수요일 thành 화요일 nhưng gán C1 (đảo chủ thể); ③ '운동장 안을 걸을 수 있다' gán C4 dù lời nghe cấm rõ '들어가실 수 없습니다'.",
+      "sua": "Đổi ② thành C5; đổi ③ thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 15,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '전시된 물건을 만져 볼 수 있다' gán C4 dù lời nghe cấm chạm rõ ràng; ④ '모두 최근에 만들어졌다' gán C1 dù không có đảo chủ thể, chỉ đổi thời điểm chế tác.",
+      "sua": "Đổi ① thành C3 và ④ thành C5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 16,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '항상 새 천을 사서', ③ '안전 교육을 하지 않는다', ④ '어른들에게만' đều gán C4, nhưng lời nghe đã nói rõ dùng áo cũ, có giáo dục an toàn và dạy cả trẻ em.",
+      "sua": "Đổi ①/③ thành C3, ④ thành C6 hoặc C3; giữ nguyên nội dung câu."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 19,
+      "muc": "GHI CHÚ",
+      "mo_ta": "④ '신 과일은 가게에서 모두 없애 버리는 것이 좋다' gán D1, nhưng việc loại bỏ trái chua không phải chi tiết đúng đã nêu trong hội thoại.",
+      "sua": "Đổi ④ thành D5: dùng từ khóa 신 과일 rồi rút ra ý sai."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 20,
+      "muc": "GHI CHÚ",
+      "mo_ta": "④ '다리가 불편하면 계단을 이용하지 말아야 한다' gán D2 (ý của người khác), nhưng người nữ không đưa quan điểm cấm người khó đi lại dùng cầu thang.",
+      "sua": "Đổi ④ thành D3: trái chủ trương hỗ trợ người dùng của người nam."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 22,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '오늘 저녁' gán C1 dù đổi '다음 주' là thời gian; ④ '춤 동작을 새로 만들기로 했다' gán C4 dù người nam bác bỏ trực tiếp '동작을 바꾸자는 건 아니에요'.",
+      "sua": "Đổi ① thành C5 và ④ thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 23,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Cả ① đổi ngày lễ, ② yêu cầu gửi lại thư mời và ④ khiếu nại sai tên đều gán B3. Đây là các hành động giao tiếp khác, không phải phạm trù quá rộng hoặc quá hẹp của việc hỏi quyền chuyển nhượng.",
+      "sua": "Dùng B1 cho các tình huống cùng lĩnh vực nhưng sai từ khóa/hành động; không giải thích B3 là mã chung cho mọi hành động sai."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 24,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '오전' và ③ '행사 당일' đều gán C1 dù chỉ đổi giờ/hạn; ④ cho phép đồng nghiệp đi thay gán C4 trong khi lời nghe cấm chuyển nhượng rõ.",
+      "sua": "Đổi ②/③ thành C5 và ④ thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 25,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① chọn hình trước khi tìm gỗ và ② xóa dấu vết được gán D2. Đây lần lượt là cách cũ của chính người nam và ý trái quan điểm hiện tại, không phải ý của người nói khác.",
+      "sua": "Đổi ①/② thành D3; với ① ghi rõ trái cách làm hiện tại của người nam."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 26,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '지금도 … 찾아다닌다' gán C1 dù đổi quá khứ thành hiện tại; ② '구멍이 있으면 … 사용하지 않는다' gán C4 dù lời nghe nói rõ dùng lỗ làm tâm hoa.",
+      "sua": "Đổi ① thành C5 và ② thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 27,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ giảm số người được gán E3 (hệ quả thay cho mục đích), ④ chỉ cho người giỏi dự được gán E2 (mục đích của người khác), nhưng không mục nào là hệ quả đã nêu hay ý định của người nữ.",
+      "sua": "Đổi ③/④ thành E1: mục đích cùng chủ đề nhưng khác nội dung."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 28,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '오후에 … 시작' gán C1 dù đổi thời gian; ② quyết định số người sau thời gian thi đấu cũng gán C1 dù không đổi chủ thể.",
+      "sua": "Đổi ① thành C5; ② thành C8 vì đảo quan hệ trước–sau so với '참가자 수는 이미 정해져 있어요'."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 29,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② lái tàu, ③ sửa bên trong tàu và ④ hướng dẫn hành khách đều gán B3. Các nghề này khác chức năng, không có quan hệ phạm trù rộng/hẹp với người kiểm tra đường ray.",
+      "sua": "Đổi ba nhãn thành B1: cùng nhóm ngành đường sắt nhưng không khớp hoạt động được mô tả."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 30,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① bắt đầu sau chuyến đầu gán C1 dù đổi mốc thời gian; ② chỉ chụp nơi có vấn đề gán C4 dù đã nói '아무 문제가 없는 곳도 기록합니다'.",
+      "sua": "Đổi ① thành C5, ② thành C6 hoặc C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 35,
+      "muc": "GHI CHÚ",
+      "mo_ta": "④ '조명 시설의 고장 원인을 설명하며 사과' gán E3. Đoạn nói chủ động giảm đèn; việc giải thích sự cố không phải hệ quả/kết quả được nêu để làm nhiễu mục đích.",
+      "sua": "Đổi ④ thành E1 và giữ lý do: cùng chi tiết 조명 nhưng sai hành động giao tiếp."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 44,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '오염된 물이 많아질수록 생물이 활발하게 활동한다' gán C8, nhưng không đảo chiều nguyên nhân–kết quả hoặc thứ tự; nó đổi hậu quả có hại thành có lợi.",
+      "sua": "Đổi ③ thành C3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 46,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '기존 연구를 비판하고 있다' gán K2, nhưng khác biệt chính là cách nói chỉ trích nghiên cứu thay vì giải thích nguyên lý bằng so sánh, không chỉ sai cường độ cảm xúc.",
+      "sua": "Đổi ② thành K5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 47,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '실제 기록의 대화를 빼자고 한다' gán C2, nhưng không lấy chi tiết đúng rồi gán nhầm nhân vật/sự kiện: người nữ nói thêm đối thoại tưởng tượng, không nói bỏ đối thoại thật.",
+      "sua": "Đổi ② thành C3 và giải thích sai thao tác thêm/bớt đối thoại."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 50,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '자신의 실패 경험을 제시하며 … 위로' gán K4. Câu đang hỏi 방식; nhiễu sai phương pháp triển khai (không có tự truyện thất bại), không chỉ là cảm xúc chung không khớp.",
+      "sua": "Đổi ② thành K5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 55,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '뜨려면' gán F2 và ④ '뜰수록' gán F4; cả hai đều là dạng chia đúng, không mang nghĩa gần với '뜨자마자'. Sai ở quan hệ điều kiện/tăng tiến với việc uống nước.",
+      "sua": "Đổi ③/④ thành F3, nêu cụ thể quan hệ logic không phù hợp."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 56,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '빼다가' gán F2 và ④ '빼려면' gán F4. Đây đều là vĩ tố đúng hình thức; chúng sai quan hệ hành động với '아이도 먹을 수 있게 … 요리했다', không phải lỗi chia hay sắc thái gần nghĩa.",
+      "sua": "Đổi ③/④ thành F3."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 57,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② '읽을 뻔했다' gán M1 như khác mức độ, trong khi khác biệt là cấu trúc cùng gốc 읽다 biểu đạt suýt xảy ra, đối lập với hành động thực tế đã đọc.",
+      "sua": "Đổi ② thành M4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 58,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '일해도 괜찮았다' gán M1, nhưng sự cho phép/chấp nhận và '일하기만 했다' không chỉ khác sắc thái hoặc mức độ; chúng khác nghĩa ngữ pháp của cùng gốc 일하다.",
+      "sua": "Đổi ③ thành M4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 62,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '의견 모집' gán B3, nhưng thu ý kiến không phải phạm trù rộng/hẹp của tuyển nhân viên.",
+      "sua": "Đổi ③ thành B1."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 66,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '이번 달에 전시한다' gán C2, nhưng vẫn cùng sự kiện triển lãm, chỉ đổi '다음 달' thành tháng này.",
+      "sua": "Đổi ③ thành C5."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 68,
+      "muc": "GHI CHÚ",
+      "mo_ta": "② bắt đầu bằng (가) được gán G2 với lý do '곧게 편' trước thao tác duỗi. Câu (가) không mở bằng liên từ hay đại từ chỉ định theo định nghĩa G2; lỗi thực tế là làm bước uốn trước bước duỗi.",
+      "sua": "Đổi ② thành G4."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 74,
+      "muc": "GHI CHÚ",
+      "mo_ta": "③ '낯선 사람을 만나면 반드시 길을 물어야 한다' gán D1, nhưng việc hỏi đường không hề là chi tiết đúng trong đoạn.",
+      "sua": "Đổi ③ thành D5: dùng từ khóa người lạ rồi suy ra lời khuyên không có."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 77,
+      "muc": "GHI CHÚ",
+      "mo_ta": "① '섭섭하다' gán K3 (tâm trạng của người khác), nhưng đoạn không mô tả ai khác có tâm trạng 섭섭하다.",
+      "sua": "Đổi ① thành K1 hoặc K4, giải thích cảm xúc này không khớp khoảnh khắc nâng niu thành quả."
+    }
+  ]
+}

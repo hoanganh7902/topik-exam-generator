@@ -1,0 +1,345 @@
+{
+  "da_kiem": [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104],
+  "loi": [
+    {
+      "ma_muc": "A5",
+      "cau": 62,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm `선물을 열고 남은 겉 종이` dùng sai khoảng cách chữ và không tự nhiên trong ngữ cảnh giấy gói quà; danh từ ghép phải là `겉종이`, còn cách gọi thông dụng ở đây là `포장지`.",
+      "sua": "Đổi thành `선물을 열고 남은 포장지를 모읍니다` hoặc ít nhất viết đúng `선물을 열고 남은 겉종이를 모읍니다`."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 77,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm `전기 소리가 아니라` là lựa chọn từ sai khi đối lập tiếng chuông điện tử với tiếng chuông cơ học; người bản ngữ nói `전자음이 아니라`.",
+      "sua": "Đổi câu thành `전자음이 아니라 줄에 연결된 작은 종이 흔들리는 소리였다` và kiểm tra lại chi tiết bấm chuông có phù hợp với cơ chế nối dây hay không."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 88,
+      "muc": "CHẶN",
+      "mo_ta": "Cụm `벽에서 떼어 낸 사진처럼` có nghĩa là bức ảnh được lấy khỏi bức tường, không phải bức ảnh chụp màu tường; quan hệ nghĩa sai và làm câu rất gượng.",
+      "sua": "Đổi thành `벽을 찍은 사진처럼 그대로 남지 않기 때문이다`."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 67,
+      "muc": "GHI CHÚ",
+      "mo_ta": "`꽃에서 받은 씨앗` và việc chuyển từ `했다고 했다` sang `선생님은 ... 하셨다` hơi kém tự nhiên, thiếu nhất quán về chủ thể/kính ngữ, dù thứ tự ④ vẫn duy nhất.",
+      "sua": "Có thể dùng `꽃에서 얻은 씨앗` và nêu rõ cùng một chủ thể với mức kính ngữ nhất quán."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 68,
+      "muc": "GHI CHÚ",
+      "mo_ta": "`연필이 바닥에 잘 멈춰` hơi gượng khi nói bút chì được giữ lại ở đáy giỏ.",
+      "sua": "Có thể đổi thành `연필이 바닥에 잘 걸려` hoặc `바닥에 받쳐져`."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 92,
+      "muc": "GHI CHÚ",
+      "mo_ta": "`보관이 길어져 버리는 양이 늘 수 있다` hiểu được nhưng lược `기간` nên hơi gượng.",
+      "sua": "Có thể đổi thành `보관 기간이 길어져 버리는 양이 늘 수 있다`."
+    },
+    {
+      "ma_muc": "A7",
+      "cau": 93,
+      "muc": "GHI CHÚ",
+      "mo_ta": "`방금 나눈 두 칸` có sắc thái khẩu ngữ/meta, chưa hợp hẳn văn thuyết minh.",
+      "sua": "Có thể đổi thành `이렇게 나눈 두 칸`."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B5",
+      "cau": 59,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`당기면 늘어나고 놓으면 제자리로` dùng liên kết `-고` và động từ `놓다` đúng ngữ pháp; đây là câu rút gọn tự nhiên trong văn quảng cáo và không vượt cấp 3–6."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 64,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`모두 같습니다` là mệnh đề cần thiết để diễn đạt phương án sai về ba cột số liệu; các phương án sai khác cũng bị bác trực tiếp bằng đồ thị nên từ tuyệt đối này không làm lộ đáp án."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`심으려고` là cấu trúc mục đích/ý định cơ bản, đúng ngữ pháp và phù hợp người học TOPIK II cấp 3–6."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`종이를 넣은 쪽` là định ngữ quá khứ kết hợp với danh từ phụ thuộc `쪽`, đúng ngữ pháp và nằm trong phạm vi cấp 3–6."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 73,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 73 của PBT-T2-0034; cần đổi tình huống, nội dung cần suy luận và đáp án đúng, không chỉ thay cách diễn đạt."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 73,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 73 của PBT-T2-0035; cần viết một câu mới về bản chất để tránh lặp kho đề."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 73,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`( )에 들어갈 말로 가장 알맞은 것을 고르십시오` là câu lệnh chuẩn cố định của dạng bài, không phải nội dung có bản quyền được sao chép; câu lệnh còn phải giữ nguyên theo khuôn đề."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 74,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`언제나` thể hiện đúng kiểu khái quát hóa quá mức mà đoạn văn bác bỏ; các nhiễu khác cũng có dấu hiệu tuyệt đối như `만`, `말아야` nên không tạo tín hiệu riêng làm lộ đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 74,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 74 của PBT-T2-0034; phải đổi chủ đề hoặc luận điểm và cấu trúc phương án ở mức nội dung."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 74,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 74 của PBT-T2-0035; cần viết lại câu khác ý, không chỉ đổi từ đồng nghĩa."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 75,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 75 của PBT-T2-0034; cần thay tình huống, thành ngữ được kiểm tra và đáp án đúng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 75,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 75 của PBT-T2-0035; phải tạo câu mới về nội dung để tránh lặp."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 75,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chuẩn cố định của dạng điền chỗ trống, không phải phần nội dung sao chép từ giáo trình."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 76,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 76 của PBT-T2-0034; cần đổi đoạn dùng chung và thông tin chi tiết được hỏi."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 76,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 76 của PBT-T2-0035; cần thay nội dung câu hỏi và đáp án ở mức bản chất."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 77,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 77 của PBT-T2-0034; cần đổi câu chuyện, căn cứ biểu lộ cảm xúc và đáp án đúng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 77,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 77 của PBT-T2-0035; phải viết lại câu khác ý, không chỉ thay đồ vật hoặc từ ngữ."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 78,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`아무도` bị bác bằng dữ kiện trực tiếp rằng người thân đang sống trong nhà; các nhiễu còn lại cũng sai bằng chi tiết rõ, nên từ tuyệt đối không phải mẹo nhận diện đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 78,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 78 của PBT-T2-0034; cần đổi đoạn dùng chung và chi tiết được kiểm tra."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 78,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 78 của PBT-T2-0035; cần viết câu mới về nội dung để tránh lặp kho đề."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 83,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`문을 모두 없앨` là một phương án sai về giải pháp, trong khi hai nhiễu khác cũng sai rõ theo hướng bỏ qua điều kiện; từ `모두` không tạo quy luật chỉ điểm đáp án đúng."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 86,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`항상` nằm trong phương án đảo ngược quan hệ của đoạn văn; các nhiễu khác cũng dùng khẳng định mạnh như `자동으로`, `사용할 수 없다`, nên không lộ đáp án qua hình thức."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 88,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`언제나` diễn đạt đúng sự khái quát hóa sai mà đoạn văn phủ định; các phương án ③ và ④ cũng khẳng định tuyệt đối/đối lập, vì vậy không có tín hiệu hình thức riêng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 96,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 96 của PBT-T2-0034; cần đổi câu chuyện và dấu hiệu tâm trạng được hỏi."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 96,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 96 của PBT-T2-0035; cần viết lại nội dung cốt lõi và đáp án đúng."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 97,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`배지를 모두 팔고` bị bác trực tiếp bởi hành động đóng màn hình bán và bắt đầu ghi kỷ niệm; từ `모두` không đủ để đoán đáp án khi chưa đọc đoạn."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 97,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 97 của PBT-T2-0034; cần đổi câu chuyện và thông tin chi tiết cần đối chiếu."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 97,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 97 của PBT-T2-0035; cần tạo câu mới về bản chất để tránh lặp."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 98,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 98 của PBT-T2-0034; cần đổi lập luận, chỗ trống và đáp án đúng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 98,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 98 của PBT-T2-0035; phải viết lại nội dung, không chỉ thay câu chữ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 98,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu bị trùng là câu lệnh chuẩn bắt buộc của dạng bài điền chỗ trống, không phải văn bản nội dung được sao chép."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 99,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`반대 의견을 먼저 모두 없애야` là một khái quát hóa sai; các nhiễu còn lại cũng có `가장 ... 만` hoặc chuyển trọng tâm sang tên người, nên `모두` không làm lộ đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 99,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 99 của PBT-T2-0034; cần đổi chủ đề, luận điểm và đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 99,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 99 của PBT-T2-0035; cần viết câu khác ý ở cấp nội dung."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 100,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`없애야 한다며` là cấu trúc trích dẫn gián tiếp `-(ㄴ/는)다며`, dùng đúng ngữ pháp trong phương án và phù hợp trình độ TOPIK II cấp 3–6."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 100,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`모두` nằm cùng các nhiễu có cách nói mạnh như `전면 중단`, `면적만 ... 충분`; cả ba đều là các cách cực đoan hóa lập luận, nên không tạo dấu hiệu riêng làm lộ đáp án."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 100,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 100 của PBT-T2-0034; cần đổi văn bản lập luận và thái độ của người viết."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 100,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 100 của PBT-T2-0035; cần viết lại câu khác ý và đáp án khác về bản chất."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 101,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 101 của PBT-T2-0034; cần đổi đoạn dùng chung và chi tiết nội dung được hỏi."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 101,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 101 của PBT-T2-0035; cần viết câu mới về nội dung, không chỉ thay từ."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 102,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 102 của PBT-T2-0034; cần đổi chủ đề lập luận, mục đích viết và đáp án đúng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 102,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 102 của PBT-T2-0035; phải viết lại nội dung cốt lõi để tránh trùng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 103,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 103 của PBT-T2-0034; cần đổi đoạn văn, chỗ trống và đáp án đúng."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 103,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 103 của PBT-T2-0035; cần viết câu khác ý, không chỉ diễn đạt lại."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 103,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng là câu lệnh chuẩn của dạng bài điền chỗ trống, không phải văn bản nội dung có bản quyền; giữ nguyên câu lệnh là đúng khuôn."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 104,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "`모두 정확하게` là khái quát hóa sai, còn các nhiễu khác cũng dùng cấu trúc tuyệt đối như `많이 모으기만 하면`, `점수를 없앤 뒤`; không có dấu hiệu hình thức duy nhất."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 104,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 104 của PBT-T2-0034; cần đổi đoạn dùng chung và thông tin đúng được hỏi."
+    },
+    {
+      "ma_muc": "J1",
+      "cau": 104,
+      "quyet_dinh": "sửa",
+      "ly_do": "Cảnh báo xác nhận cùng ý ở mức 1.00 với câu 104 của PBT-T2-0035; cần tạo câu mới về nội dung để tránh lặp kho đề."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

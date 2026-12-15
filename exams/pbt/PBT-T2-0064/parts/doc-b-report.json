@@ -1,0 +1,58 @@
+{
+  "part": "doc-b",
+  "da_soan": "80–104, đủ 25 câu; chỉ ghi doc-b.md và báo cáo này",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0064 doc-b --final",
+    "tung_nhom": "Đã chạy sau mỗi nhóm, sửa lỗi trước khi sang nhóm tiếp theo.",
+    "structure": "0 lỗi; 20 ghi chú từ ngoài kho trong hạn mức. Không còn ghi chú lệch khoảng độ dài mục tiêu.",
+    "grammar": "0 CHẶN; 4 CẢNH BÁO cho hai mẫu lặp ở đoạn chung 96–97: 보여 주었던 터라 (nguyên nhân từ tình trạng trước đó), 만들다 만 (hành động làm ghế chưa hoàn thành). Hai mẫu đúng ngữ cảnh và cấu tạo, giữ để reviewer độc lập duyệt.",
+    "mo_ho": "Máy không có lỗi chắc chắn. Tự thử bốn vị trí từng câu: 93 cần 힘→이 힘/장력→이렇게 이름 붙인 힘; 94 cần 구분→이런 구분 và 숙인 뒤→다시 펴는 동작; 95 cần 빈자리→이 빈자리 và 독자가 스스로→그러한 독자의 참여. Đã ghi lý do ba nhiễu tại từng câu.",
+    "j1": "0 cặp nghi ngờ với 56 đề, gồm 3 đề đang soạn song song; ngưỡng 0.45.",
+    "ngoai_kho": {
+      "83": ["겉면", "굴곡", "쓰임"],
+      "84": ["입자"],
+      "85": ["길쭉"],
+      "86": ["단단", "돋아나다", "땅속", "새순", "줄기"],
+      "87": ["오르내리다"],
+      "88": ["덮다", "지탱"],
+      "90": ["갈림길", "순조"],
+      "91": ["제각기"],
+      "92": ["쓸쓸"],
+      "93": ["늘어지다", "당기다", "잡아당기다", "장력"],
+      "95": ["메우다"],
+      "96–97": ["긁히다", "나뭇조각", "내려놓다", "매끈", "반듯", "반짝이다", "이곳", "쪼그리다", "창밖", "윗글"],
+      "98–99": ["갈림길", "단서", "윗글"],
+      "100–101": ["윗글", "이끌리다"],
+      "102–104": ["메우다", "윗", "윗글"]
+    },
+    "tu_ra_soat": "Đối chiếu đáp án từng câu với khung; tự giải từng nhiễu điền và chèn; rà chủ ngữ/trợ từ và thì quá khứ trong tiểu thuyết. Không dùng 모두/항상/반드시/무조건 để làm nhiễu lộ."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "Lớp tạo truyện bằng cử chỉ",
+    "81": "Dịch vụ mài dao miễn phí",
+    "82": "Ký hiệu vận chuyển trên hộp",
+    "83": "Độ nhám và ma sát bề mặt cốc",
+    "84": "Giữ hương trong phong bì kín",
+    "85": "Thiết kế tay cầm và động tác người dùng",
+    "86": "Sinh trưởng và ra hoa của tre",
+    "87": "Ưu điểm và hạn chế cầu thang xoắn",
+    "88": "Vật liệu mái và kết cấu nhà",
+    "89": "Im lặng giúp người nói tìm lời",
+    "90": "Học quyết định qua quan sát thử sai",
+    "91": "Tỷ lệ bản vẽ và kích thước thực",
+    "92": "Mùi thức ăn và ký ức cá nhân",
+    "93": "Lực căng dây",
+    "94": "Nghi thức chào kết thúc sân khấu",
+    "95": "Khoảng trống tự sự trong tiểu thuyết thư từ",
+    "96–97": "Cha thợ mộc đưa con vào xưởng lần đầu",
+    "98–99": "Chú thích bản đồ từ góc nhìn người lạ",
+    "100–101": "Giới hạn đánh giá nội dung bằng lượt xem",
+    "102–104": "Bảo tồn tên địa phương và các lớp lịch sử"
+  },
+  "limitations": [
+    "Tự kiểm của người soạn không thay giải mù hoặc duyệt bản ngữ độc lập.",
+    "Không tạo media, không chạy evals, không gộp bản nháp, không upload, không Telegram.",
+    "Nhãn Câu lệnh đặt đúng một lần mỗi nhóm theo runner; câu hỏi riêng ở nhóm dùng chung đoạn ghi nguyên văn dưới tiêu đề từng câu."
+  ]
+}

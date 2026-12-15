@@ -1,0 +1,21 @@
+{
+  "exam": "PBT-T2-0070",
+  "reviewed_at": "2026-12-13T07:35:45.222+07:00",
+  "files": [
+    "1_2.png",
+    "1_3.png",
+    "1_4.png",
+    "2_2.png",
+    "2_3.png",
+    "2_4.png"
+  ],
+  "reasons": {
+    "1_2.png": "Clothes/people changed; three cars instead of one.",
+    "1_3.png": "Clothes/people changed; three cars and three boats instead of one each.",
+    "1_4.png": "Clothes changed.",
+    "2_2.png": "Shopkeeper/customer genders and clothes swapped; cake/muffin instead of bread.",
+    "2_3.png": "Shopkeeper/customer genders and clothes swapped.",
+    "2_4.png": "Shopkeeper/customer genders and clothes swapped."
+  },
+  "action": "Fix renderer resolving Vietnamese same-character reference; regenerate only rejected six via native fixed runner, then review every final PDF page."
+}

@@ -1,0 +1,49 @@
+{
+  "part": "nghe-b",
+  "da_soan": "31–50: 20 câu, 10 nhóm dùng chung VOICE; 40 điểm; chỉ sửa nghe-b.md và báo cáo này",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0068 nghe-b",
+    "tung_nhom": "Đã chạy ngay sau từng nhóm và sửa mọi lỗi cấu trúc trước nhóm kế tiếp",
+    "structure_final": "0 lỗi; đúng khung điểm, độ khó, đáp án; độ dài nguồn đúng cả khoảng mục tiêu",
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 3,
+      "quyet_dinh": [
+        {"cau": "43–44", "mau": "는+쪽", "quyet_dinh": "chấp nhận khi tự rà", "ly_do": "받는 bổ nghĩa cho danh từ 쪽 (phía nhận gió); không phải một đuôi ngữ pháp riêng. Trợ từ 의 nối 쪽 với 가지, chủ ngữ 가지는 nhất quán."},
+        {"cau": "48", "mau": "려+하", "quyet_dinh": "chấp nhận khi tự rà", "ly_do": "판단하려 한다 thể hiện ý định suy xét sau khi có kết quả, được hỗ trợ bởi 확인한 후에 ... 논의하지요. Cảnh báo chưa có trong giáo trình không đồng nghĩa sai ngữ pháp."}
+      ]
+    },
+    "tu_giai": "Đã đối chiếu độc lập bốn phương án mỗi câu; lý do loại ba nhiễu ghi tại câu với mã đúng họ. Câu 39 có lời báo trước thủ tục đăng ký; các nhiễu là nội dung vừa nói hoặc thực hành đã bị loại. Câu 49 nhiễu 누구에게나 trái sự phân biệt trải nghiệm riêng của từng chủ, không chỉ sai bởi từ tuyệt đối.",
+    "a5": "Đã rà trợ từ, chủ ngữ, mốc thời gian và thì; các thông báo tương lai dùng 예정/다음 달, lịch sử dùng quá khứ.",
+    "tu_ngoai_kho": {
+      "ghi_chu": "Chỉ xuất hiện trong nguồn nghe, không còn từ ngoài kho trong phương án; mỗi nhóm dưới hạn cho phép. Cấp dưới đây là phân loại sư phạm của người soạn, không phải chứng nhận cấp TOPIK của từ điển; không sửa kho hoặc chuẩn.",
+      "muc": [
+        {"tu": "망원경", "cap_de_xuat": 3, "cau": "31–32", "nghia": "dụng cụ nhìn vật xa", "nguon": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15922"},
+        {"tu": "천문대", "cap_de_xuat": 4, "cau": "31–32", "nghia": "cơ sở có thiết bị quan sát thiên thể", "nguon": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77562"},
+        {"tu": "돌기", "cap_de_xuat": 6, "cau": "33–34", "nghia": "phần nhô lên trên bề mặt", "nguon": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=48217", "ghi_chu": "Đã tra được mục từ qua chỉ mục tìm kiếm; mở trang chi tiết trả lỗi, không giả định có chứng nhận cấp chính thức."},
+        {"tu": "모형", "cap_de_xuat": 3, "cau": "35–36", "nghia": "mô hình làm theo hình dạng vật thật", "nguon": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=56053"},
+        {"tu": "버티다", "cap_de_xuat": 4, "cau": "35–36", "nghia": "chịu, chống đỡ tác động", "nguon": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=14497"},
+        {"tu": "이곳", "cap_de_xuat": 1, "cau": "35–36", "nghia": "nơi gần người nói", "nguon": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71130"},
+        {"tu": "무작정", "cap_de_xuat": 4, "cau": "39–40", "nghia": "hành động không cân nhắc trước", "nguon": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=326493"},
+        {"tu": "정면", "cap_de_xuat": 3, "cau": "43–44", "nghia": "phía trực diện", "nguon": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=31746"},
+        {"tu": "줄기", "cap_de_xuat": 3, "cau": "43–44", "nghia": "thân cây", "nguon": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79400"},
+        {"tu": "낭독회", "cap_de_xuat": 4, "cau": "47–48", "nghia": "buổi đọc thành tiếng; ghép 낭독 và 회", "nguon": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25831", "ghi_chu": "Nguồn định nghĩa thành tố 낭독; nghĩa từ ghép được người soạn phân tích."}
+      ]
+    }
+  },
+  "nghi_ngo_j1": {"so_cap": 0, "nguong": 0.45, "so_de": 60, "de_dang_soan": 3, "quyet_dinh": "Không có cặp nghi ngờ để phân xử"},
+  "chu_de": {
+    "31–32": "Tranh luận chia thời gian đăng ký thiết bị thiên văn theo mục đích",
+    "33–34": "Bài giảng thay đổi thiết bị từ trụ sang đĩa của hộp nhạc",
+    "35–36": "Phát biểu khai mạc thi mô hình cầu giấy, trình bày trước khi thử lực",
+    "37–38": "Chương trình giáo dưỡng về côn trùng tiếp nhận rung qua chân",
+    "39–40": "Đối thoại về lớp xử lý ban đầu khi đồ vật hỏng, dẫn sang đăng ký",
+    "41–42": "Bài giảng thông tin giờ đến làm đổi cảm nhận thời gian chờ",
+    "43–44": "Phim tài liệu hình dạng cây do ảnh hưởng gió ven biển",
+    "45–46": "Bài giảng so sánh vị trí điểm tựa, lực và quãng đường bàn tay",
+    "47–48": "Đối thoại thử buổi đọc sách ngoài trời rồi đánh giá khả năng nghe",
+    "49–50": "Bài giảng trải nghiệm riêng tạo giá trị tình cảm cho đồ vật cũ"
+  },
+  "limitations": ["Tự kiểm của người soạn, không thay các vai evals độc lập.", "Không tạo media, không evals, không upload hoặc Telegram.", "Chưa xác minh trực quan/audio/PDF vì không thuộc nhiệm vụ soạn phần."],
+  "run_time_utc": "2026-12-12 02:13:21 UTC"
+}

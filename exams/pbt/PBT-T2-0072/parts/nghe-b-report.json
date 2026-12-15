@@ -1,0 +1,324 @@
+{
+  "part": "nghe-b",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "part_check_tung_nhom": "Cả 10 nhóm đã gọi runner --cau trực tiếp, sửa đến exit 0 trước khi soạn tiếp.",
+    "final_command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0072 nghe-b --final",
+    "final_exit": 0,
+    "cau_truc": {
+      "loi": 0,
+      "ghi_chu": 12,
+      "noi_dung_ghi_chu": "Chỉ từ ngoài kho trong VOICE, trong giới hạn; đã tra từng mục dưới đây."
+    },
+    "do_dai_chu_Han": {
+      "31–32": 230,
+      "33–34": 235,
+      "35–36": 251,
+      "37–38": 256,
+      "39–40": 277,
+      "41–42": 292,
+      "43–44": 276,
+      "45–46": 289,
+      "47–48": 282,
+      "49–50": 304
+    },
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 3,
+      "chi_tiet": [
+        "31,32: 으려는+것 không thấy trong giáo trình; lời nói tìm đường nhanh không phải mục đích lớp, ngữ pháp tự nhiên.",
+        "48: 려+하 không thấy trong giáo trình; là phương án sai có chủ ý, không thay đổi tính đúng ngữ pháp."
+      ]
+    },
+    "tu_giai": "Đã thử cả bốn phương án từng câu; mỗi nhiễu có lý do sai riêng ngay trong bản nháp.",
+    "bang_dan_chung_tu_ngoai_kho": [
+      {
+        "tu_tieng_Han": "가락",
+        "id": "14847",
+        "sense_id": "3",
+        "nghia_tieng_Han": [
+          "음악에서 음의 높낮이의 흐름."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "Garak; nhịp",
+              "giai_nghia": "Giai điệu cao thấp của âm trong âm nhạc."
+            }
+          ]
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14847",
+        "quyet_dinh": "giữ; giai điệu, không phải 가락 14846 con suốt/sợi"
+      },
+      {
+        "tu_tieng_Han": "그거",
+        "id": "62251",
+        "sense_id": "2",
+        "nghia_tieng_Han": [
+          "앞에서 이미 이야기한 대상을 가리키는 말."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "cái đó, việc đó, điều đó",
+              "giai_nghia": "Từ chỉ đối tượng đã nói đến ở phía trước."
+            }
+          ]
+        ],
+        "grade_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62251",
+        "quyet_dinh": "đã bỏ, thay bằng 같은 지도"
+      },
+      {
+        "tu_tieng_Han": "깎이다",
+        "id": "64360",
+        "sense_id": null,
+        "nghia_tieng_Han": [],
+        "nghia_tieng_Viet": [],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64360",
+        "quyet_dinh": "đã bỏ, thay bằng 부서져 나가다; kho có mục từ nhưng chưa xác minh trực tiếp nghĩa xói mòn tự nhiên"
+      },
+      {
+        "tu_tieng_Han": "덮개",
+        "id": "47453",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "무엇을 덮기 위해 쓰이는 물건."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "tấm phủ, tấm che, đồ để đậy",
+              "giai_nghia": "Đồ vật được dùng để đậy cái gì đó."
+            }
+          ]
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=47453",
+        "quyet_dinh": "giữ; tấm che mưa phía trên cửa"
+      },
+      {
+        "tu_tieng_Han": "덮다",
+        "id": "67468",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "trùm, che",
+              "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+            }
+          ]
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468",
+        "quyet_dinh": "đã bỏ khỏi phương án, thay bằng 바위 위에 흙이 있었다"
+      },
+      {
+        "tu_tieng_Han": "선명하다",
+        "id": "44897",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "뚜렷하고 분명하다."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "rõ rệt, rõ nét, rõ ràng",
+              "giai_nghia": "Rõ ràng và phân minh."
+            }
+          ]
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=44897",
+        "quyet_dinh": "giữ; dạng 선명한, máy tách 선명"
+      },
+      {
+        "tu_tieng_Han": "수수께끼",
+        "id": "65014",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "어떤 사물에 대해 다른 사물을 빗대어서 말하여 그 뜻이나 이름을 알아맞히는 놀이."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "trò chơi đố ",
+              "giai_nghia": "Trò chơi không nói trực tiếp về sự vật nào đó mà nói về sự vật khác để đoán tên hoặc nghĩa đó. "
+            }
+          ]
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65014",
+        "quyet_dinh": "giữ; trò đố trong lớp"
+      },
+      {
+        "tu_tieng_Han": "압력",
+        "id": "16159",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "누르는 힘."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "áp lực",
+              "giai_nghia": "Lực ép xuống."
+            }
+          ]
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16159",
+        "quyet_dinh": "giữ trong VOICE và giải nghĩa ngay bằng 물이 누르는 힘"
+      },
+      {
+        "tu_tieng_Han": "우체통",
+        "id": "69407",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "편지 등 우편물을 넣을 수 있도록 설치한 통."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "thùng thư, hòm thư",
+              "giai_nghia": "Thùng được đặt để có thể bỏ thư hay bưu phẩm vào trong đó."
+            }
+          ]
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69407",
+        "quyet_dinh": "giữ; thùng nhận thư công cộng"
+      },
+      {
+        "tu_tieng_Han": "저희",
+        "id": "71231",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "chúng tôi, chúng em, chúng con",
+              "giai_nghia": "Từ người nói dùng để chỉ bản thân hoặc nhiều người trong đó có cả mình khi xưng hô với người có vai vế lớn hơn mình."
+            }
+          ]
+        ],
+        "grade_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231",
+        "quyet_dinh": "đã bỏ, thay bằng 우리"
+      },
+      {
+        "tu_tieng_Han": "젖",
+        "id": "31770",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "아기나 새끼를 낳은 후 사람이나 동물의 유방에서 나오는 불투명한 흰색의 액체."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "sữa mẹ",
+              "giai_nghia": "Chất lỏng màu trắng đục, xuất hiện ở vú của người hay động vật sau khi đẻ con."
+            }
+          ]
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=31770",
+        "quyet_dinh": "giữ; sữa nuôi con, không phải nghĩa bộ phận cơ thể"
+      },
+      {
+        "tu_tieng_Han": "중재",
+        "id": "77039",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "다투는 사람들 사이에 끼어들어 당사자들을 화해시킴."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "sự hòa giải",
+              "giai_nghia": "Việc xen vào giữa những người đang tranh chấp cãi vã và dàn hòa họ."
+            }
+          ]
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77039",
+        "quyet_dinh": "đã bỏ khỏi phương án, thay bằng 화해시키다"
+      },
+      {
+        "tu_tieng_Han": "호소",
+        "id": "87457",
+        "sense_id": "1",
+        "nghia_tieng_Han": [
+          "자신의 어렵거나 억울한 사정을 다른 사람에게 알려 도움을 청함."
+        ],
+        "nghia_tieng_Viet": [
+          [
+            {
+              "tu_tuong_duong": "sự kêu gọi, sự hô hào, sự kêu than",
+              "giai_nghia": "Việc cho người khác biết tình trạng khó khăn hoặc ấm ức của mình và yêu cầu giúp đỡ."
+            }
+          ]
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=87457",
+        "quyet_dinh": "đã bỏ khỏi phương án, thay bằng 위로를 구하다"
+      }
+    ],
+    "luu_y_cap_do": "Cấp KRDICT chỉ tham khảo; không gán exact TOPIK 1–6."
+  },
+  "nghi_ngo_j1": {
+    "so_cap": 0,
+    "nguong": 0.45,
+    "so_de_doi_chieu": 64,
+    "de_dang_soan_song_song": 3,
+    "xu_ly": [],
+    "phan_biet_chu_de_noi_bo": "41–42: cơ chế chú ý theo mục tiêu và chuyển tác vụ; khác phần Đọc 85 về nguyên nhân quan sát có chọn lọc. 39–40 dạy lập luận bằng câu đố; khác 70 về kể lại điều đã học và 102–104 lòng hiếu kỳ."
+  },
+  "chu_de": {
+    "31–32": "tranh luận mục đích vẽ bản đồ trải nghiệm khu phố",
+    "33–34": "công dụng cấu trúc thùng nhận thư và sự thay đổi cách gửi thư",
+    "35–36": "khai mạc hội thi kể chuyện, khích lệ kể bằng giọng riêng",
+    "37–38": "nhiều chức năng của đổi màu động vật",
+    "39–40": "sự kiện lớp câu đố tại bảo tàng, giải thích lập luận thay thi tốc độ",
+    "41–42": "não chọn thông tin theo mục tiêu hiện tại",
+    "43–44": "đảo núi lửa hình thành và tiếp tục biến đổi",
+    "45–46": "độ sâu và lực nước ép, minh họa sách chồng và bình có lỗ",
+    "47–48": "bảo tồn đa dạng lời ru cùng ngữ cảnh truyền dạy",
+    "49–50": "tiêu chí phân loại khoa học phục vụ câu hỏi nghiên cứu"
+  },
+  "limitations": [
+    "Chưa evals độc lập, giải mù, duyệt bản ngữ.",
+    "Chưa tạo/kiểm media, upload hoặc thông báo.",
+    "깎이다: có mục từ KRDICT nhưng nghĩa xói đá không được chứng minh trực tiếp bằng nghĩa trong kho; đã loại khỏi bản cuối.",
+    "Lần tra đầu dùng rg xuất toàn mục có ví dụ; đã tra lại qua bộ lọc chỉ mục từ/nghĩa/cấp/link và report không lưu ví dụ."
+  ],
+  "updated_at": "2026-12-13T08:43:45.497782+07:00"
+}

@@ -1,0 +1,25 @@
+{"da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54],
+ "loi": [
+  {"ma_muc":"A5","cau":25,"muc":"CHẶN","mo_ta":"Sai trợ từ do ghép cụm danh từ hóa: lời đọc dùng chung câu 25–26 có \"나무 가구 만들기을 가르치는\" (VOICE), phương án ③ có \"나무 가구 만들기을 가르치는 데\" và phương án ④ có \"나무 가구 만들기은 아이들에게...\". \"만들기\" kết thúc bằng nguyên âm nên phải là \"만들기를\" / \"만들기는\"; \"-기을\", \"-기은\" là sai chính tả và dạy cách viết sai. Lỗi nằm cả trong lời đọc nên ảnh hưởng cả câu 26.","sua":"Sửa lời đọc: \"나무 가구 만들기를 가르치는\" (hoặc đổi cụm thành \"나무 가구 만드는 법을 가르치는\"); phương án ③ thành \"...나무 가구 만들기를 가르치는 데 가장 중요하다\"; phương án ④ thành \"나무 가구 만들기는 아이들에게 줄 장난감부터 만드는 것이 좋다\"; sau đó tạo lại audio đoạn 25–26."},
+  {"ma_muc":"A5","cau":15,"muc":"CẢNH BÁO","mo_ta":"Lời đọc \"한 시가 다음 달부터 시내 공원 열 곳에서...\": khi chỉ nghe, \"한 시\" (một thành phố) dễ bị nghe thành \"một giờ\" (한 시), và cách gọi không tự nhiên trong bản tin (thường dùng tên thành phố hư cấu, \"푸른시는\", hoặc \"시에서는\").","sua":"Đổi mở đầu thành \"푸른시가 다음 달부터 시내 공원 열 곳에서...\" (tên hư cấu) và các câu sau giữ \"시는\"; nếu giữ bản hiện tại thì ít nhất bỏ \"한\"."},
+  {"ma_muc":"D6","cau":4,"muc":"CẢNH BÁO","mo_ta":"Câu 4–8 (nhóm nối tiếp lời nói): đáp án đúng đều là phương án dài nhất và có hai câu (② ở câu 4, 5, 6, 8; ③ ở câu 7), trong khi các phương án sai chỉ một câu ngắn; người học có thể đoán đáp án nhờ độ dài.","sua":"Kéo dài các phương án sai ở câu 4–8 cho gần bằng đáp án đúng (thêm một vế vẫn sai rõ về chức năng/nội dung), tránh biến thành hai đáp án."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D6","cau":null,"quyet_dinh":"sửa","ly_do":"Tỷ lệ 55% là cao và tập trung rõ ở câu 4–8, nơi đáp án đúng đều là phương án dài nhất, nên đoán được bằng độ dài. Cần kéo dài các phương án sai ở nhóm 4–8 (và nơi đáp án dài hơn hẳn) cho gần bằng đáp án đúng."},
+  {"ma_muc":"D6","cau":8,"quyet_dinh":"chấp nhận","ly_do":"\"누구나\" nằm trong câu động viên tự nhiên của đáp án đúng; từ tuyệt đối ở đáp án đúng không gợi ý sai, phương án sai vẫn sai rõ."},
+  {"ma_muc":"D5","cau":13,"quyet_dinh":"chấp nhận","ly_do":"Câu 'nội dung giống' có nhiều số liệu nên ba nhiễu cùng đổi số (một năm/giá/hạn đặt) là hợp tự nhiên; mỗi nhiễu sai xác định được và là mục mềm."},
+  {"ma_muc":"D6","cau":18,"quyet_dinh":"chấp nhận","ly_do":"\"반드시\" ở phương án sai ③ làm phương án đó dễ bị loại, không làm lộ đáp án đúng ④; hợp lý với nhiễu tuyệt đối hóa."},
+  {"ma_muc":"B5","cau":25,"quyet_dinh":"chấp nhận","ly_do":"\"-시던 분들\" (hồi tưởng) và \"-(으)ㄹ 때마다\", \"-(으)면서\" là mẫu trung cấp phổ biến, nằm trong khoảng B1–C2 của TOPIK II; chỉ cảnh báo cũ theo cấp 1–2 không còn áp dụng. (Lỗi trợ từ \"기을/기은\" của câu này đã ghi riêng ở mục loi, CHẶN.)"},
+  {"ma_muc":"B5","cau":25,"quyet_dinh":"chấp nhận","ly_do":"\"작품이 완성될 때마다 자랑스러워하시는 모습을 보면서\" dùng mẫu trung cấp quen thuộc, trong trần B1–C2."},
+  {"ma_muc":"B5","cau":26,"quyet_dinh":"chấp nhận","ly_do":"\"어려워하시던 분들\" thuộc mẫu trung cấp phù hợp B1–C2."},
+  {"ma_muc":"B5","cau":26,"quyet_dinh":"chấp nhận","ly_do":"\"작품이 완성될 때마다 ... 모습을 보면서\" là mẫu trung cấp, không vượt trần B1–C2."},
+  {"ma_muc":"D6","cau":32,"quyet_dinh":"chấp nhận","ly_do":"\"모두\" nằm ở phương án sai ③ (đồng ý hết với đối phương), dễ nhận ra là sai; không làm lộ đáp án đúng."},
+  {"ma_muc":"D6","cau":32,"quyet_dinh":"chấp nhận","ly_do":"\"전혀\" nằm ở phương án sai ① (không nghe ý kiến người khác), đúng chức năng của nhiễu quá mạnh (K2); đáp án đúng ② vẫn duy nhất."},
+  {"ma_muc":"D5","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Câu nội dung giống với ba nhiễu cùng trái nội dung (C3) nhưng mỗi nhiễu trái ở một điểm khác nhau (Nam Cực, màu sắc, ánh đèn), sai xác định được; là mục mềm."},
+  {"ma_muc":"D6","cau":34,"quyet_dinh":"chấp nhận","ly_do":"\"언제나\" ở phương án sai ② làm nhiễu dễ loại, không lộ đáp án ③."},
+  {"ma_muc":"G5","cau":37,"quyet_dinh":"chấp nhận","ly_do":"Hội thoại 4 lượt dạng phỏng vấn (hỏi – đáp – hỏi thêm – đáp) tự nhiên, đủ thông tin cho cả câu 37 và 38; số lượt không ảnh hưởng nội dung, đáp án duy nhất."},
+  {"ma_muc":"D5","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu C3 trái ở ba điểm khác nhau (thời gian đỗ xe, doanh thu, xe quá giờ), đều sai xác định được; mục mềm."},
+  {"ma_muc":"D5","cau":44,"quyet_dinh":"chấp nhận","ly_do":"Ba nhiễu C3 trái ở ba chi tiết khác nhau (bơi, nơi ở, lượng ăn), sai rõ; mục mềm."},
+  {"ma_muc":"G5","cau":47,"quyet_dinh":"chấp nhận","ly_do":"Đối thoại phỏng vấn 4 lượt tự nhiên, nội dung đủ cho câu 47–48, đáp án duy nhất."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

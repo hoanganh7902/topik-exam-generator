@@ -1,0 +1,27 @@
+{
+  "quyet_dinh": [],
+  "xet_lai": [
+    {
+      "ma_muc": "A8",
+      "cau": 53,
+      "y_kien": "đồng ý",
+      "ly_do": "Lớp chữ hình và câu lệnh tiếng Hàn không cung cấp cỡ mẫu 800; chỉ ghi chú biên soạn tiếng Việt có con số này. Mẫu đưa dữ kiện thí sinh không thể suy ra từ tỷ lệ. Đây cũng là cùng vấn đề với cảnh báo A10 câu 53."
+    }
+  ],
+  "canh_bao_mo": [
+    {
+      "ma_muc": "A10",
+      "cau": 53,
+      "quyet_dinh": "sửa",
+      "ly_do": "Đọc toàn bộ nhóm 53, thí sinh chỉ có ba tỷ lệ và chủ đề khảo sát, không có căn cứ để viết 주민 800명을 대상으로 như mẫu. Cần làm khớp dữ liệu công khai và mẫu; cùng lỗi được giữ ở A8.",
+      "sua": "Thêm dòng tiếng Hàn 조사 대상: 주민 800명 vào đặc tả lớp chữ hình 53_jaryo.png và hình được xuất, giữ nguyên các tỷ lệ và mẫu."
+    },
+    {
+      "ma_muc": "D7",
+      "cau": 96,
+      "quyet_dinh": "sửa",
+      "ly_do": "96② là ý muốn truyền tình cảm; 97④ diễn giải cụ thể cùng ý muốn ấy đối với mẹ. Trong hai bộ lựa chọn, đây cũng là cặp duy nhất cùng diễn đạt một ý định tích cực, trong khi các phương án khác tiêu cực hoặc phủ định sự việc. Ghép lựa chọn giúp nhận ra đồng thời hai đáp án mà ít cần đọc đoạn, vượt mức liên hệ chủ đề thông thường của nhóm dùng chung.",
+      "sua": "Đổi câu 97 sang kiểm tra một dữ kiện độc lập với ý định ở câu gạch chân, chẳng hạn thay ④ bằng 주민의 안내를 받아 다리에 이르렀다. Giữ ①–③ vì chúng trái rõ với đoạn; cập nhật giải thích nhiễu câu 97 để nêu căn cứ 주민은 … 안내해 주었다 / 다리에 이르러. Đáp án vẫn là ④."
+    }
+  ]
+}

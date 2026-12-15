@@ -1,0 +1,3362 @@
+{
+ "cau": {
+  "1": {
+   "hash": "84d5dc09d666b2f8e8a13f92cfde020b80c5e14d",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "2": {
+   "hash": "d53ec2e3bba38e81aa780ae84261b54d1b2080c9",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "3": {
+   "hash": "fabad4512823acc7a79cf969360cc408da50d2a2",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "4": {
+   "hash": "0e3bdeb82b3f653ab5c864535b146a4c92cfe15c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "5": {
+   "hash": "2a6685f3121f7b2766eaeb8664fe08d781a5c310",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "6": {
+   "hash": "99bde5ab65c9ae1a9e4b9e86d1c21ef0508bcddd",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "7": {
+   "hash": "98f657762d095c246b47fd3fcb1c57ce88c5b5cb",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "8": {
+   "hash": "5e4468b1aed1373fc9b0900da00ba003166e342e",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "9": {
+   "hash": "49b0996f1eed7df60701f52c8da2ab94d230dec9",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "10": {
+   "hash": "0fd932ee1a471fab0327d55491f407b782b9b516",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "11": {
+   "hash": "f244999a82db897dd02491afea61e17d5a3066f3",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "12": {
+   "hash": "f446cdd2fd32ba955387074a77776093148d738f",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "13": {
+   "hash": "3295f753087c4a4ef3ec5a5ae89b3d8208306618",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "14": {
+   "hash": "08f0fec97ca23a06c1918dca7c111900d76f5a6c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "15": {
+   "hash": "ba0cb962f3c969d09a440c58d3a414ef2efaa7c0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "16": {
+   "hash": "c44ed67bc18bbb0127d4dbd5521888f57a4932fb",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "17": {
+   "hash": "bac93066dc32587bddb230028b5bd609ac010af2",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "18": {
+   "hash": "bab17ff7eb05b448f43ab53fc8f98a4dd69ef786",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "19": {
+   "hash": "118fdcfb4e1c2ce914562c413f41653e2fb693a7",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "20": {
+   "hash": "09e0c7a0bb8186f1fc356ad53ffc525475dfb869",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "21": {
+   "hash": "4b88137d7a14782e813212fad4c76e7ff82a9a6a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "22": {
+   "hash": "e58c8d41e1901e5ec1e4f13d8dce79d8d87782a4",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "23": {
+   "hash": "fb09f54e2224f7d963e31e9c01f0be1cd65eaba3",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "24": {
+   "hash": "8a485a2f8e5f8b98278616bc64ba4ba3a07fe130",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "25": {
+   "hash": "4e67fb718211fe54bca58d644b99597455ffbb7f",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "26": {
+   "hash": "ef2d3018ab79c773ebe23b21181ee2ec7ee18463",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "27": {
+   "hash": "50e564be664c9c4a1782890ed9352efce0b3fc5e",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "28": {
+   "hash": "55a30aca9ad6ac98e25918ca8c0c6c2ea2126d66",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "29": {
+   "hash": "21f837b6f1c7e04492705fb119406ac60f061d27",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "30": {
+   "hash": "67c6d98fb614e63b435e781f26a0e9c0fdb0b7cc",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "31": {
+   "hash": "90e196759b06375123c821439a72e96ee1ee86a8",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "32": {
+   "hash": "6af3b91c1243f0e350cfec0aa7d1062c250a5bd5",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "33": {
+   "hash": "5a7ec56ceecd16f509952c14a496955db0cde72c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "34": {
+   "hash": "adc8c187f39475ea97e67b25bf4b91ac8e938f02",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "35": {
+   "hash": "7bbd43f00c2f094df7d824b2578ec628052ff044",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "36": {
+   "hash": "8836807b34633a746a61e85e298684ab3aeee62a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "37": {
+   "hash": "79f5101547d70f3bf5286fb0a44de4c2090197d1",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "38": {
+   "hash": "0f9213e02cc0397828a11be35c32f1876939406a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "39": {
+   "hash": "3c9236c5b29951fe4f94eeba6e748d81f27999d1",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "40": {
+   "hash": "ab02758a15f8f6759a3993a687c13bf51829956e",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "41": {
+   "hash": "7dfd512ef7e7191a5e750594d5df01afac79a186",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "42": {
+   "hash": "5f4b71ea71889d2742d23811c8a0adaa0ad9dfbf",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "43": {
+   "hash": "7b9a31be1666bb07ead98bcc54b3a4a1a99f386d",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "44": {
+   "hash": "4f205955a3fd9eb044d044560b428f4de346a4e9",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "45": {
+   "hash": "43ff5fbfe3fca1c3f6b058963692f870c515de89",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "46": {
+   "hash": "d90bb7db07f0e8d8e2d29ec6a36178f1644cddbc",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "47": {
+   "hash": "43e4b87c7d822e4982dc506237b9c26845ba5d17",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "48": {
+   "hash": "27e8980b82579d122af562aa30f2298a8f0eba85",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "49": {
+   "hash": "1f9f12814483754a80357b15706f15f88d16904d",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "50": {
+   "hash": "2f4556888d9bb1966f25f25dce53dec4d88b8379",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "51": {
+   "hash": "702110ae218f966b69a80407bb98af0dcffced21",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "52": {
+   "hash": "cff6d8e2f231bec6516f58e14dc10cd91608432b",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "53": {
+   "hash": "bc81d9818eda23f66c7bac50d11c6c8b391dedd1",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "54": {
+   "hash": "48e15f333cc5b9ccf23c7dfe6d79fe44261d9b45",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "55": {
+   "hash": "7c602b51b2a0b7fbf79268af708d8e05cb708103",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "56": {
+   "hash": "ae795ea318306ae98485f1b6e219380dacc07013",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "57": {
+   "hash": "a63a3a68e78805fb961bc13bbd25be9a94be6524",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "58": {
+   "hash": "9859f63c6a4da0a304a13f120e10efec6a3b801d",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "59": {
+   "hash": "75db64181c44d2a43dfe971b07c1ba9dc91fdff0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "60": {
+   "hash": "74e5f774aa35b79b6c1fb6ccec8d45bc2152efac",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "61": {
+   "hash": "c6cac202534b514230ddf029713d50453da051ed",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "62": {
+   "hash": "1f71d6239c042e1a5067a352d45b4c39b1ef9a6a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "63": {
+   "hash": "5aea29526da58cccd9122a021841b340d48e79cb",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "64": {
+   "hash": "e788ccd1f2f86c65063043d2c863d9ed8eb23aa6",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "65": {
+   "hash": "f9b5a06039706fa4fd4899d4115afa51251fb0bf",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "66": {
+   "hash": "16f8e80208552192ef5aa0d58ce86435dee6543c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "67": {
+   "hash": "54309b1f226610eb7d696d29c94cd9129a62e409",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "68": {
+   "hash": "126a32b47d2a7349ca2a4fa68cf435db901d27a3",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "69": {
+   "hash": "e5bdedf91a9b2247afbd112d1c1784e8a3c98683",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "70": {
+   "hash": "a48f8e775ebe68301d348cd84ce52d1f776b7b7b",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "71": {
+   "hash": "ba7fd4ef8cdfb014b999f54313e09daa579adf67",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "72": {
+   "hash": "f0d69de6437ebf3e945f7313eab4fe4eb599f075",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "73": {
+   "hash": "257a49178df95b61c1679febc660155a4c9fdd8a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "74": {
+   "hash": "b4e28cd2f0214efa352420bb3289b1bc190106f0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "75": {
+   "hash": "c546c537e9b1b52fdf74d561d08a61e30ffd6e96",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "76": {
+   "hash": "8ef97c641d9df09a3aab16b06f7916e3e6207130",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "77": {
+   "hash": "a8e913e0051c2710ad3c2fe3a9bd219f5e65cac7",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "78": {
+   "hash": "7bbe0de376a14099f0e453f854a4405092543260",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "79": {
+   "hash": "ed8291d8a337714639d233d8f827d8531f2404b8",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "80": {
+   "hash": "c978f60be08702f963b3b66150f94934c1109f71",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "81": {
+   "hash": "a2c870d6508b5f71a98fce643b562573ced8f1e2",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "82": {
+   "hash": "a4e84ec4bb5e67088732468682934f853695ac7d",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "83": {
+   "hash": "eea718e02a349c1c754df298b9dfd10082f0a899",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "84": {
+   "hash": "864343a6fbe265f7f89f0674d54f8d9803ad3f55",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "85": {
+   "hash": "7d2c17d69e097a4c1080d2621c34b5b4597905b0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "86": {
+   "hash": "18b5b47e05ffaeec3796723206b17eb87fb3ed65",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "87": {
+   "hash": "82f41c0831ad71130b7729a166ec0aa12e463559",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "88": {
+   "hash": "3409e01ad7d2f034f41b6c3bed664c63479a1f36",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "89": {
+   "hash": "bb291631046583a42214ef3d7c4b033a962e43ab",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "90": {
+   "hash": "bd2b56c4793e6e2b4d78813a5f3078cc1ffe1a62",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "91": {
+   "hash": "711f02be5f80c14697d47901518c4358418c118e",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "92": {
+   "hash": "f527c8291adaf7eef4fae8143bf64e7deb42532f",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "93": {
+   "hash": "0e312a0a2581a27a4929f41faff2aa6d4aeca578",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "94": {
+   "hash": "9546e623dfa277ddc3b96dad57af15170cc84871",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "95": {
+   "hash": "5cdef9c4bf17dd2f9768ae7f45286d4d4ef65a9a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "96": {
+   "hash": "63f236cc20b43a20f5455c7f9fdd4ea2a55b0be2",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "97": {
+   "hash": "971207d1c4f6dd4ef13bb2206b71f7bc5e45b0a7",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "98": {
+   "hash": "a5975363d2abd19937727ebb90a729a85bfba2e1",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "99": {
+   "hash": "f6e22ad2cb326261b153087f8212275a76c3a855",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "100": {
+   "hash": "e9824e8d1b1381c9ccf59cee806329a4824a1deb",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "101": {
+   "hash": "c117c8e145b7291904e407c8fbafb6e9d5f0cf68",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "102": {
+   "hash": "3a1c21add803243e471bae2e4781b8d8944aba12",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "103": {
+   "hash": "0b7cbb7fd78392fbed43520b670cc536b4e41fee",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "104": {
+   "hash": "1004d4e92878b202866d5c7c0692d0d3df244669",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  }
+ },
+ "loi": {
+  "2": [
+   {
+    "ma_muc": "A4",
+    "cau": 9,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“직원들에게 점심값을 받는다”: ④ chưa hề được nhắc, không phải hành động đã làm/đã nhắc như N1.",
+    "sua": "Gắn ④ với N4; phân biệt ② là bước đã bị hoãn với N3.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 10,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“손님을 자리로 안내한다”: ① là việc của nam, còn ② 인쇄한다 và ③ 옮긴다 không được nhắc; gắn tất cả N1 không phản ánh cơ chế.",
+    "sua": "Gắn ① N2; ②③ N4.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 11,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“복사기를 사무실로 옮긴다”: ④ không liên quan kết luận cuối, không phải việc đã thực hiện/nhắc trước như N1.",
+    "sua": "Gắn ④ N4 và rà riêng hai nhiễu còn lại.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 12,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“실내 연습장의 문을 닫는다”: ④ và ③ không hề được nhắc trước, khác định nghĩa N1.",
+    "sua": "Gắn ③④ N4; ② là việc bị lùi sau bước kiểm tra.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 23,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“배구 경기의 심판에게 판정 이유를 묻고 있다”: Ba nhiễu gắn D2 (ý của người nói khác), nhưng đều là tình huống sai, không có người khác nêu ý ấy.",
+    "sua": "Dùng họ B cho tình huống, mô tả chính xác cơ chế từng nhiễu.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 27,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“여자에게 전시회 참가를 취소하라고 설득하려고 한다”: Nhãn D2 không đúng: đây là ý đồ không xảy ra, không phải quan điểm của nhân vật khác.",
+    "sua": "Chuyển sang họ E cho ý đồ; dùng E1 cho mục đích khác nội dung.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 29,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“경기 결과를 기사로 작성하는 기자이다”: Nhãn D2 không đúng: nghề 기자 không phải ý kiến của người khác trong phỏng vấn.",
+    "sua": "Dùng họ B cho vai/nghề; B1 cho nghề cùng lĩnh vực nhưng sai hoạt động.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 33,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“비싼 기계를 구매할 때 비교해야 할 가격 기준”: Nhãn D2 không đúng: không có người khác phát biểu về giá; đây là chủ đề khác.",
+    "sua": "Dùng họ B cho chủ đề; B1 hoặc B4 tùy cơ chế thực tế.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 35,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“공장 직원을 대상으로 새 기계 사용법을 교육한다”: D2 không phù hợp hành động nói sai đối tượng/mục đích, không có ý của người khác.",
+    "sua": "Dùng họ E theo guide câu 35; mô tả khác mục đích hoặc đối tượng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 39,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“장기간 보관한 물건을 판매하는 행사 계획”: D2 không phù hợp: không có người khác bàn kế hoạch bán hàng; nhiễu là nội dung kế tiếp không liên quan.",
+    "sua": "Dùng họ N, cụ thể N4 cho nội dung không liên quan kết luận cuối.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 43,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“항구에서 오래된 배를 해체하는 작업의 순서”: D2 không đúng: bài chỉ một người, không có quan điểm người khác; các nhiễu là chủ đề khác.",
+    "sua": "Dùng họ B; phân loại theo chủ đề/từ khóa phụ.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 45,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“처음 표지를 설치한 뒤에는 관찰할 필요가 없다”: D2 sai nghĩa và sai họ: đây là phủ định chi tiết đã nói, không phải ý của nhân vật khác.",
+    "sua": "Dùng C3 cho các mệnh đề trái nội dung; cân nhắc C6 cho tuyệt đối hóa ở ③.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 46,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“여러 나라의 건축 양식에 순위를 매기고 있다”: Gắn C3 chỉ diễn tả sự không khớp nội dung, bỏ sai biệt loại cách nói mà câu đang đo.",
+    "sua": "Dùng K5 cho nhiễu mô tả sai cách nói.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 47,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“남자는 공장 투자를 어떤 경우에도 반대한다”: D2 sai nghĩa: đây là tuyệt đối hóa/phủ định lời nam “투자 자체를 반대하는 것은 아닙니다”, không phải ý của người khác.",
+    "sua": "Dùng họ C: C3/C6 cho ①, C3 cho ③④.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 48,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“투자 비용을 감당하지 못해 사업 포기를 선언한다”: C3 không phản ánh họ thái độ; tuyên bố bỏ kinh doanh không phải thông tin thực có trong bài.",
+    "sua": "Dùng họ K, chọn K1/K4 theo thái độ cụ thể thay vì gắn mọi nhiễu C3.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 49,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“최대 성능은 어떤 환경에서도 그대로 유지된다”: D2 không đúng: bài chỉ một người; nhiễu tuyệt đối hóa điều kiện đo, không phải ý người khác.",
+    "sua": "Dùng họ C; ② C6, ③④ C3.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 50,
+    "muc": "GHI CHÚ",
+    "mo_ta": "“모든 측정 결과가 거짓이라고 단정하며 비난한다”: Các nhiễu gắn C3 nhưng câu hỏi đo cách nói, với khác biệt khuyên/đả kích/đề xuất/chỉ kể trải nghiệm.",
+    "sua": "Dùng K5 để ghi đúng cơ chế nhầm cách nói.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 17,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D2 (ý của người khác) không khớp nhiễu “현장 직원에게는 회사 소식을 알릴 필요가 없다”: không ai phát biểu ý này; nó trái quan điểm hoặc suy diễn sai từ nội dung. Cả dòng nhãn dùng D2 chung cũng cần phân biệt theo nghĩa.",
+    "sua": "Đối chiếu từng nhiễu với D3 (trái quan điểm), D5 (từ khóa nhưng suy sai) hoặc D2 chỉ khi người nữ thực sự nêu ý đó; không thay đổi đáp án đúng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 18,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D2 (ý của người khác) không khớp nhiễu “이긴 팀만 상대의 노력을 인정하면 된다”: không ai phát biểu ý này; nó trái quan điểm hoặc suy diễn sai từ nội dung. Cả dòng nhãn dùng D2 chung cũng cần phân biệt theo nghĩa.",
+    "sua": "Đối chiếu từng nhiễu với D3 (trái quan điểm), D5 (từ khóa nhưng suy sai) hoặc D2 chỉ khi người nữ thực sự nêu ý đó; không thay đổi đáp án đúng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 19,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D2 (ý của người khác) không khớp nhiễu “필요한 부품은 회사에서 직접 생산해야 한다”: không ai phát biểu ý này; nó trái quan điểm hoặc suy diễn sai từ nội dung. Cả dòng nhãn dùng D2 chung cũng cần phân biệt theo nghĩa.",
+    "sua": "Đối chiếu từng nhiễu với D3 (trái quan điểm), D5 (từ khóa nhưng suy sai) hoặc D2 chỉ khi người nữ thực sự nêu ý đó; không thay đổi đáp án đúng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 20,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D2 (ý của người khác) không khớp nhiễu “학생이 선택한 방법은 평가 대상에서 빼야 한다”: không ai phát biểu ý này; nó trái quan điểm hoặc suy diễn sai từ nội dung. Cả dòng nhãn dùng D2 chung cũng cần phân biệt theo nghĩa.",
+    "sua": "Đối chiếu từng nhiễu với D3 (trái quan điểm), D5 (từ khóa nhưng suy sai) hoặc D2 chỉ khi người nữ thực sự nêu ý đó; không thay đổi đáp án đúng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 21,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D2 (ý của người khác) không khớp nhiễu “직원의 가족에게 회사의 전문 용어를 가르쳐야 한다”: không ai phát biểu ý này; nó trái quan điểm hoặc suy diễn sai từ nội dung. Cả dòng nhãn dùng D2 chung cũng cần phân biệt theo nghĩa.",
+    "sua": "Đối chiếu từng nhiễu với D3 (trái quan điểm), D5 (từ khóa nhưng suy sai) hoặc D2 chỉ khi người nữ thực sự nêu ý đó; không thay đổi đáp án đúng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 25,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D2 (ý của người khác) không khớp nhiễu “교육 시간을 줄이기 위해 경고 화면을 빼야 한다”: không ai phát biểu ý này; nó trái quan điểm hoặc suy diễn sai từ nội dung. Cả dòng nhãn dùng D2 chung cũng cần phân biệt theo nghĩa.",
+    "sua": "Đối chiếu từng nhiễu với D3 (trái quan điểm), D5 (từ khóa nhưng suy sai) hoặc D2 chỉ khi người nữ thực sự nêu ý đó; không thay đổi đáp án đúng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 31,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D2 (ý của người khác) không khớp nhiễu “공동 업무를 없애고 개인 업무만 하게 해야 한다”: không ai phát biểu ý này; nó trái quan điểm hoặc suy diễn sai từ nội dung. Cả dòng nhãn dùng D2 chung cũng cần phân biệt theo nghĩa.",
+    "sua": "Đối chiếu từng nhiễu với D3 (trái quan điểm), D5 (từ khóa nhưng suy sai) hoặc D2 chỉ khi người nữ thực sự nêu ý đó; không thay đổi đáp án đúng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 37,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D2 (ý của người khác) không khớp nhiễu “야외 운동은 실내 운동보다 몸에 도움이 되지 않는다”: không ai phát biểu ý này; nó trái quan điểm hoặc suy diễn sai từ nội dung. Cả dòng nhãn dùng D2 chung cũng cần phân biệt theo nghĩa.",
+    "sua": "Đối chiếu từng nhiễu với D3 (trái quan điểm), D5 (từ khóa nhưng suy sai) hoặc D2 chỉ khi người nữ thực sự nêu ý đó; không thay đổi đáp án đúng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 41,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D2 (ý của người khác) không khớp nhiễu “재료의 표면 무늬는 빛의 이동에 영향을 주지 않는다”: không ai phát biểu ý này; nó trái quan điểm hoặc suy diễn sai từ nội dung. Cả dòng nhãn dùng D2 chung cũng cần phân biệt theo nghĩa.",
+    "sua": "Đối chiếu từng nhiễu với D3 (trái quan điểm), D5 (từ khóa nhưng suy sai) hoặc D2 chỉ khi người nữ thực sự nêu ý đó; không thay đổi đáp án đúng.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 57,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn M1/M3 không giải thích được ④ “다른 사람에게 전해졌다”: đây không phải gần nghĩa khác sắc thái, cũng không phản nghĩa của “새록새록 떠올랐다”.",
+    "sua": "Thay ④ bằng một nhiễu thuộc họ M có quan hệ nghĩa xác định, hoặc mô tả chính xác là đổi nghĩa hành động; giữ đáp án ③.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 70,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn F2 cho nhóm nhiễu không có căn cứ: “건물의 이름을 모두 새로운 것으로 바꿔야 한다” và các nhiễu còn lại không sai trợ từ/vĩ tố, mà sai nội dung. Mô tả tương tự lặp tại 71–72, 82, 85, 98, 103.",
+    "sua": "Đánh dấu F1/F3/F7 theo nghĩa thực tế từng nhiễu; chỉ dùng F2 khi hình thức ngữ pháp thực sự sai.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 86,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Dòng “C1/C2/C3” không đúng cơ chế: “원래 조각과 복원한 부분은 가까이에서도 구분할 수 없다” là trái nội dung, không đảo chủ thể; “어떤 경우에도 채우지 않는다” là trái nội dung/tuyệt đối hóa, không gán chi tiết thật sang nhân vật khác. Cách liệt kê chung C1/C2/C3 còn xuất hiện ở 63–65, 76, 78, 87–88, 97, 101, 104 với các nhiễu chủ yếu phủ định/đổi dữ kiện.",
+    "sua": "Rà riêng từng phương án của các câu nêu trên, ghi C3/C4/C5/C6/C7 đúng cơ chế; không gọi phủ định hoặc thay dữ kiện là đảo chủ thể.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "A4",
+    "cau": 89,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Nhãn D1/D2/D3 không phản ánh nghĩa của ba nhiễu: “전통 놀이는 처음 만들어진 뒤 달라진 적이 없다” trái luận điểm chứ không phải chi tiết thật hoặc ý của nhân vật khác. Cách gắn chung tương tự có ở 74, 90–92, 99.",
+    "sua": "Phân loại theo D3/D5 khi phủ định hoặc suy diễn sai; chỉ dùng D1 khi nhiễu là chi tiết thật, D2 khi thực sự có người khác nêu ý ấy.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 82,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Ba nhiễu “모든 주민의 나이를 정확하게 계산”, “나무가 다시 자랄 시기”, “골목을 없애야 할 이유” đều xa hẳn việc lưu ký ức địa điểm trong tên gọi; người đọc có thể loại bằng liên hệ chủ đề rất nông.",
+    "sua": "Nếu cải thiện, thay một hoặc hai nhiễu bằng suy diễn gần về tên gọi/địa điểm nhưng sai một điều kiện; giữ một đáp án duy nhất.",
+    "tang": 2,
+    "trang_thai": "mở"
+   },
+   {
+    "ma_muc": "E1",
+    "cau": 75,
+    "muc": "GHI CHÚ",
+    "mo_ta": "Trong đoạn chung 75–76, “그 설명을 들은 주인은 직원의 말을 사실로 믿을 것이었다” trình bày một dự đoán như thể chủ nhà đã nghe giải thích, trong khi phần sau mới cho biết nhân viên chọn giải thích điều gì; dễ lẫn với nhiễu 76② “추측을 듣고 … 사실로 받아들였다”.",
+    "sua": "Nêu rõ đây là lo ngại giả định của nhân viên, ví dụ “추측을 말하면 주인이 그것을 사실로 믿을 수도 있었다”, rồi giữ hành động phân biệt phần chắc/chưa chắc.",
+    "tang": 2,
+    "trang_thai": "mở"
+   }
+  ],
+  "3": [],
+  "1": [
+   {
+    "ma_muc": "D3",
+    "cau": 3,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 3: mức khó khung 'vừa', độ dài 97 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 8,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 8: mức khó khung 'khó', độ dài 37 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 10,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 10: mức khó khung 'khó', độ dài 77 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 11,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 11: mức khó khung 'vừa', độ dài 83 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 12,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 12: mức khó khung 'khó', độ dài 91 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 13,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 13: mức khó khung 'dễ', độ dài 131 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 14,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 14: mức khó khung 'khó', độ dài 131 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 16,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 16: mức khó khung 'dễ', độ dài 135 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 17,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 17: mức khó khung 'dễ', độ dài 137 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 18,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 18: mức khó khung 'dễ', độ dài 123 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 19,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 19: mức khó khung 'vừa', độ dài 113 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 25,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 25: mức khó khung 'khó', độ dài 248 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 27,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 27: mức khó khung 'khó', độ dài 194 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 29,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 29: mức khó khung 'dễ', độ dài 248 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 31,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 31: mức khó khung 'khó', độ dài 221 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 37,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 37: mức khó khung 'khó', độ dài 233 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 39,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 39: mức khó khung 'dễ', độ dài 279 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 43,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 43: mức khó khung 'vừa', độ dài 290 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 63,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 63 (Đọc 9): mức khó khung 'khó', độ dài 56 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 64,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 64 (Đọc 10): mức khó khung 'vừa', độ dài 15 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 65,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 65 (Đọc 11): mức khó khung 'dễ', độ dài 68 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 66,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 66 (Đọc 12): mức khó khung 'dễ', độ dài 64 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 68,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 68 (Đọc 14): mức khó khung 'dễ', độ dài 114 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 70,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 70 (Đọc 16): mức khó khung 'khó', độ dài 121 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 72,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 72 (Đọc 18): mức khó khung 'vừa', độ dài 128 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 83,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 83 (Đọc 29): mức khó khung 'dễ', độ dài 135 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 89,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 89 (Đọc 35): mức khó khung 'dễ', độ dài 145 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 91,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 91 (Đọc 37): mức khó khung 'dễ', độ dài 145 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 92,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 92 (Đọc 38): mức khó khung 'vừa', độ dài 173 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 96,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 96 (Đọc 42): mức khó khung 'vừa', độ dài 443 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 102,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 102 (Đọc 48): mức khó khung 'vừa', độ dài 370 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 1,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 1: 1/1 từ vượt trần cho phép: 둘러앉다(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 2,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 2: 1/1 từ vượt trần cho phép: 뚜껑(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 13,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 13: 1/4 từ vượt trần cho phép: 눈금(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 19,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 19: 1/1 từ vượt trần cho phép: 납품(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 23,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 23: 1/2 từ vượt trần cho phép: 명단(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 24,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 24: 1/2 từ vượt trần cho phép: 명단(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 29,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 29: 1/4 từ vượt trần cho phép: 임의(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 30,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 30: 1/4 từ vượt trần cho phép: 임의(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 31,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 31: 1/4 từ vượt trần cho phép: 칸막이(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 32,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 32: 1/4 từ vượt trần cho phép: 칸막이(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 35,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 35: 1/7 từ vượt trần cho phép: 완제품(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 36,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 36: 1/7 từ vượt trần cho phép: 완제품(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 41,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 41: 3/5 từ vượt trần cho phép: 덮개(ngoài kho), 선명(ngoài kho), 입자(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 42,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 42: 3/5 từ vượt trần cho phép: 덮개(ngoài kho), 선명(ngoài kho), 입자(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 43,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 43: 2/8 từ vượt trần cho phép: 출항(ngoài kho), 화물(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 44,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 44: 2/8 từ vượt trần cho phép: 출항(ngoài kho), 화물(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 49,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 49: 1/10 từ vượt trần cho phép: 쓸모(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 50,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 50: 1/10 từ vượt trần cho phép: 쓸모(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 57,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 57 (Đọc 3): 1/1 từ vượt trần cho phép: 새록새록(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 61,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 61 (Đọc 7): 1/1 từ vượt trần cho phép: 색실(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 66,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 66 (Đọc 12): 1/2 từ vượt trần cho phép: 출력(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 68,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 68 (Đọc 14): 1/4 từ vượt trần cho phép: 나란히(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 71,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 71 (Đọc 17): 1/4 từ vượt trần cho phép: 껍데기(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 74,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 74 (Đọc 20): 1/2 từ vượt trần cho phép: 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 76,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 76 (Đọc 22): 1/4 từ vượt trần cho phép: 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 78,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 78 (Đọc 24): 1/6 từ vượt trần cho phép: 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 83,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 83 (Đọc 29): 1/6 từ vượt trần cho phép: 낙엽(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 84,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 84 (Đọc 30): 1/6 từ vượt trần cho phép: 줄기(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 85,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 85 (Đọc 31): 2/6 từ vượt trần cho phép: 비석(ngoài kho), 연표(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 88,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 88 (Đọc 34): 1/8 từ vượt trần cho phép: 간판(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 93,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 93 (Đọc 39): 1/6 từ vượt trần cho phép: 연표(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 96,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 96 (Đọc 42): 1/24 từ vượt trần cho phép: 무뚝뚝(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 97,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 97 (Đọc 43): 2/24 từ vượt trần cho phép: 무뚝뚝(ngoài kho), 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 99,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 99 (Đọc 45): 1/8 từ vượt trần cho phép: 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 100,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 100 (Đọc 46): 2/12 từ vượt trần cho phép: 뜻풀이(ngoài kho), 윗글(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 101,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 101 (Đọc 47): 2/12 từ vượt trần cho phép: 뜻풀이(ngoài kho), 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 102,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 102 (Đọc 48): 1/14 từ vượt trần cho phép: 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 104,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 104 (Đọc 50): 1/14 từ vượt trần cho phép: 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 71,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 71 (Đọc 17): mẫu '려+하' không thấy trong giáo trình: …구멍 하나만으로 사람의 활동을 설명하려 해서는 안 된다…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 79,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 79 (Đọc 25): mẫu '은+등' không thấy trong giáo trình: …밤에 정원을 찾는 사람들에게 작은 등을 나누어 준다.…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 96,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 96 (Đọc 42): mẫu 'ᆫ+쪽' không thấy trong giáo trình: …그는 수첩을 맡기되 자기 이름이 적힌 쪽은 사진으로 남…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 97,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 97 (Đọc 43): mẫu 'ᆫ+쪽' không thấy trong giáo trình: …그는 수첩을 맡기되 자기 이름이 적힌 쪽은 사진으로 남…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J1",
+    "cau": 77,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "nghi cùng ý với câu 77 của đề PBT-T2-0039 (điểm giống 0.58); chi tiết trong bao-cao-cung-y.md; mô hình kết luận ở tầng 2",
+    "tang": 1,
+    "sua": "Viết lại câu cùng ý với đề khác (đổi tình huống, thông tin cần tìm và đáp án đúng, không chỉ đổi cách diễn đạt).",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "G3",
+    "cau": 3,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] số Hán Hàn '오십' đi với đơn vị thuần Hàn '명' trong '오십 명'",
+    "tang": 1,
+    "sua": "Đơn vị 시, 시간, 살, 개, 명, 권, 잔, 마리, 병 đi với số thuần Hàn (한, 두, 세...).",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "G3",
+    "cau": 3,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] số Hán Hàn '삼십' đi với đơn vị thuần Hàn '명' trong '삼십 명'",
+    "tang": 1,
+    "sua": "Đơn vị 시, 시간, 살, 개, 명, 권, 잔, 마리, 병 đi với số thuần Hàn (한, 두, 세...).",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "G3",
+    "cau": 3,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] số Hán Hàn '이십' đi với đơn vị thuần Hàn '명' trong '이십 명'",
+    "tang": 1,
+    "sua": "Đơn vị 시, 시간, 살, 개, 명, 권, 잔, 마리, 병 đi với số thuần Hàn (한, 두, 세...).",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 26,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] từ tuyệt đối '모두' ở phương án ③",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 32,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] từ tuyệt đối '반드시' ở phương án ④",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 22,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 24,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 26,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 28,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 30,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 34,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 36,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 38,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 40,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 42,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 45,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 47,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 49,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 66,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '모두' ở phương án ③",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 70,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '모두' ở phương án ②",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 71,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '무조건' ở phương án ①",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 83,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '모두' ở phương án ④",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 87,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '언제나' ở phương án ①",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 91,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '언제나' ở phương án ②",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 97,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '전혀' ở phương án ②",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 100,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '모두' ở phương án ①",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 100,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '언제나' ở phương án ③",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 103,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '모두' ở phương án ①",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 104,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] từ tuyệt đối '반드시' ở phương án ①",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 73,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] câu chép nguyên văn từ giáo trình: '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 75,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] câu chép nguyên văn từ giáo trình: '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 98,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] câu chép nguyên văn từ giáo trình: '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 103,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "[Đọc] câu chép nguyên văn từ giáo trình: '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 4,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (A6); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 5,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (A6); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 6,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (A6); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 7,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (A6); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 8,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (A6); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 9,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (N1); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 10,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (N1); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 11,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (N1); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 12,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (N1); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 13,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 14,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 15,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 16,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 17,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 18,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 19,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 20,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 21,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 22,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 23,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 24,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 25,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 26,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 27,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 28,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 29,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 30,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 31,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 32,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 33,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 34,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 35,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 36,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 37,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 38,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 39,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 40,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 41,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 42,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 43,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 44,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 45,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 46,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 47,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 48,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 49,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (D2); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 50,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "3 nhiễu chỉ dùng một chiến lược (C3); quy tắc: ít nhất 2 chiến lược khác nhau",
+    "tang": 1,
+    "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 55,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 56,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 57,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 58,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 59,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 60,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 61,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 62,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 63,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 64,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 65,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 66,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 67,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 68,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 70,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 71,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 72,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 73,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 74,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 75,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 76,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 77,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 78,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 79,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 80,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 81,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 82,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 83,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 84,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 85,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 86,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 87,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 88,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 89,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 90,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 91,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 92,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 93,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 94,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 95,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 96,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 97,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 98,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 99,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 100,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 101,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ②③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 102,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 103,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②③",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 104,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①②④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 69,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 69 (Đọc 15): mức khó khung 'vừa', độ dài 113 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "D5",
+    "cau": 69,
+    "muc": "GHI CHÚ",
+    "mo_ta": "dòng Nhiễu thiếu nhãn cho phương án ①③④",
+    "tang": 1,
+    "sua": "Bổ sung nhãn."
+   }
+  ]
+ },
+ "qd": {
+  "B4|None": {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Từ «함께» là từ thông dụng trong các ngữ cảnh khác nhau, không phải dấu hiệu tự cho đáp án. Tần suất đơn lẻ chưa chứng minh trùng câu hoặc lộ đáp án; giữ nội dung. (A)"
+  },
+  "G3|3": {
+   "ma_muc": "G3",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] «이십 명» là cách đọc số liệu thống kê chấp nhận được trong bản tin trang trọng; số Hán Hàn với 명 không tuyệt đối bị cấm. Bốn số 50/30/20/10 nghe phân biệt rõ và chỉ khớp biểu đồ ①. (A)"
+  },
+  "D5|4": {
+   "ma_muc": "D5",
+   "cau": 4,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «새로 써서 바꿔 놓을게요.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|5": {
+   "ma_muc": "D5",
+   "cau": 5,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «그럼 다른 자리에 앉을게요.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|6": {
+   "ma_muc": "D5",
+   "cau": 6,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «다행이네요. 오늘은 남는 것을 빌려 쓰면 되겠어요.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|7": {
+   "ma_muc": "D5",
+   "cau": 7,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «알겠어요. 회의 내용은 나중에 확인할게요.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|8": {
+   "ma_muc": "D5",
+   "cau": 8,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «고마워요. 내일 꼭 돌려드릴게요.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|9": {
+   "ma_muc": "D5",
+   "cau": 9,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «직원들에게 못 먹는 음식을 묻는다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|10": {
+   "ma_muc": "D5",
+   "cau": 10,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «카메라 배터리를 바꾼다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|11": {
+   "ma_muc": "D5",
+   "cau": 11,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «서류를 두 장 복사한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|12": {
+   "ma_muc": "D5",
+   "cau": 12,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «운동장에 다른 팀이 있는지 본다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|13": {
+   "ma_muc": "D5",
+   "cau": 13,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «높이를 바꾸기 전에 무거운 물건을 치워야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|14": {
+   "ma_muc": "D5",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «교육 장소가 일 층으로 바뀌었다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|15": {
+   "ma_muc": "D5",
+   "cau": 15,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «직원 의견에 따라 반사 줄의 위치를 바꾸었다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|16": {
+   "ma_muc": "D5",
+   "cau": 16,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «준비가 끝난 학생부터 이름을 쓰게 했다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|17": {
+   "ma_muc": "D5",
+   "cau": 17,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «받는 사람의 상황에 맞춰 정보를 전달해야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|18": {
+   "ma_muc": "D5",
+   "cau": 18,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «경기 결과와 상관없이 상대를 존중해야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|19": {
+   "ma_muc": "D5",
+   "cau": 19,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «가격 외에 부품을 받는 날짜도 고려해야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|20": {
+   "ma_muc": "D5",
+   "cau": 20,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «문제를 해결한 과정과 이유를 함께 평가해야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|21": {
+   "ma_muc": "D5",
+   "cau": 21,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «처음 보는 사람도 이해하기 쉬운 방식으로 설명해야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|22": {
+   "ma_muc": "D5",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «제품이 만들어지는 과정을 사진으로 보여 주려고 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|22": {
+   "ma_muc": "J3",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|23": {
+   "ma_muc": "D5",
+   "cau": 23,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «대회 신청서에 적을 내용을 확인하고 있다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|24": {
+   "ma_muc": "D5",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «경기 사흘 전까지 참가 선수를 바꿀 수 있다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|24": {
+   "ma_muc": "J3",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|25": {
+   "ma_muc": "D5",
+   "cau": 25,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «각 자료의 장점을 살려 교육에 활용해야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|26": {
+   "ma_muc": "D5",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «중요한 부분에서는 영상 재생이 잠시 멈춘다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D6|26": {
+   "ma_muc": "D6",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] «모두 없애기로 했다» trái rõ với «책자를 없애지는 않았습니다»; sai do quyết định loại sách, không chỉ từ 모두. Bỏ 모두 vẫn sai, nên không cần đổi nhiễu. (A)"
+  },
+  "J3|26": {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|27": {
+   "ma_muc": "D5",
+   "cau": 27,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «여자의 부담을 덜 수 있는 협력 방법을 제안하려고 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|28": {
+   "ma_muc": "D5",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «남자는 제품 시범을 보일 계획이다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|28": {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|29": {
+   "ma_muc": "D5",
+   "cau": 29,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «전광판에 경기 정보를 표시하는 사람이다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|30": {
+   "ma_muc": "D5",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «장비가 고장 날 경우 종이 점수판을 쓸 수 있다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|30": {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|31": {
+   "ma_muc": "D5",
+   "cau": 31,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «업무 특성에 따라 사용할 공간을 달리 마련해야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|32": {
+   "ma_muc": "D5",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «여자의 필요를 인정하면서 다른 방안을 제안한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D6|32": {
+   "ma_muc": "D6",
+   "cau": 32,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] «반드시 따르라고 요구한다» trái với thái độ mở đề xuất «어떨까요». Sai cả hành vi bắt theo kế hoạch có sẵn; bỏ 반드시 vẫn sai, không tự lộ đáp án chỉ vì từ tuyệt đối. (A)"
+  },
+  "D5|33": {
+   "ma_muc": "D5",
+   "cau": 33,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «공동 기계의 사용 상태를 기록하는 목적과 방법» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|34": {
+   "ma_muc": "D5",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «새 기록표에는 사용 전후의 상태를 적을 수 있다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|34": {
+   "ma_muc": "J3",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|35": {
+   "ma_muc": "D5",
+   "cau": 35,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «공장 방문객에게 환영 인사와 주의 사항을 전달한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|36": {
+   "ma_muc": "D5",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «사진은 마지막 전시 공간에서 찍을 수 있다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|36": {
+   "ma_muc": "J3",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|37": {
+   "ma_muc": "D5",
+   "cau": 37,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «운동 효과는 땀의 양보다 지속적인 몸의 변화로 판단해야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|38": {
+   "ma_muc": "D5",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «같은 운동을 해도 주변 온도에 따라 땀 양이 달라진다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|38": {
+   "ma_muc": "J3",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|39": {
+   "ma_muc": "D5",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «실제 창고의 물건 배치를 바꾸는 사례» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|40": {
+   "ma_muc": "D5",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «자주 꺼내는 물건은 손이 닿기 쉬운 곳에 두는 것이 좋다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|40": {
+   "ma_muc": "J3",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|41": {
+   "ma_muc": "D5",
+   "cau": 41,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ③ «사용 목적에 따라 빛을 다루는 재료를 선택해야 한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|42": {
+   "ma_muc": "D5",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «재료 표면의 무늬로 빛의 성질을 조절할 수 있다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|42": {
+   "ma_muc": "J3",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|43": {
+   "ma_muc": "D5",
+   "cau": 43,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «배에 짐을 안전하고 효율적으로 싣는 작업» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|44": {
+   "ma_muc": "D5",
+   "cau": 44,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «짐을 배치할 때 목적지에서 내릴 순서도 고려한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|45": {
+   "ma_muc": "D5",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «방문자가 망설이는 지점을 보고 표지를 보완할 수 있다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|45": {
+   "ma_muc": "J3",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|46": {
+   "ma_muc": "D5",
+   "cau": 46,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «방문자의 상황을 예로 들어 설계 원칙을 설명한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|47": {
+   "ma_muc": "D5",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ② «주문이 줄어도 새 공장의 유지 비용은 발생한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|47": {
+   "ma_muc": "J3",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|48": {
+   "ma_muc": "D5",
+   "cau": 48,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ④ «투자의 필요성은 인정하지만 사전 검토를 강조한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D5|49": {
+   "ma_muc": "D5",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «실제 현장에서는 청소 시간 때문에 처리량이 줄 수 있다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "J3|49": {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn «들은 내용과 같은 것을 고르십시오.», không phải nội dung vay chép của tình huống. Phải giữ câu lệnh theo mục 7; không cần viết lại. (A)"
+  },
+  "D5|50": {
+   "ma_muc": "D5",
+   "cau": 50,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xét nghĩa bốn phương án: ① «성능 수치의 조건을 함께 확인할 것을 권고한다.» khớp thông tin/ý định trong lời đọc; các phương án còn lại đổi hành động, phủ định thông tin hoặc không đáp lại tình huống. Không thấy đáp án thứ hai. Cảnh báo chỉ đếm nhãn Nhiễu là hình thức đã được miễn kiểm lại; không cần đổi câu chỉ để đổi nhãn. (A)"
+  },
+  "D6|66": {
+   "ma_muc": "D6",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 최근에 나왔다 trái trực tiếp 오래된 소식; 모두 nhấn phạm vi sai của nhiễu, không phải dấu hiệu hình thức thay thế đọc hiểu. (B)"
+  },
+  "D6|70": {
+   "ma_muc": "D6",
+   "cau": 70,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 건물의 이름을 모두 새로운 것으로 바꿔야 한다 không giải quyết sai khác góc chụp dù có hay không 모두; nhiễu sai theo nội dung, đáp án ④ có căn cứ riêng. (B)"
+  },
+  "B5|71": {
+   "ma_muc": "B5",
+   "cau": 71,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] -(으)려 하다 biểu thị ý định/khuynh hướng, trong 설명하려 해서는 안 된다 dùng tự nhiên và nằm trong TOPIK II cấp 3–6. Gói đang áp trần cấp 2 không đúng phạm vi. (B)"
+  },
+  "D6|71": {
+   "ma_muc": "D6",
+   "cau": 71,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 무조건 장식품이라고 이름 붙여야 한다 đối lập trực tiếp yêu cầu xét dấu vết khác; 무조건 có chức năng nghĩa thiết yếu để diễn đạt kết luận vội. (B)"
+  },
+  "J3|73": {
+   "ma_muc": "J3",
+   "cau": 73,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng điền chỗ trống, cần giữ nguyên theo mục 7; trùng câu lệnh không chứng minh sao chép nội dung đề hay tình huống. (B)"
+  },
+  "J3|75": {
+   "ma_muc": "J3",
+   "cau": 75,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng điền chỗ trống, cần giữ nguyên theo mục 7; trùng câu lệnh không chứng minh sao chép nội dung đề hay tình huống. (B)"
+  },
+  "J1|77": {
+   "ma_muc": "J1",
+   "cau": 77,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Điểm giống 0.58 chỉ là nghi vấn, gói không đưa đoạn đối chiếu chứng minh trùng tình huống, thông tin cần tìm và đáp án. Riêng câu hiện tại có mạch ảnh–ký ức sai–cha đính chính–xin sửa đủ căn cứ cho 부끄럽다; không kết luận trùng ý chỉ từ chỉ số này. (B)"
+  },
+  "B5|79": {
+   "ma_muc": "B5",
+   "cau": 79,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 작은 등을 là 작은 bổ nghĩa danh từ 등 (đèn), với tiểu từ 을; không phải mẫu ngữ pháp 은+등. Từ và cấu trúc phù hợp cấp 3–6. (B)"
+  },
+  "D6|83": {
+   "ma_muc": "D6",
+   "cau": 83,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 책의 내용을 모두 가을 이야기로 바꿔야 한다 sai vì thay đổi nội dung sách không phải kiểm tra nguồn gốc lá; 모두 không tạo đáp án thứ hai hay làm thay đổi căn cứ chọn ①. (B)"
+  },
+  "D6|87": {
+   "ma_muc": "D6",
+   "cau": 87,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 언제나 같다 phủ định đúng vấn đề đoạn nêu: một con có thể kêu nhiều lần. Từ chỉ tuyệt đối diễn đạt chính sự suy đồng nhất mà bài phản bác. (B)"
+  },
+  "D6|91": {
+   "ma_muc": "D6",
+   "cau": 91,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 길게 쓰기만 하면 언제나 정확해진다 trái tiêu chí 근거와 한계 của đoạn; 언제나 là phần nghĩa của quan điểm bị bác bỏ. (B)"
+  },
+  "B5|96": {
+   "ma_muc": "B5",
+   "cau": 96,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 자기 이름이 적힌 쪽 là định ngữ bị động 적힌 bổ nghĩa 쪽 (trang/phía), không phải cấu trúc ngữ pháp vượt cấp. Ngữ cảnh quyển sổ rõ, phù hợp cấp 3–6. (B)"
+  },
+  "B5|97": {
+   "ma_muc": "B5",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 적힌 쪽 chỉ trang có tên được viết trong sổ, kết hợp định ngữ và danh từ thông thường; không có mẫu vượt cấp 3–6. (B)"
+  },
+  "D6|97": {
+   "ma_muc": "D6",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 어머니는 … 전혀 모르셨다 trái việc mẹ giải thích mục đích ghi sinh nhật. 전혀 nhấn nhận định sai hoàn toàn, không phải lỗi đáp án. (B)"
+  },
+  "J3|98": {
+   "ma_muc": "J3",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng điền chỗ trống, cần giữ nguyên theo mục 7; trùng câu lệnh không chứng minh sao chép nội dung đề hay tình huống. (B)"
+  },
+  "D6|100": {
+   "ma_muc": "D6",
+   "cau": 100,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Cả 모두 없애야 한다 và 언제나 같은 뜻으로만 써야 한다 đều phủ sai lập trường tác giả: tác giả công nhận giá trị từ điển và sự thay đổi cách tiếp nhận theo quan hệ. Các từ này thể hiện quan điểm cực đoan bị bác, không làm mất tính duy nhất ②. (B)"
+  },
+  "D6|103": {
+   "ma_muc": "D6",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 기존의 조사 결과를 모두 부정하게 하는 trái việc giải thích giới hạn để hiểu cập nhật; 모두 phân biệt phủ nhận toàn bộ với hiệu chỉnh có căn cứ. (B)"
+  },
+  "J3|103": {
+   "ma_muc": "J3",
+   "cau": 103,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn của dạng điền chỗ trống, cần giữ nguyên theo mục 7; trùng câu lệnh không chứng minh sao chép nội dung đề hay tình huống. (B)"
+  },
+  "D6|104": {
+   "ma_muc": "D6",
+   "cau": 104,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 반드시 가치가 없어진다 đối lập trực tiếp 정상적인 과정일 수 있다; bỏ 반드시 sẽ làm giảm độ rõ của nhiễu chứ không sửa lỗi ngôn ngữ. (B)"
+  }
+ },
+ "ky": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-10",
+  "ket_luan": "đạt",
+  "hash": "aae577514e0633118724b7c7c42d5fa0b9c33618"
+ }
+}

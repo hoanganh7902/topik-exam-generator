@@ -1,0 +1,450 @@
+{
+  "part": "doc-b",
+  "ma_de": "PBT-T2-0074",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "completed_at": "2026-12-15T06:24:43.542534+07:00",
+  "sha256": "e7397457034f02e0f7662be2d1ed0b72bf88e983032976c8ce357a5968a053cb",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0074 doc-b --final",
+    "exit_code": 0,
+    "structure_errors": 0,
+    "structure_notes": 10,
+    "grammar_blockers": 0,
+    "grammar_warnings": 7,
+    "grammar_review": "Các mẫu 도록+놓, 게+보, 려+하, 여야+하 hợp ngữ cảnh; máy chỉ báo chưa tìm thấy trong kho mẫu giáo trình, không kết luận sai ngữ pháp.",
+    "mo_ho_machine_errors": 0,
+    "J1_suspect_pairs": 0,
+    "J1_compared_exams": 73,
+    "J1_compared_parallel_exams": 0,
+    "per_group": "Đã gọi runner trực tiếp sau mỗi nhóm, sửa lỗi và kiểm lại trước khi chuyển nhóm.",
+    "han_counts": {
+      "80": 20,
+      "81": 16,
+      "82": 153,
+      "83": 119,
+      "84": 122,
+      "85": 135,
+      "86": 168,
+      "87": 143,
+      "88": 142,
+      "89": 180,
+      "90": 121,
+      "91": 178,
+      "92": 179,
+      "93": 183,
+      "94": 191,
+      "95": 198,
+      "96": 412,
+      "97": 412,
+      "98": 279,
+      "99": 279,
+      "100": 267,
+      "101": 267,
+      "102": 362,
+      "103": 362,
+      "104": 362
+    },
+    "option_han_averages": {
+      "80": 25.0,
+      "81": 25.0,
+      "82": 12.0,
+      "83": 11.5,
+      "84": 11.0,
+      "85": 12.0,
+      "86": 22.75,
+      "87": 22.5,
+      "88": 22.5,
+      "89": 26.0,
+      "90": 26.0,
+      "91": 25.75,
+      "92": 24.25,
+      "93": 0.0,
+      "94": 0.0,
+      "95": 0.0,
+      "96": 4.0,
+      "97": 22.0,
+      "98": 21.75,
+      "99": 22.75,
+      "100": 23.0,
+      "101": 23.5,
+      "102": 25.75,
+      "103": 18.75,
+      "104": 25.25
+    },
+    "format": "25 câu tăng dần 80–104, đáp án/điểm/mức khó khớp khung, 4 phương án một dòng; câu lệnh cặp dùng số thật42–50.",
+    "insertion_self_review": "Đã thử đủ bốn vị trí cho93–95:93 liên kết các bộ phận với quá trình không khí đi vào/ra;94 nguyên nhân lực đẩy trước kết luận cần chống đỡ;95 mong mở bình trước kết cuối không mở và nhận xét phê bình sau đó. Nhiễu giải thích tại từng câu.",
+    "C1_95": "Văn bản là cảm nghĩ/phê bình tiểu thuyết hư cấu, có người đọc đánh giá thu giữ mùi hương như tránh mất mát; không phải văn giải thích cơ chế mùi."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "Khôi phục bậc thềm đá mở lại đường làng",
+    "81": "Triển lãm tranh khắc công khai quá trình làm",
+    "82": "Tương phản thị giác trong hướng dẫn",
+    "83": "Kiến thức nền giúp đặt câu hỏi rõ chỗ chưa biết",
+    "84": "Khoảng lặng để người đối thoại hoàn tất suy nghĩ",
+    "85": "Định kiến xác nhận sau ấn tượng đầu",
+    "86": "Chăm sóc và thay đũa gỗ theo trạng thái",
+    "87": "Đèn dầu: độ dài bấc và vật liệu",
+    "88": "Giấy than: lực ép và hướng mặt đen",
+    "89": "Cẩn thận dựa trên ưu tiên yếu tố ảnh hưởng kết quả",
+    "90": "Thất bại quy mô nhỏ giúp sửa phương pháp",
+    "91": "Giao lưu hai chiều giữa các thế hệ",
+    "92": "Kiểm căn cứ lời khen để nhận ra ưu điểm",
+    "93": "Quá trình vận động cơ thể trong một cái ngáp",
+    "94": "Truyền lực ở cầu vòm và chỗ tựa hai đầu",
+    "95": "Phê bình tác phẩm hư cấu về giữ mùi hương",
+    "96–97": "Thợ may sửa áo cũ giữ ký ức ông của đứa trẻ",
+    "98–99": "Giới hạn đo lường và giá trị không hiện trong số",
+    "100–101": "Cạnh tranh thành tích cần kết hợp học hỏi cùng nhau",
+    "102–104": "Quy tắc và ngoại lệ công khai bổ sung cho công bằng"
+  },
+  "phan_biet_chu_de_trong_de": [
+    "Câu83 xét kiến thức nền trước hỏi chuyên gia, khác Nghe49–50 về dạng câu hỏi mở.",
+    "Câu95 phê bình tâm lý sợ mất ký ức, khác Đọc phầnA về cơ chế nhận biết mùi.",
+    "Câu89 ưu tiên điểm kiểm tra có rủi ro cao, khác Viết54 về lòng kiên nhẫn."
+  ],
+  "tu_ngoai_kho": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "danh_gia": "12 mục từ đã xác minh nghĩa theo tu_tieng_Han + id + sense_id. Grade KRDICT chỉ tham khảo sơ/trung/cao, không quy đổi exact TOPIK1–6.",
+    "mapping": "Máy ghi 멀쩡 là gốc XR của 멀쩡하다; đối chiếu mục54972 nghĩa1, không dùng nghĩa tỉnh táo.",
+    "dong_am": "심지 chọn66192 nghĩa1 bấc đèn; loại66195 tâm ý. 회색 chọn nghĩa1 màu, không chọn nghĩa2 lập trường.",
+    "evidence": [
+      {
+        "tu_tieng_Han": "그을음",
+        "id": "33690",
+        "sense_id": "1",
+        "nghia_tieng_Han": "어떤 것이 불에 탈 때 연기에 섞여 나오는 검은 가루.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bồ hóng",
+            "giai_nghia": "Bụi mịn đen do khói của một cái gì đó bị cháy."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33690",
+        "cau": [
+          87
+        ]
+      },
+      {
+        "tu_tieng_Han": "낡다",
+        "id": "36846",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물건이 오래되어 허름하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "cũ",
+            "giai_nghia": "Đồ vật lâu ngày sờn."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+        "cau": [
+          96,
+          97
+        ]
+      },
+      {
+        "tu_tieng_Han": "먹지",
+        "id": "54828",
+        "sense_id": "1",
+        "nghia_tieng_Han": "아래위로 종이를 대고 눌러 써서 복사를 하도록 만든 검은 칠을 묻힌 종이.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "giấy cacbon, giấy than",
+            "giai_nghia": "Loại giấy nhuộm mực được làm ra dùng để giữa một lớp giấy ở trên và ở dưới để khi viết lên thì có thể copy."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54828",
+        "cau": [
+          88
+        ]
+      },
+      {
+        "tu_tieng_Han": "멀쩡하다",
+        "id": "54972",
+        "sense_id": "1",
+        "nghia_tieng_Han": "흠이나 다친 곳 등이 없고 아주 온전하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "lành lặn, nguyên vẹn",
+            "giai_nghia": "Rất ổn thỏa không có khiếm khuyết hay vết trầy xước nào."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54972",
+        "cau": [
+          86
+        ]
+      },
+      {
+        "tu_tieng_Han": "심지",
+        "id": "66192",
+        "sense_id": "1",
+        "nghia_tieng_Han": "초나 등잔 등에 불을 붙이기 위해 꼬아서 꽂은 실이나 헝겊.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bấc, tim (đèn, nến)",
+            "giai_nghia": "Sợi chỉ hay miếng vải được quấn lại và gắn vào nến hoặc đèn... để thắp lửa."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66192",
+        "cau": [
+          87
+        ]
+      },
+      {
+        "tu_tieng_Han": "오래가다",
+        "id": "68087",
+        "sense_id": "1",
+        "nghia_tieng_Han": "상태나 현상이 긴 시간 동안 계속되다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "lâu, bền, dai ",
+            "giai_nghia": "Tình trạng hay hiện tượng được tiếp tục trong thời gian dài. "
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=68087",
+        "cau": [
+          91
+        ]
+      },
+      {
+        "tu_tieng_Han": "외투",
+        "id": "69157",
+        "sense_id": "1",
+        "nghia_tieng_Han": "점퍼나 코트처럼 추위를 막기 위해 겉에 입는 옷.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "áo khoác ngoài ",
+            "giai_nghia": "Áo mặc bên ngoài để ngăn gió lạnh như áo khoác hay áo choàng. "
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69157",
+        "cau": [
+          96,
+          97
+        ]
+      },
+      {
+        "tu_tieng_Han": "위안",
+        "id": "69702",
+        "sense_id": "1",
+        "nghia_tieng_Han": "위로하여 마음을 편하게 함. 또는 위로하여 마음을 편하게 해 주는 대상.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự giải khuây, sự khuây khoả",
+            "giai_nghia": "Việc an ủi và làm cho tâm trạng thoải mái. Hoặc là đối tượng an ủi và làm tâm trạng thoải mái."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69702",
+        "cau": [
+          95
+        ]
+      },
+      {
+        "tu_tieng_Han": "윗부분",
+        "id": "69591",
+        "sense_id": "1",
+        "nghia_tieng_Han": "전체 중에서 위에 해당하는 부분.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "phần trên",
+            "giai_nghia": "Bộ phận thuộc về phía trên trong số tổng thể."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69591",
+        "cau": [
+          94
+        ]
+      },
+      {
+        "tu_tieng_Han": "첫날",
+        "id": "72056",
+        "sense_id": "1",
+        "nghia_tieng_Han": "어떤 일이 처음으로 시작되는 날.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngày đầu tiên, hôm đầu tiên",
+            "giai_nghia": "Ngày mà việc nào đó được bắt đầu lần đầu tiên."
+          }
+        ],
+        "grade_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72056",
+        "cau": [
+          85
+        ]
+      },
+      {
+        "tu_tieng_Han": "판화",
+        "id": "82868",
+        "sense_id": "1",
+        "nghia_tieng_Han": "나무, 금속, 돌로 된 판에 그림을 새기고 색을 칠한 뒤에, 종이나 천을 대고 찍어 낸 그림.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tranh khắc",
+            "giai_nghia": "Bức tranh được làm từ bản khắc bằng gỗ, kim loại hay đá được khắc tranh lên đó sau đó bôi màu và in lên giấy hay vải."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82868",
+        "cau": [
+          81
+        ]
+      },
+      {
+        "tu_tieng_Han": "회색",
+        "id": "73242",
+        "sense_id": "1",
+        "nghia_tieng_Han": "검은색과 흰색의 중간색으로, 재의 빛깔과 같은 색.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "màu xám tro",
+            "giai_nghia": "Màu giữa đen và trắng, giống như màu tro."
+          }
+        ],
+        "grade_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73242",
+        "cau": [
+          96,
+          97
+        ]
+      }
+    ],
+    "da_thay_bo": [
+      {
+        "tu_tieng_Han": "그곳",
+        "id": "17207",
+        "sense_id": "2",
+        "nghia_tieng_Han": "앞에서 이미 이야기한 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi đó, chỗ đó",
+            "giai_nghia": "Từ chỉ nơi đã nói đến ở phía trước."
+          }
+        ],
+        "grade_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207",
+        "xu_ly": "Đã thay bằng cách diễn đạt trong kho; không còn trong bản cuối."
+      },
+      {
+        "tu_tieng_Han": "밀려오다",
+        "id": "57424",
+        "sense_id": "1",
+        "nghia_tieng_Han": "어떤 힘에 의해 밀려서 오다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bị đẩy tới",
+            "giai_nghia": "Bị đẩy đến do một sức mạnh nào đó."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57424",
+        "xu_ly": "Đã thay bằng cách diễn đạt trong kho; không còn trong bản cuối."
+      },
+      {
+        "tu_tieng_Han": "살아남다",
+        "id": "16737",
+        "sense_id": "2",
+        "nghia_tieng_Han": "어떤 분야에서 뒤처지지 않고 남아 있다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sống còn, trụ vững",
+            "giai_nghia": "Không bị tụt hậu mà vẫn còn ở lĩnh vực nào đó."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16737",
+        "xu_ly": "Đã thay bằng cách diễn đạt trong kho; không còn trong bản cuối."
+      },
+      {
+        "tu_tieng_Han": "신속히",
+        "id": "65677",
+        "sense_id": "1",
+        "nghia_tieng_Han": "일 처리나 행동 등이 매우 빠르게.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "một cách thần tốc, một cách mau lẹ, một cách chóng vánh ",
+            "giai_nghia": "Xử lí công việc hay hành động… một cách rất nhanh."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65677",
+        "xu_ly": "Đã thay bằng cách diễn đạt trong kho; không còn trong bản cuối."
+      },
+      {
+        "tu_tieng_Han": "철거",
+        "id": "77973",
+        "sense_id": "1",
+        "nghia_tieng_Han": "건물이나 시설을 무너뜨려서 없애거나 걷어치움.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự giải tỏa, sự giải phóng mặt bằng",
+            "giai_nghia": "Việc làm sụp đổ rồi xóa bỏ hay dẹp bỏ đi tòa nhà hay công trình."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77973",
+        "xu_ly": "Đã thay bằng cách diễn đạt trong kho; không còn trong bản cuối."
+      },
+      {
+        "tu_tieng_Han": "호감",
+        "id": "86404",
+        "sense_id": "1",
+        "nghia_tieng_Han": "어떤 대상에 대하여 느끼는 좋은 감정.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "cảm tình",
+            "giai_nghia": "Tình cảm tốt đẹp cảm nhận về đối tượng nào đó."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=86404",
+        "xu_ly": "Đã thay bằng cách diễn đạt trong kho; không còn trong bản cuối."
+      }
+    ],
+    "chua_xac_minh": [
+      {
+        "tu": "망설임",
+        "ket_qua": "Không có mục từ danh từ trong KRDICT cục bộ; không gán chứng cứ từ động từ 망설이다 thành danh từ. Đã thay bằng 병을 못 여는 모습 trong bản cuối."
+      }
+    ]
+  },
+  "limitations": [
+    "Chưa có giải mù hoặc reviewer độc lập; tự giải và kiểm máy không thay evals.",
+    "Có7 cảnh báo ngữ pháp không chặn và10 ghi chú từ ngoài kho trong giới hạn, đã tra từ và nêu nghĩa.",
+    "Không media, upload, Telegram hoặc chỉnh file khác của đề."
+  ]
+}

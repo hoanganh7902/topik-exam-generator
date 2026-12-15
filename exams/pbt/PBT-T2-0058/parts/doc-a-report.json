@@ -1,0 +1,47 @@
+{
+  "part": "doc-a",
+  "da_soan": {"tu_cau": 55, "den_cau": 79, "so_cau": 25, "tep": "parts/doc-a.md"},
+  "checks": {
+    "runner": "scheduled_runner.py part-check PBT-T2-0058 doc-a",
+    "tung_nhom": "Đã chạy ngay sau mỗi nhóm 55–56, 57–58, 59–62, 63–66, 67–69, 70–72, 73–74, 75–76, 77–78, 79; sửa lỗi trước khi soạn nhóm tiếp theo.",
+    "final": "Đã chạy --final sau chỉnh sửa cuối; cấu trúc 0 lỗi, ngữ pháp 0 CHẶN, mơ hồ cấu trúc không có lỗi chắc chắn; J1 0 cặp nghi ngờ trên 50 đề gồm 3 đề đang soạn song song.",
+    "tu_giai": "Đã thử từng phương án sắp xếp 67–69 và phương án điền; 67: đề xuất→chụp→nhận ra vấn đề→đổi giờ; 68: giới thiệu hạt→để ướt→biến chất→sửa cách giữ; 69: vẽ đường→cắt→nhận ra lệch→chỉnh. Dòng Nhiễu ghi tiền ngữ, thời gian và nguyên nhân bị phá bởi từng hoán vị sai.",
+    "do_dai": "Kiểm bằng runner từng nhóm. Đoạn77–78: 288 chữ Hàn, đúng mục tiêu vừa 280–305. Các đoạn chữ khác không còn ghi chú lệch mức độ dài.",
+    "ghi_chu": [
+      "64 là đồ thị nên phép đếm chữ cho 32; mức khó dựa vào đối chiếu hai tập dữ liệu và thứ hạng, không kéo dài chữ hình một cách giả tạo.",
+      "77 có nhãn vừa đúng khung; runner báo 'mức khó khung khó' dù đoạn 288 chữ ở khoảng vừa. Không sửa khung hay script.",
+      "Từ ngoài kho trong nội dung, trong hạn mức: 59 뚜껑; 60 당기다; 63 모형; 69 나란히; 77–78 첫날. 윗글 ở câu hỏi chuẩn bị máy ghi ngoài kho. Không có từ ngoài kho trong phương án."
+    ]
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "Gặp bạn trên đường về nhà, ngữ pháp gián đoạn -다가",
+    "56": "Nhờ em mang túi vì hai tay có đồ",
+    "57": "Độ nhẹ thực của chiếc hộp so với vẻ ngoài",
+    "58": "Suýt lỡ xe đi sân bay",
+    "59": "Quảng cáo hộp đựng giày có nắp trong suốt",
+    "60": "Quảng cáo túi mềm bảo vệ kính",
+    "61": "Quảng cáo tấm vải phủ bàn ăn",
+    "62": "Thông báo tấm vải che cửa lớp",
+    "63": "Nhận vật liệu làm mô hình làng",
+    "64": "Đồ thị thời gian nghỉ được hai nhóm ca làm lựa chọn",
+    "65": "Bến xe thay ghế khu cửa sổ, lấy ý kiến trước khi thay tiếp",
+    "66": "Lớp học quan sát cây đang trồng tại nhà",
+    "67": "Chụp bóng và đổi giờ chụp",
+    "68": "Sửa cách bảo quản hạt sau khi bị ẩm",
+    "69": "Cắt hai mảnh mẫu giấy và chỉnh chiều dài",
+    "70": "Gương dưới hiện vật giúp xem dấu dưới đáy",
+    "71": "Vị trí địa chỉ trên phong bì giúp máy đọc",
+    "72": "Tránh nhiệt làm mờ chữ trên hóa đơn",
+    "73–74": "Hỏi đường cần chia sẻ hướng đang đứng",
+    "75–76": "Đánh giá chất lượng cốc qua nhiều mặt và dùng thử",
+    "77–78": "Người mới phụ tiệm sửa đồ cảm thấy có chỗ dựa từ chủ tiệm",
+    "79": "Thư viện mở khu sách tranh không lời giúp tiếp cận việc đọc"
+  },
+  "limitations": [
+    "Dùng hộp đựng giày thay dây giày: 끈 cấp5 không phù hợp tỷ lệ cấp5–6 bằng0 của nhóm59–62; dùng cụm toàn từ trong kho thay 안경집/식탁보/커튼 ngoài kho.",
+    "70–72 dùng ba chủ đề mới độc lập vì ba chủ đề bóng/hạt/mẫu giấy đã dùng ở67–69; đã báo điều phối.",
+    "Đây là tự kiểm tác giả, chưa phải giải mù hay ĐẠT EVALS VÒNG 1.",
+    "Không tạo media, không gộp đề, không sửa de-nhap.md/khung.tsv, không upload và không gửi Telegram."
+  ]
+}

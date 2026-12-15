@@ -1,0 +1,48 @@
+{
+  "part": "nghe-a",
+  "da_soan": "Câu 1–30 (10 nhóm: 1–3, 4–8, 9–12, 13–16, 17–20, 21–22, 23–24, 25–26, 27–28, 29–30), khớp điểm, mức khó, đáp án và dải độ dài của khung.tsv",
+  "checks": {
+    "b5_check_structure nghe:1-30": "0 lỗi (độ dài, đáp án, từ vượt trần trong phương án); chỉ còn 1 ghi chú mức khó câu 21 do script gộp nhóm 21-22 với Đọc 21-22, độ dài 168 nằm trong dải ngắn ≤173 của khung Nghe",
+    "b5_check_extra": "0 CHẶN thuộc phần này; CHẶN C6 chỉ do thiếu câu 31–50 (phần khác); 5 cảnh báo J3 do câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오 bắt buộc nguyên văn",
+    "b5_check_grammar": "0 CHẶN, 0 cảnh báo",
+    "b1_da_dung kiem": "không có đáp án trùng nhiều đề",
+    "b5_check_part": "0 cặp nghi ngờ J1 (ngưỡng 0.45, so với 51 đề)",
+    "b5_check_mo_ho": "không áp dụng (phần Nghe A không có câu sắp xếp/chèn)",
+    "do_dai": "đếm bằng script: 1=72, 2=111, 3=54, 4=54, 5=64, 6=37, 7=63, 8=37, 9=123, 10=115, 11=102, 12=123, 13=102, 14=136, 15=163, 16=109, 17=127, 18=121, 19=132, 20=104, 21-22=168, 23-24=202, 25-26=270, 27-28=222, 29-30=281"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "quầy ký gửi hành lý sân bay (tranh)",
+    "2": "xếp đồ trên xe buýt chuyến tham quan (tranh)",
+    "3": "khảo sát loại chỗ ở khi du lịch (đồ thị cột)",
+    "4": "xếp hàng mua vé tàu",
+    "5": "vali hỏng bánh ở sân bay",
+    "6": "hỏi đường tới trạm xe buýt",
+    "7": "xin lỗi hàng xóm vì chuyển nhà ồn",
+    "8": "chỉnh nhiệt độ máy lạnh văn phòng",
+    "9": "thuê xe cho chuyến du lịch gia đình",
+    "10": "quạt điện cũ cho triển lãm câu lạc bộ",
+    "11": "chọn ảnh cho bài thuyết trình",
+    "12": "chọn phương tiện đi công tác",
+    "13": "lớp nấu ăn trung tâm văn hóa",
+    "14": "thông báo đổi trạm xe buýt do sửa đường",
+    "15": "tin tàu du lịch địa phương",
+    "16": "phỏng vấn tác giả nhật ký du lịch",
+    "17": "số lần họp nhóm",
+    "18": "bài tập nhóm",
+    "19": "lịch trình du lịch dày hay thong thả",
+    "20": "phỏng vấn nhóm dọn bãi biển",
+    "21-22": "đường xe đạp trong khu phố",
+    "23-24": "gọi điện đổi ngày đặt phòng",
+    "25-26": "phỏng vấn chương trình du lịch đi bộ ở làng",
+    "27-28": "quy tắc tủ lạnh chung ở phòng nghỉ công ty",
+    "29-30": "phỏng vấn thợ sửa đồ điện gia dụng cũ"
+  },
+  "limitations": [
+    "Chưa có evals, chưa nghe lại audio, chưa kiểm tranh/đồ thị thực tế; tên tệp tranh và thứ tự khớp đáp án trong bản nháp nhưng chưa kiểm bằng hình.",
+    "Từ ngoài kho giáo trình trong lời thoại (ghi chú B3): 저울, 캠핑, 교무실, 낡다, 구간, 그곳, 첫날, 앞치마, 쿠폰, 차액, 체크인, 얽히다, 저희, 스티커, 작업대; không có từ ngoài kho nằm ở phương án đáp án.",
+    "Câu 27–28 và 23–24 dùng tên hư cấu (김준호, 박 대리) và từ 체크인 là từ mượn thông dụng.",
+    "Không chạy b5_check_chu_de (cần đề đã gộp); chủ đề phần này khác nhau từng nhóm theo tự kiểm thủ công, chưa đối chiếu với nghe-b và các phần khác.",
+    "Cảnh báo J3 (câu lệnh chép nguyên văn) và CHẶN C6 (thiếu 31–50) là hiệu ứng của câu lệnh chuẩn và của việc chỉ kiểm riêng phần này."
+  ]
+}

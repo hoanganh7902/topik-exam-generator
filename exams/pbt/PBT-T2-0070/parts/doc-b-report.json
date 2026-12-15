@@ -1,0 +1,484 @@
+{
+  "part": "doc-b",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "thoi_diem": "2026-12-13T07:00:34.366202+07:00",
+  "checks": {
+    "runner": "skill/miwiz/scheduled_runner.py part-check PBT-T2-0070 doc-b",
+    "groups_passed": [
+      "80-81",
+      "82-85",
+      "86-88",
+      "89-92",
+      "93-95",
+      "96-97",
+      "98-99",
+      "100-101",
+      "102-104"
+    ],
+    "final": {
+      "structure_errors": 0,
+      "structure_notes": 15,
+      "grammar_chan": 0,
+      "grammar_canh_bao": 3,
+      "mo_ho_chan": 0,
+      "J1_pairs": 0,
+      "J1_threshold": 0.45,
+      "J1_compared_exams": 62,
+      "including_in_progress": 3
+    },
+    "grammar_notes": [
+      {
+        "cau": 90,
+        "pattern": "려+하",
+        "nhan_dinh": "대답하려 한다: ý định, không phải lỗi chắc chắn; giữ cho reviewer"
+      },
+      {
+        "cau": 100,
+        "pattern": "려+하",
+        "nhan_dinh": "금지하려 하고 있다: ý định trong nhiễu, giữ cho reviewer"
+      },
+      {
+        "cau": 103,
+        "pattern": "게+들",
+        "nhan_dinh": "적게 드는: trạng từ 적게 + 들다, không phải tiểu từ 들"
+      }
+    ],
+    "tu_thu_chen": {
+      "93": "①: 앞의 방법 cần hai cách xử lý được nêu theo thứ tự trong câu cho; các vị trí khác để đại từ trước tiền ngữ. ② còn cắt cặp quan sát phản đối 반면.",
+      "94": "③: cảnh báo không đọc mãi → nguyên nhân phần mềm mất → 이러한 문제/giải pháp",
+      "95": "①: cảnh cãi nhau trong câu cho là tiền ngữ duy nhất của 그 장면"
+    },
+    "lookup_source": "vocab/krdict_han_viet.jsonl",
+    "lookup_note": "Khớp tu_tieng_Han và id rồi chọn nghĩa theo ngữ cảnh; grade sơ/trung/cao chỉ tham khảo, không suy exactTOPIK1–6. 멀쩡 là thân từ 멀쩡하다. 뼈대 nghĩa khung cấu trúc dùng mở rộng cho khung quạt; 주름 nghĩa vết gấp giấy.",
+    "vocab_evidence": [
+      {
+        "tu_tieng_Han": "악보",
+        "id": "66510",
+        "sense_id": "1",
+        "nghia_tieng_Han": "음악의 곡조를 여러 가지 글자나 음표 등을 써서 기록한 것.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bản nhạc, nhạc phổ",
+            "giai_nghia": "Việc viết nhiều chữ và ký hiệu rồi ghi lại giai điệu của nhạc."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66510",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "가업",
+        "id": "16284",
+        "sense_id": "1",
+        "nghia_tieng_Han": "한 집안에서 대대로 이어서 하는 사업.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "gia nghiệp",
+            "giai_nghia": "Sự nghiệp được nối tiếp đời đời trong một gia đình."
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16284",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "낡다",
+        "id": "36846",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물건이 오래되어 허름하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "cũ",
+            "giai_nghia": "Đồ vật lâu ngày sờn."
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "이를테면",
+        "id": "72046",
+        "sense_id": "2",
+        "nghia_tieng_Han": "예를 들어 말하자면.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "thí dụ như, ví dụ như",
+            "giai_nghia": "Lấy ví dụ mà nói thì.. "
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72046",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "달라붙다",
+        "id": "90898",
+        "sense_id": "1",
+        "nghia_tieng_Han": "끈기가 있어 떨어지지 않게 붙다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bám chắc, dính chặt",
+            "giai_nghia": "Có độ bám nên dính vào mà không rơi ra."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90898",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "뼈대",
+        "id": "62106",
+        "sense_id": "2",
+        "nghia_tieng_Han": "건물 등을 짓는 데 기본이 되는 구조.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sườn, khung",
+            "giai_nghia": "Cấu trúc cơ bản khi xây dựng tòa nhà..."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62106",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "주름",
+        "id": "24657",
+        "sense_id": "3",
+        "nghia_tieng_Han": "종이나 옷감의 구김살.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "vết nhăn",
+            "giai_nghia": "Vết nhăn của giấy hay vải."
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24657",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "멀쩡하다",
+        "id": "54972",
+        "sense_id": "1",
+        "nghia_tieng_Han": "흠이나 다친 곳 등이 없고 아주 온전하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "lành lặn, nguyên vẹn",
+            "giai_nghia": "Rất ổn thỏa không có khiếm khuyết hay vết trầy xước nào."
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54972",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "메우다",
+        "id": "16106",
+        "sense_id": "1",
+        "nghia_tieng_Han": "구멍이나 뚫린 곳을 다른 것으로 채우다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "đổ đầy, lắp đầy, bịt kín",
+            "giai_nghia": "Làm đầy lỗ hay nơi bị thủng bằng thứ khác."
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16106",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "알갱이",
+        "id": "66757",
+        "sense_id": "2",
+        "nghia_tieng_Han": "작고 동그랗고 단단한 물질.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "hạt, hột",
+            "giai_nghia": "Vật chất nhỏ, tròn và cứng."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66757",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "다물다",
+        "id": "40526",
+        "sense_id": "1",
+        "nghia_tieng_Han": "윗입술과 아랫입술을 붙여 입을 닫다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngậm, khép (miệng)",
+            "giai_nghia": "Chạm môi trên vào môi dưới và khép miệng lại. "
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40526",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "재촉",
+        "id": "74364",
+        "sense_id": "1",
+        "nghia_tieng_Han": "어떤 일을 빨리하도록 자꾸 요구함.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự thúc giục, sự hối thúc, sự giục giã",
+            "giai_nghia": "Việc liên tục yêu cầu làm nhanh việc nào đó. "
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74364",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "덧대다",
+        "id": "51225",
+        "sense_id": "1",
+        "nghia_tieng_Han": "무엇의 위에 다른 것을 겹쳐서 대거나 붙이다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "đắp lên thêm, gắn lên thêm",
+            "giai_nghia": "Gắn hay đặt thêm cái khác lên trên cái gì đó."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=51225",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "창밖",
+        "id": "71810",
+        "sense_id": "1",
+        "nghia_tieng_Han": "창문의 밖.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngoài cửa sổ",
+            "giai_nghia": "Bên ngoài cửa sổ."
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71810",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "회색",
+        "id": "73242",
+        "sense_id": "1",
+        "nghia_tieng_Han": "검은색과 흰색의 중간색으로, 재의 빛깔과 같은 색.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "màu xám tro",
+            "giai_nghia": "Màu giữa đen và trắng, giống như màu tro."
+          }
+        ],
+        "grade_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73242",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "별점",
+        "id": "601596",
+        "sense_id": "1",
+        "nghia_tieng_Han": "별 모양으로 표시하는 점수.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "điểm sao",
+            "giai_nghia": "Điểm biểu thị bằng hình ngôi sao."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=601596",
+        "status": "giu"
+      },
+      {
+        "tu_tieng_Han": "작곡",
+        "id": "73698",
+        "sense_id": "1",
+        "nghia_tieng_Han": "음악 작품을 창작하는 일.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự sáng tác nhạc, sự soạn nhạc, sự viết nhạc",
+            "giai_nghia": "Việc sáng tác tác phẩm âm nhạc."
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73698",
+        "status": "da_thay_trong_ban_cu"
+      },
+      {
+        "tu_tieng_Han": "무관하다",
+        "id": "57803",
+        "sense_id": "1",
+        "nghia_tieng_Han": "서로 관계가 없다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "vô can, không dính líu, không liên can",
+            "giai_nghia": "Không có quan hệ với nhau."
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57803",
+        "status": "da_thay_trong_ban_cu"
+      },
+      {
+        "tu_tieng_Han": "따분하다",
+        "id": "49678",
+        "sense_id": "1",
+        "nghia_tieng_Han": "재미가 없어 지루하고 답답하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "buồn tẻ, chán ngắt, tẻ ngắt, buồn nản",
+            "giai_nghia": "Buồn chán và bực bội vì không thú vị."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=49678",
+        "status": "da_thay_trong_ban_cu"
+      },
+      {
+        "tu_tieng_Han": "분하다",
+        "id": "60263",
+        "sense_id": "1",
+        "nghia_tieng_Han": "억울한 일을 당하거나 될 듯한 일이 되지 않아서 매우 화가 나다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "phẫn nộ, bực mình, tức giận",
+            "giai_nghia": "Rất bực bội vì gặp phải việc ấm ức hoặc việc tưởng thành nhưng lại không thành ."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60263",
+        "status": "da_thay_trong_ban_cu"
+      },
+      {
+        "tu_tieng_Han": "애틋하다",
+        "id": "66723",
+        "sense_id": "2",
+        "nghia_tieng_Han": "아끼고 위하는 정이 깊다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sâu sắc ",
+            "giai_nghia": "Tình cảm quý mến sâu đậm."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66723",
+        "status": "da_thay_trong_ban_cu"
+      },
+      {
+        "tu_tieng_Han": "억울하다",
+        "id": "15095",
+        "sense_id": "1",
+        "nghia_tieng_Han": "잘못한 것도 없이 피해를 입어 속이 상하고 답답하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "uất ức, oan ức",
+            "giai_nghia": "Đau lòng và bực bội vì không có gì sai mà phải chịu thiệt hại."
+          }
+        ],
+        "grade_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15095",
+        "status": "da_thay_trong_ban_cu"
+      },
+      {
+        "tu_tieng_Han": "쓸모",
+        "id": "66472",
+        "sense_id": "1",
+        "nghia_tieng_Han": "쓸 만한 가치.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "công dụng, giá trị",
+            "giai_nghia": "Giá trị đáng dùng."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66472",
+        "status": "da_thay_trong_ban_cu"
+      },
+      {
+        "tu_tieng_Han": "느슨하다",
+        "id": "40430",
+        "sense_id": "2",
+        "nghia_tieng_Han": "나사가 꽉 죄어져 있지 않아 헐겁다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "vặn lỏng",
+            "giai_nghia": "Đinh ốc không vặn chặt nên dễ tháo."
+          }
+        ],
+        "grade_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40430",
+        "status": "da_thay_trong_ban_cu"
+      }
+    ],
+    "vocab_chua_xac_minh": [
+      {
+        "tu": "윗",
+        "reason": "Không có mục từ đúng trong kho KRDICT đã tra; do máy tách 윗글 của câu lệnh chuẩn, giữ nguyên câu lệnh bắt buộc"
+      },
+      {
+        "tu": "윗글",
+        "reason": "Không có mục từ đúng trong kho KRDICT đã tra; là từ trong câu lệnh chuẩn bắt buộc"
+      },
+      {
+        "tu": "스캔",
+        "reason": "Không có mục từ đúng trong kho KRDICT đã tra; đã thay bằng 이미지로 옮기는 trong câu94"
+      }
+    ]
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "mở hẻm cho người đi bộ",
+    "81": "thi làm bánh ưu tiên quá trình",
+    "82": "ký hiệu nhạc trong dòng chảy bản nhạc",
+    "83": "nghề gia truyền cần trực tiếp thử",
+    "84": "dấu mùi đàn kiến thay theo nguồn thức ăn",
+    "85": "người nghe cùng tạo phần chưa kể",
+    "86": "cấu tạo và cách hong quạt giấy",
+    "87": "kiểm tra sửa thang gỗ theo hư hại",
+    "88": "mực hòa tan và mực hạt",
+    "89": "chuyển lời khuyên thành thử nghiệm hành động",
+    "90": "đợi khoảng im lặng khi nghe",
+    "91": "ghi nhận đóng góp hậu trường",
+    "92": "giữ giá trị truyền thống và đổi cách truyền",
+    "93": "bề mặt kính và đường đi ánh sáng",
+    "94": "bảo tồn giấy và khả năng đọc tệp",
+    "95": "phê bình điểm nhìn hạn chế ngôi thứ nhất",
+    "96-97": "khăn cha ghi dấu tháng lương đầu",
+    "98-99": "giới hạn của điểm sao",
+    "100-101": "giá trị nghỉ ngơi từ giải trí ngắn",
+    "102-104": "lòng tin bằng thủ tục minh bạch và kênh phản hồi"
+  },
+  "limitations": [
+    "Chưa evals giải mù hoặc reviewer bản ngữ; tự thử phương án không thay các vai này.",
+    "Không media/evals/upload/Telegram, không sửa khung hay de-nhap.",
+    "Không có bằng chứng từ điển cho 윗/윗글; giữ vì câu lệnh chuẩn bắt buộc."
+  ]
+}

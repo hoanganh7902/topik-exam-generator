@@ -1,0 +1,750 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "loi": [
+    {
+      "ma_muc": "A7",
+      "cau": 39,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Trong lời nam, “그렇지는 않습니다. 글을 읽기 어려운 상황도 있으니까요.” phủ định một ý không xuất hiện ở lượt nữ trước đó. Mạch chuyển sang chữ viết bị hụt, dù đáp án 39③ và 40③ vẫn rõ.",
+      "sua": "Biên tập lại cầu nối: chẳng hạn thêm lượt nữ hỏi “그러면 기호 대신 글로만 안내하면 될까요?” trước câu phủ định; không cần thay các dữ kiện giải câu 39–40."
+    },
+    {
+      "ma_muc": "D7",
+      "cau": 52,
+      "muc": "CHẶN",
+      "mo_ta": "Bài nghe 33–34 cho trực tiếp ý điền ㉠: “수분이 남아 있으면 곰팡이가 생기거나 씨앗의 상태가 나빠질 수 있습니다.” Câu 52 lại hỏi “수분이 많이 남아 있으면 보관 중에 쉽게 (㉠)” với đáp án chấp nhận “상태가 나빠질 수 있다”. Người học có thể mang nguyên câu trả lời từ bài nghe sang bài viết.",
+      "sua": "Đổi một trong hai ngữ liệu 33–34 hoặc 52 sang nội dung khác, giữ mục tiêu kiểm tra quan hệ nguyên nhân và cách bảo quản nhưng không cung cấp trước cụm điền đúng ở câu khác; duyệt lại cả hai chỗ trống."
+    },
+    {
+      "ma_muc": "D7",
+      "cau": 54,
+      "muc": "CHẶN",
+      "mo_ta": "Câu viết 54 hỏi khó khăn và giải pháp cho 안내 표시, nhưng 27–28 cung cấp sẵn “어떤 정보를 먼저 볼지” và chia mặt trước/sau; 39–40 cung cấp thử nghĩa và hành động, thêm chữ ngắn; 47–48 cung cấp khác biệt chiều cao và tham gia người dùng. Đây là phần lớn lập luận cụ thể của đáp án mẫu 54, vượt việc chỉ trùng một từ/chủ đề.",
+      "sua": "Chọn chủ đề nghị luận 54 độc lập với các bài nghe về 안내 표시, hoặc thay nhóm ngữ liệu nghe tương ứng để không cung cấp sẵn khó khăn và giải pháp cần tự lập luận ở câu viết; giữ yêu cầu 600–700 chữ và ba gợi ý."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'관리' trong các câu 18, 23, 37 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'방법' trong các câu 7, 23, 25, 32, 35, 46, 47 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'생활' trong các câu 35, 43, 50 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'실제' trong các câu 15, 19, 40 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'씨앗' trong các câu 20, 21, 33, 34 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'안내' trong các câu 10, 19, 29 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'작업' trong các câu 13, 26, 42 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'점검' trong các câu 42, 46, 48 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'정보' trong các câu 18, 20, 27, 47 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'조건' trong các câu 21, 33, 37, 43, 50 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'표시' trong các câu 10, 15, 19, 47 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'확인해야' trong các câu 19, 38, 41 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'계절' trong các câu 71, 91, 102 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'변화' trong các câu 83, 102, 104 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'사용' trong các câu 82, 90, 99 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'설명' trong các câu 76, 92, 101 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'시간' trong các câu 64, 71, 83, 87 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'시기' trong các câu 91, 97, 103, 104 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "'이용자' trong các câu 84, 89, 100 là từ nội dung thông dụng, không phải dấu hiệu đủ để chọn phương án. Các câu vẫn yêu cầu hiểu quan hệ/chi tiết riêng; việc lặp từ chỉ ghi nhận về độ đa dạng, chưa buộc đổi từ trong TOPIK II."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": null,
+      "quyet_dinh": "sửa",
+      "ly_do": "[Nghe] đáp án đúng là phương án dài nhất ở 32/49 câu (65%). Đây là xu hướng toàn phần, tạo lợi thế chọn phương án dài mà không đọc/nghe đủ. Cân lại độ dài một số nhiễu bằng chi tiết khả tín nhưng bị văn bản bác bỏ, giữ nguyên nội dung đáp án và kiểm lại tính duy nhất; không kéo dài nhiễu bằng từ tuyệt đối."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": null,
+      "quyet_dinh": "sửa",
+      "ly_do": "[Đọc] đáp án đúng là phương án dài nhất ở 27/43 câu (62%). Đây là xu hướng toàn phần, tạo lợi thế chọn phương án dài mà không đọc/nghe đủ. Cân lại độ dài một số nhiễu bằng chi tiết khả tín nhưng bị văn bản bác bỏ, giữ nguyên nội dung đáp án và kiểm lại tính duy nhất; không kéo dài nhiễu bằng từ tuyệt đối."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 3,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 봄 40%, 여름 40%, 가을 20%　② 봄 20%, 여름 50%, 가을 30%　③ 봄 30%, 여름 50%, 가을 20%　④ 봄 50%, 여름 20%, 가을 30%. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "G3",
+      "cau": 3,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "사백 명 là cách đọc tự nhiên và đúng cho số 400 người. Số hàng trăm thường dùng Hán Hàn ngay trước 명; không áp dụng máy móc quy tắc 한/두/세 cho hàng trăm. Khớp 400 và các tỉ lệ 30/50/20 trong hình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 4,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 부품은 어제 이미 반납했어요.　② 설명서는 지금부터 판매합니다.　③ 좋아요. 빠뜨린 곳이 없는지 같이 확인해요.　④ 선반에 책을 더 넣어 주세요.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 5,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 오늘 외출하지 말라고 했잖아요.　② 네, 급한 것은 아니니 저녁에 부탁해요.　③ 저녁은 어제 다 먹었어요.　④ 지금 손잡이를 사러 다녀왔어요.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 6,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 식물은 내일 처음 심으세요.　② 창문을 열어 주셔서 고마워요.　③ 흙을 아직 사지 않았으니 기다리세요.　④ 네, 다치진 않았어요. 화분은 새로 사다 놓을게요.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 7,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 출발하고 나서 예약하겠습니다.　② 어제 기차 안에서 만났어요.　③ 그럼 날짜 변경 방법을 알려 주세요.　④ 표가 없으니 날짜는 같아요.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 8,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 내일 오전에는 이미 썼어요.　② 그럼 큰 차가 있는 친구에게 부탁해 볼게요.　③ 사다리는 제가 빌린 적이 없어요.　④ 오늘부터 사다리를 팔지 마세요.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 9,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 봉투에 씨앗 이름을 처음 쓴다.　② 봉투에 수확한 날짜를 적는다.　③ 씨앗을 밭에 심는다.　④ 바구니를 새로 산다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 10,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 문 앞에서 안내 표시를 들고 선다.　② 의자에 올라가 표시를 붙인다.　③ 복도 끝에서 표시를 바라본다.　④ 기존 표시를 모두 떼어 낸다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 10,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ④. Đối chiếu ① 문 앞에서 안내 표시를 들고 선다.　② 의자에 올라가 표시를 붙인다.　③ 복도 끝에서 표시를 바라본다.　④ 기존 표시를 모두 떼어 낸다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 11,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 손님에게 전화하여 주소를 확인한다.　② 상자에 주의 표시를 붙인다.　③ 그릇을 밖으로 꺼낸다.　④ 배달 상자를 새로 주문한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 12,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 돗자리를 밖에 펴서 말린다.　② 창고 안에 물을 뿌린다.　③ 수업을 다음 주로 미룬다.　④ 젖은 돗자리를 바로 나누어 준다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 13,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 모든 참가자는 가위와 풀을 사 와야 한다.　② 상자가 없으면 모임 장소에 들어올 수 없다.　③ 안내문은 모임을 시작하기 전에만 나누어 준다.　④ 상자가 없어도 작업 과정을 볼 수 있다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 오전 개관 시간은 바뀌지 않는다.　② 저녁 폐관 시간이 한 시간 늦어진다.　③ 다음 주부터 모든 강좌 참가비가 오른다.　④ 저녁 강좌의 내용이 모두 바뀐다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 14,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ④. Đối chiếu ① 오전 개관 시간은 바뀌지 않는다.　② 저녁 폐관 시간이 한 시간 늦어진다.　③ 다음 주부터 모든 강좌 참가비가 오른다.　④ 저녁 강좌의 내용이 모두 바뀐다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 15,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 표시 방향을 실제 도로 방향에 맞추었다.　② 도시는 모든 정류장을 폐쇄했다.　③ 글씨를 전보다 훨씬 작게 바꾸었다.　④ 승객이 반대쪽 정류장으로 가는 일이 늘었다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 16,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "나오는지 봅니다 là nghi vấn gián tiếp -는지 kết hợp 보다, nghĩa kiểm tra hiện tượng có xuất hiện không; chuẩn và trong phạm vi cấp 3–6, không phải -아/어 보다 dùng sai."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 16,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 사진만 있으면 원인을 반드시 확정할 수 있다고 한다.　② 어떤 상황에서든 같은 부품만 먼저 바꾼다.　③ 문제가 바로 나타나지 않으면 기록하지 말라고 한다.　④ 남자는 문제가 발생하는 상황을 먼저 묻는다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 16,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '반드시' ở phương án ①. Đối chiếu ① 사진만 있으면 원인을 반드시 확정할 수 있다고 한다.　② 어떤 상황에서든 같은 부품만 먼저 바꾼다.　③ 문제가 바로 나타나지 않으면 기록하지 말라고 한다.　④ 남자는 문제가 발생하는 상황을 먼저 묻는다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 농사로 바쁠 때에는 모든 학습 기회를 반드시 없애야 한다.　② 주민의 바쁜 시기에 맞춰 강좌의 길이와 내용을 조정해야 한다.　③ 주민의 사정과 관계없이 같은 강좌를 계속해야 한다.　④ 짧은 수업에서는 어떤 내용도 배울 수 없다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 17,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '반드시' ở phương án ①. Đối chiếu ① 농사로 바쁠 때에는 모든 학습 기회를 반드시 없애야 한다.　② 주민의 바쁜 시기에 맞춰 강좌의 길이와 내용을 조정해야 한다.　③ 주민의 사정과 관계없이 같은 강좌를 계속해야 한다.　④ 짧은 수업에서는 어떤 내용도 배울 수 없다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 18,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 수리하지 못한 경우에도 관리에 필요한 정보를 제공해야 한다.　② 고칠 수 없는 물건은 확인하지 않고 모두 버려야 한다.　③ 수리 여부와 관계없이 같은 부품을 나누어 줘야 한다.　④ 물건의 관리 방법은 이용자에게 알려 주지 말아야 한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 18,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ②. Đối chiếu ① 수리하지 못한 경우에도 관리에 필요한 정보를 제공해야 한다.　② 고칠 수 없는 물건은 확인하지 않고 모두 버려야 한다.　③ 수리 여부와 관계없이 같은 부품을 나누어 줘야 한다.　④ 물건의 관리 방법은 이용자에게 알려 주지 말아야 한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 19,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 안내 표시는 배경과 실제 조명 속에서도 구별되는지 확인해야 한다.　② 화살표는 커지면 어떤 배경에서도 항상 잘 보인다.　③ 복도의 조명은 안내 표시와 아무 관계가 없다.　④ 안내 표시는 벽의 무늬와 같은 색으로만 만들어야 한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 19,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '항상' ở phương án ②. Đối chiếu ① 안내 표시는 배경과 실제 조명 속에서도 구별되는지 확인해야 한다.　② 화살표는 커지면 어떤 배경에서도 항상 잘 보인다.　③ 복도의 조명은 안내 표시와 아무 관계가 없다.　④ 안내 표시는 벽의 무늬와 같은 색으로만 만들어야 한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 20,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 같은 상자에 넣으면 씨앗의 종류가 저절로 구별된다.　② 씨앗은 나중에 필요한 정보를 찾을 수 있도록 구별해 보관해야 한다.　③ 보관 중에는 씨앗 이름을 전부 지워야 한다.　④ 수확한 날짜는 어떤 경우에도 도움이 되지 않는다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 21,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 참가자의 재배 조건에 맞는 씨앗을 권해야 한다.　② 씨앗은 이름만 적으면 종류와 관계없이 나누어야 한다.　③ 모든 참가자는 같은 장소에서 식물을 키워야 한다.　④ 신청자가 늘면 행사를 무조건 취소해야 한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 21,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '무조건' ở phương án ④. Đối chiếu ① 참가자의 재배 조건에 맞는 씨앗을 권해야 한다.　② 씨앗은 이름만 적으면 종류와 관계없이 나누어야 한다.　③ 모든 참가자는 같은 장소에서 식물을 키워야 한다.　④ 신청자가 늘면 행사를 무조건 취소해야 한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 22,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 여자는 이미 모든 질문을 완성했다.　② 남자는 참가자의 환경을 묻는 질문을 준비하려고 한다.　③ 행사는 참가자의 이름을 받지 않기로 했다.　④ 남자는 모든 씨앗을 베란다에서 키우자고 했다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 22,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 23,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 새 주전자의 디자인을 제안하고 있다.　② 수리가 끝난 물건을 찾으며 관리 방법을 묻고 있다.　③ 제품을 도매로 주문하려고 협상하고 있다.　④ 수리점 직원에게 업무 시간을 줄이라고 요구한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 24,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 주전자의 물이 새던 연결 부분을 교체했다.　② 남자는 수리 완료 안내를 아직 받지 못했다.　③ 직원은 물을 항상 담아 두어야 한다고 했다.　④ 같은 문제는 한 달 뒤에만 접수할 수 있다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 24,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '항상' ở phương án ③. Đối chiếu ① 주전자의 물이 새던 연결 부분을 교체했다.　② 남자는 수리 완료 안내를 아직 받지 못했다.　③ 직원은 물을 항상 담아 두어야 한다고 했다.　④ 같은 문제는 한 달 뒤에만 접수할 수 있다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 24,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 25,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 전문가의 안전 확인 없이 어떤 작업도 직접 해야 한다.　② 물건을 빨리 버릴수록 모임의 목적에 가까워진다.　③ 수리 과정에 참여하면 물건을 확인하고 관리하는 방법도 배울 수 있다.　④ 제품의 종류와 관계없이 같은 방법만 쓰면 된다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 주인은 수리가 끝날 때까지 반드시 밖에서 기다린다.　② 지난 모임에서는 새 조명을 판매했다.　③ 위험한 작업은 전문가가 직접 한다.　④ 전문가는 배운 방법의 한계를 설명하지 않는다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '반드시' ở phương án ①. Đối chiếu ① 주인은 수리가 끝날 때까지 반드시 밖에서 기다린다.　② 지난 모임에서는 새 조명을 판매했다.　③ 위험한 작업은 전문가가 직접 한다.　④ 전문가는 배운 방법의 한계를 설명하지 않는다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 27,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 건물의 모든 방 이름을 바꾸자고 요구하기 위해　② 지도 인쇄 비용을 전부 이용자에게 받으려고　③ 안내실을 건물 밖으로 옮기도록 설득하려고　④ 지도 정보의 우선순위를 정하고 나누어 제시하자고 제안하기 위해. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 여자는 지도를 이미 전부 인쇄했다고 했다.　② 남자는 자세한 정보를 모두 없애자고 주장한다.　③ 지도는 직원의 출근 시간을 정하려고 만든다.　④ 남자는 자주 찾는 곳을 앞면에 크게 표시하자고 한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ②. Đối chiếu ① 여자는 지도를 이미 전부 인쇄했다고 했다.　② 남자는 자세한 정보를 모두 없애자고 주장한다.　③ 지도는 직원의 출근 시간을 정하려고 만든다.　④ 남자는 자주 찾는 곳을 앞면에 크게 표시하자고 한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 29,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "계신 판에는: 계신 là định ngữ kính ngữ của 계시다 bổ nghĩa danh từ 판 (tấm/bảng), không phải cấu trúc -ㄴ 판 chỉ tình thế. Câu nói về bản đồ nổi đang được sờ, tự nhiên và hợp TOPIK II."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 29,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 손으로 읽는 안내 지도를 만드는 사람　② 건물의 전기 요금을 계산하는 사람　③ 도로에서 차량 속도를 조사하는 사람　④ 전시장 입장권만 판매하는 사람. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "계신 판에는: 계신 là định ngữ kính ngữ của 계시다 bổ nghĩa danh từ 판 (tấm/bảng), không phải cấu trúc -ㄴ 판 chỉ tình thế. Câu nói về bản đồ nổi đang được sờ, tự nhiên và hợp TOPIK II."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 제작 중 이용자가 만져 보게 하여 의견을 듣는다.　② 남자는 모든 방을 빠짐없이 같은 크기로 표시한다.　③ 화면에서 좋게 보이면 손으로 확인할 필요가 없다고 한다.　④ 건물 구조가 바뀌어도 지도는 고치지 않는다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 매달 같은 인원만 배치하면 이용 기회는 언제나 같다.　② 문의가 많아져도 이용자가 오래 기다리는 것을 허용해야 한다.　③ 상담 기록은 인원 배치에 전혀 도움이 되지 않는다.　④ 이용 수요가 몰리는 시기에 맞추어 상담 자원을 조정해야 한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '전혀' ở phương án ③. Đối chiếu ① 매달 같은 인원만 배치하면 이용 기회는 언제나 같다.　② 문의가 많아져도 이용자가 오래 기다리는 것을 허용해야 한다.　③ 상담 기록은 인원 배치에 전혀 도움이 되지 않는다.　④ 이용 수요가 몰리는 시기에 맞추어 상담 자원을 조정해야 한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 31,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '언제나' ở phương án ①. Đối chiếu ① 매달 같은 인원만 배치하면 이용 기회는 언제나 같다.　② 문의가 많아져도 이용자가 오래 기다리는 것을 허용해야 한다.　③ 상담 기록은 인원 배치에 전혀 도움이 되지 않는다.　④ 이용 수요가 몰리는 시기에 맞추어 상담 자원을 조정해야 한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 여자의 말을 무시하고 새 직원 채용만 반복한다.　② 상대의 우려를 인정하면서 다른 조정 방법을 제안한다.　③ 근거 없이 상담 제도를 모두 없애자고 한다.　④ 자신의 의견이 틀렸다고 인정하고 논의를 끝낸다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 32,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ③. Đối chiếu ① 여자의 말을 무시하고 새 직원 채용만 반복한다.　② 상대의 우려를 인정하면서 다른 조정 방법을 제안한다.　③ 근거 없이 상담 제도를 모두 없애자고 한다.　④ 자신의 의견이 틀렸다고 인정하고 논의를 끝낸다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 33,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 씨앗을 저장할 때 확인하고 관리해야 하는 조건　② 꽃의 색깔에 따라 판매 가격을 정하는 방법　③ 같은 작물을 모든 계절에 수확하는 기술　④ 농기구를 빌려 주는 기관의 운영 시간. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 씨앗의 수확 시기는 기록할 필요가 없다.　② 씨앗은 물기가 많을수록 항상 오래 보관된다.　③ 시험해 심는 것은 보관 상태 확인에 도움이 되지 않는다.　④ 모든 씨앗을 같은 온도로 오래 말리는 것은 적절하지 않을 수 있다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '항상' ở phương án ②. Đối chiếu ① 씨앗의 수확 시기는 기록할 필요가 없다.　② 씨앗은 물기가 많을수록 항상 오래 보관된다.　③ 시험해 심는 것은 보관 상태 확인에 도움이 되지 않는다.　④ 모든 씨앗을 같은 온도로 오래 말리는 것은 적절하지 않을 수 있다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 35,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 도구를 모두 구입하라고 관객을 설득한다.　② 전시장에서 일어난 사고를 사과하고 있다.　③ 전시한 물건의 감정 가격을 발표하고 있다.　④ 생활 도구 전시의 구성과 관람 방법을 안내한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 35,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ①. Đối chiếu ① 도구를 모두 구입하라고 관객을 설득한다.　② 전시장에서 일어난 사고를 사과하고 있다.　③ 전시한 물건의 감정 가격을 발표하고 있다.　④ 생활 도구 전시의 구성과 관람 방법을 안내한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 36,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 원래 물건은 모두 마음대로 만져도 된다.　② 주민 경험 소개는 오늘 오전에 이미 끝났다.　③ 전시 의견은 다음 전시 준비에 사용하지 않는다.　④ 일부 도구의 복제품은 직접 들어 볼 수 있다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 36,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ①. Đối chiếu ① 원래 물건은 모두 마음대로 만져도 된다.　② 주민 경험 소개는 오늘 오전에 이미 끝났다.　③ 전시 의견은 다음 전시 준비에 사용하지 않는다.　④ 일부 도구의 복제품은 직접 들어 볼 수 있다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 36,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 37,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 한 번 안전 점검을 하면 다시 확인할 필요가 없다.　② 계절이 달라도 산책로의 조건은 항상 같다.　③ 산책로 관리는 계절에 따라 달라지는 이용 조건을 반영해야 한다.　④ 산책로에서는 주민의 경험을 기록하지 않아야 한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 37,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '항상' ở phương án ②. Đối chiếu ① 한 번 안전 점검을 하면 다시 확인할 필요가 없다.　② 계절이 달라도 산책로의 조건은 항상 같다.　③ 산책로 관리는 계절에 따라 달라지는 이용 조건을 반영해야 한다.　④ 산책로에서는 주민의 경험을 기록하지 않아야 한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 38,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 여름에는 물이 고이는 곳을 확인할 필요가 없다.　② 가을에는 떨어진 잎 때문에 계단 경계가 보이는지 확인해야 한다.　③ 겨울에 손상된 바닥은 봄에 살피지 않아도 된다.　④ 잎은 어떤 계절에도 건물을 가리지 않는다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 38,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 39,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 모든 기호를 글로 바꾸는 법이 확정되었다.　② 새 기호의 의미가 모든 사람에게 같다고 증명되었다.　③ 공공 기호를 사람들이 어떻게 이해하는지 조사했다는 이야기가 나왔다.　④ 화살표 사용이 모든 공공시설에서 금지되었다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 40,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 남자는 글만 쓰면 모든 문제가 해결된다고 했다.　② 조사자는 먼저 모든 답을 알려 준 뒤 뜻을 물었다.　③ 조사에서는 뜻을 말하게 한 뒤 실제 행동도 확인했다.　④ 기호를 안다고 말한 사람은 모두 같은 방향을 골랐다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 40,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ④. Đối chiếu ① 남자는 글만 쓰면 모든 문제가 해결된다고 했다.　② 조사자는 먼저 모든 답을 알려 준 뒤 뜻을 물었다.　③ 조사에서는 뜻을 말하게 한 뒤 실제 행동도 확인했다.　④ 기호를 안다고 말한 사람은 모두 같은 방향을 골랐다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 40,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 41,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 기계가 멈추면 언제나 가장 비싼 부품부터 바꾸어야 한다.　② 작동하지 않는다는 현상만으로 원인을 정확히 알 수 있다.　③ 기계의 이상은 안전을 지키며 기본 조건부터 순서대로 확인해야 한다.　④ 확인한 결과는 다음 작업에 도움이 되지 않는다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 41,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '언제나' ở phương án ①. Đối chiếu ① 기계가 멈추면 언제나 가장 비싼 부품부터 바꾸어야 한다.　② 작동하지 않는다는 현상만으로 원인을 정확히 알 수 있다.　③ 기계의 이상은 안전을 지키며 기본 조건부터 순서대로 확인해야 한다.　④ 확인한 결과는 다음 작업에 도움이 되지 않는다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 42,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 어떤 기계든 사용자가 바로 분해해 보아야 한다.　② 사용자가 할 점검과 전문가가 할 작업을 구분해야 한다.　③ 기본 확인을 생략하면 언제나 가장 빨리 고칠 수 있다.　④ 전원 연결은 고장 확인에서 제외해야 한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 42,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '언제나' ở phương án ③. Đối chiếu ① 어떤 기계든 사용자가 바로 분해해 보아야 한다.　② 사용자가 할 점검과 전문가가 할 작업을 구분해야 한다.　③ 기본 확인을 생략하면 언제나 가장 빨리 고칠 수 있다.　④ 전원 연결은 고장 확인에서 제외해야 한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 42,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 43,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 마을은 겨울이 되면 씨앗을 모두 버린다.　② 생활 기술은 언제나 같은 동작만 반복하는 지식이다.　③ 생활 기술을 기록할 때 동작뿐 아니라 판단 조건도 함께 담고 있다.　④ 청년들은 주민에게 질문하지 않고 이름만 기록했다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 43,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ①. Đối chiếu ① 마을은 겨울이 되면 씨앗을 모두 버린다.　② 생활 기술은 언제나 같은 동작만 반복하는 지식이다.　③ 생활 기술을 기록할 때 동작뿐 아니라 판단 조건도 함께 담고 있다.　④ 청년들은 주민에게 질문하지 않고 이름만 기록했다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 43,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '언제나' ở phương án ②. Đối chiếu ① 마을은 겨울이 되면 씨앗을 모두 버린다.　② 생활 기술은 언제나 같은 동작만 반복하는 지식이다.　③ 생활 기술을 기록할 때 동작뿐 아니라 판단 조건도 함께 담고 있다.　④ 청년들은 주민에게 질문하지 않고 이름만 기록했다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 44,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 영상에는 손의 움직임만 남기기로 했다.　② 기록팀은 계절이 바뀌면 다시 방문한다.　③ 주민은 날씨와 관계없이 같은 점만 확인한다고 했다.　④ 기록팀은 한 번 촬영한 뒤 방문을 중단했다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 45,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 문장만 짧으면 행동 순서는 고려하지 않아도 된다.　② 점검할 때에는 옆에서 모든 단계를 먼저 알려 주어야 한다.　③ 설명서는 이미 방법을 아는 사람만을 위해 써야 한다.　④ 처음 하는 사람에게 설명서만 보고 작업하게 하면 문제를 찾을 수 있다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 45,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 46,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 일반적인 생각의 한계를 지적하고 예를 들어 점검 방법을 설명한다.　② 과거 인물들의 생애를 시간 순서로 소개한다.　③ 통계 수치만 나열하고 결론을 말하지 않는다.　④ 서로 관계없는 사건을 비교하며 인물을 비난한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 47,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 전문가의 규격 확인은 필요 없다고 결론 내렸다.　② 주민들은 모두 같은 조건에서만 길을 걸었다.　③ 다른 의견은 어떤 이유인지 보지 않고 모두 버렸다.　④ 같은 정보의 표시를 다른 높이에도 두는 방법을 시험했다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 47,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ②,③. Đối chiếu ① 전문가의 규격 확인은 필요 없다고 결론 내렸다.　② 주민들은 모두 같은 조건에서만 길을 걸었다.　③ 다른 의견은 어떤 이유인지 보지 않고 모두 버렸다.　④ 같은 정보의 표시를 다른 높이에도 두는 방법을 시험했다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 47,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 48,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 전문가를 무시하며 주민의 모든 의견이 항상 옳다고 단정한다.　② 활동의 문제를 숨기려고 질문에 대답하지 않는다.　③ 다른 조건의 주민이 참여하는 것을 반대한다.　④ 참여의 역할을 설명하며 전문적 점검과 보완 관계를 강조한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 48,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '항상' ở phương án ①. Đối chiếu ① 전문가를 무시하며 주민의 모든 의견이 항상 옳다고 단정한다.　② 활동의 문제를 숨기려고 질문에 대답하지 않는다.　③ 다른 조건의 주민이 참여하는 것을 반대한다.　④ 참여의 역할을 설명하며 전문적 점검과 보완 관계를 강조한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 주민의 설명은 달력 해석에 사용할 수 없다.　② 남자는 옛 달력의 모든 날짜가 부정확하다고 주장한다.　③ 어떤 작업에서는 날짜보다 흙의 상태가 판단 기준이었을 수 있다.　④ 과거에는 날짜를 나누는 방식과 생활이 관계없었다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị đánh dấu là câu lệnh chuẩn '들은 내용과 같은 것을 고르십시오.', không phải nội dung bài đọc có bản quyền. Cần giữ nguyên lệnh theo quy định, không diễn đạt lại chỉ vì trùng giáo trình."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã xét nghĩa: ① 옛 달력의 날짜는 모두 잘못되었다고 단정한다.　② 주민의 경험은 기록 해석에서 전부 빼야 한다고 주장한다.　③ 옛 기록을 오늘의 기준으로만 읽지 말고 당시 생활 조건도 확인하라고 권한다.　④ 날짜 숫자만으로 과거 생활을 완벽히 알 수 있다고 확신한다.. Đáp án khai báo khớp đoạn nghe; ba lựa chọn còn lại đổi dữ kiện, hành động hoặc trái lập luận nên không có đáp án thứ hai. Cùng nhãn chiến lược không tạo lỗi nghĩa; chất lượng nhiễu chỉ là góp ý mềm theo hiệu chỉnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 50,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "[Nghe] từ tuyệt đối '모두' ở phương án ①. Đối chiếu ① 옛 달력의 날짜는 모두 잘못되었다고 단정한다.　② 주민의 경험은 기록 해석에서 전부 빼야 한다고 주장한다.　③ 옛 기록을 오늘의 기준으로만 읽지 말고 당시 생활 조건도 확인하라고 권한다.　④ 날짜 숫자만으로 과거 생활을 완벽히 알 수 있다고 확신한다.: phương án chứa từ tuyệt đối sai vì trái nội dung cụ thể của đoạn nghe, không chỉ vì có từ ấy. Đáp án vẫn duy nhất; ghi nhận dấu hiệu nhiễu dễ loại, không buộc thay một từ riêng lẻ."
+    }
+  ],
+  "ket_luan": "không đạt"
+}

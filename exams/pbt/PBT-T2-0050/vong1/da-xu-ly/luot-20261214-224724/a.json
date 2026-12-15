@@ -1,0 +1,40 @@
+{
+  "da_kiem": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54],
+  "loi": [
+    {"ma_muc":"A7","cau":4,"muc":"GHI CHÚ","mo_ta":"Đáp án ① ‘같은 길이의 나무로 바꿀게요’ nhấn chiều dài trong khi lời khuyên nhấn độ dày. Vẫn hiểu được là chọn thanh dày bên cạnh có cùng chiều dài; không có đáp án thứ hai.","sua":"Có thể viết ‘그럼 옆에 있는 두꺼운 나무로 바꿀게요.’ để đáp trực tiếp hơn; không bắt buộc."},
+    {"ma_muc":"A7","cau":29,"muc":"GHI CHÚ","mo_ta":"‘버튼을 누르면 건너도 된다는 신호를 보냅니다’ nén quan hệ giữa nút và tín hiệu. Câu sau xác định thời gian chờ nên không làm sai đáp án.","sua":"Có thể diễn đạt rõ ‘버튼을 누르면 잠시 뒤 보행 신호가 바뀝니다.’; không bắt buộc."},
+    {"ma_muc":"A7","cau":45,"muc":"GHI CHÚ","mo_ta":"Phương án ③ ‘깊이 변한 부분’ kém tự nhiên hơn cách gọi vết mòn trong đoạn nghe, nhưng vẫn hiểu và là đáp án duy nhất.","sua":"Có thể đổi thành ‘물이 흐르는 길과 깊게 닳은 부분이 겹친 계단이 있었다.’; không bắt buộc."}
+  ],
+  "quyet_dinh": [
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"맞춰 ở câu 16,18,25 là động từ thông dụng nhưng ba quan hệ khác nhau: tay–cán dao, lượng hàng–khung, nguyên liệu–không gian. Không có cụm đáp án tái dùng hay câu trước cung cấp đáp án câu sau."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"물건 ở câu 13,23,24 là danh từ chung cho đồ thuê và đồ đổi. Câu 23–24 dùng chung hội thoại đúng cấu trúc; vẫn đo hành vi đổi hàng và lời hẹn gọi điện khác nhau, không lấy riêng từ này để chọn được đáp án."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"재료 ở câu 20,25,43 lần lượt chỉ giấy thừa, thực phẩm bảo quản và sợi thực vật. Nội dung và thao tác đo khác nhau; lặp danh từ không phải lặp đơn vị kiến thức hay lộ đáp án."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"크기 ở câu 16,20,26 nói kích cỡ tay/cán dao, giấy và ngăn tủ. Mỗi đáp án cần dữ kiện riêng, không có liên kết làm lộ câu khác."},
+    {"ma_muc":"B4","cau":null,"quyet_dinh":"chấp nhận","ly_do":"Đã đối chiếu thêm đoạn 86,87,101: 시간 lần lượt là thời gian tra cứu, thời lượng tín hiệu và thời điểm chụp. Từ chỉ thời gian thông dụng không tạo trùng nội dung hoặc suy đáp án chéo."},
+    {"ma_muc":"D5","cau":3,"quyet_dinh":"chấp nhận","ly_do":"Ba đồ thị sai đổi các cặp số khác nhau, đều đối chiếu bác bỏ được bằng 40/30/20/10 trong lời nghe. Không có phương án đúng thứ hai; sự đa dạng nhãn nhiễu là mục mềm."},
+    {"ma_muc":"D6","cau":22,"quyet_dinh":"chấp nhận","ly_do":"모두 trong đáp án ② là lượng từ được lời nữ xác nhận nguyên văn ‘지난번에 쓰던 것은 모두 높이가 같은데’. Bỏ từ sẽ làm mất độ chính xác; không thể chỉ dùng dấu hiệu tuyệt đối để suy đúng thay việc nghe."},
+    {"ma_muc":"J3","cau":22,"quyet_dinh":"chấp nhận","ly_do":"‘들은 내용과 같은 것을 고르십시오.’ là câu lệnh chuẩn bắt buộc giữ nguyên, không phải sao chép ngữ liệu hội thoại về 받침대."},
+    {"ma_muc":"J3","cau":24,"quyet_dinh":"chấp nhận","ly_do":"Trùng đúng câu lệnh chuẩn 들은 내용과 같은 것을 고르십시오.; hội thoại đổi đồ bị rò nước là ngữ liệu riêng. Không đổi câu lệnh."},
+    {"ma_muc":"J3","cau":26,"quyet_dinh":"chấp nhận","ly_do":"Phần bị đánh dấu là câu lệnh chuẩn, không phải đoạn ngữ liệu về ngăn tủ đông. Giữ nguyên theo quy định câu lệnh."},
+    {"ma_muc":"J3","cau":28,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh kiểm nội dung nghe đúng mẫu đề, không chứng minh sao chép hội thoại điều chỉnh gương. Không cần sửa."},
+    {"ma_muc":"J3","cau":30,"quyet_dinh":"chấp nhận","ly_do":"Chỉ trùng câu lệnh chung, còn đoạn kiểm tra nút tín hiệu và phương án là nội dung cần nghe cụ thể. Câu lệnh phải giữ nguyên."},
+    {"ma_muc":"B5","cau":32,"quyet_dinh":"chấp nhận","ly_do":"끝내려 한다 dùng -(으)려 하다 diễn đạt ý định, tự nhiên và phù hợp TOPIK II. Phương án này sai do nam tiếp tục nêu giải pháp, không do cấu trúc ngữ pháp."},
+    {"ma_muc":"J3","cau":34,"quyet_dinh":"chấp nhận","ly_do":"Chuỗi trùng chỉ là câu lệnh chuẩn; ngữ liệu giải thích sương mù thung lũng không bị chứng minh sao chép. Giữ câu lệnh."},
+    {"ma_muc":"B5","cau":35,"quyet_dinh":"chấp nhận","ly_do":"열람하려는 분 là mệnh đề định ngữ -(으)려는 chỉ người có ý định xem tài liệu; 분 kính trọng người sử dụng đúng ngữ cảnh phát biểu, trong cấp 3–6."},
+    {"ma_muc":"B5","cau":36,"quyet_dinh":"chấp nhận","ly_do":"Trong đoạn chung 35–36, 열람하려는 분 dùng -(으)려는 bổ nghĩa cho 분 đúng ngữ pháp và lịch sự; không vượt TOPIK II."},
+    {"ma_muc":"J3","cau":36,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh 들은 내용과 같은 것을 고르십시오. là thành phần chuẩn, không phải nội dung bài phát biểu bảo quản tài liệu cần thay."},
+    {"ma_muc":"B5","cau":37,"quyet_dinh":"chấp nhận","ly_do":"반복하게 두는 것이 아니라 dùng -게 두다 chỉ để mặc hành động tiếp diễn, được phủ định rồi đối chiếu với hướng dẫn sửa tiêu chí. Tự nhiên, đúng ngữ pháp và hợp TOPIK II."},
+    {"ma_muc":"B5","cau":38,"quyet_dinh":"chấp nhận","ly_do":"-게 두다 trong đoạn chung có nghĩa để mặc lặp lại lỗi; đó là điều chuyên gia bác bỏ. Cách ghép định ngữ 두는 것 và 아니라 rõ, không ngoài trần cấp 6."},
+    {"ma_muc":"J3","cau":38,"quyet_dinh":"chấp nhận","ly_do":"Hệ thống chỉ phát hiện câu lệnh chuẩn kiểm nội dung, không phải lời chuyên gia về học từ lỗi. Không diễn đạt lại câu lệnh bắt buộc."},
+    {"ma_muc":"J3","cau":40,"quyet_dinh":"chấp nhận","ly_do":"Câu trùng là câu lệnh chung; nội dung giấy xác nhận quyền và thời điểm nộp tệp vẫn độc lập. Giữ mẫu lệnh."},
+    {"ma_muc":"J3","cau":42,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh chuẩn không phải sao chép đoạn giảng về luồng khí trong hang động. Giữ nguyên."},
+    {"ma_muc":"D6","cau":44,"quyet_dinh":"chấp nhận","ly_do":"모두 마친 다음에 처음 확인한다 ở ③ sai vì nghệ nhân kiểm độ dày ngay trong lúc làm. 모두 xác định mốc hoàn tất, không phải bẫy tuyệt đối vô căn cứ; dù bỏ từ thì phương án vẫn sai theo dữ kiện."},
+    {"ma_muc":"J3","cau":45,"quyet_dinh":"chấp nhận","ly_do":"Câu lệnh 들은 내용과 같은 것을 고르십시오. là dạng chuẩn, không phải đoạn ngữ liệu vết mòn cầu thang. Không cần sửa câu lệnh."},
+    {"ma_muc":"J3","cau":47,"quyet_dinh":"chấp nhận","ly_do":"Trùng câu lệnh nghe chuẩn, không chứng minh sao chép hội thoại về bản khắc ngược. Nội dung phương án cần căn cứ riêng."},
+    {"ma_muc":"B5","cau":48,"quyet_dinh":"chấp nhận","ly_do":"지키려 한다 là -(으)려 하다 diễn đạt ý định giữ nguyên tắc, kết hợp 개선하되 tự nhiên và trong khả năng TOPIK II cấp 3–6."},
+    {"ma_muc":"B5","cau":49,"quyet_dinh":"chấp nhận","ly_do":"되지 않느냐는 것이지요 là dẫn gián tiếp câu hỏi tu từ -느냐는 것, giải thích quan điểm vừa nêu của một số người. Đúng ngữ pháp văn nói thuyết trình và không vượt cấp 6."},
+    {"ma_muc":"J3","cau":49,"quyet_dinh":"chấp nhận","ly_do":"Phần trùng chỉ là câu lệnh chuẩn; đoạn về đất bảo vệ quanh di tích không bị chứng minh sao chép. Không đổi câu lệnh."},
+    {"ma_muc":"B5","cau":50,"quyet_dinh":"chấp nhận","ly_do":"않느냐는 것이지요 trong đoạn chung trích lại phản biện ‘chỉ bảo vệ trong ranh giới có được không’; mẫu nghi vấn gián tiếp + 것 dùng chuẩn, phù hợp TOPIK II."}
+  ],
+  "ket_luan": "đạt"
+}

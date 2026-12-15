@@ -1,0 +1,32 @@
+{
+  "part": "doc-b",
+  "da_soan": {"exam": "PBT-T2-0068", "cau": "80-104", "so_cau": 25, "file": "exams/pbt/PBT-T2-0068/parts/doc-b.md"},
+  "checks": {
+    "tung_nhom": "Đã chạy runner part-check ngay sau từng nhóm 80-81, 82-85, 86-88, 89-92, 93-95, 96-97, 98-99, 100-101, 102-104; sửa lỗi trước nhóm tiếp theo.",
+    "final": "Runner part-check PBT-T2-0068 doc-b --final lần cuối: exit 0; cấu trúc 0 lỗi, 14 ghi chú từ ngoài kho trong hạn mức; grammar 0 CHẶN, 0 CẢNH BÁO; kiểm mơ hồ không có lỗi chắc chắn.",
+    "j1": "0 cặp nghi ngờ, ngưỡng 0.45, so với 60 đề trong sổ gồm 3 đề đang soạn song song.",
+    "da_dung": "b1_da_dung.py kiem PBT-T2-0068 doc-b: 25 câu, không có đáp án trùng từ hai đề trở lên cùng nhóm.",
+    "do_dai": "Đã chỉnh toàn bộ đoạn đúng cả giới hạn design-guide và khoảng mục tiêu khung; lần final không còn ghi chú lệch độ dài/mức khó.",
+    "a11": "Giữ nguyên câu lệnh chuẩn; nhóm 96-104 giữ số thật 42-50 trong câu lệnh và số phẳng trong tiêu đề câu.",
+    "a5_d6": "Đã tự rà chủ ngữ, trợ từ, thì quá khứ trong tiểu thuyết; các nhiễu sai do chi tiết hoặc logic, không dựa vào từ tuyệt đối.",
+    "tu_giai": {
+      "93": "㉢: sau trường hợp thành ống không có khe, trước 이렇게 빠져나간 물. ㉠ thiếu tiền ngữ đối chiếu; ㉡ nối sai đối chiếu; ㉣ đặt nguyên nhân sau hệ quả. Đã thay quan이 잘 막혀 bằng 관의 옆면에 틈이 없으면 để không hiểu thành tắc ống.",
+      "94": "㉢: sau dựng hai cột, trước 이 가로대. ㉠ chưa có cột; ㉡ chưa dựng xong cột; ㉣ đại từ chỉ thanh ngang xuất hiện trước câu giới thiệu thanh.",
+      "95": "㉡: sau thực밥 xuất hiện như trang trí, trước 이 반전. Các vị trí khác thiếu tiền ngữ 실밥 hoặc đặt phản chuyển sau lời diễn giải. Nguồn là phê bình truyện hư cấu.",
+      "dien": "82 hành động do hình tay nắm gợi ra; 83 xét khoảng cách thoải mái của đối phương; 84 chờ đủ nước; 85 vị trí ký hiệu; 98 duy trì mục tiêu qua đường thay thế; 103 xét vai trò xã hội ngoài thu nhập. Đã thử cả ba nhiễu từng câu, lý do cụ thể trong Nhiễu."
+    },
+    "tu_ngoai_kho": {
+      "80": ["낡다"], "81": ["뱃길"], "82": ["잡아당기다", "튀어나오다"], "84": ["단단", "틔우다"], "86": ["깔다"], "87": ["기울기", "흐트러지다"], "88": ["뚜껑", "몸체"], "89": ["몰아주다"], "90": ["풀어내다"], "92": ["공들이다", "반박"], "93": ["물줄기", "물탱크"], "94": ["당기다", "뼈대", "천막"], "95": ["단단", "단서", "실밥"], "96": ["그곳", "그제야", "끌어내다", "더듬다", "시리다", "은빛", "입가", "재촉", "쪼그리다", "팔찌"]
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "주민 이불 수선 모임 시작", "81": "배로 섬을 찾는 도서 차량", "82": "손잡이 모양과 행동 유도", "83": "대화 거리의 개인차", "84": "씨앗 껍질과 발아 시점", "85": "안내 기호가 놓인 위치", "86": "돌 우물의 물 유입 통로", "87": "선풍기 날개의 각도", "88": "습도와 나무 상자의 틈", "89": "환경 변화에 따른 규칙 조정", "90": "남에게 설명하며 이해 확인", "91": "알려지지 않은 직업의 기능 보존", "92": "노력과 지적을 구분하고 타당성 확인", "93": "관의 누수와 끝 물줄기", "94": "천막의 기둥과 가로대 조립", "95": "소설 속 작은 묘사의 복선 기능", "96-97": "어머니의 잃어버린 팔찌를 되찾은 아들", "98-99": "목표를 지키기 위한 실행 가능한 대안", "100-101": "자격증 숫자 중심 평가 비판", "102-104": "직장 밖 이웃 만남 공간의 공적 보존"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn, chưa thay giải mù hoặc reviewer độc lập; chưa evals, tạo media, PDF, upload hoặc Telegram.",
+    "Từ ngoài kho liệt kê theo máy, đều trong hạn mức đoạn và không nằm trong phương án; chưa tra từ điển/gán cấp riêng cho từng từ, cần reviewer xác nhận mức thông dụng.",
+    "J1 không phát hiện nghi ngờ ở ngưỡng 0.45, không chứng minh tuyệt đối không trùng ý.",
+    "Không tạo hoặc sửa de-nhap.md, khung.tsv hay file phần khác."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "exam": "PBT-T2-0073",
+  "detected_at": "2026-12-13T09:32:37.746+07:00",
+  "reviewer": "root_premerge_only",
+  "question": [
+    31,
+    32
+  ],
+  "overlap": {
+    "prior_exam": "PBT-T2-0071",
+    "prior_questions": [
+      102,
+      103,
+      104
+    ],
+    "principle": "Preservinglanguagebyrealcommunityuseopportunitiesratherthanrecordingsalone"
+  },
+  "action": "Actualoriginalauthor4ad8b84f844acompletedrewrite31–32towardconsent/usescope;reportchecks0errors0J1andpreserved31③32①;Nghe50receiptvalidationPASS",
+  "author_report": "parts/nghe-b-report.json",
+  "resolved_at": "2026-12-13T09:45:00.774+07:00"
+}

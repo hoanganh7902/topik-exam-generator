@@ -1,0 +1,45 @@
+{
+  "part": "nghe-a",
+  "da_soan": "30 câu phẳng 1–30; chỉ nội dung trong parts/nghe-a.md",
+  "checks": {
+    "tung_nhom": "Đã chạy scheduled_runner.py part-check ngay sau từng nhóm 1–3, 4–8, 9–12, 13–16, 17–20, 21–22, 23–24, 25–26, 27–28, 29–30; sửa lỗi rồi kiểm lại trước nhóm kế tiếp.",
+    "final": "part-check PBT-T2-0057 nghe-a --final: exit 0; cấu trúc 0 lỗi, 19 ghi chú từ ngoài kho trong lời nghe nhưng trong hạn mức; không có từ ngoài kho ở phương án; J1 không có cặp nghi ngờ khi so 49 đề, gồm 3 đề đang soạn song song.",
+    "do_dai": "Đã điều chỉnh để đúng khoảng do_dai_muc_tieu của khung, bao gồm 17 dài, 21–22 vừa, 23–24 vừa, 25–26 vừa, 27–28 dài, 29–30 dài. Lần final không có ghi chú lệch khoảng độ dài.",
+    "grammar": "0 CHẶN; 2 CẢNH BÁO cùng đoạn chung 21–22: 가져다 놓아, cấu trúc tự nhiên chuyển vật rồi đặt xuống; giữ nguyên vì không sai ngữ pháp.",
+    "tu_giai": "Tự đối chiếu từng phương án với lời nghe; căn cứ đúng duy nhất và ba lý do sai ghi tại Nhiễu. Câu 4–8 có lượt trống ngoài VOICE; mọi VOICE/HÌNH có fence riêng; cặp nghe chung ghi đủ khoảng.",
+    "tu_ngoai_kho": ["이쪽", "시디", "당기다", "공구", "장부", "잠금장치", "빈터", "커튼", "믹서", "폴더", "방석", "찍히다", "버티다", "살아남다", "그거", "승강기"]
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "Cùng chuyển tấm gỗ về phía tường",
+    "2": "Gấp ô bên ngoài cửa",
+    "3": "Thống kê bốn loại vật thất lạc ở thể dục quán",
+    "4": "Cảm ơn khi được chỉ đường đến quận sở",
+    "5": "Hẹn trả đĩa nhạc ngày mai",
+    "6": "Nhờ giữ chỗ trong lúc đi uống nước",
+    "7": "Tiếc vì lỡ buổi dã ngoại",
+    "8": "Đổi giờ gặp sớm hơn",
+    "9": "Người nữ đi mua băng dính",
+    "10": "Người nữ về phòng lấy áo khoác",
+    "11": "Người nữ ghi tên vào sổ trả dụng cụ",
+    "12": "Người nữ đếm số hộp trong kho",
+    "13": "Hội thoại đổi khóa cửa",
+    "14": "Thông báo sửa bề mặt sân và lối vào",
+    "15": "Tin sửa bãi đỗ xe tại hội quán",
+    "16": "Phỏng vấn thợ làm rèm chọn vải theo ánh nắng",
+    "17": "Ghi lại cả khoản chi nhỏ",
+    "18": "Đọc hướng dẫn trước khi vệ sinh thiết bị",
+    "19": "Tập phát biểu trước người nghe",
+    "20": "Phỏng vấn về chia sẻ tài liệu chung",
+    "21–22": "Bố trí góc kể chuyện cho trẻ tự do di chuyển",
+    "23–24": "Hỏi thủ tục nộp ảnh dự thi trực tuyến",
+    "25–26": "Phỏng vấn nghiên cứu trồng cây trên đất cát bằng cây bản địa",
+    "27–28": "Thuyết phục đổi nhãn đồ trong kho để người mới dễ tìm",
+    "29–30": "Phỏng vấn người kiểm trạng thái thang máy qua tiếng động"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn; chưa có evals giải mù hoặc reviewer.",
+    "Chưa tạo hoặc kiểm trực quan media, PDF; chưa nghe audio; chưa upload hoặc Telegram.",
+    "Nhiễu J của câu đồ thị 3 đều thuộc J5 theo bản chất dạng đo, nhưng sai ba tập số liệu khác nhau."
+  ]
+}

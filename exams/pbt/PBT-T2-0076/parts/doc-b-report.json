@@ -1,0 +1,515 @@
+{
+  "part": "doc-b",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "run_time": "2026-12-15T00:31:35.449073+00:00",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0076 doc-b",
+    "nhom_da_kiem": [
+      "80-81",
+      "82-85",
+      "86-88",
+      "89-92",
+      "93-95",
+      "96-97",
+      "98-99",
+      "100-101",
+      "102-104"
+    ],
+    "cau_truc": "0 lỗi ở từng nhóm và --final; đáp án/mức khó theo khung.tsv; độ dài đo bằng kiểm máy",
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 5,
+      "xu_ly": [
+        "89: 을수록 + 하던 là nối so sánh mức độ với mệnh đề, không phải mẫu ngữ pháp lạ.",
+        "96-97: 은+자 trong 묻은 자 là định ngữ bổ nghĩa cho danh từ 자 (thước); không phải danh từ phụ thuộc chỉ người.",
+        "100-101: 는+쪽 trong 제공하는 쪽 là định ngữ + danh từ chỉ bên cung cấp, cách dùng thông thường."
+      ]
+    },
+    "mo_ho": "0 lỗi cấu trúc; tự thử cả 4 vị trí từng câu 93-95; câu 95 siết tiền ngữ 이 생략 sau khi thử lại",
+    "J1": {
+      "nguong": 0.45,
+      "so_de_so_sanh": 75,
+      "cap_nghi_ngo": 0
+    },
+    "vocab": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "luu_y": "Chỉ trích mục từ/nghĩa/cấp/link, không đọc ví dụ. Cấp KRDICT chỉ tham khảo, không xác nhận exact TOPIK 1–6.",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "가로막히다",
+          "id": "14916",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "앞이 막혀 통하거나 지나지 못하게 되다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "bị chắn ngang, bị chặn ngang",
+                  "giai_nghia": "Phía trước bị chặn nên không thông hay qua được."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14916"
+        },
+        {
+          "tu_tieng_Han": "광원",
+          "id": "30800",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "해, 별, 전구처럼 스스로 빛을 내는 물체.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "nguồn sáng",
+                  "giai_nghia": "Vật thể tự phát ra ánh sáng như bóng đèn điện, sao, mặt trời."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30800"
+        },
+        {
+          "tu_tieng_Han": "나란히",
+          "id": "16302",
+          "trinh_do_KRDICT": "중급",
+          "nghia_da_chon": [
+            {
+              "id": "3",
+              "nghia_tieng_Han": "둘 이상이 함께.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "song hành",
+                  "giai_nghia": "Cùng với nhau từ hai trở lên."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302"
+        },
+        {
+          "tu_tieng_Han": "나루터",
+          "id": "39421",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "강이나 개천, 좁은 바닷길을 건너는 배가 출발하고 도착하는 자리와 그 주변 공간.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "khuôn viên bến đò, khuôn viên bến phà, khuôn viên bến tàu ",
+                  "giai_nghia": "Không gian xung quanh và vị trí mà tàu thuyền qua sông, suối hay đường biển hẹp xuất phát và cập bến. "
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=39421"
+        },
+        {
+          "tu_tieng_Han": "낡다",
+          "id": "36846",
+          "trinh_do_KRDICT": "중급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "물건이 오래되어 허름하다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "cũ",
+                  "giai_nghia": "Đồ vật lâu ngày sờn."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846"
+        },
+        {
+          "tu_tieng_Han": "냉각",
+          "id": "20356",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "식어서 차게 됨. 또는 식혀서 차게 함.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "sự làm lạnh, sự đông lạnh",
+                  "giai_nghia": "Việc làm nguội và làm lạnh. Hoặc là việc làm nguội và đông đá."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=20356"
+        },
+        {
+          "tu_tieng_Han": "덮다",
+          "id": "67468",
+          "trinh_do_KRDICT": "중급",
+          "nghia_da_chon": [
+            {
+              "id": "4",
+              "nghia_tieng_Han": "펼쳐져 있는 책 등을 닫다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "gập lại",
+                  "giai_nghia": "Đóng cuốn sách đang mở lại."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468"
+        },
+        {
+          "tu_tieng_Han": "되풀이",
+          "id": "48236",
+          "trinh_do_KRDICT": "중급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "같은 말이나 일을 자꾸 반복함. 또는 같은 일이 자꾸 일어남.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "(sự) lặp lại",
+                  "giai_nghia": "Việc cứ lặp lại lời nói hay việc giống nhau. Hoặc cùng một việc cứ xảy ra."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48236"
+        },
+        {
+          "tu_tieng_Han": "두드리다",
+          "id": "67476",
+          "trinh_do_KRDICT": "중급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "소리가 나도록 잇따라 치거나 때리다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "gõ",
+                  "giai_nghia": "Đập hoặc đánh liên hồi để phát ra tiếng."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476"
+        },
+        {
+          "tu_tieng_Han": "뒤따르다",
+          "id": "14991",
+          "trinh_do_KRDICT": "중급",
+          "nghia_da_chon": [
+            {
+              "id": "2",
+              "nghia_tieng_Han": "어떤 일에 따른 결과로 나오다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "theo sau",
+                  "giai_nghia": "Kết quả xuất hiện theo sau việc nào đó."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14991"
+        },
+        {
+          "tu_tieng_Han": "맷돌",
+          "id": "55115",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "둥글넓적한 두 돌 사이에 곡식을 넣고 손잡이를 돌려서 곡식을 가는 데 쓰는 기구.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "chiếc cối xay, chiếc cối đá",
+                  "giai_nghia": "Dụng cụ dùng để xay ngũ cốc bằng cách cho ngũ cốc vào giữa hai mặt đá tròn và phẳng, rồi nắm tay cầm quay vòng."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55115"
+        },
+        {
+          "tu_tieng_Han": "물방울",
+          "id": "56309",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "작고 동글동글한 물의 덩어리.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "giọt nước, hạt nước",
+                  "giai_nghia": "Giọt nước nhỏ và tròn tròn."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56309"
+        },
+        {
+          "tu_tieng_Han": "반듯하다",
+          "id": "56877",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "비뚤어지거나 굽거나 흐트러지지 않고 바르다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "thẳng, ngay ngắn",
+                  "giai_nghia": "Ngay thẳng không lộn xộn hay cong quẹo hoặc ngã nghiêng."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56877"
+        },
+        {
+          "tu_tieng_Han": "버티다",
+          "id": "14497",
+          "trinh_do_KRDICT": "중급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "오래 참고 견디다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "chịu đựng",
+                  "giai_nghia": "Kiên trì và chịu đựng lâu dài."
+                }
+              ]
+            },
+            {
+              "id": "7",
+              "nghia_tieng_Han": "자기의 주장을 굽히지 않다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "kiên cố, kiên trì",
+                  "giai_nghia": "Không chịu khuất phục chủ trương của mình."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497"
+        },
+        {
+          "tu_tieng_Han": "얕다",
+          "id": "14329",
+          "trinh_do_KRDICT": "초급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "위에서 밑바닥까지 또는 겉에서 속까지의 거리가 짧다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "cạn, nông",
+                  "giai_nghia": "Khoảng cách từ trên xuống dưới đáy hay từ ngoài vào trong ngắn."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14329"
+        },
+        {
+          "tu_tieng_Han": "얼어붙다",
+          "id": "67325",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "액체나 물기가 있는 물체가 찬 기운으로 인해 얼어서 단단히 들러붙다.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "đóng băng",
+                  "giai_nghia": "Vật thể có hơi nước hoặc chất lỏng đóng đá và bám chặt vào do khí lạnh."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67325"
+        },
+        {
+          "tu_tieng_Han": "원문",
+          "id": "69804",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "다른 곳에 옮겨 적거나 다른 나라 말로 바꾸거나 고치고 다듬은 글이 아닌 원래의 글.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "nguyên văn, bản gốc",
+                  "giai_nghia": "Đoạn văn nguyên bản không phải là đoạn văn đã được chỉnh sửa hoặc thay đổi sang một ngôn ngữ khác hay được sao chép lại từ một nơi khác."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69804"
+        },
+        {
+          "tu_tieng_Han": "이곳",
+          "id": "71130",
+          "trinh_do_KRDICT": "초급",
+          "nghia_da_chon": [
+            {
+              "id": "2",
+              "nghia_tieng_Han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "nơi này",
+                  "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130"
+        },
+        {
+          "tu_tieng_Han": "징후",
+          "id": "77747",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "어떤 일이 일어났거나 일어날 것을 나타내는 현상.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "triệu chứng, dấu hiệu",
+                  "giai_nghia": "Hiện tượng thể hiện việc điều nào đó đã xảy ra hoặc sẽ xảy ra."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77747"
+        },
+        {
+          "tu_tieng_Han": "친밀",
+          "id": "81339",
+          "trinh_do_KRDICT": "고급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "사이가 매우 친하고 가까움.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "sự thân mật",
+                  "giai_nghia": "Sự rất gần gũi và thân nhau."
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81339"
+        },
+        {
+          "tu_tieng_Han": "카펫",
+          "id": "81004",
+          "trinh_do_KRDICT": "중급",
+          "nghia_da_chon": [
+            {
+              "id": "1",
+              "nghia_tieng_Han": "양털 등의 털로 겉면에 보푸라기가 일게 짠 두꺼운 모직물.",
+              "nghia_tieng_Viet": [
+                {
+                  "tu_tuong_duong": "thảm",
+                  "giai_nghia": "Đồ len dày được đan bằng lông như lông cừu với bề mặt có lông dựng lên. "
+                }
+              ]
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81004"
+        }
+      ],
+      "chuan_hoa": {
+        "반듯": "반듯하다, id 56877, nghĩa 1; dạng 반듯한 bổ nghĩa 바닥",
+        "버티다": "câu 89 nghĩa 1; câu 98 nghĩa 7 trong phân biệt kiên định và cố chấp"
+      },
+      "chua_xac_minh_exact": [
+        {
+          "tu": "윗글",
+          "cau": [
+            97,
+            99,
+            100,
+            101,
+            104
+          ],
+          "ly_do": "Không có mục từ exact trong JSONL. Đây là từ nằm trong câu lệnh chuẩn bắt buộc; giữ nguyên, không tự gán cấp."
+        },
+        {
+          "tu": "윗",
+          "cau": [
+            102
+          ],
+          "ly_do": "Tách từ máy từ 윗글을; không có exact entry. Không coi là xác minh exact bằng mục 위 khác dạng."
+        }
+      ],
+      "da_thay": [
+        {
+          "cu": "양탄자",
+          "moi": "카펫",
+          "ly_do": "Không có bằng chứng exact 양탄자 trong JSONL; dùng 카펫 có mục từ/nghĩa được xác minh, vẫn trong hạn mức ngoài kho."
+        }
+      ]
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "phục hồi bến đò nối hai làng",
+    "81": "mở phòng nghe nhạc",
+    "82": "ví dụ trái ngược giúp tìm phạm vi lý giải",
+    "83": "đọc tỷ lệ cùng quy mô ban đầu",
+    "84": "học qua sai lệch dự báo và kết quả",
+    "85": "vị trí đúng lúc của lời nhắc",
+    "86": "mực trên các loại giấy",
+    "87": "thảm hấp thụ âm thanh",
+    "88": "rãnh bên trong cối xay",
+    "89": "biết dừng theo giá trị hiện tại",
+    "90": "tôn trọng vùng riêng tư trong quan hệ thân thiết",
+    "91": "ghi chép đối chiếu ký ức và phán đoán",
+    "92": "nhờ giúp đúng phần thiếu",
+    "93": "sự hình thành sương giá",
+    "94": "hai nguồn sáng tạo bóng",
+    "95": "bài phê bình kết thúc mở của tiểu thuyết",
+    "96-97": "người thợ mộc rời xưởng cũ",
+    "98-99": "kiên định và cố chấp",
+    "100-101": "thái độ kiểm chứng thông tin tóm tắt",
+    "102-104": "khả năng thích ứng qua chia sẻ kinh nghiệm tổ chức"
+  },
+  "limitations": [
+    "Chưa có giải mù/reviewer độc lập; kiểm máy không chứng minh chỉ một đáp án.",
+    "Không chạy media/evals/upload/Telegram; không sửa file ngoài hai đầu ra được giao.",
+    "Chưa chạy bộ kiểm extra/đa dạng nhiễu và kiểm da-dung riêng vì runner part-check --final không bao gồm hai kiểm này; đã đọc da-dung.md của mã và chọn đáp án mới.",
+    "Hai dạng exact 윗글/윗 chưa có mục từ trong JSONL; ghi rõ, giữ nguyên câu lệnh chuẩn."
+  ]
+}

@@ -1,0 +1,19 @@
+{"da_kiem": [55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104],
+ "loi": [
+  {"ma_muc":"A5","cau":60,"muc":"CHẶN","mo_ta":"Tiêu đề quảng cáo trong hình ghi \"줄넘기, 하루 열 분이면 충분해요\". Đơn vị phút phải đi với số Hán Hàn (십 분); \"열 분\" nghĩa là mười người (cách đếm kính ngữ), dạy cách nói sai.","sua":"Đổi lớp chữ [1] thành \"줄넘기, 하루 십 분이면 충분해요\" (hoặc \"10분\") và sửa chỗ khác trong de-nhap/voice nếu có lặp lại."},
+  {"ma_muc":"A8","cau":86,"muc":"CẢNH BÁO","mo_ta":"Đoạn văn nói \"원래 잎에 있던 노란색과 붉은색이 드러난다\", nhưng sắc đỏ thực tế được lá tạo mới vào mùa thu; phương án ③ \"노란색과 붉은색은 가을에 새로 생겨나는 색이다\" bị loại dựa trên dữ kiện khoa học không chính xác. Đáp án ① vẫn duy nhất theo văn bản.","sua":"Bỏ \"붉은색\": đoạn viết \"원래 잎에 있던 노란색이 드러난다\" và ③ đổi thành \"노란색은 가을에 새로 생겨나는 색이다\"; hoặc đổi \"알록달록\" cho hợp."}
+ ],
+ "quyet_dinh": [
+  {"ma_muc":"D5","cau":76,"quyet_dinh":"chấp nhận","ly_do":"Mục mềm; ba nhiễu đều là phủ định trực tiếp một chi tiết khác nhau của đoạn, đều sai xác định được, không có đáp án thứ hai."},
+  {"ma_muc":"B5","cau":77,"quyet_dinh":"chấp nhận","ly_do":"Đề TOPIK II cấp 3–6; mẫu -았/었을까 싶다 và -(이)리만큼 phù hợp trình độ này, gợi ý cấp 1–2 của gói không áp dụng."},
+  {"ma_muc":"B5","cau":77,"quyet_dinh":"chấp nhận","ly_do":"Như trên: \"이상하리만큼 가벼웠다\" hợp trình độ cấp 5–6."},
+  {"ma_muc":"B5","cau":78,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn dùng chung với câu 77, mẫu hợp cấp 3–6."},
+  {"ma_muc":"B5","cau":78,"quyet_dinh":"chấp nhận","ly_do":"Cùng đoạn dùng chung với câu 77, mẫu -리만큼 hợp cấp 3–6."},
+  {"ma_muc":"D6","cau":83,"quyet_dinh":"chấp nhận","ly_do":"\"모두\" nằm ở phương án sai ④ (어린이집을 모두 닫고), từ tuyệt đối làm lộ phương án sai chứ không lộ đáp án; đáp án ③ không có từ tuyệt đối nên không bị lộ ngược."},
+  {"ma_muc":"D6","cau":85,"quyet_dinh":"chấp nhận","ly_do":"\"모두\" ở phương án sai ④; đáp án đúng ① có độ dài và khuôn tương đương ②, không bị lộ."},
+  {"ma_muc":"D6","cau":88,"quyet_dinh":"chấp nhận","ly_do":"\"누구나\" ở phương án sai ④, sai xác định (bài nói khóa bí mật mới gửi được tiền); không lộ đáp án ①."},
+  {"ma_muc":"D6","cau":91,"quyet_dinh":"chấp nhận","ly_do":"\"언제나\" ở phương án sai ③; đáp án ② không bị lộ."},
+  {"ma_muc":"D6","cau":100,"quyet_dinh":"chấp nhận","ly_do":"\"모두\" ở phương án sai ①; đáp án ③ không có từ tuyệt đối, không lộ."},
+  {"ma_muc":"D6","cau":101,"quyet_dinh":"chấp nhận","ly_do":"\"언제나\" ở phương án sai ③, là nhiễu C6 có chủ đích; đáp án ① không bị lộ."}
+ ],
+ "ket_luan": "đạt có chỉnh sửa"}

@@ -1,0 +1,232 @@
+{
+  "part": "doc-a",
+  "da_soan": {
+    "ma": "PBT-T2-0077",
+    "cau_phang": "55-79",
+    "cau_doc": "1-25",
+    "so_cau": 25,
+    "file": "exams/pbt/PBT-T2-0077/parts/doc-a.md"
+  },
+  "checks": {
+    "nhom_da_kiem": [
+      "55-56",
+      "57-58",
+      "59-62",
+      "63-66",
+      "67-69",
+      "70-72",
+      "73-74",
+      "75-76",
+      "77-78",
+      "79-79"
+    ],
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0077 doc-a --final",
+    "final_exit_code": 0,
+    "cau_truc": {
+      "loi": 0,
+      "ghi_chu": 6,
+      "ghi_chu_con_lai": [
+        "67: 뚜껑",
+        "69: 굴러가다",
+        "70: 복숭아",
+        "71: 박자",
+        "77-78: 입가"
+      ],
+      "do_dai_muc_tieu": "Không còn ghi chú lệch mức độ dài"
+    },
+    "ngu_phap": {
+      "chan": 0,
+      "canh_bao": 0
+    },
+    "mo_ho": {
+      "loi_cau_truc": 0,
+      "tu_thu": "67: 나가다라; 68: 나라가다; 69: 나다라가. Đã thử cả bốn lựa chọn từng câu; chỉ thứ tự khai báo giữ tiền ngữ, trình tự thao tác và quan hệ nguyên nhân. Máy không thay giải độc lập."
+    },
+    "da_dung": "Đã đối chiếu bảng; thay 흐뭇하다 bằng 보람을 느낀다 để không dùng lại đáp án cảm xúc đã liệt kê.",
+    "tu_ngoai_kho": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "quy_tac": "Đối chiếu cả tu_tieng_Han và id rồi chọn nghĩa theo ngữ cảnh; cấp KRDICT chỉ tham khảo, không tự quy TOPIK 1–6.",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "굴러가다",
+          "id": "37534",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "lăn lóc, lăn tròn",
+              "giai_nghia": "Cuộn tròn và lăn đi."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37534",
+          "tinh_trang": "Giữ trong nội dung; không nằm phương án đáp án",
+          "chu_thich": "Chọn nghĩa 1: bánh xe lăn; không dùng nghĩa 2 tiến triển"
+        },
+        {
+          "tu_tieng_Han": "느슨하다",
+          "id": "40430",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "lỏng lẻo",
+              "giai_nghia": "Dây buộc, nút thắt được nới ra và lỏng lẻo."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40430",
+          "tinh_trang": "Đã thay bằng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "덮개",
+          "id": "47453",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "tấm phủ, tấm che, đồ để đậy",
+              "giai_nghia": "Đồ vật được dùng để đậy cái gì đó."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=47453",
+          "tinh_trang": "Đã thay bằng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "뚜껑",
+          "id": "54161",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "nắp, vung",
+              "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161",
+          "tinh_trang": "Giữ trong nội dung; không nằm phương án đáp án"
+        },
+        {
+          "tu_tieng_Han": "마개",
+          "id": "51507",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "nút, nắp",
+              "giai_nghia": "Vật bịt lỗ hoặc miệng chai..."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=51507",
+          "tinh_trang": "Đã thay bằng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "물통",
+          "id": "56148",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "bình nước",
+              "giai_nghia": "Bình đựng nước."
+            }
+          ],
+          "trinh_do_KRDICT": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56148",
+          "tinh_trang": "Đã thay bằng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "박자",
+          "id": "57341",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "nhịp, tiết điệu",
+              "giai_nghia": "Nhịp điệu sinh ra bởi những tiếng mạnh và yếu lặp đi lặp lại một cách có quy tắc trong âm nhạc. Hoặc đơn vị đó."
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57341",
+          "tinh_trang": "Giữ trong nội dung; không nằm phương án đáp án"
+        },
+        {
+          "tu_tieng_Han": "복숭아",
+          "id": "14543",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "quả đào",
+              "giai_nghia": " Loại trái cây mùa hè quả tròn có màu trắng hay hồng, bên trong có hạt cứng màu đỏ và có vị ngọt."
+            }
+          ],
+          "trinh_do_KRDICT": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14543",
+          "tinh_trang": "Giữ trong nội dung; không nằm phương án đáp án"
+        },
+        {
+          "tu_tieng_Han": "손뼉",
+          "id": "63975",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "lòng bàn tay",
+              "giai_nghia": "Toàn bộ phần bên trong của bàn tay."
+            }
+          ],
+          "trinh_do_KRDICT": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63975",
+          "tinh_trang": "Đã thay bằng từ trong kho"
+        },
+        {
+          "tu_tieng_Han": "입가",
+          "id": "73291",
+          "nghia_id": "1",
+          "nghia": [
+            {
+              "tu_tuong_duong": "mép ",
+              "giai_nghia": "Vùng gần khoé miệng. "
+            }
+          ],
+          "trinh_do_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73291",
+          "tinh_trang": "Giữ trong nội dung; không nằm phương án đáp án"
+        }
+      ],
+      "so_muc_chua_xac_minh": 0
+    }
+  },
+  "nghi_ngo_j1": {
+    "nguong": 0.45,
+    "so_de_da_so": 76,
+    "so_de_dang_soan": 0,
+    "so_cap": 0,
+    "cap": []
+  },
+  "chu_de": {
+    "55": "kiểm tra túi quần và phát hiện kết quả",
+    "56": "gặp bạn rồi gọi ngay",
+    "57": "giữ giấy còn lại thay vứt vở",
+    "58": "mức lạnh làm nước ao đóng băng",
+    "59": "vải bọc tay cầm nồi cách nhiệt",
+    "60": "khay xà phòng thoát nước",
+    "61": "bệ đỡ sách nấu ăn",
+    "62": "đăng ký kiểm tra nhạc cụ",
+    "63": "lịch vệ sinh mái hiên",
+    "64": "lựa chọn loại ghế công viên",
+    "65": "lớp vẽ tranh bằng cát trên kính",
+    "66": "tủ trao đổi đồ cư dân",
+    "67": "nới hộp quà không vừa",
+    "68": "tách rễ và chuyển cây non",
+    "69": "gỡ sợi chỉ mắc bánh xe",
+    "70": "lớp lông quả cản côn trùng",
+    "71": "dự đoán nhịp theo khoảng âm thanh",
+    "72": "độ cao trưng bày ảnh hưởng đánh giá",
+    "79": "hội thi chạm gỗ mở hạng thanh thiếu niên",
+    "73-74": "học làm sáo, đo và nghe theo loại gỗ",
+    "75-76": "quan sát vết nước tường bằng ảnh theo ngày",
+    "77-78": "người bán vải giúp khách tìm lại hoa văn của mẹ"
+  },
+  "limitations": [
+    "Chưa giải mù, duyệt bản ngữ hay evals độc lập; không tự nhận ĐẠT EVALS VÒNG 1.",
+    "Chưa tạo hoặc kiểm trực quan ảnh/PDF; chưa media/upload/Telegram.",
+    "Lượt tra thô ban đầu hiện cả trường ví dụ KRDICT; không lấy ví dụ làm nội dung đề, sau đó đã lọc lại chỉ mục từ/nghĩa/cấp/link."
+  ],
+  "thoi_diem_UTC": "2026-12-15T01:22:27.869Z"
+}

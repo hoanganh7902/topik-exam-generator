@@ -1,0 +1,25 @@
+{
+  "da_kiem": [27, 28, 34, 65, 96, 97],
+  "loi": [],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J3",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị báo trùng là câu lệnh chuẩn ‘들은 내용과 같은 것을 고르십시오.’; đây là công thức yêu cầu chọn nội dung phù hợp, không phải lời thoại hay tình huống sao chép. Quy tắc yêu cầu giữ nguyên câu lệnh. Hội thoại thu dây bằng nút bấm và bốn phương án đủ dữ kiện, chỉ ① đúng."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "‘모두’ trong ① không tự khiến phương án sai; phải đối chiếu với lời nghe ‘크기가 같은 벽돌들이 발견됐는데’ mới xác định phát biểu kích thước đều khác nhau là trái nội dung. Từ này có chức năng định lượng rõ và không tạo đáp án thứ hai. ② được xác nhận trực tiếp bởi việc so sánh thành phần đất; ③ và ④ biến điều chưa xác định thành kết luận."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 34,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Phần trùng chỉ là câu lệnh chuẩn ‘들은 내용과 같은 것을 고르십시오.’, không đủ cơ sở kết luận sao chép nội dung. Không cần đổi câu lệnh. Đoạn nghiên cứu dấu vết trên gạch cùng các lựa chọn có nghĩa nhất quán và đáp án ② duy nhất."
+    }
+  ],
+  "ket_luan": "đạt"
+}

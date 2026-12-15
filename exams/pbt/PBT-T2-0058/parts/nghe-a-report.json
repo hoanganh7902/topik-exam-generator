@@ -1,0 +1,61 @@
+{
+  "part": "nghe-a",
+  "da_soan": "1-30",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0058 nghe-a",
+    "tung_nhom": ["1-2", "3-3", "4-8", "9-12", "13-16", "17-20", "21-22", "23-24", "25-26", "27-28", "29-30"],
+    "structure_final": {"loi": 0, "ghi_chu": 10, "do_dai_muc_tieu": "Đã kiểm bằng runner; không còn ghi chú lệch khoảng độ dài mục tiêu."},
+    "grammar_final": {
+      "chan": 0,
+      "canh_bao": 9,
+      "tu_ra": [
+        "10: 받으실 분 — định ngữ tương lai của 받다 với kính ngữ, danh từ phụ thuộc 분 chỉ người nhận; hợp ngữ cảnh giao hàng.",
+        "13: 가져다 놓다 — mang đồ tới rồi để lại; đúng hành động gửi thùng trước ngày chuyển vào.",
+        "20: 받으려는 거예요 — giải thích ý định nhận sách cùng ngày; không phải sự kiện quá khứ.",
+        "21/22: 읽을 분 — người sẽ dùng tay đọc thẻ; định ngữ tương lai đúng.",
+        "25/26: 맞추겠다는 분 — dẫn gián tiếp ý định khách muốn phối màu với đồ nội thất.",
+        "25/26: 원하던 분 — khách từng muốn viền vàng, sau đó chọn viền xám; thì quá khứ thống nhất với 어제."
+      ]
+    },
+    "tu_ngoai_kho": {
+      "quyet_dinh": "Giữ từ trong lời nghe, không có lỗi từ ngoài kho ở phương án; từng câu trong hạn mức cho phép.",
+      "muc": {"5": ["지나다니다"], "9": ["그거", "냉장"], "10": ["그쪽"], "12": ["그거"], "15": ["망원경"], "17": ["뚜껑"], "25-26": ["회색"], "27-28": ["명단"]}
+    },
+    "j1_final": {"cap_nghi_ngo": 0, "nguong": 0.45, "so_de_so_sanh": 50, "de_dang_soan_song_song": 3},
+    "tu_giai": "Đã thử từng phương án: 4-8 nối đúng chức năng; 9-12 phân biệt việc nữ làm với việc đã xong/nam làm/bị đổi; 13-16 và các cặp đối chiếu từng chi tiết; 17-21/25 phân biệt ý chính với ý của nữ và chi tiết phụ; 27 ý định đổi thứ tự nhận đồ, không phải đổi hẹn bệnh viện; 29 nhận nghề qua hoạt động đo. Mỗi câu có giải thích ba nhiễu. Không có câu chèn/sắp xếp/điền thuộc phần này."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "Đặt bình hoa lên bàn thấp trước sofa",
+    "2": "Kéo vali đứng qua cửa trong khi nam giữ cửa",
+    "3": "Thống kê loại túi đựng hàng: giấy/vải/nhựa",
+    "4": "Chỉnh sáng riêng khuôn mặt trong ảnh",
+    "5": "Đặt ghế sát tường để thông lối đi",
+    "6": "Hỏi sở thích để tư vấn quà cho em",
+    "7": "Chấp nhận lời xin lỗi vì làm đổ ghế gây tiếng động",
+    "8": "Hẹn giờ lấy nồi mượn để đón khách",
+    "9": "Kiểm nhãn trước khi quyết định vị trí cất hàng",
+    "10": "Gọi người nhận hỏi địa chỉ bị mờ",
+    "11": "Mang bảng từ phòng bên cho buổi trình bày",
+    "12": "Đóng và khóa cửa sổ sau khi dọn phòng",
+    "13": "Thỏa thuận gửi đồ trước ngày vào phòng trọ",
+    "14": "Thông báo lùi bữa tối tại nhà ăn cộng đồng vì sửa nước",
+    "15": "Tin đổi địa điểm buổi quan sát sao",
+    "16": "Phỏng vấn huấn luyện viên cân bằng về bước đầu tập hai chân",
+    "17": "Làm khô chăn trước khi cất",
+    "18": "Nhờ độc giả góp ý mức độ dễ hiểu của bài viết",
+    "19": "Hỏi cách sửa xe đạp trước khi thay xe",
+    "20": "Phỏng vấn về đặt sách chung để chuẩn bị đọc cùng lúc",
+    "21-22": "Nhóm làm thiệp chữ nổi cần người nhận thử đọc bằng tay",
+    "23-24": "Hỏi quy trình mang mẫu đá tới lớp quan sát tự nhiên",
+    "25-26": "Phỏng vấn thợ đóng khung: chọn viền tôn đặc điểm bức tranh",
+    "27-28": "Đổi thứ tự liên hệ nhận quần áo sửa theo lịch cá nhân của khách",
+    "29-30": "Phỏng vấn người đo tiếng ồn tại vị trí làm việc trong nhà máy"
+  },
+  "limitations": [
+    "Đây là tự kiểm phần soạn, chưa phải kết quả evals vòng 1.",
+    "Không tạo media, không xem hình/PDF thực, không nghe audio.",
+    "Không upload Miwiz hoặc gửi Telegram.",
+    "Chỉ ghi parts/nghe-a.md và báo cáo JSON này; runner tạo dữ liệu kiểm riêng trong .runtime."
+  ]
+}

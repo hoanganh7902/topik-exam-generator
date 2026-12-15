@@ -1,0 +1,234 @@
+{
+  "exam": "PBT-T2-0071",
+  "reviewed_at": "2026-12-13T08:01:36.213+07:00",
+  "reviewer": "root_topic_review_only_not_independent_evals",
+  "result": "45pairwarningsreviewed;nosamemeaningrewriteidentified",
+  "decisions": [
+    {
+      "warning": " - CẢNH BÁO: nhóm 4–8 và nhóm 13–16 dùng chung 3 danh từ đặc trưng: 강아지, 토요일, 평소",
+      "decision": "surface_overlap",
+      "reason": "4–8 hỏi lịch tiêm chó và lời đáp giao tiếp;13–16 tin quán có chó/khu đồ uống. Cùng 강아지,thứbảy/thườngngày nhưng khác nhiệm vụ và quyết định."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 4–8 và nhóm 27–28 dùng chung 3 danh từ đặc trưng: 대회, 오후, 점심",
+      "decision": "surface_overlap",
+      "reason": "4–8 hẹn ăn trưa theo lịch;27–28 đổi thể thức thi cờ vây để người mới được chơi nhiều ván. 대회/오후/점심 không cùng ý hỏi."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 13–16 và nhóm 59–62 dùng chung 3 danh từ đặc trưng: 공사, 안전, 전시",
+      "decision": "surface_overlap",
+      "reason": "13–16 sửa sân/triển lãm ấm trà;59–62 bọc dây,túi cọ,chốngtrượt,tuyển làm mô hình. 공사/안전/전시 là từ bối cảnh khác dịch vụ."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 17–20 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 문자, 버스, 장소",
+      "decision": "surface_overlap",
+      "reason": "17–20 chọn cách gửi tin và chỗ nghỉ cầu thang;63–66 tiếp nhận đất,sân chơi,xe buýt,ảnh cận cảnh. 문자/버스/장소 không lặp mạch giải."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 17–20 và nhóm 89–92 dùng chung 5 danh từ đặc trưng: 가게, 불편, 선택, 장소, 편리",
+      "decision": "surface_overlap",
+      "reason": "17–20 lời khuyên chọn lát bánh,tin nhắn,nếm quả,chỗnghỉ;89–92 chi tiêu,riêng tư,du lịch,hài hước. Các danh từ lựa chọn/cửa hàng/tiện lợi dùng theo luận điểm khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 17–20 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 결국, 용도, 전달",
+      "decision": "surface_overlap",
+      "reason": "17–20 công dụng lát bánh/tin nhắn;93–95 dẫn nhiệt,đo dài,đổi điểm nhìn truyện. 용도/전달/결국 không lặp đối tượng."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 17–20 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 불편, 선택, 편리",
+      "decision": "surface_overlap",
+      "reason": "17–20 chọn theo hoàn cảnh người nhận/sửdụng;100–101 đánh giá bảng xếp hạng. 불편/선택/편리 là từ khái quát,khác giải pháp."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 25–26 và nhóm 33–34 dùng chung 4 danh từ đặc trưng: 예전, 작업, 재료, 특징",
+      "decision": "surface_overlap",
+      "reason": "25–26 nghệ nhân khắc gỗ giữ dấu tự nhiên;33–34 lịch sử kỹ thuật in đá nước/dầu. Cùng vật liệu/công việc nhưng khác cơ chế và ý chính."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 29–30 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 검사, 사진, 운행",
+      "decision": "surface_overlap",
+      "reason": "29–30 nghề kiểm đường ray ban đêm/chụp cùng hướng;63–66 tiếp nhận mẫu đất,ảnh cận cảnh,lịch xe buýt. 사진/검사/운행 xuất hiện ở đối tượng riêng."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 29–30 và nhóm 86–88 dùng chung 3 danh từ đặc trưng: 고장, 내부, 상태",
+      "decision": "surface_overlap",
+      "reason": "29–30 kiểm đường ray và báo người sửa;86–88 đá mài,máy in,giàn phơi. 고장/내부/상태 không chung quy trình."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 29–30 và nhóm 96–97 dùng chung 3 danh từ đặc trưng: 기차, 기차표, 출발",
+      "decision": "surface_overlap",
+      "reason": "29–30 dùng tàu làm bối cảnh nghề kiểm đường ray;96–97 vé tàu kỷ niệm và hối tiếc với em. Không lặp ý nghề hoặc đáp án."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 31–32 và nhóm 39–40 dùng chung 3 danh từ đặc trưng: 걱정, 생략, 적용",
+      "decision": "surface_overlap",
+      "reason": "31–32 pháp luật nên nêu ví dụ trước điều kiện;39–40 dạy địa lý qua bản đồ học sinh rồi chuyển sang đề kiểm tra. 생략/적용/걱정 không cùng giải pháp."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 31–32 và nhóm 45–46 dùng chung 4 danh từ đặc trưng: 비판, 소개, 조건, 주장",
+      "decision": "surface_overlap",
+      "reason": "31–32 thứ tự phổ biến luật;45–46 ma sát/quán tính trên hai bề mặt. 조건/주장/비판 là từ hội thoại khoa học chung."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 31–32 và nhóm 47–48 dùng chung 8 danh từ đặc trưng: 걱정, 구분, 근거, 논의, 오해, 인정, 정확, 제안",
+      "decision": "surface_overlap",
+      "reason": "31–32 tranh luận phổ biến luật;47–48 phân biệt thoại hư cấu và ghi chép khi kể sử. Dù cùng 근거/구분,chuẩn đối chiếu và đối tượng khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 33–34 và nhóm 45–46 dùng chung 3 danh từ đặc trưng: 성질, 영향, 표면",
+      "decision": "surface_overlap",
+      "reason": "33–34 nước–dầu trong in đá;45–46 ma sát/quán tính. Cùng 성질/표면 nhưng khác thuộc tính vật lý và kết luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 33–34 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 금속, 성질, 재료",
+      "decision": "surface_overlap",
+      "reason": "33–34 in đá;93–95 tay cầm truyền nhiệt,chuẩn đo dài,điểm nhìn truyện. 금속/성질/재료 không lặp thử nghiệm hoặc thao tác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 33–34 và nhóm 98–99 dùng chung 3 danh từ đặc trưng: 발전, 작업, 재료",
+      "decision": "surface_overlap",
+      "reason": "33–34 kỹ thuật in và phổ biến tranh;98–99 bản nháp phát triển suy nghĩ. 발전/작업/재료 chỉ ngôn ngữ lao động sáng tạo."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 35–36 và nhóm 89–92 dùng chung 5 danh từ đặc trưng: 개인, 마을, 성과, 시설, 참여",
+      "decision": "surface_overlap",
+      "reason": "35–36 khai mạc ngắm trăng;89–92 chi tiêu,phòng chung,du lịch,hài hước. 마을/참여/시설 không chung mục đích sự kiện."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 39–40 và nhóm 47–48 dùng chung 4 danh từ đặc trưng: 걱정, 관심, 대화, 실제",
+      "decision": "surface_overlap",
+      "reason": "39–40 dạy địa lý và câu kiểm tra;47–48 đối thoại hư cấu trong kể sử. 대화/실제/관심 không chung nội dung tri thức."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 39–40 và nhóm 54–54 dùng chung 5 danh từ đặc trưng: 교사, 목적, 지식, 학생, 활용",
+      "decision": "surface_overlap",
+      "reason": "39–40 đổi mới dạy địa lý;54 lợi/hại cạnh tranh học tập và đánh giá hợp tác. Cùng giáo dục nhưng khác vấn đề và kiến nghị."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 39–40 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 대화, 질문, 활용",
+      "decision": "surface_overlap",
+      "reason": "39–40 hỏi ví dụ đề kiểm tra địa lý;82–85 ưu tiên,màu lá,hỏi quá trình suy nghĩ,khoảng trống thiết kế. 질문/활용/대화 không lặp thông tin."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 39–40 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 목적, 시설, 지도, 활용",
+      "decision": "surface_overlap",
+      "reason": "39–40 lớp địa lý;89–92 quản lý chi tiêu,riêng tư,du lịch và hài hước. 지도/목적/시설 thuộc bối cảnh khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 41–42 và nhóm 54–54 dùng chung 3 danh từ đặc trưng: 각자, 개인, 친구",
+      "decision": "surface_overlap",
+      "reason": "41–42 ký ức âm nhạc gắn trải nghiệm riêng;54 cạnh tranh học tập. 각자/개인/친구 không cùng luận điểm."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 43–44 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 면적, 물질, 처리",
+      "decision": "surface_overlap",
+      "reason": "43–44 đầm lầy giữ nước/giới hạn xử lý ô nhiễm;82–85 màu lá và thiết kế/thói quen hỏi. 면적/물질/처리 không cùng hiện tượng."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 43–44 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 관찰, 구별, 기술",
+      "decision": "surface_overlap",
+      "reason": "43–44 bảo vệ chức năng đầm lầy;102–104 duy trì sử dụng ngôn ngữ. 관찰/구별/기술 là thao tác mô tả khác đối tượng."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 45–46 và nhóm 49–50 dùng chung 6 danh từ đặc trưng: 실패, 의미, 이론, 제시, 크기, 현실",
+      "decision": "surface_overlap",
+      "reason": "45–46 ma sát/quán tính;49–50 liên kết mục tiêu nhỏ với đích cuối. 이론/현실/실패/크기 không lặp cơ chế vật lý."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 45–46 và nhóm 75–76 dùng chung 3 danh từ đặc trưng: 거리, 연구, 움직임",
+      "decision": "surface_overlap",
+      "reason": "45–46 vật chuyển động trên bề mặt;75–76 suy hành vi động vật qua dấu vết. 거리/연구/움직임 không chung phương pháp giải."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 47–48 và nhóm 49–50 dùng chung 3 danh từ đặc trưng: 근거, 오해, 제시",
+      "decision": "surface_overlap",
+      "reason": "47–48 phân biệt hư cấu với sử liệu;49–50 mục tiêu nhỏ và bảng dữ liệu/dọn bàn. 근거/오해/제시 không lặp kết luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 47–48 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 동의, 반응, 중단",
+      "decision": "surface_overlap",
+      "reason": "47–48 chấp nhận thoại hư cấu có đánh dấu;89–92 giới hạn lời đùa hoặc du lịch/riêng tư. 동의/반응/중단 thuộc tình huống khác."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 47–48 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 인물, 장면, 장치",
+      "decision": "surface_overlap",
+      "reason": "47–48 tái dựng đối thoại trong kể sử;93–95 đổi điểm nhìn cha sang con cùng hai bài khoa học. Cùng thuật ngữ truyện nhưng khác phép phân biệt và dạng câu."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 47–48 và nhóm 100–101 dùng chung 4 danh từ đặc trưng: 관심, 요구, 인정, 장점",
+      "decision": "surface_overlap",
+      "reason": "47–48 đánh giá thoại hư cấu theo sử liệu;100–101 ưu/giới hạn bảng xếp hạng. 인정/장점/요구/관심 không cùng cơ sở đánh giá."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 49–50 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 목표, 반복, 크기",
+      "decision": "surface_overlap",
+      "reason": "49–50 mục tiêu nhỏ nối mục tiêu cuối;82–85 xác định ưu tiên/hỏi người khác/màu lá/thiết kế. 목표/반복/크기 không trùng ví dụ hoặc lựa chọn."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 49–50 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 대비, 목표, 반면",
+      "decision": "surface_overlap",
+      "reason": "49–50 mục tiêu nhỏ;89–92 nhận diện tình huống chi tiêu,riêng tư,du lịch,hài hước. 목표/대비/반면 chỉ quan hệ nghị luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 51–51 và nhóm 53–53 dùng chung 3 danh từ đặc trưng: 아래, 제목, 참여",
+      "decision": "surface_overlap",
+      "reason": "51 thư xin phát nước giải chạy và hỏi đến8giờ;53 bảng ba loại tình nguyện qua hai năm. 참여 là miền chung,thông tin điền và số liệu khác hoàn toàn."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 52–52 và nhóm 82–85 dùng chung 3 danh từ đặc trưng: 속도, 여유, 정보",
+      "decision": "surface_overlap",
+      "reason": "52 điều chỉnh tốc độ đọc theo loại văn bản;82–85 ưu tiên/hỏi quá trình suy nghĩ/khoảng trống. 속도/여유/정보 không cùng lời khuyên đọc."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 53–53 và nhóm 63–66 dùng chung 3 danh từ đặc trưng: 온라인, 증가, 평일",
+      "decision": "surface_overlap",
+      "reason": "53 thay đổi tỷ lệ tình nguyện và nguyên nhân;63–66 nhận mẫu đất,sân chơi,xe buýt,thi ảnh. 온라인/평일/증가 không cùng dữ liệu."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 53–53 và nhóm 89–92 dùng chung 5 danh từ đặc trưng: 반면, 지도, 지역, 참여, 확대",
+      "decision": "surface_overlap",
+      "reason": "53 tình nguyện môi trường/người già/dạyhọc;89–92 du lịch chia quyền và lợi ích cho dân cùng ba chủ đề khác. 지역/참여/확대 không lặp lập luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 54–54 và nhóm 89–92 dùng chung 6 danh từ đặc trưng: 개인, 노력, 목적, 서로, 성과, 활용",
+      "decision": "surface_overlap",
+      "reason": "54 cạnh tranh học tập và hợp tác;89–92 chi tiêu/riêng tư/du lịch/hài hước. 개인/노력/성과 không lặp chuẩn đánh giá học sinh."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 54–54 và nhóm 100–101 dùng chung 3 danh từ đặc trưng: 개선, 장점, 참고",
+      "decision": "surface_overlap",
+      "reason": "54 cân bằng cạnh tranh với phát triển cá nhân;100–101 giới hạn xếp hạng. Cùng đánh giá nhưng khác đối tượng và phương án hành động;không dùng lại mạch lập luận."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 79–81 và nhóm 89–92 dùng chung 4 danh từ đặc trưng: 노력, 마을, 운영, 중단",
+      "decision": "surface_overlap",
+      "reason": "79–81 rạp mở lại,sửa cầu,sân khấu lưu động;89–92 du lịch địa phương cùng ba bài khác. 마을/운영/중단 là bối cảnh cộng đồng,khác mục tiêu."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 82–85 và nhóm 89–92 dùng chung 3 danh từ đặc trưng: 목표, 정보, 활용",
+      "decision": "surface_overlap",
+      "reason": "82–85 ưu tiên,màu lá,học bằng hỏi,khoảng trống;89–92 chi tiêu,riêng tư,du lịch,hài hước. 목표/정보/활용 không chung đối tượng."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 89–92 và nhóm 93–95 dùng chung 3 danh từ đặc trưng: 고려, 공동, 보호",
+      "decision": "surface_overlap",
+      "reason": "89–92 quyền riêng tư/pháttriển du lịch/lờiđùa;93–95 dẫn nhiệt/chuẩn đo/chuyển điểmnhìn. 공동/보호/고려 không chung giải pháp."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 89–92 và nhóm 96–97 dùng chung 3 danh từ đặc trưng: 신호, 여행, 출발",
+      "decision": "surface_overlap",
+      "reason": "89–92 du lịch và các bài khác;96–97 vé tàu cũ gợi nhớ em. 여행/출발/신호 là bối cảnh chuyến đi,khác luận điểm chính và cảm xúc."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 89–92 và nhóm 100–101 dùng chung 5 danh từ đặc trưng: 방문객, 불편, 선택, 일상, 편리",
+      "decision": "surface_overlap",
+      "reason": "89–92 chọn cách chi tiêu/riêng tư/du lịch/lời đùa;100–101 xếp hạng không thay đánh giá cá nhân. 방문객/편리/선택 là từ thông dụng,khác nhiệm vụ."
+    },
+    {
+      "warning": " - CẢNH BÁO: nhóm 89–92 và nhóm 102–104 dùng chung 3 danh từ đặc trưng: 목적, 생활, 일상",
+      "decision": "surface_overlap",
+      "reason": "89–92 ứng xử trong đời sống/du lịch;102–104 ngôn ngữ cần cộng đồng sử dụng thực tế. 목적/생활/일상 không lặp ý chính."
+    }
+  ],
+  "note": "Doesnotreplacefreshcontent/nativeevalsorformalwarningdecisions."
+}

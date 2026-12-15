@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-15T08:13:48+07:00",
+  "nghe_a": {
+    "checked": 13,
+    "unverified": [],
+    "mismatches": []
+  },
+  "nghe_b": {
+    "checked": 24,
+    "unverified": [
+      {
+        "tu_tieng_Han": "육각",
+        "id": null,
+        "trang_thai": "chưa xác minh mục từ độc lập: không có trong JSONL; máy tách từ 육각형",
+        "doi_chieu": "Nguyên từ 육각형 id 70883, nghĩa 1: hình lục giác, đã tra đúng nghĩa. Không gán cấp TOPIK hay cấp KRDICT cho riêng mảnh 육각."
+      }
+    ],
+    "mismatches": []
+  },
+  "split_fragment_decision": "Actual source uses full 육각형; exact KRDICT70883 definition verifies compound, no independent level/meaning is invented for lexer fragment 육각."
+}

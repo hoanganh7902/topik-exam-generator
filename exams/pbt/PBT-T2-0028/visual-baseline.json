@@ -1,0 +1,18 @@
+{
+  "draft_sha256": "011c903a3e45d59e6302f67cd4bad9d15d1f5403ae6b4d4452037b68f7ff6328",
+  "purpose": "Appearance continuity from inspected images; preserve local actions and answer key",
+  "groups": [
+    {
+      "question": 1,
+      "reference": "1_1.png",
+      "reference_sha256": "436ba39e1ad772f395f2d341bbb8446fa3d62c0cffe4589382303aa989497788",
+      "appearance": "Man short black hair, blue collared long sleeve shirt, gray trousers, white sneakers. Woman straight dark shoulder length hair, yellow long sleeve top, black trousers, white sneakers. Door on left, same two wooden wall shelves with black brackets, no legs. Exactly FOUR brown shoes = TWO PAIRS on the shelves as the local action requires. Show each of four individual shoes separately and clearly with slight depth offset, never hide a shoe entirely behind another. All four point LEFT toward door except local reverse-direction alternative which points RIGHT. Exactly one full-frame scene, no panels or montage. Do not copy reference placement; follow each local shelf placement."
+    },
+    {
+      "question": 2,
+      "reference": "2_1.png",
+      "reference_sha256": "405f7cadd8b32bfdd35eef09c73f487e15d0eb8ca1fe73af215fdf04f23066ea",
+      "appearance": "Man short black hair, green collared shirt, black trousers; woman ponytail, pink collared shirt, gray trousers. Same narrow-neck clear glass bottle, orange funnel, white bowl and red beans on kitchen table. Exactly two arms and two hands per person, every limb visibly connected. In correct pouring-into-bottle alternative: BOTH man hands hold and tilt bowl only; BOTH woman hands hold funnel only. No man hand on funnel; no extra hand. Exactly one full-frame scene, no panels or montage. Follow each local action."
+    }
+  ]
+}

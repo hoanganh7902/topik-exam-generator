@@ -1,0 +1,288 @@
+{
+  "exam": "PBT-T2-0073",
+  "checked_at": "2026-12-13T09:49:20.785+07:00",
+  "entries": [
+    {
+      "tu": "덮다",
+      "id": "67468",
+      "matched": true
+    },
+    {
+      "tu": "심지",
+      "id": "66192",
+      "matched": true
+    },
+    {
+      "tu": "향초",
+      "id": "601263",
+      "matched": true
+    },
+    {
+      "tu": "걸쇠",
+      "id": "25583",
+      "matched": true
+    },
+    {
+      "tu": "단단히",
+      "id": "42162",
+      "matched": true
+    },
+    {
+      "tu": "뚜껑",
+      "id": "54161",
+      "matched": true
+    },
+    {
+      "tu": "부피",
+      "id": "26783",
+      "matched": true
+    },
+    {
+      "tu": "찐빵",
+      "id": "79670",
+      "matched": true
+    },
+    {
+      "tu": "그곳",
+      "id": "17207",
+      "matched": true
+    },
+    {
+      "tu": "문득",
+      "id": "15409",
+      "matched": true
+    },
+    {
+      "tu": "가점",
+      "id": "601292",
+      "matched": true
+    }
+  ],
+  "removed_words": [
+    "안감 (đã tra 23297 nghĩa 2 vải lót bên trong đồ vật; bỏ khi đổi sản phẩm câu 59)",
+    "상점가 → 시장",
+    "알아맞히다 → 알 수 있었다",
+    "후련하다 → 편안하다",
+    "외형 → 겉모습",
+    "좁아지다 → 줄어들다",
+    "그제야 → 그러자",
+    "납작 → 이상하다"
+  ],
+  "removed_words_trace": [
+    {
+      "tu": "안감",
+      "removed": true,
+      "entries": [
+        {
+          "id": "23297",
+          "grade": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=23297",
+          "senses": [
+            {
+              "id": "1",
+              "ko": "옷 안에 대는 천.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "vải lót",
+                  "giai_nghia": "Vải lót bên trong quần áo."
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "ko": "물건의 안에 대는 천.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "vải lót ",
+                  "giai_nghia": "Vải lót bên trong đồ vật."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tu": "상점가",
+      "removed": true,
+      "entries": [
+        {
+          "id": "62469",
+          "grade": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62469",
+          "senses": [
+            {
+              "id": "1",
+              "ko": "물건을 파는 가게들이 모여 있는 거리.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "phố buôn bán ",
+                  "giai_nghia": "Đường phố có tập trung những cửa hàng bán hàng hoá. "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tu": "알아맞히다",
+      "removed": true,
+      "entries": [
+        {
+          "id": "66778",
+          "grade": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66778",
+          "senses": [
+            {
+              "id": "1",
+              "ko": "알맞은 답을 알아서 맞게 하다.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "đoán đúng, đoán trúng",
+                  "giai_nghia": "Biết câu trả lời đúng nên làm đúng."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tu": "후련하다",
+      "removed": true,
+      "entries": [
+        {
+          "id": "88066",
+          "grade": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=88066",
+          "senses": [
+            {
+              "id": "1",
+              "ko": "거북하거나 좋지 않았던 속이 풀려서 시원하다.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "dễ chịu",
+                  "giai_nghia": "Tâm trạng trong lòng không vui hoặc bức bối được giải tỏa và thấy thoải mái."
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "ko": "마음에 답답하게 맺혔던 것이 풀려 시원하다.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "sảng khoái, thoải mái",
+                  "giai_nghia": "Cái đang khúc mắc trong lòng một cách khó chịu được giải tỏa và thấy thoải mái."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tu": "외형",
+      "removed": true,
+      "entries": [
+        {
+          "id": "69169",
+          "grade": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69169",
+          "senses": [
+            {
+              "id": "1",
+              "ko": "사물의 겉모양.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "ngoại hình",
+                  "giai_nghia": "Hình dáng bên ngoài của sự vật."
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "ko": "겉으로 드러난 형편.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "vẻ ngoài",
+                  "giai_nghia": "Hình thức lộ ra bên ngoài."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tu": "좁아지다",
+      "removed": true,
+      "entries": [
+        {
+          "id": "601647",
+          "grade": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=601647",
+          "senses": [
+            {
+              "id": "1",
+              "ko": "좁게 되다.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "trở nên hẹp",
+                  "giai_nghia": "Trở nên hẹp."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tu": "그제야",
+      "removed": true,
+      "entries": [
+        {
+          "id": "37145",
+          "grade": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37145",
+          "senses": [
+            {
+              "id": "1",
+              "ko": "앞에서 이미 이야기한 바로 그때에야 비로소.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "phải đến khi ấy, phải đến lúc ấy   ",
+                  "giai_nghia": "Chỉ đúng vào cái lúc đó như đã nói ngay phía trước. "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tu": "납작하다",
+      "removed": true,
+      "entries": [
+        {
+          "id": "38513",
+          "grade": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38513",
+          "senses": [
+            {
+              "id": "1",
+              "ko": "사물의 모양이 판판하고 넓게 퍼져 있다.",
+              "vi": [
+                {
+                  "tu_tuong_duong": "dẹt ",
+                  "giai_nghia": "Hình dạng của sự vật ngang bè và trải rộng. "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "removed_words_note": "Removedduringauthoring;dictionaryentriestracedforauditonly,notclaimedusedinfinalorindependentreviewresult. 납작tracedtoadjectivebase납작하다."
+}
