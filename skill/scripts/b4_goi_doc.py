@@ -135,8 +135,8 @@ def danh_sach_nguon(ma, phan, thu_muc_de, root=ROOT):
         raise Loi(f"phần {phan!r} không hợp lệ cho {ma}")
     ra = [(p, root / p, True, "tep") for p in NGUON_CHUNG]
     ra.append(("design-guide/pbt/" + DESIGN[m.group(1)][phan], root / "design-guide/pbt" / DESIGN[m.group(1)][phan], True, "tep"))
-    if m.group(1) == "PBT-T1" and phan == "nghe":
-        # danh sách đáp án chuẩn câu 5–14 (D10, người dùng duyệt 2026-12-18); tệp chưa có thì bỏ qua
+    if m.group(1) == "PBT-T1":
+        # danh sách đáp án chuẩn: Nghe 5–14 (D10) và Đọc 31–33 (D11), người dùng duyệt 2026-12-18; tệp chưa có thì bỏ qua
         ra.append(("design-guide/pbt/topik1-nghe-dap-an.md", root / "design-guide/pbt/topik1-nghe-dap-an.md", False, "tep"))
     ra.append(("standard/media-standard.md", root / "standard/media-standard.md", True, "tep"))
     ra.append(("skill/SKILL.md (mục Định dạng kịch bản)", root / "skill/SKILL.md", True, "skill"))

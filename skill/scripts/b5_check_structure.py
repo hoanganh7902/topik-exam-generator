@@ -19,6 +19,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
 import t2num as T  # noqa: E402
+import b2_build_frame as BF  # noqa: E402
+import b5_check_nghe_t1 as N1  # noqa: E402
 CAU = re.compile(r"^###\s+câu\s+(\d+)\s*\(([^)]*)\)", re.M)
 NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$", re.M)
 CIRC = "①②③④"
@@ -322,12 +324,13 @@ def main():
         ch = next((x for (p, q), x in chia.items() if p <= n <= q), None)
         if ch and n in khung:
             muc = khung[n]["muc_kho"].strip()
-            # nhóm dùng chung một văn bản: độ dài là đòn bẩy của cả văn bản, so với mức khó CAO NHẤT trong nhóm
+            # nhóm dùng chung một văn bản: độ dài là đòn bẩy của cả văn bản, so với mức chung của nhóm (BF.muc_nhom:
+            # T1 từ PBT-T1-0088 lấy mức trung bình, còn lại mức cao nhất); khung của đề T1 cũ được dựng theo mức cao nhất
             g = (khung[n].get("nhom_chung") or "").strip()
             if g:
-                rk = {"dễ": 0, "vừa": 1, "khó": 2}
-                muc = max([khung[m]["muc_kho"].strip() for m in khung if (khung[m].get("nhom_chung") or "").strip() == g] or [muc],
-                          key=lambda x: rk.get(x, -1))
+                cung = [khung[m]["muc_kho"].strip() for m in khung if (khung[m].get("nhom_chung") or "").strip() == g]
+                cung = [x for x in cung if x in ("dễ", "vừa", "khó")] or [muc]
+                muc = BF.muc_nhom(cung, "1" if (not t2 and N1.ap_dung(a.ma_de)) else "2")
             bac = "dễ" if L <= ch[0] else ("khó" if L >= ch[1] else "vừa")
             if muc in ("dễ", "vừa", "khó") and bac != muc:
                 ghi.append(f"{lab(n)}: mức khó khung '{muc}', độ dài {L} chữ thuộc khoảng '{bac}' (kiểm các đòn bẩy khác ở vòng 2)")

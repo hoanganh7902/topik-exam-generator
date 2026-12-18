@@ -150,6 +150,8 @@ class TestChongTrung(unittest.TestCase):
         nhan = [x[0] for x in G.danh_sach_nguon("PBT-T1-0088", "nghe", tempfile.mkdtemp())]
         self.assertIn("design-guide/pbt/topik1-nghe-dap-an.md", nhan)
         nhan = [x[0] for x in G.danh_sach_nguon("PBT-T1-0088", "doc", tempfile.mkdtemp())]
+        self.assertIn("design-guide/pbt/topik1-nghe-dap-an.md", nhan)      # bảng C dùng cho Đọc 31–33
+        nhan = [x[0] for x in G.danh_sach_nguon("PBT-T2-0088", "doc-a", tempfile.mkdtemp())]
         self.assertNotIn("design-guide/pbt/topik1-nghe-dap-an.md", nhan)
 
 

@@ -874,8 +874,9 @@ class TestBuildFrame(unittest.TestCase):
             if v:
                 dem += 1
                 muc = r["muc_kho"]
-                if r["nhom_chung"]:   # nhóm chung một văn bản: lấy theo mức khó cao nhất của nhóm
-                    muc = max((x["muc_kho"] for x in rows if x["nhom_chung"] == r["nhom_chung"]), key=lambda m: rk[m])
+                if r["nhom_chung"]:   # nhóm chung một văn bản: TOPIK I lấy mức trung bình của nhóm, làm tròn xuống (từ 2026-12-18)
+                    ds = [rk[x["muc_kho"]] for x in rows if x["nhom_chung"] == r["nhom_chung"]]
+                    muc = ["dễ", "vừa", "khó"][sum(ds) // len(ds)]
                 self.assertTrue(v.startswith(tien_to[muc]), (r["so_cau"], muc, v))
         # mọi câu trong cùng nhóm chung có cùng mục tiêu độ dài
         for g in {r["nhom_chung"] for r in rows if r["nhom_chung"]}:

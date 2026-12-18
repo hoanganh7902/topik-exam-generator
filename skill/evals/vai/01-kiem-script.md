@@ -13,6 +13,8 @@
 | `b5_check_structure.py` | A1, A12, B1, B2, B9, D2, D3 (độ dài): điểm, đáp án, số phương án, từ vượt trần, độ dài, phân bố đáp án |
 | `b5_check_grammar.py` | B5: ngữ pháp vượt cấp (TOPIK I: danh sách chặn tay, mẫu quyển > 2; TOPIK II: không chặn cứng, mẫu ngoài giáo trình chỉ CẢNH BÁO) |
 | `b5_check_similar.py` | J1: câu cùng ý với đề khác trong sổ đề (tối đa 20%) |
+| `b5_check_nghe_t1.py` | D10: khuôn đề thật TOPIK I Nghe câu 1–14, 22–24, 29–30 (chỉ đề T1 từ mốc TU_SO trong script, áp 2026-12-18) |
+| `b5_check_doc_t1.py` | D11: khuôn đề thật TOPIK I Đọc câu 31–48 (chỉ đề T1 từ mốc TU_SO trong script, áp 2026-12-18) |
 | `b5_check_extra.py` | A8, A11, B3, B4, B8, C6, D1, D4, D6, D8, F1, F2, F3, F5, G3, G5, G6, I4, J2, J3 |
 
 Chạy: `python3 skill/scripts/b5_run_evals.py <mã đề>` (không dùng `-I`: cần `kiwipiepy`). Nếu thiếu `kiwipiepy` thì kiểm từ vượt trần và ngữ pháp được báo là chưa kiểm (CẢNH BÁO), không âm thầm bỏ qua.

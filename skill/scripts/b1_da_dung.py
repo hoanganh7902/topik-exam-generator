@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Kho "ĐÃ DÙNG": đáp án đúng đã xuất hiện ở từng nhóm câu của các đề đã có, để tác nhân soạn tránh trùng NGAY từ đầu
-(thay cho việc tự grep, hay bỏ sót; lỗi J1 lặp ở nhóm câu cơ bản T1 7–10, 11–14, 34–39, liên từ 55/69, thông báo T2 59–62).
+(thay cho việc tự grep, hay bỏ sót; lỗi J1 lặp ở nhóm câu cơ bản T1 liên từ 55/69, thông báo T2 59–62; riêng Nghe T1 1–14 và Đọc T1 31–39 từ PBT-T1-0088 được miễn, xem MIEN_TU_DEN).
 
   python3 skill/scripts/b1_da_dung.py tao  <T1|T2> [--ma <mã đề đang soạn, bỏ qua đề này>] [--so-de <thư mục exams/pbt>] [--ghi <tệp.md>]
       In (và ghi nếu có --ghi) bảng theo từng nhóm câu: đáp án đã dùng + số đề đã dùng. ĐƯA bảng này vào lời giao việc soạn.
@@ -22,14 +22,14 @@ sys.path.insert(0, HERE)
 import b5_check_similar as S  # noqa: E402
 import b5_check_nghe_t1 as N1  # noqa: E402
 
-# TOPIK I Nghe câu 1–14 từ PBT-T1-0088 (người dùng duyệt 2026-12-18): đề thật lặp đáp án (은행, 서점, 고향, 고마워요...),
-# nên được dùng lại đáp án trong design-guide/pbt/topik1-nghe-dap-an.md; không liệt kê, không cảnh báo các câu này.
-MIEN_TU_DEN = (1, 14)
+# TOPIK I Nghe câu 1–14 và Đọc câu 31–39 từ PBT-T1-0088 (người dùng duyệt 2026-12-18): đề thật lặp đáp án (은행, 서점, 고향, 나라, 아주...),
+# nên được dùng lại đáp án (danh sách chuẩn ở design-guide/pbt/topik1-nghe-dap-an.md); không liệt kê, không cảnh báo các câu này.
+MIEN_TU_DEN = ((1, 14), (31, 39))
 
 
 def mien(ma, so_cau_dau):
     """Câu/nhóm (theo số câu đầu) được miễn kiểm 'đã dùng' với đề ma."""
-    return N1.ap_dung(ma) and MIEN_TU_DEN[0] <= so_cau_dau <= MIEN_TU_DEN[1]
+    return N1.ap_dung(ma) and any(a <= so_cau_dau <= b for a, b in MIEN_TU_DEN)
 
 TOI_DA = 12     # chỉ xét đáp án đến 12 chữ Hàn
 TOI_THIEU = 2   # từ 2 chữ Hàn trở lên (1 âm tiết như 에, 을 không mang thông tin)

@@ -4,15 +4,16 @@ Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standa
 
 Độ dài tính bằng số chữ Hàn của đoạn và câu hỏi (không tính phương án); nhóm hai câu dùng chung một đoạn thì đoạn tính cho cả hai câu. Quy tắc chung ở `chung.md`.
 
+**Khuôn đề thật câu 31–48 (áp từ PBT-T1-0088, người dùng duyệt 2026-12-18):** câu 31–33 lấy phạm trù từ bảng C của `topik1-nghe-dap-an.md`; câu 34–39 theo cơ cấu loại chỗ trống cố định và đáp án từ quyển 1; từ nội dung từ quyển 2 trở đi gộp câu 31–48 tối đa 7% (đề thật 4,8–6,0%). Script `skill/scripts/b5_check_doc_t1.py` (mục D11) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.
+
 ### Câu 31–33: Chọn chủ đề của đoạn ngắn
 
 - **Câu lệnh chuẩn (giữ nguyên):** 무엇에 대한 내용입니까? <보기>와 같이 알맞은 것을 고르십시오.
 - **Đo (cố định):** Đọc đoạn văn tả ngắn, nắm chủ đề; dạng câu: Chọn chủ đề.
 - **Điểm (cố định):** 2, 2, 2.
-- **Bắt buộc của dạng câu:** Có <보기>. Hai câu ngắn cùng một chủ đề; 4 phương án là danh từ phạm trù ngắn, đáp án bao quát cả hai câu.
+- **Bắt buộc của dạng câu:** Có <보기>. Hai câu ngắn cùng một chủ đề; 4 phương án là danh từ phạm trù ngắn, đáp án bao quát cả hai câu. **Đáp án đúng và 3 nhiễu lấy từ bảng C** của `topik1-nghe-dap-an.md` (dùng chung với Nghe 11–14). Đáp án là danh từ khái quát, **không nằm nguyên văn** trong hai câu (đề thật: 한국 사람 / 프랑스 사람 → 나라; 눈 / 코 → 얼굴; 아버지, 어머니 → 부모). Từ nội dung từ quyển 2 trở đi (kể cả ngoài kho) tối đa 8% của nhóm (đề thật 0–8%).
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
-  - Phạm trù (가족, 나라, 나이, 날씨, 시간, 값, 이름, 생일...), mỗi câu một phạm trù khác nhau; chủ ngữ (저/형/친구/vật) tùy chọn.
-  - Phạm trù nêu qua từ khóa trực tiếp hay phải khái quát: tùy chọn.
+  - Chủ ngữ (저/형/친구/vật) tùy chọn; ba câu của nhóm ba phạm trù khác nhau. Được dùng lại phạm trù đã làm đáp án ở đề khác (đề thật lặp 나라, 값); chỉ đoạn văn phải khác.
 - **Giới hạn:** nội dung 13–21 chữ Hàn, 2 câu; mỗi phương án trung bình 1–2 chữ; không có từ ngoài trần cấp 2.
 - **Họ phương án nhiễu áp dụng:** B (Địa điểm, chủ đề, phạm trù, tình huống, vai). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
 - **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Phạm trù qua từ khóa trực tiếp (dễ) hay khái quát (khó).
@@ -22,10 +23,9 @@ Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standa
 - **Câu lệnh chuẩn (giữ nguyên):** <보기>와 같이 ( )에 들어갈 말로 가장 알맞은 것을 고르십시오.
 - **Đo (cố định):** Đọc đoạn văn tả ngắn, nắm văn cảnh; dạng câu: Chọn từ/cụm điền vào chỗ trống.
 - **Điểm (cố định):** 2, 2, 2, 3, 3, 2.
-- **Bắt buộc của dạng câu:** Có <보기>. Một đến hai câu ngắn, **đúng một chỗ trống ( )**; 4 phương án cùng từ loại.
+- **Bắt buộc của dạng câu:** Có <보기>. Một đến hai câu ngắn, **đúng một chỗ trống ( )**; 4 phương án cùng từ loại. **Cơ cấu cố định của đề (cả 4 kỳ thật):** sáu đáp án đúng là đúng **1 trợ từ, 1 danh từ, 1 phó từ, 1 tính từ, 2 động từ**; câu 39 luôn là động từ trong cụm quen (마음에 듭니다, 사진을 찍습니다, 춤을 춥니다). Vị trí cụ thể của từng loại rút ngẫu nhiên trong ràng buộc này. **Đáp án đúng là từ quyển 1** (bài 1–15); phương án nhiễu dùng từ quyển 1–2. Từ nội dung từ quyển 2 trở đi (kể cả ngoài kho) tối đa 8% của nhóm (đề thật 4–7%). Hai câu của đoạn là câu đơn đuôi -ㅂ니다/-습니다, dấu hiệu nghĩa nằm ngay câu kia.
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
-  - Loại chỗ trống: trợ từ, danh từ, trạng từ, hoặc dạng chia của động từ/tính từ. Chọn ngẫu nhiên từng câu, không cố định theo số câu. Ở đề thật, hai câu 3 điểm (37, 38) chỉ gặp trạng từ hoặc vị ngữ; giữ điều này.
-  - Chủ đề và bối cảnh câu tùy chọn; từ vựng rút theo chủ đề.
+  - Chủ đề và bối cảnh câu tùy chọn. Được dùng lại đáp án đã có ở đề khác (đề thật lặp 아주, 우산, 식당...); chỉ đoạn văn phải khác.
 - **Giới hạn:** nội dung 10–19 chữ Hàn, 2 câu; mỗi phương án trung bình 1–6 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu.
 - **Họ phương án nhiễu áp dụng:** F (Điền chỗ trống). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
 - **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Loại chỗ trống (trợ từ, danh từ dễ hơn trạng từ, vị ngữ). Dấu hiệu nghĩa nằm ngay câu trước (dễ) hay phải theo cả hai câu (khó).
@@ -35,9 +35,9 @@ Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standa
 - **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 맞지 않는 것을 고르십시오.
 - **Đo (cố định):** Đọc văn bản thực dụng, nắm chi tiết; dạng câu: Chọn nội dung KHÔNG khớp.
 - **Điểm (cố định):** 3, 3, 3.
-- **Bắt buộc của dạng câu:** Văn bản thực dụng **dạng hình hoặc biểu mẫu**; bản nháp ghi nội dung bằng chữ để dựng hình ở bước 6. 4 phương án là mệnh đề ngắn, **ba khớp, một sai**; chữ "않는" trong câu lệnh được gạch chân.
+- **Bắt buộc của dạng câu:** Văn bản thực dụng **dạng hình hoặc biểu mẫu**; bản nháp ghi nội dung bằng chữ để dựng hình ở bước 6. 4 phương án là mệnh đề ngắn, **ba khớp, một sai**; chữ "않는" trong câu lệnh được gạch chân. Mỗi phương án là **một câu đơn** -ㅂ니다/-습니다 nêu một thông tin (부산으로 갑니다 / 표는 오만 구천 원입니다); không dùng -는 데 ... 듭니다, -ㄹ 수 있습니다, so sánh 보다 더 trong phương án.
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
-  - Loại văn bản: dự báo thời tiết, vé, thời khóa biểu, lịch, thực đơn, bảng giá, thông báo, bản đồ... Ba câu của nhóm dùng ba loại khác nhau.
+  - Loại văn bản lấy trong: vé (tàu, xe, phim), tờ ghi chú hoặc tin nhắn, áp phích sự kiện, thông báo giờ mở cửa, phiếu giảm giá, thời khóa biểu, thực đơn. Ba câu của nhóm dùng ba loại khác nhau và **ba dịch vụ khác nhau** (không ba văn bản cùng về sửa đồ).
   - Số mục trong văn bản trong giới hạn; kiểu chi tiết bị đổi ở phương án sai (xem họ I).
 - **Giới hạn:** nội dung là hình hoặc biểu mẫu (không tính chữ); mỗi phương án trung bình 7.8–16.5 chữ; tối đa 2 từ ngoài trần cấp 2 mỗi câu.
 - **Họ phương án nhiễu áp dụng:** I (Chọn nội dung KHÔNG khớp). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
@@ -48,9 +48,9 @@ Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standa
 - **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 내용이 같은 것을 고르십시오.
 - **Đo (cố định):** Đọc đoạn văn tả ngắn, nắm chi tiết; dạng câu: Chọn nội dung khớp.
 - **Điểm (cố định):** 3, 2, 3.
-- **Bắt buộc của dạng câu:** Đoạn **3 câu** về việc trong đời sống; 4 phương án là mệnh đề; đúng một phương án khớp.
+- **Bắt buộc của dạng câu:** Đoạn **3 câu** về một việc trong ngày của người viết hoặc người thân; 4 phương án là mệnh đề; đúng một phương án khớp. Ngữ pháp quyển 1 là chính (-려고, -아서, -고 싶다, -지만); không dùng -다가, -기 때문에, định ngữ quá khứ dài (쓰다 남은, 제가 번 돈). Phương án câu 43–48 dài trung bình tối đa 15,0 chữ Hàn (đề thật 13,2, cao nhất 14,5).
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
-  - Chủ đề, nhân vật (저, gia đình, bạn bè), thì (quá khứ, hiện tại, dự định) tùy chọn; ba câu của nhóm dùng ba chủ đề khác nhau.
+  - Nhân vật (저, gia đình, bạn bè), thì (quá khứ, hiện tại, dự định) tùy chọn; ba câu của nhóm dùng ba chủ đề khác nhau.
 - **Giới hạn:** nội dung 41–56 chữ Hàn, 3 câu; mỗi phương án trung bình 11–15.8 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 46 chữ; vừa 46–51; dài ≥ 51.
 - **Họ phương án nhiễu áp dụng:** C (Nội dung khớp, chi tiết). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
 - **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Phương án đúng lặp lại một câu (dễ) hay diễn đạt lại, kết hợp hai câu (khó). Độ dài đoạn.
@@ -60,9 +60,9 @@ Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standa
 - **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 중심 내용을 고르십시오.
 - **Đo (cố định):** Đọc đoạn văn tả ngắn, suy luận ý chính; dạng câu: Chọn ý chính.
 - **Điểm (cố định):** 3, 3, 2.
-- **Bắt buộc của dạng câu:** Đoạn **3 câu** của người xưng 저는/나; câu hỏi về ý chính (tình cảm hoặc mong muốn của người viết); 4 phương án là câu xưng 저는.
+- **Bắt buộc của dạng câu:** Đoạn **3 câu** của người xưng 저는/나; câu hỏi về ý chính (tình cảm hoặc mong muốn của người viết); 4 phương án là câu xưng 저는. Đoạn kể **một việc cụ thể** (bạn về nước, sắp đến mùa trượt tuyết, gặp lại bạn cũ, thư viện mới mở) và ý chính là **cảm xúc hoặc mong muốn** của người viết về việc đó (슬펐습니다, 타고 싶습니다, 좋았습니다, 마음에 듭니다). **Không dùng** thói quen, phương pháp học, quan niệm sống (đi bộ cho thoải mái đầu óc, dùng lại vở cũ, sống tối giản, học từ qua bài hát).
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
-  - Chủ đề và loại ý chính (mong muốn, tình cảm, quyết định, nhận xét); hình thức kết thúc phương án (~싶습니다, ~좋습니다, ~합니다...) tùy chọn.
+  - Việc cụ thể và nhân vật tùy chọn; hình thức kết thúc phương án (~싶습니다, ~좋습니다, ~합니다...) tùy chọn.
 - **Giới hạn:** nội dung 38–59 chữ Hàn, 3 câu; mỗi phương án trung bình 11.8–15.8 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 45 chữ; vừa 45–52; dài ≥ 52.
 - **Họ phương án nhiễu áp dụng:** D (Ý chính, chủ đề). Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.
 - **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** Ý chính nằm ở câu cuối nêu thẳng (dễ) hay phải rút từ lý do và hành động (khó).

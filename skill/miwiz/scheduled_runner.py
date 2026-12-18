@@ -224,9 +224,10 @@ def part_check(code, part, env, scope="all", final=False):
     (destination / "de-nhap.md").write_text("# PHẦN " + section + "\n\n" + draft, encoding="utf-8")
     call(ROOT / "skill/scripts/b5_check_structure.py", [code, "--so-de", str(scratch), "--cau", scope], env)
     kiem_dinh_dang_phan(code, part, scratch, low, high, env)       # cùng kiểm định dạng của b4_gen_scripts, trên phần này
-    if "-T1-" in code and part == "nghe":
-        # D10 (2026-12-18): khuôn đề thật Nghe T1 (câu 1–14, 22–24, 29–30); script tự bỏ qua đề trước PBT-T1-0088
-        call(ROOT / "skill/scripts/b5_check_nghe_t1.py", [code, "--so-de", str(scratch), "--cau", scope], env)
+    if "-T1-" in code and part in ("nghe", "doc"):
+        # D10 (Nghe) và D11 (Đọc) (2026-12-18): khuôn đề thật TOPIK I; script tự bỏ qua đề trước PBT-T1-0088
+        call(ROOT / "skill/scripts" / ("b5_check_nghe_t1.py" if part == "nghe" else "b5_check_doc_t1.py"),
+             [code, "--so-de", str(scratch), "--cau", scope], env)
     if "-T1-" in code and not final:
         # TOPIK I: J1 (trùng ý với đề cũ) kiểm ngay mỗi khoảng vừa ghi, không chờ --final, để khỏi viết lại hàng loạt ở cuối
         call(ROOT / "skill/scripts/b5_check_part.py", [code, part], env)

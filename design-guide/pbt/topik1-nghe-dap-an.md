@@ -1,13 +1,13 @@
-# Danh sách đáp án chuẩn: TOPIK I Nghe câu 5–14
+# Danh sách đáp án chuẩn: TOPIK I Nghe câu 5–14 và Đọc câu 31–33
 
-Áp dụng cho đề từ **PBT-T1-0088** trở đi (người dùng duyệt 2026-12-18, sau phản hồi "câu nghe khó").
-Đề cũ hơn giữ quy tắc cũ. Script `skill/scripts/b5_check_nghe_t1.py` đọc thẳng các bảng A, B, C dưới đây
+Áp dụng cho đề từ **PBT-T1-0088** trở đi (Nghe câu 5–14 và Đọc câu 31–33; xem `topik1-nghe.md` và `topik1-doc.md`) (người dùng duyệt 2026-12-18, sau phản hồi "đề khó").
+Đề cũ hơn giữ quy tắc cũ. Script `skill/scripts/b5_check_nghe_t1.py` (D10) và `skill/scripts/b5_check_doc_t1.py` (D11) đọc thẳng các bảng A, B, C dưới đây
 (cột đầu bảng B, C và cột cuối bảng A; dòng "Câu nhiễu hay dùng"): sửa bảng là sửa kiểm.
 Nguồn: đáp án và phương án nhiễu của 4 kỳ thật 41, 47, 52, 60 và kho từ `vocab/vocab_final.tsv` (cấp 1–2).
 Từ ghép có dấu cách (옷 가게, 사진관...) đã xuất hiện ở đề thật, ghép từ hai từ cấp 1.
 
 Quy tắc dùng:
-- Đáp án đúng câu 5–14 **chỉ lấy từ danh sách này**. Phương án nhiễu cũng lấy từ cùng danh sách.
+- Đáp án đúng Nghe 5–14 và Đọc 31–33 **chỉ lấy từ danh sách này** (A cho Nghe 5–6, B cho Nghe 7–10, C cho Nghe 11–14 và Đọc 31–33). Phương án nhiễu cũng lấy từ cùng danh sách.
 - **Được dùng lại đáp án** giữa các đề (đề thật lặp 은행, 서점, 고향, 고마워요... qua nhiều kỳ). Chống trùng chỉ xét lời thoại và tình huống, không xét đáp án.
 - Mỗi đề: không lặp đáp án đúng trong cùng một nhóm câu.
 - Không chép nguyên một câu của đề thật (lượt 1 + bộ 4 phương án): J2 vẫn chặn khi giống đề thật từ 0,85. Đổi lời thoại hoặc bộ phương án.
@@ -96,7 +96,7 @@ Từ khóa so khớp theo gốc (bỏ 다; động từ chia dạng rút gọn t
 Phương án nhiễu: 3 địa điểm khác trong bảng, **không có từ khóa trong hội thoại** và khác loại hoạt động với đáp án
 (đề thật: 극장 / 서점 / 약국 / 시장). Câu "khó" được phép dùng hai chi tiết kết hợp, nhưng đáp án vẫn phải ở bảng này.
 
-## C. Câu 11–14: phạm trù (đáp án → kiểu hội thoại)
+## C. Phạm trù: Nghe câu 11–14 và Đọc câu 31–33 (đáp án → kiểu hội thoại hoặc đoạn)
 
 Đáp án là **danh từ khái quát**, KHÔNG phải vật cụ thể được nói trong hội thoại (không dùng 필통, 가위, 열쇠, 지갑, 수건 làm đáp án).
 Hội thoại nói về một trường hợp cụ thể của phạm trù đó.
@@ -132,6 +132,10 @@ Hội thoại nói về một trường hợp cụ thể của phạm trù đó.
 | 맛 | 이 음식 어때요? 좀 매워요 |
 | 수업 ☆ / 숙제 / 시험 | 시험이 언제예요? 다음 주 월요일이에요 |
 | 선물 | 친구 생일에 뭘 줄 거예요? |
+| 방학 ★ | 월요일에는 수업이 없습니다. 학교에 가지 않습니다. (Đọc 31–33) |
+| 얼굴 ★ | 동생은 눈이 큽니다. 코는 작습니다. (Đọc 31–33) |
+| 부모 ★ | 아버지, 어머니는 서울에 삽니다. 회사에 다닙니다. (Đọc 31–33) |
+| 공부 ☆ / 누나 ☆ / 쇼핑 ☆ / 친구 ☆ | (đề thật Đọc 31–33 chỉ làm nhiễu) |
 | 메뉴 ☆ / 시계 ☆ / 장소 ☆ / 번호 ☆ / 일 ☆ | (đề thật chỉ làm nhiễu) |
 
 Phương án nhiễu: 3 phạm trù khác trong bảng; được đặt **một** nhiễu cùng nhóm nghĩa với đáp án

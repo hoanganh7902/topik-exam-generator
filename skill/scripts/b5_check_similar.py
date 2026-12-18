@@ -18,9 +18,10 @@ import argparse, csv, glob, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import b5_check_nghe_t1 as N1  # noqa: E402
 
-# TOPIK I Nghe câu 1–14 từ PBT-T1-0088 (người dùng duyệt 2026-12-18): đáp án lấy từ danh sách chuẩn và được dùng lại như đề thật,
-# lời thoại ngắn theo khuôn; chỉ tính cùng ý khi lời thoại gần như y hệt (độ giống nội dung >= NGUONG_KHUON), không cộng điểm đáp án.
+# TOPIK I Nghe câu 1–14 và Đọc câu 31–39 từ PBT-T1-0088 (người dùng duyệt 2026-12-18): đáp án được dùng lại như đề thật,
+# lời thoại và đoạn văn ngắn theo khuôn; chỉ tính cùng ý khi nội dung gần như y hệt (độ giống nội dung >= NGUONG_KHUON), không cộng điểm đáp án.
 NGUONG_KHUON = 0.85
+CAU_KHUON = ((1, 14), (31, 39))
 
 CAU = re.compile(r"^###\s+câu\s+(\d+)\s*\(([^)]*)\)", re.M)
 DAP_AN = re.compile(r"đáp án\s*([①②③④])")
@@ -162,7 +163,7 @@ def main():
         limit = int(0.2 * len(cur))  # số câu cùng ý tối đa (không quá 20%)
         flagged = []
         for n, q in cur.items():
-            khuon = N1.ap_dung(a.ma_de) and 1 <= n <= 14
+            khuon = N1.ap_dung(a.ma_de) and any(x <= n <= y for x, y in CAU_KHUON)
             bq, ba = bigrams(q["noi_dung"]), bigrams(q["dap_an"])
             best = None
             for m, o in old.items():

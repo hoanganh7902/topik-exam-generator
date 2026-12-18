@@ -422,6 +422,10 @@ class PartCheckT1Tests(unittest.TestCase):
         self.assertEqual(calls[2][1], ["PBT-T1-9990", "nghe"])
         calls, _, _ = self.chay("PBT-T1-9990", "doc", "31-33")
         self.assertNotIn("b5_check_nghe_t1.py", [n for n, _ in calls])
+        self.assertIn("b5_check_doc_t1.py", [n for n, _ in calls])        # D11 (2026-12-18)
+        self.assertEqual([c for n, c in calls if n == "b5_check_doc_t1.py"][0][-2:], ["--cau", "31-33"])
+        calls, _, _ = self.chay("PBT-T2-9990", "doc-a")
+        self.assertNotIn("b5_check_doc_t1.py", [n for n, _ in calls])
         calls, _, _ = self.chay("PBT-T2-9990", "doc-a")
         self.assertEqual([n for n, _ in calls], ["b5_check_structure.py"])
 

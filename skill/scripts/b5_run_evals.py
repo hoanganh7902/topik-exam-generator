@@ -44,6 +44,7 @@ MUC = {
     "B5": ("B. Phạm vi kiến thức", "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."),
     "D2": ("D. Phân loại trình độ", "Điều chỉnh đáp án đúng theo khung.tsv (cột dap_an_dung); đổi thứ tự phương án trong các câu liên quan để phân bố đạt 7–8 (Nghe), 10 (Đọc), không quá 3 câu liên tiếp."),
     "D10": ("D. Phân loại trình độ", "Sửa câu theo khuôn đề thật ở design-guide/pbt/topik1-nghe.md; đáp án câu 5–14 lấy từ design-guide/pbt/topik1-nghe-dap-an.md."),
+    "D11": ("D. Phân loại trình độ", "Sửa câu theo khuôn đề thật ở design-guide/pbt/topik1-doc.md; phạm trù câu 31–33 lấy từ bảng C của design-guide/pbt/topik1-nghe-dap-an.md; thay từ quyển 2 trở đi bằng từ quyển 1."),
     "D3": ("D. Phân loại trình độ", "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."),
     "G1": ("G. Kịch bản voice", "Bổ sung khối [VOICE | câu N] còn thiếu hoặc sửa nhãn 남자 :/여자 : cho đúng khuôn."),
     "H1": ("H. Kịch bản ảnh", "Sửa khối [HÌNH] đúng khuôn: [HÌNH | câu N | loại A-E | tệp ten.png | WxH px] và các trường bắt buộc của loại."),
@@ -254,21 +255,22 @@ def tang1(d, root, ma_de):
         info.append(("Kiểm bổ sung (ngày–thứ, tổng điểm, cấm nội dung, voice, trùng đề thật)",
                      f"{sum(x['muc'] == 'CHẶN' for x in ex)} CHẶN, {sum(x['muc'] == 'CẢNH BÁO' for x in ex)} CẢNH BÁO, "
                      f"{sum(x['muc'] == 'GHI CHÚ' for x in ex)} ghi chú"))
-    # D10 khuôn đề thật Nghe TOPIK I (2026-12-18; script tự bỏ qua đề trước PBT-T1-0088)
+    # D10 (Nghe) và D11 (Đọc): khuôn đề thật TOPIK I (2026-12-18); mỗi script tự bỏ qua đề trước PBT-T1-0088
     if "-T1-" in ma_de:
-        pk = subprocess.run([sys.executable, os.path.join(HERE, "b5_check_nghe_t1.py"), ma_de, "--json"] + extra, capture_output=True, text=True)
-        try:
-            kh = json.loads(pk.stdout)
-        except ValueError:
-            kh = None
-        if kh is None:
-            info.append(("Khuôn đề thật Nghe T1 (D10)", "BỎ QUA (script lỗi)"))
-            items.append(issue("X", None, "CẢNH BÁO", "Chưa chạy được b5_check_nghe_t1.py: " + (pk.stderr.strip().splitlines() or ["không có kết quả"])[-1], 1,
-                               "Sửa lỗi script rồi chạy lại."))
-        else:
-            for x in kh:
-                items.append(issue(x["ma_muc"], x["cau"], x["muc"], x["mo_ta"], 1, x.get("sua")))
-            info.append(("Khuôn đề thật Nghe T1 (D10)", f"{len(kh)} CHẶN"))
+        for ten, nhan in (("b5_check_nghe_t1.py", "Khuôn đề thật Nghe T1 (D10)"), ("b5_check_doc_t1.py", "Khuôn đề thật Đọc T1 (D11)")):
+            pk = subprocess.run([sys.executable, os.path.join(HERE, ten), ma_de, "--json"] + extra, capture_output=True, text=True)
+            try:
+                kh = json.loads(pk.stdout)
+            except ValueError:
+                kh = None
+            if kh is None:
+                info.append((nhan, "BỎ QUA (script lỗi)"))
+                items.append(issue("X", None, "CẢNH BÁO", f"Chưa chạy được {ten}: " + (pk.stderr.strip().splitlines() or ["không có kết quả"])[-1], 1,
+                                   "Sửa lỗi script rồi chạy lại."))
+            else:
+                for x in kh:
+                    items.append(issue(x["ma_muc"], x["cau"], x["muc"], x["mo_ta"], 1, x.get("sua")))
+                info.append((nhan, f"{len(kh)} CHẶN"))
     # hình thức dòng "Nhiễu:" (số chiến lược, nhãn đúng phương án): script làm, tầng 2 không kiểm lại
     pn = subprocess.run([sys.executable, os.path.join(HERE, "b5_check_nhan.py"), ma_de, "--json"] + extra, capture_output=True, text=True)
     try:
