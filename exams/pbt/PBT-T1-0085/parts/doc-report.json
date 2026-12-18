@@ -1,0 +1,498 @@
+{
+  "part": "doc",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "checks": {
+    "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T1-0085 doc --final",
+    "exit_code": 0,
+    "structure": {
+      "loi": 0,
+      "ghi_chu_tu_vung": 22,
+      "do_dai": "Đạt cả khoảng chuẩn và mức mục tiêu khung ở lần kiểm cuối"
+    },
+    "grammar": {
+      "chan": 0,
+      "canh_bao": 2,
+      "ngoai_le": "Hai câu lệnh cố định câu 52 và 63; có lý do trong ngoai_le_ngu_phap"
+    },
+    "j1": {
+      "cap_nghi_ngo": 0,
+      "so_de_doi_chieu": 85,
+      "de_dang_soan_song_song": 1
+    },
+    "dap_an_da_dung": {
+      "nguong": "ít nhất 2 đề cùng nhóm",
+      "trung": 0
+    },
+    "media_script_format": "Đạt trong part-check; chưa tạo hình",
+    "self_solve": "Đã tự thử bốn phương án mỗi câu, đặc biệt 53, 57, 58, 59, 61, 67; chưa thay giải mù độc lập",
+    "final": "PASS",
+    "doc_sha256": "17f5e095803d46b38498791d270f9bd50128de6184fda02f1e1b4f41b2987ec7",
+    "so_cau": 40,
+    "tong_diem": 100,
+    "phan_bo_dap_an": {
+      "①": 10,
+      "②": 10,
+      "③": 10,
+      "④": 10
+    },
+    "log_ngu_phap": ".runtime/part-checks/PBT-T1-0085/doc/PBT-T1-0085/bao-cao-ngu-phap.md"
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 31,
+      "doi_chieu": "PBT-T1-0084 câu 31",
+      "xu_ly": "Đã viết lại tình huống tin nhắn; lần cuối không còn cặp nghi ngờ."
+    },
+    {
+      "cau": 37,
+      "doi_chieu": "PBT-T1-0051 câu 38",
+      "xu_ly": "Khác tình huống thời tiết với mua bánh; đã đổi văn cảnh để loại cả tương đồng bề mặt."
+    },
+    {
+      "cau": 51,
+      "doi_chieu": "PBT-T1-0049 và 0057 câu 51",
+      "xu_ly": "Đã bỏ đáp án liên từ 그러나 bị dùng nhiều, đổi thành cụm nội dung về ánh sáng."
+    },
+    {
+      "cau": 57,
+      "doi_chieu": "PBT-T1-0047 câu 58 và PBT-T1-0033 câu 58",
+      "xu_ly": "Đã bỏ tình huống chậu cây và làm túi, chuyển sang dùng lá khô làm dấu sách; cuối cùng 0 cặp nghi ngờ."
+    }
+  ],
+  "chu_de": {
+    "31": "tin chữ trên điện thoại",
+    "32": "tiền mặt trên xe buýt",
+    "33": "chỗ ngồi xe buýt",
+    "34": "sinh nhật chị em sinh đôi",
+    "35": "giữ mũ trong gió",
+    "36": "tuổi em bé",
+    "37": "trời quang sau mưa",
+    "38": "bà chỉ ăn rau",
+    "39": "nhiệt độ ban đêm",
+    "40": "sửa ô không sửa tay cầm",
+    "41": "giá sửa giày theo đối tượng",
+    "42": "nhận đồng hồ đã trả phí",
+    "43": "vé giờ vào bảo tàng tranh",
+    "44": "bản đồ vườn thú",
+    "45": "hướng dẫn bật máy trên radio",
+    "46": "nghỉ vận động vai khi làm việc",
+    "47": "xem lại bài sai",
+    "48": "học từ qua bài hát",
+    "49–50": "tự quay bài thuyết trình để luyện nói rõ",
+    "51–52": "đèn và nước trong phòng khách ngủ",
+    "53–54": "tận dụng vải giảm tiếng ghế",
+    "55–56": "đặt đồ lớn theo hướng mở cửa",
+    "57": "lá khô làm dấu sách",
+    "58": "hỏi chất liệu cốc nhẹ",
+    "59–60": "bảng tên cây và ngày tưới",
+    "61–62": "mua lê đủ ăn, tránh bỏ phí",
+    "63–64": "mang bát mua món ăn kèm",
+    "65–66": "so sánh đơn giá theo cùng lượng",
+    "67–68": "số nhà có đèn giúp tìm địa chỉ",
+    "69–70": "cùng dọn lối đi ra trạm xe"
+  },
+  "ngoai_le_ngu_phap": [
+    {
+      "cau": 52,
+      "mau": "ᆫ지",
+      "ly_do": "Nằm nguyên văn trong câu lệnh bắt buộc 무엇에 대한 내용인지 맞는 것을 고르십시오 của design-guide; không phải cấu trúc thêm vào đoạn soạn."
+    },
+    {
+      "cau": 63,
+      "mau": "었+는지",
+      "ly_do": "Nằm nguyên văn trong câu lệnh bắt buộc 왜 윗글을 썼는지 맞는 것을 고르십시오 của design-guide; giữ đúng mẫu, người duyệt xét lại."
+    }
+  ],
+  "ngoai_le_da_dung": [],
+  "tra_cuu_tu_ngoai_kho": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "luu_y": "Grade KRDICT sơ/trung/cao chỉ tham khảo, không xác nhận exactTOPIK1–6. Chỉ chọn mục từ và sense đúng nghĩa theo cả chữ Hàn và id; không lấy ví dụ.",
+    "bang_dan_chung": [
+      {
+        "tu_tieng_Han": "가사",
+        "id": "15399",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "ca từ, lời bài hát",
+            "giai_nghia": "Lời hát gắn với nhạc."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15399"
+      },
+      {
+        "tu_tieng_Han": "고객",
+        "id": "28003",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "khách hàng",
+            "giai_nghia": "Người sử dụng dịch vụ hay mua sản phẩm."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28003"
+      },
+      {
+        "tu_tieng_Han": "꺼내다",
+        "id": "62265",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "rút ra, lôi ra, lấy ra",
+            "giai_nghia": "Khiến cho đồ vật đang ở trong ra ngoài."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62265"
+      },
+      {
+        "tu_tieng_Han": "나뭇잎",
+        "id": "38858",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "lá cây",
+            "giai_nghia": "Những lá mọc ra từ thân hay cành cây."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38858"
+      },
+      {
+        "tu_tieng_Han": "날아가다",
+        "id": "58275",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "bay đi",
+            "giai_nghia": "Bay lên không trung."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58275"
+      },
+      {
+        "tu_tieng_Han": "네",
+        "id": "64556",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "bốn",
+            "giai_nghia": "Bốn"
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64556"
+      },
+      {
+        "tu_tieng_Han": "동네",
+        "id": "62417",
+        "sense_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "làng xóm, thôn xóm, khu phố",
+            "giai_nghia": "Nơi tập hợp nhiều nhà cửa sinh sống của con người."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62417"
+      },
+      {
+        "tu_tieng_Han": "두다",
+        "id": "48279",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "để, để đó, để vậy, sẵn",
+            "giai_nghia": "Từ thể hiện sự thực hiện hành động do từ ngữ phía trước thể hiện và liên tục duy trì nguyên vẹn kết quả đó."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48279"
+      },
+      {
+        "tu_tieng_Han": "마르다",
+        "id": "64677",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "khô",
+            "giai_nghia": "Hơi nước bay đi hết nên không còn nữa."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64677"
+      },
+      {
+        "tu_tieng_Han": "문장",
+        "id": "57177",
+        "sense_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "câu",
+            "giai_nghia": "Đơn vị cơ bản tạo thành lời nói và câu chữ, thể hiện ý nghĩa hoàn chỉnh thông qua dạng trần thuật, nghi vấn, mệnh lệnh, cảm thán..."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177"
+      },
+      {
+        "tu_tieng_Han": "비교",
+        "id": "63521",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "sự so sánh",
+            "giai_nghia": "Việc cùng đưa ra hai thứ trở lên và xem điểm nào giống và khác."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63521"
+      },
+      {
+        "tu_tieng_Han": "수리",
+        "id": "91787",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "sự sửa chữa ",
+            "giai_nghia": "Việc xem xét và chữa đồ vật bị hư. "
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91787"
+      },
+      {
+        "tu_tieng_Han": "쌍둥이",
+        "id": "16483",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "cặp sinh đôi, cặp song sinh",
+            "giai_nghia": "Hai trẻ hay con con trở lên được sinh ra một lượt từ trong một bụng."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16483"
+      },
+      {
+        "tu_tieng_Han": "안심",
+        "id": "66427",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "sự an tâm, sự yên tâm",
+            "giai_nghia": "Cảm giác bình an, không có sự bận tâm lo lắng."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66427"
+      },
+      {
+        "tu_tieng_Han": "옮기다",
+        "id": "67843",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "chuyển",
+            "giai_nghia": "Làm cho di dịch từ nơi này sang nơi khác."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67843"
+      },
+      {
+        "tu_tieng_Han": "우리",
+        "id": "17182",
+        "sense_id": "3",
+        "nghia": [
+          {
+            "tu_tuong_duong": "(của) chúng tôi",
+            "giai_nghia": "Khi nói vời người thấp hơn mình, từ người nói sử dụng để chỉ một sự thuộc về một đối tượng nào đó với thái độ  thân mật."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17182"
+      },
+      {
+        "tu_tieng_Han": "이웃",
+        "id": "31487",
+        "sense_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "hàng xóm, người láng giềng",
+            "giai_nghia": "Nhà ở gần nhà mà mình đang sống. Hoặc người sống ở đó."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=31487"
+      },
+      {
+        "tu_tieng_Han": "자세히",
+        "id": "71196",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "một cách chi tiết, một cách cụ thể, một cách tỉ mỉ",
+            "giai_nghia": "Một cách cụ thể và rõ ràng đến phần rất nhỏ nhặt."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71196"
+      },
+      {
+        "tu_tieng_Han": "종이",
+        "id": "75802",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "giấy",
+            "giai_nghia": "Cái được làm mỏng từ nguyên liệu gỗ, dùng vào nhiều việc như viết chữ, vẽ tranh và in ấn..."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802"
+      },
+      {
+        "tu_tieng_Han": "주민",
+        "id": "25948",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "cư dân",
+            "giai_nghia": "Người dân sống trong một khu vực nhất định. "
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=25948"
+      },
+      {
+        "tu_tieng_Han": "찾아가다",
+        "id": "71812",
+        "sense_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "tìm lại, đi lấy",
+            "giai_nghia": "Đi nhận lại và mang về cái đã mất, đồ gửi hay đồ đã cho mượn."
+          }
+        ],
+        "grade_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71812"
+      },
+      {
+        "tu_tieng_Han": "화분",
+        "id": "73230",
+        "sense_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "chậu hoa cảnh, chậu hoa",
+            "giai_nghia": "Đồ đựng đất và trồng hoa hay cây cỏ."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73230"
+      }
+    ],
+    "chua_xac_minh": [
+      {
+        "tu": "윗글",
+        "ly_do": "Không có mục từ đúng trong KRDICT cục bộ; xuất hiện trong câu lệnh cố định, giữ nguyên theo design-guide."
+      },
+      {
+        "tu": "윗",
+        "ly_do": "Không có mục từ độc lập đúng trong KRDICT cục bộ; kết quả tách của 윗글 trong câu lệnh cố định."
+      }
+    ],
+    "tach_tu_nham": [
+      {
+        "may_neu": "너",
+        "thuc_te": "네 다리 (bốn chân)",
+        "doi_chieu": "네 id 64556, không phải đại từ 너. Bản cuối đổi thành 의자 다리 để tránh cảnh báo tách nhầm."
+      }
+    ],
+    "da_bo_sau_khi_tra": [
+      "두다",
+      "네",
+      "이웃"
+    ]
+  },
+  "limitations": [
+    "Chưa giải mù hoặc duyệt bản ngữ độc lập; đây là bản soạn, không phải ĐẠT EVALS VÒNG 1.",
+    "Chưa tạo media, PDF, evals hoặc upload; đúng giới hạn lời giao việc.",
+    "Không có công cụ xác nhận model theo profile trong phiên; không tạo inventory/preflight mới, không cấp mã hoặc gọi agents.",
+    "Lần đọc gộp đầu bị giới hạn đầu ra công cụ; đã đọc bổ sung các gói bị cắt để thấy đủ dấu HẾT TỆP/HẾT GÓI."
+  ],
+  "canh_bao_chu_de": [
+    {
+      "nhom": [
+        "51–52",
+        "55–56"
+      ],
+      "ly_do": "Chung từ chung 물건, 생각, 자리; một nhóm đèn/nước dùng ban đêm, một nhóm hướng cửa và đồ lớn, khác thông tin cần đọc."
+    },
+    {
+      "nhom": [
+        "51–52",
+        "61–62"
+      ],
+      "ly_do": "Chung 물건, 생각, 필요; chuẩn bị phòng khách ngủ khác quyết định lượng lê vừa ăn."
+    },
+    {
+      "nhom": [
+        "61–62",
+        "65–66"
+      ],
+      "ly_do": "Cùng phạm vi mua sắm đã được giao nhưng khác mục tiêu: 61 trải nghiệm giảm lượng để tránh bỏ phí, 65 giải thích so sánh đơn giá trên cùng lượng."
+    },
+    {
+      "nhom": [
+        "63–64",
+        "65–66"
+      ],
+      "ly_do": "Chung 가게, 상자 và từ câu lệnh 윗글; mang bát mua đồ ăn khác đọc đơn giá trên nhãn."
+    }
+  ]
+}

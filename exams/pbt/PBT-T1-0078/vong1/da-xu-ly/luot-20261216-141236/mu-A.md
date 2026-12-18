@@ -1,0 +1,9 @@
+# Nhận xét đọc mù A — PBT-T1-0078
+
+Đã đọc bản trích đính trong lời giao việc và mục 7–8 của design-guide/pbt/chung.md; chưa mở gói duyệt hoặc báo cáo. Phạm vi đánh giá: 22, 65, 66; đã đọc phần dùng chung và các câu cạnh bên được đính để kiểm độc lập câu.
+
+- Câu 22: đáp án duy nhất ②. Người nữ hai lần thể hiện mong muốn có đường an toàn cho người đi bộ vào cuối tuần; ① trái ý, ③ không được đề nghị, ④ trái với lời nữ về trẻ đạp xe. Ngoại lệ xe chở hàng buổi sáng không mâu thuẫn với đường hạn chế xe cuối tuần. Lời thoại nhất quán 해요체, ngữ pháp và cách diễn đạt phù hợp A2; không thấy đồng âm tạo đáp án khác hoặc số/giờ cần đối chiếu. Đo nhận biết ý chính/thái độ A2, không đòi kiến thức giao thông chuyên môn. Không phát hiện lỗi cứng A2/A5/A10/B5/B7/C1/C4/D7/F1–F4/F6–F9/G3/G7; H2–H4/H7 không áp dụng vì không có ảnh.
+- Câu 65: đáp án duy nhất ①. Đau ngón chân hoặc giày tuột dẫn tới đổi cỡ, được củng cố ngay sau đó bằng hai hệ quả giày quá nhỏ/quá lớn. Ba phương án còn lại không giải quyết nguyên nhân và trái lời khuyên thử giày. Cụm đầu “오래 신고 나가지 마세요” hơi cô đọng nhưng trong ngữ cảnh vẫn hiểu được là tránh mang giày mới lâu khi ra ngoài; không dạy sai ngữ pháp và không phải lỗi cứng. Đo liên kết nguyên nhân–lời khuyên và điền cụm A2. Không phát hiện lỗi cứng A2/A5/A10/B5/B7/C1/C4/D7/F1–F4/F6–F9; câu 66 không cung cấp trực tiếp lời điền về đổi cỡ. G3/G7/H2–H4/H7 không áp dụng.
+- Câu 66: đáp án duy nhất ④, diễn đạt lại “모양만 보고 고르지 말고”. ① trái câu mở đầu, ② trái cảnh báo về giày rộng, ③ trái lời khuyên thử đi tại cửa hàng. Đo đọc hiểu chi tiết/lời khuyên A2; ngôn ngữ chuẩn, lịch sự nhất quán. Không phát hiện lỗi cứng A2/A5/A10/B5/B7/C1/C4/D7/F1–F4/F6–F9; câu 65 không tiết lộ trực tiếp đáp án ④. G3/G7/H2–H4/H7 không áp dụng.
+
+Các câu phù hợp mọi lứa tuổi, không định kiến, không có tên thật/thông tin cá nhân. Nhiễu có lý do sai xác định; không nêu lại góp ý mềm về mức khó hoặc văn phong ở lượt sửa. Chưa phát hiện lỗi cần sửa.

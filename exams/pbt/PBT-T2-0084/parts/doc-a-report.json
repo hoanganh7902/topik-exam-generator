@@ -1,0 +1,413 @@
+{
+  "part": "doc-a",
+  "da_soan": {
+    "ma_de": "PBT-T2-0084",
+    "cau": [
+      55,
+      79
+    ],
+    "so_cau": 25,
+    "tong_diem": 50,
+    "tep": "parts/doc-a.md",
+    "hinh": 6,
+    "voice": 0,
+    "thoi_diem": "2026-12-16T23:29:39.433Z"
+  },
+  "checks": {
+    "doctor": "Native Python3.9 OK",
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "nhom_da_kiem": [
+      "55-56",
+      "55-58",
+      "59-62",
+      "63-66",
+      "67-69",
+      "70-72",
+      "73-74",
+      "75-76",
+      "77-78",
+      "79-79"
+    ],
+    "final": {
+      "exit_code": 0,
+      "loi_cau_truc": 0,
+      "ghi_chu_cau_truc": 9,
+      "ngu_phap": {
+        "chan": 0,
+        "canh_bao": 0
+      },
+      "sap_xep": "Không có lỗi chắc chắn; máy không xác định được đáp án kép.",
+      "j1": {
+        "cap_nghi_ngo": 0,
+        "so_de": 83,
+        "de_dang_soan": 0,
+        "nguong": 0.45
+      }
+    },
+    "khung": {
+      "so_header": 25,
+      "sai_diem_muc_kho_dap_an": 0,
+      "so_cau_tang_dan": true,
+      "do_dai": [
+        {
+          "cau": 55,
+          "chu_Han": 15,
+          "target": ""
+        },
+        {
+          "cau": 56,
+          "chu_Han": 11,
+          "target": ""
+        },
+        {
+          "cau": 57,
+          "chu_Han": 19,
+          "target": ""
+        },
+        {
+          "cau": 58,
+          "chu_Han": 19,
+          "target": ""
+        },
+        {
+          "cau": 59,
+          "chu_Han": 46,
+          "target": ""
+        },
+        {
+          "cau": 60,
+          "chu_Han": 59,
+          "target": ""
+        },
+        {
+          "cau": 61,
+          "chu_Han": 62,
+          "target": ""
+        },
+        {
+          "cau": 62,
+          "chu_Han": 76,
+          "target": ""
+        },
+        {
+          "cau": 63,
+          "chu_Han": 84,
+          "target": "vừa (47–94 chữ Hàn)"
+        },
+        {
+          "cau": 64,
+          "chu_Han": 124,
+          "target": "dài (≥ 94 chữ Hàn)"
+        },
+        {
+          "cau": 65,
+          "chu_Han": 39,
+          "target": "ngắn (≤ 47 chữ Hàn)"
+        },
+        {
+          "cau": 66,
+          "chu_Han": 34,
+          "target": "ngắn (≤ 47 chữ Hàn)"
+        },
+        {
+          "cau": 67,
+          "chu_Han": 102,
+          "target": "vừa (98–107 chữ Hàn)"
+        },
+        {
+          "cau": 68,
+          "chu_Han": 103,
+          "target": "vừa (98–107 chữ Hàn)"
+        },
+        {
+          "cau": 69,
+          "chu_Han": 115,
+          "target": "dài (≥ 107 chữ Hàn)"
+        },
+        {
+          "cau": 70,
+          "chu_Han": 93,
+          "target": "ngắn (≤ 107 chữ Hàn)"
+        },
+        {
+          "cau": 71,
+          "chu_Han": 109,
+          "target": "vừa (107–122 chữ Hàn)"
+        },
+        {
+          "cau": 72,
+          "chu_Han": 102,
+          "target": "ngắn (≤ 107 chữ Hàn)"
+        },
+        {
+          "cau": 73,
+          "chu_Han": 159,
+          "target": "dài (≥ 153 chữ Hàn)"
+        },
+        {
+          "cau": 74,
+          "chu_Han": 159,
+          "target": "dài (≥ 153 chữ Hàn)"
+        },
+        {
+          "cau": 75,
+          "chu_Han": 138,
+          "target": "ngắn (≤ 144 chữ Hàn)"
+        },
+        {
+          "cau": 76,
+          "chu_Han": 138,
+          "target": "ngắn (≤ 144 chữ Hàn)"
+        },
+        {
+          "cau": 77,
+          "chu_Han": 322,
+          "target": "dài (≥ 305 chữ Hàn)"
+        },
+        {
+          "cau": 78,
+          "chu_Han": 322,
+          "target": "dài (≥ 305 chữ Hàn)"
+        },
+        {
+          "cau": 79,
+          "chu_Han": 14,
+          "target": "ngắn (≤ 15 chữ Hàn)"
+        }
+      ],
+      "ghi_chu_dem": "Đếm máy [가-힣], bỏ phương án/Nhiễu và câu lệnh; phần hình 59–64 gồm chữ trong khối mô tả. Câu64=124 tính cả tiêu đề/nhãn bảng, đoạn chữ riêng=97. Đoạn chung tính một lần cho cặp."
+    },
+    "tu_vung": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "so_tu_giu": 6,
+      "so_tu_da_thay": 2,
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "그제야",
+          "id": "37145",
+          "nghia_id": "1",
+          "trinh_do": "중급",
+          "nghia_tieng_Han": "앞에서 이미 이야기한 바로 그때에야 비로소.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "phải đến khi ấy, phải đến lúc ấy   ",
+              "giai_nghia": "Chỉ đúng vào cái lúc đó như đã nói ngay phía trước. "
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37145",
+          "cau": [
+            77,
+            78
+          ],
+          "giu_lai": true,
+          "ly_do_chon_nghia": "Chỉ đến lúc thấy khách không dùng được mới hiểu lỗi."
+        },
+        {
+          "tu_tieng_Han": "나뭇잎",
+          "id": "38858",
+          "nghia_id": "1",
+          "trinh_do": "중급",
+          "nghia_tieng_Han": "나무의 줄기나 가지에 달린 잎.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "lá cây",
+              "giai_nghia": "Những lá mọc ra từ thân hay cành cây."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38858",
+          "cau": [
+            75,
+            76
+          ],
+          "giu_lai": true,
+          "ly_do_chon_nghia": "Lá mọc trên cây."
+        },
+        {
+          "tu_tieng_Han": "단단히",
+          "id": "42162",
+          "nghia_id": "3",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "느슨하지 않고 튼튼하게.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "một cách chặt chẽ, một cách chặt khít",
+              "giai_nghia": "Một cách không lỏng lẻo mà rắn chắc."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42162",
+          "cau": [
+            69
+          ],
+          "giu_lai": true,
+          "ly_do_chon_nghia": "Cố định giá thật chắc; nghĩa 3, không phải mức độ nghiêm trọng."
+        },
+        {
+          "tu_tieng_Han": "단서",
+          "id": "42202",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "문제를 해결하는 데 도움이 되는 사실.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "chứng cớ",
+              "giai_nghia": "Sự thật có ích cho việc giải quyết vấn đề."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42202",
+          "cau": [
+            72
+          ],
+          "giu_lai": true,
+          "ly_do_chon_nghia": "Dấu hiệu giúp tìm hướng; id42202 nghĩa1, không phải điều khoản ngoại lệ id90599."
+        },
+        {
+          "tu_tieng_Han": "옥상",
+          "id": "22046",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "현대식 건물에서 지붕 부분을 평면으로 만들어 활용할 수 있도록 만들어 놓은 곳.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sân thượng",
+              "giai_nghia": "Không gian được làm bằng phẳng phần nóc để có thể hoạt động trên đó ở trong các tòa nhà hiện đại. "
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22046",
+          "cau": [
+            63
+          ],
+          "giu_lai": true,
+          "ly_do_chon_nghia": "Sân thượng của tòa nhà, không phải tên riêng."
+        },
+        {
+          "tu_tieng_Han": "커튼",
+          "id": "72166",
+          "nghia_id": "1",
+          "trinh_do": "중급",
+          "nghia_tieng_Han": "창이나 문을 가릴 수 있도록 그 위에 매달아 길게 늘어뜨린 천.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "rèm ",
+              "giai_nghia": "Miếng vải được treo dài từ trên xuống nhằm che cửa sổ hay cửa ra vào."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72166",
+          "cau": [
+            67
+          ],
+          "giu_lai": true,
+          "ly_do_chon_nghia": "Rèm cửa trong phòng; nghĩa 1, không phải màn sân khấu nghĩa 2."
+        },
+        {
+          "tu_tieng_Han": "낡다",
+          "id": "36846",
+          "nghia_id": "1",
+          "trinh_do": "중급",
+          "nghia_tieng_Han": "물건이 오래되어 허름하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "cũ",
+              "giai_nghia": "Đồ vật lâu ngày sờn."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+          "da_thay": true,
+          "thay_bang": "헌 (kiểm máy không báo ngoài kho)",
+          "cau": [
+            67
+          ],
+          "giu_lai": false,
+          "ly_do_chon_nghia": "Dây cũ/sờn nghĩa vật lý, không phải tư tưởng lạc hậu."
+        },
+        {
+          "tu_tieng_Han": "당기다",
+          "id": "61381",
+          "nghia_id": "1",
+          "trinh_do": "중급",
+          "nghia_tieng_Han": "무엇을 잡아 자기 쪽으로 가까이 오게 하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "kéo ",
+              "giai_nghia": "Nắm cái gì đó và làm cho đến gần phía mình."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381",
+          "da_thay": true,
+          "thay_bang": "시험해 보다 (trong kho)",
+          "cau": [
+            67
+          ],
+          "giu_lai": false,
+          "ly_do_chon_nghia": "Kéo để thử rèm; nghĩa1 chuyển vật về phía mình."
+        }
+      ],
+      "ngoai_kho_trong_phuong_an": 0,
+      "chua_xac_minh": [],
+      "gioi_han": "Chỉ trích mục từ, nghĩa, cấp KRDICT và link; không lấy ví dụ. KRDICT sơ/trung/cao chỉ tham khảo, không gán exactTOPIK1–6."
+    },
+    "ghi_chu_con_lai": [
+      "8 dòng ghi chú từ ngoài kho: 6 từ khác nhau, đều đã có bằng chứng; dùng trong đoạn/mô tả hình, trong hạn mức từng nhóm.",
+      "Máy báo câu75 khung vừa, trong khi khung.tsv gốc và header là dễ; giữ138 chữ, đúng mục tiêu ngắn<=144. Không sửa khung."
+    ],
+    "tu_thu_sap_xep": {
+      "67": {
+        "dung": "나-가-라-다",
+        "sai": {
+          "가-나-라-다": "그 설명서 thiếu tiền ngữ",
+          "나-라-가-다": "이 단계 ở 라 chưa được định nghĩa bởi 가",
+          "나-가-다-라": "시험 sau lắp nhưng đứng trước hành động lắp"
+        }
+      },
+      "68": {
+        "dung": "다-가-라-나",
+        "sai": {
+          "다-가-나-라": "đã dán trước lúc nói chưa dán để chỉnh",
+          "가-다-라-나": "이 원 trước việc vẽ 원",
+          "다-라-가-나": "다 놓은 사진 trước lúc đặt ảnh"
+        }
+      },
+      "69": {
+        "dung": "나-가-다-라",
+        "sai": {
+          "나-다-가-라": "cố định trước chỉnh dấu",
+          "가-나-다-라": "hai điểm chưa đánh dấu",
+          "나-가-라-다": "thử giá cố định trước cố định"
+        }
+      }
+    },
+    "dinh_dang": "Sửa phương án sắp xếp sang (가)-(나)... để đúng parser. Không thay script."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "hỏi đường thay vì tự tìm",
+    "56": "không ăn sáng nên đói",
+    "57": "mượn trang phục thay vì mua",
+    "58": "cửa hàng gần nhà",
+    "59": "bút lau kính",
+    "60": "túi đựng đồ ăn giữ ấm",
+    "61": "phí làm khung tranh",
+    "62": "đăng ký số hóa tranh giấy",
+    "63": "lịch chăm vườn mái",
+    "64": "bảng chọn dụng cụ sửa đèn",
+    "65": "tin lớp làm hoa giấy",
+    "66": "trạm nghỉ cạnh bảo tàng",
+    "67": "thay dây rèm",
+    "68": "xếp ảnh thành vòng",
+    "69": "lắp giá nhỏ",
+    "70": "lỗ trên vỏ quả và mất nước",
+    "71": "âm thanh thay đổi cách sắp xếp cát trên tấm vật liệu",
+    "72": "nhận hướng qua ghi nhớ dấu mốc",
+    "79": "tiêu đề tuyển sản phẩm gia dụng giấy dự thi",
+    "73-74": "học tạo hình bằng dây giấy qua thử nghiệm",
+    "75-76": "quan sát lá đổi màu qua nhiều ngày",
+    "77-78": "tùy bút người làm đèn học lắng nghe nhu cầu người dùng"
+  },
+  "limitations": [
+    "Chỉ soạn phần được giao, không tạo/gộp de-nhap.md, không sửa phần khác hoặc khung/chuẩn/script.",
+    "Chưa giải mù, duyệt bản ngữ, evals vòng1; không tuyên bố V1PASS. Tự thử đáp án không thay người giải độc lập.",
+    "Chưa kiểm chủ đề toàn đề/lô sau gộp. Trong phạm vi phân công, các chủ đề đèn/giấy/tranh khác mục tiêu và tình huống:64 chọn dụng cụ,77 tự sự trách nhiệm;61 làm khung,62 lưu tệp,68 bố cục ảnh;65 tin lớp hoa giấy,73 cách học dây giấy,79 tuyển tác phẩm. Cần điều phối xác nhận khi gộp.",
+    "Không media/upload/Telegram/agents/cấp mã. Không có bằng chứng alias model/profile của host nên không bịa inventory/receipt; đây là phiên soạn phần đã được giao.",
+    "Không gọi riêng b1_da_dung kiem vì lời giao chỉ cho runner part-check; đã đọc da-dung và tránh nguyên văn đáp án lặp được liệt kê.",
+    "Nhóm79–81 chỉ chứa79 theo phân công;80–81 thuộc doc-b và sẽ do công cụ gộp nối nhóm."
+  ]
+}

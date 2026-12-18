@@ -1,0 +1,716 @@
+{
+  "part": "nghe-b",
+  "da_soan": {
+    "ma_de": "PBT-T2-0083",
+    "cau": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "so_cau": 20,
+    "diem": 40,
+    "voice": 10,
+    "sha256": "d38906cff5d1c33075295ea2e3c2b9fc02a622d739b4b0bb70d83adf486f11aa",
+    "thoi_diem": "2026-12-16T01:44:23.128312+00:00"
+  },
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0083 nghe-b --final",
+    "final_exit": 0,
+    "cau_truc": {
+      "loi": 0,
+      "ghi_chu": 12,
+      "ly_do": "9 mục ngoài kho giữ trong VOICE, trong giới hạn từng nhóm; không nằm trong phương án"
+    },
+    "ngu_phap": {
+      "chan": 0,
+      "canh_bao": 0
+    },
+    "j1": {
+      "cap_nghi_ngo": 0,
+      "so_de": 82,
+      "dang_soan_song_song": 4,
+      "nguong": 0.45
+    },
+    "do_may": {
+      "runtime": "/usr/bin/python3 native 3.9 + .runtime/topik-macos-py39/lib/kiwipiepy",
+      "phuong_phap": "Chữ Hàn theo parser dự án; token KEEP, lemma và cấp thấp nhất của vocab_final; mẫu số gồm từ ngoài kho. Đo riêng VOICE và tất cả phương án từng câu.",
+      "metrics": [
+        {
+          "cau": 31,
+          "voice_han": 250,
+          "phuong_an_tb_han": 22.0,
+          "voice_vocab": {
+            "tokens": 73,
+            "cap_1_2_pct": 75.34246575342466,
+            "cap_5_6_pct": 4.109589041095891
+          },
+          "options_vocab": {
+            "tokens": 29,
+            "cap_1_2_pct": 72.41379310344827,
+            "cap_5_6_pct": 0.0
+          }
+        },
+        {
+          "cau": 32,
+          "voice_han": 250,
+          "phuong_an_tb_han": 21.0,
+          "voice_vocab": {
+            "tokens": 73,
+            "cap_1_2_pct": 75.34246575342466,
+            "cap_5_6_pct": 4.109589041095891
+          },
+          "options_vocab": {
+            "tokens": 26,
+            "cap_1_2_pct": 46.15384615384615,
+            "cap_5_6_pct": 7.6923076923076925
+          }
+        },
+        {
+          "cau": 33,
+          "voice_han": 272,
+          "phuong_an_tb_han": 16.0,
+          "voice_vocab": {
+            "tokens": 86,
+            "cap_1_2_pct": 81.3953488372093,
+            "cap_5_6_pct": 1.1627906976744187
+          },
+          "options_vocab": {
+            "tokens": 25,
+            "cap_1_2_pct": 64.0,
+            "cap_5_6_pct": 8.0
+          }
+        },
+        {
+          "cau": 34,
+          "voice_han": 272,
+          "phuong_an_tb_han": 20.0,
+          "voice_vocab": {
+            "tokens": 86,
+            "cap_1_2_pct": 81.3953488372093,
+            "cap_5_6_pct": 1.1627906976744187
+          },
+          "options_vocab": {
+            "tokens": 31,
+            "cap_1_2_pct": 80.64516129032258,
+            "cap_5_6_pct": 6.451612903225806
+          }
+        },
+        {
+          "cau": 35,
+          "voice_han": 215,
+          "phuong_an_tb_han": 20.0,
+          "voice_vocab": {
+            "tokens": 68,
+            "cap_1_2_pct": 67.6470588235294,
+            "cap_5_6_pct": 2.9411764705882355
+          },
+          "options_vocab": {
+            "tokens": 26,
+            "cap_1_2_pct": 65.38461538461539,
+            "cap_5_6_pct": 7.6923076923076925
+          }
+        },
+        {
+          "cau": 36,
+          "voice_han": 215,
+          "phuong_an_tb_han": 19.25,
+          "voice_vocab": {
+            "tokens": 68,
+            "cap_1_2_pct": 67.6470588235294,
+            "cap_5_6_pct": 2.9411764705882355
+          },
+          "options_vocab": {
+            "tokens": 25,
+            "cap_1_2_pct": 68.0,
+            "cap_5_6_pct": 0.0
+          }
+        },
+        {
+          "cau": 37,
+          "voice_han": 235,
+          "phuong_an_tb_han": 21.5,
+          "voice_vocab": {
+            "tokens": 73,
+            "cap_1_2_pct": 54.794520547945204,
+            "cap_5_6_pct": 15.068493150684931
+          },
+          "options_vocab": {
+            "tokens": 31,
+            "cap_1_2_pct": 61.29032258064516,
+            "cap_5_6_pct": 9.67741935483871
+          }
+        },
+        {
+          "cau": 38,
+          "voice_han": 235,
+          "phuong_an_tb_han": 20.5,
+          "voice_vocab": {
+            "tokens": 73,
+            "cap_1_2_pct": 54.794520547945204,
+            "cap_5_6_pct": 15.068493150684931
+          },
+          "options_vocab": {
+            "tokens": 28,
+            "cap_1_2_pct": 60.714285714285715,
+            "cap_5_6_pct": 10.714285714285714
+          }
+        },
+        {
+          "cau": 39,
+          "voice_han": 277,
+          "phuong_an_tb_han": 18.75,
+          "voice_vocab": {
+            "tokens": 88,
+            "cap_1_2_pct": 61.36363636363637,
+            "cap_5_6_pct": 10.227272727272727
+          },
+          "options_vocab": {
+            "tokens": 30,
+            "cap_1_2_pct": 60.0,
+            "cap_5_6_pct": 13.333333333333334
+          }
+        },
+        {
+          "cau": 40,
+          "voice_han": 277,
+          "phuong_an_tb_han": 21.25,
+          "voice_vocab": {
+            "tokens": 88,
+            "cap_1_2_pct": 61.36363636363637,
+            "cap_5_6_pct": 10.227272727272727
+          },
+          "options_vocab": {
+            "tokens": 30,
+            "cap_1_2_pct": 60.0,
+            "cap_5_6_pct": 10.0
+          }
+        },
+        {
+          "cau": 41,
+          "voice_han": 227,
+          "phuong_an_tb_han": 19.75,
+          "voice_vocab": {
+            "tokens": 70,
+            "cap_1_2_pct": 62.857142857142854,
+            "cap_5_6_pct": 8.571428571428571
+          },
+          "options_vocab": {
+            "tokens": 27,
+            "cap_1_2_pct": 59.25925925925926,
+            "cap_5_6_pct": 3.7037037037037037
+          }
+        },
+        {
+          "cau": 42,
+          "voice_han": 227,
+          "phuong_an_tb_han": 20.25,
+          "voice_vocab": {
+            "tokens": 70,
+            "cap_1_2_pct": 62.857142857142854,
+            "cap_5_6_pct": 8.571428571428571
+          },
+          "options_vocab": {
+            "tokens": 27,
+            "cap_1_2_pct": 62.96296296296296,
+            "cap_5_6_pct": 18.51851851851852
+          }
+        },
+        {
+          "cau": 43,
+          "voice_han": 245,
+          "phuong_an_tb_han": 15.75,
+          "voice_vocab": {
+            "tokens": 80,
+            "cap_1_2_pct": 58.75,
+            "cap_5_6_pct": 5.0
+          },
+          "options_vocab": {
+            "tokens": 22,
+            "cap_1_2_pct": 54.54545454545455,
+            "cap_5_6_pct": 9.090909090909092
+          }
+        },
+        {
+          "cau": 44,
+          "voice_han": 245,
+          "phuong_an_tb_han": 18.25,
+          "voice_vocab": {
+            "tokens": 80,
+            "cap_1_2_pct": 58.75,
+            "cap_5_6_pct": 5.0
+          },
+          "options_vocab": {
+            "tokens": 24,
+            "cap_1_2_pct": 58.333333333333336,
+            "cap_5_6_pct": 8.333333333333334
+          }
+        },
+        {
+          "cau": 45,
+          "voice_han": 224,
+          "phuong_an_tb_han": 20.0,
+          "voice_vocab": {
+            "tokens": 72,
+            "cap_1_2_pct": 55.55555555555556,
+            "cap_5_6_pct": 15.277777777777779
+          },
+          "options_vocab": {
+            "tokens": 26,
+            "cap_1_2_pct": 61.53846153846154,
+            "cap_5_6_pct": 15.384615384615385
+          }
+        },
+        {
+          "cau": 46,
+          "voice_han": 224,
+          "phuong_an_tb_han": 19.25,
+          "voice_vocab": {
+            "tokens": 72,
+            "cap_1_2_pct": 55.55555555555556,
+            "cap_5_6_pct": 15.277777777777779
+          },
+          "options_vocab": {
+            "tokens": 25,
+            "cap_1_2_pct": 56.0,
+            "cap_5_6_pct": 16.0
+          }
+        },
+        {
+          "cau": 47,
+          "voice_han": 317,
+          "phuong_an_tb_han": 20.5,
+          "voice_vocab": {
+            "tokens": 97,
+            "cap_1_2_pct": 62.88659793814433,
+            "cap_5_6_pct": 7.216494845360825
+          },
+          "options_vocab": {
+            "tokens": 30,
+            "cap_1_2_pct": 60.0,
+            "cap_5_6_pct": 6.666666666666667
+          }
+        },
+        {
+          "cau": 48,
+          "voice_han": 317,
+          "phuong_an_tb_han": 20.5,
+          "voice_vocab": {
+            "tokens": 97,
+            "cap_1_2_pct": 62.88659793814433,
+            "cap_5_6_pct": 7.216494845360825
+          },
+          "options_vocab": {
+            "tokens": 26,
+            "cap_1_2_pct": 53.84615384615385,
+            "cap_5_6_pct": 11.538461538461538
+          }
+        },
+        {
+          "cau": 49,
+          "voice_han": 295,
+          "phuong_an_tb_han": 19.75,
+          "voice_vocab": {
+            "tokens": 86,
+            "cap_1_2_pct": 56.97674418604651,
+            "cap_5_6_pct": 8.13953488372093
+          },
+          "options_vocab": {
+            "tokens": 27,
+            "cap_1_2_pct": 59.25925925925926,
+            "cap_5_6_pct": 7.407407407407407
+          }
+        },
+        {
+          "cau": 50,
+          "voice_han": 295,
+          "phuong_an_tb_han": 19.0,
+          "voice_vocab": {
+            "tokens": 86,
+            "cap_1_2_pct": 56.97674418604651,
+            "cap_5_6_pct": 8.13953488372093
+          },
+          "options_vocab": {
+            "tokens": 25,
+            "cap_1_2_pct": 44.0,
+            "cap_5_6_pct": 12.0
+          }
+        }
+      ],
+      "ket_qua": "20/20 câu đúng độ dài, TB phương án và tỷ lệ cấp1–2/cấp5–6 theo guide; 10/10 đoạn đúng mục tiêu khung"
+    },
+    "nhieu": {
+      "counts": {
+        "D5": 3,
+        "D4": 1,
+        "D2": 2,
+        "K1": 2,
+        "K3": 2,
+        "K4": 2,
+        "B2": 2,
+        "B4": 2,
+        "B3": 1,
+        "C6": 5,
+        "C2": 2,
+        "C3": 5,
+        "E4": 1,
+        "E1": 1,
+        "E5": 1,
+        "C5": 4,
+        "C7": 4,
+        "D3": 2,
+        "C1": 1,
+        "C8": 4,
+        "N4": 2,
+        "N3": 1,
+        "D1": 1,
+        "B1": 1,
+        "C4": 2,
+        "K5": 4,
+        "K2": 2
+      },
+      "ket_qua": "Mỗi câu >=2 chiến lược; các họ có >=9 nhiễu không mã nào vượt35%; hai câu kế trong cùng họ khác tổ hợp"
+    },
+    "tu_ngoai_kho": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "nguyen_tac": "Tra bằng tu_tieng_Han + id + nghĩa; chỉ lấy từ/nghĩa/cấp/link, không ví dụ. Grade KRDICT chỉ tham khảo, không exact TOPIK1–6.",
+      "bang_dan_chung": [
+        {
+          "cau": 32,
+          "tu_tieng_Han": "철회",
+          "id": "77361",
+          "nghia_id": "1",
+          "nghia_Han": "이미 제출했던 것이나 주장했던 것을 다시 거두어들이거나 취소함.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sự thu hồi, sự rút lại",
+              "giai_nghia": "Sự hủy bỏ hay thu lại điều đã chủ trương hay điều đã đề xuất."
+            }
+          ],
+          "grade_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77361",
+          "quyet_dinh": "đã thay bằng 주장을 버리다"
+        },
+        {
+          "cau": 33,
+          "tu_tieng_Han": "얕다",
+          "id": "14329",
+          "nghia_id": "1",
+          "nghia_Han": "위에서 밑바닥까지 또는 겉에서 속까지의 거리가 짧다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "cạn, nông",
+              "giai_nghia": "Khoảng cách từ trên xuống dưới đáy hay từ ngoài vào trong ngắn."
+            }
+          ],
+          "grade_tham_khao": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14329",
+          "quyet_dinh": "giữ: nước cạn"
+        },
+        {
+          "cau": 37,
+          "tu_tieng_Han": "흐트러지다",
+          "id": "89202",
+          "nghia_id": "2",
+          "nghia_Han": "겉모습, 자세, 태도 등이 단정하지 않은 상태가 되다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "bừa bãi, ngổn ngang, bừa bộn",
+              "giai_nghia": "Vẻ ngoài, tư thế, thái độ…trở thành trạng thái không chỉnh tề."
+            }
+          ],
+          "grade_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89202",
+          "quyet_dinh": "giữ: đội hình mất ngay ngắn"
+        },
+        {
+          "cau": 41,
+          "tu_tieng_Han": "단단하다",
+          "id": "28370",
+          "nghia_id": "1",
+          "nghia_Han": "사물이 어떤 힘에 의해 모양이 변하지 않을 정도로 딱딱하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "rắn chắc, chắc chắn",
+              "giai_nghia": "Vững chắc đến mức hình dạng sự vật không bị thay đổi bởi sức mạnh nào đó."
+            }
+          ],
+          "grade_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28370",
+          "quyet_dinh": "giữ: 단단해져; Kiwi tách XR 단단"
+        },
+        {
+          "cau": 43,
+          "tu_tieng_Han": "굵기",
+          "id": "33703",
+          "nghia_id": "1",
+          "nghia_Han": "물건의 둘레나 너비가 큰 정도.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "độ rộng lớn, mức to lớn",
+              "giai_nghia": "Mức độ to lớn về chiều rộng hay chu vi của đồ vật."
+            }
+          ],
+          "grade_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33703",
+          "quyet_dinh": "giữ: độ to thân cỏ"
+        },
+        {
+          "cau": 43,
+          "tu_tieng_Han": "반듯하다",
+          "id": "56877",
+          "nghia_id": "1",
+          "nghia_Han": "비뚤어지거나 굽거나 흐트러지지 않고 바르다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "thẳng, ngay ngắn",
+              "giai_nghia": "Ngay thẳng không lộn xộn hay cong quẹo hoặc ngã nghiêng."
+            }
+          ],
+          "grade_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56877",
+          "quyet_dinh": "giữ: 반듯해도; Kiwi tách XR 반듯"
+        },
+        {
+          "cau": 43,
+          "tu_tieng_Han": "휘어지다",
+          "id": "87793",
+          "nghia_id": "1",
+          "nghia_Han": "곧은 것이 구부러지다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "trở nên lượn vòng, trở nên uốn cong",
+              "giai_nghia": "Cái thẳng trở nên cong."
+            }
+          ],
+          "grade_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=87793",
+          "quyet_dinh": "giữ: vật thẳng bị uốn cong"
+        },
+        {
+          "cau": 48,
+          "tu_tieng_Han": "낡다",
+          "id": "36846",
+          "nghia_id": "2",
+          "nghia_Han": "생각이나 제도 등이 시대에 맞지 않게 뒤떨어진 상태이다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "cũ rích, cổ hủ",
+              "giai_nghia": "Suy nghĩ hay chế độ ở trạng thái lạc hậu không còn hợp thời."
+            }
+          ],
+          "grade_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+          "quyet_dinh": "đã bỏ khỏi phương án"
+        },
+        {
+          "cau": 48,
+          "tu_tieng_Han": "쓸모없다",
+          "id": "66474",
+          "nghia_id": "1",
+          "nghia_Han": "쓸 만한 가치가 없다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "vô dụng, không có giá trị",
+              "giai_nghia": "Không có giá trị đáng dùng."
+            }
+          ],
+          "grade_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66474",
+          "quyet_dinh": "đã bỏ khỏi phương án"
+        },
+        {
+          "cau": 41,
+          "tu_tieng_Han": "냉각",
+          "id": "20356",
+          "nghia_id": "1",
+          "nghia_Han": "식어서 차게 됨. 또는 식혀서 차게 함.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sự làm lạnh, sự đông lạnh",
+              "giai_nghia": "Việc làm nguội và làm lạnh. Hoặc là việc làm nguội và đông đá."
+            }
+          ],
+          "grade_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=20356",
+          "quyet_dinh": "giữ: nguội đi"
+        },
+        {
+          "cau": 45,
+          "tu_tieng_Han": "하강",
+          "id": "85218",
+          "nghia_id": "1",
+          "nghia_Han": "높은 곳에서 아래를 향하여 내려옴.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sự hạ xuống, sự rơi xuống",
+              "giai_nghia": "Việc hướng từ chỗ cao xuống dưới."
+            }
+          ],
+          "grade_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=85218",
+          "quyet_dinh": "giữ: di chuyển xuống thấp"
+        },
+        {
+          "cau": 49,
+          "tu_tieng_Han": "은폐",
+          "id": "71821",
+          "nghia_id": "1",
+          "nghia_Han": "가려서 숨기거나 덮어서 감춤.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sự che giấu, sự giấu diếm, sự che đậy",
+              "giai_nghia": "Sự che đi nhằm che đậy hay phủ kín để giấu diếm."
+            }
+          ],
+          "grade_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71821",
+          "quyet_dinh": "giữ: che giấu thiếu sót"
+        },
+        {
+          "cau": 42,
+          "tu_tieng_Han": "무관하다",
+          "id": "57803",
+          "nghia_id": "1",
+          "nghia_Han": "서로 관계가 없다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "vô can, không dính líu, không liên can",
+              "giai_nghia": "Không có quan hệ với nhau."
+            }
+          ],
+          "grade_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57803",
+          "quyet_dinh": "đã bỏ; không dùng đồng âm 무관 57800/65505"
+        },
+        {
+          "cau": 44,
+          "tu_tieng_Han": "외형",
+          "id": "69169",
+          "nghia_id": "1",
+          "nghia_Han": "사물의 겉모양.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "ngoại hình",
+              "giai_nghia": "Hình dáng bên ngoài của sự vật."
+            }
+          ],
+          "grade_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69169",
+          "quyet_dinh": "đã thay bằng 형태"
+        },
+        {
+          "cau": 44,
+          "tu_tieng_Han": "절단",
+          "id": "83391",
+          "nghia_id": "1",
+          "nghia_Han": "자르거나 끊음.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sự cắt rời, sự cắt đứt",
+              "giai_nghia": "Sự cắt hoặc làm đứt."
+            }
+          ],
+          "grade_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83391",
+          "quyet_dinh": "đã bỏ khỏi phương án"
+        },
+        {
+          "cau": 41,
+          "tu_may_neu": "단단",
+          "exact_literal_dung_nghia": false,
+          "doi_chieu_lemma": "단단하다",
+          "id": "28370",
+          "nghia_id": "1",
+          "quyet_dinh": "Giữ dạng chia 단단해져; xác minh qua đúng tính từ, không có mục exact XR"
+        },
+        {
+          "cau": 43,
+          "tu_may_neu": "반듯",
+          "exact_literal_dung_nghia": false,
+          "doi_chieu_lemma": "반듯하다",
+          "id": "56877",
+          "nghia_id": "1",
+          "quyet_dinh": "Giữ dạng chia 반듯해도; xác minh qua đúng tính từ, không có mục exact XR"
+        },
+        {
+          "cau": 42,
+          "tu_may_neu": "무관",
+          "exact_literal_dung_nghia": false,
+          "doi_chieu_lemma": "무관하다",
+          "id": "57803",
+          "nghia_id": "1",
+          "quyet_dinh": "Đã bỏ; hai mục exact 무관 là đồng âm khác nghĩa, không dùng làm bằng chứng"
+        }
+      ],
+      "tu_giu_chua_xac_minh": []
+    },
+    "tu_thu": "Đã đối chiếu cả bốn phương án từng câu với VOICE, ghi lý do trong Nhiễu; chưa là giải mù độc lập."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": [
+    {
+      "nhom": "31–32",
+      "noi_dung": "Tranh luận cho trẻ hỏi giữa chương trình kể chuyện thư viện"
+    },
+    {
+      "nhom": "33–34",
+      "noi_dung": "Mục đích sử dụng chi phối cách vẽ bản đồ sông xưa"
+    },
+    {
+      "nhom": "35–36",
+      "noi_dung": "Phát biểu khai mạc hội thi ảnh của làng"
+    },
+    {
+      "nhom": "37–38",
+      "noi_dung": "Chim thay đội hình để chia sẻ tiêu hao năng lượng"
+    },
+    {
+      "nhom": "39–40",
+      "noi_dung": "대담 giới thiệu trình diễn tranh cát, tiếp câu chuyện con chó"
+    },
+    {
+      "nhom": "41–42",
+      "noi_dung": "강연 nhiệt độ ảnh hưởng hương và chất cảm món ăn"
+    },
+    {
+      "nhom": "43–44",
+      "noi_dung": "다큐멘터리 chọn cỏ, buộc rồi cắt khi làm chổi"
+    },
+    {
+      "nhom": "45–46",
+      "noi_dung": "강연 lực cản hỗ trợ hoặc cản trở tùy mục đích"
+    },
+    {
+      "nhom": "47–48",
+      "noi_dung": "대담 giữ ý nghĩa lễ hội ánh sáng bằng thay thiết bị"
+    },
+    {
+      "nhom": "49–50",
+      "noi_dung": "강연 nhận diện tiến bộ qua năng lực tự thực hiện"
+    }
+  ],
+  "limitations": [
+    "Chỉ soạn phần nghe-b; chưa gộp de-nhap, chưa kiểm chủ đề toàn đề/lô, chưa giải mù/duyệt bản ngữ/ĐẠT EVALS VÒNG1.",
+    "Không agents, cấp mã, media, upload hoặc Telegram; không đọc đề cũ, giáo trình, reviewer hoặc bí mật.",
+    "Đã đọc da-dung; chưa chạy riêng b1_da_dung kiem do lời giao chỉ runner part-check; không dùng đáp án ngắn có trong danh sách cấm của phần.",
+    "Cần điều phối so toàn đề:37 đội hình chim khác45 ứng dụng lực cản dù cùng nhắc không khí;35 khai mạc thi ảnh khácĐọc62 đăng ký chụp kiến trúc/79 tiêu đề thi vật dụng;47 thiết bị lễ hội khácNghe13 làm đèn;49 tự nhận tiến bộ khácViết52 mục tiêu đọc/54 chia sẻ kế hoạch.",
+    "Nhịp kiểm: có lần ghi nhóm49–50 khi nhóm47–48 còn lỗi phương án; đã sửa cả hai và kiểm lại từng nhóm, sau đó final sạch."
+  ]
+}

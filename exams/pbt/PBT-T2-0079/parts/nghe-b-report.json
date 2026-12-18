@@ -1,0 +1,564 @@
+{
+  "part": "nghe-b",
+  "exam": "PBT-T2-0079",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "observed_at": "2026-12-16T06:25:09.266500+07:00",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0079 nghe-b",
+    "tung_nhom": "Đã kiểm trực tiếp từng nhóm và sửa hết lỗi trước khi sang nhóm sau",
+    "final": {
+      "structure_errors": 0,
+      "vocab_notes": 8,
+      "grammar_blockers": 0,
+      "grammar_warnings": 12,
+      "J1_suspects": 0,
+      "J1_threshold": 0.45,
+      "compared_exams": 78,
+      "exit_code": 0
+    },
+    "option_lengths": [
+      {
+        "cau": 31,
+        "chu_Han_trung_binh": 19.75,
+        "gioi_han": [
+          12.8,
+          22.8
+        ]
+      },
+      {
+        "cau": 32,
+        "chu_Han_trung_binh": 21.25,
+        "gioi_han": [
+          12.8,
+          22.8
+        ]
+      },
+      {
+        "cau": 33,
+        "chu_Han_trung_binh": 11.5,
+        "gioi_han": [
+          8.2,
+          20.2
+        ]
+      },
+      {
+        "cau": 34,
+        "chu_Han_trung_binh": 20.0,
+        "gioi_han": [
+          8.2,
+          20.2
+        ]
+      },
+      {
+        "cau": 35,
+        "chu_Han_trung_binh": 21.5,
+        "gioi_han": [
+          13,
+          22.8
+        ]
+      },
+      {
+        "cau": 36,
+        "chu_Han_trung_binh": 22.25,
+        "gioi_han": [
+          13,
+          22.8
+        ]
+      },
+      {
+        "cau": 37,
+        "chu_Han_trung_binh": 21.75,
+        "gioi_han": [
+          17.2,
+          22.2
+        ]
+      },
+      {
+        "cau": 38,
+        "chu_Han_trung_binh": 21.0,
+        "gioi_han": [
+          17.2,
+          22.2
+        ]
+      },
+      {
+        "cau": 39,
+        "chu_Han_trung_binh": 17.25,
+        "gioi_han": [
+          14.2,
+          23
+        ]
+      },
+      {
+        "cau": 40,
+        "chu_Han_trung_binh": 21.25,
+        "gioi_han": [
+          14.2,
+          23
+        ]
+      },
+      {
+        "cau": 41,
+        "chu_Han_trung_binh": 20.75,
+        "gioi_han": [
+          15,
+          21.2
+        ]
+      },
+      {
+        "cau": 42,
+        "chu_Han_trung_binh": 19.25,
+        "gioi_han": [
+          15,
+          21.2
+        ]
+      },
+      {
+        "cau": 43,
+        "chu_Han_trung_binh": 14.25,
+        "gioi_han": [
+          8.8,
+          23.2
+        ]
+      },
+      {
+        "cau": 44,
+        "chu_Han_trung_binh": 18.5,
+        "gioi_han": [
+          8.8,
+          23.2
+        ]
+      },
+      {
+        "cau": 45,
+        "chu_Han_trung_binh": 20.5,
+        "gioi_han": [
+          14.2,
+          20.8
+        ]
+      },
+      {
+        "cau": 46,
+        "chu_Han_trung_binh": 19.75,
+        "gioi_han": [
+          14.2,
+          20.8
+        ]
+      },
+      {
+        "cau": 47,
+        "chu_Han_trung_binh": 20.0,
+        "gioi_han": [
+          15.2,
+          20.8
+        ]
+      },
+      {
+        "cau": 48,
+        "chu_Han_trung_binh": 20.0,
+        "gioi_han": [
+          15.2,
+          20.8
+        ]
+      },
+      {
+        "cau": 49,
+        "chu_Han_trung_binh": 18.75,
+        "gioi_han": [
+          15.8,
+          20
+        ]
+      },
+      {
+        "cau": 50,
+        "chu_Han_trung_binh": 19.5,
+        "gioi_han": [
+          15.8,
+          20
+        ]
+      }
+    ],
+    "distractor_counts": {
+      "D2": 2,
+      "D1": 1,
+      "D5": 3,
+      "K1": 4,
+      "K2": 2,
+      "K4": 2,
+      "B2": 2,
+      "B4": 2,
+      "B3": 2,
+      "C8": 4,
+      "C3": 6,
+      "C6": 7,
+      "E3": 1,
+      "E4": 1,
+      "E1": 1,
+      "C4": 1,
+      "D3": 2,
+      "D4": 1,
+      "C7": 3,
+      "C5": 3,
+      "N4": 1,
+      "N3": 1,
+      "N5": 1,
+      "C1": 2,
+      "C2": 1,
+      "K5": 4
+    },
+    "self_review": "Đã thử bốn phương án từng câu; đáp án khớp khung; ba nhiễu mỗi câu có lý do cụ thể và ít nhất hai mã chiến lược. Các họ từ 9 nhiễu trở lên không có mã quá 35%. Không phải giải mù độc lập.",
+    "grammar_notes": [
+      {
+        "cau": [
+          31,
+          32
+        ],
+        "pattern": "여야+하",
+        "reason": "이어야 하다 sau 자리, lược 이 thành 여; nghĩa cần phải là"
+      },
+      {
+        "cau": [
+          35,
+          36,
+          48
+        ],
+        "pattern": "려+하",
+        "reason": "-(으)려 하다 chỉ ý định, dùng với 해결하다 hoặc 수용하다"
+      },
+      {
+        "cau": [
+          41,
+          42
+        ],
+        "pattern": "게+두",
+        "reason": "-게 두다 chỉ giữ vật ở trạng thái ấm"
+      },
+      {
+        "cau": [
+          42
+        ],
+        "pattern": "ᆫ+쪽",
+        "reason": "-ㄴ 쪽 danh hóa phía có mùi mạnh, không phải một mẫu liên kết sai"
+      },
+      {
+        "cau": [
+          47,
+          48
+        ],
+        "pattern": "다+지요",
+        "reason": "있다지요 là lời xác nhận điều đã nghe"
+      },
+      {
+        "cau": [
+          49,
+          50
+        ],
+        "pattern": "겠+다는+분",
+        "reason": "Mệnh đề định ngữ trích ý định 쉬겠다 bổ nghĩa 분"
+      }
+    ],
+    "vocab_source": "vocab/krdict_han_viet.jsonl",
+    "vocab_evidence": [
+      {
+        "tu_tieng_Han": "당기다",
+        "id": "61381",
+        "sense_id": "2",
+        "nghia_tieng_Han": "어디에 매어져 있는 줄을 자기 쪽으로 당겨 팽팽하게 만들다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "kéo, lôi",
+            "giai_nghia": "Kéo sợi dây đang cột vào đâu đó về phía mình và làm cho căng ra."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381",
+        "status": "giu_trong_ban_cuoi"
+      },
+      {
+        "tu_tieng_Han": "덮다",
+        "id": "67468",
+        "sense_id": "1",
+        "nghia_tieng_Han": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "trùm, che",
+            "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468",
+        "status": "giu_trong_ban_cuoi"
+      },
+      {
+        "tu_tieng_Han": "두드리다",
+        "id": "67476",
+        "sense_id": "1",
+        "nghia_tieng_Han": "소리가 나도록 잇따라 치거나 때리다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "gõ",
+            "giai_nghia": "Đập hoặc đánh liên hồi để phát ra tiếng."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476",
+        "status": "da_thay_bang_tu_trong_kho"
+      },
+      {
+        "tu_tieng_Han": "모형",
+        "id": "56053",
+        "sense_id": "1",
+        "nghia_tieng_Han": "어떤 물체의 실제 모양을 본떠서 만든 것.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "mô hình",
+            "giai_nghia": "Cái làm theo hình dáng thực tế của vật thể nào đó."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56053",
+        "status": "giu_trong_ban_cuoi"
+      },
+      {
+        "tu_tieng_Han": "버티다",
+        "id": "14497",
+        "sense_id": "1",
+        "nghia_tieng_Han": "오래 참고 견디다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chịu đựng",
+            "giai_nghia": "Kiên trì và chịu đựng lâu dài."
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497",
+        "status": "giu_trong_ban_cuoi"
+      },
+      {
+        "tu_tieng_Han": "벗겨지다",
+        "id": "58493",
+        "sense_id": "1",
+        "nghia_tieng_Han": "덮이거나 씌워진 것 등이 외부의 힘에 의하여 걷히거나 젖혀지다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bị cởi ra, bị tuột ra, bị văng ra",
+            "giai_nghia": "Cái được đậy hay được đắp... bị bật ra hay bị tháo ra do sức mạnh bên ngoài.  "
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58493",
+        "status": "da_thay_bang_tu_trong_kho"
+      },
+      {
+        "tu_tieng_Han": "불러들이다",
+        "id": "60696",
+        "sense_id": "1",
+        "nghia_tieng_Han": "불러서 안으로 들어오게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "cho gọi vào",
+            "giai_nghia": "Gọi và làm cho đi vào trong."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60696",
+        "status": "da_thay_bang_tu_trong_kho"
+      },
+      {
+        "tu_tieng_Han": "뼈대",
+        "id": "62106",
+        "sense_id": "2",
+        "nghia_tieng_Han": "건물 등을 짓는 데 기본이 되는 구조.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sườn, khung",
+            "giai_nghia": "Cấu trúc cơ bản khi xây dựng tòa nhà..."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62106",
+        "status": "da_thay_bang_tu_trong_kho"
+      },
+      {
+        "tu_tieng_Han": "쓰임",
+        "id": "600476",
+        "sense_id": "1",
+        "nghia_tieng_Han": "재료나 도구, 수단이 실제로 사용되는 곳. 또는 그 용도.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự sử dụng",
+            "giai_nghia": "Vật liệu, công cụ và phương tiện thực sự được sử dụng. Hoặc là mục đích sử dụng."
+          }
+        ],
+        "grade_krdict": "없음",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476",
+        "status": "da_thay_bang_tu_trong_kho"
+      },
+      {
+        "tu_tieng_Han": "집게",
+        "id": "78369",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물건을 집는 데 쓰며 끝이 두 가닥으로 갈라진 도구.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "kìm, kẹp",
+            "giai_nghia": "Dụng cụ có phần cuối được chia làm hai thanh dùng để gắp đồ vật."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78369",
+        "status": "giu_trong_ban_cuoi"
+      },
+      {
+        "tu_tieng_Han": "탄성",
+        "id": "81447",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물체에 외부에서 힘을 가하면 부피와 모양이 바뀌었다가, 그 힘을 없애면 본디의 모양으로 되돌아가려 하는 성질.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tính đàn hồi, tính co giãn",
+            "giai_nghia": "Tính chất mà vật thể khi bị tác động bởi ngoại lực thì thể tích và hình dạng bị biến đổi rồi lấy lại hình dạng ban đầu khi không còn lực tác động."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81447",
+        "status": "giu_trong_ban_cuoi"
+      },
+      {
+        "tu_tieng_Han": "포개다",
+        "id": "83283",
+        "sense_id": "1",
+        "nghia_tieng_Han": "놓인 것 위에 또 놓다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chồng lên, chất lên",
+            "giai_nghia": "Đặt lên trên thứ đã đặt."
+          }
+        ],
+        "grade_krdict": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83283",
+        "status": "da_thay_bang_tu_trong_kho"
+      },
+      {
+        "tu_tieng_Han": "흘러내리다",
+        "id": "89255",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물 등이 높은 곳에서 낮은 곳으로 흐르거나 떨어지다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chảy xuống ",
+            "giai_nghia": "Nước chảy hoặc rơi từ chỗ cao xuống chỗ chấp. "
+          }
+        ],
+        "grade_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89255",
+        "status": "da_thay_bang_tu_trong_kho"
+      }
+    ],
+    "unverified": [
+      {
+        "word": "시료",
+        "lookup": "Không tìm thấy mục từ khớp chính xác trong KRDICT cục bộ",
+        "action": "Đã thay bằng 재료 trong kho"
+      },
+      {
+        "word": "탄성력",
+        "lookup": "Không tìm thấy mục từ nguyên khối; chỉ xác minh 탄성 id81447 nghĩa1, không dùng 탄성 id81450 nghĩa tiếng than/thán phục",
+        "action": "Giữ thuật ngữ do chủ đề lực đàn hồi yêu cầu; giải nghĩa ngay trong lời nghe; máy tách 탄성 + 력. Chưa xác minh mục từ nguyên khối hoặc exact TOPIK"
+      }
+    ],
+    "replacements": {
+      "불러들이다": "찾아오다",
+      "두드리다": "치다",
+      "시료": "재료",
+      "벗겨지다": "날아가다",
+      "뼈대": "틀",
+      "쓰임": "기능",
+      "포개다": "놓다",
+      "흘러내리다": "아래로 흐르다"
+    },
+    "source_sha256": "f78d208fc50a820f41c7dab4076c3d90b4e9423652ac3318be8059ef4c077aa7"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": [
+    {
+      "nhom": "31–32",
+      "chu_de": "Tranh luận hỗ trợ cư dân kể chuyện ở trung tâm văn hóa",
+      "chu_Han": 242
+    },
+    {
+      "nhom": "33–34",
+      "chu_de": "Lịch sử biểu diễn số liệu bằng màu của bản đồ nhiệt",
+      "chu_Han": 277
+    },
+    {
+      "nhom": "35–36",
+      "chu_de": "Khai mạc hội thi làm mô hình, coi trọng ý đồ chế tác",
+      "chu_Han": 283
+    },
+    {
+      "nhom": "37–38",
+      "chu_de": "Cơ chế thực vật tự vệ bằng mùi và gai",
+      "chu_Han": 217
+    },
+    {
+      "nhom": "39–40",
+      "chu_de": "Đại đàm về trình diễn nhạc cụ nước, minh họa vị trí tay",
+      "chu_Han": 259
+    },
+    {
+      "nhom": "41–42",
+      "chu_de": "Nhiệt độ ảnh hưởng sự cảm nhận mùi hương",
+      "chu_Han": 280
+    },
+    {
+      "nhom": "43–44",
+      "chu_de": "Nghề làm nón tre lá và giữ công năng sử dụng",
+      "chu_Han": 251
+    },
+    {
+      "nhom": "45–46",
+      "chu_de": "Lực đàn hồi trong đồ dùng và giới hạn hồi phục",
+      "chu_Han": 268
+    },
+    {
+      "nhom": "47–48",
+      "chu_de": "Phục hồi lễ hội mặt trăng với cư dân làm chủ thể",
+      "chu_Han": 314
+    },
+    {
+      "nhom": "49–50",
+      "chu_de": "Nghỉ đúng lúc theo dấu hiệu mệt mỏi để tránh sai sót",
+      "chu_Han": 303
+    }
+  ],
+  "limitations": [
+    "Nhãn sơ/trung/cao KRDICT chỉ tham khảo, không phải bằng chứng exact TOPIK1–6 cho sáu từ còn ngoài kho.",
+    "Không có cặp J1 bị nêu để phân tích riêng; kết quả 0 ở ngưỡng 0.45 không chứng minh tuyệt đối không trùng ý.",
+    "Chỉ soạn và tự kiểm phần nghe-b; chưa gộp toàn đề, chưa kiểm trùng chủ đề toàn đề, chưa làm evals độc lập/media/upload/Telegram/agents.",
+    "Chưa đo riêng tỷ lệ token cấp1–2/cấp5–6; part-check kiểm trần và số từ ngoài kho, không kiểm tỷ lệ này.",
+    "Cảnh báo ngữ pháp chưa thấy trong giáo trình được giữ với lý do ngôn ngữ, cần người duyệt bản ngữ ở evals.",
+    "49–50 tập trung nghỉ theo mệt mỏi thể chất và lỗi công việc; cần kiểm khi gộp với chủ đề khoảnh khắc dừng ở Đọc để tránh trùng ý."
+  ]
+}

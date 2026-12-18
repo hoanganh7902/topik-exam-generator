@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "run_id": "manual-t1-YYYYMMDD-HHMM",
+  "profile": "codex",
+  "phase": "bootstrap",
+  "exams": {
+    "PBT-T1-XXXX": {
+      "status": "pending",
+      "phase": "bootstrap"
+    }
+  },
+  "context_cache": {
+    "summary": "context-cache/rules-summary.md",
+    "hashes": "context-cache/rules-hashes.json",
+    "rules_changed": true
+  },
+  "current_files": [],
+  "last_error": null,
+  "history": []
+}

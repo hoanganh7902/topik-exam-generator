@@ -1,0 +1,628 @@
+{
+ "hero": {
+  "ten_miwiz": "Điền câu vào đoạn văn (Viết 52) · TOPIK II cấp 3",
+  "nhan": "CẨM NANG TOPIK II · CẤP 3 · VIẾT",
+  "ten": "Câu 52: Điền câu vào đoạn văn",
+  "thong_ke": "<b>1 câu, 2 chỗ trống</b> · <b>10 điểm</b> · mỗi chỗ viết <b>một câu</b> đuôi -다",
+  "tran_tu_vung": 3
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Học bảng từ nối chỉ hướng, học cách viết câu đuôi -다, tự viết 2 câu mẫu trước khi xem đáp án, rồi tự chấm theo barem."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng đoạn văn",
+     "Đoạn giải thích ngắn (đề đã công bố: khoảng 5 câu) về tâm lý, sức khỏe, đời sống, xã hội; câu trong ngoặc nối mạch lập luận"
+    ],
+    [
+     "Công thức 3 bước",
+     "Tìm ý chính của đoạn → đọc từ nối, phó từ quanh ngoặc → viết một câu đuôi -다, dùng lại từ có sẵn trong đoạn"
+    ],
+    [
+     "Từ nối chỉ hướng",
+     "그러나 · 그런데 · 그래서 · 그러므로 / 따라서 · 왜냐하면 · 예를 들어 · 반면"
+    ],
+    [
+     "Ngữ pháp cấp 1–3",
+     "-는다 · -기 때문이다 · -는 것이 좋다 · -어야 한다 · -으면 -을 것이다 · -는 것은 아니다 · -게 하다"
+    ],
+    [
+     "Lỗi bị trừ điểm",
+     "Đuôi -습니다 / -아요 · viết hai câu · phủ định sai · đổi hướng lập luận · chép chữ quanh ngoặc"
+    ],
+    [
+     "Luyện 10 phút",
+     "Gạch từ nối trong đoạn → viết ㉠ ㉡ → tự chấm nội dung, hình thức"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 3"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm câu này",
+     "<b>10 điểm</b>: ㉠ 5 điểm, ㉡ 5 điểm"
+    ],
+    [
+     "Cấp 3 cần",
+     "120/300 tổng. Chia đều ba phần: Viết khoảng 40 điểm"
+    ],
+    [
+     "Câu này đóng góp",
+     "Ví dụ của Miwiz: câu 51 và 52 cộng lại khoảng 14 trên 40 điểm Viết. Đây là gợi ý, không phải quy định"
+    ],
+    [
+     "Năng lực cần có",
+     "Viết bài giải thích đơn giản; phân biệt văn viết và văn nói, dùng đuôi câu văn viết"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "※ 다음을 읽고 ㉠과 ㉡에 들어갈 말을 각각 한 문장으로 쓰십시오. (각 10점)"
+    ],
+    [
+     "Văn bản",
+     "Đoạn văn giải thích bằng chữ, đuôi câu -다"
+    ],
+    [
+     "Chỗ trống",
+     "2 chỗ ㉠ ㉡, mỗi chỗ viết <b>đúng một câu</b> hoặc phần còn lại của một câu"
+    ],
+    [
+     "Điểm",
+     "10: mỗi chỗ 5 điểm, chia phần nội dung và phần hình thức (2–3 điểm mỗi phần, tùy chỗ trống)"
+    ],
+    [
+     "Thời gian gợi ý",
+     "Khoảng 5 phút (gợi ý, không phải quy định)"
+    ]
+   ]
+  },
+  {
+   "loai": "h4",
+   "chu": "Barem chính thức chấm gì"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Phần",
+    "Chấm gì",
+    "Ví dụ trong barem kỳ 60"
+   ],
+   "rong": [
+    20,
+    40,
+    40
+   ],
+   "dong": [
+    [
+     "Nội dung",
+     "Từ hô ứng với từ trong đoạn",
+     "‘감정을’ → từ mang nghĩa 느끼다"
+    ],
+    [
+     "Hình thức",
+     "Ngữ pháp hô ứng với từ nối, phó từ",
+     "‘항상’ → <b>-는 것은 아니다</b>"
+    ],
+    [
+     "Phủ định sai",
+     "Câu đổi nghĩa thì không được điểm phần hình thức",
+     "‘항상’ + <b>-지 않다</b> thành phủ định hoàn toàn → không tính"
+    ],
+    [
+     "Văn phong",
+     "Đúng đuôi của đoạn văn",
+     "Đoạn viết -다 thì câu điền cũng -다"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    38,
+    50
+   ],
+   "dong": [
+    [
+     "1",
+     "Câu đầu và câu cuối của đoạn",
+     "Tìm ý chính: đoạn khuyên gì, giải thích hiện tượng gì"
+    ],
+    [
+     "2",
+     "Từ nối, phó từ ngay trước ngoặc; câu ngay sau ngoặc",
+     "Từ nối cho biết hướng: trái ý, kết luận, lý do. Câu sau ngoặc thường giải thích câu trong ngoặc"
+    ],
+    [
+     "3",
+     "Từ có sẵn trong đoạn",
+     "Dùng lại từ của đoạn cho phần nội dung, ghép ngữ pháp hợp từ nối, kết thúc bằng -다"
+    ]
+   ]
+  },
+  {
+   "loai": "h4",
+   "chu": "Từ nối, phó từ trước ngoặc → câu cần viết"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ trước ngoặc",
+    "Nghĩa",
+    "Câu cần viết",
+    "Ví dụ (phần in đậm là câu điền)"
+   ],
+   "rong": [
+    18,
+    18,
+    24,
+    40
+   ],
+   "dong": [
+    [
+     "<b>그러나 / 하지만</b>",
+     "nhưng",
+     "Ý trái với câu trước",
+     "운동은 건강에 좋다. 그러나 <b>너무 많이 하면 몸이 상할 수 있다</b>."
+    ],
+    [
+     "<b>그러므로 / 따라서</b>",
+     "vì thế, do đó",
+     "Kết luận, lời khuyên: -는 것이 좋다 / -어야 한다",
+     "따라서 <b>아침을 꼭 먹는 것이 좋다</b>."
+    ],
+    [
+     "<b>왜냐하면</b>",
+     "bởi vì",
+     "Lý do: -기 때문이다",
+     "왜냐하면 <b>몸에 물이 부족하기 때문이다</b>."
+    ],
+    [
+     "<b>-으면</b> trong ngoặc",
+     "nếu … thì",
+     "Dự đoán kết quả: -을 것이다",
+     "<b>매일 조금씩 연습하면 실력이 늘 것이다</b>."
+    ],
+    [
+     "<b>항상 / 모두</b>",
+     "luôn luôn / tất cả",
+     "Phủ định một phần: -는 것은 아니다",
+     "비싼 물건이 <b>항상 좋은 것은 아니다</b>."
+    ],
+    [
+     "Câu sau ngoặc là ví dụ",
+     "",
+     "Câu khái quát mà ví dụ minh họa",
+     "<b>색은 사람의 기분을 바꾸게 한다</b>. 예를 들어 …"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: từ nối và phó từ của câu 52"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Nghĩa",
+    "Cấp",
+    "Dùng trước câu"
+   ],
+   "rong": [
+    20,
+    30,
+    10,
+    40
+   ],
+   "dong": [
+    [
+     "<b>그러나</b>",
+     "nhưng, thế nhưng",
+     "cấp 2",
+     "trái ý câu trước"
+    ],
+    [
+     "<b>그런데</b>",
+     "nhưng mà, thế nhưng",
+     "cấp 1",
+     "chuyển hướng, nêu vấn đề"
+    ],
+    [
+     "<b>그러므로</b>",
+     "vì thế, do đó",
+     "cấp 2",
+     "kết luận"
+    ],
+    [
+     "<b>왜냐하면</b>",
+     "bởi vì, tại vì",
+     "cấp 2",
+     "lý do, kết thúc bằng -기 때문이다"
+    ],
+    [
+     "<b>따라서</b>",
+     "theo đó, do đó",
+     "cấp 3",
+     "kết luận"
+    ],
+    [
+     "<b>반면</b>",
+     "ngược lại, trái lại",
+     "cấp 3",
+     "so sánh hai mặt"
+    ],
+    [
+     "<b>항상</b>",
+     "luôn luôn",
+     "cấp 2",
+     "thường đi với -는 것은 아니다"
+    ],
+    [
+     "<b>반드시</b>",
+     "nhất thiết",
+     "cấp 2",
+     "đi với -어야 한다"
+    ],
+    [
+     "<b>상태</b>",
+     "trạng thái, tình hình",
+     "cấp 3",
+     "건강 상태 · 부족한 상태"
+    ],
+    [
+     "<b>부족하다</b>",
+     "thiếu, thiếu hụt",
+     "cấp 2",
+     "물이 부족하다 · 시간이 부족하다"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 3 trở xuống cho câu 52"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Cấp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    18,
+    9,
+    15,
+    30,
+    28
+   ],
+   "dong": [
+    [
+     "<b>-는다 / -ㄴ다 / -다</b>",
+     "cấp 3",
+     "đuôi câu trần thuật văn viết",
+     "Dùng cho mọi câu điền ở câu 52. Không dùng -습니다, -아요",
+     "사람들은 보통 물을 마신다."
+    ],
+    [
+     "<b>-기 때문이다</b>",
+     "cấp 2",
+     "vì (Miwiz soạn)",
+     "Dùng khi câu nêu lý do, nhất là sau 왜냐하면. Không dùng khi câu nêu kết quả",
+     "몸이 피곤하기 때문이다."
+    ],
+    [
+     "<b>-는 것이 좋다</b>",
+     "cấp 2 (-는 것)",
+     "nên, tốt hơn là (Miwiz soạn)",
+     "Dùng cho lời khuyên sau 그러므로, 따라서. Không dùng khi đoạn chỉ kể sự việc",
+     "물을 자주 마시는 것이 좋다."
+    ],
+    [
+     "<b>-어야 하다</b>",
+     "cấp 1",
+     "phải … mới được",
+     "Dùng cho điều bắt buộc. Không dùng cho dự đoán",
+     "잠을 충분히 자야 한다."
+    ],
+    [
+     "<b>-으면 … -을 것이다</b>",
+     "cấp 2",
+     "nếu … thì; sẽ",
+     "Dùng khi nêu điều kiện và kết quả sẽ có. Không dùng cho việc đã xảy ra",
+     "꾸준히 운동하면 건강해질 것이다."
+    ],
+    [
+     "<b>-는 것은 아니다</b>",
+     "cấp 2 (-는 것)",
+     "không phải là (phủ định một phần, Miwiz soạn)",
+     "Dùng sau 항상, 모두, 반드시. Không thay bằng -지 않다 khi có các phó từ này",
+     "모든 사람이 다 아는 것은 아니다."
+    ],
+    [
+     "<b>-게 하다</b>",
+     "cấp 3",
+     "khiến, cho",
+     "Dùng khi một việc làm người, vật khác đổi trạng thái. Không dùng khi chủ thể tự làm",
+     "음악은 마음을 편하게 한다."
+    ],
+    [
+     "<b>-어지다</b>",
+     "cấp 3",
+     "trở nên",
+     "Dùng khi trạng thái thay đổi dần. Không dùng với động từ chỉ việc mình chủ động làm",
+     "몸이 더 피곤해진다."
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>Mẫu trong tài liệu chính thức:</b> <b>-으면 -을 것이다</b> và <b>-는 것이 좋다</b> sau 그러므로; kỳ 52 dùng <b>-기 때문이다</b>; kỳ 60 dùng <b>-는 것은 아니다</b> sau 항상 và <b>-게 하다 / -도록 하다</b>."
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Lỗi bị trừ điểm"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Lỗi",
+    "Bài viết",
+    "Sửa",
+    "Mất ở phần"
+   ],
+   "rong": [
+    22,
+    28,
+    28,
+    22
+   ],
+   "dong": [
+    [
+     "Sai đuôi câu",
+     "<s style=\"color:#A32D2D\">물을 자주 마시는 것이 좋습니다</s>",
+     "물을 자주 마시는 것이 좋다",
+     "Hình thức (văn phong)"
+    ],
+    [
+     "Phủ định hoàn toàn thay phủ định một phần",
+     "Đề: 비싼 물건이 항상 ( ).<br><s style=\"color:#A32D2D\">좋지 않다</s>",
+     "좋은 것은 아니다",
+     "Hình thức: nghĩa câu bị đổi"
+    ],
+    [
+     "Đổi hướng lập luận",
+     "Đề: 그러나 낮잠을 ( ㉠ ).<br><s style=\"color:#A32D2D\">자면 건강에 좋다</s>",
+     "Câu sau 그러나 phải trái ý câu trước",
+     "Nội dung"
+    ],
+    [
+     "Không hô ứng từ nối",
+     "Đề: 왜냐하면 ( ).<br><s style=\"color:#A32D2D\">물이 부족하다</s>",
+     "물이 부족하기 때문이다",
+     "Hình thức"
+    ],
+    [
+     "Viết hai câu",
+     "<s style=\"color:#A32D2D\">짧게 자는 것이 좋다. 30분이면 된다.</s>",
+     "Chỉ giữ một câu",
+     "Bị trừ theo quy tắc viết một câu"
+    ],
+    [
+     "Chép chữ quanh ngoặc",
+     "Đề: 그러므로 낮잠은 ( ㉡ ).<br><s style=\"color:#A32D2D\">그러므로 낮잠은 짧게 자는 것이 좋다</s>",
+     "짧게 자는 것이 좋다",
+     "Bị trừ theo quy tắc không chép"
+    ]
+   ]
+  },
+  {
+   "loai": "chuy",
+   "chu": "<b>Không bỏ trống:</b> barem chấm riêng phần nội dung và phần hình thức, nên câu chưa chắc ngữ pháp vẫn nên viết đúng ý. Bỏ trống chắc chắn 0 điểm."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: giấc ngủ trưa"
+  },
+  {
+   "loai": "doan",
+   "chu": "점심을 먹은 후에 잠이 오는 사람이 많다. 이때 낮잠을 잠깐 자면 오후에 일을 더 잘할 수 있다. 그러나 낮잠을 ( ㉠ ). 한 시간 넘게 낮잠을 자면 몸이 더 피곤해지고 밤에 잠이 잘 오지 않기 때문이다. 그러므로 낮잠은 ( ㉡ ).",
+   "hoi": "※ 다음을 읽고 ㉠과 ㉡에 들어갈 말을 각각 한 문장으로 쓰십시오.",
+   "pa": []
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Chỗ",
+    "Tín hiệu",
+    "Nội dung",
+    "Hình thức"
+   ],
+   "rong": [
+    10,
+    30,
+    30,
+    30
+   ],
+   "dong": [
+    [
+     "㉠",
+     "그러나 · câu sau: 한 시간 넘게 자면 피곤해진다",
+     "Ngủ lâu: <b>오래 자다</b>",
+     "Trái ý câu trước, đánh giá: <b>-는 것은 좋지 않다 / -으면 안 된다</b>; đuôi -다"
+    ],
+    [
+     "㉡",
+     "그러므로 · câu 2: 잠깐 자면 좋다",
+     "Ngủ ngắn: <b>짧게 / 잠깐 자다</b>",
+     "Lời khuyên: <b>-는 것이 좋다 / -어야 한다</b>; đuôi -다"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án mẫu</b><br>㉠ 오래 자는 것은 좋지 않다 / 오래 자면 안 된다<br>㉡ 짧게 자는 것이 좋다 / 잠깐만 자야 한다"
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Bị trừ:</b> ㉡ <s style=\"color:#A32D2D\">짧게 자는 것이 좋습니다</s> đúng ý nhưng sai đuôi văn viết. ㉠ <s style=\"color:#A32D2D\">많이 자는 것이 좋다</s> đi ngược 그러나 và câu sau."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: uống nước khi nào"
+  },
+  {
+   "loai": "doan",
+   "chu": "사람들은 보통 목이 마를 때 물을 마신다. 하지만 목이 마른 뒤에 물을 마시는 것은 조금 늦은 편이다. 왜냐하면 목이 마르다고 느낄 때는 이미 ( ㉠ ). 따라서 목이 마르지 않아도 ( ㉡ ).",
+   "hoi": "※ 다음을 읽고 ㉠과 ㉡에 들어갈 말을 각각 한 문장으로 쓰십시오.",
+   "pa": []
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Chỗ",
+    "Tín hiệu",
+    "Nội dung",
+    "Hình thức"
+   ],
+   "rong": [
+    10,
+    30,
+    30,
+    30
+   ],
+   "dong": [
+    [
+     "㉠",
+     "왜냐하면 · 이미 · câu trước: uống lúc khát là muộn",
+     "Cơ thể đã thiếu nước: <b>몸에 물이 부족하다</b>",
+     "<b>왜냐하면 → -기 때문이다</b>; đuôi -다"
+    ],
+    [
+     "㉡",
+     "따라서 · 목이 마르지 않아도",
+     "Uống nước thường xuyên: <b>물을 자주 마시다</b>",
+     "Lời khuyên: <b>-는 것이 좋다 / -어야 한다</b>; đuôi -다"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án mẫu</b><br>㉠ 몸에 물이 부족한 상태이기 때문이다 / 몸에 물이 부족하기 때문이다<br>㉡ 물을 자주 마시는 것이 좋다 / 물을 조금씩 자주 마셔야 한다"
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Bị trừ:</b> ㉠ <s style=\"color:#A32D2D\">몸에 물이 부족하다</s> đúng ý nhưng không hô ứng với 왜냐하면, mất phần hình thức."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 10 phút"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Chép tay một đáp án mẫu chính thức câu 52 (đề đã công bố trên topik.go.kr)"
+    ],
+    [
+     "2",
+     "Gạch mọi từ nối, phó từ trong đoạn, ghi hướng của từng từ (trái ý, lý do, kết luận)"
+    ],
+    [
+     "3",
+     "Làm câu 52 của một đề luyện trong 5 phút, che đáp án"
+    ],
+    [
+     "4",
+     "Tự chấm từng chỗ: đúng ý chưa, hô ứng từ nối chưa, đuôi -다 chưa, đúng một câu chưa"
+    ],
+    [
+     "5",
+     "Viết lại câu đúng bằng ngữ pháp khác trong bảng mục 📐 (바꿔쓰기); sau 3 ngày làm lại đề đó"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 3:</b> câu 52 nằm ở tuần 3. Đề để luyện: đề và đáp án đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "chuy",
+   "chu": "<b>Dùng AI khi luyện:</b> chỉ nhờ AI chỉ ra lỗi chính tả, ngữ pháp trong bài bạn đã tự viết; không để AI viết thay. AI không chấm thay được barem chính thức. Mang thiết bị AI vào phòng thi bị cấm thi 2 năm."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và tài liệu 「TOPIK Ⅱ 쓰기 답안 작성 방법」 do NIIED công bố; đáp án và barem phần Viết kỳ 52, 60 (NIIED); nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Đề và bài mẫu do Miwiz soạn, không chép đề thật.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 3 · Viết câu 52 (đề xuất 12 thẻ, chưa tạo)."
+  }
+ ]
+}

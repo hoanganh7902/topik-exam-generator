@@ -1,0 +1,61 @@
+{
+  "part": "nghe",
+  "da_soan": {"tu_cau": 1, "den_cau": 30, "so_cau": 30, "so_nhom": 10, "hinh_kich_ban": 8},
+  "checks": {
+    "runtime": "scheduled_runner.py doctor: Native Python 3.9 runtime OK",
+    "doc_goi": ["doc-het-1.md: HẾT TỆP 1/3", "doc-het-2.md: HẾT TỆP 2/3", "doc-het-3.md: HẾT TỆP 3/3 và HẾT GÓI"],
+    "cac_khoang_da_kiem": ["1-10", "11-24", "25-30"],
+    "cau_truc": "Lượt --final gần nhất: 30 câu, 0 lỗi; mọi khối VOICE/HÌNH qua kiểm định dạng",
+    "ngu_phap": "0 CHẶN, 0 CẢNH BÁO, 2 ghi chú; đã sửa mọi mẫu máy nêu xuất hiện đầu ở quyển 3 trở lên",
+    "j1": "0 cặp nghi ngờ với 86 đề T1 ở lượt --final gần nhất",
+    "da_dung": "Chỉ còn cảnh báo câu 15 do tên tệp ảnh chuẩn; ghi lý do tại ngoai_le_da_dung",
+    "final": "scheduled_runner.py part-check PBT-T1-0087 nghe --final: exit 0; 30 câu, 0 lỗi cấu trúc, 0 CHẶN và 0 CẢNH BÁO ngữ pháp, 0 cặp nghi ngờ J1. Ngoại lệ tên ảnh câu 15 được runner tiếp nhận.",
+    "chu_de_may": "5 cảnh báo chỉ mang tính thông tin về danh từ bề mặt chung: 11–14/17–21 (가방, 오늘, 음식); 17–21/27–28 (가게, 내일, 사람, 상자, 오늘); 17–21/29–30 (가게, 가방, 내일, 오늘, 오후, 출장); 25–26/27–28 (내용, 사람, 이야기, 처음); 27–28/29–30 (가게, 내용, 내일, 오늘, 전화). Nội dung lần lượt là vật dụng/hoạt động trung tâm, phân việc dọn dẹp, gói áo để gửi, thay nơi nhận hành lý, sửa tay cầm ô; các danh từ chung không tạo cùng tình huống hoặc cùng thông tin đáp án.",
+    "tu_giai": "Đã thử cả bốn phương án từng câu; lý do loại từng nhiễu nằm ngay dưới câu. Đây là tự kiểm của người soạn, không phải giải mù độc lập hoặc duyệt bản ngữ.",
+    "ghi_chu_nhip_kiem": "Hai khoảng đầu đạt kiểm cấu trúc nhưng kiểm định dạng toàn phần báo thiếu VOICE các câu chưa soạn. Không thêm khối giả, không sửa runner; hoàn thiện phần rồi kiểm lại toàn bộ.",
+    "do_kho_cau_6": "18 chữ chạm biên vừa/dài; giữ mức vừa theo khung, tình huống đổi ngày hẹn trực tiếp, ba nhiễu khác chức năng rõ ràng."
+  },
+  "nghi_ngo_j1": [
+    {"cau": 10, "doi_chieu": "PBT-T1-0047 câu 10", "xu_ly": "Đã bỏ hoàn toàn tình huống khám trẻ ở 소아과; bản cuối nhận bút màu cho lớp năm tuổi ở 유치원."},
+    {"cau": 10, "doi_chieu": "PBT-T1-0046 câu 9", "xu_ly": "Đã bỏ phương án trung gian 신문사 và tình huống ảnh báo; bản cuối là 유치원, không còn nghi ngờ J1."},
+    {"cau": 14, "doi_chieu": "PBT-T1-0083 câu 14", "xu_ly": "Đã thay hội phí tháng bằng chiếc đĩa vừa làm để đựng thức ăn; đáp án 접시."},
+    {"cau": 15, "doi_chieu": "PBT-T1-0067 câu 15", "xu_ly": "Cảnh ban đầu chỉ trùng tên tệp với cảnh che ô. Đã thay tiếp bằng đứng trên ghế dán tranh, khác hành động và bối cảnh; J1 cuối không còn cặp."},
+    {"cau": 15, "doi_chieu": "PBT-T1-0085 câu 15", "xu_ly": "Đã bỏ hoàn toàn cảnh đánh trống để tránh gần chủ đề trống của đề cũ; cảnh cuối dán tranh trong phòng mỹ thuật."}
+  ],
+  "chu_de": {
+    "1": "người nhận hoa", "2": "nước trong cốc", "3": "chủ sở hữu kính trên bàn", "4": "chỗ đặt kéo",
+    "5": "mời cùng làm bánh cuối tuần", "6": "đổi ngày hẹn", "7": "đường lên núi khi gió mạnh", "8": "thuê xe đạp",
+    "9": "mua vở trong khu thương mại", "10": "giao bút màu cho lớp mẫu giáo", "11": "vở đã ghi tên", "12": "kéo đầu tròn cho lớp học",
+    "13": "vỗ tay sau bài hát ở trung tâm", "14": "chiếc đĩa tự làm", "15": "đứng trên ghế dán tranh", "16": "cùng bạn nhảy dưới cây",
+    "17": "dọn áo trước sách ở nhà", "18": "chuyển hộp rỗng trước hồ sơ trong văn phòng", "19": "dọn bát đĩa trước lau sàn nhà hàng", "20": "gom nhãn giá khi chờ hộp trong cửa hàng",
+    "21": "vé tàu có ghế", "22": "chốt ngày xem kịch trước mua vé", "23": "bọc từng cốc khi gửi", "24": "hỏi giá sửa xe đạp trước mua mới",
+    "25-26": "chuyển nơi nhận lại hành lý ở nhà thể thao", "27-28": "gói nhỏ quần áo khi gửi bằng túi rút khí", "29-30": "sửa tay cầm ô"
+  },
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [
+    {"cau": 15, "ly_do": "Máy so chuỗi [15_3.png], là tên tệp ảnh chuẩn cố định theo câu 15 và vị trí ③ bắt buộc từ khung, với 3 đề khác. Tình huống đã đổi hoàn toàn thành nam đứng trên ghế dán tranh lên tường; J1 cuối có 0 cặp. Giữ tên ảnh đúng quy ước media, không đổi vị trí đáp án khung hay sửa checker để né cảnh báo. Người duyệt vẫn cần kiểm nội dung tranh."}
+  ],
+  "dan_chung_tu_vung": {
+    "nguon": "vocab/krdict_han_viet.jsonl; lọc đúng tu_tieng_Han và id, chỉ đọc mục từ, nghĩa, trình độ, link; không lấy ví dụ",
+    "ghi_chu_cap": "Cấp kho dự án và trinh_do KRDICT là hai hệ khác nhau. 초급/중급/고급 chỉ là tham khảo, không chứng nhận exact TOPIK 1–6. Các từ vượt trần còn giữ đều nằm trong hạn mức nhóm theo kiểm máy.",
+    "bang": [
+      {"cau": [19], "tu_tieng_Han": "바닥", "id": "62696", "nghia_id": "4", "nghia": "nền, sàn bên trong tòa nhà", "cap_kho": 4, "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62696"},
+      {"cau": [19], "tu_tieng_Han": "주방", "id": "25953", "nghia_id": "1", "nghia": "nhà bếp, nơi làm hoặc bày thức ăn", "cap_kho": 3, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=25953"},
+      {"cau": [23], "tu_tieng_Han": "움직이다", "id": "58166", "nghia_id": "1", "nghia": "vị trí thay đổi, cốc xê dịch trong hộp", "cap_kho": 3, "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58166"},
+      {"cau": [24], "tu_tieng_Han": "바퀴", "id": "15443", "nghia_id": "1", "nghia": "bánh xe; không dùng mục con gián 57537 hay đơn vị vòng 15819", "cap_kho": 4, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15443"},
+      {"cau": [25,26], "tu_tieng_Han": "맡기다", "id": "64685", "nghia_id": "3", "nghia": "giao đồ cho người hoặc nơi khác giữ; đối chiếu định nghĩa Hàn vì lời giải nghĩa Việt mục này lệch", "cap_kho": 3, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64685"},
+      {"cau": [25,26], "tu_tieng_Han": "번호표", "id": "59082", "nghia_id": "1", "nghia": "mảnh giấy có số, phiếu nhận lại túi", "cap_kho": 3, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59082"},
+      {"cau": [25,26], "tu_tieng_Han": "옮기다", "id": "67843", "nghia_id": "1", "nghia": "chuyển vật từ nơi này sang nơi khác", "cap_kho": 3, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67843"},
+      {"cau": [25,26], "tu_tieng_Han": "찾아가다", "id": "71812", "nghia_id": "2", "nghia": "nhận lại và mang về đồ đã gửi", "cap_kho": 3, "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71812"},
+      {"cau": [27,28], "tu_tieng_Han": "비닐", "id": "60411", "nghia_id": "1", "nghia": "vật liệu nhựa dẻo không thấm nước và khí dùng đóng gói", "cap_kho": 4, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60411"},
+      {"cau": [27,28], "tu_tieng_Han": "용품", "id": "69410", "nghia_id": "1", "nghia": "vật dụng dùng cho một công việc hoặc mục đích", "cap_kho": 3, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69410"}
+    ],
+    "dong_am_da_sua": {"tu_tieng_Han": "천", "id": "24936", "nghia_id": "1", "nghia": "vải", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24936", "xu_ly": "Đã thay bằng 수건 ở câu 23. Không dùng nhầm mục từ số nghìn 17167/17169 để nhận là cấp 1."},
+    "chua_xac_minh": []
+  },
+  "limitations": [
+    "Chưa giải mù độc lập hoặc duyệt bản ngữ; không có kết luận ĐẠT EVALS VÒNG 1.",
+    "Mô tả tranh đã soạn nhưng chưa tạo hoặc kiểm ảnh thực; chưa audio/PDF/upload/Telegram theo phạm vi giao việc.",
+    "Giới hạn chủ đề của lời giao việc và yêu cầu mỗi nhóm nhiều bối cảnh được triển khai bằng tình huống cụ thể khác nhau; các nhóm cuối cùng nằm trong chủ đề đời sống mua vé, gửi đồ, sửa chữa."
+  ]
+}

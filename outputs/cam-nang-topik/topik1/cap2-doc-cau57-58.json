@@ -1,0 +1,115 @@
+{
+ "hero": {
+  "ten_miwiz": "Sắp xếp câu (Đọc 57–58) · TOPIK I cấp 2",
+  "nhan": "CẨM NANG TOPIK I · CẤP 2 · ĐỌC",
+  "ten": "Câu 57–58: Sắp xếp câu",
+  "thong_ke": "<b>2 câu</b> · <b>5 điểm</b> · câu 57 <b>3 điểm</b>, câu 58 2 điểm"
+ },
+ "khoi": [
+  {"loai": "meo", "chu": "<b>💡 Cách dùng:</b> Đọc bản đồ, học bảng dấu hiệu nối câu cấp 2, làm 3 câu mẫu rồi mới luyện đề."},
+  {"loai": "h3", "chu": "🧭 Bản đồ bài học"},
+  {"loai": "bang", "cot": ["Công cụ", "Công thức"], "rong": [32, 68], "dong": [
+   ["Nhận dạng câu", "4 câu (가) (나) (다) (라) bị đảo. 4 phương án là 4 thứ tự"],
+   ["Công thức 3 bước", "Chọn câu đầu trong 2 khả năng → tìm một cặp chắc chắn → thử đọc liền cả 4 câu theo phương án còn lại"],
+   ["Từ vựng", "12 dấu hiệu nối câu cấp 1–2: từ nối, từ chỉ định, từ chỉ thứ tự"],
+   ["Ngữ pháp cấp 2", "-기로 하다 · -게 되다 · -기 때문이다 · -은 지 · -어 있다 · -은 적이 있다"],
+   ["Bẫy phương án", "Mở bằng câu có từ nối, từ chỉ định · đảo cặp liền kề · đảo nhân quả · đảo mạch thời gian"],
+   ["Luyện 10 phút", "Khoanh dấu hiệu ở cả 4 câu, viết cạnh mỗi câu 'cần câu nào đứng trước'"]
+  ]},
+  {"loai": "h3", "chu": "🎯 Mục tiêu cấp 2"},
+  {"loai": "bang", "cot": ["", "Con số"], "rong": [32, 68], "dong": [
+   ["Điểm nhóm này", "Câu 57: 3 điểm · câu 58: 2 điểm · cộng <b>5 điểm</b>"],
+   ["Cấp 2 cần", "140/200 tổng. Chia đều hai phần: Đọc khoảng 70 điểm, tức 25–30 câu đúng"],
+   ["Vị trí với cấp 2", "Ngoài vùng 31–48. Là một phần của khoảng 25 điểm cấp 2 cần lấy thêm ở câu 49–70. Hai câu này giải được nhờ dấu hiệu chữ, ít phụ thuộc vốn từ"],
+   ["Phần thêm so với cấp 1", "Câu đầu có khi không lộ bằng 그래서, 그런데. Phải nhận ra câu kết quả (-게 되었습니다), câu lý do (-기 때문입니다), câu có 그런 / 이런 + danh từ"],
+   ["Năng lực cần có", "Đọc bài về đời sống, bài giải thích ngắn; nắm quan hệ giữa các câu"]
+  ]},
+  {"loai": "h3", "chu": "📋 Dạng câu trong đề"},
+  {"loai": "bang", "cot": ["", "Trong đề"], "rong": [32, 68], "dong": [
+   ["Câu lệnh", "다음을 순서에 맞게 배열한 것을 고르십시오."],
+   ["Văn bản", "4 câu đánh dấu (가) (나) (다) (라), đã bị đảo thứ tự"],
+   ["Độ dài", "63–95 chữ Hàn"],
+   ["Phương án", "4 thứ tự. Chỉ có 2 khả năng câu đầu, mỗi khả năng 2 phương án"],
+   ["Trong một đề", "Câu 57 và 58 dùng hai kiểu mạch khác nhau: thời gian, nguyên nhân – kết quả, so sánh"]
+  ]},
+  {"loai": "h3", "chu": "🔑 Công thức 3 bước"},
+  {"loai": "bang", "cot": ["Bước", "Đọc gì", "Làm gì"], "rong": [12, 38, 50], "dong": [
+   ["1", "Câu đầu của 4 phương án", "Chỉ có 2 câu. Loại câu mở bằng từ nối, 그 / 이런 / 그런 + danh từ chưa nhắc, 그다음에, 마지막으로"],
+   ["2", "Dấu hiệu trong 3 câu còn lại", "Mỗi dấu hiệu đòi một câu đứng trước: 그래서 cần nguyên nhân, 그 줄 cần câu nhắc 줄, 그다음에 cần 먼저. Tìm một cặp chắc chắn"],
+   ["3", "2 phương án còn lại", "Phương án nào giữ được cặp chắc chắn thì đọc liền cả 4 câu. Chọn thứ tự không có câu nào mất chỗ dựa"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Câu kết quả không đứng đầu:</b> câu có -게 되었습니다, -기 때문입니다 hoặc nói trạng thái sau cùng (지금은 ...) hiếm khi là câu mở. Chúng cần một câu kể bối cảnh đứng trước."},
+  {"loai": "h3", "chu": "📚 Từ vựng: dấu hiệu nối câu"},
+  {"loai": "bang", "cot": ["Dấu hiệu", "Cấp", "Nghĩa", "Đứng sau câu"], "rong": [22, 10, 24, 44], "dong": [
+   ["<b>그래서</b>", "1", "vì vậy", "Nêu nguyên nhân"],
+   ["<b>그런데</b>", "1", "nhưng mà", "Có ý mà câu này đổi hướng hoặc nêu vấn đề"],
+   ["<b>그러나</b>", "2", "nhưng, tuy nhiên", "Có ý trái với câu này"],
+   ["<b>왜냐하면</b>", "2", "bởi vì", "Nêu kết quả, quyết định cần giải thích"],
+   ["<b>그러므로</b>", "2", "do đó", "Nêu lý do dẫn tới kết luận"],
+   ["<b>먼저</b>", "1", "trước tiên", "Câu giới thiệu việc cần làm, hoặc đứng đầu chuỗi bước"],
+   ["<b>그다음에</b>", "1", "sau đó, tiếp theo", "Câu có 먼저 hoặc bước trước"],
+   ["<b>마지막으로</b>", "2", "cuối cùng", "Các bước trước. Thường là câu cuối"],
+   ["<b>그때</b>", "2", "lúc đó", "Câu có mốc thời gian cụ thể"],
+   ["<b>이런 / 그런 + danh từ</b>", "2", "... như thế này / như thế", "Câu đã tả sự vật, việc đó"],
+   ["<b>그곳 / 이곳</b>", "2", "nơi đó / nơi này", "Câu đã nhắc tên nơi"],
+   ["<b>그 + danh từ</b>", "1", "... đó", "Câu nhắc danh từ đó lần đầu"]
+  ]},
+  {"loai": "h3", "chu": "📐 Ngữ pháp cấp 2 cần đọc ra"},
+  {"loai": "bang", "cot": ["Ngữ pháp", "Nghĩa", "Dùng khi", "Ví dụ"], "rong": [18, 17, 37, 28], "dong": [
+   ["<b>-기로 하다</b>", "quyết định (làm)", "Dùng khi nêu quyết định sau một vấn đề, nên câu này đứng sau câu nêu vấn đề. Không dùng cho việc đã làm xong", "주말에 운동하기로 했습니다."],
+   ["<b>-게 되다</b>", "trở nên, thành ra", "Dùng khi kể kết quả, thay đổi do hoàn cảnh, nên câu này thường ở sau. Không dùng cho việc mình chủ động quyết định", "그 후에 친구와 자주 만나게 되었습니다."],
+   ["<b>-기 때문이다</b>", "là vì", "Dùng ở cuối câu nêu lý do cho câu ngay trước. Không đứng đầu đoạn", "길이 막혔기 때문입니다."],
+   ["<b>-은 지 / -ㄴ 지</b>", "(đã) được bao lâu từ khi", "Dùng khi đếm thời gian từ lúc bắt đầu, thường ở phần sau của mạch thời gian. Không dùng với tính từ", "학원에 다닌 지 한 달이 되었습니다."],
+   ["<b>-어 있다</b>", "đang (ở trạng thái)", "Dùng khi tả trạng thái còn lại sau hành động như ngồi, đứng, mở. Không dùng cho hành động đang diễn ra, khi đó dùng -고 있다", "사람들이 줄을 서 있습니다."],
+   ["<b>-은 적이 있다</b>", "đã từng", "Dùng khi kể kinh nghiệm của người viết. Không dùng cho việc lặp lại hằng ngày", "저도 그곳에 간 적이 있습니다."]
+  ]},
+  {"loai": "h3", "chu": "⚠️ Bẫy hay gặp"},
+  {"loai": "bang", "cot": ["Bẫy", "Dấu hiệu", "Vì sao sai"], "rong": [28, 36, 36], "dong": [
+   ["Mở bằng câu có từ nối hoặc từ chỉ định", "Phương án đặt câu 그 식당은 ... hoặc 그래서 ... ở đầu", "그 식당 chưa được nhắc; 그래서 chưa có nguyên nhân"],
+   ["Đảo cặp câu liền kề", "Câu nhắc 그 줄 đứng trước câu tả người xếp hàng", "그 줄 mất chỗ dựa"],
+   ["Đảo nhân quả", "Câu kết quả 지금은 ... 이해합니다 đứng trước câu quyết định 그래서 ... 학원에 다니기로 했습니다", "Kết quả đứng trước nguyên nhân"],
+   ["Đảo mạch thời gian", "Câu 다닌 지 세 달 hoặc 마지막으로 ... ở vị trí đầu, giữa", "Trạng thái sau cùng, bước cuối bị đưa lên trước"]
+  ]},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 1: mạch vấn đề → quyết định → kết quả"},
+  {"loai": "doan", "chu": "(가) 그래서 퇴근 후에 한국어 학원에 다니기로 했습니다.<br>(나) 저는 작년에 한국 회사에 들어갔습니다.<br>(다) 학원에 다닌 지 세 달이 되었는데 지금은 회의 내용을 거의 다 이해합니다.<br>(라) 그런데 회사 사람들의 말이 빨라서 잘 이해하지 못했습니다.", "pa": ["① (나)-(다)-(라)-(가)", "② (다)-(나)-(라)-(가)", "③ (나)-(라)-(가)-(다)", "④ (다)-(라)-(가)-(나)"]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Câu đầu chỉ có (나) hoặc (다). (다) có <b>다닌 지 세 달</b> và 지금은: trạng thái sau cùng → câu đầu là <b>(나)</b>"],
+   ["2", "Cặp chắc chắn: (라) nêu vấn đề (그런데) → (가) quyết định (그래서 ... -기로 했습니다). (다) kết quả nên ở cuối"],
+   ["① sai", "Trạng thái sau cùng (다) đứng thứ hai, quyết định đi học (가) lại ở cuối. Đảo nhân quả và mạch thời gian"],
+   ["② sai", "Mở bằng trạng thái sau cùng, quyết định đi học lại ở cuối. Đảo mạch thời gian"],
+   ["④ sai", "Mở bằng trạng thái sau cùng, câu vào công ty ở cuối. Đảo mạch thời gian"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ③</b> (나)-(라)-(가)-(다)"},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 2: câu đầu phải suy từ từ chỉ định"},
+  {"loai": "doan", "chu": "(가) 그 식당은 음식이 맛있고 값도 쌉니다.<br>(나) 저도 그 줄에서 이십 분 동안 기다린 적이 있습니다.<br>(다) 우리 회사 앞에 작은 식당이 새로 생겼습니다.<br>(라) 그래서 점심시간마다 그 식당 앞에 사람들이 줄을 서 있습니다.", "pa": ["① (가)-(다)-(라)-(나)", "② (다)-(가)-(라)-(나)", "③ (다)-(가)-(나)-(라)", "④ (가)-(라)-(다)-(나)"]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Câu đầu chỉ có (가) hoặc (다). Không câu nào có 그래서 ở đầu, nhưng (가) có <b>그 식당</b> → cần câu nhắc 식당 trước → câu đầu là <b>(다)</b>"],
+   ["2", "Chuỗi: (다) quán mới mở → (가) 그 식당 ngon, rẻ → (라) 그래서 người xếp hàng → (나) <b>그 줄</b> mình cũng từng xếp"],
+   ["① sai", "Mở bằng 그 식당 khi chưa nhắc quán nào"],
+   ["③ sai", "(나) nhắc 그 줄 trước khi (라) nói tới việc xếp hàng. Đảo cặp liền kề"],
+   ["④ sai", "Mở bằng 그 식당, câu giới thiệu quán lại nằm giữa"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ②</b> (다)-(가)-(라)-(나)"},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 3: mạch các bước 먼저 → 그다음에 → 마지막으로"},
+  {"loai": "doan", "chu": "(가) 먼저 상자에 선물을 넣고 상자를 잘 닫았습니다.<br>(나) 저는 지난주에 외국에 사는 친구에게 처음으로 소포를 보냈습니다.<br>(다) 마지막으로 돈을 내고 우체국 직원에게 상자를 주었습니다.<br>(라) 그다음에 상자 위에 친구의 주소와 전화번호를 썼습니다.", "pa": ["① (나)-(가)-(라)-(다)", "② (나)-(라)-(가)-(다)", "③ (가)-(나)-(라)-(다)", "④ (가)-(다)-(라)-(나)"]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Câu đầu chỉ có (나) hoặc (가). (가) có <b>먼저</b> nhưng chưa biết làm việc gì; (나) giới thiệu việc gửi bưu phẩm → câu đầu là <b>(나)</b>"],
+   ["2", "Chuỗi bước: <b>먼저</b> (가) → <b>그다음에</b> (라) → <b>마지막으로</b> (다)"],
+   ["② sai", "그다음에 đứng trước 먼저. Đảo cặp liền kề"],
+   ["③ sai", "Câu giới thiệu việc gửi bưu phẩm chen giữa các bước. Đảo mạch thời gian"],
+   ["④ sai", "마지막으로 ở vị trí thứ hai. Đảo mạch thời gian"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ①</b> (나)-(가)-(라)-(다)"},
+  {"loai": "h3", "chu": "🗓️ Luyện mỗi ngày: 10 phút"},
+  {"loai": "bang", "cot": ["Bước", "Làm gì"], "rong": [12, 88], "dong": [
+   ["1", "Làm câu 57–58 của một đề, bấm giờ 2 phút mỗi câu"],
+   ["2", "Khoanh dấu hiệu ở cả 4 câu: từ nối, 그 / 이런 / 그런 + danh từ, 먼저 / 그다음에 / 마지막으로, -게 되었습니다, -기 때문입니다"],
+   ["3", "Viết cạnh mỗi câu 'cần câu nào đứng trước', rồi mới xem phương án"],
+   ["4", "Đối chiếu, ghi kiểu bẫy của phương án đã chọn sai vào sổ lỗi"],
+   ["5", "Ôn thẻ dấu hiệu nối câu sau 1 ngày, 3 ngày và 1 tuần"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Lộ trình cấp 2:</b> dạng này học ở tuần 4, cùng câu 59 chèn câu, với kết quả cần có là tìm được câu mở đầu. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK I trên Miwiz."},
+  {"loai": "p", "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"},
+  {"loai": "meo", "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK I · Cấp 2 · Câu 57–58 (đề xuất 24 thẻ: 12 thẻ dấu hiệu nối câu, 6 thẻ ngữ pháp, 6 thẻ sắp xếp; chưa tạo)."}
+ ]
+}

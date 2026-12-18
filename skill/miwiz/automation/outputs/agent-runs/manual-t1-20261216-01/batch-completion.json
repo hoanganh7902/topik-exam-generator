@@ -1,0 +1,127 @@
+{
+  "run_id": "manual-t1-20261216-01",
+  "status": "complete",
+  "completed_at": "2026-12-16T15:02:16.896682",
+  "exams": [
+    {
+      "exam": "PBT-T1-0076",
+      "result": "PASS",
+      "lesson_id": 56798,
+      "decks": {
+        "nghe": 30077,
+        "doc": 30078
+      },
+      "url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-76-hangugeoneungryeogsiheom-topik-i--56798",
+      "cards": 70,
+      "pdfs": 3,
+      "voices": 31,
+      "images": 12,
+      "pdf_pages_reviewed": 20,
+      "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0076",
+      "verified_at": "2026-12-16T13:49:36+0700",
+      "visual_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0076/vong2/visual-review.json",
+      "verification_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0076-verified.json"
+    },
+    {
+      "exam": "PBT-T1-0077",
+      "result": "PASS",
+      "lesson_id": 56799,
+      "decks": {
+        "nghe": 30079,
+        "doc": 30080
+      },
+      "url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-77-hangugeoneungryeogsiheom-topik-i--56799",
+      "cards": 70,
+      "pdfs": 3,
+      "voices": 31,
+      "images": 12,
+      "pdf_pages_reviewed": 21,
+      "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0077",
+      "verified_at": "2026-12-16T13:57:08+0700",
+      "visual_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0077/vong2/visual-review.json",
+      "verification_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0077-verified.json"
+    },
+    {
+      "exam": "PBT-T1-0078",
+      "result": "PASS",
+      "lesson_id": 56802,
+      "decks": {
+        "nghe": 30081,
+        "doc": 30082
+      },
+      "url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-78-hangugeoneungryeogsiheom-topik-i--56802",
+      "cards": 70,
+      "pdfs": 3,
+      "voices": 31,
+      "images": 12,
+      "pdf_pages_reviewed": 21,
+      "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0078",
+      "verified_at": "2026-12-16T14:24:09+0700",
+      "visual_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0078/vong2/visual-review.json",
+      "verification_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0078-verified.json"
+    },
+    {
+      "exam": "PBT-T1-0079",
+      "result": "PASS",
+      "lesson_id": 56803,
+      "decks": {
+        "nghe": 30083,
+        "doc": 30084
+      },
+      "url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-79-hangugeoneungryeogsiheom-topik-i--56803",
+      "cards": 70,
+      "pdfs": 3,
+      "voices": 31,
+      "images": 12,
+      "pdf_pages_reviewed": 21,
+      "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0079",
+      "verified_at": "2026-12-16T14:46:56+0700",
+      "visual_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0079/vong2/visual-review.json",
+      "verification_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0079-verified.json"
+    },
+    {
+      "exam": "PBT-T1-0080",
+      "result": "PASS",
+      "lesson_id": 56805,
+      "decks": {
+        "nghe": 30085,
+        "doc": 30086
+      },
+      "url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-80-hangugeoneungryeogsiheom-topik-i--56805",
+      "cards": 70,
+      "pdfs": 3,
+      "voices": 31,
+      "images": 12,
+      "pdf_pages_reviewed": 21,
+      "output": "/Users/jessikaa/MIWIZ/topik-exam-generator/ouput/Topik1/PBT-T1-0080",
+      "verified_at": "2026-12-16T15:01:17+0700",
+      "visual_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0080/vong2/visual-review.json",
+      "verification_record": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0080-verified.json"
+    }
+  ],
+  "totals": {
+    "exams": 5,
+    "questions": 350,
+    "pdfs": 15,
+    "voices": 155,
+    "images": 60,
+    "pdf_pages_reviewed": 104,
+    "reviewer_receipts": 28,
+    "unique_reviewer_sessions": 28,
+    "receipt_checks": 14
+  },
+  "checks": [
+    "scripts/check/grammar/extra/similar",
+    "independent blind and native evals with fresh resolved model contexts",
+    "media machine checks",
+    "every image and every PDF page visually reviewed",
+    "every Miwiz card, answers, media, topics, public links, PDF names/sizes, thumbnails and deck links verified"
+  ],
+  "not_performed": [
+    "Nghe audio bằng tai",
+    "U2 bằng người",
+    "U3 dữ liệu thí sinh"
+  ],
+  "telegram_sent": false,
+  "git_pushed": false
+}

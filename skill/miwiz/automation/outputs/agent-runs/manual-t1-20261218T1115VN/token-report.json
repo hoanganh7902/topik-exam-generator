@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "report_type": "token_usage",
+  "run_id": "manual-t1-20261218T1115VN",
+  "generated_at": "2026-12-18T14:58:23+07:00",
+  "usage_access": "unavailable",
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "cache_write_input_tokens": null,
+    "output_tokens": null,
+    "reasoning_output_tokens": null,
+    "total_tokens": null,
+    "cost": null
+  },
+  "events": [
+    {
+      "id": "agent-dispatch:PBT-T1-0084:giai-mu:None",
+      "at": "2026-12-18T14:53:11+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T1-0084",
+      "role": "giai-mu",
+      "part": null,
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T1-0084:duyet-A:None",
+      "at": "2026-12-18T14:53:11+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T1-0084",
+      "role": "duyet-A",
+      "part": null,
+      "status": "validated"
+    }
+  ],
+  "non_token_metrics": {
+    "agent_requests": 2,
+    "json_files_scanned": 14,
+    "bytes_scanned": 18081,
+    "current_files": [
+      "plan.json",
+      "tasks/PBT-T1-0084-duyet-A.json"
+    ],
+    "rules_changed": false
+  },
+  "usage_sources": [],
+  "missing": "Host chưa cung cấp usage token; không suy đoán."
+}

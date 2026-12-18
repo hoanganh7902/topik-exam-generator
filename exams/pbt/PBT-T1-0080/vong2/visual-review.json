@@ -1,0 +1,35 @@
+{
+  "exam": "PBT-T1-0080",
+  "reviewer": "/root/dieu_phoi_pbt_t1_0076_106c758a0330",
+  "reviewed_at": "2026-12-16T15:00:09.659045",
+  "images_reviewed": 12,
+  "pdf_pages_reviewed": {
+    "de-thi.pdf": 16,
+    "dap-an.pdf": 1,
+    "script-nghe.pdf": 4
+  },
+  "status": "passed",
+  "findings": "Đã tạo lại bốn tranh câu 15 thành phòng trống, cùng cửa trái, cửa sổ sau và bàn phải; chỉ ghế đỏ đổi vị trí. Đã xem đủ 12 ảnh và 21 trang PDF. Sau dựng lại, 20 trang render trùng byte với trang đã xem, trang 3 thay ảnh được xem lại; bố cục rõ, không cắt hoặc chồng.",
+  "sha256": {
+    "ouput/Topik1/PBT-T1-0080/anh/15_1.png": "b1d57930c8e34f363078cebf8b77e1a518b93c016b72ea1054582ea5f5d21150",
+    "ouput/Topik1/PBT-T1-0080/anh/15_2.png": "01f2099ea355e3ae79baeb1f88a5ee47bc8848ce66f44d9fd08e8853b2500804",
+    "ouput/Topik1/PBT-T1-0080/anh/15_3.png": "5656b0e0ea1914a2e226f51150cb631be50fd9ee438dda88cfe32d166f7feef6",
+    "ouput/Topik1/PBT-T1-0080/anh/15_4.png": "2c49e32d7d44b1682e065c6272a830f2150eeadf70c1bcbc50fc49bad1ce23ca",
+    "ouput/Topik1/PBT-T1-0080/anh/16_1.png": "32af81e1d793cacee17cd8f55b76f57d53998e46235afcfb477598e1f4302922",
+    "ouput/Topik1/PBT-T1-0080/anh/16_2.png": "77570c950892602da0d39a85eac3bde023a19704e7bcd7be032daa22173166d6",
+    "ouput/Topik1/PBT-T1-0080/anh/16_3.png": "219ab3b5166d4c090fdb49645ad561437485fed106278a4de911580d3d52fb6f",
+    "ouput/Topik1/PBT-T1-0080/anh/16_4.png": "db59a497daf7ef36bd108484b2a8ff40546d8478d25b4f811ec45eaad96df277",
+    "ouput/Topik1/PBT-T1-0080/anh/40_info.png": "b3a93abc624d2d9eb5125d3304dab768ac6b33090abbaa8f00d0a87887a0e8a9",
+    "ouput/Topik1/PBT-T1-0080/anh/41_info.png": "e2eedf192c7585fddd6d1b87de12272a8c8a6a5323169e584acff9c3c7785969",
+    "ouput/Topik1/PBT-T1-0080/anh/42_info.png": "e849d6216d8017f1f15f825daa3d5cea4d1e95fba80710f8f5b7b61e2a29b9be",
+    "ouput/Topik1/PBT-T1-0080/anh/63_info.png": "ce614f5bc17d6ef514d0eaca6a0dc11f6093878e1588ed133d00049bd38f6985",
+    "ouput/Topik1/PBT-T1-0080/dap-an.pdf": "803c74107c0fa180a1919ed49b86d48dd33dc32238784c1682422d5677abeec9",
+    "ouput/Topik1/PBT-T1-0080/de-thi.pdf": "6cd8e4e4389e95b405c06efe04481cfab65595f5c4cc734a5d66821e52a945c0",
+    "ouput/Topik1/PBT-T1-0080/script-nghe.pdf": "7ec7369809363519d4b26ab21929a0fc76ba408008aecc9d3ec339b6b92f8a7e"
+  },
+  "not_performed": [
+    "Nghe audio bằng tai",
+    "U2 bằng người",
+    "U3 dữ liệu thí sinh"
+  ]
+}

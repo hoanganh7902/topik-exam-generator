@@ -1,0 +1,82 @@
+{
+  "da_kiem": [4, 15, 19, 20, 22, 45, 67],
+  "loi": [],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J1",
+      "cau": 15,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đã đối chiếu đúng cặp 15 ↔ 15 trong bao-cao-cung-y.md: đề này hỏi đặt trống ở đâu, đáp án là đặt trống trước người nữ trong phòng nhạc; PBT-T1-0083 hỏi hoạt động trong lớp thủ công, đáp án là cô giáo gấp báo thành thuyền. Khác tình huống, thông tin cần hiểu và nội dung tranh đúng. Cùng chỉ số ③ và tên tệp 15_3.png không chứng minh cùng ý; điểm nội dung của cặp chỉ 0.16. Không cần viết lại câu."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị báo trùng là câu lệnh cố định '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.', không phải đoạn văn, dữ kiện hay nội dung đáp án chép từ giáo trình. Quy tắc mục 7 yêu cầu giữ nguyên văn câu lệnh. Cảnh báo này không cung cấp bằng chứng sao chép nội dung câu hỏi; giữ nguyên câu lệnh."
+    }
+  ],
+  "tham_dinh": {
+    "phien_ban": "671c12ba",
+    "pham_vi": "Chỉ bảy câu được giao; đọc câu cùng nhóm để kiểm ngữ cảnh và tính độc lập, không duyệt lại các câu ngoài danh sách. Vòng mù đã ghi mu-A.md trước khi đọc gói duyệt. Không đọc kết quả giải mù của vai khác, không tự xác nhận A3 thay vai giải mù. Chỉ kiểm kịch bản lời đọc và mô tả hình, chưa nghe audio hoặc xem ảnh thật.",
+    "quy_uoc": "Mỗi mã trong dat là phán quyết đạt cho riêng câu đó; mỗi mã trong khong_ap_dung là không có thành phần tương ứng để kiểm. A4, A6, A9, D3, D5, E1 và G9 tuân theo hiệu chỉnh mục mềm của lời giao việc, không nâng thành CHẶN.",
+    "theo_cau": [
+      {
+        "cau": 4,
+        "dat": ["A2", "A5", "A8", "A10", "B5", "B7", "C1", "C4", "D7", "F1", "F2", "F3", "F4", "F6", "F7", "F9", "G7"],
+        "khong_ap_dung": ["F8", "G3", "H2", "H3", "H4", "H7"],
+        "can_cu": "누구 거예요? chỉ được trả lời đúng bởi 제 친구 거예요 (②). ① nói kích thước, ③ nói giá, ④ nói hành động; giá 천 원 chỉ nằm ở nhiễu, không có số trong voice cần đối chiếu. 거예요 tự nhiên, cùng 해요체; không có dữ kiện mâu thuẫn, chủ đề cấm hoặc thông tin thật. Không có câu lân cận cung cấp chủ sở hữu bản đồ.",
+        "nang_luc_C3": "Cấp 1: nghe hiểu câu hỏi về chủ sở hữu và chọn lời đáp phù hợp.",
+        "cac_muc_M_khac": "A4: nhiễu sai vì khác loại thông tin, nhãn phù hợp; A6/A9/E1: cách nói và tình huống chấp nhận được; C2/C5/G8: một câu hỏi ngắn, không quá tải hoặc cần mẹo; D3/D5: không yêu cầu tăng khó ở lượt sửa; E2/E4: học hỏi sở hữu và phân biệt chủ sở hữu, giá, kích thước, hành động; G9: không xác định được đáp án nếu thiếu lời hỏi."
+      },
+      {
+        "cau": 15,
+        "dat": ["A2", "A5", "A8", "A10", "B5", "B7", "C1", "C4", "D7", "F1", "F2", "F3", "F4", "F6", "F7", "F8", "F9", "G7", "H2", "H4", "H7"],
+        "khong_ap_dung": ["G3"],
+        "can_cu": "제 앞에 là trước người nữ; 제가 칠 거예요 xác định người đánh trống. Chỉ tranh ③ mô tả trống trước nữ; ① trước nam, ② là ghi ta, ④ mang trống đi. 북 kết hợp 치다 và bối cảnh nhạc cụ không gây cách nghe tạo đáp án thứ hai. Cảnh, nhân vật và quần áo chung được kế thừa ở cả bốn tranh; vị trí trống, ghế và nữ cầm dùi đủ rõ. Không chữ, logo, tư thế nhạy cảm hay vai giới mang tính định kiến.",
+        "nang_luc_C3": "Cấp 1–2: nghe hiểu yêu cầu đặt đồ vật và quy chiếu vị trí theo người nói.",
+        "cac_muc_M_khac": "A4/D5/E4: nhiễu sai người, sai vật và sai hành động, có giá trị chẩn đoán; A6/A9/E1: hội thoại tự nhiên và nhất quán; C2/C5/G8: hai lượt ngắn và chi tiết vị trí cụ thể, không đòi kiến thức nhạc chuyên môn; D3: mức dễ chấp nhận được; E2: lời đề nghị và yêu cầu lịch sự có ích; H3: cảnh và nhân vật nhất quán; G9: cả bốn tranh có thể là hành động đời thường, cần lời nghe để chọn."
+      },
+      {
+        "cau": 19,
+        "dat": ["A2", "A5", "A8", "A10", "B5", "B7", "C1", "C4", "D7", "F1", "F2", "F3", "F4", "F6", "F7", "F9", "G3", "G7"],
+        "khong_ap_dung": ["F8", "H2", "H3", "H4", "H7"],
+        "can_cu": "번호를 먼저 보고 이름을 부를게요 xác nhận ②; ① đảo thứ tự, ③ một xe trái 두 대, ④ ghi tên không phải việc nam nói sẽ làm. 두 대 dùng đúng số thuần Hàn và danh từ đếm xe. Các cấu trúc -부터, -아서, -(으)면 안 되다, -(으)ㄹ게요 phù hợp sơ cấp. Các câu dã ngoại bên cạnh không tiết lộ thứ tự kiểm số và gọi tên của câu này.",
+        "nang_luc_C3": "Cấp 2: nghe hiểu quyết định và trình tự công việc trong hội thoại đời sống.",
+        "cac_muc_M_khac": "A4/D5/E4: nhiễu thứ tự, số lượng và hành động đều sai xác định được; A6/A9/E1: hội thoại hợp tình huống và thống nhất 해요체; C2/C5/G8: chỉ giữ thứ tự hai việc và số xe, không quá tải; D3: mức vừa chấp nhận được; E2: kiểm số xe trước khi lên xe là nội dung hữu ích; G9: thiếu lời nghe không chọn được phương án."
+      },
+      {
+        "cau": 20,
+        "dat": ["A2", "A5", "A8", "A10", "B5", "B7", "C1", "C4", "D7", "F1", "F2", "F3", "F4", "F6", "F7", "F9", "G3", "G7"],
+        "khong_ap_dung": ["F8", "H2", "H3", "H4", "H7"],
+        "can_cu": "Lời cho phép, bật thử thành công và xin cất vào túi chứng minh người nam đã mượn máy (④). Không có căn cứ mua máy, người nữ bật máy hoặc trả hôm nay. 월요일에 반납해 주세요 đặt hạn trả thứ Hai; không thể tự thêm dữ kiện hôm nay là thứ Hai. 월요일 dùng tự nhiên, không có ngày tháng hoặc phép tính gây mâu thuẫn. -아/어도 되다, -아/어 보다 và lời yêu cầu đều phù hợp sơ cấp.",
+        "nang_luc_C3": "Cấp 2: hiểu việc mượn đồ, người thực hiện và thời điểm phải trả.",
+        "cac_muc_M_khac": "A4/D5/E4: phân biệt mua với mượn, người bật thử và thời điểm trả; A6/A9/E1: lời nói tự nhiên, thống nhất 해요체; C2/C5/G8: một vật và một hạn trả, không gây quá tải; D3: không yêu cầu đổi mức khó; E2: luyện mượn và trả đồ; G9: cần nghe sự việc để biết phương án đúng."
+      },
+      {
+        "cau": 22,
+        "dat": ["A2", "A5", "A8", "A10", "B5", "B7", "C1", "C4", "D7", "F1", "F2", "F3", "F4", "F6", "F7", "F9", "G7"],
+        "khong_ap_dung": ["F8", "G3", "H2", "H3", "H4", "H7"],
+        "can_cu": "아직 안 했어요, 먼저 선생님과 이야기하고 싶어요 và 직접 만나서 ... 알맞은 반을 고를 거예요 hỗ trợ duy nhất ④. ① là cách đăng ký của nam, ② là lời mong đi cùng của nam chứ không phải ưu tiên nữ, ③ biến chi tiết ảnh thành ý chính. Các cấu trúc danh hóa 게, -아서, -고 싶다, -(으)면 và tương lai đều sơ cấp; không đòi kiến thức dạy bơi hay thông tin cá nhân thật.",
+        "nang_luc_C3": "Cấp 2: nghe ý chính của một người, phân biệt ưu tiên của họ với gợi ý của người đối thoại.",
+        "cac_muc_M_khac": "A4/D5/E4: nhiễu chuyển người nói, suy diễn và nhặt chi tiết phụ rõ ràng; A6/A9/E1: tình huống tư vấn trước đăng ký hợp lý, cách nói lịch sự nhất quán; C2/C5/G8: các lượt đều xoay quanh một quyết định, không đòi ghi nhớ nhiều dữ kiện; D3: nhãn khó không buộc tăng khó; E2: trao đổi để chọn lớp phù hợp; G9: phải nghe mới biết ưu tiên của nữ."
+      },
+      {
+        "cau": 45,
+        "dat": ["A2", "A5", "A8", "A10", "B5", "B7", "C1", "C4", "D7", "F1", "F2", "F3", "F4", "F6", "F7"],
+        "khong_ap_dung": ["F8", "F9", "G3", "G7", "H2", "H3", "H4", "H7"],
+        "can_cu": "Bố nghe radio, chương trình có hướng dẫn bật máy, rồi bố bật theo cách đó: ① có đủ căn cứ. ② đổi sáng thành tối, ③ đổi sang viết hướng dẫn, ④ đổi bật thành tắt. -시- và -으셨- dùng nhất quán cho 아버지; 방법이 나왔습니다 dùng được với nội dung chương trình. Loại máy không được nêu nhưng không cần cho mục tiêu đọc chi tiết. Câu 43–44 không cung cấp đáp án câu này.",
+        "nang_luc_C3": "Cấp 1: đọc văn bản ngắn, xác định thông tin trùng với nội dung.",
+        "cac_muc_M_khac": "A4: nhãn C1 của nhiễu ③ chưa thật sát việc thay hành động nghe thành viết, nhưng là mục mềm, không gây đáp án thứ hai và không yêu cầu sửa lại; A6: kính ngữ nhất quán; A9/E1: không có sai ngôn ngữ rõ để chặn vì mức độ cụ thể của chương trình radio; C2/C5: ba câu ngắn, suy luận trực tiếp; D3/D5: mức dễ và nhiễu đối lập rõ chấp nhận được; E2/E4: học kính ngữ, bật/tắt và phân biệt thời gian, hành động."
+      },
+      {
+        "cau": 67,
+        "dat": ["A2", "A5", "A8", "A10", "B5", "B7", "C1", "C4", "D7", "F1", "F2", "F3", "F4", "F6", "F7"],
+        "khong_ap_dung": ["F8", "F9", "G3", "G7", "H2", "H3", "H4", "H7"],
+        "can_cu": "크게 써도 tạo quan hệ nhượng bộ đúng: số lớn vẫn có thể khó tìm ban đêm nên cần đèn. ② -러 thiếu vị ngữ di chuyển; ③ -려고 không nối được quan hệ mục đích hợp nghĩa với nhận xét ban ngày thấy rõ nhưng ban đêm khó tìm; ④ -거나 thiếu vế lựa chọn tương thích. Câu có hai -도 hơi nặng nhưng không sai ngữ pháp rõ hay tạo đáp án thứ hai; không mở lại vấn đề văn phong ở lượt sửa. -아/어도, -(으)ㄹ 수 있다 và các định ngữ thuộc phạm vi sơ cấp. Câu 68 hỏi giờ bật đèn, không lộ lời điền chỗ trống.",
+        "nang_luc_C3": "Cấp 2: đọc hiểu quan hệ nhượng bộ và chọn dạng nối phù hợp mạch giải pháp của đoạn văn.",
+        "cac_muc_M_khac": "A4/D5/E4: nhiễu đối lập nhượng bộ với mục đích và lựa chọn, có lý do loại cụ thể; A6/A9: văn viết thống nhất, giải pháp số nhà và đèn hợp lý; C2/C5: giải bằng quan hệ trong đoạn, không đòi kiến thức chuyên môn; D3: mức vừa chấp nhận được, không tăng khó ở lượt sửa; E1: không có cách nói sai rõ; E2: nội dung cải thiện khả năng tìm nhà."
+      }
+    ]
+  },
+  "ket_luan": "đạt"
+}

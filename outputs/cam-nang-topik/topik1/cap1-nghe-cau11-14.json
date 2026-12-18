@@ -1,0 +1,123 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn chủ đề (Nghe 11–14) · TOPIK I cấp 1",
+  "nhan": "CẨM NANG TOPIK I · CẤP 1 · NGHE",
+  "ten": "Câu 11–14: Chọn chủ đề",
+  "thong_ke": "<b>4 câu</b> · <b>13 điểm</b> · mỗi câu nghe <b>2 lần</b>"
+ },
+ "khoi": [
+  {"loai": "meo", "chu": "<b>💡 Cách dùng:</b> Đọc bản đồ, học bảng phạm trù và từ cụ thể, làm 2 câu mẫu rồi mới luyện đề."},
+  {"loai": "h3", "chu": "🧭 Bản đồ bài học"},
+  {"loai": "bang", "cot": ["Công cụ", "Công thức"], "rong": [32, 68], "dong": [
+   ["Câu hỏi cố định", "Hai người đang nói về phạm trù nào"],
+   ["Từ cụ thể → phạm trù", "형, 누나 → 가족 · 봄, 여름 → 계절"],
+   ["Từ vựng", "18 phạm trù cấp 1 và từ cụ thể của từng phạm trù"],
+   ["Ngữ pháp cấp 1", "-고 · 이에요 · 있어요 · 은/는 · 하고 · 도"],
+   ["Bẫy phương án", "Cùng nhóm nghĩa · từ phụ · quá hẹp · gần âm"],
+   ["Luyện 10 phút", "Nghe → ghi từ cụ thể → gọi tên phạm trù → nghe lại"]
+  ]},
+  {"loai": "h3", "chu": "🎯 Mục tiêu cấp 1"},
+  {"loai": "bang", "cot": ["", "Con số"], "rong": [32, 68], "dong": [
+   ["Điểm nhóm này", "Câu 11, 12, 14: 3 điểm · câu 13: 4 điểm · cộng <b>13 điểm</b>"],
+   ["Cấp 1 cần", "80/200 tổng. Chia đều hai phần: Nghe khoảng 40 điểm"],
+   ["Nhóm này đóng góp", "13 trên 40 điểm Nghe cần có. Câu 1–16 cộng 55 điểm, là vùng nên chắc"],
+   ["Năng lực cần có", "Hiểu hội thoại đơn giản về bản thân, gia đình, sở thích, thời tiết"]
+  ]},
+  {"loai": "h3", "chu": "📋 Dạng câu trong đề"},
+  {"loai": "bang", "cot": ["", "Trong đề"], "rong": [32, 68], "dong": [
+   ["Câu lệnh", "다음은 무엇에 대해 말하고 있습니까? &lt;보기&gt;와 같이 알맞은 것을 고르십시오."],
+   ["Hội thoại", "2 lượt, nghe cả hai lượt (không có chỗ trống)"],
+   ["Độ dài", "14–29 chữ Hàn"],
+   ["Số lần nghe", "2 lần"],
+   ["Phương án", "4 danh từ chỉ phạm trù, mỗi từ 1–2 chữ"],
+   ["Đáp án", "Bao được cả hai lượt thoại"]
+  ]},
+  {"loai": "h3", "chu": "🔑 Công thức 3 bước"},
+  {"loai": "bang", "cot": ["Bước", "Nghe gì", "Làm gì"], "rong": [12, 38, 50], "dong": [
+   ["1", "Từ cụ thể ở lượt 1", "Ghi nhanh 1–2 từ: 형, 봄, 버스"],
+   ["2", "Từ cụ thể ở lượt 2", "Ghi thêm 1–2 từ"],
+   ["3", "Phạm trù chứa tất cả", "Chọn phạm trù bao cả hai lượt. Loại phạm trù chỉ hợp một từ"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Hai lần nghe:</b> lần 1 ghi từ cụ thể · lần 2 kiểm phạm trù đã chọn có bao cả hai lượt không. Đọc trước 4 phương án trong lúc máy đọc số câu."},
+  {"loai": "h3", "chu": "📚 Từ vựng: phạm trù hay gặp"},
+  {"loai": "bang", "cot": ["Phạm trù", "Nghĩa", "Từ cụ thể hay nghe"], "rong": [20, 26, 54], "dong": [
+   ["<b>이름</b>", "tên", "제 이름은, 누구"],
+   ["<b>나라</b>", "đất nước", "한국, 미국, 어느 나라 사람"],
+   ["<b>고향</b>", "quê", "부산, 제주도, 살다"],
+   ["<b>직업</b>", "nghề nghiệp", "의사, 회사원, 주부, 가수"],
+   ["<b>가족</b>", "gia đình", "아버지, 어머니, 형, 누나, 동생"],
+   ["<b>집</b>", "nhà", "방, 거실, 부엌, 아파트"],
+   ["<b>날씨</b>", "thời tiết", "비, 눈, 덥다, 춥다, 맑다"],
+   ["<b>계절</b>", "mùa", "봄, 여름, 가을, 겨울"],
+   ["<b>요일</b>", "thứ", "월요일, 토요일, 주말"],
+   ["<b>날짜</b>", "ngày tháng", "며칠, 오월 오 일"],
+   ["<b>시간</b>", "thời gian, giờ", "몇 시, 오전, 오후"],
+   ["<b>취미</b>", "sở thích", "등산, 노래, 그림, 수영"],
+   ["<b>운동</b>", "thể thao", "축구, 야구, 테니스, 수영"],
+   ["<b>음식</b>", "đồ ăn", "김치, 불고기, 맵다, 맛있다"],
+   ["<b>교통</b>", "giao thông", "버스, 지하철, 택시, 갈아타다"],
+   ["<b>쇼핑</b>", "mua sắm", "옷, 사다, 백화점"],
+   ["<b>가격</b>", "giá", "얼마, 원, 비싸다, 싸다"],
+   ["<b>생일</b>", "sinh nhật", "선물, 케이크, 축하"]
+  ]},
+  {"loai": "h3", "chu": "📐 Ngữ pháp cấp 1 cần nghe ra"},
+  {"loai": "bang", "cot": ["Ngữ pháp", "Nghĩa", "Dùng khi", "Ví dụ"], "rong": [18, 17, 33, 32], "dong": [
+   ["<b>이에요 / 예요</b>", "là", "Giới thiệu tên, nước, nghề. Không dùng để nói có hay không có", "회사원이에요."],
+   ["<b>있어요 / 없어요</b>", "có / không có", "Nói trong nhà có ai, có gì. Không dùng để nói tên, nghề", "누나가 있어요."],
+   ["<b>은 / 는</b>", "thì, còn", "Đặt hai thứ cạnh nhau để so sánh. Hai thứ thường cùng một phạm trù", "여름은 더워요."],
+   ["<b>하고</b>", "và, với", "Nối hai danh từ cùng phạm trù. Không nối hai câu", "형하고 누나"],
+   ["<b>~도</b>", "cũng", "Thêm một thứ cùng phạm trù. Không dùng khi đổi sang ý trái", "수영도 해요."],
+   ["<b>-고</b>", "và", "Nối hai việc, hai tính chất. Không nêu lý do", "싸고 맛있어요."]
+  ]},
+  {"loai": "h3", "chu": "⚠️ Bẫy hay gặp"},
+  {"loai": "bang", "cot": ["Bẫy", "Nghe", "Phương án bẫy", "Vì sao sai"], "rong": [20, 32, 16, 32], "dong": [
+   ["Cùng nhóm nghĩa", "지하철을 타요. / 버스도 타요.", "<s style=\"color:#A32D2D\">여행</s>", "Đi lại hằng ngày, không phải chuyến đi chơi. Đáp án 교통"],
+   ["Từ phụ", "마이클 씨는 어느 나라 사람이에요? / 캐나다 사람이에요.", "<s style=\"color:#A32D2D\">이름</s>", "Tên chỉ là từ phụ. Đáp án 나라"],
+   ["Quá hẹp", "월요일에 수업이 있어요. / 토요일에는 쉬어요.", "<s style=\"color:#A32D2D\">주말</s>", "Chỉ hợp 토요일, không bao 월요일. Đáp án 요일"],
+   ["Gần âm", "누나하고 여동생이 있어요.", "<s style=\"color:#A32D2D\">가구</s>", "가구 nghe gần 가족"]
+  ]},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 1: phạm trù gợi thẳng"},
+  {"loai": "hoithoai", "luot": [["남자", "마이클 씨는 어느 나라 사람이에요?"], ["여자", "캐나다 사람이에요."]], "pa": [
+   "① 이름",
+   "② 직업",
+   "③ 나라",
+   "④ 주소"
+  ]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Lượt 1: <b>어느 나라</b>"],
+   ["2", "Lượt 2: <b>캐나다</b>"],
+   ["3", "Cả hai lượt nói về nước → 나라"],
+   ["① sai", "Có tên 마이클 nhưng đó là từ phụ"],
+   ["② sai", "Cùng nhóm thông tin cá nhân, không ai nói nghề"],
+   ["④ sai", "Cùng nhóm thông tin cá nhân, không ai nói địa chỉ"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ③</b> 나라"},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 2: phải khái quát"},
+  {"loai": "hoithoai", "luot": [["여자", "민수 씨는 형이 있어요?"], ["남자", "아니요, 누나하고 여동생이 있어요."]], "pa": [
+   "① 가구",
+   "② 이름",
+   "③ 집",
+   "④ 가족"
+  ]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Lượt 1: <b>형</b>"],
+   ["2", "Lượt 2: <b>누나</b>, <b>여동생</b>"],
+   ["3", "Anh, chị, em → 가족. Không từ nào nói thẳng 가족"],
+   ["① sai", "가구 là đồ đạc trong nhà, nghe gần 가족 (gần âm)"],
+   ["② sai", "Có tên 민수 nhưng đó là từ phụ"],
+   ["③ sai", "집 là ngôi nhà, không phải người trong nhà (cùng nhóm nghĩa)"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ④</b> 가족"},
+  {"loai": "h3", "chu": "🗓️ Luyện mỗi ngày: 10 phút"},
+  {"loai": "bang", "cot": ["Bước", "Làm gì"], "rong": [12, 88], "dong": [
+   ["1", "Nghe câu 11–14 của một đề, chưa nhìn phương án"],
+   ["2", "Ghi từ cụ thể của hai lượt, tự nói tên phạm trù"],
+   ["3", "Mở phương án, chọn, đối chiếu đáp án"],
+   ["4", "Chép phạm trù và từ cụ thể chưa thuộc vào sổ lỗi"],
+   ["5", "Ôn lại sổ lỗi sau 1 ngày và sau 1 tuần"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Lộ trình cấp 1:</b> dạng này nằm ở tuần 3, học cùng câu 7–10. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK I trên Miwiz."},
+  {"loai": "p", "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"},
+  {"loai": "meo", "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK I · Cấp 1 · Câu 11–14 (đề xuất 24 thẻ, chưa tạo)."}
+ ]
+}

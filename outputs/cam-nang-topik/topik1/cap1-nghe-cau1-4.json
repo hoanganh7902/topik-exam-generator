@@ -1,0 +1,530 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn câu trả lời (Nghe 1–4) · TOPIK I cấp 1",
+  "nhan": "CẨM NANG TOPIK I · CẤP 1 · NGHE",
+  "ten": "Câu 1–4: Chọn câu trả lời",
+  "thong_ke": "<b>4 câu</b> · <b>14 điểm</b> · mỗi câu nghe <b>2 lần</b>"
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Đọc bản đồ, học bảng từ để hỏi, làm 2 câu mẫu rồi mới luyện đề."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng câu hỏi",
+     "Có từ để hỏi → trả lời đúng loại thông tin. Không có → 네 / 아니요"
+    ],
+    [
+     "Từ để hỏi",
+     "8 từ → 8 loại thông tin"
+    ],
+    [
+     "Ngữ pháp cấp 1",
+     "-아/어요 · 이에요 / 이 아니에요 · 있어요 / 없어요 · 안 · -았/었어요"
+    ],
+    [
+     "Bẫy phương án",
+     "Lặp từ, đổi vị ngữ · 네 + phủ định · sai loại thông tin · sai thì"
+    ],
+    [
+     "Luyện 10 phút",
+     "Nghe câu hỏi → tự nói câu trả lời → nghe lại"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 1"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 1, 2: 4 điểm · câu 3, 4: 3 điểm · cộng <b>14 điểm</b>"
+    ],
+    [
+     "Cấp 1 cần",
+     "80/200 tổng. Chia đều hai phần: Nghe khoảng 40 điểm"
+    ],
+    [
+     "Nhóm này đóng góp",
+     "14 trên 40 điểm Nghe cần có"
+    ],
+    [
+     "Năng lực cần có",
+     "Nghe câu hỏi đơn giản về đời sống và trả lời được"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음을 듣고 &lt;보기&gt;와 같이 물음에 맞는 대답을 고르십시오."
+    ],
+    [
+     "Hội thoại",
+     "2 lượt: một người hỏi, lượt trả lời để trống"
+    ],
+    [
+     "Độ dài",
+     "9–13 chữ Hàn"
+    ],
+    [
+     "Số lần nghe",
+     "2 lần"
+    ],
+    [
+     "Phương án",
+     "4 câu trả lời, in trên đề"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 2 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Nghe gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    38,
+    50
+   ],
+   "dong": [
+    [
+     "1",
+     "Câu hỏi có từ để hỏi không",
+     "Có → bước 2a. Không → bước 2b"
+    ],
+    [
+     "2a",
+     "Từ để hỏi là gì",
+     "Chọn câu trả lời đúng loại thông tin"
+    ],
+    [
+     "2b",
+     "Động từ, tính từ cuối câu hỏi",
+     "Chọn 네 + cùng động từ, hoặc 아니요 + phủ định cùng động từ"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Hai lần nghe:</b> lần 1 xác định bước 1 · lần 2 kiểm động từ cuối câu. Đọc trước 4 phương án trong lúc máy đọc số câu."
+  },
+  {
+   "loai": "h3",
+   "chu": "❓ Từ để hỏi → loại thông tin cần trả lời"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ để hỏi",
+    "Nghĩa",
+    "Trả lời bằng",
+    "Ví dụ trả lời"
+   ],
+   "rong": [
+    18,
+    26,
+    20,
+    36
+   ],
+   "dong": [
+    [
+     "<b>언제</b>",
+     "bao giờ, khi nào",
+     "Thời gian",
+     "주말에 가요."
+    ],
+    [
+     "<b>어디</b>",
+     "đâu",
+     "Nơi chốn",
+     "도서관에 가요."
+    ],
+    [
+     "<b>누구</b>",
+     "ai",
+     "Người",
+     "동생하고 가요."
+    ],
+    [
+     "<b>무엇 / 뭐</b>",
+     "cái gì, gì",
+     "Sự vật, việc",
+     "빵을 먹어요."
+    ],
+    [
+     "<b>얼마</b>",
+     "bao nhiêu (tiền, lượng)",
+     "Giá, lượng",
+     "오천 원이에요."
+    ],
+    [
+     "<b>몇</b>",
+     "mấy",
+     "Số đếm",
+     "세 명이에요."
+    ],
+    [
+     "<b>무슨</b>",
+     "gì (loại nào)",
+     "Loại",
+     "한국 영화를 봐요."
+    ],
+    [
+     "<b>왜</b>",
+     "tại sao, vì sao",
+     "Lý do",
+     "시간이 없어요."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ đáp",
+    "Nghĩa",
+    "Dùng khi"
+   ],
+   "rong": [
+    18,
+    26,
+    56
+   ],
+   "dong": [
+    [
+     "<b>네</b>",
+     "vâng, dạ",
+     "Trả lời khẳng định câu hỏi"
+    ],
+    [
+     "<b>아니요</b>",
+     "không, không phải",
+     "Trả lời phủ định câu hỏi"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 1 cần nghe ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Hỏi → Đáp"
+   ],
+   "rong": [
+    18,
+    17,
+    33,
+    32
+   ],
+   "dong": [
+    [
+     "<b>-아/어요</b>",
+     "đuôi câu kính trọng phổ biến",
+     "Dùng cho cả câu hỏi và câu trả lời. Câu trả lời giữ đúng động từ của câu hỏi",
+     "우유를 마셔요?<br>→ 네, 마셔요."
+    ],
+    [
+     "<b>이에요 / 예요</b>",
+     "là",
+     "Nói danh tính, nghề, đồ vật. Không dùng để nói có hay không có",
+     "학생이에요?<br>→ 네, 학생이에요."
+    ],
+    [
+     "<b>이 / 가 아니에요</b>",
+     "không phải là",
+     "Phủ định câu với 이에요. Không dùng phủ định động từ",
+     "학생이에요?<br>→ 아니요, 학생이 아니에요."
+    ],
+    [
+     "<b>있어요 / 없어요</b>",
+     "có / không có",
+     "Hỏi có thứ gì, có thời gian không",
+     "시간이 있어요?<br>→ 아니요, 시간이 없어요."
+    ],
+    [
+     "<b>안 + động từ</b>",
+     "không",
+     "Phủ định động từ, tính từ",
+     "학교에 가요?<br>→ 아니요, 안 가요."
+    ],
+    [
+     "<b>-았/었어요</b>",
+     "đã",
+     "Hỏi việc trong quá khứ thì trả lời bằng quá khứ",
+     "어제 뭐 했어요?<br>→ 영화를 봤어요."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Hỏi",
+    "Phương án bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    22,
+    22,
+    28,
+    28
+   ],
+   "dong": [
+    [
+     "Lặp từ khóa, đổi vị ngữ",
+     "우산이 있어요?",
+     "<s style=\"color:#A32D2D\">네, 우산이에요.</s>",
+     "Hỏi “có không”, đáp “là”"
+    ],
+    [
+     "네 đi với phủ định",
+     "학교에 가요?",
+     "<s style=\"color:#A32D2D\">네, 학교에 안 가요.</s>",
+     "네 phải đi với khẳng định"
+    ],
+    [
+     "Sai loại thông tin",
+     "언제 가요?",
+     "<s style=\"color:#A32D2D\">버스로 가요.</s>",
+     "Hỏi thời gian, đáp phương tiện"
+    ],
+    [
+     "Sai thì",
+     "어제 뭐 했어요?",
+     "<s style=\"color:#A32D2D\">영화를 봐요.</s>",
+     "Hỏi quá khứ, đáp hiện tại"
+    ],
+    [
+     "Đúng ngữ pháp, lạc đề",
+     "커피를 마셔요?",
+     "<s style=\"color:#A32D2D\">아니요, 커피가 비싸요.</s>",
+     "Không trả lời việc uống"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: câu hỏi có/không"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "여자",
+     "우산이 있어요?"
+    ],
+    [
+     "남자",
+     "________"
+    ]
+   ],
+   "pa": [
+    "① 네, 우산이에요.",
+    "② 네, 우산이 있어요.",
+    "③ 아니요, 우산이 커요.",
+    "④ 아니요, 우산을 사요."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Không có từ để hỏi → câu hỏi có/không"
+    ],
+    [
+     "2b",
+     "Động từ cuối câu hỏi: <b>있어요</b> → đáp 네 + 있어요, hoặc 아니요 + 없어요"
+    ],
+    [
+     "① sai",
+     "Đổi 있어요 thành 이에요 (lặp từ khóa, đổi vị ngữ)"
+    ],
+    [
+     "③ sai",
+     "Có 아니요 nhưng không trả lời có hay không có"
+    ],
+    [
+     "④ sai",
+     "Nói việc mua, không trả lời câu hỏi"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ②</b> 네, 우산이 있어요."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: câu hỏi có từ để hỏi"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "남자",
+     "언제 고향에 가요?"
+    ],
+    [
+     "여자",
+     "________"
+    ]
+   ],
+   "pa": [
+    "① 버스로 가요.",
+    "② 동생하고 가요.",
+    "③ 다음 주에 가요.",
+    "④ 아니요, 안 가요."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Có từ để hỏi <b>언제</b>"
+    ],
+    [
+     "2a",
+     "언제 → trả lời bằng thời gian"
+    ],
+    [
+     "① sai",
+     "Phương tiện, trả lời cho câu hỏi khác"
+    ],
+    [
+     "② sai",
+     "Người đi cùng, trả lời cho 누구하고"
+    ],
+    [
+     "④ sai",
+     "Câu hỏi có từ để hỏi không trả lời bằng 네/아니요"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> 다음 주에 가요."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 10 phút"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Nghe câu hỏi câu 1–4 của một đề, dừng trước phương án"
+    ],
+    [
+     "2",
+     "Tự nói to câu trả lời theo công thức 2 bước"
+    ],
+    [
+     "3",
+     "Mở phương án, chọn, đối chiếu đáp án"
+    ],
+    [
+     "4",
+     "Chép lại câu hỏi đã nghe sai vào sổ lỗi"
+    ],
+    [
+     "5",
+     "Ôn lại câu sai sau 1 ngày và sau 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 1:</b> dạng này nằm ở tuần 2. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK I trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK I · Cấp 1 · Câu 1–4 (đề xuất 15 thẻ, chưa tạo)."
+  }
+ ]
+}

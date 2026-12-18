@@ -135,6 +135,8 @@ Số ký tự tính **cả dấu cách và dấu câu**; script kiểm đáp án
 
 ## Lưu ý vận hành tối ưu (bắt buộc theo khi làm từng bước)
 
+> **Cập nhật 2026-12-17/18:** soạn T1 và T2 theo phần với lời giao việc sinh bằng `b4_giao_viec.py` và gói đọc gộp `b4_goi_doc.py`; sửa lỗi bằng vá JSON (`b4_ap_dung_sua.py`); điều phối vòng evals bằng `b5_vong.py`. Xem `skill/soan-song-song.md` mục 2–3 và `README.md` mục "Quy trình tiết kiệm token".
+
 Chi phí chủ yếu nằm ở **token output** (soạn nháp, sửa lỗi) và việc **gửi lại ngữ cảnh dài** ở mỗi lượt. Output đắt gấp khoảng 5 lần input. Mục tiêu: ít lượt, ngữ cảnh ngắn, ít output thừa, mà vẫn đủ mọi bước ở Phần B.
 
 **Phải làm**

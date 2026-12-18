@@ -1,0 +1,1401 @@
+{
+ "cau": {
+  "1": {
+   "hash": "01d0bb65836d54e800a98404a1dbf2d5b57e0101",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "2": {
+   "hash": "3294cb76e442ed1c85403bdd0831e0a00853928c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "3": {
+   "hash": "c937eb4905851cbd9ac76b28f586de8c9d9884dd",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "4": {
+   "hash": "07621d630bc9ec142030dcfb0e46b55af0dae2db",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "5": {
+   "hash": "d9284a63528628213f0c6a0ddbebcb76077af9d4",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "6": {
+   "hash": "b13df73d5b451d12c90336c563a3b19028fb2345",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "7": {
+   "hash": "9010e01a1ae2602401c90872f7cac784e002a8b6",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "8": {
+   "hash": "e371f5b58058e4dd4aa4d816556a6372c882159f",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "9": {
+   "hash": "54dbd31f0b09bc3594d4076720cdfe357c03680a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "10": {
+   "hash": "2cd7186e62eccc7258265b7e1c260cec9de5b14c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "11": {
+   "hash": "97e34803c66d88de4c99e2780dbd14bc6a9cf82d",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "12": {
+   "hash": "086770b73a12891a1ad308ad152c3b3cf071bbb8",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "13": {
+   "hash": "fa67a5ed882a1d4fe43a7011388fbaa9cfb5c8f5",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "14": {
+   "hash": "f7930d37f11ace766caae4a4cff95e40b06afa2e",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "15": {
+   "hash": "4890fa408b1175ce9adbbdc3527a1a25b921c907",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "16": {
+   "hash": "697458710b1e24d1bf3932cf9ad9f76cd5adedce",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "17": {
+   "hash": "ac43f0afdd7a9df526370950d651969e4e8ca204",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "18": {
+   "hash": "3de34cee0c1fab3cfb5ec16b789dbc0a22eecc71",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "19": {
+   "hash": "6dd2152842d840bd5a6afdb42af4eefc079c2c63",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "20": {
+   "hash": "ce39a5bbfd50e5b692b10727d4a0215c23d5ec4c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "21": {
+   "hash": "262b3f3da6dc6a8a8fa1a6e5c390e0c22664c3e7",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "22": {
+   "hash": "7e05415a89e0e7945af172ce664576410a6cc89e",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "23": {
+   "hash": "d564a1910b10c0fefac5595d5166121a06cbb522",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "24": {
+   "hash": "8e7a0b49f70a298b2b03d3dfe495a65a90148c7a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "25": {
+   "hash": "eb822e046d8da48bc66c890ce455f48a7f5a4c48",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "26": {
+   "hash": "20ca368de96654d19508cb4011dcbd3a0343a85f",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "27": {
+   "hash": "205e794519d3abf0c05e21128dc50272e24bb599",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "28": {
+   "hash": "b9cf53db721b0d1efafb8a93f60ecd759af1e6bf",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "29": {
+   "hash": "f808370c4856dcd9f85fea92b30a235e1b4c1952",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "30": {
+   "hash": "ec4cb99f38396a7540b4c0fca64eade708c8bd05",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "31": {
+   "hash": "e919c9ee20601381ca89616212b109ffc4e75ee0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "32": {
+   "hash": "ffe617edb83e0b26324030982b6812de219ee8c3",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "33": {
+   "hash": "b10e7a8d3e38782a26e6430982c03a361fcc17c1",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "34": {
+   "hash": "dd6b76421458c18c8656872b39b531b3ffd0834b",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "35": {
+   "hash": "5ceed7532b714558601f836d767531ffeb15017e",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "36": {
+   "hash": "7c177909123d79016286d261435c8c7dbc8cbe9f",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "37": {
+   "hash": "ba60f85ed1bc509ea0bd0ad37166ff3fe117b565",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "38": {
+   "hash": "57eaa7fa308658929318fddc1528ad9e12a5fe3a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "39": {
+   "hash": "fbc9a0f1658c2034a03c0ccc8a88fa57d923d324",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "40": {
+   "hash": "42aeddcdfbee6780d917edc191b816b8f476950a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "41": {
+   "hash": "76c5806b1af0d31c44a54347e7f9853178260646",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "42": {
+   "hash": "9c106081ee814155e3ddc44d9cbe273ebda052c6",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "43": {
+   "hash": "45e4bb0395964e7fa70bcf56bc2154e141cb9d2f",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "44": {
+   "hash": "b2f5848b9984925c3e7d02b363bac03652ed7678",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "45": {
+   "hash": "ec4eef15e810f7d70cf6632b6f2211950786ab3f",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "46": {
+   "hash": "4d928515ae6cc83cc86042aa6b5ee43a3ac7e0b0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "47": {
+   "hash": "5de0e38ece45eab6ce200267174657ea58ff1d54",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "48": {
+   "hash": "b508b5fd4767bb87bde662df367e213753b424d2",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "49": {
+   "hash": "590d5be7d46f84681b9b137423f0beaa4feeced0",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "50": {
+   "hash": "0dbf3f7c3fcae7d2f1dc03906b7033180e32db11",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "51": {
+   "hash": "c4c37e516b9f64cdf73b5724af8669ec1f8e9855",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "52": {
+   "hash": "ee9f763097f3b12e2eac7f72d9e445f182900fb5",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "53": {
+   "hash": "4ea164c5a12b2b97381042e1988d21392fbbda87",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "54": {
+   "hash": "70498cc18fe465b88108ffd7951ec8df07bf3e65",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "55": {
+   "hash": "b010fd66e85f43567eef36fd09bc57804c288fce",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "56": {
+   "hash": "4e91687c54ef7818f7ae11b209becafb5b3d5dfc",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "57": {
+   "hash": "7d3d1bb88e539c43965bc876931932b6235a35b6",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "58": {
+   "hash": "dee4cc7c9ad30f32cf21786f454363d0eab977eb",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "59": {
+   "hash": "2485a5d57fdf45b0ebc2c480b4e9d9beb8755078",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "60": {
+   "hash": "59bc07254fffa24c9fb384458c51c31c2cec6ef1",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "61": {
+   "hash": "0d477f5c4e476199ad39a0cb427c09bfa6f802fd",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "62": {
+   "hash": "7935f83c67a67c3f9e15a11583629bbda9b0b6db",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "63": {
+   "hash": "ae50fb94c25e24a8f62bc8108bd51cd0bb45d27a",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "64": {
+   "hash": "638af3572bcabce1c88ee594f6a5c2faa04b948c",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "65": {
+   "hash": "620b1cb9f03c3b68b356010b74fc92bb21bf9adc",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "66": {
+   "hash": "3d8cbc93c3fb7bbde39e5d0135ae0fd32044f905",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "67": {
+   "hash": "c284cfebc842d2f8df89a5ccea93d523eb6d3340",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "68": {
+   "hash": "3c144e9f6b70f892f837941a3fce238457128392",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "69": {
+   "hash": "cfc4faeb18c71b2fcdfe0bbcc4fdcdf7487ce3f3",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  },
+  "70": {
+   "hash": "a2be0f1894c3200444b3da94a8d593dfe84b5cc2",
+   "pass": {
+    "1": true,
+    "2": true,
+    "3": true
+   }
+  }
+ },
+ "loi": {
+  "2": [],
+  "3": [],
+  "1": [
+   {
+    "ma_muc": "B1",
+    "cau": 6,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 6: 1/1 từ vượt trần cho phép: 태어나다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 18,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 18: 1/3 từ vượt trần cho phép: 꺼내다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 19,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 19: 1/3 từ vượt trần cho phép: 젖다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 22,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 22: 2/3 từ vượt trần cho phép: 들리다(cấp 3), 목소리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 24,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 24: 1/3 từ vượt trần cho phép: 옆집(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 25,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 25: 1/5 từ vượt trần cho phép: 옮기다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 26,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 26: 1/5 từ vượt trần cho phép: 옮기다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 27,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 27: 1/3 từ vượt trần cho phép: 종이(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 28,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 28: 1/3 từ vượt trần cho phép: 종이(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 38,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 38: 1/1 từ vượt trần cho phép: 답(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 41,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 41: 1/2 từ vượt trần cho phép: 체육(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 42,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 42: 1/2 từ vượt trần cho phép: 우리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 43,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 43: 1/1 từ vượt trần cho phép: 나머지(cấp 4)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 50,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 50: 1/2 từ vượt trần cho phép: 윗글(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 51,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 51: 1/3 từ vượt trần cho phép: 떨어지다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 52,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 52: 1/3 từ vượt trần cho phép: 떨어지다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 54,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 54: 1/2 từ vượt trần cho phép: 윗글(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 55,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 55: 2/3 từ vượt trần cho phép: 마르다(cấp 3), 젖다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 56,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 56: 3/3 từ vượt trần cho phép: 마르다(cấp 3), 윗(ngoài kho), 젖다(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 59,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 59: 2/3 từ vượt trần cho phép: 문장(cấp 3), 향하다(cấp 4)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 60,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 60: 2/3 từ vượt trần cho phép: 윗글(ngoài kho), 향하다(cấp 4)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 62,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 62: 1/6 từ vượt trần cho phép: 윗글(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 63,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 63: 1/1 từ vượt trần cho phép: 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 64,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 64: 1/1 từ vượt trần cho phép: 윗(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 66,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 66: 1/5 từ vượt trần cho phép: 윗글(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 67,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 67: 1/4 từ vượt trần cho phép: 실제로(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 68,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 68: 2/4 từ vượt trần cho phép: 실제로(cấp 3), 윗글(ngoài kho)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 69,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 69: 3/4 từ vượt trần cho phép: 달력(cấp 4), 메모지(cấp 4), 종이(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 70,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 70: 4/4 từ vượt trần cho phép: 달력(cấp 4), 메모지(cấp 4), 윗글(ngoài kho), 종이(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 52,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 52: mẫu 'ᆫ지' xuất hiện đầu ở quyển 3 (> 2): …무엇에 대한 내용인지 맞는 것을 고르십시오.…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 57,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 57: mẫu '라' xuất hiện đầu ở quyển 3 (> 2): …가–나–다–라…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 63,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 63: mẫu '었+는지' xuất hiện đầu ở quyển 3 (> 2): …왜 윗글을 썼는지 맞는 것을 고르십시오.…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 47,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "từ tuyệt đối '모두' ở phương án ②",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 68,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "từ tuyệt đối '모두' ở phương án ④",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D6",
+    "cau": 68,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "từ tuyệt đối '언제나' ở phương án ②",
+    "tang": 1,
+    "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 26,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 28,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 30,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 49,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 51,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 53,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 55,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 61,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 65,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 67,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "J3",
+    "cau": 69,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu chép nguyên văn từ giáo trình: '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+    "tang": 1,
+    "sua": "Diễn đạt lại bằng tình huống khác.",
+    "trang_thai": "chấp nhận"
+   },
+   {
+    "ma_muc": "D3",
+    "cau": 58,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 58: mức khó khung 'vừa', độ dài 84 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)",
+    "tang": 1,
+    "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+   },
+   {
+    "ma_muc": "B1",
+    "cau": 58,
+    "muc": "GHI CHÚ",
+    "mo_ta": "câu 58: 1/4 từ vượt trần cho phép: 유리(cấp 3)",
+    "tang": 1,
+    "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+   },
+   {
+    "ma_muc": "B5",
+    "cau": 58,
+    "muc": "CẢNH BÁO",
+    "mo_ta": "câu 58: mẫu '라' xuất hiện đầu ở quyển 3 (> 2): …나–가–라–다…",
+    "tang": 1,
+    "sua": "Thay mẫu ngữ pháp vượt cấp 2 bằng mẫu cấp 1–2 đơn giản hơn (câu đơn, -고, -아/어서, -(으)면, -지만...); lời nói gián tiếp thì đổi sang câu trực tiếp hoặc diễn đạt khác; sửa cả lời đọc và phương án nếu có."
+   }
+  ]
+ },
+ "qd": {
+  "B4|None": {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 가방 ở 25–26 thuộc cùng một thông báo về nơi cất túi; 50 là hành động giúp xách túi gạo trong văn bản khác. Ba câu đo mục đích, chi tiết vị trí và hiểu hành động, không chỉ kiểm lại một nghĩa từ đơn lẻ. Chấp nhận sự lặp từ thông dụng này. / chấp nhận: 보고 không phải một từ khóa có cùng chức năng ở cả ba câu: 46 là xem thẻ để học; 61 걸어 보고 là đi thử với cấu trúc -아/어 보다; 62 là dùng bản đồ. Không có ba câu chỉ kiểm cùng nghĩa của 보다. / chấp nhận: 수업 ở 24 liên quan cách đăng ký trực tiếp, 27 nhận diện chủ đề dự lớp làm hoa, 28 kiểm chi tiết cho mượn kéo của cùng đoạn 27–28. Không tạo ba câu kiểm cùng mục từ hoặc lộ đáp án. / chấp nhận: 함께 là trạng từ thông dụng, không phải trọng tâm từ vựng của năm câu. Đặc biệt 함께 ở 42 nằm trong phương án sai ④, không phải đáp án đúng. 49–50 dùng chung đoạn xách túi; 22 và 23 nói việc dùng micro và đi bộ, khác năng lực và nội dung. (A)"
+  },
+  "J3|26": {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chung yêu cầu chọn nội dung khớp lời nghe, không phải đoạn nội dung sáng tác bị sao chép. Quy định yêu cầu giữ nguyên câu lệnh; không đổi chỉ vì trùng giáo trình. (A)"
+  },
+  "J3|28": {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chung yêu cầu chọn nội dung khớp lời nghe, không phải đoạn nội dung sáng tác bị sao chép. Quy định yêu cầu giữ nguyên câu lệnh; không đổi chỉ vì trùng giáo trình. (A)"
+  },
+  "J3|30": {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chung yêu cầu chọn nội dung khớp lời nghe, không phải đoạn nội dung sáng tác bị sao chép. Quy định yêu cầu giữ nguyên câu lệnh; không đổi chỉ vì trùng giáo trình. (A)"
+  },
+  "D6|47": {
+   "ma_muc": "D6",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 ở ② tạo phát biểu tắt hết đèn, trái với hành động bật đèn trước nhà. Không thể loại phương án chỉ vì có 모두: từ này tự nó không khiến một phát biểu sai. Các phương án khác vẫn phải xét theo nội dung; không cần thêm từ tuyệt đối cho mọi lựa chọn. (A)"
+  },
+  "J3|49": {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn yêu cầu điền ㉠, không phải tình huống hay đoạn văn riêng bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung câu vẫn phải được xét độc lập. (A)"
+  },
+  "J3|51": {
+   "ma_muc": "J3",
+   "cau": 51,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn yêu cầu điền ㉠, không phải tình huống hay đoạn văn riêng bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung câu vẫn phải được xét độc lập. (A)"
+  },
+  "B5|52": {
+   "ma_muc": "B5",
+   "cau": 52,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 내용인지 là nghi vấn gián tiếp trong câu lệnh của đề, không phải cấu trúc cần vận dụng để chọn nội dung đoạn văn. Từ đó người học vẫn nhận ra yêu cầu hỏi chủ đề; đáp án ② dựa vào các mùa và sự thay đổi của cây, phù hợp A2. Mốc xuất hiện đầu ở quyển 3 trong bảng tự trích không đủ để kết luận vượt cấp trong trường hợp câu lệnh này. (A)"
+  },
+  "J3|53": {
+   "ma_muc": "J3",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn yêu cầu điền ㉠, không phải tình huống hay đoạn văn riêng bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung câu vẫn phải được xét độc lập. (A)"
+  },
+  "J3|55": {
+   "ma_muc": "J3",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn yêu cầu điền ㉠, không phải tình huống hay đoạn văn riêng bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung câu vẫn phải được xét độc lập. (A)"
+  },
+  "B5|57": {
+   "ma_muc": "B5",
+   "cau": 57,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 라 chỉ là ký hiệu câu thứ tư trong dãy 가–나–다–라, không phải vĩ tố mệnh lệnh hoặc ngữ pháp cấp 3. Chấp nhận nguyên ký hiệu; phán quyết này không xác nhận các tiêu chí khác của câu. (A)"
+  },
+  "J3|61": {
+   "ma_muc": "J3",
+   "cau": 61,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn yêu cầu điền ㉠, không phải tình huống hay đoạn văn riêng bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung câu vẫn phải được xét độc lập. (A)"
+  },
+  "B5|63": {
+   "ma_muc": "B5",
+   "cau": 63,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 썼는지 nằm trong câu lệnh hỏi mục đích viết thông báo; thí sinh không phải chia hoặc suy luận quy tắc nghi vấn gián tiếp để chọn ②. Tin nhắn yêu cầu trả hai bát đã giao cùng thức ăn dùng ngôn ngữ sinh hoạt cấp 1–2. Không lấy riêng vị trí quyển 3 của mẫu tự trích để chặn câu lệnh. (A)"
+  },
+  "J3|65": {
+   "ma_muc": "J3",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn yêu cầu điền ㉠, không phải tình huống hay đoạn văn riêng bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung câu vẫn phải được xét độc lập. (A)"
+  },
+  "J3|67": {
+   "ma_muc": "J3",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn yêu cầu điền ㉠, không phải tình huống hay đoạn văn riêng bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung câu vẫn phải được xét độc lập. (A)"
+  },
+  "D6|68": {
+   "ma_muc": "D6",
+   "cau": 68,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 모두 ở ④ khẳng định mọi quần áo mua trên mạng đều đổi được, trong khi đoạn chỉ khuyên kiểm tra cách đổi trước khi đặt. Đây là sự khái quát quá căn cứ có chủ đích, không phải lỗi ngữ pháp hay dấu hiệu tự động cho đáp án; giữ nguyên. / chấp nhận: 언제나 ở ② mâu thuẫn với thông tin màu trong ảnh có thể khác màu thật do ánh sáng. Từ tuyệt đối là bộ phận của ý nghĩa nhiễu; hiểu đúng đối lập mới xác định được nó sai. Không cần làm nhiễu sai kém rõ bằng việc bỏ từ này. (A)"
+  },
+  "J3|69": {
+   "ma_muc": "J3",
+   "cau": 69,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đây là câu lệnh chuẩn yêu cầu điền ㉠, không phải tình huống hay đoạn văn riêng bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung câu vẫn phải được xét độc lập. (A)"
+  },
+  "A10|39": {
+   "ma_muc": "A10",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: câu hỏi 얼마입니까 và tân ngữ 돈을 cung cấp đủ ngữ cảnh chọn động từ đếm. (A)"
+  },
+  "A2|39": {
+   "ma_muc": "A2",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: chỉ ① 셉니다 vừa kết thúc câu đúng vừa phù hợp việc xác định tổng số tiền. (A)"
+  },
+  "A4|39": {
+   "ma_muc": "A4",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt về nghĩa: ② 세는 là định ngữ thiếu danh từ; ③ 보냅니다 và ④ 찾습니다 không diễn đạt đếm tiền để biết tổng số. Không có đáp án thứ hai phù hợp ngang ①. (A)"
+  },
+  "A5|39": {
+   "ma_muc": "A5",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: 돈이 모두 얼마입니까? 돈을 하나씩 셉니다 đúng trợ từ, chia động từ 세다 thành 셉니다 và khoảng cách chữ. Dạng 세는 là phương án sai có chủ ý, không phải lỗi trong câu đúng. (A)"
+  },
+  "A8|39": {
+   "ma_muc": "A8",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: không có số tiền hay phép tính cụ thể mâu thuẫn; hỏi tổng tiền rồi đếm từng đồng/tờ là nhất quán. (A)"
+  },
+  "B5|39": {
+   "ma_muc": "B5",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: câu hỏi -입니까, kết câu -ㅂ니다 và 하나씩 thuộc phạm vi sơ cấp; không thấy mẫu vượt cấp 2. (A)"
+  },
+  "B7|39": {
+   "ma_muc": "B7",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: chỉ cần hiểu hoạt động đếm tiền thông thường, không cần kiến thức chuyên môn hoặc văn hóa Hàn riêng. (A)"
+  },
+  "C1|39": {
+   "ma_muc": "C1",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: điền động từ thích hợp vào câu, đo khả năng nhận biết từ vựng theo ngữ cảnh của nhóm 34–39. (A)"
+  },
+  "C3|39": {
+   "ma_muc": "C3",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Năng lực quan sát được: hiểu câu hỏi về tổng số tiền và chọn động từ diễn đạt hành động cơ bản, phù hợp cấp 1 (A1). Nhận định dựa trên trích đoạn được giao; không mở PBT-standard.md ngoài phạm vi. (A)"
+  },
+  "C4|39": {
+   "ma_muc": "C4",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: hiểu câu hỏi giá trị tổng và động từ đếm nằm trong năng lực sơ cấp; không đòi suy luận vượt cấp 2. (A)"
+  },
+  "D7|39": {
+   "ma_muc": "D7",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt trong phạm vi trích được giao: các câu 34–38 không cung cấp từ 셉니다 hay đáp án câu 39. (A)"
+  },
+  "F1|39": {
+   "ma_muc": "F1",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: hoạt động đếm tiền trung lập, không có chủ đề cấm. (A)"
+  },
+  "F2|39": {
+   "ma_muc": "F2",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: không có tên riêng, thương hiệu, tổ chức hoặc địa danh thật. (A)"
+  },
+  "F3|39": {
+   "ma_muc": "F3",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: không có thông tin cá nhân, số tài khoản hay dữ liệu liên lạc. (A)"
+  },
+  "F4|39": {
+   "ma_muc": "F4",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: không gán đặc điểm hay vai trò cho giới, tuổi, vùng miền, nghề hoặc nhóm xã hội. (A)"
+  },
+  "F6|39": {
+   "ma_muc": "F6",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: không quảng cáo, giễu cợt hoặc khuyến khích hành vi nguy hiểm, vi phạm hay phân biệt. (A)"
+  },
+  "F7|39": {
+   "ma_muc": "F7",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: nội dung đếm tiền phù hợp mọi lứa tuổi và bối cảnh thi. (A)"
+  },
+  "F8|39": {
+   "ma_muc": "F8",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: câu Đọc thuần văn bản, không có mô tả ảnh. (A)"
+  },
+  "F9|39": {
+   "ma_muc": "F9",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có kịch bản lời đọc. (A)"
+  },
+  "G3|39": {
+   "ma_muc": "G3",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có lời đọc để đối chiếu số in với cách đọc. (A)"
+  },
+  "G7|39": {
+   "ma_muc": "G7",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: câu Đọc, không đánh giá phân biệt âm qua nghe. (A)"
+  },
+  "H2|39": {
+   "ma_muc": "H2",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không phải câu chọn tranh, không có bốn tranh. (A)"
+  },
+  "H5|39": {
+   "ma_muc": "H5",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có hình chứa lớp chữ. (A)"
+  },
+  "H6|39": {
+   "ma_muc": "H6",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có đồ thị hoặc bảng số liệu. (A)"
+  },
+  "H7|39": {
+   "ma_muc": "H7",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có mô tả hình. (A)"
+  },
+  "H8|39": {
+   "ma_muc": "H8",
+   "cau": 39,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không phải văn bản dạng hình. (A)"
+  },
+  "A10|58": {
+   "ma_muc": "A10",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: 전에는, 그래서, 고치려고 cùng sự chuyển quá khứ sang hiện tại cung cấp đủ căn cứ sắp xếp, không phải tự bổ sung dữ kiện ngoài đoạn. (A)"
+  },
+  "A2|58": {
+   "ma_muc": "A2",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: chỉ ② 나–가–라–다 giữ mạch tình trạng trước đây → hệ quả không thấy sông → lắp kính khắc phục → kết quả hiện tại. (A)"
+  },
+  "A4|58": {
+   "ma_muc": "A4",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt về nghĩa: ① đặt hệ quả không thấy sông sau biện pháp khắc phục; ③ mở đầu bằng 그래서 khi chưa có tiền đề; ④ đặt kết quả trước biện pháp. Các lý do loại phù hợp cơ chế đảo mạch đã ghi. (A)"
+  },
+  "A5|58": {
+   "ma_muc": "A5",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: 높고, 볼 수 없었습니다, 고치려고, 튼튼한 và 보고 걷습니다 đều chia đúng; không thấy sai trợ từ, chính tả hay khoảng cách chữ. 불편을 고치려고 có thể hiểu rõ, không phải cách nói sai rõ ràng. (A)"
+  },
+  "A8|58": {
+   "ma_muc": "A8",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: thành cầu vẫn cao nhưng được lắp phần kính ở giữa nên trẻ nhìn thấy sông; không có mâu thuẫn giữa độ cao của thành và khả năng nhìn xuyên kính. (A)"
+  },
+  "B5|58": {
+   "ma_muc": "B5",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chấp nhận cảnh báo trong gói: 라 ở chuỗi 나–가–라–다 là nhãn của đoạn (라), không phải vĩ tố mệnh lệnh hay mẫu ngữ pháp cấp 3. Các cấu trúc thực tế -고, -(으)ㄹ 수 없다, -(으)려고 và định ngữ 튼튼한 không cho thấy mẫu vượt cấp 2. (A)"
+  },
+  "B7|58": {
+   "ma_muc": "B7",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: chỉ cần hiểu tường chắn tầm nhìn và kính nhìn xuyên được; không cần kiến thức kỹ thuật về cầu hoặc văn hóa đặc thù. (A)"
+  },
+  "C1|58": {
+   "ma_muc": "C1",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: câu yêu cầu sắp xếp bốn câu theo liên kết nguyên nhân, biện pháp và kết quả, đúng năng lực tổ chức mạch văn của nhóm 57–58. (A)"
+  },
+  "C3|58": {
+   "ma_muc": "C3",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Năng lực quan sát được: hiểu liên kết nguyên nhân–kết quả, trước–sau và sắp xếp đoạn ngắn về đời sống, phù hợp cấp 2 (A2). Nhận định dựa trên trích đoạn được giao; không mở PBT-standard.md ngoài phạm vi. (A)"
+  },
+  "C4|58": {
+   "ma_muc": "C4",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: suy luận bằng liên từ, quan hệ thời gian và quan hệ nguyên nhân–kết quả ở mức cấp 2; không đòi năng lực vượt sơ cấp. (A)"
+  },
+  "D7|58": {
+   "ma_muc": "D7",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt trong phạm vi trích được giao: câu 57 có câu chuyện đổi vở độc lập, không cung cấp thứ tự hay nội dung đáp án câu 58. (A)"
+  },
+  "F1|58": {
+   "ma_muc": "F1",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: câu chuyện cải thiện tầm nhìn trên cầu không thuộc chủ đề cấm. (A)"
+  },
+  "F2|58": {
+   "ma_muc": "F2",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: 마을 và 다리 là danh từ chung, không nêu địa danh, thương hiệu hay tổ chức thật. (A)"
+  },
+  "F3|58": {
+   "ma_muc": "F3",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: không có dữ liệu cá nhân hay thông tin liên lạc. (A)"
+  },
+  "F4|58": {
+   "ma_muc": "F4",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: 작은 아이들 mô tả trẻ có vóc người nhỏ bị thành cầu che tầm nhìn; đây là quan hệ vật lý trong tình huống, không phải định kiến về tuổi hay ngoại hình. (A)"
+  },
+  "F6|58": {
+   "ma_muc": "F6",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: cải thiện công trình để trẻ nhìn ra ngoài, không khuyến khích trèo thành cầu hay hành vi nguy hiểm; không quảng cáo hoặc phân biệt. (A)"
+  },
+  "F7|58": {
+   "ma_muc": "F7",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đạt: nội dung sinh hoạt và cải thiện tiện ích phù hợp mọi lứa tuổi, không phản cảm. (A)"
+  },
+  "F8|58": {
+   "ma_muc": "F8",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: câu Đọc thuần văn bản, không có mô tả ảnh. (A)"
+  },
+  "F9|58": {
+   "ma_muc": "F9",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có kịch bản lời đọc. (A)"
+  },
+  "G3|58": {
+   "ma_muc": "G3",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có lời đọc để đối chiếu số in với cách đọc. (A)"
+  },
+  "G7|58": {
+   "ma_muc": "G7",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: câu Đọc, không đánh giá phân biệt âm qua nghe. (A)"
+  },
+  "H2|58": {
+   "ma_muc": "H2",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không phải câu chọn tranh, không có bốn tranh. (A)"
+  },
+  "H5|58": {
+   "ma_muc": "H5",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có hình chứa lớp chữ. (A)"
+  },
+  "H6|58": {
+   "ma_muc": "H6",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có đồ thị hoặc bảng số liệu. (A)"
+  },
+  "H7|58": {
+   "ma_muc": "H7",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không có mô tả hình. (A)"
+  },
+  "H8|58": {
+   "ma_muc": "H8",
+   "cau": 58,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Không áp dụng: không phải văn bản dạng hình. (A)"
+  }
+ },
+ "ky": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-18",
+  "ket_luan": "đạt",
+  "hash": "a9c5ba2999cb543f32c3e5ac7fd4e6338355c46c"
+ }
+}

@@ -1,0 +1,865 @@
+{
+  "part": "nghe-a",
+  "exam": "PBT-T2-0087",
+  "da_soan": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "checks": {
+    "doctor": "Native Python 3.9 runtime OK",
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "nhom_da_kiem": [
+      "1-3",
+      "4-8",
+      "9-12",
+      "13-16",
+      "17-20",
+      "21-22",
+      "23-24",
+      "25-26",
+      "27-28",
+      "29-30"
+    ],
+    "final": {
+      "command": "part-check PBT-T2-0087 nghe-a --final",
+      "exit_code": 1,
+      "cau_truc_loi": 0,
+      "cau_truc_ghi_chu": 12,
+      "ngu_phap_chan": 0,
+      "ngu_phap_canh_bao": 0,
+      "J1_cap_con_may_neu": 1,
+      "J1_so_de_so_sanh": 86,
+      "J1_de_chi_co_parts": 0,
+      "ket_luan": "Không tuyên bố runner PASS: exit 1 do cặp J1 cần duyệt; đã ghi lý do riêng."
+    },
+    "so_cau": 30,
+    "diem": 60,
+    "VOICE": 25,
+    "HINH": 12,
+    "header_khop_khung": true,
+    "do_dai_voice_chu_Han": {
+      "1": 44,
+      "2": 39,
+      "3": 76,
+      "4": 61,
+      "5": 53,
+      "6": 34,
+      "7": 53,
+      "8": 66,
+      "9": 92,
+      "10": 97,
+      "11": 66,
+      "12": 90,
+      "13": 83,
+      "14": 162,
+      "15": 129,
+      "16": 168,
+      "17": 135,
+      "18": 130,
+      "19": 90,
+      "20": 96,
+      "21–22": 185,
+      "23–24": 212,
+      "25–26": 251,
+      "27–28": 217,
+      "29–30": 284
+    },
+    "do_dai_phuong_an": {
+      "1": {
+        "chu_Han": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "trung_binh": 2.0
+      },
+      "2": {
+        "chu_Han": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "trung_binh": 2.0
+      },
+      "3": {
+        "chu_Han": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "trung_binh": 3.0
+      },
+      "4": {
+        "chu_Han": [
+          15,
+          12,
+          14,
+          13
+        ],
+        "trung_binh": 13.5
+      },
+      "5": {
+        "chu_Han": [
+          13,
+          12,
+          13,
+          12
+        ],
+        "trung_binh": 12.5
+      },
+      "6": {
+        "chu_Han": [
+          11,
+          12,
+          11,
+          12
+        ],
+        "trung_binh": 11.5
+      },
+      "7": {
+        "chu_Han": [
+          12,
+          12,
+          13,
+          14
+        ],
+        "trung_binh": 12.75
+      },
+      "8": {
+        "chu_Han": [
+          16,
+          16,
+          14,
+          14
+        ],
+        "trung_binh": 15.0
+      },
+      "9": {
+        "chu_Han": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "trung_binh": 9.0
+      },
+      "10": {
+        "chu_Han": [
+          11,
+          9,
+          8,
+          8
+        ],
+        "trung_binh": 9.0
+      },
+      "11": {
+        "chu_Han": [
+          8,
+          10,
+          8,
+          8
+        ],
+        "trung_binh": 8.5
+      },
+      "12": {
+        "chu_Han": [
+          9,
+          9,
+          9,
+          8
+        ],
+        "trung_binh": 8.75
+      },
+      "13": {
+        "chu_Han": [
+          13,
+          15,
+          15,
+          14
+        ],
+        "trung_binh": 14.25
+      },
+      "14": {
+        "chu_Han": [
+          16,
+          15,
+          16,
+          15
+        ],
+        "trung_binh": 15.5
+      },
+      "15": {
+        "chu_Han": [
+          16,
+          16,
+          14,
+          16
+        ],
+        "trung_binh": 15.5
+      },
+      "16": {
+        "chu_Han": [
+          15,
+          16,
+          18,
+          17
+        ],
+        "trung_binh": 16.5
+      },
+      "17": {
+        "chu_Han": [
+          15,
+          17,
+          15,
+          16
+        ],
+        "trung_binh": 15.75
+      },
+      "18": {
+        "chu_Han": [
+          16,
+          17,
+          15,
+          17
+        ],
+        "trung_binh": 16.25
+      },
+      "19": {
+        "chu_Han": [
+          14,
+          14,
+          15,
+          14
+        ],
+        "trung_binh": 14.25
+      },
+      "20": {
+        "chu_Han": [
+          16,
+          15,
+          17,
+          16
+        ],
+        "trung_binh": 16.0
+      },
+      "21": {
+        "chu_Han": [
+          15,
+          16,
+          17,
+          16
+        ],
+        "trung_binh": 16.0
+      },
+      "22": {
+        "chu_Han": [
+          16,
+          16,
+          16,
+          14
+        ],
+        "trung_binh": 15.5
+      },
+      "23": {
+        "chu_Han": [
+          15,
+          17,
+          19,
+          18
+        ],
+        "trung_binh": 17.25
+      },
+      "24": {
+        "chu_Han": [
+          16,
+          16,
+          18,
+          16
+        ],
+        "trung_binh": 16.5
+      },
+      "25": {
+        "chu_Han": [
+          18,
+          21,
+          21,
+          20
+        ],
+        "trung_binh": 20.0
+      },
+      "26": {
+        "chu_Han": [
+          18,
+          18,
+          21,
+          20
+        ],
+        "trung_binh": 19.25
+      },
+      "27": {
+        "chu_Han": [
+          16,
+          21,
+          16,
+          19
+        ],
+        "trung_binh": 18.0
+      },
+      "28": {
+        "chu_Han": [
+          15,
+          16,
+          18,
+          18
+        ],
+        "trung_binh": 16.75
+      },
+      "29": {
+        "chu_Han": [
+          15,
+          14,
+          16,
+          18
+        ],
+        "trung_binh": 15.75
+      },
+      "30": {
+        "chu_Han": [
+          14,
+          19,
+          16,
+          15
+        ],
+        "trung_binh": 16.0
+      }
+    },
+    "do_dai_muc_tieu": "Đã đếm bằng máy, mọi VOICE nằm trong khoảng mục tiêu của khung; nhóm chung dùng mức dài nhất, kể cả21–22/25–26/27–28/29–30.",
+    "tu_kiem": "Đã thử từng phương án và ghi lý do sai trong Nhiễu; các câu dùng chung đo ý chính/ý đồ/vai và chi tiết riêng.",
+    "sha256": "27f5a22bbce32f152448aba30916810bffe99a3ff4d84ac1bd3215ef25e49dc1",
+    "vocab_evidence": [
+      {
+        "token_may_neu": "그쪽",
+        "cau": [
+          7
+        ],
+        "xu_ly": "giu",
+        "tu_tieng_Han": "그쪽",
+        "id": "17206",
+        "cap_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17206",
+        "nghia_da_chon": {
+          "id": "2",
+          "Han": "말하는 사람과 듣는 사람이 이미 알고 있는 곳이나 방향을 가리키는 말.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "hướng đó",
+              "giai_nghia": "Từ chỉ chỗ hay hướng mà cả người nói lẫn người nghe đều đã biết đến."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "저희",
+        "cau": [
+          8,
+          25,
+          26
+        ],
+        "xu_ly": "giu",
+        "tu_tieng_Han": "저희",
+        "id": "71231",
+        "cap_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "chúng tôi, chúng em, chúng con",
+              "giai_nghia": "Từ người nói dùng để chỉ bản thân hoặc nhiều người trong đó có cả mình khi xưng hô với người có vai vế lớn hơn mình."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "뚜껑",
+        "cau": [
+          9
+        ],
+        "xu_ly": "giu",
+        "tu_tieng_Han": "뚜껑",
+        "id": "54161",
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "그릇이나 상자, 펜 등의 열린 윗부분을 덮거나 막는 물건.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "nắp, vung",
+              "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "굴러가다",
+        "cau": [
+          11
+        ],
+        "xu_ly": "giu",
+        "tu_tieng_Han": "굴러가다",
+        "id": "37534",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37534",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "굴러서 가다.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "lăn lóc, lăn tròn",
+              "giai_nghia": "Cuộn tròn và lăn đi."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "텐트",
+        "cau": [
+          14
+        ],
+        "xu_ly": "giu_trong_voice_bo_khoi_phuong_an",
+        "tu_tieng_Han": "텐트",
+        "id": "80166",
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=80166",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "산, 들, 물가 등에서 잠시 생활할 때 눈, 비, 바람 등을 막거나 햇빛을 가리기 위해 사용하는 작은 천막.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "lán, rạp, tăng ",
+              "giai_nghia": "Lều nhỏ dùng để che nắng hoặc cản tuyết, mưa, gió... khi tạm thời sinh hoạt ở núi, cánh đồng, bờ sông suối..."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "펌프",
+        "cau": [
+          15
+        ],
+        "xu_ly": "giu_trong_voice_bo_khoi_phuong_an",
+        "tu_tieng_Han": "펌프",
+        "id": "81943",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81943",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "압력을 이용해 액체나 기체를 빨아올리거나 이동시키는 기계.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "máy bơm, bơm",
+              "giai_nghia": "Máy dùng áp lực để hút hoặc làm di chuyển không khí hay chất lỏng."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "쓰임",
+        "cau": [
+          21,
+          22
+        ],
+        "xu_ly": "giu",
+        "tu_tieng_Han": "쓰임",
+        "id": "600476",
+        "cap_KRDICT": "없음",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "재료나 도구, 수단이 실제로 사용되는 곳. 또는 그 용도.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "sự sử dụng",
+              "giai_nghia": "Vật liệu, công cụ và phương tiện thực sự được sử dụng. Hoặc là mục đích sử dụng."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "양지",
+        "cau": [
+          21,
+          22
+        ],
+        "xu_ly": "giu",
+        "tu_tieng_Han": "양지",
+        "id": "26837",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26837",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "볕이 들어 밝고 따뜻한 곳.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "nơi có nhiều ánh nắng",
+              "giai_nghia": "Nơi có nắng vào nên sáng sủa và ấm áp. "
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "선명",
+        "cau": [
+          25,
+          26
+        ],
+        "xu_ly": "giu_dang_chia_trong_voice_bo_khoi_phuong_an",
+        "tu_tieng_Han": "선명하다",
+        "id": "44897",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=44897",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "뚜렷하고 분명하다.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "rõ rệt, rõ nét, rõ ràng",
+              "giai_nghia": "Rõ ràng và phân minh."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "오래가다",
+        "cau": [
+          25,
+          26
+        ],
+        "xu_ly": "giu",
+        "tu_tieng_Han": "오래가다",
+        "id": "68087",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=68087",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "상태나 현상이 긴 시간 동안 계속되다.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "lâu, bền, dai ",
+              "giai_nghia": "Tình trạng hay hiện tượng được tiếp tục trong thời gian dài. "
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "접히다",
+        "cau": [
+          25,
+          26
+        ],
+        "xu_ly": "giu",
+        "tu_tieng_Han": "접히다",
+        "id": "77497",
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77497",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "천이나 종이 등이 꺾여서 겹쳐지다.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "được gấp, bị gập",
+              "giai_nghia": "Vải hay giấy được xếp lại thành lớp."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "객석",
+        "cau": [
+          29,
+          30
+        ],
+        "xu_ly": "giu_trong_voice_bo_khoi_phuong_an",
+        "tu_tieng_Han": "객석",
+        "id": "22484",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22484",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "극장이나 경기장 등에서 입장객 혹은 관람객들이 앉는 자리.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "ghế khách, ghế khán giả",
+              "giai_nghia": "Chỗ khách tham quan hoặc tham dự ngồi ở những nơi như rạp hát hoặc sân thi đấu. "
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "그거",
+        "cau": [
+          2
+        ],
+        "xu_ly": "da_thay_bang_그_가방",
+        "tu_tieng_Han": "그거",
+        "id": "62251",
+        "cap_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62251",
+        "nghia_da_chon": {
+          "id": "2",
+          "Han": "앞에서 이미 이야기한 대상을 가리키는 말.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "cái đó, việc đó, điều đó",
+              "giai_nghia": "Từ chỉ đối tượng đã nói đến ở phía trước."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "간판",
+        "cau": [
+          7
+        ],
+        "xu_ly": "da_thay_bang_입구",
+        "tu_tieng_Han": "간판",
+        "id": "16219",
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16219",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "가게나 기관 등의 이름을 써서 사람들의 눈에 잘 띄게 건물의 밖에 걸거나 붙이거나 세우는 판.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "bảng hiệu",
+              "giai_nghia": "Bảng ghi tên của cửa hiệu hay cơ quan…, được treo, gắn hoặc dựng ngoài tòa nhà để dễ đập vào mắt của mọi người."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "느슨",
+        "cau": [
+          9
+        ],
+        "xu_ly": "da_thay_bang_잘_닫혔는지_모르겠어요",
+        "tu_tieng_Han": "느슨하다",
+        "id": "40430",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40430",
+        "nghia_da_chon": {
+          "id": "2",
+          "Han": "나사가 꽉 죄어져 있지 않아 헐겁다.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "vặn lỏng",
+              "giai_nghia": "Đinh ốc không vặn chặt nên dễ tháo."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "생장",
+        "cau": [
+          21
+        ],
+        "xu_ly": "da_thay_bang_자랄",
+        "tu_tieng_Han": "생장",
+        "id": "63224",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63224",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "생물이 나서 자람. 또는 그런 과정.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "sự sinh trưởng, quá trình sinh trưởng ",
+              "giai_nghia": "Việc sinh vật sinh ra và lớn lên. Hoặc quá trình như vậy. "
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "내구",
+        "cau": [
+          25
+        ],
+        "xu_ly": "da_thay_bang_글씨가_남는_정도",
+        "tu_tieng_Han": "내구성",
+        "id": "26490",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26490",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "물질이 변하지 않고 오래 견디는 성질.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "tính bền bỉ",
+              "giai_nghia": "Tính chất lâu bền không thay đổi của vật chất."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "직후",
+        "cau": [
+          25
+        ],
+        "xu_ly": "da_thay_bang_처음",
+        "tu_tieng_Han": "직후",
+        "id": "28963",
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28963",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "어떤 일이 일어난 바로 뒤.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "ngay sau khi",
+              "giai_nghia": "Ngay sau lúc việc gì đó xảy ra."
+            }
+          ]
+        }
+      },
+      {
+        "token_may_neu": "지휘",
+        "cau": [
+          29
+        ],
+        "xu_ly": "da_thay_bang_작동_신호를_보내는",
+        "tu_tieng_Han": "지휘",
+        "id": "83871",
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83871",
+        "nghia_da_chon": {
+          "id": "1",
+          "Han": "목적을 효과적으로 이루기 위해 단체의 행동을 다스림.",
+          "Viet": [
+            {
+              "tu_tuong_duong": "sự chỉ huy, sự chỉ đạo",
+              "giai_nghia": "Sự dẫn dắt hành động của tập thể để đạt được mục đích một cách hiệu quả."
+            }
+          ]
+        }
+      }
+    ],
+    "vocab_literal_khong_co": [
+      {
+        "token": "느슨",
+        "xu_ly": "Không có literal. Đối chiếu 느슨하다/40430 nghĩa2 về ốc lỏng, chưa đủ chính xác cho khóa hộp; đã loại khỏi đề."
+      },
+      {
+        "token": "선명",
+        "xu_ly": "Không có literal. Dạng gốc 선명하다/44897 nghĩa1; giữ dạng chia 선명하면 trong lời phỏng vấn."
+      },
+      {
+        "token": "내구",
+        "xu_ly": "Không có literal; tra 내구성/26490 nghĩa1, đã loại khỏi phương án."
+      },
+      {
+        "token": "약용",
+        "xu_ly": "Không có literal đúng từ trong kho KRDICT; đã thay bằng 식물, không giữ mục chưa xác minh."
+      },
+      {
+        "token": "심기",
+        "xu_ly": "Có 심기/66245 nhưng nghĩa tâm trạng, không phải danh hóa 심다. Không dùng làm bằng chứng; đã thay bằng 심을 날."
+      }
+    ],
+    "grade_note": "Cấp sơ/trung/cao của KRDICT chỉ tham khảo; không tự nhận exact TOPIK1–6.",
+    "tu_giu_chua_xac_minh": [],
+    "chi_doc_tu_dien": "Lần xem cấu trúc ban đầu vô ý in phần đầu mục 가 có ví dụ; không dùng ví dụ đó để soạn và không lưu ví dụ vào báo cáo. Mọi lượt tra sau chỉ lấy mục từ/nghĩa/cấp/link."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 2,
+      "doi_chieu": "PBT-T2-0083 câu2",
+      "diem": 0.58,
+      "noi_dung": 0.16,
+      "dap_an": 1.0,
+      "tu_danh_gia": "Chỉ trùng bề mặt theo chi tiết cần đo, còn chung thao tác lấy đồ khỏi kệ.",
+      "ly_do": "Đề83 buộc kết hợp tầng kệ/kích thước/tình trạng nắp để chọn hộp nhỏ đóng nắp; đề87 đo túi hồ sơ có quai so với hộp, hướng lấy/cất và người thực hiện. Không thể dùng thông tin phân biệt của83 để chọn tranh87. Điểm đáp án1.00 do cùng placeholder (그림 2_3.png). Giữ chủ đề đã giao; chờ người duyệt độc lập, không tự xóa cảnh báo máy."
+    },
+    {
+      "cau": 10,
+      "doi_chieu": "PBT-T2-0083 câu10",
+      "diem_ban_dau": 0.49,
+      "xu_ly": "Đã viết lại thông tin phân biệt và quy trình; final không còn nêu.",
+      "ly_do": "Bản đầu cùng lấy giấy trắng để nam ghi tên nên đã loại. Bản cuối lấy nhãn đã in hôm qua nằm dưới giấy trắng, bỏ giấy trắng lại, không ai viết nhãn; dùng để đối chiếu màu vải. Đề83 lấy giấy trắng để nam viết tên cho chai."
+    }
+  ],
+  "chu_de": {
+    "1": "trải phiếu đăng ký trên bàn",
+    "2": "lấy túi hồ sơ có quai khỏi kệ",
+    "3": "lượng người dùng bể bơi theo giờ",
+    "4": "nhờ chuyển lời hẹn ở ga",
+    "5": "đổi phòng vì tiếng nhạc",
+    "6": "xin nghỉ ca sáng và nhận ca chiều",
+    "7": "cảm ơn người dẫn đến cửa tòa nhà",
+    "8": "tôn trọng quy định không nhận quà",
+    "9": "kiểm khóa nắp hộp trước vận chuyển",
+    "10": "lấy nhãn đã in dưới giấy trắng để đối chiếu vải",
+    "11": "lấy khay đựng chi tiết đã rửa",
+    "12": "thay dây buộc ống giấy",
+    "13": "lớp làm sách gấp",
+    "14": "thi dựng lều",
+    "15": "lịch kiểm tra bơm nước công viên",
+    "16": "thử tay cầm đồ gốm",
+    "17": "chia thời gian thuyết trình theo nhu cầu người nghe",
+    "18": "hỏi điều kiện đổi đồ",
+    "19": "chọn kích thước theo chỗ đặt",
+    "20": "mang bản sao khi bản gốc không bắt buộc",
+    "21": "bố trí góc cây thuốc theo môi trường sống",
+    "22": "bố trí góc cây thuốc theo môi trường sống",
+    "23": "thuê xe tự lái chở sách",
+    "24": "thuê xe tự lái chở sách",
+    "25": "thử độ bền chữ in trong điều kiện sử dụng",
+    "26": "thử độ bền chữ in trong điều kiện sử dụng",
+    "27": "sửa bảng phân công theo tải công việc",
+    "28": "sửa bảng phân công theo tải công việc",
+    "29": "điều phối thiết bị sân khấu an toàn",
+    "30": "điều phối thiết bị sân khấu an toàn"
+  },
+  "limitations": [
+    "Chỉ soạn và tự kiểm phần nghe-a; chưa gộp master, kiểm chủ đề/đa dạng toàn đề hoặc toàn lô.",
+    "Chưa giải mù, duyệt bản ngữ/thẩm định độc lập hoặc ĐẠT EVALS VÒNG1.",
+    "Không gọi agents/evals/media/upload/Telegram, không cấp mã mới, không sửa script/chuẩn/quyền.",
+    "Không chạy riêng b1_da_dung kiem: giữ lệnh kiểm part-check được lời giao chỉ định; đã đọc bảng da-dung và chạy J1.",
+    "Phiên host tự nhận GPT-6; không có công cụ xác nhận alias gpt-6.1-sol hay inventory/preflight của điều phối. Không tạo inventory/receipt giả; điều phối cần xác minh model trước công nhận chính thức.",
+    "Không đọc trực tiếp đề cũ hoặc reviewer; phần đối chiếu đề cũ chỉ từ đầu ra J1 bắt buộc.",
+    "Chỉ hai tệp đầu ra trong đề do phiên ghi trực tiếp; runner có tự tạo bản sao và báo cáo tại .runtime/part-checks."
+  ],
+  "updated_at": "2026-12-17T08:25:59.368522+07:00"
+}

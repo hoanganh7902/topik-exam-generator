@@ -1,0 +1,140 @@
+{
+ "hero": {
+  "ten_miwiz": "Điền chỗ trống (Đọc 34–39) · TOPIK I cấp 1",
+  "nhan": "CẨM NANG TOPIK I · CẤP 1 · ĐỌC",
+  "ten": "Câu 34–39: Điền chỗ trống",
+  "thong_ke": "<b>6 câu</b> · <b>14 điểm</b> · câu 37, 38 <b>3 điểm</b>, còn lại 2 điểm"
+ },
+ "khoi": [
+  {"loai": "meo", "chu": "<b>💡 Cách dùng:</b> Đọc bản đồ, học bảng trợ từ và trạng từ, làm 3 câu mẫu rồi mới luyện đề."},
+  {"loai": "h3", "chu": "🧭 Bản đồ bài học"},
+  {"loai": "bang", "cot": ["Công cụ", "Công thức"], "rong": [32, 68], "dong": [
+   ["Nhận dạng câu", "1–2 câu ngắn, đúng một chỗ ( ), 4 phương án cùng từ loại"],
+   ["Công thức 3 bước", "Xác định loại chỗ trống → xem vị ngữ, tân ngữ → xem quan hệ hai câu"],
+   ["Từ vựng", "8 vị ngữ quyết định trợ từ · 16 trạng từ hay gặp"],
+   ["Ngữ pháp cấp 1", "11 trợ từ cấp 1 · 4 vĩ tố nối cấp 1"],
+   ["Bẫy phương án", "Sai nghĩa · sai trợ từ · sai quan hệ hai câu · đối nghĩa"],
+   ["Luyện 10 phút", "Che phương án → tự điền → đối chiếu → ghi sổ lỗi"]
+  ]},
+  {"loai": "h3", "chu": "🎯 Mục tiêu cấp 1"},
+  {"loai": "bang", "cot": ["", "Con số"], "rong": [32, 68], "dong": [
+   ["Điểm nhóm này", "Câu 34, 35, 36, 39: 2 điểm · câu 37, 38: 3 điểm · cộng <b>14 điểm</b>"],
+   ["Cấp 1 cần", "80/200 tổng. Chia đều hai phần: Đọc khoảng 40 điểm, tức 14–20 câu đúng"],
+   ["Nhóm này đóng góp", "14 trên 40 điểm Đọc cần có. Nằm trong vùng câu nên chắc 31–48"],
+   ["Năng lực cần có", "Dùng đúng trợ từ, đuôi câu cơ bản; đọc câu trần thuật ngắn"]
+  ]},
+  {"loai": "h3", "chu": "📋 Dạng câu trong đề"},
+  {"loai": "bang", "cot": ["", "Trong đề"], "rong": [32, 68], "dong": [
+   ["Câu lệnh", "&lt;보기&gt;와 같이 ( )에 들어갈 말로 가장 알맞은 것을 고르십시오."],
+   ["Văn bản", "1–2 câu ngắn, đúng một chỗ trống ( ), có &lt;보기&gt; ở đầu nhóm"],
+   ["Độ dài", "10–19 chữ Hàn"],
+   ["Loại chỗ trống", "Trợ từ, danh từ, trạng từ hoặc vị ngữ đã chia"],
+   ["Câu 3 điểm (37, 38)", "Ở các đề thật đã đo chỉ gặp trạng từ hoặc vị ngữ"],
+   ["Phương án", "4 từ cùng từ loại, mỗi phương án 1–6 chữ"]
+  ]},
+  {"loai": "h3", "chu": "🔑 Công thức 3 bước"},
+  {"loai": "bang", "cot": ["Bước", "Đọc gì", "Làm gì"], "rong": [12, 38, 50], "dong": [
+   ["1", "4 phương án", "Xác định loại chỗ trống: trợ từ, danh từ, trạng từ hay vị ngữ"],
+   ["2", "Vị ngữ cuối câu, tân ngữ ngay trước ( )", "Trợ từ: vị ngữ quyết định. Vị ngữ: tân ngữ quyết định. Danh từ, trạng từ: thử ghép với vị ngữ"],
+   ["3", "Câu trước và từ nối", "그래서 cần kết quả hợp lý, 하지만 cần ý ngược lại. Chọn phương án hợp cả hai câu"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Đọc hết cả hai câu:</b> câu trước thường là manh mối. Ví dụ 배가 아픕니다 ở câu trước quyết định trạng từ ở câu sau."},
+  {"loai": "h3", "chu": "📚 Từ vựng: vị ngữ quyết định trợ từ"},
+  {"loai": "bang", "cot": ["Vị ngữ", "Nghĩa", "Trợ từ + danh từ đi kèm", "Ví dụ"], "rong": [18, 22, 24, 36], "dong": [
+   ["<b>가다 / 오다</b>", "đi / đến", "에 + nơi đến", "학교에 갑니다."],
+   ["<b>있다 / 없다</b>", "có, ở / không có", "에 + nơi tồn tại", "책이 방에 있습니다."],
+   ["<b>공부하다</b>", "học", "에서 + nơi diễn ra", "도서관에서 공부합니다."],
+   ["<b>일하다</b>", "làm việc", "에서 + nơi diễn ra", "은행에서 일합니다."],
+   ["<b>만나다</b>", "gặp", "을/를 + người", "친구를 만납니다."],
+   ["<b>주다 / 보내다</b>", "cho / gửi", "에게 + người nhận", "동생에게 선물을 줍니다."],
+   ["<b>타다</b>", "đi (xe), lên (xe)", "을/를 + xe", "버스를 탑니다."],
+   ["<b>아프다</b>", "đau", "이/가 + bộ phận cơ thể", "머리가 아픕니다."]
+  ]},
+  {"loai": "h4", "chu": "Trạng từ hay gặp (câu 37, 38)"},
+  {"loai": "bang", "cot": ["Trạng từ", "Nghĩa", "Ví dụ"], "rong": [20, 30, 50], "dong": [
+   ["<b>자주</b>", "thường xuyên, hay", "주말에 자주 등산을 합니다."],
+   ["<b>같이</b>", "cùng", "동생과 같이 갑니다."],
+   ["<b>혼자</b>", "một mình", "저는 혼자 삽니다."],
+   ["<b>아주</b>", "rất", "이 옷이 아주 예쁩니다."],
+   ["<b>너무</b>", "quá", "가방이 너무 무겁습니다."],
+   ["<b>많이</b>", "nhiều", "밥을 많이 먹었습니다."],
+   ["<b>조금</b>", "một chút, một ít", "커피를 조금 마셨습니다."],
+   ["<b>빨리</b>", "nhanh", "시간이 없습니다. 빨리 오세요."],
+   ["<b>천천히</b>", "chậm rãi", "천천히 읽으세요."],
+   ["<b>일찍</b>", "sớm", "아침에 일찍 일어났습니다."],
+   ["<b>다시</b>", "lại", "내일 다시 오겠습니다."],
+   ["<b>먼저</b>", "trước", "제가 먼저 가겠습니다."],
+   ["<b>아직</b>", "vẫn, chưa", "아직 숙제를 안 했습니다."],
+   ["<b>열심히</b>", "chăm chỉ", "열심히 공부합니다."],
+   ["<b>별로</b>", "không ... lắm (đi với phủ định)", "날씨가 별로 안 춥습니다."],
+   ["<b>제일</b>", "nhất", "저는 사과를 제일 좋아합니다."]
+  ]},
+  {"loai": "h3", "chu": "📐 Ngữ pháp cấp 1 cần đọc ra"},
+  {"loai": "bang", "cot": ["Ngữ pháp", "Nghĩa", "Dùng khi", "Ví dụ"], "rong": [18, 17, 37, 28], "dong": [
+   ["<b>이 / 가</b>", "trợ từ chủ ngữ", "Dùng khi nêu chủ thể của động từ, tính từ. Không dùng cho đối tượng của 먹다, 보다, 만나다", "머리가 아픕니다."],
+   ["<b>을 / 를</b>", "trợ từ tân ngữ", "Dùng khi đánh dấu đối tượng của hành động. Không dùng với tính từ như 아프다, 좋다", "빵을 먹습니다."],
+   ["<b>~에</b>", "ở, đến, vào lúc", "Dùng khi chỉ nơi đến, nơi tồn tại, thời điểm. Không dùng cho nơi diễn ra hành động", "세 시에 학교에 갑니다."],
+   ["<b>~에서</b>", "ở, tại", "Dùng khi chỉ nơi diễn ra hành động. Không dùng với 있다, 없다 và nơi đến", "식당에서 밥을 먹습니다."],
+   ["<b>에게 / 한테</b>", "cho, đến (người nhận)", "Dùng khi chỉ người nhận của 주다, 보내다, 전화하다. Không dùng cho đồ vật, nơi chốn", "친구에게 편지를 보냅니다."],
+   ["<b>으로 / 로</b>", "bằng; về phía", "Dùng khi chỉ phương tiện hoặc hướng đi. Không dùng dạng đầy đủ sau nguyên âm và ㄹ, khi đó dùng 로", "지하철로 회사에 갑니다."],
+   ["<b>~도</b>", "cũng", "Dùng khi thêm một thứ cùng loại. Không dùng chồng lên trợ từ chủ ngữ, tân ngữ", "저도 학생입니다."],
+   ["<b>~만</b>", "chỉ", "Dùng khi chọn một thứ, loại các thứ khác. Không dùng chồng lên trợ từ chủ ngữ, tân ngữ", "저는 물만 마십니다."],
+   ["<b>~보다</b>", "hơn (so sánh)", "Dùng khi đặt sau vật đem ra so. Không đặt sau vật được nói là hơn", "버스보다 지하철이 빠릅니다."],
+   ["<b>부터 / 까지</b>", "từ / đến", "Dùng khi chỉ điểm bắt đầu và kết thúc của thời gian. Không dùng 부터 cho nơi xuất phát khi đi lại, khi đó dùng 에서", "아홉 시부터 일합니다."],
+   ["<b>하고 / 와</b>", "với, và", "Dùng khi nối hai danh từ hoặc chỉ người cùng làm. Không dùng để nối hai câu", "친구하고 영화를 봅니다."],
+   ["<b>-고</b>", "và, rồi", "Dùng khi nối hai việc ngang hàng hoặc nối tiếp. Không mang nghĩa nguyên nhân", "밥을 먹고 숙제를 합니다."],
+   ["<b>-어서 / -아서</b>", "vì ... nên", "Dùng khi nêu lý do. Không dùng trước câu mệnh lệnh, rủ rê", "비가 와서 집에 있었습니다."],
+   ["<b>-지만</b>", "nhưng", "Dùng khi hai vế trái nhau. Không dùng khi hai vế cùng chiều", "김치는 맵지만 맛있습니다."],
+   ["<b>-으러 / -러</b>", "để (đi, đến làm gì)", "Dùng khi nêu mục đích trước 가다, 오다. Không dùng với động từ khác", "책을 사러 서점에 갑니다."]
+  ]},
+  {"loai": "h3", "chu": "⚠️ Bẫy hay gặp"},
+  {"loai": "bang", "cot": ["Bẫy", "Câu", "Phương án bẫy", "Vì sao sai"], "rong": [22, 32, 16, 30], "dong": [
+   ["Cùng từ loại, sai nghĩa", "배가 고픕니다. 빵을 ( ).", "<s style=\"color:#A32D2D\">입었습니다</s>", "입다 đi với quần áo → 먹었습니다"],
+   ["Đúng nghĩa, sai trợ từ", "도서관( ) 공부합니다.", "<s style=\"color:#A32D2D\">에</s>", "공부하다 là hành động → 에서"],
+   ["Sai quan hệ hai câu", "비가 옵니다. ( ) 우산을 씁니다.", "<s style=\"color:#A32D2D\">하지만</s>", "Mưa nên dùng ô là nhân quả → 그래서"],
+   ["Đối nghĩa", "방이 덥습니다. 에어컨을 ( ).", "<s style=\"color:#A32D2D\">껐습니다</s>", "Nóng thì bật máy lạnh → 켰습니다"]
+  ]},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 1: chỗ trống là trợ từ"},
+  {"loai": "doan", "chu": "어제 공원에 갔습니다. 공원( ) 친구를 만났습니다.", "pa": ["① 에", "② 이", "③ 에서", "④ 을"]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "4 phương án là trợ từ"],
+   ["2", "Vị ngữ <b>만났습니다</b> là hành động, tân ngữ đã có 친구를 → nơi diễn ra hành động dùng 에서"],
+   ["① sai", "에 chỉ nơi đến hoặc nơi tồn tại. Câu 1 dùng 에 vì có 갔습니다"],
+   ["② sai", "이 biến 공원 thành chủ ngữ: công viên không gặp được bạn"],
+   ["④ sai", "Câu đã có tân ngữ 친구를, thêm 을 sai chức năng"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ③</b> 공원에서 친구를 만났습니다."},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 2: chỗ trống là trạng từ"},
+  {"loai": "doan", "chu": "배가 아픕니다. 그래서 밥을 ( ) 먹었습니다.", "pa": ["① 자주", "② 많이", "③ 다시", "④ 조금"]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "4 phương án là trạng từ"],
+   ["3", "Câu trước: đau bụng. 그래서 → kết quả hợp lý là ăn ít"],
+   ["① sai", "자주 nói việc lặp nhiều lần, không nói lượng ăn"],
+   ["② sai", "Đối nghĩa với 조금, trái quan hệ 그래서"],
+   ["③ sai", "다시 cần có lần ăn trước, đoạn không nói tới"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ④</b> 그래서 밥을 조금 먹었습니다."},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 3: chỗ trống là vị ngữ"},
+  {"loai": "doan", "chu": "오늘은 날씨가 춥습니다. 그래서 창문을 ( ).", "pa": ["① 열었습니다", "② 닫았습니다", "③ 켰습니다", "④ 입었습니다"]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "4 phương án là vị ngữ đã chia"],
+   ["2", "Tân ngữ <b>창문을</b> → chỉ 열다, 닫다 ghép được"],
+   ["3", "Trời lạnh, 그래서 → đóng cửa sổ"],
+   ["① sai", "Đối nghĩa, trái quan hệ 그래서"],
+   ["③ sai", "켜다 đi với đèn, máy lạnh, không đi với cửa sổ"],
+   ["④ sai", "입다 đi với quần áo"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ②</b> 그래서 창문을 닫았습니다."},
+  {"loai": "h3", "chu": "🗓️ Luyện mỗi ngày: 10 phút"},
+  {"loai": "bang", "cot": ["Bước", "Làm gì"], "rong": [12, 88], "dong": [
+   ["1", "Đọc câu 34–39 của một đề, che 4 phương án"],
+   ["2", "Tự điền vào ( ) rồi mới mở phương án"],
+   ["3", "Chọn, đối chiếu đáp án"],
+   ["4", "Câu sai: ghi vào sổ lỗi nhóm “nhầm trợ từ” hoặc “không biết từ”"],
+   ["5", "Ôn bảng trợ từ, trạng từ sau 1 ngày, 3 ngày và 1 tuần"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Lộ trình cấp 1:</b> dạng này nằm ở tuần 3. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK I trên Miwiz."},
+  {"loai": "p", "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"},
+  {"loai": "meo", "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK I · Cấp 1 · Câu 34–39 (đề xuất 40 thẻ: 15 thẻ trợ từ và vĩ tố, 16 thẻ trạng từ, 9 thẻ trắc nghiệm; chưa tạo)."}
+ ]
+}

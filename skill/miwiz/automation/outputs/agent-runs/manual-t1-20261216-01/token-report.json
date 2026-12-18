@@ -1,0 +1,472 @@
+{
+  "snapshot": "2026-12-16T16:11:53.566739",
+  "sessions": 32,
+  "total": {
+    "input_tokens": 89983466,
+    "cached_input_tokens": 88073820,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 271009,
+    "reasoning_output_tokens": 58463,
+    "total_tokens": 90254475
+  },
+  "groups": {
+    "blind": {
+      "input_tokens": 8473898,
+      "cached_input_tokens": 8150811,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 35421,
+      "reasoning_output_tokens": 9974,
+      "total_tokens": 8509319
+    },
+    "probe": {
+      "input_tokens": 176643,
+      "cached_input_tokens": 7680,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 261,
+      "reasoning_output_tokens": 195,
+      "total_tokens": 176904
+    },
+    "native": {
+      "input_tokens": 7776844,
+      "cached_input_tokens": 7144567,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61273,
+      "reasoning_output_tokens": 9862,
+      "total_tokens": 7838117
+    },
+    "coordinator": {
+      "input_tokens": 60885793,
+      "cached_input_tokens": 60200983,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 161654,
+      "reasoning_output_tokens": 37082,
+      "total_tokens": 61047447
+    },
+    "main": {
+      "input_tokens": 12670288,
+      "cached_input_tokens": 12569779,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12400,
+      "reasoning_output_tokens": 1350,
+      "total_tokens": 12682688
+    }
+  },
+  "sessions_detail": [
+    {
+      "id": "01a27d95-a200-7512-9e46-3c7a74291e8e",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0077_770626a93bcc",
+      "usage": {
+        "input_tokens": 611907,
+        "cached_input_tokens": 594759,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1444,
+        "reasoning_output_tokens": 291,
+        "total_tokens": 613351
+      },
+      "events": 4
+    },
+    {
+      "id": "01a27dc9-4930-7b52-a8b0-44792213a78c",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0080_565373c62900",
+      "usage": {
+        "input_tokens": 780004,
+        "cached_input_tokens": 756344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4245,
+        "reasoning_output_tokens": 1032,
+        "total_tokens": 784249
+      },
+      "events": 5
+    },
+    {
+      "id": "01a27db2-a559-7002-9fa0-3d87ce429c0c",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0078_965757fb605a",
+      "usage": {
+        "input_tokens": 467561,
+        "cached_input_tokens": 445991,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 646,
+        "reasoning_output_tokens": 173,
+        "total_tokens": 468207
+      },
+      "events": 3
+    },
+    {
+      "id": "01a27d72-782a-7663-9a1d-51b51a79485b",
+      "agent": "/root/probe_blind",
+      "usage": {
+        "input_tokens": 142258,
+        "cached_input_tokens": 3712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 175,
+        "reasoning_output_tokens": 142,
+        "total_tokens": 142433
+      },
+      "events": 1
+    },
+    {
+      "id": "01a27dc4-3837-7080-9eb9-07f642edcadb",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0079_d926ff096708",
+      "usage": {
+        "input_tokens": 430865,
+        "cached_input_tokens": 402513,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3207,
+        "reasoning_output_tokens": 522,
+        "total_tokens": 434072
+      },
+      "events": 8
+    },
+    {
+      "id": "01a27dc3-325b-70e3-826f-271e29f3de20",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0079_6033d8b5c64f",
+      "usage": {
+        "input_tokens": 467960,
+        "cached_input_tokens": 446037,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 933,
+        "reasoning_output_tokens": 305,
+        "total_tokens": 468893
+      },
+      "events": 3
+    },
+    {
+      "id": "01a27d72-5e49-7aa3-a1b2-9483e20f1fb5",
+      "agent": "/root/probe_writer",
+      "usage": {
+        "input_tokens": 34385,
+        "cached_input_tokens": 3968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 86,
+        "reasoning_output_tokens": 53,
+        "total_tokens": 34471
+      },
+      "events": 1
+    },
+    {
+      "id": "01a27dcf-ce9c-7af1-a1ef-5aa77c013a04",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0080_1f19eb77e96a",
+      "usage": {
+        "input_tokens": 365834,
+        "cached_input_tokens": 336093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4059,
+        "reasoning_output_tokens": 417,
+        "total_tokens": 369893
+      },
+      "events": 7
+    },
+    {
+      "id": "01a27d93-e0e3-7f63-b174-f438df5be244",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0076_54448076e490",
+      "usage": {
+        "input_tokens": 376637,
+        "cached_input_tokens": 348017,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1900,
+        "reasoning_output_tokens": 400,
+        "total_tokens": 378537
+      },
+      "events": 7
+    },
+    {
+      "id": "01a27dd8-efef-7413-bd73-853fe35b0f59",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0080_f1dc4108f1f9",
+      "usage": {
+        "input_tokens": 467961,
+        "cached_input_tokens": 446184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 638,
+        "reasoning_output_tokens": 159,
+        "total_tokens": 468599
+      },
+      "events": 3
+    },
+    {
+      "id": "01a27dd2-508d-7520-a81e-0c19f2cf075f",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0080_2c7c5402da44",
+      "usage": {
+        "input_tokens": 630757,
+        "cached_input_tokens": 609019,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 815,
+        "reasoning_output_tokens": 268,
+        "total_tokens": 631572
+      },
+      "events": 4
+    },
+    {
+      "id": "01a27d8e-9885-7a81-b0ef-d0a7ef3d1aaf",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0077_93e7a8d01dbe",
+      "usage": {
+        "input_tokens": 934581,
+        "cached_input_tokens": 860540,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8015,
+        "reasoning_output_tokens": 1310,
+        "total_tokens": 942596
+      },
+      "events": 12
+    },
+    {
+      "id": "01a27d73-d4f1-77b1-b8ea-49625fb56f43",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330",
+      "usage": {
+        "input_tokens": 60885793,
+        "cached_input_tokens": 60200983,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 161654,
+        "reasoning_output_tokens": 37082,
+        "total_tokens": 61047447
+      },
+      "events": 310
+    },
+    {
+      "id": "01a27d80-e295-7373-b60b-5230781053a9",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0076_2edd28c342df",
+      "usage": {
+        "input_tokens": 994132,
+        "cached_input_tokens": 921727,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9015,
+        "reasoning_output_tokens": 2006,
+        "total_tokens": 1003147
+      },
+      "events": 13
+    },
+    {
+      "id": "01a27d92-a5b3-78d1-b8b0-70a8ebea8e47",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0076_bf4c4a7f674a",
+      "usage": {
+        "input_tokens": 448068,
+        "cached_input_tokens": 436200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 617,
+        "reasoning_output_tokens": 185,
+        "total_tokens": 448685
+      },
+      "events": 3
+    },
+    {
+      "id": "01a27da1-fd69-7943-8836-2682f5fff9c4",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0078_0e410ac5b7fa",
+      "usage": {
+        "input_tokens": 800685,
+        "cached_input_tokens": 736785,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5454,
+        "reasoning_output_tokens": 996,
+        "total_tokens": 806139
+      },
+      "events": 11
+    },
+    {
+      "id": "01a27dcb-8204-7ad1-bff3-aa62c2f4c87c",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0080_8fadb0d973ce",
+      "usage": {
+        "input_tokens": 778320,
+        "cached_input_tokens": 712665,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5286,
+        "reasoning_output_tokens": 1474,
+        "total_tokens": 783606
+      },
+      "events": 11
+    },
+    {
+      "id": "01a27d9f-2009-7dd0-8ff2-6c42a8c481d2",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0078_af01e87e2241",
+      "usage": {
+        "input_tokens": 944606,
+        "cached_input_tokens": 917500,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5193,
+        "reasoning_output_tokens": 1312,
+        "total_tokens": 949799
+      },
+      "events": 6
+    },
+    {
+      "id": "01a27d7e-60be-7930-9ca4-641d4c3fb393",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0076_556656afb1d7",
+      "usage": {
+        "input_tokens": 826773,
+        "cached_input_tokens": 789313,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5470,
+        "reasoning_output_tokens": 1587,
+        "total_tokens": 832243
+      },
+      "events": 5
+    },
+    {
+      "id": "01a27d72-00a5-7122-81e6-4aa2851a084a",
+      "agent": "main",
+      "usage": {
+        "input_tokens": 12670288,
+        "cached_input_tokens": 12569779,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12400,
+        "reasoning_output_tokens": 1350,
+        "total_tokens": 12682688
+      },
+      "events": 160
+    },
+    {
+      "id": "01a27dd9-f416-7ab0-9664-e90e28502631",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0080_b56bfc246e11",
+      "usage": {
+        "input_tokens": 313332,
+        "cached_input_tokens": 285960,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3145,
+        "reasoning_output_tokens": 138,
+        "total_tokens": 316477
+      },
+      "events": 6
+    },
+    {
+      "id": "01a27d8c-22ff-7750-8b62-15375cd8baf2",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0077_80ce85badf93",
+      "usage": {
+        "input_tokens": 624306,
+        "cached_input_tokens": 598976,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4177,
+        "reasoning_output_tokens": 978,
+        "total_tokens": 628483
+      },
+      "events": 4
+    },
+    {
+      "id": "01a27dd3-5859-7c40-890d-ea4af3bcd8af",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0080_40f9f831f1ab",
+      "usage": {
+        "input_tokens": 353443,
+        "cached_input_tokens": 330549,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1153,
+        "reasoning_output_tokens": 90,
+        "total_tokens": 354596
+      },
+      "events": 7
+    },
+    {
+      "id": "01a27dc0-5cb7-7b23-bb9d-fad573a2e59f",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0079_1eb07d4539f8",
+      "usage": {
+        "input_tokens": 642063,
+        "cached_input_tokens": 571110,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4844,
+        "reasoning_output_tokens": 735,
+        "total_tokens": 646907
+      },
+      "events": 9
+    },
+    {
+      "id": "01a27dbd-a956-7743-8eca-cbefeffc2d14",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0079_f4e72fd2c0d8",
+      "usage": {
+        "input_tokens": 660391,
+        "cached_input_tokens": 621561,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6374,
+        "reasoning_output_tokens": 1855,
+        "total_tokens": 666765
+      },
+      "events": 4
+    },
+    {
+      "id": "01a27da6-6de1-7982-8e37-d411d2eccb59",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0078_e6bcc7e1744d",
+      "usage": {
+        "input_tokens": 445104,
+        "cached_input_tokens": 434718,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 629,
+        "reasoning_output_tokens": 177,
+        "total_tokens": 445733
+      },
+      "events": 3
+    },
+    {
+      "id": "01a27dce-8e4b-7c70-94de-09359a860832",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0080_482a4404b468",
+      "usage": {
+        "input_tokens": 449019,
+        "cached_input_tokens": 436209,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1707,
+        "reasoning_output_tokens": 1053,
+        "total_tokens": 450726
+      },
+      "events": 3
+    },
+    {
+      "id": "01a27d97-15c2-7221-accc-46b7905e544c",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0077_4e431dc5d700",
+      "usage": {
+        "input_tokens": 530130,
+        "cached_input_tokens": 486302,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4761,
+        "reasoning_output_tokens": 499,
+        "total_tokens": 534891
+      },
+      "events": 9
+    },
+    {
+      "id": "01a27da7-f7fd-76c1-9422-99f6eb4c3695",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0078_571801ba4d89",
+      "usage": {
+        "input_tokens": 300091,
+        "cached_input_tokens": 277117,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1631,
+        "reasoning_output_tokens": 305,
+        "total_tokens": 301722
+      },
+      "events": 6
+    },
+    {
+      "id": "01a27db4-06f7-7e02-b64d-22f02e220c6b",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0078_134ab05281cc",
+      "usage": {
+        "input_tokens": 285808,
+        "cached_input_tokens": 261482,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2608,
+        "reasoning_output_tokens": 196,
+        "total_tokens": 288416
+      },
+      "events": 6
+    },
+    {
+      "id": "01a27d86-c8b3-7113-b9ee-2897cbfaa0b8",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/giai_mu_pbt_t1_0076_ece7ded7ba7a",
+      "usage": {
+        "input_tokens": 649481,
+        "cached_input_tokens": 618000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2533,
+        "reasoning_output_tokens": 599,
+        "total_tokens": 652014
+      },
+      "events": 4
+    },
+    {
+      "id": "01a27d88-dc0d-7bf2-9bad-e3c0329f44a9",
+      "agent": "/root/dieu_phoi_pbt_t1_0076_106c758a0330/duyet_a_pbt_t1_0076_53b440093b7b",
+      "usage": {
+        "input_tokens": 670923,
+        "cached_input_tokens": 613707,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6195,
+        "reasoning_output_tokens": 774,
+        "total_tokens": 677118
+      },
+      "events": 10
+    }
+  ]
+}

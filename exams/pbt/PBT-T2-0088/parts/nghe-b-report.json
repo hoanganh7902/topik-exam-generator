@@ -1,0 +1,842 @@
+{
+  "part": "nghe-b",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "thoi_diem": "2026-12-17T02:25:08.695Z",
+    "ban_cuoi_sha256": "f0fb4aaeeb1a789e6d20a6480b0a2c6fb6a23778468d981028c348bd4816797c",
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "tung_nhom": [
+      {
+        "nhom": "31–32",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 31-32",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "nhom": "33–34",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 33-34",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "nhom": "35–36",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 35-36",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "nhom": "37–38",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 37-38",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "nhom": "39–40",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 39-40",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "nhom": "41–42",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 41-42",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "nhom": "43–44",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 43-44",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "nhom": "45–46",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 45-46",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "nhom": "47–48",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 47-48",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "nhom": "49–50",
+        "command": "part-check PBT-T2-0088 nghe-b --cau 49-50",
+        "exit_code_sau_sua": 0
+      }
+    ],
+    "final": {
+      "command": "part-check PBT-T2-0088 nghe-b --final",
+      "exit_code": 0,
+      "cau": 20,
+      "diem": 40,
+      "loi_cau_truc": 0,
+      "ghi_chu_cau_truc": 16,
+      "ghi_chu": "16 ghi chú từ vựng lặp theo hai câu dùng chung đoạn; 10 mục từ riêng, đều đã tra KRDICT.",
+      "ngu_phap": {
+        "chan": 0,
+        "canh_bao": 0,
+        "ghi_chu": 0
+      },
+      "j1": {
+        "cap_nghi_ngo": 0,
+        "nguong": 0.45,
+        "so_de": 87,
+        "so_de_chi_co_parts": 0
+      }
+    },
+    "khop_khung": [
+      {
+        "cau": 31,
+        "diem": 2,
+        "muc_kho": "vừa",
+        "dap_an": "③",
+        "dat": true
+      },
+      {
+        "cau": 32,
+        "diem": 2,
+        "muc_kho": "khó",
+        "dap_an": "④",
+        "dat": true
+      },
+      {
+        "cau": 33,
+        "diem": 2,
+        "muc_kho": "dễ",
+        "dap_an": "③",
+        "dat": true
+      },
+      {
+        "cau": 34,
+        "diem": 2,
+        "muc_kho": "vừa",
+        "dap_an": "③",
+        "dat": true
+      },
+      {
+        "cau": 35,
+        "diem": 2,
+        "muc_kho": "khó",
+        "dap_an": "②",
+        "dat": true
+      },
+      {
+        "cau": 36,
+        "diem": 2,
+        "muc_kho": "khó",
+        "dap_an": "④",
+        "dat": true
+      },
+      {
+        "cau": 37,
+        "diem": 2,
+        "muc_kho": "dễ",
+        "dap_an": "②",
+        "dat": true
+      },
+      {
+        "cau": 38,
+        "diem": 2,
+        "muc_kho": "vừa",
+        "dap_an": "②",
+        "dat": true
+      },
+      {
+        "cau": 39,
+        "diem": 2,
+        "muc_kho": "dễ",
+        "dap_an": "④",
+        "dat": true
+      },
+      {
+        "cau": 40,
+        "diem": 2,
+        "muc_kho": "dễ",
+        "dap_an": "②",
+        "dat": true
+      },
+      {
+        "cau": 41,
+        "diem": 2,
+        "muc_kho": "dễ",
+        "dap_an": "①",
+        "dat": true
+      },
+      {
+        "cau": 42,
+        "diem": 2,
+        "muc_kho": "vừa",
+        "dap_an": "③",
+        "dat": true
+      },
+      {
+        "cau": 43,
+        "diem": 2,
+        "muc_kho": "khó",
+        "dap_an": "①",
+        "dat": true
+      },
+      {
+        "cau": 44,
+        "diem": 2,
+        "muc_kho": "khó",
+        "dap_an": "①",
+        "dat": true
+      },
+      {
+        "cau": 45,
+        "diem": 2,
+        "muc_kho": "khó",
+        "dap_an": "③",
+        "dat": true
+      },
+      {
+        "cau": 46,
+        "diem": 2,
+        "muc_kho": "vừa",
+        "dap_an": "④",
+        "dat": true
+      },
+      {
+        "cau": 47,
+        "diem": 2,
+        "muc_kho": "khó",
+        "dap_an": "④",
+        "dat": true
+      },
+      {
+        "cau": 48,
+        "diem": 2,
+        "muc_kho": "khó",
+        "dap_an": "④",
+        "dat": true
+      },
+      {
+        "cau": 49,
+        "diem": 2,
+        "muc_kho": "vừa",
+        "dap_an": "②",
+        "dat": true
+      },
+      {
+        "cau": 50,
+        "diem": 2,
+        "muc_kho": "vừa",
+        "dap_an": "①",
+        "dat": true
+      }
+    ],
+    "do_dai": [
+      {
+        "nhom": "31–32",
+        "do_dai": 251,
+        "khung": [
+          235,
+          251
+        ],
+        "trung_binh_phuong_an": [
+          20.75,
+          21.75
+        ],
+        "khoang_phuong_an": [
+          12.8,
+          22.8
+        ],
+        "dat": true
+      },
+      {
+        "nhom": "33–34",
+        "do_dai": 240,
+        "khung": [
+          215,
+          249
+        ],
+        "trung_binh_phuong_an": [
+          15.25,
+          18.5
+        ],
+        "khoang_phuong_an": [
+          8.2,
+          20.2
+        ],
+        "dat": true
+      },
+      {
+        "nhom": "35–36",
+        "do_dai": 291,
+        "khung": [
+          264,
+          291
+        ],
+        "trung_binh_phuong_an": [
+          21.75,
+          22.25
+        ],
+        "khoang_phuong_an": [
+          13,
+          22.8
+        ],
+        "dat": true
+      },
+      {
+        "nhom": "37–38",
+        "do_dai": 237,
+        "khung": [
+          219,
+          244
+        ],
+        "trung_binh_phuong_an": [
+          21.5,
+          21.75
+        ],
+        "khoang_phuong_an": [
+          17.2,
+          22.2
+        ],
+        "dat": true
+      },
+      {
+        "nhom": "39–40",
+        "do_dai": 233,
+        "khung": [
+          224,
+          244
+        ],
+        "trung_binh_phuong_an": [
+          20.75,
+          21.25
+        ],
+        "khoang_phuong_an": [
+          14.2,
+          23
+        ],
+        "dat": true
+      },
+      {
+        "nhom": "41–42",
+        "do_dai": 264,
+        "khung": [
+          247,
+          269
+        ],
+        "trung_binh_phuong_an": [
+          20.75,
+          19.5
+        ],
+        "khoang_phuong_an": [
+          15,
+          21.2
+        ],
+        "dat": true
+      },
+      {
+        "nhom": "43–44",
+        "do_dai": 282,
+        "khung": [
+          274,
+          292
+        ],
+        "trung_binh_phuong_an": [
+          16.75,
+          21.75
+        ],
+        "khoang_phuong_an": [
+          8.8,
+          23.2
+        ],
+        "dat": true
+      },
+      {
+        "nhom": "45–46",
+        "do_dai": 286,
+        "khung": [
+          275,
+          303
+        ],
+        "trung_binh_phuong_an": [
+          20.5,
+          20.25
+        ],
+        "khoang_phuong_an": [
+          14.2,
+          20.8
+        ],
+        "dat": true
+      },
+      {
+        "nhom": "47–48",
+        "do_dai": 315,
+        "khung": [
+          290,
+          321
+        ],
+        "trung_binh_phuong_an": [
+          18.75,
+          19.25
+        ],
+        "khoang_phuong_an": [
+          15.2,
+          20.8
+        ],
+        "dat": true
+      },
+      {
+        "nhom": "49–50",
+        "do_dai": 276,
+        "khung": [
+          261,
+          284
+        ],
+        "trung_binh_phuong_an": [
+          19.75,
+          19.5
+        ],
+        "khoang_phuong_an": [
+          15.8,
+          20
+        ],
+        "dat": true
+      }
+    ],
+    "voice": {
+      "so_khoi": 10,
+      "moi_khoi_fence_rieng": true,
+      "dung_chung_hai_cau": true,
+      "so_luot": [
+        4,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "cau_gioi_thieu": "37–48 đủ sáu nhóm đúng loại chương trình;49–50 không yêu cầu nhãn riêng"
+    },
+    "nhieu": {
+      "tu_thu_4_phuong_an": true,
+      "ket_luan": "Mỗi câu chỉ một đáp án theo mục tiêu đo;31④ là chi tiết phụ, không phải ý bao quát;39 dự báo tiếp theo được chốt bởi câu cuối. Không xem đây là giải mù độc lập.",
+      "it_nhat_2_chien_luoc_moi_cau": true,
+      "tan_suat": [
+        {
+          "ho": "D",
+          "tong": 9,
+          "chi_tiet": {
+            "D2": 1,
+            "D5": 3,
+            "D1": 1,
+            "D3": 3,
+            "D4": 1
+          },
+          "dat": true
+        },
+        {
+          "ho": "K",
+          "tong": 12,
+          "chi_tiet": {
+            "K1": 4,
+            "K5": 4,
+            "K4": 3,
+            "K2": 1
+          },
+          "dat": true
+        },
+        {
+          "ho": "B",
+          "tong": 6,
+          "chi_tiet": {
+            "B1": 2,
+            "B2": 2,
+            "B4": 2
+          },
+          "dat": true
+        },
+        {
+          "ho": "C",
+          "tong": 27,
+          "chi_tiet": {
+            "C5": 5,
+            "C7": 5,
+            "C3": 5,
+            "C8": 4,
+            "C6": 5,
+            "C4": 2,
+            "C1": 1
+          },
+          "dat": true
+        },
+        {
+          "ho": "E",
+          "tong": 3,
+          "chi_tiet": {
+            "E3": 1,
+            "E1": 1,
+            "E4": 1
+          },
+          "dat": true
+        },
+        {
+          "ho": "N",
+          "tong": 3,
+          "chi_tiet": {
+            "N4": 1,
+            "N5": 1,
+            "N3": 1
+          },
+          "dat": true
+        }
+      ]
+    },
+    "tu_vung": {
+      "nguon_kho": "vocab/vocab_final.tsv và tu-goi-y.md của mã0088",
+      "nguon_tu_dien": "vocab/krdict_han_viet.jsonl",
+      "cach_tra": "Lọc đúng tu_tieng_Han + id + id nghĩa; chỉ lấy mục từ, nghĩa, trình độ và link; không đọc/in/lưu ví dụ.",
+      "luu_y_cap": "Nhãn 초급/중급/고급 của KRDICT chỉ là tham khảo, không quy đổi exact TOPIK1–6.",
+      "ngoai_kho_trong_phuong_an_ban_cuoi": 0,
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "뱃사람",
+          "id": "14436",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "배를 조종하거나 배에서 일을 하는 사람.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thủy thủ, thuyền viên",
+              "giai_nghia": "Người làm việc trên tàu thuyền hay người điều khiển tàu thuyền."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14436",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "33–34",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "쓸모없다",
+          "id": "66474",
+          "nghia_id": "1",
+          "trinh_do": "중급",
+          "nghia_tieng_Han": "쓸 만한 가치가 없다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "vô dụng, không có giá trị",
+              "giai_nghia": "Không có giá trị đáng dùng."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66474",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "33–34",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "기압",
+          "id": "23736",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "공기의 무게로 인해 생기는 압력.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "khí áp, áp suất khí quyển",
+              "giai_nghia": "Áp lực sinh ra vì độ nặng của không khí. "
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=23736",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "37–38",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "가락",
+          "id": "14847",
+          "nghia_id": "3",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "음악에서 음의 높낮이의 흐름.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "Garak; nhịp",
+              "giai_nghia": "Giai điệu cao thấp của âm trong âm nhạc."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14847",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "39–40",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "가열",
+          "id": "16293",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "어떤 물질에 뜨거운 열을 가함.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự gia nhiệt, sự làm nóng, sự đun nóng",
+              "giai_nghia": "Sự gia tăng sức nóng đối với vật chất nào đó."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16293",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "41–42",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "뼈대",
+          "id": "62106",
+          "nghia_id": "2",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "건물 등을 짓는 데 기본이 되는 구조.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sườn, khung",
+              "giai_nghia": "Cấu trúc cơ bản khi xây dựng tòa nhà..."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62106",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "43–44",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "밑면",
+          "id": "56684",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "물건의 바닥을 이루는 면.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "mặt đáy, mặt dưới ",
+              "giai_nghia": "Mặt tạo nên đáy của đồ vật. "
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56684",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "45–46",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "압력",
+          "id": "16159",
+          "nghia_id": "1",
+          "trinh_do": "중급",
+          "nghia_tieng_Han": "누르는 힘.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "áp lực",
+              "giai_nghia": "Lực ép xuống."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16159",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "45–46",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "저희",
+          "id": "71231",
+          "nghia_id": "1",
+          "trinh_do": "초급",
+          "nghia_tieng_Han": "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "chúng tôi, chúng em, chúng con",
+              "giai_nghia": "Từ người nói dùng để chỉ bản thân hoặc nhiều người trong đó có cả mình khi xưng hô với người có vai vế lớn hơn mình."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "47–48",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "나란히",
+          "id": "16302",
+          "nghia_id": "3",
+          "trinh_do": "중급",
+          "nghia_tieng_Han": "둘 이상이 함께.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "song hành",
+              "giai_nghia": "Cùng với nhau từ hai trở lên."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302",
+          "tinh_trang": "giữ trong lời nghe",
+          "nhom": "49–50",
+          "xu_ly": "Đã xác minh đúng nghĩa dùng trong lời nghe"
+        },
+        {
+          "tu_tieng_Han": "철회",
+          "id": "77361",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "이미 제출했던 것이나 주장했던 것을 다시 거두어들이거나 취소함.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự thu hồi, sự rút lại",
+              "giai_nghia": "Sự hủy bỏ hay thu lại điều đã chủ trương hay điều đã đề xuất."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77361",
+          "tinh_trang": "đã thay",
+          "nhom": null,
+          "xu_ly": "Đã thay bằng 포기 trong phương án32"
+        },
+        {
+          "tu_tieng_Han": "바닷길",
+          "id": "56437",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "배를 타고 바다를 건너서 가는 길.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "đường biển",
+              "giai_nghia": "Đường biển dành cho tàu thuyền qua lại."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56437",
+          "tinh_trang": "đã thay",
+          "nhom": null,
+          "xu_ly": "Đã thay bằng 배의 이동 경로 trong phương án33"
+        },
+        {
+          "tu_tieng_Han": "생장",
+          "id": "63224",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "생물이 나서 자람. 또는 그런 과정.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự sinh trưởng, quá trình sinh trưởng ",
+              "giai_nghia": "Việc sinh vật sinh ra và lớn lên. Hoặc quá trình như vậy. "
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63224",
+          "tinh_trang": "đã thay",
+          "nhom": null,
+          "xu_ly": "Đã thay bằng 성장 trong phương án43"
+        },
+        {
+          "tu_tieng_Han": "무어",
+          "id": "74139",
+          "nghia_id": "2",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "정해지지 않은 대상이나 굳이 이름을 밝힐 필요가 없는 대상을 가리키는 말.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "gì đó",
+              "giai_nghia": "Từ chỉ đối tượng bất định hay đối tượng không nhất thiết phải làm rõ tên."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74139",
+          "tinh_trang": "đã thay",
+          "nhom": null,
+          "xu_ly": "Kiwi tách từ 무언가; đã thay cụm bằng 천 trong lời nghe45–46"
+        },
+        {
+          "tu_tieng_Han": "결함",
+          "id": "30381",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "전체를 완전하지 못하게 하여 흠이 되는 부분.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "điểm thiếu sót, lỗ hỏng",
+              "giai_nghia": "Phần thiếu sót làm cho không thể hoàn thành toàn bộ."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30381",
+          "tinh_trang": "đã thay",
+          "nhom": null,
+          "xu_ly": "Đã thay bằng 문제; phương án46"
+        },
+        {
+          "tu_tieng_Han": "자부",
+          "id": "73819",
+          "nghia_id": "1",
+          "trinh_do": "고급",
+          "nghia_tieng_Han": "스스로 자신의 가치나 능력을 믿고 떳떳한 마음을 가짐.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự tự phụ, sự kiêu hãnh, sự tự hào",
+              "giai_nghia": "Việc tin tưởng năng lực hay giá trị của mình và có thái độ đàng hoàng."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73819",
+          "tinh_trang": "đã thay",
+          "nhom": null,
+          "xu_ly": "Đã thay bằng 자신 trong phương án48"
+        }
+      ],
+      "chua_xac_minh": [],
+      "phan_biet_dong_am": "가락 dùng14847/nghĩa3 âm nhạc, không dùng14846 chỉ con sợi;무어 dùng74139/nghĩa2 đại từ, không dùng74140 thán từ."
+    },
+    "tu_kiem_noi_dung": "Đã đối chiếu các chủ đề bị tránh trong lời giao;37–38 xét phản ứng sinh học với khí áp,45–46 xét diện tích tiếp xúc của lực theo đúng hai chủ đề được giao. Không đọc phần đề khác."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": [
+    {
+      "nhom": "31–32",
+      "noi_dung": "Tranh luận chương trình đọc thơ thư viện; tách tầng để đọc sách và đọc thơ cùng diễn ra"
+    },
+    {
+      "nhom": "33–34",
+      "noi_dung": "Lịch sử bản đồ biển; từ đường bờ tới độ sâu và so sánh môi trường theo thời gian"
+    },
+    {
+      "nhom": "35–36",
+      "noi_dung": "Khai mạc hội thi món ăn; chấm ẩn tên và chia sẻ sau công bố"
+    },
+    {
+      "nhom": "37–38",
+      "noi_dung": "Chương trình về chim phản ứng với khí áp; thích nghi thay vì công thức dự báo"
+    },
+    {
+      "nhom": "39–40",
+      "noi_dung": "Đối thoại về trình diễn nhạc cụ nước; trực tiếp đổi lượng nước tạo âm"
+    },
+    {
+      "nhom": "41–42",
+      "noi_dung": "Bài giảng về nhiệt độ, thời gian gia nhiệt và mùi gỗ"
+    },
+    {
+      "nhom": "43–44",
+      "noi_dung": "Phim tài liệu nghề quạt giấy; chỉnh khoảng cách khung trước khi dán giấy"
+    },
+    {
+      "nhom": "45–46",
+      "noi_dung": "Bài giảng vai trò áp suất; diện tích tiếp xúc và ứng dụng dụng cụ"
+    },
+    {
+      "nhom": "47–48",
+      "noi_dung": "Đối thoại phục hồi lễ hội mặt nạ; minh bạch phần có tư liệu và phần sáng tạo"
+    },
+    {
+      "nhom": "49–50",
+      "noi_dung": "Bài giảng ý nghĩa ghi nhận tiến bộ; chọn cách luyện tập từ bản ghi trước"
+    }
+  ],
+  "limitations": [
+    "Chưa gộp de-nhap.md, chưa kiểm chủ đề/phân bố từ vựng toàn đề và chưa đo tỷ lệ từ theo cấp cho toàn phần.",
+    "Chưa chạy b1_da_dung.py kiem riêng: lời giao chỉ định runner part-check; đã đọc da-dung.md.",
+    "Chưa giải mù, duyệt độc lập hay kết luận ĐẠT EVALS VÒNG1. Không media/upload/Telegram/agents/cấp mã.",
+    "Host khai báo GPT-6; chưa xác minh alias gpt-6.1-sol. Không tạo inventory/plan/receipt giả; không gọi preflight agents trong phạm vi vai soạn này.",
+    "Runner có tạo bản kiểm và báo cáo kỹ thuật trong .runtime/part-checks theo cơ chế sẵn có; chỉ hai tệp phần được soạn trong thư mục exams."
+  ]
+}

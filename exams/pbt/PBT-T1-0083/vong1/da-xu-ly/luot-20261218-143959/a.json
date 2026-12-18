@@ -1,0 +1,2466 @@
+{
+  "da_kiem": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "loi": [
+    {
+      "ma_muc": "A2",
+      "cau": 67,
+      "muc": "CHẶN",
+      "mo_ta": "① 몰라서 cũng tạo được quan hệ nguyên nhân hợp lý: “길 이름을 잘 몰라서 그림을 보고 찾아갈 수 있게 가게 모양도 그립니다.” Vì không biết rõ tên đường nên vẽ cả hình cửa hàng để có thể tìm đường bằng hình. Đoạn không giới hạn chủ thể của 몰라서 hoặc loại quan hệ nhân quả này; không thể bảo đảm chỉ ④ 몰라도 được bảo vệ.",
+      "sua": "Viết lại cụ thể: “길 이름을 모르는 사람도 그림을 보고 찾아갈 수 (㉠) 가게 모양도 그립니다.”; phương án ① 없게 ② 없어서 ③ 없지만 ④ 있게, giữ đáp án ④. Ba phương án với 없다 trái chức năng giúp người mới tìm đường; duyệt và giải mù lại nhóm sau sửa."
+    },
+    {
+      "ma_muc": "A5",
+      "cau": 68,
+      "muc": "CHẶN",
+      "mo_ta": "Đáp án ① “새로운 길이 생기면 마을 지도에도 알려 주어야 합니다” đặt 지도에도 làm đích nhận của 알려 주다. Bản đồ không phải người nhận thông tin; câu đang nói cập nhật thông tin trên bản đồ, nên kết hợp bổ ngữ và động từ này dạy cách nói sai.",
+      "sua": "Đổi riêng ① thành “새로운 길이 생기면 마을 지도에도 그 길을 그려야 합니다.” Không đổi đáp án."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Câu lệnh “무엇에 대한 내용인지 맞는 것을 고르십시오.” chứa mẫu nghi vấn lồng bị kho dự án gắn quyển 3; không có đối chiếu đủ để gỡ cảnh báo trần.",
+      "sua": "Dùng “무엇에 대한 내용입니까? 알맞은 것을 고르십시오.”"
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "muc": "CẢNH BÁO",
+      "mo_ta": "Câu lệnh “왜 윗글을 썼는지 맞는 것을 고르십시오.” chứa mẫu -었는지 bị kho dự án gắn quyển 3; cấu trúc không cần thiết cho mục tiêu hiểu mục đích tin nhắn.",
+      "sua": "Dùng “이 글을 쓴 이유로 알맞은 것을 고르십시오.”"
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 35,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhãn nhiễu nói cốc rơi trong khi văn bản là 컵을 너무 세게 쳤습니다.",
+      "sua": "Ghi lý do theo hành động đập cốc, không viện dẫn rơi."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 37,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhãn nhiễu ghi cả năm người nhưng đoạn chỉ nói 가족이 다 왔습니다.",
+      "sua": "Bỏ con số năm, dùng đủ mọi thành viên."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 48,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Giải thích nhiễu ④ nhắc bệnh viện và thứ tự thời gian, không liên quan phương án so đi bộ với bơi.",
+      "sua": "Nêu rằng đoạn không nói sở thích bơi và không so sánh hai môn."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 51,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Nhãn nhiễu ③ 그 전에는 được giải thích như phép so sánh; đây là mốc trước thời điểm/cách làm.",
+      "sua": "Nêu không có quan hệ thời gian trước đó thích hợp, câu sau là kết quả."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 57,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Giải thích nhiễu ② nhắc 그날 nhưng câu (가) dùng 그 나무.",
+      "sua": "Đổi giải thích thành 그 나무 chưa có tiền ngữ và chưa kể việc trồng cây."
+    },
+    {
+      "ma_muc": "A4",
+      "cau": 59,
+      "muc": "GHI CHÚ",
+      "mo_ta": "Giải thích nhiễu nhắc 그러자 trong khi câu chèn bắt đầu 그 후.",
+      "sua": "Dùng đúng 그 후 và phân tích quan hệ hành động đặt đá – kết quả giữ giấy."
+    }
+  ],
+  "quyet_dinh": [
+    {
+      "ma_muc": "B4",
+      "cau": null,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "방법 là danh từ chỉ cách làm trong bốn nhiệm vụ khác nhau: dùng kéo an toàn (24), thuê đàn (27), học làm bánh (44), bố trí thực phẩm (52). Đây không phải bốn câu cùng đo nghĩa của 방법 hoặc cùng một tình huống; không làm lộ đáp án giữa các câu."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 26,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "“들은 내용과 같은 것을 고르십시오.” là câu lệnh thi chuẩn, phải giữ nguyên; không phải nội dung hội thoại hoặc câu hỏi chép từ giáo trình."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 28,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "“들은 내용과 같은 것을 고르십시오.” là câu lệnh thi chuẩn, phải giữ nguyên; không phải nội dung hội thoại hoặc câu hỏi chép từ giáo trình."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 30,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "“들은 내용과 같은 것을 고르십시오.” là câu lệnh thi chuẩn, phải giữ nguyên; không phải nội dung hội thoại hoặc câu hỏi chép từ giáo trình."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 37,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "모두 là chính từ vựng cần chọn theo 가족이 다 왔습니다; có nghĩa khớp ngữ cảnh, không phải dấu hiệu hình thức tự nó tiết lộ đáp án."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 37,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "절대로 thường đi với phủ định và không phù hợp câu khẳng định 모였습니다. Nhiễu dễ loại nhưng không tạo lỗi cứng; không cần thêm từ tuyệt đối vào phương án khác."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 40,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh yêu cầu chọn thông tin KHÔNG khớp; ② là đáp án chọn vì đổi giờ chủ nhật từ 21:00 sang 22:00. Ghi nhãn chiến lược cho mệnh đề không khớp là mô tả phép biến đổi dữ kiện, không làm sai đáp án hoặc ba mệnh đề đúng."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 41,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh yêu cầu chọn thông tin KHÔNG khớp; ① là đáp án chọn vì đổi chỉ nhận tiền mặt thành nhận cả thẻ. Ghi nhãn chiến lược cho mệnh đề không khớp là mô tả phép biến đổi dữ kiện, không làm sai đáp án hoặc ba mệnh đề đúng."
+    },
+    {
+      "ma_muc": "D5",
+      "cau": 42,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu lệnh yêu cầu chọn thông tin KHÔNG khớp; ③ là đáp án chọn vì đổi sân trường thành đường trước trường. Ghi nhãn chiến lược cho mệnh đề không khớp là mô tả phép biến đổi dữ kiện, không làm sai đáp án hoặc ba mệnh đề đúng."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 44,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "모두 nằm trong mệnh đề đã hủy cả hai lớp, trái việc đăng ký tối thứ năm. Sai do nội dung đăng ký/hủy, không chỉ do từ tuyệt đối."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 49,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "“㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.” là câu lệnh chung của bài điền chỗ trống; trùng câu lệnh không chứng minh sao chép nội dung bài."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 51,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "“㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.” là câu lệnh chung của bài điền chỗ trống; trùng câu lệnh không chứng minh sao chép nội dung bài."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 52,
+      "quyet_dinh": "sửa",
+      "ly_do": "Gói chỉ ra 내용인지 thuộc mẫu xuất hiện đầu ở quyển 3. Đây là câu lệnh chứ không phải năng lực cần đo; chưa có căn cứ nội bộ để miễn trần ngữ pháp, nên bỏ cấu trúc nghi vấn lồng: “무엇에 대한 내용입니까? 알맞은 것을 고르십시오.” Giữ đoạn và phương án."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 53,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu bị đánh dấu chỉ là câu lệnh chung ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.; nội dung tìm tất không bị bằng chứng này xác định là sao chép."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 54,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "모두 ở phương án vứt hết tất trước khi giặt. Toàn bộ hành động này không có trong truyện và trái mục tiêu tìm tất, nên sai không phụ thuộc riêng 모두."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 55,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trùng câu lệnh điền chỗ trống là quy ước dạng bài; không thay câu lệnh chuẩn vì cảnh báo trùng này."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 60,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "모두 tổng hợp hai công dụng đã có: gợi nhớ biển và giữ giấy. Không phải khẳng định tuyệt đối không có căn cứ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 61,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Cảnh báo chỉ trích câu lệnh chung điền ㉠, không trích nội dung ghi chi tiêu; chấp nhận giữ câu lệnh."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 62,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "언제나 nằm ở lựa chọn có tiền dư, đối lập trực tiếp với 매달 돈이 부족해서. Sai do dữ kiện, không phải chỉ vì mức tuyệt đối."
+    },
+    {
+      "ma_muc": "B5",
+      "cau": 63,
+      "quyet_dinh": "sửa",
+      "ly_do": "Gói chỉ ra 썼는지 xuất hiện đầu ở quyển 3; không cần bắt học viên xử lý cấu trúc này để hiểu mục đích tin nhắn. Đổi riêng câu lệnh thành “이 글을 쓴 이유로 알맞은 것을 고르십시오.” Chưa khẳng định mọi cách dùng -는지 đều vượt A2, nhưng không bỏ qua cảnh báo trần của tài liệu dự án khi chưa có đối chiếu gỡ."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Câu bị đánh dấu là câu lệnh cố định của dạng điền chỗ trống; không phải nội dung hướng dẫn chào hàng xóm."
+    },
+    {
+      "ma_muc": "D6",
+      "cau": 66,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "모두 ở phương án tất cả biết mặt nhau; văn bản nói nhiều người không biết rõ mặt hàng xóm. Mâu thuẫn xác định được ngay trong đoạn."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 67,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Trùng câu lệnh điền chỗ trống không phải sao chép đoạn bản đồ. Chấp nhận riêng J3; vẫn yêu cầu xử lý lỗi A2 tự phát hiện ở câu này."
+    },
+    {
+      "ma_muc": "J3",
+      "cau": 69,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Đây là câu lệnh chung của dạng điền ㉠, không phải bằng chứng sao chép câu chuyện bốc số chỗ ngồi."
+    }
+  ],
+  "ket_luan": "không đạt",
+  "kiem_tung_cau": [
+    {
+      "cau": 1,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Hiểu câu hỏi trực tiếp và chọn thông tin nơi chốn, tồn tại hoặc thời hạn."
+      }
+    },
+    {
+      "cau": 2,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Hiểu câu hỏi trực tiếp và chọn thông tin nơi chốn, tồn tại hoặc thời hạn."
+      }
+    },
+    {
+      "cau": 3,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Hiểu câu hỏi trực tiếp và chọn thông tin nơi chốn, tồn tại hoặc thời hạn."
+      }
+    },
+    {
+      "cau": 4,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Hiểu câu hỏi trực tiếp và chọn thông tin nơi chốn, tồn tại hoặc thời hạn."
+      }
+    },
+    {
+      "cau": 5,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Đáp lời nhờ giúp và lời hẹn trong hội thoại thường ngày."
+      }
+    },
+    {
+      "cau": 6,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Đáp lời nhờ giúp và lời hẹn trong hội thoại thường ngày."
+      }
+    },
+    {
+      "cau": 7,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết nơi chốn theo dấu hiệu hoạt động thường ngày."
+      }
+    },
+    {
+      "cau": 8,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết nơi chốn theo dấu hiệu hoạt động thường ngày."
+      }
+    },
+    {
+      "cau": 9,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết nơi chốn theo dấu hiệu hoạt động thường ngày."
+      }
+    },
+    {
+      "cau": 10,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết nơi chốn theo dấu hiệu hoạt động thường ngày."
+      }
+    },
+    {
+      "cau": 11,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết chủ đề từ đặc điểm đồ vật hoặc thông tin quen thuộc."
+      }
+    },
+    {
+      "cau": 12,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết chủ đề từ đặc điểm đồ vật hoặc thông tin quen thuộc."
+      }
+    },
+    {
+      "cau": 13,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết chủ đề từ đặc điểm đồ vật hoặc thông tin quen thuộc."
+      }
+    },
+    {
+      "cau": 14,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết chủ đề từ đặc điểm đồ vật hoặc thông tin quen thuộc."
+      }
+    },
+    {
+      "cau": 15,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "đạt trên mô tả/lớp chữ",
+        "H7": "đạt trên mô tả/lớp chữ",
+        "H2": "đạt trên mô tả",
+        "H4": "đạt trên mô tả"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Ghép lời nói với mô tả tranh theo hành động, vật, số lượng và vị trí."
+      }
+    },
+    {
+      "cau": 16,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "đạt trên mô tả/lớp chữ",
+        "H7": "đạt trên mô tả/lớp chữ",
+        "H2": "đạt trên mô tả",
+        "H4": "đạt trên mô tả"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Ghép lời nói với mô tả tranh theo hành động, vật, số lượng và vị trí."
+      }
+    },
+    {
+      "cau": 17,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Theo dõi thông tin, thứ tự hành động và điều chỉnh lịch trong hội thoại."
+      }
+    },
+    {
+      "cau": 18,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Theo dõi thông tin, thứ tự hành động và điều chỉnh lịch trong hội thoại."
+      }
+    },
+    {
+      "cau": 19,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Theo dõi thông tin, thứ tự hành động và điều chỉnh lịch trong hội thoại."
+      }
+    },
+    {
+      "cau": 20,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Theo dõi thông tin, thứ tự hành động và điều chỉnh lịch trong hội thoại."
+      }
+    },
+    {
+      "cau": 21,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Theo dõi thông tin, thứ tự hành động và điều chỉnh lịch trong hội thoại."
+      }
+    },
+    {
+      "cau": 22,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu ý định hoặc suy nghĩ chính của người nói từ các lượt trao đổi."
+      }
+    },
+    {
+      "cau": 23,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu ý định hoặc suy nghĩ chính của người nói từ các lượt trao đổi."
+      }
+    },
+    {
+      "cau": 24,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu ý định hoặc suy nghĩ chính của người nói từ các lượt trao đổi."
+      }
+    },
+    {
+      "cau": 25,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu mục đích và điều kiện trong thông báo sinh hoạt."
+      }
+    },
+    {
+      "cau": 26,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu mục đích và điều kiện trong thông báo sinh hoạt."
+      }
+    },
+    {
+      "cau": 27,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu chủ đề và lịch hành động trong hội thoại thuê đồ."
+      }
+    },
+    {
+      "cau": 28,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu chủ đề và lịch hành động trong hội thoại thuê đồ."
+      }
+    },
+    {
+      "cau": 29,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu lý do giao dịch và điều kiện lớp học."
+      }
+    },
+    {
+      "cau": 30,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "đạt trên văn bản",
+        "G7": "đạt trên văn bản",
+        "F9": "đạt trên văn bản",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu lý do giao dịch và điều kiện lớp học."
+      }
+    },
+    {
+      "cau": 31,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết chủ đề từ mô tả ngắn về sinh hoạt."
+      }
+    },
+    {
+      "cau": 32,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết chủ đề từ mô tả ngắn về sinh hoạt."
+      }
+    },
+    {
+      "cau": 33,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Nhận biết chủ đề từ mô tả ngắn về sinh hoạt."
+      }
+    },
+    {
+      "cau": 34,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Chọn từ vựng phù hợp nghĩa và kết hợp từ trong câu đơn."
+      }
+    },
+    {
+      "cau": 35,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Chọn từ vựng phù hợp nghĩa và kết hợp từ trong câu đơn."
+      }
+    },
+    {
+      "cau": 36,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Chọn từ vựng phù hợp nghĩa và kết hợp từ trong câu đơn."
+      }
+    },
+    {
+      "cau": 37,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Chọn từ vựng phù hợp nghĩa và kết hợp từ trong câu đơn."
+      }
+    },
+    {
+      "cau": 38,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Chọn từ vựng phù hợp nghĩa và kết hợp từ trong câu đơn."
+      }
+    },
+    {
+      "cau": 39,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Chọn từ vựng phù hợp nghĩa và kết hợp từ trong câu đơn."
+      }
+    },
+    {
+      "cau": 40,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "đạt trên mô tả/lớp chữ",
+        "H7": "đạt trên mô tả/lớp chữ",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Đọc thông báo thực dụng để phát hiện dữ kiện không khớp."
+      }
+    },
+    {
+      "cau": 41,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "đạt trên mô tả/lớp chữ",
+        "H7": "đạt trên mô tả/lớp chữ",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Đọc thông báo thực dụng để phát hiện dữ kiện không khớp."
+      }
+    },
+    {
+      "cau": 42,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "đạt trên mô tả/lớp chữ",
+        "H7": "đạt trên mô tả/lớp chữ",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Đọc thông báo thực dụng để phát hiện dữ kiện không khớp."
+      }
+    },
+    {
+      "cau": 43,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Đọc đoạn ngắn để xác định lịch hoặc hành động khớp thông tin."
+      }
+    },
+    {
+      "cau": 44,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Đọc đoạn ngắn để xác định lịch hoặc hành động khớp thông tin."
+      }
+    },
+    {
+      "cau": 45,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A1",
+        "nang_luc": "Đọc đoạn ngắn để xác định lịch hoặc hành động khớp thông tin."
+      }
+    },
+    {
+      "cau": 46,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Khái quát ý chính và thói quen từ lý do và ví dụ."
+      }
+    },
+    {
+      "cau": 47,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Khái quát ý chính và thói quen từ lý do và ví dụ."
+      }
+    },
+    {
+      "cau": 48,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Khái quát ý chính và thói quen từ lý do và ví dụ."
+      }
+    },
+    {
+      "cau": 49,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu hành động trong đoạn kể và thông tin nguyên nhân."
+      }
+    },
+    {
+      "cau": 50,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu hành động trong đoạn kể và thông tin nguyên nhân."
+      }
+    },
+    {
+      "cau": 51,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu quan hệ cách làm–kết quả và chủ đề hướng dẫn."
+      }
+    },
+    {
+      "cau": 52,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "CẢNH BÁO: yêu cầu sửa riêng câu lệnh; xem quyet_dinh",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu quan hệ cách làm–kết quả và chủ đề hướng dẫn."
+      }
+    },
+    {
+      "cau": 53,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu quan hệ thực hiện–phát hiện và chi tiết đoạn kể."
+      }
+    },
+    {
+      "cau": 54,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu quan hệ thực hiện–phát hiện và chi tiết đoạn kể."
+      }
+    },
+    {
+      "cau": 55,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu điều kiện ánh sáng và lời hướng dẫn thực dụng."
+      }
+    },
+    {
+      "cau": 56,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu điều kiện ánh sáng và lời hướng dẫn thực dụng."
+      }
+    },
+    {
+      "cau": 57,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Sắp xếp đoạn kể theo tiền ngữ, thời gian và nguyên nhân–kết quả."
+      }
+    },
+    {
+      "cau": 58,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Sắp xếp đoạn kể theo tiền ngữ, thời gian và nguyên nhân–kết quả."
+      }
+    },
+    {
+      "cau": 59,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu liên kết hành động–kết quả và tổng hợp hai công dụng."
+      }
+    },
+    {
+      "cau": 60,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu liên kết hành động–kết quả và tổng hợp hai công dụng."
+      }
+    },
+    {
+      "cau": 61,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu quan hệ nguyên nhân–kết quả và chi tiết về chi tiêu."
+      }
+    },
+    {
+      "cau": 62,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu quan hệ nguyên nhân–kết quả và chi tiết về chi tiêu."
+      }
+    },
+    {
+      "cau": 63,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "CẢNH BÁO: yêu cầu sửa riêng câu lệnh; xem quyet_dinh",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "đạt trên mô tả/lớp chữ",
+        "H7": "đạt trên mô tả/lớp chữ",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu mục đích lời đề nghị và điều kiện trong tin nhắn gia đình."
+      }
+    },
+    {
+      "cau": 64,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "đạt trên mô tả/lớp chữ",
+        "H7": "đạt trên mô tả/lớp chữ",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu mục đích lời đề nghị và điều kiện trong tin nhắn gia đình."
+      }
+    },
+    {
+      "cau": 65,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu điều kiện–kết quả và khái quát lời khuyên giao tiếp."
+      }
+    },
+    {
+      "cau": 66,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu điều kiện–kết quả và khái quát lời khuyên giao tiếp."
+      }
+    },
+    {
+      "cau": 67,
+      "phan_quyet": {
+        "A2": "CHẶN: ① và ④ đều có cách đọc bảo vệ được; xem loi",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu chức năng bản đồ và điều kiện giúp người mới tìm đường."
+      }
+    },
+    {
+      "cau": 68,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "CHẶN: 지도에도 알려 주다; xem loi",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu chức năng bản đồ và điều kiện giúp người mới tìm đường."
+      }
+    },
+    {
+      "cau": 69,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu tương phản và suy ra tác dụng đổi chỗ ngồi."
+      }
+    },
+    {
+      "cau": 70,
+      "phan_quyet": {
+        "A2": "đạt",
+        "A5": "đạt",
+        "A8": "đạt",
+        "A10": "đạt",
+        "B5": "đạt",
+        "B7": "đạt",
+        "C1": "đạt",
+        "C4": "đạt",
+        "D7": "đạt",
+        "F1": "đạt",
+        "F2": "đạt",
+        "F3": "đạt",
+        "F4": "đạt",
+        "F6": "đạt",
+        "F7": "đạt",
+        "G3": "không áp dụng: câu đọc",
+        "G7": "không áp dụng: câu đọc",
+        "F9": "không áp dụng: không có lời đọc",
+        "F8": "không áp dụng: không có hình",
+        "H7": "không áp dụng: không có hình",
+        "H2": "không áp dụng: không chọn tranh",
+        "H4": "không áp dụng: không chọn tranh"
+      },
+      "C3": {
+        "cap": "A2",
+        "nang_luc": "Hiểu tương phản và suy ra tác dụng đổi chỗ ngồi."
+      }
+    }
+  ],
+  "ghi_chu_pham_vi": "Duyệt phiên bản ec6b47a4, đủ 70 câu. Đã ghi mu-A.md trước khi mở gói duyệt. A3 thuộc vai giải mù riêng, không nhận là đã thực hiện hoặc phán quyết thay vai đó. Các phán quyết đạt nghĩa là không phát hiện vi phạm trong nội dung đã đọc; hình và lời đọc chỉ kiểm trên mô tả/văn bản, chưa kiểm media thật. A4/A6/A9/D3/D5/E1/G9 hiệu chỉnh theo nhóm mềm; ghi chú A4 không chặn. C3 mô tả năng lực theo thao tác câu hỏi, không phải số đo thực nghiệm. Không đọc kết quả vai khác và không sửa đề."
+}

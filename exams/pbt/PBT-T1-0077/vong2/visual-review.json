@@ -1,0 +1,35 @@
+{
+  "exam": "PBT-T1-0077",
+  "reviewer": "/root/dieu_phoi_pbt_t1_0076_106c758a0330",
+  "reviewed_at": "2026-12-16T13:56:07.398362",
+  "images_reviewed": 12,
+  "pdf_pages_reviewed": {
+    "de-thi.pdf": 16,
+    "dap-an.pdf": 1,
+    "script-nghe.pdf": 4
+  },
+  "status": "passed",
+  "findings": "Đã tạo lại ba tranh kệ 15_2/3/4 đúng hai tầng; đã xem đủ mọi ảnh và mọi trang PDF cuối, chữ/hình không cắt hoặc chồng.",
+  "sha256": {
+    "ouput/Topik1/PBT-T1-0077/dap-an.pdf": "c2bd14802ed693eaf0a1c188f495cf6c22cbf6df3083ce50e10b2e44cc297e8d",
+    "ouput/Topik1/PBT-T1-0077/de-thi.pdf": "845eb7e10650dd7033300cab99b7f8aad04ef8ababca5656e1fde868331d2de8",
+    "ouput/Topik1/PBT-T1-0077/script-nghe.pdf": "d8bb5df609bc98077d02c93c65794f5a6d40497b52825101288abe7d6629f24b",
+    "ouput/Topik1/PBT-T1-0077/anh/15_1.png": "d7befcd1d0f1cf6daa7c3f1cce002ee8b41d8e39954dc850159e4b9fccb7cbcd",
+    "ouput/Topik1/PBT-T1-0077/anh/15_2.png": "a5eadcfc79c2d4bc8cad0bbf7a0a374a67563ecdcbafe9cfb79ab131cd505a4d",
+    "ouput/Topik1/PBT-T1-0077/anh/15_3.png": "b34a789358860e56b3822c4e74d94be61d7fe9fa38e29c0f99a7bc7cd4627d96",
+    "ouput/Topik1/PBT-T1-0077/anh/15_4.png": "76fe99c1ceee5f015ebc74fc2ea8dc4524d01214ac80bfae1ba13208825e6184",
+    "ouput/Topik1/PBT-T1-0077/anh/16_1.png": "e5134aea369e1110e0c65bc4527def44353e3d6d38add7c8f36f5313c3b0df49",
+    "ouput/Topik1/PBT-T1-0077/anh/16_2.png": "d8c21f5c3de45c27cd32ee4774088abc5c803ae3db0cac2c6ff019242354ee26",
+    "ouput/Topik1/PBT-T1-0077/anh/16_3.png": "e69e60a9e1c5534e5698ea054ae20809bfa927914fed77f51127b25266fcf73b",
+    "ouput/Topik1/PBT-T1-0077/anh/16_4.png": "79055dc5710c9e11a96f5751ddea8a3e3ebf8e3324a3c95a0630e5ce79cd18d3",
+    "ouput/Topik1/PBT-T1-0077/anh/40_info.png": "3668bcabd6eedc304c013cc695ce2ed980057851717a21b46cf894d1b83602b5",
+    "ouput/Topik1/PBT-T1-0077/anh/41_info.png": "2080d2586f7d95ff9732d48402fdf43756b79e0675a8c23eaa7559ff000caf82",
+    "ouput/Topik1/PBT-T1-0077/anh/42_info.png": "013cd0ae0565c788c48fe4c69a9dba8151085ebba2af5f7716a042fcdb75f974",
+    "ouput/Topik1/PBT-T1-0077/anh/63_info.png": "f15a2d6503d3ee850ccb381934016c9d0ad4f082441144821e97926a5f6b78ab"
+  },
+  "not_performed": [
+    "Nghe audio bằng tai",
+    "U2 bằng người",
+    "U3 dữ liệu thí sinh"
+  ]
+}

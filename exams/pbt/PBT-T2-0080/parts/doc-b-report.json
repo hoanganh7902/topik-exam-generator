@@ -1,0 +1,810 @@
+{
+  "part": "doc-b",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "time": "2026-12-16T07:17:06.455202+07:00",
+    "sha256": "1750339e2f517136cc646fd94488c54fe8bee646b0ce5b4c14850fc80767328d",
+    "so_cau": 25,
+    "diem": 50,
+    "nhom": 9,
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "part_check_groups": [
+      "80-81",
+      "82-85",
+      "86-88",
+      "89-92",
+      "93-95",
+      "96-97",
+      "98-99",
+      "100-101",
+      "102-104"
+    ],
+    "nhịp": "Mỗi nhóm được ghi rồi kiểm, sửa lỗi trước nhóm sau; các chỉnh sửa toàn phần sau đó đã kiểm lại final.",
+    "final": {
+      "command": "part-check PBT-T2-0080 doc-b --final",
+      "exit_code": 0,
+      "structure_errors": 0,
+      "structure_notes": 14,
+      "grammar_block": 0,
+      "grammar_warning": 0,
+      "mo_ho_errors": 0,
+      "J1_pairs": 0,
+      "J1_exams": 79,
+      "J1_parallel_exams": 1,
+      "J1_threshold": 0.45
+    },
+    "measurements": [
+      {
+        "n": 80,
+        "han": 15,
+        "sentences": 1,
+        "opt_mean": 23.75,
+        "low": 71.43,
+        "high": 14.29
+      },
+      {
+        "n": 81,
+        "han": 22,
+        "sentences": 1,
+        "opt_mean": 25.0,
+        "low": 54.55,
+        "high": 9.09
+      },
+      {
+        "n": 82,
+        "han": 128,
+        "sentences": 5,
+        "opt_mean": 12.0,
+        "low": 69.23,
+        "high": 2.56
+      },
+      {
+        "n": 83,
+        "han": 116,
+        "sentences": 5,
+        "opt_mean": 11.0,
+        "low": 57.14,
+        "high": 0.0
+      },
+      {
+        "n": 84,
+        "han": 138,
+        "sentences": 5,
+        "opt_mean": 11.0,
+        "low": 65.12,
+        "high": 4.65
+      },
+      {
+        "n": 85,
+        "han": 137,
+        "sentences": 6,
+        "opt_mean": 10.75,
+        "low": 67.5,
+        "high": 5.0
+      },
+      {
+        "n": 86,
+        "han": 146,
+        "sentences": 5,
+        "opt_mean": 21.25,
+        "low": 72.73,
+        "high": 1.82
+      },
+      {
+        "n": 87,
+        "han": 155,
+        "sentences": 5,
+        "opt_mean": 23.5,
+        "low": 62.75,
+        "high": 9.8
+      },
+      {
+        "n": 88,
+        "han": 164,
+        "sentences": 6,
+        "opt_mean": 23.75,
+        "low": 64.91,
+        "high": 12.28
+      },
+      {
+        "n": 89,
+        "han": 124,
+        "sentences": 4,
+        "opt_mean": 22.25,
+        "low": 64.29,
+        "high": 4.76
+      },
+      {
+        "n": 90,
+        "han": 178,
+        "sentences": 5,
+        "opt_mean": 24.0,
+        "low": 67.8,
+        "high": 3.39
+      },
+      {
+        "n": 91,
+        "han": 180,
+        "sentences": 5,
+        "opt_mean": 26.0,
+        "low": 62.5,
+        "high": 12.5
+      },
+      {
+        "n": 92,
+        "han": 158,
+        "sentences": 5,
+        "opt_mean": 26.25,
+        "low": 66.67,
+        "high": 5.56
+      },
+      {
+        "n": 93,
+        "han": 210,
+        "sentences": 7,
+        "opt_mean": 0.0,
+        "low": 65.22,
+        "high": 7.25
+      },
+      {
+        "n": 94,
+        "han": 179,
+        "sentences": 6,
+        "opt_mean": 0.0,
+        "low": 71.19,
+        "high": 6.78
+      },
+      {
+        "n": 95,
+        "han": 189,
+        "sentences": 7,
+        "opt_mean": 0.0,
+        "low": 59.68,
+        "high": 14.52
+      },
+      {
+        "n": 96,
+        "han": 453,
+        "sentences": 22,
+        "opt_mean": 4.0,
+        "low": 75.84,
+        "high": 5.37
+      },
+      {
+        "n": 97,
+        "han": 453,
+        "sentences": 22,
+        "opt_mean": 22.0,
+        "low": 75.84,
+        "high": 5.37
+      },
+      {
+        "n": 98,
+        "han": 276,
+        "sentences": 9,
+        "opt_mean": 15.5,
+        "low": 65.12,
+        "high": 2.33
+      },
+      {
+        "n": 99,
+        "han": 276,
+        "sentences": 9,
+        "opt_mean": 22.75,
+        "low": 65.12,
+        "high": 2.33
+      },
+      {
+        "n": 100,
+        "han": 317,
+        "sentences": 9,
+        "opt_mean": 21.0,
+        "low": 54.84,
+        "high": 6.45
+      },
+      {
+        "n": 101,
+        "han": 317,
+        "sentences": 9,
+        "opt_mean": 24.5,
+        "low": 54.84,
+        "high": 6.45
+      },
+      {
+        "n": 102,
+        "han": 340,
+        "sentences": 10,
+        "opt_mean": 24.0,
+        "low": 42.86,
+        "high": 9.18
+      },
+      {
+        "n": 103,
+        "han": 340,
+        "sentences": 10,
+        "opt_mean": 12.75,
+        "low": 42.86,
+        "high": 9.18
+      },
+      {
+        "n": 104,
+        "han": 340,
+        "sentences": 10,
+        "opt_mean": 25.0,
+        "low": 42.86,
+        "high": 9.18
+      }
+    ],
+    "measurement_method": "Kiwi native Python3.9, KEEP và chuẩn hóa từ ghép theo b5_check_structure; tỷ lệ trên token nội dung, gồm từ ngoài kho trong mẫu số. Chữ Hàn không tính khoảng trắng; câu chèn tính cả câu cho sẵn. Không suy cấp từ từ grade KRDICT.",
+    "frame": "25/25 đáp án, điểm và nhãn mức khó trong tiêu đề khớp khung; mọi độ dài đúng mục tiêu khung; câu102 mức dễ nhưng đoạn chung mức vừa theo khung.",
+    "option_note": "Câu96 bốn cảm xúc trung bình4 chữ; câu97=22; câu93-95 phương án ký hiệu, không đo chữ Hàn.",
+    "vocab_evidence": [
+      {
+        "machine_term": "정면",
+        "tu_tieng_Han": "정면",
+        "id": "31746",
+        "sense_id": "1",
+        "nghia_tieng_Han": "똑바로 마주 보이는 면.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chính diện",
+            "giai_nghia": "Mặt đối diện nhìn thẳng."
+          }
+        ],
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=31746",
+        "decision": "giữ",
+        "cau": [
+          87
+        ]
+      },
+      {
+        "machine_term": "가려지다",
+        "tu_tieng_Han": "가려지다",
+        "id": "15320",
+        "sense_id": "1",
+        "nghia_tieng_Han": "무엇이 사이에 가려서 보이지 않게 되다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bị che khuất, bị che lấp",
+            "giai_nghia": "Trở nên không thấy được do cái gì đó che ở giữa."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15320",
+        "decision": "giữ, nghĩa che khuất; loại đồng âm phân định16406",
+        "cau": [
+          91
+        ]
+      },
+      {
+        "machine_term": "추상",
+        "tu_tieng_Han": "추상",
+        "id": "86959",
+        "sense_id": "1",
+        "nghia_tieng_Han": "여러 가지 사물이나 개념에서 공통되는 특성이나 속성 등을 뽑아내어 파악하는 것.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự trừu tượng",
+            "giai_nghia": "Việc tìm ra và khám phá đặc tính hay tính chất chung từ một vài sự vật hay một vài khái niệm."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=86959",
+        "decision": "giữ căn tố; đối chiếu thêm 추상적80395 nghĩa2",
+        "cau": [
+          91
+        ]
+      },
+      {
+        "machine_term": "추상적",
+        "tu_tieng_Han": "추상적",
+        "id": "80395",
+        "sense_id": "2",
+        "nghia_tieng_Han": "구체적이지 않아 막연하고 일반적인.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "mang tính trừu tượng",
+            "giai_nghia": "Mơ hồ, chung chung và không cụ thể."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=80395",
+        "decision": "ánh xạ hình thức 추상적인",
+        "cau": [
+          91
+        ]
+      },
+      {
+        "machine_term": "돌출",
+        "tu_tieng_Han": "돌출",
+        "id": "48661",
+        "sense_id": "2",
+        "nghia_tieng_Han": "물체의 한 부분이 정상보다 바깥쪽으로 튀어나와 있음.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự lòi ra, sự chìa ra",
+            "giai_nghia": "Một phần của vật bị chĩa ra bên ngoài nhiều hơn so với bình thường."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48661",
+        "decision": "giữ, phần nhô ra; không dùng nghĩa1 đột xuất",
+        "cau": [
+          93
+        ]
+      },
+      {
+        "machine_term": "되돌아가다",
+        "tu_tieng_Han": "되돌아가다",
+        "id": "14923",
+        "sense_id": "1",
+        "nghia_tieng_Han": "원래 있던 곳으로 다시 돌아가다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "quay lại, trở về",
+            "giai_nghia": "Trở lại nơi vốn từng ở."
+          }
+        ],
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14923",
+        "decision": "giữ",
+        "cau": [
+          93
+        ]
+      },
+      {
+        "machine_term": "매끈",
+        "tu_tieng_Han": "매끈하다",
+        "id": "57479",
+        "sense_id": "1",
+        "nghia_tieng_Han": "울퉁불퉁하거나 거친 데가 없이 미끄럽고 보드랍다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bóng láng, mịn màng",
+            "giai_nghia": "Trơn nhẵn và mềm mại không có chỗ sần sùi hay gồ ghề."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57479",
+        "decision": "giữ; máy tách căn tố 매끈, không phải mục từ độc lập",
+        "cau": [
+          93
+        ]
+      },
+      {
+        "machine_term": "단서",
+        "tu_tieng_Han": "단서",
+        "id": "42202",
+        "sense_id": "1",
+        "nghia_tieng_Han": "문제를 해결하는 데 도움이 되는 사실.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chứng cớ",
+            "giai_nghia": "Sự thật có ích cho việc giải quyết vấn đề."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42202",
+        "decision": "giữ; loại đồng âm90599 về điều khoản",
+        "cau": [
+          94
+        ]
+      },
+      {
+        "machine_term": "대목",
+        "tu_tieng_Han": "대목",
+        "id": "62541",
+        "sense_id": "2",
+        "nghia_tieng_Han": "이야기, 글, 노래 등의 한 부분.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "Daemok; đoạn, khúc",
+            "giai_nghia": "Một phần của câu chuyện, bài viết, bài hát."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62541",
+        "decision": "giữ đoạn trong tác phẩm; không dùng nghĩa1 mùa bán hàng",
+        "cau": [
+          95
+        ]
+      },
+      {
+        "machine_term": "낡다",
+        "tu_tieng_Han": "낡다",
+        "id": "36846",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물건이 오래되어 허름하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "cũ",
+            "giai_nghia": "Đồ vật lâu ngày sờn."
+          }
+        ],
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+        "decision": "giữ đồ vật cũ; không dùng nghĩa2 lạc hậu",
+        "cau": [
+          96,
+          97
+        ]
+      },
+      {
+        "machine_term": "돌려보내다",
+        "tu_tieng_Han": "돌려보내다",
+        "id": "92526",
+        "sense_id": "1",
+        "nghia_tieng_Han": "사람이나 물건을 본래 있던 곳으로 도로 가게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "gửi về",
+            "giai_nghia": "Cho người hay đồ vật về lại nơi vốn có."
+          }
+        ],
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=92526",
+        "decision": "giữ, gửi trả hàng",
+        "cau": [
+          98,
+          99
+        ]
+      },
+      {
+        "machine_term": "상반",
+        "tu_tieng_Han": "상반되다",
+        "id": "61712",
+        "sense_id": "1",
+        "nghia_tieng_Han": "서로 반대가 되거나 어긋나게 되다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bị tương phản, bị trái ngược",
+            "giai_nghia": "Bị đối lập hay trở nên trái nhau."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61712",
+        "decision": "giữ; ánh xạ căn tố 상반 trong 상반된",
+        "cau": [
+          100,
+          101
+        ]
+      },
+      {
+        "machine_term": "버티다",
+        "tu_tieng_Han": "버티다",
+        "id": "14497",
+        "sense_id": "1",
+        "nghia_tieng_Han": "오래 참고 견디다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chịu đựng",
+            "giai_nghia": "Kiên trì và chịu đựng lâu dài."
+          }
+        ],
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497",
+        "decision": "giữ, duy trì/chịu đựng theo nghĩa chuyển",
+        "cau": [
+          102,
+          103,
+          104
+        ]
+      },
+      {
+        "machine_term": "철거",
+        "tu_tieng_Han": "철거",
+        "id": "77973",
+        "sense_id": "1",
+        "nghia_tieng_Han": "건물이나 시설을 무너뜨려서 없애거나 걷어치움.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự giải tỏa, sự giải phóng mặt bằng",
+            "giai_nghia": "Việc làm sụp đổ rồi xóa bỏ hay dẹp bỏ đi tòa nhà hay công trình."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77973",
+        "decision": "đã thay bằng 없애다 vì nằm trong phương án",
+        "cau": [
+          80
+        ]
+      },
+      {
+        "machine_term": "너비",
+        "tu_tieng_Han": "너비",
+        "id": "42368",
+        "sense_id": "1",
+        "nghia_tieng_Han": "평면이나 넓은 물체의 가로 길이.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bề rộng",
+            "giai_nghia": "Chiều ngang của vật thể rộng hay mặt phẳng."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42368",
+        "decision": "đã thay bằng 가로 길이",
+        "cau": [
+          87
+        ]
+      },
+      {
+        "machine_term": "잠자다",
+        "tu_tieng_Han": "잠자다",
+        "id": "57314",
+        "sense_id": "1",
+        "nghia_tieng_Han": "몸과 정신이 활동을 멈추고 한동안 쉬다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngủ",
+            "giai_nghia": "Cơ thể và tinh thần ngừng hoạt động và nghỉ ngơi trong một thời gian. "
+          }
+        ],
+        "krdict_grade": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57314",
+        "decision": "đã thay bằng 자다 trong phương án",
+        "cau": [
+          89
+        ]
+      },
+      {
+        "machine_term": "짚다",
+        "tu_tieng_Han": "짚다",
+        "id": "37048",
+        "sense_id": "3",
+        "nghia_tieng_Han": "여럿 중에 하나를 꼭 집어 가리키다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chỉ ra",
+            "giai_nghia": "Chọn ra một cái trong nhiều cái và chỉ ra."
+          }
+        ],
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37048",
+        "decision": "đã thay bằng 밝히다 trong phương án",
+        "cau": [
+          91
+        ]
+      },
+      {
+        "machine_term": "이곳",
+        "tu_tieng_Han": "이곳",
+        "id": "71130",
+        "sense_id": "2",
+        "nghia_tieng_Han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi này",
+            "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+          }
+        ],
+        "krdict_grade": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+        "decision": "đã thay bằng 항구",
+        "cau": [
+          96
+        ]
+      },
+      {
+        "machine_term": "멋쩍다",
+        "tu_tieng_Han": "멋쩍다",
+        "id": "54989",
+        "sense_id": "2",
+        "nghia_tieng_Han": "어색하고 쑥스럽다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngượng",
+            "giai_nghia": "Không tự nhiên và ngại ngùng."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54989",
+        "decision": "đã thay bằng 부끄럽다 trong phương án",
+        "cau": [
+          96
+        ]
+      },
+      {
+        "machine_term": "억울",
+        "tu_tieng_Han": "억울하다",
+        "id": "15095",
+        "sense_id": "1",
+        "nghia_tieng_Han": "잘못한 것도 없이 피해를 입어 속이 상하고 답답하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "uất ức, oan ức",
+            "giai_nghia": "Đau lòng và bực bội vì không có gì sai mà phải chịu thiệt hại."
+          }
+        ],
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15095",
+        "decision": "máy tách 억울; đã thay bằng 섭섭하다",
+        "cau": [
+          96
+        ]
+      },
+      {
+        "machine_term": "홀가분",
+        "tu_tieng_Han": "홀가분하다",
+        "id": "87285",
+        "sense_id": "1",
+        "nghia_tieng_Han": "신경이 쓰이거나 귀찮지 않고 가볍고 편안하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "thư thái, thảnh thơi, thoải mái",
+            "giai_nghia": "Không bận tâm hay phiền phức mà yên ổn nhẹ nhàng."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=87285",
+        "decision": "máy tách 홀가분; đã thay phương án",
+        "cau": [
+          96
+        ]
+      },
+      {
+        "machine_term": "후련",
+        "tu_tieng_Han": "후련하다",
+        "id": "88066",
+        "sense_id": "2",
+        "nghia_tieng_Han": "마음에 답답하게 맺혔던 것이 풀려 시원하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sảng khoái, thoải mái",
+            "giai_nghia": "Cái đang khúc mắc trong lòng một cách khó chịu được giải tỏa và thấy thoải mái."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=88066",
+        "decision": "máy tách 후련; đã thay phương án",
+        "cau": [
+          96
+        ]
+      },
+      {
+        "machine_term": "되풀이",
+        "tu_tieng_Han": "되풀이",
+        "id": "48236",
+        "sense_id": "1",
+        "nghia_tieng_Han": "같은 말이나 일을 자꾸 반복함. 또는 같은 일이 자꾸 일어남.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "(sự) lặp lại",
+            "giai_nghia": "Việc cứ lặp lại lời nói hay việc giống nhau. Hoặc cùng một việc cứ xảy ra."
+          }
+        ],
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48236",
+        "decision": "đã thay bằng 반복하다",
+        "cau": [
+          103
+        ]
+      },
+      {
+        "machine_term": "신인",
+        "tu_tieng_Han": "신인",
+        "id": "14071",
+        "sense_id": "1",
+        "nghia_tieng_Han": "어떤 분야에서 새롭게 등장해 활동을 시작한 사람.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nhân vật mới, người mới, gương mặt mới",
+            "giai_nghia": "Người mới bắt đầu hoạt động hoặc mới xuất hiện trong một lĩnh vực nào đó."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14071",
+        "decision": "đã bỏ khi rút đoạn",
+        "cau": [
+          95
+        ]
+      },
+      {
+        "machine_term": "산란",
+        "tu_tieng_Han": "산란",
+        "id": "91921",
+        "sense_id": "1",
+        "nghia_tieng_Han": "알을 낳음.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự đẻ trứng ",
+            "giai_nghia": "Việc sinh ra trứng. "
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91921",
+        "decision": "LOẠI: mục này nghĩa đẻ trứng, KHÔNG xác minh được nghĩa tán xạ trong kho",
+        "cau": [
+          93
+        ]
+      },
+      {
+        "machine_term": "분산",
+        "tu_tieng_Han": "분산",
+        "id": "60840",
+        "sense_id": "1",
+        "nghia_tieng_Han": "갈라져 흩어짐. 또는 그렇게 되게 함.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự phân tán",
+            "giai_nghia": "Sự phân chia rời rạc. Hoặc sự làm cho trở nên như vậy."
+          }
+        ],
+        "krdict_grade": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60840",
+        "decision": "dùng thay tên hiện tượng 산란; có trong kho vocab",
+        "cau": [
+          93
+        ]
+      }
+    ],
+    "vocab_unverified_retained": [],
+    "grammar": "Đã viết lại toàn bộ các mẫu từng bị cảnh báo; lần cuối0CHẶN/0CẢNH BÁO. Không sửa kho/chuẩn/script.",
+    "commands_final_four": "Giữ nguyên bốn dòng câu lệnh96-97/98-99/100-101/102-104; số thật42-50 chỉ trong dòng câu lệnh.",
+    "insertion": {
+      "c93": "③: đặt tên phân tán sau mô tả nhiều hướng, trước 이러한 분산; thử①②④ không hợp tiền ngữ/đối chiếu.",
+      "c94": "③: hai giả thuyết về địa hình/gió làm tiền ngữ cho 이 두 해석;①② chưa giới thiệu người quan sát;④ thiếu cặp hai giả thuyết trước đại từ.",
+      "c95": "②: diễn giải phần xóa là 방해 trước 이 방해;① thiếu thao tác xóa;③④ đại từ 방해 thiếu tiền ngữ. Đoạn là cảm nghĩ đánh giá 수필, không giải thích nghề đơn thuần."
+    },
+    "da_dung": "Đã đọc bảng; đáp án96 부끄럽다 không nằm danh sách42-43 đã dùng>=2. Không chạy b1_da_dung kiem vì có TemporaryDirectory trái lời giao không/tmp; runner J1 đã chạy."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "80": "Khôi phục ga tàu và ký ức cộng đồng",
+    "81": "Đại học mở phòng thí nghiệm chung cho doanh nghiệp nhỏ",
+    "82": "Hỏi lại bằng cách chỉ rõ phần hiểu/chưa hiểu",
+    "83": "Nhìn quá trình phán đoán sai để học",
+    "84": "Điều chỉnh tốc độ theo tính chất công việc",
+    "85": "Chừa thời gian im lặng để đối phương tìm lời",
+    "86": "Đồng hồ nước và dấu hiệu rò nước",
+    "87": "Góc chiếu gây méo hình, giới hạn sửa hình",
+    "88": "Khoảng cách nhìn và bố trí màu của tranh ghép",
+    "89": "Nhịp ăn ngủ giúp duy trì năng lực làm việc",
+    "90": "Từ chối trong phạm vi trách nhiệm để giữ tín nhiệm",
+    "91": "Nối ví dụ với khái niệm, không sa vào chuyện thú vị",
+    "92": "Giảm trở ngại bắt đầu bằng môi trường để giữ thói quen",
+    "93": "Tán xạ/phân tán âm thanh, khác hấp thụ và khác âm vang",
+    "94": "Hai giả thuyết định hướng chim di trú cần phép quan sát phân biệt",
+    "95": "Cảm nghĩ phê bình tác phẩm viết về biên tập viên",
+    "96-97": "Tiểu thuyết người làm bản đồ trở lại cảng, ngượng vì quá tự tin",
+    "98-99": "Thuận tiện hoàn trả hàng và trách nhiệm với lao động ẩn",
+    "100-101": "Thận trọng khi mẫu khảo sát chưa đủ, thu dữ liệu thêm",
+    "102-104": "Giảm gánh nặng báo nguy cơ để thay đổi tổ chức bền vững"
+  },
+  "limitations": [
+    "Đây là phần soạn; chưa có giải mù/duyệt bản ngữ độc lập, không tự nhận ĐẠT EVALS VÒNG1.",
+    "Không cấp mã, không agents/evals/media/upload/Telegram; không gộp master hay sửa chuẩn/script. Chỉ hai tệp phần trong dự án, ngoài scratch do runner quản lý.",
+    "Chưa kiểm trùng chủ đề toàn đề/toàn lô vì không đọc nội dung các phần khác; chỉ đối chiếu danh mục chủ đề trong giao việc.",
+    "Điều phối cần xem gần chủ đề:93 và nghe45-46 cùng âm học nhưng phân tán so với âm vang;94 và nghe37-38 cùng chim định hướng nhưng94 hỏi thiết kế quan sát phân biệt giả thuyết, không kết luận tín hiệu nào đúng;96-97 và nghe33-34 cùng bản đồ nhưng tiểu thuyết tâm trạng so với lịch sử bản đồ gió.",
+    "89 giữ sinh hoạt sinh lý,92 giảm trở ngại môi trường,102-104 cơ chế trách nhiệm tổ chức; cần kiểm cùng nghe49-50 ghi tiến độ và Viết54 lịch cố định.",
+    "Grade KRDICT chỉ sơ/trung/cao, không phải exactTOPIK1-6; căn tố 매끈/상반 được ghi ánh xạ mục từ tương ứng.",
+    "b1_da_dung kiem chưa chạy riêng vì tạo thư mục /tmp; J1 và bảng da-dung không thay hoàn toàn phép kiểm đó."
+  ]
+}

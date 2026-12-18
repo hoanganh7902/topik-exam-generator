@@ -1,0 +1,110 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "scope": "Chỉ ghi parts/viet.md và parts/viet-report.json trong đề; không sửa bản nháp tổng hoặc tệp phần khác.",
+    "frame": "4 câu tự luận, điểm 10/10/30/50, tổng 100. Khung không gán mức khó hoặc đáp án trắc nghiệm cho Viết nên không tự thêm.",
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0087 viet",
+    "per_group": [
+      {"range": "51-51", "exit_code": 0, "errors": 0, "notes": 0},
+      {"range": "52-52", "exit_code": 0, "errors": 0, "notes": 0},
+      {"range": "53-53", "exit_code": 0, "errors": 0, "notes": 0},
+      {"range": "54-54", "exit_code": 0, "errors": 0, "notes": 0}
+    ],
+    "final": {
+      "argument": "--final",
+      "exit_code": 0,
+      "structure_errors": 0,
+      "structure_notes": 0,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "grammar_notes": 0,
+      "j1_pairs": 0,
+      "j1_threshold": 0.45,
+      "other_exams": 86,
+      "other_exams_only_parts": 0
+    },
+    "samples": {
+      "51_52": "Mỗi chỗ trống có một câu mẫu và hai biến thể, không chép phần trước/sau chỗ trống.",
+      "53_characters": 223,
+      "54_characters": 616,
+      "count_method": "Lấy phần sau Đáp án mẫu: đến trước Lỗi thường gặp:, strip hai đầu, bỏ ngắt dòng và khoảng trắng liền ngắt dòng như b5_check_structure.py; tính cả dấu cách và dấu câu.",
+      "style": "53–54 là văn xuôi -ㄴ/는다, không tiêu đề, không gạch đầu dòng; 54 có bốn đoạn và trả lời cả ba gợi ý.",
+      "rubric": "Barem và mức A–F lấy PBT-standard.md mục 5; không tự thay tiêu chí."
+    },
+    "media_scripts": "51 có HÌNH D giao diện email, lớp chữ đầy đủ; 53 có HÌNH E cột nhóm, Chuỗi trước Số liệu, hai trục riêng, đủ ba khóa và hai năm. Nguyên nhân được đặt trong lớp chữ của chính HÌNH E để không mất khi dựng ảnh. Không tạo media.",
+    "self_solve": {
+      "51": "㉠ nhờ hỗ trợ phân loại bản đồ theo kích thước, nối được với 오셔서; ㉡ yêu cầu hồi âm tham gia trước thứ tư để chuẩn bị găng tay từ thứ năm. Không đòi một chuỗi chữ duy nhất cho câu tự luận.",
+      "52": "㉠ dự đoán nội dung chính từ đề mục; ㉡ đọc cả thân văn để hiểu chi tiết và căn cứ. Không kết luận đề mục thay thế toàn bộ văn bản.",
+      "53": "Mẫu khớp đủ sáu số 100/250, 200/300, 300/150 và hai nhóm nguyên nhân; không suy diễn dự báo hoặc ý kiến.",
+      "54": "Có lợi ích cho cả người lao động và doanh nghiệp, khó khăn phối hợp và ranh giới đời sống, giải pháp gắn với từng vấn đề; không đồng nhất làm việc từ xa với nghỉ ngơi."
+    },
+    "vocabulary": {
+      "runtime": "CPython 3.9.6 /usr/bin/python3, kiwipiepy từ .runtime/topik-macos-py39/lib",
+      "scope": "TOÀN VĂN từng câu gồm câu lệnh, văn bản, lớp chữ, mẫu, biến thể, lỗi thường gặp và Ý chính có tiếng Hàn; không chỉ các từ chuyên biệt.",
+      "method": "Kiwi.tokenize trên nguyên văn, giữ token có chữ Hàn và tag NNG/NP/VV/VA/VX/MAG/MM/XR như KEEP của kiểm cấu trúc; VV/VA/VX thêm 다, đối chiếu word trong vocab_final.tsv. Không loại số trước khi phân tích.",
+      "content_tokens": 571,
+      "per_question": {
+        "51": {"content_tokens": 105, "outside": []},
+        "52": {"content_tokens": 97, "outside": []},
+        "53": {"content_tokens": 115, "outside": []},
+        "54": {"content_tokens": 254, "outside": ["뒤섞이다", "일터", "통근"]}
+      },
+      "evidence": [
+        {
+          "word": "뒤섞이다", "id": "58037", "sense_id": "1", "question": 54,
+          "meaning_ko": "서로 다른 여러 가지가 같이 마구 섞이다.",
+          "meaning_vi": "bị trộn lẫn; nhiều cái khác nhau bị trộn lẫn vào nhau",
+          "krdict_grade": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58037",
+          "context": "업무와 생활이 뒤섞이면", "decision": "Giữ; mô tả ranh giới công việc và sinh hoạt bị trộn lẫn."
+        },
+        {
+          "word": "일터", "id": "73085", "sense_id": "1", "question": 54,
+          "meaning_ko": "일을 하는 곳.", "meaning_vi": "nơi làm việc; chỗ làm việc",
+          "krdict_grade": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73085",
+          "context": "일터를 사무실 밖으로 넓히는 변화", "decision": "Giữ; chỉ địa điểm làm việc, không hiểu là nghề nghiệp."
+        },
+        {
+          "word": "통근", "id": "85958", "sense_id": "1", "question": 54,
+          "meaning_ko": "집에서 직장에 일하러 다님.", "meaning_vi": "sự đi làm; việc đi lại từ nhà đến cơ quan để làm việc",
+          "krdict_grade": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=85958",
+          "context": "근로자의 통근 부담", "decision": "Giữ trong Ý chính; không nằm ở chỗ trống hay đáp án cần điền."
+        }
+      ],
+      "resolved_scan_findings": [
+        {"word": "정중", "tag": "XR", "question": 51, "lookup": "Không có mục từ đúng literal 정중 trong JSONL; không gán nghĩa từ một từ khác.", "decision": "Đã thay 정중하게 ở Ý chính bằng 예의를 갖추어; quét lại sạch câu 51."},
+        {"word": "자의", "question": 53, "lookup": "Đã tra cả 자의 id73146 nghĩa1 (ý chí của mình) và 자의 id73147 nghĩa1 (sự tự ý), đều nhãn 고급; không nghĩa nào khớp đơn vị ký tự.", "links": ["https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73146", "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73147"], "decision": "Dương tính giả do lần quét đầu xóa số khỏi 200~300자의. Chạy lại nguyên văn bằng Kiwi phân tích đúng đơn vị 자; không có mục từ 자의 ngoài kho trong bản cuối. Không sửa câu lệnh chuẩn."}
+      ],
+      "dictionary_source": "vocab/krdict_han_viet.jsonl; bảng dẫn chứng chỉ trích đúng từ+id+nghĩa+cấp+link, không lưu ví dụ.",
+      "unverified_retained_terms": [],
+      "grade_caveat": "Nhãn sơ/trung/cao KRDICT chỉ tham khảo, không suy thành exact TOPIK 1–6."
+    },
+    "corrections": ["Lần kiểm đầu câu51 từ chối vì fence mở có dấu cách cuối; đã sửa fence literal và kiểm lại thành công.", "Sau kiểm nhóm53, chuyển nguyên nhân vào lớp chữ trong HÌNH E, rồi chạy lại --final."]
+  },
+  "nghi_ngo_j1": {
+    "machine_pairs": [],
+    "manual_topic_boundaries": [
+      {"pair": "Viết51 / Nghe33–34", "reason": "Cùng danh từ bản đồ nhưng Viết là email huy động người phân loại theo kích thước, Nghe được phân lịch sử bản đồ mưa; khác nhiệm vụ, thông tin và kết quả."},
+      {"pair": "Viết51 / Đọc96–97", "reason": "Viết yêu cầu tham gia việc ở phòng tài liệu và hồi âm đúng hạn; Đọc được phân tiểu thuyết người vẽ bản đồ về làng cũ. Chỉ trùng bề mặt bản đồ."},
+      {"pair": "Viết52 / Đọc82–85", "reason": "Viết giải thích dự đoán nội dung bằng đề mục rồi đọc thân văn; các chủ đề Đọc được phân là thứ tự mô tả, học qua phản hồi, cân bằng tốc độ và im lặng. Không dùng lại lập luận của các chủ đề đó."}
+    ],
+    "scope": "Đối chiếu chủ đề bằng danh sách đã phân trong giao-viec/viet.md; không mở đề cũ hoặc reviewer. J1 bằng runner là kiểm tự động, không thay duyệt độc lập."
+  },
+  "chu_de": {
+    "51": "Email mời giúp sắp xếp bản đồ theo kích thước; xác nhận tham gia để chuẩn bị găng tay.",
+    "52": "Tác dụng đọc đề mục trước văn bản và giới hạn của đề mục.",
+    "53": "Số người tham gia ba khóa ảnh/nấu ăn/ngoại ngữ năm 2021–2026 và nguyên nhân tăng/giảm.",
+    "54": "Lợi ích, hạn chế và cách tổ chức làm việc từ xa."
+  },
+  "limitations": [
+    "Chỉ hoàn thành phần soạn Viết; chưa gộp bản nháp tổng, kiểm chủ đề toàn đề/lô hoặc ĐẠT EVALS VÒNG 1.",
+    "Chưa giải mù và duyệt bản ngữ; không tự tạo kết quả evals hoặc biên nhận model.",
+    "Không agents, media, upload, Telegram, cấp mã hoặc sửa script/chuẩn/quyền.",
+    "Không chạy b1_da_dung kiem riêng vì lời giao giới hạn runner part-check; đã đọc bảng da-dung, bảng không có mục Viết.",
+    "Một lệnh nhận diện schema từ điển ban đầu đã vô ý in cả dòng gồm ví dụ; các lần tra thực tế sau đó lọc đúng trường, không lưu hoặc dùng ví dụ trong nội dung/báo cáo.",
+    "Kiểm cấu trúc runner bỏ qua từ vựng Viết, nên bằng chứng từ vựng ở đây dựa trên lần quét Kiwi bổ sung nêu trên."
+  ]
+}

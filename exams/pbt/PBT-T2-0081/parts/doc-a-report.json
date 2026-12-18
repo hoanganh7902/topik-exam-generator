@@ -1,0 +1,619 @@
+{
+  "part": "doc-a",
+  "exam": "PBT-T2-0081",
+  "updated_at": "2026-12-16T07:47:20.077507+07:00",
+  "da_soan": {
+    "cau_phang": [
+      55,
+      79
+    ],
+    "cau_that": [
+      1,
+      25
+    ],
+    "so_cau": 25,
+    "diem": 50,
+    "so_hinh": 6,
+    "nhom": 10
+  },
+  "checks": {
+    "part_check_final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0081 doc-a --final",
+      "exit_code": 0,
+      "cau_truc_loi": 0,
+      "cau_truc_ghi_chu": 11,
+      "ngu_phap_chan": 0,
+      "ngu_phap_canh_bao": 0,
+      "mo_ho_loi_chac_chan": 0,
+      "j1_cap_nghi_ngo": 0,
+      "j1_so_de": 80,
+      "j1_de_dang_soan": 2
+    },
+    "nhip_kiem": "Da kiem truc tiep sau tung nhom 55-56,57-58,59-62,63-66,67-69,70-72,73-74,75-76,77-78,79; sua CHAN truoc nhom tiep.",
+    "do_luong": {
+      "runtime": "Python 3.9.6 native + kiwipiepy trong .runtime/topik-macos-py39/lib",
+      "cach_tinh": "Chu Han bang han_len; TB phuong an tren 4 lua chon. Ty le cap tinh token tu noi dung chung + noi dung cau + phuong an, KEEP cua b5_check_structure, chi mau so lemma tim thay kho; khong gan cap cho tu ngoai kho. Anh 59-64 khong bi rang buoc do dai chu cua doan; dong metadata co the duoc parser tinh vao stem.",
+      "tung_cau": [
+        {
+          "cau": 55,
+          "chu_han_noi_dung": 12,
+          "chu_han_phuong_an_tb": 3.0,
+          "cap_1_2_pct": 90.0,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "④"
+        },
+        {
+          "cau": 56,
+          "chu_han_noi_dung": 14,
+          "chu_han_phuong_an_tb": 3.0,
+          "cap_1_2_pct": 100.0,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "④"
+        },
+        {
+          "cau": 57,
+          "chu_han_noi_dung": 19,
+          "chu_han_phuong_an_tb": 4.5,
+          "cap_1_2_pct": 100.0,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "④"
+        },
+        {
+          "cau": 58,
+          "chu_han_noi_dung": 21,
+          "chu_han_phuong_an_tb": 7.0,
+          "cap_1_2_pct": 100.0,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "①"
+        },
+        {
+          "cau": 59,
+          "chu_han_noi_dung": 48,
+          "chu_han_phuong_an_tb": 3.25,
+          "cap_1_2_pct": 78.26,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "②"
+        },
+        {
+          "cau": 60,
+          "chu_han_noi_dung": 49,
+          "chu_han_phuong_an_tb": 2.0,
+          "cap_1_2_pct": 90.48,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "③"
+        },
+        {
+          "cau": 61,
+          "chu_han_noi_dung": 71,
+          "chu_han_phuong_an_tb": 3.75,
+          "cap_1_2_pct": 88.57,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "①"
+        },
+        {
+          "cau": 62,
+          "chu_han_noi_dung": 78,
+          "chu_han_phuong_an_tb": 4.0,
+          "cap_1_2_pct": 88.57,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "③"
+        },
+        {
+          "cau": 63,
+          "chu_han_noi_dung": 122,
+          "chu_han_phuong_an_tb": 15.75,
+          "cap_1_2_pct": 89.04,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "②"
+        },
+        {
+          "cau": 64,
+          "chu_han_noi_dung": 40,
+          "chu_han_phuong_an_tb": 20.75,
+          "cap_1_2_pct": 88.89,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "④"
+        },
+        {
+          "cau": 65,
+          "chu_han_noi_dung": 46,
+          "chu_han_phuong_an_tb": 18.5,
+          "cap_1_2_pct": 75.0,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "③"
+        },
+        {
+          "cau": 66,
+          "chu_han_noi_dung": 37,
+          "chu_han_phuong_an_tb": 18.5,
+          "cap_1_2_pct": 78.79,
+          "cap_5_6_pct": 15.15,
+          "dap_an": "④"
+        },
+        {
+          "cau": 67,
+          "chu_han_noi_dung": 114,
+          "chu_han_phuong_an_tb": 4.0,
+          "cap_1_2_pct": 73.17,
+          "cap_5_6_pct": 7.32,
+          "dap_an": "②"
+        },
+        {
+          "cau": 68,
+          "chu_han_noi_dung": 98,
+          "chu_han_phuong_an_tb": 4.0,
+          "cap_1_2_pct": 90.91,
+          "cap_5_6_pct": 2.27,
+          "dap_an": "④"
+        },
+        {
+          "cau": 69,
+          "chu_han_noi_dung": 114,
+          "chu_han_phuong_an_tb": 4.0,
+          "cap_1_2_pct": 85.71,
+          "cap_5_6_pct": 1.79,
+          "dap_an": "②"
+        },
+        {
+          "cau": 70,
+          "chu_han_noi_dung": 96,
+          "chu_han_phuong_an_tb": 12.5,
+          "cap_1_2_pct": 64.0,
+          "cap_5_6_pct": 2.0,
+          "dap_an": "③"
+        },
+        {
+          "cau": 71,
+          "chu_han_noi_dung": 115,
+          "chu_han_phuong_an_tb": 16.25,
+          "cap_1_2_pct": 77.59,
+          "cap_5_6_pct": 5.17,
+          "dap_an": "④"
+        },
+        {
+          "cau": 72,
+          "chu_han_noi_dung": 111,
+          "chu_han_phuong_an_tb": 16.0,
+          "cap_1_2_pct": 74.07,
+          "cap_5_6_pct": 3.7,
+          "dap_an": "②"
+        },
+        {
+          "cau": 73,
+          "chu_han_noi_dung": 158,
+          "chu_han_phuong_an_tb": 4.0,
+          "cap_1_2_pct": 73.58,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "①"
+        },
+        {
+          "cau": 74,
+          "chu_han_noi_dung": 158,
+          "chu_han_phuong_an_tb": 20.5,
+          "cap_1_2_pct": 74.68,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "②"
+        },
+        {
+          "cau": 75,
+          "chu_han_noi_dung": 153,
+          "chu_han_phuong_an_tb": 13.0,
+          "cap_1_2_pct": 72.46,
+          "cap_5_6_pct": 2.9,
+          "dap_an": "①"
+        },
+        {
+          "cau": 76,
+          "chu_han_noi_dung": 153,
+          "chu_han_phuong_an_tb": 19.0,
+          "cap_1_2_pct": 75.95,
+          "cap_5_6_pct": 3.8,
+          "dap_an": "②"
+        },
+        {
+          "cau": 77,
+          "chu_han_noi_dung": 321,
+          "chu_han_phuong_an_tb": 5.5,
+          "cap_1_2_pct": 80.83,
+          "cap_5_6_pct": 5.83,
+          "dap_an": "④"
+        },
+        {
+          "cau": 78,
+          "chu_han_noi_dung": 321,
+          "chu_han_phuong_an_tb": 17.5,
+          "cap_1_2_pct": 82.86,
+          "cap_5_6_pct": 5.0,
+          "dap_an": "③"
+        },
+        {
+          "cau": 79,
+          "chu_han_noi_dung": 22,
+          "chu_han_phuong_an_tb": 27.5,
+          "cap_1_2_pct": 61.54,
+          "cap_5_6_pct": 0.0,
+          "dap_an": "①"
+        }
+      ]
+    },
+    "canh_bao_da_xem": [
+      {
+        "cau": 63,
+        "ly_do": "122 chu la noi dung hinh thong bao, khong phai doan van. Dung muc vua theo khung, doi chieu 3 ngay va dieu kien mua."
+      },
+      {
+        "cau": 64,
+        "ly_do": "40 chu la nhan bang. Do kho vua do doi chieu 2 nhom/4 tieu chi, khong phu thuoc do dai nhan."
+      },
+      {
+        "cau": 75,
+        "ly_do": "Runner bao muc khung kho nhung khung.tsv goc la vua cho 75 va 76; giu 153 chu trong 144-158."
+      },
+      {
+        "cau": [
+          63,
+          64,
+          67,
+          69,
+          71,
+          73,
+          74,
+          79
+        ],
+        "ly_do": "8 lemma ngoai kho trong gioi han tung nhom, co dan chung dung word+id+nghia ben duoi; khong o phuong an."
+      }
+    ],
+    "tu_ngoai_kho": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "quy_tac": "Khong lay vi du; trinh do KRDICT chi tham khao, khong phai exact TOPIK 1-6.",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "꽃밭",
+          "id": "38241",
+          "nghia_id": "1",
+          "nghia_Han": "꽃이 많이 피어있거나 꽃을 심어 가꾸어 놓은 곳.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "cánh đồng hoa, vườn hoa",
+              "giai_nghia": "Nơi hoa nở nhiều hoặc nơi gieo trồng hoa."
+            }
+          ],
+          "trinh_do_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38241",
+          "xu_ly": "giu trong noi dung, khong trong phuong an"
+        },
+        {
+          "tu_tieng_Han": "늘이다",
+          "id": "63259",
+          "nghia_id": "1",
+          "nghia_Han": "어떤 것을 원래보다 더 길게 하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "kéo dài, kéo căng",
+              "giai_nghia": "Khiến cho cái gì đó dài hơn vốn có."
+            }
+          ],
+          "trinh_do_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63259",
+          "xu_ly": "giu trong noi dung, khong trong phuong an"
+        },
+        {
+          "tu_tieng_Han": "단단히",
+          "id": "42162",
+          "nghia_id": "3",
+          "nghia_Han": "느슨하지 않고 튼튼하게.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "một cách chặt chẽ, một cách chặt khít",
+              "giai_nghia": "Một cách không lỏng lẻo mà rắn chắc."
+            }
+          ],
+          "trinh_do_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42162",
+          "xu_ly": "giu trong noi dung, khong trong phuong an"
+        },
+        {
+          "tu_tieng_Han": "물통",
+          "id": "56148",
+          "nghia_id": "1",
+          "nghia_Han": "물을 담아 두는 통.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "bình nước",
+              "giai_nghia": "Bình đựng nước."
+            }
+          ],
+          "trinh_do_tham_khao": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56148",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "버려지다",
+          "id": "14495",
+          "nghia_id": "1",
+          "nghia_Han": "필요가 없어진 물건이 쓰이지 않거나 내던져지다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "bị vứt bỏ",
+              "giai_nghia": "Thứ không cần thiết không được dùng hoặc bị ném bỏ."
+            }
+          ],
+          "trinh_do_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14495",
+          "xu_ly": "giu trong noi dung, khong trong phuong an"
+        },
+        {
+          "tu_tieng_Han": "부시다",
+          "id": "59922",
+          "nghia_id": "1",
+          "nghia_Han": "빛이 밝거나 강하여 똑바로 보기 어렵다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "chói chang, chói lòa",
+              "giai_nghia": "Ánh sáng rực rỡ hoặc mạnh nên khó nhìn thẳng được."
+            }
+          ],
+          "trinh_do_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59922",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "새싹",
+          "id": "63356",
+          "nghia_id": "1",
+          "nghia_Han": "씨나 줄기 등에서 새로 나오는 잎.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "mầm, chồi, lộc",
+              "giai_nghia": "Lá mới nhú từ hạt hay thân. "
+            }
+          ],
+          "trinh_do_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63356",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "서운하다",
+          "id": "62892",
+          "nghia_id": "1",
+          "nghia_Han": "생각처럼 되지 않아 만족스럽지 못하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "tiếc rẻ, tiếc nuối ",
+              "giai_nghia": "Không được như suy nghĩ nên không thỏa mãn. "
+            }
+          ],
+          "trinh_do_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62892",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "쓰임",
+          "id": "600476",
+          "nghia_id": "1",
+          "nghia_Han": "재료나 도구, 수단이 실제로 사용되는 곳. 또는 그 용도.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sự sử dụng",
+              "giai_nghia": "Vật liệu, công cụ và phương tiện thực sự được sử dụng. Hoặc là mục đích sử dụng."
+            }
+          ],
+          "trinh_do_tham_khao": "없음",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "쓸모",
+          "id": "66472",
+          "nghia_id": "1",
+          "nghia_Han": "쓸 만한 가치.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "công dụng, giá trị",
+              "giai_nghia": "Giá trị đáng dùng."
+            }
+          ],
+          "trinh_do_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66472",
+          "xu_ly": "giu trong noi dung, khong trong phuong an"
+        },
+        {
+          "tu_tieng_Han": "앨범",
+          "id": "14284",
+          "nghia_id": "1",
+          "nghia_Han": "사진을 붙이거나 꽂아서 간직할 수 있게 만든 책.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "album, tập ảnh",
+              "giai_nghia": "Quyển được làm để có thể dán hay gắn hình ảnh vào và lưu giữ. "
+            }
+          ],
+          "trinh_do_tham_khao": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14284",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "억울하다",
+          "id": "15095",
+          "nghia_id": "1",
+          "nghia_Han": "잘못한 것도 없이 피해를 입어 속이 상하고 답답하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "uất ức, oan ức",
+              "giai_nghia": "Đau lòng và bực bội vì không có gì sai mà phải chịu thiệt hại."
+            }
+          ],
+          "trinh_do_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15095",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "이를테면",
+          "id": "72046",
+          "nghia_id": "2",
+          "nghia_Han": "예를 들어 말하자면.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "thí dụ như, ví dụ như",
+              "giai_nghia": "Lấy ví dụ mà nói thì.. "
+            }
+          ],
+          "trinh_do_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72046",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "인화",
+          "id": "72280",
+          "nghia_id": "1",
+          "nghia_Han": "사진기로 찍은 필름을 인화지에 비추어 사진이 나타나게 하는 일. 또는 그 사진.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sự in ảnh, sự rửa ảnh, ảnh in, ảnh rửa",
+              "giai_nghia": "Việc rọi phim chụp bằng máy ảnh trên giấy in ảnh và làm cho ảnh hiện ra. Hoặc tấm ảnh như vậy."
+            }
+          ],
+          "trinh_do_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72280",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "잠자다",
+          "id": "57314",
+          "nghia_id": "1",
+          "nghia_Han": "몸과 정신이 활동을 멈추고 한동안 쉬다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "ngủ",
+              "giai_nghia": "Cơ thể và tinh thần ngừng hoạt động và nghỉ ngơi trong một thời gian. "
+            }
+          ],
+          "trinh_do_tham_khao": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57314",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "찻잔",
+          "id": "71798",
+          "nghia_id": "1",
+          "nghia_Han": "차를 따라 마시는 잔.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "tách trà, chén trà",
+              "giai_nghia": "Tách để rót trà vào và uống."
+            }
+          ],
+          "trinh_do_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71798",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        },
+        {
+          "tu_tieng_Han": "캠핑",
+          "id": "83129",
+          "nghia_id": "1",
+          "nghia_Han": "산이나 들 또는 바닷가 등에서 텐트를 치고 생활함. 또는 그런 생활.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sự cắm trại",
+              "giai_nghia": " Việc dựng lều, trại và sinh hoạt tạm thời ở bờ biển, núi hay cánh đồng. Hoặc sinh hoạt như thế."
+            }
+          ],
+          "trinh_do_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83129",
+          "xu_ly": "giu trong noi dung, khong trong phuong an"
+        },
+        {
+          "tu_tieng_Han": "커튼",
+          "id": "72166",
+          "nghia_id": "1",
+          "nghia_Han": "창이나 문을 가릴 수 있도록 그 위에 매달아 길게 늘어뜨린 천.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "rèm ",
+              "giai_nghia": "Miếng vải được treo dài từ trên xuống nhằm che cửa sổ hay cửa ra vào."
+            }
+          ],
+          "trinh_do_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72166",
+          "xu_ly": "giu trong noi dung, khong trong phuong an"
+        },
+        {
+          "tu_tieng_Han": "효모",
+          "id": "600805",
+          "nghia_id": "1",
+          "nghia_Han": "식품을 만들 때 발효와 부풀리기에 이용되는 균의 한 종류.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "men",
+              "giai_nghia": "Một loại vi khuẩn được sử dụng để lên men và thổi phồng khi làm thực phẩm."
+            }
+          ],
+          "trinh_do_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600805",
+          "xu_ly": "giu trong noi dung, khong trong phuong an"
+        },
+        {
+          "tu_tieng_Han": "후련하다",
+          "id": "88066",
+          "nghia_id": "2",
+          "nghia_Han": "마음에 답답하게 맺혔던 것이 풀려 시원하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sảng khoái, thoải mái",
+              "giai_nghia": "Cái đang khúc mắc trong lòng một cách khó chịu được giải tỏa và thấy thoải mái."
+            }
+          ],
+          "trinh_do_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=88066",
+          "xu_ly": "da thay, khong con trong noi dung thi"
+        }
+      ],
+      "anh_xa_can_to": {
+        "서운": "서운하다/62892/1",
+        "억울": "억울하다/15095/1",
+        "후련": "후련하다/88066/2"
+      },
+      "khong_tim_thay": [
+        {
+          "tu": "반쯤",
+          "xu_ly": "Da tra khong co muc tu exact trong kho KRDICT, da thay bang 반 정도; khong gan cap."
+        }
+      ],
+      "chua_xac_minh_trong_ban_cuoi": []
+    },
+    "thu_dap_an_sap_xep": "Da thu du 4 phuong an moi cau 67-69. Chuoi khoa: tay nam long -> oc long -> siet -> chac; y dinh duong cong -> day -> xep anh -> dan; khe rem -> sang lam thuc -> treo vai rong -> het sang. Nhan (가)-(나) dung parser, khong dung nhan tran.",
+    "draft_sha256": "6817115c1b005ea0b693ad9965a996e49f0a23b1f3a85ad250cd08b811fdf2fe",
+    "khung_tieu_de": "25/25 cau khop diem, muc kho va dap an theo runner; cau lien tuc 55-79"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "nhuong bo di nhanh van khong kip tau",
+    "56": "muc dich mua ve xem phim",
+    "57": "nguyen nhan hai nguoi trong nhu anh em",
+    "58": "khoi dau mang giay moi",
+    "59": "ban chai lam sach thau kinh",
+    "60": "binh giu nhiet",
+    "61": "gia thue may chieu",
+    "62": "so hoa ky vat",
+    "63": "lich cham bon cay",
+    "64": "lua chon dung cu cam trai",
+    "65": "lop lam xa phong",
+    "66": "tram nghi ven song",
+    "67": "gan chac tay nam ngan keo",
+    "68": "xep anh theo duong cong",
+    "69": "treo rem du rong de chan sang",
+    "70": "lo tren vo hat dan nuoc va khi",
+    "71": "nhiet do va len men banh",
+    "72": "ket hop mat va mieng nhan biet bieu cam",
+    "73-74": "tim hieu dac tinh bot giay truoc chon hinh",
+    "75-76": "quan sat canh treo tren cay sau gio",
+    "77-78": "nguoi lam dan giai toa lo au ve cay dan dau tien",
+    "79": "hoi thi tim cong dung tre bo di"
+  },
+  "limitations": [
+    "Chi la ban soan phan: chua gop, chua giai mu/duyet doc lap/evals vong 1, chua tao media/PDF/upload/Telegram.",
+    "Khong chay rieng b1_da_dung kiem vi script dung TemporaryDirectory trai loi giao khong /tmp; da doc da-dung.md va chay J1 qua runner.",
+    "Can dieu phoi kiem trung chu de toan de/lo:73 giay vat lieu khac nghe43 nghe lam giay do;75 canh gay sau gio khac nghe37 cay doi huong;71 len men khac nghe41 nhiet do tac dong go. Chua doc cac phan khac, chi doi chieu danh sach chu de trong loi giao.",
+    "May mo_ho khong xac dinh tinh duy nhat ve nghia; can giai mu doc lap."
+  ]
+}

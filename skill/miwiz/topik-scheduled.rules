@@ -1,9 +1,9 @@
 # Authorized by the user for all TOPIK scheduled runs in this project.
 # The runner validates exam IDs and builds fixed status messages; no arbitrary shell/body.
 prefix_rule(
-    pattern = ["/usr/bin/python3", "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py", ["doctor", "media", "publish", "verify", "notify", "part-check", "agents", "agent-task", "agent-dispatch", "check", "scripts", "grammar", "extra", "similar", "topics", "review-pack", "audit", "evals", "test", "deck-thumbnails", "lesson-prices"]],
+    pattern = ["/usr/bin/python3", "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py", ["doctor", "media", "publish", "verify", "notify", "part-check", "agents", "agent-task", "agent-dispatch", "check", "scripts", "grammar", "extra", "similar", "topics", "review-pack", "audit", "evals", "test", "deck-thumbnails", "lesson-prices", "quota", "vong", "ap-dung-sua", "session-init", "session-state", "token-report"]],
     decision = "allow",
-    justification = "User-authorized TOPIK generation/public Miwiz upload and status-only Telegram notifications for scheduled runs in this project. Includes the runner's fixed local check/evals/agent-payload subcommands (they run fixed scripts with validated exam/run IDs); telegram-status is not included.",
+    justification = "User-authorized TOPIK generation/public Miwiz upload and status-only Telegram notifications for scheduled runs in this project. Includes fixed local check/evals/agent-payload/checkpoint subcommands (they run fixed scripts with validated IDs); telegram-status is not included.",
     match = [
         "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py doctor",
         "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py publish PBT-T1-0055",
@@ -13,6 +13,13 @@ prefix_rule(
         "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py evals chuan-bi PBT-T2-0074",
         "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py agent-task t2_20261215T0600VN PBT-T2-0074 giai-mu",
         "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py check PBT-T2-0074 --cau 1-4",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py quota 2",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py vong truoc PBT-T1-0081",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py ap-dung-sua PBT-T1-0081",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py agent-task t2_20261218T0600VN PBT-T2-0089 soan --tat-ca-phan",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py session-init manual-t1-YYYYMMDD-HHMM PBT-T1-XXXX",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py session-state manual-t1-YYYYMMDD-HHMM",
+        "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py token-report manual-t1-YYYYMMDD-HHMM",
     ],
     not_match = [
         "/usr/bin/python3 -c print(1)",

@@ -1,0 +1,744 @@
+{
+  "part": "nghe-b",
+  "exam": "PBT-T2-0082",
+  "da_soan": {
+    "cau": "31–50",
+    "so_cau": 20,
+    "diem": 40,
+    "nhom": 10,
+    "VOICE": 10,
+    "HINH": 0,
+    "file": "exams/pbt/PBT-T2-0082/parts/nghe-b.md"
+  },
+  "checks": {
+    "runner": "Gọi trực tiếp /usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0082 nghe-b",
+    "tung_nhom": [
+      {
+        "cau": "31-32",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "33-34",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "35-36",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "37-38",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "39-40",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "41-42",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "43-44",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "45-46",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "47-48",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "49-50",
+        "exit_code_sau_sua": 0
+      }
+    ],
+    "final": {
+      "exit_code": 0,
+      "cau_truc_loi": 0,
+      "cau_truc_ghi_chu": 10,
+      "ghi_chu": "8 lemma ngoài kho trong 5 đoạn, báo lặp ở cả hai câu dùng chung.",
+      "ngu_phap_CHAN": 0,
+      "ngu_phap_CANH_BAO": 0,
+      "J1_pairs": 0,
+      "J1_threshold": 0.45,
+      "so_de_doi_chieu": 81,
+      "de_dang_soan_song_song": 3,
+      "last_verified_at": "2026-12-16T01:14:11.588782+00:00"
+    },
+    "do_bo_sung": {
+      "method": "Kiwi native Python3.9, KEEP/ghép danh từ/lemma và kho của b5_check_structure. Mẫu số gồm mọi token nội dung kể cả ngoài kho. Đo theo token, không theo type.",
+      "header_matches_frame": 20,
+      "phuong_an_ngoai_kho": 0,
+      "moi_nhom_dung_so_luot_thoai": true,
+      "tu_giai": "Đã thử bốn phương án theo lời nghe; ghi lý do sai từng phương án, cần giải mù độc lập tiếp.",
+      "metrics": [
+        {
+          "group": "31-32",
+          "han": 240,
+          "turns": 4,
+          "tokens": 69,
+          "lv12_pct": 75.36,
+          "lv56_pct": 8.7,
+          "unknown": [],
+          "options_mean": [
+            19.25,
+            20.5
+          ],
+          "target_han": [
+            235,
+            251
+          ],
+          "vocab12_target_pct": [
+            45,
+            77
+          ],
+          "vocab56_max_pct": 25,
+          "options_mean_target": [
+            12.8,
+            22.8
+          ],
+          "passed": true
+        },
+        {
+          "group": "33-34",
+          "han": 278,
+          "turns": 1,
+          "tokens": 89,
+          "lv12_pct": 80.9,
+          "lv56_pct": 2.25,
+          "unknown": [],
+          "options_mean": [
+            13.0,
+            18.0
+          ],
+          "target_han": [
+            249,
+            283
+          ],
+          "vocab12_target_pct": [
+            52,
+            82
+          ],
+          "vocab56_max_pct": 14,
+          "options_mean_target": [
+            8.2,
+            20.2
+          ],
+          "passed": true
+        },
+        {
+          "group": "35-36",
+          "han": 230,
+          "turns": 1,
+          "tokens": 68,
+          "lv12_pct": 67.65,
+          "lv56_pct": 8.82,
+          "unknown": [],
+          "options_mean": [
+            18.0,
+            17.0
+          ],
+          "target_han": [
+            209,
+            236
+          ],
+          "vocab12_target_pct": [
+            50,
+            68
+          ],
+          "vocab56_max_pct": 11,
+          "options_mean_target": [
+            13,
+            22.8
+          ],
+          "passed": true
+        },
+        {
+          "group": "37-38",
+          "han": 255,
+          "turns": 2,
+          "tokens": 76,
+          "lv12_pct": 60.53,
+          "lv56_pct": 6.58,
+          "unknown": [
+            "단서",
+            "헤엄치다"
+          ],
+          "options_mean": [
+            21.75,
+            22.0
+          ],
+          "target_han": [
+            244,
+            268
+          ],
+          "vocab12_target_pct": [
+            50,
+            66
+          ],
+          "vocab56_max_pct": 17,
+          "options_mean_target": [
+            17.2,
+            22.2
+          ],
+          "passed": true
+        },
+        {
+          "group": "39-40",
+          "han": 277,
+          "turns": 2,
+          "tokens": 84,
+          "lv12_pct": 60.71,
+          "lv56_pct": 7.14,
+          "unknown": [
+            "발상"
+          ],
+          "options_mean": [
+            18.5,
+            22.0
+          ],
+          "target_han": [
+            263,
+            283
+          ],
+          "vocab12_target_pct": [
+            42,
+            62
+          ],
+          "vocab56_max_pct": 20,
+          "options_mean_target": [
+            14.2,
+            23
+          ],
+          "passed": true
+        },
+        {
+          "group": "41-42",
+          "han": 229,
+          "turns": 1,
+          "tokens": 69,
+          "lv12_pct": 62.32,
+          "lv56_pct": 4.35,
+          "unknown": [
+            "튕기다",
+            "팽팽하다"
+          ],
+          "options_mean": [
+            20.25,
+            19.25
+          ],
+          "target_han": [
+            224,
+            247
+          ],
+          "vocab12_target_pct": [
+            52,
+            65
+          ],
+          "vocab56_max_pct": 19,
+          "options_mean_target": [
+            15,
+            21.2
+          ],
+          "passed": true
+        },
+        {
+          "group": "43-44",
+          "han": 241,
+          "turns": 1,
+          "tokens": 77,
+          "lv12_pct": 58.44,
+          "lv56_pct": 9.09,
+          "unknown": [
+            "엮다"
+          ],
+          "options_mean": [
+            16.25,
+            17.0
+          ],
+          "target_han": [
+            239,
+            257
+          ],
+          "vocab12_target_pct": [
+            46,
+            59
+          ],
+          "vocab56_max_pct": 24,
+          "options_mean_target": [
+            8.8,
+            23.2
+          ],
+          "passed": true
+        },
+        {
+          "group": "45-46",
+          "han": 303,
+          "turns": 1,
+          "tokens": 96,
+          "lv12_pct": 65.62,
+          "lv56_pct": 6.25,
+          "unknown": [
+            "나무토막",
+            "압력"
+          ],
+          "options_mean": [
+            19.0,
+            20.0
+          ],
+          "target_han": [
+            275,
+            303
+          ],
+          "vocab12_target_pct": [
+            38,
+            66
+          ],
+          "vocab56_max_pct": 19,
+          "options_mean_target": [
+            14.2,
+            20.8
+          ],
+          "passed": true
+        },
+        {
+          "group": "47-48",
+          "han": 276,
+          "turns": 2,
+          "tokens": 88,
+          "lv12_pct": 62.5,
+          "lv56_pct": 6.82,
+          "unknown": [],
+          "options_mean": [
+            20.25,
+            19.75
+          ],
+          "target_han": [
+            259,
+            290
+          ],
+          "vocab12_target_pct": [
+            48,
+            64
+          ],
+          "vocab56_max_pct": 21,
+          "options_mean_target": [
+            15.2,
+            20.8
+          ],
+          "passed": true
+        },
+        {
+          "group": "49-50",
+          "han": 280,
+          "turns": 1,
+          "tokens": 81,
+          "lv12_pct": 56.79,
+          "lv56_pct": 11.11,
+          "unknown": [],
+          "options_mean": [
+            18.75,
+            19.5
+          ],
+          "target_han": [
+            261,
+            284
+          ],
+          "vocab12_target_pct": [
+            41,
+            60
+          ],
+          "vocab56_max_pct": 22,
+          "options_mean_target": [
+            15.8,
+            20
+          ],
+          "passed": true
+        }
+      ],
+      "distractor_counts": {
+        "D": {
+          "D2": 1,
+          "D5": 3,
+          "D4": 3,
+          "D3": 2
+        },
+        "K": {
+          "K2": 2,
+          "K1": 4,
+          "K5": 4,
+          "K4": 2
+        },
+        "B": {
+          "B1": 2,
+          "B4": 1,
+          "B2": 2,
+          "B3": 1
+        },
+        "C": {
+          "C6": 4,
+          "C8": 3,
+          "C3": 8,
+          "C5": 5,
+          "C2": 1,
+          "C7": 5,
+          "C1": 1
+        },
+        "E": {
+          "E1": 1,
+          "E5": 1,
+          "E4": 1
+        },
+        "N": {
+          "N4": 2,
+          "N5": 1
+        }
+      },
+      "distractor_35pct_pass": true
+    },
+    "tu_ngoai_kho": {
+      "source": "vocab/krdict_han_viet.jsonl",
+      "lookup": "Đối chiếu word+id+nghĩa; chỉ dùng mục từ/nghĩa/cấp/link.",
+      "note": "Lần xem schema đầu bằng head vô ý hiện ví dụ mục 가; không dùng/lưu ví dụ vào đề/báo cáo. Các lần tra sau lọc trường.",
+      "retained_count": 8,
+      "retained_unverified": [],
+      "exactTOPIK_claim": false,
+      "grade_note": "KRDICT sơ/trung/cao chỉ tham khảo, không quy thành exactTOPIK1–6.",
+      "evidence": [
+        {
+          "tu_tieng_Han": "재촉",
+          "id": "74364",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự thúc giục, sự hối thúc, sự giục giã",
+              "giai_nghia": "Việc liên tục yêu cầu làm nhanh việc nào đó. "
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74364",
+          "xu_ly": "Đã loại khỏi bản cuối"
+        },
+        {
+          "tu_tieng_Han": "개회",
+          "id": "22393",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự khai mạc, sự khai hội ",
+              "giai_nghia": "Việc bắt đầu của một hội nghị hay bắt đầu buổi họp chính thức.  "
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=22393",
+          "xu_ly": "Đã loại khỏi bản cuối"
+        },
+        {
+          "tu_tieng_Han": "출품",
+          "id": "79061",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự trưng bày, sự đưa ra triển lãm",
+              "giai_nghia": "Việc đưa tác phẩm hay vật phẩm ra hội chợ triển lãm..."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79061",
+          "xu_ly": "Đã loại khỏi bản cuối"
+        },
+        {
+          "tu_tieng_Han": "시력",
+          "id": "65996",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thị lực",
+              "giai_nghia": "Khả năng nhìn thấy sự vật của mắt."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65996",
+          "xu_ly": "Đã loại khỏi bản cuối"
+        },
+        {
+          "tu_tieng_Han": "단서",
+          "id": "42202",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "chứng cớ",
+              "giai_nghia": "Sự thật có ích cho việc giải quyết vấn đề."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=42202",
+          "xu_ly": "Giữ trong VOICE, không trong phương án"
+        },
+        {
+          "tu_tieng_Han": "헤엄치다",
+          "id": "86984",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bơi, bơi lội, lặn ngụp",
+              "giai_nghia": "Các động vật như người hoặc cá di chuyển chân tay hay các bộ phận như vây để tiến lên trong nước."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=86984",
+          "xu_ly": "Giữ trong VOICE, không trong phương án"
+        },
+        {
+          "tu_tieng_Han": "튕기다",
+          "id": "82409",
+          "nghia_id": "4",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "gẩy, kéo",
+              "giai_nghia": "Kéo dây của nhạc cụ có dây rồi thả ra làm phát ra tiếng."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=82409",
+          "xu_ly": "Giữ trong VOICE, không trong phương án"
+        },
+        {
+          "tu_tieng_Han": "팽팽하다",
+          "id": "81077",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "căng",
+              "giai_nghia": "Vật thể không dài ra và duỗi mở thẳng ra một cách đầy sức lực."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=81077",
+          "xu_ly": "Giữ trong VOICE, không trong phương án"
+        },
+        {
+          "tu_tieng_Han": "엮다",
+          "id": "67622",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "kết, bện, đan",
+              "giai_nghia": "Buộc nhiều sợi chỉ hoặc dây vào rồi làm thành cái gì đó."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=67622",
+          "xu_ly": "Giữ trong VOICE, không trong phương án"
+        },
+        {
+          "tu_tieng_Han": "나무토막",
+          "id": "17929",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "khúc gỗ, khúc cây",
+              "giai_nghia": "Phần gỗ được chặt ra hay bị gãy thành một khối ngắn."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=17929",
+          "xu_ly": "Giữ trong VOICE, không trong phương án"
+        },
+        {
+          "tu_tieng_Han": "압력",
+          "id": "16159",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "áp lực",
+              "giai_nghia": "Lực ép xuống."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16159",
+          "xu_ly": "Giữ trong VOICE, không trong phương án"
+        },
+        {
+          "tu_tieng_Han": "학설",
+          "id": "83826",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "học thuyết",
+              "giai_nghia": "Lý thuyết đưa ra và chủ trương về vấn đề mang tính học thuật."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=83826",
+          "xu_ly": "Đã loại khỏi bản cuối"
+        },
+        {
+          "tu_tieng_Han": "눌리다",
+          "id": "41669",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bị đè, bị ép",
+              "giai_nghia": "Trọng lượng hoặc sức nặng của cái khác được gia tăng."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=41669",
+          "xu_ly": "Đã loại khỏi bản cuối"
+        },
+        {
+          "tu_tieng_Han": "반박",
+          "id": "57591",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự phản bác",
+              "giai_nghia": " Việc nói phản đối với chủ trương hay ý kiến nào đó."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57591",
+          "xu_ly": "Đã loại khỏi bản cuối"
+        },
+        {
+          "tu_tieng_Han": "발상",
+          "id": "56855",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự phát tưởng, sự nghĩ ra, ý tưởng ",
+              "giai_nghia": "Việc nghĩ ra một ý tưởng nào đó. Hay suy nghĩ có được do làm như thế."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=56855",
+          "xu_ly": "Giữ trong VOICE, không trong phương án"
+        },
+        {
+          "tu_tieng_Han": "상반되다",
+          "id": "61712",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bị tương phản, bị trái ngược",
+              "giai_nghia": "Bị đối lập hay trở nên trái nhau."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61712",
+          "xu_ly": "Đã loại khỏi bản cuối"
+        },
+        {
+          "tu_tieng_Han": "무관하다",
+          "id": "57803",
+          "nghia_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "vô can, không dính líu, không liên can",
+              "giai_nghia": "Không có quan hệ với nhau."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57803",
+          "xu_ly": "Đã loại khỏi bản cuối"
+        },
+        {
+          "tu_may_neu": "상반",
+          "exact_entry_found": false,
+          "xu_ly": "Không có mục exact; đối chiếu 상반되다+61712+nghĩa1, thay bằng 대립하는, không gán cấp cho căn tố."
+        },
+        {
+          "tu_may_neu": "무관",
+          "exact_entry_matching_sense_found": false,
+          "xu_ly": "무관57800/65505 không đúng nghĩa; đối chiếu 무관하다+57803+nghĩa1, thay bằng 종류가 달라도."
+        },
+        {
+          "tu_may_neu": "출품작",
+          "exact_entry_found": false,
+          "xu_ly": "Chưa xác minh mục exact; đã thay bằng 작품 trong kho, không gán cấp."
+        }
+      ]
+    },
+    "doi_chieu_da_dung": "Đã đọc bảng, không có đáp án cấm riêng nhóm31–50. Chưa chạy b1_da_dung.py kiem riêng vì lời giao chỉ định runner part-check, không tạo thư mục /tmp."
+  },
+  "nghi_ngo_j1": {
+    "machine_pairs": [],
+    "semantic_watchlist": [
+      {
+        "cap": "39–40 / 41–42 / Đọc87 đàn hộp",
+        "ly_do": "Cùng bề mặt nhạc cụ. Nghe39 đo sự kiện và mạch nối tiếp trình diễn đồ bếp;41 đo giãn dây do nhiệt;87 là thông tin đàn hộp theo phân công. Chưa đọc phần khác, cần kiểm toàn đề."
+      },
+      {
+        "cap": "43–44 / Đọc77–78 người đan giỏ",
+        "ly_do": "Trùng đối tượng theo chủ đề đã phân. Nghe43 là quy trình ngâm tre/đan/phơi-kiểm, không cảm xúc/hồi ức của tùy bút. Điều phối cần xem toàn đề để quyết định mức trùng chủ đề."
+      },
+      {
+        "cap": "37–38 / Đọc94 cá hồi tìm đường",
+        "ly_do": "Cùng cá nhưng nghe là tránh vật cản cự ly gần bằng dòng nước, khác định hướng di cư; không dùng cá hồi hay khứu giác."
+      },
+      {
+        "cap": "49–50 / Viết54 ứng dụng nhắc việc / nghe25–26 sửa lịch / Đọc100–101 ngoại lệ",
+        "ly_do": "Nghe49 phân biệt phương tiện/kế hoạch với mục tiêu khi điều kiện thay đổi; không công nghệ nhắc việc, không ngoại lệ quy tắc. Cần kiểm toàn đề."
+      },
+      {
+        "cap": "35–36 / nghe14 hội thi mô hình / Đọc79 hội thi vật liệu tự nhiên",
+        "ly_do": "Nghe35 là lời khai mạc và tiêu chí đánh giá quá trình thủ công; khác thông báo hội thi mô hình và tiêu đề bản tin vật liệu."
+      }
+    ]
+  },
+  "chu_de": [
+    {
+      "cau": "31–32",
+      "chu_de": "Chương trình nhạc cho người cao tuổi; quyền chọn nhạc mới, cách kết hợp tránh chia lớp."
+    },
+    {
+      "cau": "33–34",
+      "chu_de": "Tranh lịch mùa: chỉ dẫn nông vụ rồi chuyển sang trang trí."
+    },
+    {
+      "cau": "35–36",
+      "chu_de": "Khai mạc hội thi thủ công, đánh giá quy trình và học hỏi."
+    },
+    {
+      "cau": "37–38",
+      "chu_de": "Cá cảm nhận dòng nước để tránh vật cản."
+    },
+    {
+      "cau": "39–40",
+      "chu_de": "Đối thoại về diễn bằng nhạc cụ tự chế từ đồ bếp, tiếp theo thử hai âm thanh."
+    },
+    {
+      "cau": "41–42",
+      "chu_de": "Nhiệt độ ảnh hưởng dây đàn kim loại, chờ thích nghi rồi chỉnh."
+    },
+    {
+      "cau": "43–44",
+      "chu_de": "Phim tài liệu kỹ thuật làm giỏ tre, ngâm/đan/phơi/kiểm."
+    },
+    {
+      "cau": "45–46",
+      "chu_de": "Áp suất theo lực và diện tích, khúc gỗ trên đất mềm và giày đi tuyết."
+    },
+    {
+      "cau": "47–48",
+      "chu_de": "Bảo tồn nghi thức chia hoa tạ ơn hàng xóm trong lễ hội."
+    },
+    {
+      "cau": "49–50",
+      "chu_de": "Xem lại kế hoạch theo điều kiện thay đổi để giữ mục tiêu."
+    }
+  ],
+  "limitations": [
+    "Chưa gộp master/kiểm trùng chủ đề và phân bố đáp án toàn đề; không sửa phần khác.",
+    "Chưa giải mù/duyệt bản ngữ/thẩm định/evals vòng1, không tự nhận ĐẠT EVALS VÒNG1.",
+    "Không cấp mã/notify start/agents/media/PDF/upload/Telegram. Không tạo inventory/preflight điều phối mới: đây là phần đã có mã, lời giao cấm agents và chỉ ghi hai tệp phần.",
+    "Năng lực dùng: đọc/ghi phần và gọi kiểm native; không tự nhận đã xác minh model đa nền tảng hay có receipt tác nhân.",
+    "J1 tự động không chứng minh không trùng nghĩa; các cặp gần theo phân công đã ghi để điều phối xem.",
+    "45–46 dài303chữ, đúng cận trên và khung dài; cần kiểm thời lượng toàn bài khi sinh script.",
+    "Không đọc đề cũ/giáo trình/reviewer/bí mật; chỉ script J1 tự đối chiếu kho theo lời giao."
+  ],
+  "run_time": "2026-12-16T01:13:48.977498+00:00"
+}

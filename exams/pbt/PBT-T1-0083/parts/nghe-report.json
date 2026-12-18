@@ -1,0 +1,58 @@
+{
+  "part": "nghe",
+  "da_soan": {"ma_de": "PBT-T1-0083", "cau": "1–30", "so_cau": 30, "so_nhom": 10, "hinh_loai_A": 8, "tep": "parts/nghe.md"},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "cac_khoang_da_kiem": ["1-14", "15-24", "25-30"],
+    "final": {"lenh": "part-check PBT-T1-0083 nghe --final", "exit_code": 0, "loi_cau_truc": 0, "chan_ngu_phap": 0, "canh_bao_ngu_phap": 0, "nghi_ngo_j1": 0, "so_de_doi_chieu": 83, "dap_an_trung_tu_hai_de": 0},
+    "do_dai_loi_thoai_chu_Han": {"1": 9, "2": 10, "3": 10, "4": 10, "5": 11, "6": 16, "7": 21, "8": 24, "9": 20, "10": 24, "11": 25, "12": 27, "13": 16, "14": 17, "15": 25, "16": 24, "17": 55, "18": 95, "19": 83, "20": 64, "21": 99, "22": 100, "23": 101, "24": 84, "25-26": 136, "27-28": 188, "29-30": 182},
+    "tu_kiem_noi_dung": "Đã thử cả bốn lựa chọn từng câu trong vai người soạn; lý do loại từng nhiễu nằm ở Nhiễu. Đây không phải giải mù hay reviewer độc lập.",
+    "dinh_dang": "Bắt đầu bằng ## Nhóm; 30 tiêu đề theo khung; mỗi câu bốn phương án một dòng; VOICE/HÌNH có fence riêng; đủ 8 HÌNH với literal Phần AI vẽ: và kích thước 715x475 px.",
+    "ghi_chu_nhip_kiem": "Lần kiểm phần còn dở đã báo thiếu VOICE các câu chưa viết vì bộ kiểm định dạng xét cả phần. Không sửa script; kiểm lại toàn phần sau khi đủ 30 câu.",
+    "chu_de_may": {"so_canh_bao_thong_tin": 13, "nhan_dinh": "Máy đếm danh từ dùng chung như 카드, 전화, 사람, 수업, 내용; các tình huống và thông tin cần trả lời được liệt kê riêng theo câu dưới đây. Cảnh báo này không chặn theo lời giao việc."}
+  },
+  "nghi_ngo_j1": [
+    {"cau": 6, "de_doi_chieu": "PBT-T1-0002", "cau_doi_chieu": 5, "diem_ban_dau": 0.45, "xu_ly": "Đã bỏ tình huống xin lỗi đến muộn, thay bằng hẹn gọi điện khi đến trước nhà ngày mai; đáp án mới là nhận lời chờ điện thoại. Kiểm cuối không còn cặp nghi ngờ."},
+    {"cau": 6, "de_doi_chieu": "PBT-T1-0017", "cau_doi_chieu": 5, "diem_ban_dau": 0.50, "xu_ly": "Đã đổi tình huống và đáp án, không chỉ diễn đạt lại lời xin lỗi; kiểm cuối không còn cặp nghi ngờ."},
+    {"cau": 6, "de_doi_chieu": "PBT-T1-0068", "cau_doi_chieu": 6, "diem_ban_dau": 0.53, "xu_ly": "Đã bỏ đáp án 저도 지금 왔어요. và toàn bộ tình huống chờ người đến trễ; kiểm cuối không còn cặp nghi ngờ."}
+  ],
+  "chu_de": {
+    "1": "Quầy dịch vụ: nộp hồ sơ cho nhân viên", "2": "Lớp học: đồng hồ trên cửa", "3": "Quầy dịch vụ: hạn dùng thẻ", "4": "Lớp học: bàn cạnh cửa sổ",
+    "5": "Khu dân cư: nhờ cùng nâng hộp", "6": "Hẹn gặp trước nhà và chờ điện thoại", "7": "Đi bộ lên tầng năm trên cầu thang", "8": "Nhận thẻ đỗ xe tại văn phòng quản lý",
+    "9": "Nhân viên bày bát cạnh cốc trong cửa hàng bát đĩa", "10": "Nhân viên đặt dưa chuột cạnh cải thảo tại cửa hàng rau", "11": "Phạm trù vật đựng cơm và canh", "12": "Phạm trù đồ đeo tay theo đôi mùa đông",
+    "13": "Viết chữ to hơn trên bảng lớp", "14": "Mức hội phí câu lạc bộ", "15": "Giờ thủ công gấp báo thành thuyền", "16": "Bốn ghế dưới cây ở sân câu lạc bộ",
+    "17": "Ở nhà: xếp giày trước quần áo trong túi du lịch", "18": "Tại ngân hàng: rút tiền trước khi đổi ngoại tệ", "19": "Đặt kimbap: xác nhận số người trước khi gọi đặt", "20": "Cửa hàng máy ảnh: dùng thử trước khi trả tiền",
+    "21": "Gọi thợ sửa đèn: mẹ ở nhà tiếp thợ chiều nay", "22": "Giữ túi do bà làm bằng cách sửa quai", "23": "Trao đổi với giáo viên trước khi chọn lớp bơi", "24": "Học cách dùng kéo lớn trước khi dùng đồ mượn",
+    "25-26": "Thông báo sửa ô miễn phí: giới hạn số ô, ngày lấy, địa điểm khi mưa", "27-28": "Mượn đàn guitar cho buổi gặp: phối hợp ngày luyện tập với thời hạn mượn", "29-30": "Đăng ký lớp máy tính: chọn buổi phù hợp và thanh toán bằng thẻ buổi đầu"
+  },
+  "tu_vuot_kho_duoc_phep": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "quy_uoc": "Cấp trong kho giáo trình và trinh_do KRDICT là hai hệ khác nhau. KRDICT sơ/trung/cao chỉ là tham khảo, không chứng minh exactTOPIK1–6. Chỉ giữ các từ trong lời nghe và trong số lượng được phép của nhóm, không ở phương án.",
+    "dan_chung": [
+      {"cau": [21], "tu_tieng_Han": "꺼지다", "id": "59483", "nghia_id": "1", "nghia": "Lửa hay ánh sáng tắt, mất đi; dùng cho đèn trong phòng.", "cap_kho": 3, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59483", "luu_y": "Không dùng mục đồng âm 41592 mang nghĩa lún, sụt."},
+      {"cau": [22], "tu_tieng_Han": "끊어지다", "id": "89809", "nghia_id": "1", "nghia": "Vật dài dạng dây bị đứt rời; dùng cho quai túi.", "cap_kho": 5, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89809"},
+      {"cau": [25, 26, 27, 28], "tu_tieng_Han": "동네", "id": "62417", "nghia_id": "2", "nghia": "Làng xóm, khu phố, nơi nhiều nhà tập hợp sinh sống.", "cap_kho": 3, "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62417"},
+      {"cau": [25, 26], "tu_tieng_Han": "여러분", "id": "28028", "nghia_id": "1", "nghia": "Các quý vị; cách gọi trân trọng ngôi thứ hai số nhiều trong thông báo.", "cap_kho": 3, "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28028"},
+      {"cau": [25, 26], "tu_tieng_Han": "맡기다", "id": "64685", "nghia_id": "1", "nghia": "Giao cho người khác chịu trách nhiệm xử lý; giao ô cho người sửa.", "cap_kho": 3, "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64685"},
+      {"cau": [25, 26], "tu_tieng_Han": "찾아가다", "id": "71812", "nghia_id": "2", "nghia": "Đi nhận lại và mang về đồ gửi; đến lấy ô đã sửa.", "cap_kho": 3, "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71812"},
+      {"cau": [27, 28], "tu_tieng_Han": "사흘", "id": "62144", "nghia_id": "1", "nghia": "Ba ngày; không phải nghĩa mồng ba của tháng.", "cap_kho": 4, "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62144"},
+      {"cau": [27, 28], "tu_tieng_Han": "돌려주다", "id": "66267", "nghia_id": "1", "nghia": "Trả lại cho chủ nhân vật đã mượn; trả đàn guitar.", "cap_kho": 3, "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66267"}
+    ],
+    "so_tu_theo_cau": {"21": "1/3", "22": "1/3", "25": "4/5", "26": "4/5", "27": "3/3", "28": "3/3"},
+    "tu_ngoai_kho_da_bo": [
+      {"tu_tieng_Han": "이쪽", "id": "71694", "nghia_id": "1", "nghia": "Bên này, phía gần người nói.", "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71694", "xu_ly": "Đã bỏ khỏi câu 5 và 9."},
+      {"tu_tieng_Han": "그쪽", "id": "17206", "nghia_id": "2", "nghia": "Phía đó mà cả người nói và người nghe đã biết.", "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17206", "xu_ly": "Đã bỏ khỏi câu 10."},
+      {"tu_tieng_Han": "색종이", "id": "63502", "nghia_id": "1", "nghia": "Giấy màu.", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63502", "xu_ly": "Đã thay bằng 신문 trong câu 15 và đổi mô tả tranh tương ứng."},
+      {"tu_tieng_Han": "전등", "id": "74415", "nghia_id": "1", "nghia": "Đèn điện.", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74415", "xu_ly": "Đã thay bằng 불 trong câu 21."}
+    ],
+    "chua_xac_minh": []
+  },
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [],
+  "limitations": [
+    "Chỉ soạn và tự kiểm phần nghe; chưa làm giải mù, reviewer hoặc evals độc lập, không tuyên bố ĐẠT EVALS VÒNG 1.",
+    "Chưa gộp de-nhap.md, chưa dựng kịch bản audio đầy đủ theo từng tệp gồm lời dẫn và lặp đọc; phần này chứa lời nghe nội dung và mô tả hình để điều phối gộp, sinh kịch bản theo công cụ dự án.",
+    "Chưa tạo ảnh, audio, PDF; chưa upload hoặc gửi thông báo.",
+    "Ngoài hai tệp bàn giao, runner có tạo dữ liệu kiểm tự động trong .runtime/part-checks; không chỉnh tệp đề hay cấu hình khác."
+  ]
+}

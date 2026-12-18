@@ -1,0 +1,548 @@
+{
+  "part": "nghe-a",
+  "exam": "PBT-T2-0088",
+  "da_soan": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "thoi_diem": "2026-12-17T09:12:34.826187+07:00",
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "tung_nhom": [
+      {
+        "cau": "1-3",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "4-8",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "9-12",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "13-16",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "17-20",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "21-22",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "23-24",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "25-26",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "27-28",
+        "exit_code_sau_sua": 0
+      },
+      {
+        "cau": "29-30",
+        "exit_code_sau_sua": 0
+      }
+    ],
+    "final": {
+      "command": "part-check PBT-T2-0088 nghe-a --final",
+      "exit_code": 1,
+      "ly_do": "b5_check_part trả 1 khi còn bất kỳ cặp nghi ngờ; không đồng nghĩa kết luận cùng ý. Đã phân tích từng cặp ở nghi_ngo_j1; không tự nhận final exit0.",
+      "cau": 30,
+      "diem": 60,
+      "cau_truc_loi": 0,
+      "cau_truc_ghi_chu": 14,
+      "ngu_phap_chan": 0,
+      "ngu_phap_canh_bao": 0,
+      "j1_nghi_ngo": 2,
+      "j1_so_de": 87,
+      "j1_de_chi_co_parts": 0
+    },
+    "doi_chieu_khung": "30/30 số câu, điểm, mức khó và đáp án đúng khớp khung; mọi đoạn nghe đúng khoảng độ dài mục tiêu gốc",
+    "do_dai_chu_Han": {
+      "1": 39,
+      "2": 38,
+      "3": 72,
+      "4": 34,
+      "5": 51,
+      "6": 67,
+      "7": 60,
+      "8": 56,
+      "9": 67,
+      "10": 75,
+      "11": 84,
+      "12": 91,
+      "13": 133,
+      "14": 166,
+      "15": 165,
+      "16": 96,
+      "17": 166,
+      "18": 98,
+      "19": 135,
+      "20": 164,
+      "21–22": 179,
+      "23–24": 209,
+      "25–26": 256,
+      "27–28": 234,
+      "29–30": 275
+    },
+    "voice_blocks": 25,
+    "hinh_blocks": 12,
+    "ghi_chu_cau21": "Runner nhận khung khó; khung gốc câu21 dễ/câu22 vừa, mục tiêu chung 173–184. Đoạn 179 chữ đúng khung gốc, giữ nguyên khung và câu.",
+    "vocab": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "phuong_phap": "lọc chính xác tu_tieng_Han và id rồi chọn nghia_id; không lưu ví dụ",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "덮다",
+          "id": "67468",
+          "nghia_id": "1",
+          "cau": [
+            12
+          ],
+          "trinh_do_KRDICT": "중급",
+          "nghia_Han": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "trùm, che",
+              "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468",
+          "quyet_dinh": "giữ trong lời nghe: phủ khăn lên bàn"
+        },
+        {
+          "tu_tieng_Han": "간판",
+          "id": "16219",
+          "nghia_id": "1",
+          "cau": [
+            13
+          ],
+          "trinh_do_KRDICT": "중급",
+          "nghia_Han": "가게나 기관 등의 이름을 써서 사람들의 눈에 잘 띄게 건물의 밖에 걸거나 붙이거나 세우는 판.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "bảng hiệu",
+              "giai_nghia": "Bảng ghi tên của cửa hiệu hay cơ quan…, được treo, gắn hoặc dựng ngoài tòa nhà để dễ đập vào mắt của mọi người."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16219",
+          "quyet_dinh": "giữ trong lời nghe: bảng gỗ ghi chữ treo cửa; dùng 작품 trong phương án"
+        },
+        {
+          "tu_tieng_Han": "버티다",
+          "id": "14497",
+          "nghia_id": "6",
+          "cau": [
+            14
+          ],
+          "trinh_do_KRDICT": "중급",
+          "nghia_Han": "무게나 압력 등을 견디다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "chịu",
+              "giai_nghia": "Chịu đựng sức nặng hay áp lực."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497",
+          "quyet_dinh": "giữ trong lời nghe: cầu chịu sức nặng"
+        },
+        {
+          "tu_tieng_Han": "물탱크",
+          "id": "56147",
+          "nghia_id": "1",
+          "cau": [
+            15
+          ],
+          "trinh_do_KRDICT": "중급",
+          "nghia_Han": "오랫동안 쓸 수 있을 만큼 많은 물을 담아 놓는 큰 통.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "bồn nước",
+              "giai_nghia": "Bể lớn chứa lượng nước nhiều đến mức có thể sử dụng được trong thời gian dài."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56147",
+          "quyet_dinh": "giữ trong lời nghe: bồn chứa nước"
+        },
+        {
+          "tu_tieng_Han": "단단하다",
+          "id": "28370",
+          "nghia_id": "1",
+          "cau": [
+            16
+          ],
+          "trinh_do_KRDICT": "중급",
+          "nghia_Han": "사물이 어떤 힘에 의해 모양이 변하지 않을 정도로 딱딱하다.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "rắn chắc, chắc chắn",
+              "giai_nghia": "Vững chắc đến mức hình dạng sự vật không bị thay đổi bởi sức mạnh nào đó."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28370",
+          "quyet_dinh": "máy nêu 단단; đối chiếu 단단해져서 là 단단하다, vật liệu rắn chắc"
+        },
+        {
+          "tu_tieng_Han": "화물차",
+          "id": "88000",
+          "nghia_id": "1",
+          "cau": [
+            23,
+            24
+          ],
+          "trinh_do_KRDICT": "고급",
+          "nghia_Han": "화물만을 실어 나르는 자동차나 기차.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "xe hàng, xe chở hàng, tàu chở hàng",
+              "giai_nghia": "Ôtô hay tàu hỏa chuyên chở hàng hóa."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=88000",
+          "quyet_dinh": "giữ trong lời nghe: ôtô chở dụng cụ, không phải tàu"
+        },
+        {
+          "tu_tieng_Han": "페인트",
+          "id": "81963",
+          "nghia_id": "1",
+          "cau": [
+            25,
+            26
+          ],
+          "trinh_do_KRDICT": "고급",
+          "nghia_Han": "물체의 겉에 칠하면 굳어져서 빛깔을 내고 물체를 보호해 주는 물질.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "sơn",
+              "giai_nghia": "Chất phết lên bề mặt của vật thể thì cứng lại và tạo ra màu sắc, bảo vệ vật thể."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81963",
+          "quyet_dinh": "giữ trong lời nghe: lớp sơn; bỏ khỏi phương án"
+        },
+        {
+          "tu_tieng_Han": "당번",
+          "id": "49479",
+          "nghia_id": "1",
+          "cau": [
+            27,
+            28
+          ],
+          "trinh_do_KRDICT": "고급",
+          "nghia_Han": "어떤 일을 할 차례가 됨. 또는 그 차례가 된 사람.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "phiên, phiên trực, ca, ca trực, người trực",
+              "giai_nghia": "Đến lượt phải làm điều gì đó. Hay là người đến lượt. "
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=49479",
+          "quyet_dinh": "giữ trong lời nghe: phiên trực; phương án dùng 일정표"
+        },
+        {
+          "tu_tieng_Han": "객석",
+          "id": "22484",
+          "nghia_id": "1",
+          "cau": [
+            29,
+            30
+          ],
+          "trinh_do_KRDICT": "고급",
+          "nghia_Han": "극장이나 경기장 등에서 입장객 혹은 관람객들이 앉는 자리.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "ghế khách, ghế khán giả",
+              "giai_nghia": "Chỗ khách tham quan hoặc tham dự ngồi ở những nơi như rạp hát hoặc sân thi đấu. "
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22484",
+          "quyet_dinh": "giữ trong lời nghe: khu ghế khán giả"
+        },
+        {
+          "tu_tieng_Han": "그거",
+          "id": "62251",
+          "nghia_id": "2",
+          "cau": [
+            9,
+            10
+          ],
+          "trinh_do_KRDICT": "초급",
+          "nghia_Han": "앞에서 이미 이야기한 대상을 가리키는 말.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "cái đó, việc đó, điều đó",
+              "giai_nghia": "Từ chỉ đối tượng đã nói đến ở phía trước."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62251",
+          "quyet_dinh": "đã thay 그건/그걸 bằng 바닥/상자/그 천"
+        },
+        {
+          "tu_tieng_Han": "그쪽",
+          "id": "17206",
+          "nghia_id": "2",
+          "cau": [
+            19
+          ],
+          "trinh_do_KRDICT": "초급",
+          "nghia_Han": "말하는 사람과 듣는 사람이 이미 알고 있는 곳이나 방향을 가리키는 말.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "hướng đó",
+              "giai_nghia": "Từ chỉ chỗ hay hướng mà cả người nói lẫn người nghe đều đã biết đến."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17206",
+          "quyet_dinh": "đã thay bằng 어두운 천"
+        },
+        {
+          "tu_tieng_Han": "너",
+          "id": "64390",
+          "nghia_id": "1",
+          "cau": [
+            8
+          ],
+          "trinh_do_KRDICT": "초급",
+          "nghia_Han": "듣는 사람이 친구나 아랫사람일 때, 그 사람을 가리키는 말.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "bạn, cậu, mày",
+              "giai_nghia": "Từ chỉ người nghe khi người đó là bạn bè hay người dưới."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64390",
+          "quyet_dinh": "đã thay 네 mang nghĩa bạn bằng cách diễn đạt không cần đại từ; loại homonym 너/92077 nghĩa bốn"
+        },
+        {
+          "tu_tieng_Han": "모형",
+          "id": "56053",
+          "nghia_id": "1",
+          "cau": [
+            11
+          ],
+          "trinh_do_KRDICT": "고급",
+          "nghia_Han": "어떤 물체의 실제 모양을 본떠서 만든 것.",
+          "nghia_Viet": [
+            {
+              "tu_tuong_duong": "mô hình",
+              "giai_nghia": "Cái làm theo hình dáng thực tế của vật thể nào đó."
+            }
+          ],
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56053",
+          "quyet_dinh": "đã thay bằng 작품 trong lời nghe và phương án"
+        }
+      ],
+      "literal_khong_co": [
+        {
+          "tu": "단단",
+          "quyet_dinh": "Không có mục từ literal; đã xác minh dạng đầy đủ 단단하다/28370/nghĩa1 cho 단단해져서. Không bịa id cho 단단."
+        }
+      ],
+      "exact_TOPIK": "Không suy cấp TOPIK1–6 từ grade KRDICT. 초급/중급/고급 chỉ tham khảo.",
+      "ngoai_kho_con_giu": 9,
+      "ngoai_kho_trong_phuong_an": 0
+    },
+    "tu_thu": "Đã thử bốn phương án từng câu, căn cứ và lý do loại đặt trong Nhiễu; không tạo kết quả giải mù độc lập.",
+    "sha256": "760c58eb61027734189f2aebebf9cbbbab7575e22d4af949954957504f9a5434"
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 7,
+      "de_kia": "PBT-T2-0048",
+      "cau_kia": 4,
+      "diem_luc_dau": 0.53,
+      "ket_luan": "đã sửa",
+      "ly_do": "Câu đáp đầu trùng nguyên văn, dù tình huống nhận sách khác hướng dẫn máy. Đã đổi thành lời mời tiếp tục hỏi khi cần; final không còn nêu cặp."
+    },
+    {
+      "cau": 11,
+      "de_kia": "PBT-T2-0084",
+      "cau_kia": 11,
+      "diem_luc_dau": 0.47,
+      "ket_luan": "cùng ý ở bản đầu, đã viết lại",
+      "ly_do": "Bản đầu cùng bác túi vì rách, lấy hộp để nam bỏ vật nhỏ vào. Bản cuối bỏ toàn bộ mạch này: chờ tác phẩm khô, nữ đi phòng hướng dẫn lấy hộp, nam trông tác phẩm; không chọn vật chứa theo độ bền. Final không còn cặp."
+    },
+    {
+      "cau": 3,
+      "de_kia": "PBT-T2-0079",
+      "cau_kia": 3,
+      "diem_luc_dau": 0.62,
+      "diem_final": 0.58,
+      "ket_luan": "bản đầu đã sửa; bản cuối chỉ trùng dạng và tên tệp đáp án",
+      "ly_do": "Bản đầu ba ngày 20–30–20 quá gần. Bản cuối bốn ngày thu gom chai 40–25–25–35, thứ Hai nhiều nhất, thứ Ba/thứ Tư bằng nhau, thứ Năm tăng 10. Đề kia bán nước ba ngày 20–30–20, đỉnh thứ Ba, hai đầu bằng nhau. Khác số mốc, quan hệ thứ hạng, cặp bằng nhau và thông tin phải giữ; không chỉ đổi danh từ/số. Tên đồ thị 3_3.png trùng quy ước, không phải cùng nội dung đáp án. Giữ tên tệp chuẩn, không đổi để né bộ so."
+    },
+    {
+      "cau": 1,
+      "de_kia": "PBT-T2-0087",
+      "cau_kia": 1,
+      "diem_final": 0.61,
+      "ket_luan": "trùng bề mặt",
+      "ly_do": "Chỉ trùng thao tác đặt giấy lên vật và tên 1_2.png. Đề này đo một vé nằm trong khay, trái đưa vào tay/đặt cạnh khay/sai vật. Đề kia đo nhiều phiếu trải không chồng để người khác lấy, trái xếp chồng/cất/treo. Khác số vật, quan hệ không gian, hành động đích và chi tiết cần phân biệt. Không mở file đề cũ; chỉ đối chiếu trích đoạn do kiểm J1 cung cấp."
+    }
+  ],
+  "chu_de": [
+    {
+      "cau": 1,
+      "noi_dung": "Đặt vé vào khay, không đưa tay nhân viên"
+    },
+    {
+      "cau": 2,
+      "noi_dung": "Lấy sổ từ túi giấy cho người khác xem"
+    },
+    {
+      "cau": 3,
+      "noi_dung": "Thu gom chai tái chế bốn ngày: 40–25–25–35"
+    },
+    {
+      "cau": 4,
+      "noi_dung": "Nhờ giữ chỗ khi đi lấy nước"
+    },
+    {
+      "cau": 5,
+      "noi_dung": "Dời giờ hẹn từ 16h sang 17h"
+    },
+    {
+      "cau": 6,
+      "noi_dung": "Xin đổi lớp tối sang lớp sáng vì công việc"
+    },
+    {
+      "cau": 7,
+      "noi_dung": "Cảm ơn hướng dẫn dùng máy trực tiếp"
+    },
+    {
+      "cau": 8,
+      "noi_dung": "Từ chối cho mượn kéo vì cùng cần dùng"
+    },
+    {
+      "cau": 9,
+      "noi_dung": "Nữ lau tay vịn cầu thang"
+    },
+    {
+      "cau": 10,
+      "noi_dung": "Nữ mang bút cho sự kiện"
+    },
+    {
+      "cau": 11,
+      "noi_dung": "Nữ lấy hộp từ phòng hướng dẫn, nam trông tác phẩm chờ khô"
+    },
+    {
+      "cau": 12,
+      "noi_dung": "Nữ thay khăn phủ bàn bị ướt"
+    },
+    {
+      "cau": 13,
+      "noi_dung": "Lớp làm bảng gỗ, thầy chuẩn bị dụng cụ"
+    },
+    {
+      "cau": 14,
+      "noi_dung": "Hội thi lắp cầu bằng dây và thanh gỗ, thử tải"
+    },
+    {
+      "cau": 15,
+      "noi_dung": "Chia lịch vệ sinh bồn nước công cộng"
+    },
+    {
+      "cau": 16,
+      "noi_dung": "Người làm nhạc cụ từ giấy cũ"
+    },
+    {
+      "cau": 17,
+      "noi_dung": "Ưu tiên công việc mà bước sau đang phụ thuộc"
+    },
+    {
+      "cau": 18,
+      "noi_dung": "Hỏi rõ hạn chót gửi tài liệu"
+    },
+    {
+      "cau": 19,
+      "noi_dung": "Chọn vải dễ chăm sóc cho ghế trẻ em"
+    },
+    {
+      "cau": 20,
+      "noi_dung": "Nhạc công mang dây nối dự phòng"
+    },
+    {
+      "cau": 21,
+      "noi_dung": "Sắp kho hạt theo thời điểm dùng"
+    },
+    {
+      "cau": 22,
+      "noi_dung": "Kiểm phong bì hạt mới trước đặt kệ"
+    },
+    {
+      "cau": 23,
+      "noi_dung": "Hỏi kích thước xe thuê để chở dụng cụ"
+    },
+    {
+      "cau": 24,
+      "noi_dung": "Xem xe trước rồi mới đặt"
+    },
+    {
+      "cau": 25,
+      "noi_dung": "Kiểm độ bám của sơn bằng quy trình nhất quán"
+    },
+    {
+      "cau": 26,
+      "noi_dung": "Mẫu kiểm dùng vật liệu giống sản phẩm"
+    },
+    {
+      "cau": 27,
+      "noi_dung": "Đề nghị luân phiên ngày trực nặng"
+    },
+    {
+      "cau": 28,
+      "noi_dung": "Bảng ban đầu chia đều số ngày trực"
+    },
+    {
+      "cau": 29,
+      "noi_dung": "Người thao tác máy chiếu sân khấu"
+    },
+    {
+      "cau": 30,
+      "noi_dung": "Điều chỉnh thời điểm chiếu theo diễn viên"
+    }
+  ],
+  "limitations": [
+    "Chưa gộp phần, kiểm toàn đề/chủ đề toàn đề, giải mù, duyệt bản ngữ hay kết luận ĐẠT EVALS VÒNG 1.",
+    "Không media, upload, Telegram, agents, cấp mã, sửa chuẩn/script/quyền. Chỉ ghi hai tệp phần; runner tự sinh dữ liệu kiểm trong .runtime.",
+    "Không chạy b1_da_dung kiem riêng vì lời giao giới hạn kiểm bằng runner part-check; đã đọc da-dung.md và giữ đáp án theo KHUNG. Tên ảnh quy ước vốn có trong bảng đã dùng.",
+    "Host được cung cấp là GPT-6; không có bằng chứng xác minh alias gpt-6.1-sol hay gọi tác nhân độc lập. Không tự tạo inventory/receipt hoặc chạy agents trái lời giao; không cấp mã hay gửi bắt đầu.",
+    "Lần kiểm tra đầu cấu trúc tệp KRDICT bằng head đã vô tình hiển thị ví dụ của mục đầu không liên quan. Sau đó chỉ lọc mục từ/nghĩa/cấp/link, không sao chép ví dụ vào đề hay báo cáo.",
+    "Còn hai cặp nghi J1 làm final trả1; phân tích tác giả không thay phán quyết evals độc lập."
+  ]
+}

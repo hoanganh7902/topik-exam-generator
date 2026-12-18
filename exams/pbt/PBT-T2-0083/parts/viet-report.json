@@ -1,0 +1,211 @@
+{
+  "part": "viet",
+  "ma_de": "PBT-T2-0083",
+  "thoi_diem": "2026-12-16T08:50:57.178322+07:00",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "part_check": {
+      "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+      "tung_nhom": [
+        {
+          "cau": 51,
+          "exit_code": 0,
+          "loi": 0,
+          "ghi_chu": 0
+        },
+        {
+          "cau": 52,
+          "exit_code": 0,
+          "loi": 0,
+          "ghi_chu": 0
+        },
+        {
+          "cau": 53,
+          "exit_code": 0,
+          "loi": 0,
+          "ghi_chu": 0
+        },
+        {
+          "cau": 54,
+          "exit_code": 0,
+          "loi": 0,
+          "ghi_chu": 0
+        }
+      ],
+      "final": {
+        "exit_code": 0,
+        "cau": 4,
+        "diem": 100,
+        "loi_cau_truc": 0,
+        "ghi_chu_cau_truc": 0,
+        "ngu_phap_chan": 0,
+        "ngu_phap_canh_bao": 0,
+        "ngu_phap_ghi_chu": 0,
+        "j1_cap_nghi_ngo": 0,
+        "j1_nguong": 0.45,
+        "j1_so_de": 82,
+        "j1_de_dang_soan": 4
+      }
+    },
+    "do_dai_mau": {
+      "phuong_phap": "len sau khi bỏ xuống đoạn theo đúng b5_check_structure; tính cả dấu cách và dấu câu",
+      "53": 221,
+      "54": 607
+    },
+    "vocab": {
+      "runtime": "/usr/bin/python3 (native 3.9), import .runtime/topik-macos-py39/lib/kiwipiepy",
+      "pham_vi": "TOÀN VĂN viet.md: câu lệnh, đề, toàn bộ lớp chữ và dữ liệu hình, đáp án mẫu, biến thể, các dòng còn lại; chọn token Hangul, không chỉ từ chuyên biệt",
+      "KEEP": [
+        "NNG",
+        "NP",
+        "VV",
+        "VA",
+        "VX",
+        "MAG",
+        "MM",
+        "XR"
+      ],
+      "lemma": "VV/VA/VX cộng 다; đối chiếu literal word trong vocab/vocab_final.tsv, không miễn trừ danh từ ghép",
+      "ngoai_kho_ban_dau": {
+        "51": [],
+        "52": [],
+        "53": [
+          "누리"
+        ],
+        "54": [
+          "만족감",
+          "재촉"
+        ]
+      },
+      "ngoai_kho_ban_cuoi": {
+        "51": [],
+        "52": [],
+        "53": [],
+        "54": []
+      },
+      "bang_dan_chung_krdict": [
+        {
+          "tu_tieng_Han": "만족감",
+          "id": "52983",
+          "sense_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "cảm giác mãn nguyện, cảm giác thoả mãn",
+              "giai_nghia": "Tâm trạng vui vẻ hài lòng vì đã đạt được như cần thiết hoặc mong đợi."
+            }
+          ],
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=52983",
+          "xu_ly": "Đã tra đúng nghĩa; không giữ từ ngoài kho trong bản cuối.",
+          "thay_the": "만족하다"
+        },
+        {
+          "tu_tieng_Han": "재촉",
+          "id": "74364",
+          "sense_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự thúc giục, sự hối thúc, sự giục giã",
+              "giai_nghia": "Việc liên tục yêu cầu làm nhanh việc nào đó. "
+            }
+          ],
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74364",
+          "xu_ly": "Đã tra đúng nghĩa; không giữ từ ngoài kho trong bản cuối.",
+          "thay_the": "요구하다"
+        },
+        {
+          "tu_tieng_Han": "재촉하다",
+          "id": "74365",
+          "sense_id": "1",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thúc giục, hối thúc, giục giã",
+              "giai_nghia": "Cứ yêu cầu làm nhanh việc nào đó."
+            }
+          ],
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74365",
+          "xu_ly": "Đã tra đúng nghĩa; không giữ từ ngoài kho trong bản cuối.",
+          "thay_the": "요구하다"
+        },
+        {
+          "tu_tieng_Han": "누리",
+          "id": null,
+          "nghia": null,
+          "trinh_do_krdict": null,
+          "link": null,
+          "xu_ly": "Tra literal không thấy mục từ; đây là thành tố tên thành phố hư cấu 누리시 bị Kiwi tách NNG. Đã bỏ toàn bộ tên riêng, dùng 한 도시 / 해당 도시; không còn mục chưa xác minh được giữ."
+        }
+      ],
+      "chua_xac_minh_con_giu": [],
+      "luu_y_cap": "Nhãn sơ/trung/cao của KRDICT chỉ tham khảo; không xác nhận exact TOPIK 1–6."
+    },
+    "media_script": {
+      "chi_parse_khong_tao_media": true,
+      "email_D": {
+        "so_khoi": 1,
+        "so_lop_chu": 4,
+        "hai_cho_trong": true
+      },
+      "chart_E": {
+        "so_khoi": 1,
+        "loai": "cột",
+        "chuoi": [
+          "2021년",
+          "2026년"
+        ],
+        "so_hang": 3,
+        "lop_chu": 6,
+        "validate": "pass",
+        "tong_moi_nam": [
+          1000,
+          1000
+        ],
+        "nguyen_nhan": "Có đủ ba nguyên nhân trong lớp chữ, không suy diễn từ số liệu."
+      }
+    },
+    "tu_thu": {
+      "51": "Mỗi chỗ có một câu chuẩn và hai biến thể; ㉠ đề nghị hỗ trợ, ㉡ hỏi giờ tham gia trong 10–12 giờ thứ Bảy; phân biệt hạn trả lời thứ Sáu.",
+      "52": "Thử cả mẫu và hai biến thể mỗi chỗ: ㉠ phân bổ thời gian từ lượng đọc định trước, ㉡ lượng đọc nhỏ để tránh quá tải. Không ấn định chỉ một cách diễn đạt.",
+      "53": "Mẫu bao quát đủ sáu số liệu và ba nguyên nhân, so sánh ô tô giảm một nửa; không thêm ý kiến hoặc dự báo.",
+      "54": "Mẫu trả lời đủ lợi ích, hạn chế, cách chia sẻ chọn lọc; có mở, thân và kết; văn xuôi trang trọng."
+    },
+    "barem": {
+      "nguon": "standard/pbt/PBT-standard.md mục 5; không chép lại bảng A–F vào từng câu",
+      "51_52": "10 điểm mỗi câu, 5 điểm mỗi chỗ",
+      "53": [
+        7,
+        7,
+        16
+      ],
+      "54": [
+        12,
+        12,
+        26
+      ]
+    }
+  },
+  "nghi_ngo_j1": {
+    "may": [],
+    "xu_ly": "Runner cuối không nêu cặp nghi ngờ; không đọc đề cũ hoặc tự suy đoán cặp đối chiếu."
+  },
+  "chu_de": {
+    "51": "Email nhờ hội viên hỗ trợ kiểm kê nhạc cụ",
+    "52": "Mục tiêu lượng đọc giúp bố trí thời gian, khởi đầu vừa sức",
+    "53": "Cột so sánh số người đi làm bằng buýt/xe đạp/ô tô 2021–2026 và ba nguyên nhân",
+    "54": "Chia sẻ kế hoạch cá nhân: hỗ trợ, áp lực đánh giá, chọn người và phạm vi công khai",
+    "doi_chieu_loi_giao": "52 không bàn chọn nhịp đọc Nghe17–20 hoặc kể chuyện thư viện Nghe31–32; 54 bàn tác động của việc cho người khác biết kế hoạch, khác ghi nhận tiến bộ Nghe49–50, giữ lời hẹn Đọc89–92 và thay đổi kế hoạch Đọc89–92. 51 không bàn hội thi âm nhạc; 53 dùng dữ liệu giao thông, khác đồ thị vé bán Nghe3. Cần điều phối kiểm toàn đề sau gộp."
+  },
+  "limitations": [
+    "Chỉ soạn phần Viết theo mã đã cấp; không cấp mã, không gọi agents/preflight/Telegram, không sửa script, chuẩn hay phần khác.",
+    "Chưa gộp đề, kiểm chủ đề toàn đề, giải mù hoặc duyệt bản ngữ; chưa có ĐẠT EVALS VÒNG 1.",
+    "Chỉ kiểm cấu trúc kịch bản hình; chưa tạo hoặc xem media/PDF, chưa upload Miwiz.",
+    "Chưa chạy b1_da_dung kiem riêng vì lời giao chỉ cho runner part-check; đã đọc da-dung và chạy J1 bằng runner."
+  ]
+}

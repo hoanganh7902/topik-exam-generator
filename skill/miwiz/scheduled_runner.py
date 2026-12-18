@@ -56,6 +56,108 @@ def call(script, args, env):
     subprocess.run([PYTHON, str(script), *args], cwd=ROOT, env=env, check=True)
 
 
+def call_info(script, args, env):
+    """Kiểm chỉ để thông tin: in kết quả, không dừng kể cả khi script trả mã thoát khác 0."""
+    subprocess.run([PYTHON, str(script), *args], cwd=ROOT, env=env, check=False)
+
+
+def lay_dau_ra(script, args, env):
+    """Chạy script, in kết quả ra màn hình và trả (mã thoát, đầu ra) để đọc tiếp."""
+    r = subprocess.run([PYTHON, str(script), *args], cwd=ROOT, env=env, capture_output=True, text=True, check=False)
+    out = (r.stdout + r.stderr).strip()
+    if out:
+        print(out)
+    return r.returncode, out
+
+
+def chay_im_lang(script, args, env):
+    """Chạy script, KHÔNG in; trả (mã thoát, đầu ra)."""
+    r = subprocess.run([PYTHON, str(script), *args], cwd=ROOT, env=env, capture_output=True, text=True, check=False)
+    return r.returncode, (r.stdout + r.stderr).strip()
+
+
+_SO = re.compile(r"\d+")
+
+
+def loi_dinh_dang_cua_phan(dau_ra, lo, hi):
+    """Các lỗi định dạng THẬT trong đầu ra của `b4_gen_scripts.py --chi-kiem` khi chỉ có một phần của đề.
+    Bỏ các dòng chỉ do bản nháp mới có MỘT phần: 'bản nháp chưa có câu ...' và 'câu Nghe chưa có khối [VOICE]' cho các câu ngoài khoảng [lo, hi]."""
+    ra = []
+    for dong in dau_ra.splitlines():
+        if not dong.startswith(" - "):
+            continue
+        noi = dong[3:].strip()
+        if noi.startswith("bản nháp chưa có câu"):
+            continue
+        if noi.startswith("câu Nghe chưa có khối [VOICE]"):
+            thieu = {int(n) for n in _SO.findall(noi.split(":", 1)[1])} if ":" in noi else set()
+            if not thieu & set(range(lo, hi + 1)):
+                continue
+        ra.append(noi)
+    return ra
+
+
+def kiem_dinh_dang_phan(code, part, scratch, lo, hi, env):
+    """Cùng kiểm định dạng mà b4_gen_scripts.py sẽ làm sau khi gộp (khuôn [HÌNH], 'Phần AI vẽ', <보기> có đáp án mẫu, khối [VOICE]...),
+    chạy ngay trên phần đang soạn để tác nhân soạn thấy lỗi lúc soạn, không phải sau khi gộp."""
+    _, out = chay_im_lang(ROOT / "skill/scripts/b4_gen_scripts.py", [code, "--so-de", str(scratch), "--chi-kiem"], env)
+    loi = loi_dinh_dang_cua_phan(out, lo, hi)
+    if loi:
+        raise RuntimeError("Lỗi định dạng (b4_gen_scripts sẽ báo sau khi gộp): " + "; ".join(loi[:8])
+                           + (f" (và {len(loi) - 8} lỗi nữa)" if len(loi) > 8 else ""))
+
+
+MAX_NGOAI_LE = 6     # tối đa số ngoại lệ có lý do mỗi loại trong <phần>-report.json
+_NGU_PHAP_B5 = re.compile(r"^- câu (\d+): mẫu '([^']+)' xuất hiện đầu ở quyển (\d+) \(> (\d+)\)", re.M)
+_DA_DUNG_CB = re.compile(r"^CẢNH BÁO câu (\d+) \(nhóm", re.M)
+
+
+def doc_ngoai_le(code, part, khoa):
+    """Ngoại lệ có lý do trong exams/pbt/<mã>/parts/<phần>-report.json: [{"cau": N, "mau": "...", "ly_do": "≥10 ký tự"}]."""
+    tep = ROOT / "exams/pbt" / code / "parts" / (part + "-report.json")
+    try:
+        ds = json.loads(tep.read_text(encoding="utf-8")).get(khoa, [])
+    except (OSError, ValueError, AttributeError):
+        return []
+    ok = [x for x in ds if isinstance(x, dict) and type(x.get("cau")) is int
+          and isinstance(x.get("ly_do"), str) and len(x["ly_do"].strip()) >= 10]
+    return ok[:MAX_NGOAI_LE]
+
+
+def chan_ngu_phap(code, part, scratch):
+    """TOPIK I: cảnh báo ngữ pháp 'mẫu xuất hiện đầu ở quyển > trần' là CHẶN (người duyệt luôn nâng thành CHẶN) trừ khi
+    câu đó có ngoại lệ kèm lý do trong report. Không thấy báo cáo ngữ pháp thì báo lỗi, không bỏ qua."""
+    tep = Path(scratch) / code / "bao-cao-ngu-phap.md"
+    if not tep.is_file():
+        raise RuntimeError("Không thấy báo cáo ngữ pháp của phần " + part + "; không thể kiểm cảnh báo mẫu ngoài quyển 1–2")
+    canh = [(int(c), m, int(q)) for c, m, q, _ in _NGU_PHAP_B5.findall(tep.read_text(encoding="utf-8"))]
+    duoc_phep = {(x["cau"], x.get("mau")) for x in doc_ngoai_le(code, part, "ngoai_le_ngu_phap")}
+    thieu = [(c, m, q) for c, m, q in canh if (c, m) not in duoc_phep]
+    if thieu:
+        raise RuntimeError(
+            "Còn cảnh báo ngữ pháp mẫu ngoài quyển 1–2 chưa sửa và chưa có ngoại lệ: "
+            + "; ".join(f"câu {c} mẫu '{m}' (quyển {q})" for c, m, q in thieu)
+            + f". Sửa câu để bỏ mẫu, hoặc ghi vào {part}-report.json khóa ngoai_le_ngu_phap "
+              f"[{{\"cau\": N, \"mau\": \"...\", \"ly_do\": \"≥10 ký tự\"}}] (tối đa {MAX_NGOAI_LE})")
+    if canh:
+        print(f"Ngữ pháp: {len(canh)} cảnh báo mẫu ngoài quyển 1–2 đều có ngoại lệ kèm lý do.")
+
+
+def chan_da_dung(code, part, env):
+    """TOPIK I: đáp án đúng đã dùng ở ≥ 2 đề cùng nhóm câu là CHẶN trừ khi câu đó có ngoại lệ kèm lý do trong report."""
+    rc, out = lay_dau_ra(ROOT / "skill/scripts/b1_da_dung.py", ["kiem", code, part], env)
+    canh = [int(c) for c in _DA_DUNG_CB.findall(out)]
+    if rc != 0 and not canh:            # lỗi thật của script (không có cảnh báo nào), không được coi là đạt
+        raise RuntimeError("b1_da_dung.py kiem báo lỗi: " + out[-300:])
+    duoc_phep = {x["cau"] for x in doc_ngoai_le(code, part, "ngoai_le_da_dung")}
+    thieu = [c for c in canh if c not in duoc_phep]
+    if thieu:
+        raise RuntimeError(
+            "Còn đáp án đã dùng ở nhiều đề, chưa đổi và chưa có ngoại lệ: câu " + ", ".join(map(str, thieu))
+            + f". Đổi đáp án hoặc ngữ cảnh sang chỗ chưa dùng; nếu nhóm đã cạn lựa chọn, ghi vào {part}-report.json khóa "
+              f"ngoai_le_da_dung [{{\"cau\": N, \"ly_do\": \"≥10 ký tự\"}}] (tối đa {MAX_NGOAI_LE})")
+
+
 def draft_command(action, code, env, scope="all", phase=None):
     """Fixed local authoring checks; never accepts a script path or shell command."""
     exam(code)
@@ -89,10 +191,11 @@ def draft_command(action, code, env, scope="all", phase=None):
 def part_check(code, part, env, scope="all", final=False):
     """Check an author's part without racing on the shared draft or using /tmp."""
     exam(code)
-    ranges = {"nghe-a": (1, 30, "NGHE"), "nghe-b": (31, 50, "NGHE"),
-              "viet": (51, 54, "VIẾT"), "doc-a": (55, 79, "ĐỌC"), "doc-b": (80, 104, "ĐỌC")}
-    if "-T2-" not in code or part not in ranges:
-        raise ValueError("Phần TOPIK II không hợp lệ")
+    ranges = ({"nghe": (1, 30, "NGHE"), "doc": (31, 70, "ĐỌC")} if "-T1-" in code else
+              {"nghe-a": (1, 30, "NGHE"), "nghe-b": (31, 50, "NGHE"),
+               "viet": (51, 54, "VIẾT"), "doc-a": (55, 79, "ĐỌC"), "doc-b": (80, 104, "ĐỌC")})
+    if part not in ranges:
+        raise ValueError("Phần của đề " + code + " không hợp lệ")
     low, high, section = ranges[part]
     if scope == "all":
         scope = str(low) + "-" + str(high)
@@ -120,11 +223,22 @@ def part_check(code, part, env, scope="all", final=False):
             raise ValueError("Mỗi nhóm cần nhãn **Câu lệnh:** để bộ sinh kịch bản nhận đúng")
     (destination / "de-nhap.md").write_text("# PHẦN " + section + "\n\n" + draft, encoding="utf-8")
     call(ROOT / "skill/scripts/b5_check_structure.py", [code, "--so-de", str(scratch), "--cau", scope], env)
+    kiem_dinh_dang_phan(code, part, scratch, low, high, env)       # cùng kiểm định dạng của b4_gen_scripts, trên phần này
+    if "-T1-" in code and not final:
+        # TOPIK I: J1 (trùng ý với đề cũ) kiểm ngay mỗi khoảng vừa ghi, không chờ --final, để khỏi viết lại hàng loạt ở cuối
+        call(ROOT / "skill/scripts/b5_check_part.py", [code, part], env)
     if final:
         call(ROOT / "skill/scripts/b5_check_grammar.py", [code, "--so-de", str(scratch)], env)
-        if part.startswith("doc"):
+        if "-T1-" in code:
+            chan_ngu_phap(code, part, scratch)
+        if "-T2-" in code and part.startswith("doc"):
             call(ROOT / "skill/scripts/b5_check_mo_ho.py", [code, "--phan", part], env)
         call(ROOT / "skill/scripts/b5_check_part.py", [code, part], env)
+        if "-T1-" in code:
+            # TOPIK I (2026-12-17): đáp án đã dùng ở ≥ 2 đề là CHẶN (có ngoại lệ kèm lý do); chủ đề lặp giữa nhóm chỉ thông tin
+            chan_da_dung(code, part, env)
+            print("== Thông tin (không chặn): chủ đề lặp giữa nhóm")
+            call_info(ROOT / "skill/scripts/b5_check_chu_de.py", [code, "--so-de", str(scratch)], env)
 
 
 def media_command(code, env, images=None, text_questions=None, rebuild_pdf=False, chart_questions=None):
@@ -354,6 +468,61 @@ def notify(level, event, identity, codes, reason="unknown"):
         print(json.dumps(value, ensure_ascii=False))
 
 
+KPI_PER_DAY = 5          # số đề mỗi loại (TOPIK I, TOPIK II) mỗi ngày
+MAX_PER_SESSION = 2      # mỗi phiên tạo tối đa 2 đề (giữ ngữ cảnh ngắn); 5 đề = 2 + 2 + 1
+RUN_ACTIVE_HOURS = 6     # phiên chưa complete/failed mà bắt đầu quá số giờ này coi như đã chết
+
+
+def quota(level, day=None, now=None, skip_run=None):
+    """Quyết định phiên Scheduled này có làm không và làm mấy đề (chỉ đọc biên nhận cục bộ).
+
+    Đã xong = có biên nhận đăng `<mã>.json` ghi `xong` đúng ngày VÀ `<mã>-verified.json` đạt.
+    Đang chạy = có thư mục thông báo đã gửi `start.json` nhưng chưa có complete/failed, bắt đầu chưa
+    quá RUN_ACTIVE_HOURS giờ; tính cả hai loại vì chỉ một phiên tạo đề chạy tại một thời điểm.
+    Còn thiếu thì phiên sau tự bù, nên phiên lỗi không làm hụt KPI cuối ngày."""
+    now = time.time() if now is None else now
+    day = day or time.strftime("%Y-%m-%d", time.localtime(now))
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day) or level not in ("1", "2"):
+        raise ValueError("Cấp hoặc ngày không hợp lệ")
+    done = []
+    for path in sorted(STATE.glob("PBT-T" + level + "-*.json")):
+        if path.name.endswith("-verified.json"):
+            continue
+        code = path.stem
+        try:
+            record = json.loads(path.read_text())
+            proof = json.loads((STATE / (code + "-verified.json")).read_text())
+        except (OSError, ValueError):
+            continue
+        if str(record.get("xong", ""))[:10] == day and proof.get("result") == "PASS":
+            done.append(code)
+    active = []
+    if RECEIPTS.is_dir():
+        for folder in sorted(RECEIPTS.iterdir()):
+            start = folder / "start.json"
+            if folder.name == skip_run or not start.is_file():
+                continue
+            if (folder / "complete.json").exists() or (folder / "failed.json").exists():
+                continue
+            try:
+                from datetime import datetime
+                started = datetime.strptime(json.loads(start.read_text())["sent_at"], "%Y-%m-%dT%H:%M:%S%z").timestamp()
+            except (OSError, ValueError, KeyError):
+                started = start.stat().st_mtime
+            if 0 <= now - started < RUN_ACTIVE_HOURS * 3600:
+                active.append(folder.name)
+    missing = max(0, KPI_PER_DAY - len(done))
+    if active:
+        decision, count = "dung-dang-chay", 0
+    elif missing == 0:
+        decision, count = "dung-da-du", 0
+    else:
+        decision, count = "chay", min(MAX_PER_SESSION, missing)
+    return {"level": "TOPIK " + ("I" if level == "1" else "II"), "day": day, "target": KPI_PER_DAY,
+            "done": len(done), "done_codes": done, "missing": missing, "active_runs": active,
+            "decision": decision, "exams_this_session": count}
+
+
 def telegram_status():
     """Inspect only the configured bot and private recipient; never sends a message."""
     spec = importlib.util.spec_from_file_location("topik_telegram", ROOT / "skill/miwiz/telegram_notify.py")
@@ -372,25 +541,123 @@ def telegram_status():
     return result
 
 
+PHAN_SOAN = {"T1": ("nghe", "doc"), "T2": ("nghe-a", "nghe-b", "viet", "doc-a", "doc-b")}
+
+
+def vong_args(args):
+    """Đối số cố định cho b5_vong.py: không nhận đường dẫn hay lệnh tùy ý (thư mục dự án cho agent lấy từ ROOT)."""
+    if args.phase == "truoc":
+        ra = ["truoc", args.exam, "--thu-muc", str(ROOT)]
+        if args.gop:
+            ra.append("--gop")
+        if args.bo_qua_gen:
+            ra.append("--bo-qua-gen")
+        return ra
+    if args.gop or args.bo_qua_gen:
+        raise ValueError("--gop và --bo-qua-gen chỉ dùng với truoc")
+    return ["sau", args.exam] + (["--che-do-va"] if args.che_do_va else [])
+
+
+def ap_dung_sua_args(args):
+    """Đối số cố định cho b4_ap_dung_sua.py: tệp vá luôn là exams/pbt/<mã>/vong1/luot/va.json."""
+    ra = [args.exam, "--va", "exams/pbt/" + args.exam + "/vong1/luot/va.json"]
+    if args.cho_phep:
+        if not re.fullmatch(r"\d+(,\d+)*", args.cho_phep):
+            raise ValueError("--cho-phep phải dạng 7,8,9")
+        ra += ["--cho-phep", args.cho_phep]
+    if args.bo_qua_gen:
+        ra.append("--bo-qua-gen")
+    if args.thu:
+        ra.append("--thu")
+    return ra
+
+
+def agent_theo_lo(action, run_id_, exam_code, role, parts=None, tat_ca=False):
+    """Giao (agent-task) hoặc kiểm lại ngay trước khi gọi host (agent-dispatch) cho MỘT hoặc NHIỀU phần trong một lệnh,
+    để phiên điều phối khỏi tốn mỗi phần một lượt gọi. Trả về các dòng kết quả (mỗi phần một dòng, đúng định dạng cũ).
+    Tất cả các phần được kiểm trước; có phần lỗi thì không ghi tệp nào (không để một nửa lô)."""
+    scripts = str(Path(__file__).resolve().parents[2] / "skill/scripts")
+    if scripts not in sys.path:
+        sys.path.insert(0, scripts)
+    from agent_runtime import read, task, dispatch, write
+    from session_context import init_session, update_session
+    if tat_ca and parts:
+        raise ValueError("Chỉ dùng --part hoặc --tat-ca-phan, không dùng cả hai")
+    if tat_ca:
+        if role != "soan":
+            raise ValueError("--tat-ca-phan chỉ dành cho vai soạn")
+        parts = list(PHAN_SOAN["T1" if "-T1-" in exam_code else "T2"])
+    parts = list(parts) if parts else [None]
+    if len(set(parts)) != len(parts):
+        raise ValueError("Phần bị lặp trong --part")
+    directory = ROOT / "skill/miwiz/automation/outputs/agent-runs" / run_id_
+    init_session(run_id_, [exam_code])
+    plan = read(directory / "plan.json")
+    ra, ghi = [], []
+    phase = action + ("-" + role)
+    expected = []
+    for part in parts:
+        suffix = "-" + part if part else ""
+        expected.append("tasks/" + exam_code + "-" + role + suffix + ".json")
+    update_session(run_id_, phase, exams=[exam_code], current_files=["plan.json"] + expected)
+    try:
+        for part in parts:
+            suffix = "-" + part if part else ""
+            output = directory / "tasks" / (exam_code + "-" + role + suffix + ".json")
+            if action == "agent-dispatch":
+                ra.append(json.dumps(dispatch(plan, read(output)), ensure_ascii=False))
+            else:
+                result = task(plan, role, exam_code, part)
+                ghi.append((output, result))
+                ra.append(result["status"] + ": " + str(output))
+            update_session(run_id_, phase, exams=[exam_code], current_files=["plan.json"] + expected,
+                           event={"id": action + ":" + exam_code + ":" + role + ":" + str(part),
+                                  "at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+                                  "action": action, "exam": exam_code, "role": role, "part": part,
+                                  "status": "prepared" if action == "agent-task" else "validated"})
+    except Exception as exc:
+        update_session(run_id_, phase, exams=[exam_code], current_files=["plan.json"] + expected,
+                       last_error=f"{type(exc).__name__}: {str(exc)[:240]}")
+        raise
+    for output, result in ghi:           # chỉ ghi khi cả lô đã qua kiểm
+        write(output, result)
+    update_session(run_id_, phase, exams=[exam_code], current_files=["plan.json"] + expected)
+    return ra
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("doctor")
     sub.add_parser("telegram-status")
+    kpi = sub.add_parser("quota", help="Đếm KPI trong ngày và kiểm phiên đang chạy; chỉ đọc biên nhận cục bộ")
+    kpi.add_argument("level", choices=("1", "2"))
+    kpi.add_argument("--ngay", help="YYYY-MM-DD; mặc định hôm nay")
+    kpi.add_argument("--bo-qua", type=run_id, help="mã lượt của chính phiên này, không tính là phiên đang chạy")
     part = sub.add_parser("part-check", help="Kiểm nhóm đang soạn trong phần riêng, native runtime")
     part.add_argument("exam", type=exam)
-    part.add_argument("part", choices=("nghe-a", "nghe-b", "viet", "doc-a", "doc-b"))
+    part.add_argument("part", choices=("nghe-a", "nghe-b", "viet", "doc-a", "doc-b", "nghe", "doc"))
     part.add_argument("--cau", default="all")
     part.add_argument("--final", action="store_true")
     agents = sub.add_parser("agents", help="Kiểm inventory tác nhân của lượt; không gọi mạng")
     agents.add_argument("profile", choices=("codex", "claude-code", "generic"))
     agents.add_argument("run_id", type=run_id)
+    session = sub.add_parser("session-init", help="Tạo checkpoint nhỏ và cache hướng dẫn cho lượt mới")
+    session.add_argument("run_id", type=run_id)
+    session.add_argument("exams", nargs="+", type=exam)
+    state = sub.add_parser("session-state", help="Đọc checkpoint nhỏ của một lượt")
+    state.add_argument("run_id", type=run_id)
+    report = sub.add_parser("token-report", help="Đọc hoặc làm mới báo cáo usage của một lượt")
+    report.add_argument("run_id", type=run_id)
     for action in ("agent-task", "agent-dispatch"):
         agent_task = sub.add_parser(action, help="Payload tác nhân và kiểm lại ngay trước khi gọi host")
         agent_task.add_argument("run_id", type=run_id)
         agent_task.add_argument("exam", type=exam)
         agent_task.add_argument("role", choices=("dieu-phoi", "soan", "giai-mu", "duyet-A", "sua-loi"))
-        agent_task.add_argument("--part", choices=("nghe-a", "nghe-b", "viet", "doc-a", "doc-b"))
+        agent_task.add_argument("--part", nargs="+", choices=("nghe-a", "nghe-b", "viet", "doc-a", "doc-b", "nghe", "doc"),
+                                help="một hoặc nhiều phần: giao hoặc kiểm cả lô trong MỘT lệnh")
+        agent_task.add_argument("--tat-ca-phan", action="store_true",
+                                help="vai soạn: mọi phần của đề (T1: nghe doc; T2: nghe-a nghe-b viet doc-a doc-b)")
     command = sub.add_parser("test")
     command.add_argument("suite", choices=("pdf", "agents", "all"))
     for action in ("check", "scripts", "grammar", "extra", "similar", "topics", "review-pack", "audit"):
@@ -401,6 +668,17 @@ def main():
     command = sub.add_parser("evals")
     command.add_argument("phase", choices=("chuan-bi", "chuan-bi-lai", "gom", "gom-lai", "giai-lai"))
     command.add_argument("exam", type=exam)
+    command = sub.add_parser("vong", help="Gộp lệnh điều phối một vòng evals (b5_vong.py): truoc = [gộp parts] + sinh kịch bản + chuẩn bị lượt; sau = gom kết quả")
+    command.add_argument("phase", choices=("truoc", "sau"))
+    command.add_argument("exam", type=exam)
+    command.add_argument("--gop", action="store_true", help="truoc: gộp parts/ thành de-nhap.md")
+    command.add_argument("--che-do-va", action="store_true", help="sau: thêm chế độ vá JSON vào lời giao việc sửa lỗi")
+    command.add_argument("--bo-qua-gen", action="store_true", help="truoc: bỏ bước sinh kịch bản (chỉ khi thử trên đề thiếu câu)")
+    command = sub.add_parser("ap-dung-sua", help="Áp bản vá vong1/luot/va.json (b4_ap_dung_sua.py): thay đúng khối câu/nhóm, kiểm và khôi phục khi lỗi")
+    command.add_argument("exam", type=exam)
+    command.add_argument("--cho-phep", help="danh sách câu được sửa, ví dụ 7,8,9 (mặc định: phiếu sửa)")
+    command.add_argument("--bo-qua-gen", action="store_true", help="không sinh lại phần tự sinh (chỉ khi thử trên đề thiếu câu)")
+    command.add_argument("--thu", action="store_true", help="chỉ kiểm, không ghi")
     for action in ("deck-thumbnails", "lesson-prices"):
         command = sub.add_parser(action, help="Hoàn tất metadata cố định của đề đã có trong đúng lượt")
         command.add_argument("run_id", type=run_id)
@@ -420,6 +698,23 @@ def main():
     command.add_argument("exams", nargs="+", type=exam)
     command.add_argument("--reason", choices=tuple(REASONS), default="unknown")
     args = parser.parse_args()
+    if args.action == "session-init":
+        sys.path.insert(0, str(ROOT / "skill/scripts"))
+        from session_context import init_session
+        result = init_session(args.run_id, args.exams)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return
+    if args.action == "session-state":
+        path = ROOT / "skill/miwiz/automation/outputs/agent-runs" / args.run_id / "session-state.json"
+        if not path.is_file():
+            raise RuntimeError("Chưa có checkpoint: chạy session-init trước")
+        print(path.read_text(encoding="utf-8"), end="")
+        return
+    if args.action == "token-report":
+        sys.path.insert(0, str(ROOT / "skill/scripts"))
+        from session_context import refresh_token_report
+        print(json.dumps(refresh_token_report(args.run_id), ensure_ascii=False, indent=2))
+        return
     if args.action in ("agents", "agent-task", "agent-dispatch"):
         sys.path.insert(0, str(ROOT / "skill/scripts"))
         from agent_runtime import read, resolve, task, dispatch, write
@@ -430,18 +725,17 @@ def main():
             bindings = read(directory / "bindings.json") if (directory / "bindings.json").exists() else {}
             result = resolve(args.profile, read(directory / "runtime.json"), bindings)
         else:
-            suffix = "-" + args.part if args.part else ""
-            output = directory / "tasks" / (args.exam + "-" + args.role + suffix + ".json")
-            if args.action == "agent-dispatch":
-                result = dispatch(read(directory / "plan.json"), read(output))
-                print(json.dumps(result, ensure_ascii=False))
-                return
-            result = task(read(directory / "plan.json"), args.role, args.exam, args.part)
+            for dong in agent_theo_lo(args.action, args.run_id, args.exam, args.role, args.part, args.tat_ca_phan):
+                print(dong)
+            return
         write(output, result)
         print(result["status"] + ": " + str(output))
         return
     if args.action == "telegram-status":
         telegram_status()
+        return
+    if args.action == "quota":
+        print(json.dumps(quota(args.level, args.ngay, skip_run=args.bo_qua), ensure_ascii=False))
         return
     if args.action == "notify":
         notify(args.level, args.event, args.run_id, args.exams, args.reason)
@@ -461,6 +755,12 @@ def main():
             return
         subprocess.run([PYTHON, "-W", "ignore::ResourceWarning", "-m", "unittest", "discover", "-s", "tests",
                         "-p", "test_scripts.py", "-k", "TestBuildPdf"], cwd=ROOT, env=env, check=True)
+        return
+    if args.action == "vong":
+        call(ROOT / "skill/scripts/b5_vong.py", vong_args(args), env)
+        return
+    if args.action == "ap-dung-sua":
+        call(ROOT / "skill/scripts/b4_ap_dung_sua.py", ap_dung_sua_args(args), env)
         return
     if args.action in ("check", "scripts", "grammar", "extra", "similar", "topics", "review-pack", "audit", "evals"):
         draft_command(args.action, args.exam, env, getattr(args, "cau", "all"), getattr(args, "phase", None))

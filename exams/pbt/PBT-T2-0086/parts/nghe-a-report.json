@@ -1,0 +1,427 @@
+{
+  "part": "nghe-a",
+  "da_soan": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "checks": {
+    "exam": "PBT-T2-0086",
+    "time": "2026-12-17T07:42:09.912890+07:00",
+    "doctor": "Native Python 3.9 runtime OK",
+    "scope": "Chỉ hai tệp phần được giao; runner tự ghi scratch trong .runtime theo thiết kế, không sửa master/chuẩn/script",
+    "model": "Host giới thiệu GPT-6; không có công cụ agent/model inventory trong phiên này; không xác nhận gpt-6.1-sol, không bịa preflight/receipt; đây là vai soạn được giao trực tiếp, không cấp mã hay notify",
+    "count": 30,
+    "points": 60,
+    "voices": 25,
+    "images": {
+      "total": 12,
+      "A": 8,
+      "E": 4,
+      "size": "715x475 px"
+    },
+    "headers_answers_points_match_frame": true,
+    "voice_Hangul_lengths": {
+      "1": 113,
+      "2": 109,
+      "3": 84,
+      "4": 36,
+      "5": 58,
+      "6": 60,
+      "7": 39,
+      "8": 34,
+      "9": 80,
+      "10": 123,
+      "11": 78,
+      "12": 96,
+      "13": 159,
+      "14": 159,
+      "15": 136,
+      "16": 167,
+      "17": 162,
+      "18": 166,
+      "19": 127,
+      "20": 112,
+      "21–22": 189,
+      "23–24": 210,
+      "25–26": 272,
+      "27–28": 232,
+      "29–30": 264
+    },
+    "length_targets": "Đủ25đoạn trong giới hạn và dải mục tiêu gốc của khung",
+    "part_check_scopes": [
+      "1-3",
+      "4-8",
+      "9-12",
+      "13-16",
+      "17-20",
+      "21-22",
+      "23-24",
+      "25-26",
+      "27-28",
+      "29-30",
+      "--final"
+    ],
+    "final": {
+      "structure_errors": 0,
+      "structure_notes": 9,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "J1_suspected_pairs": 2,
+      "compared_exams": 85,
+      "parallel_drafts_seen": 0,
+      "exit_code": 1,
+      "reason": "b5_check_part trả1 khi còn2cặp nghi ngờ; tự kiểm chỉ trùng bề mặt, bằng chứng từng cặp trong nghi_ngo_j1; KHÔNG báo runner PASS"
+    },
+    "vocab_evidence": [
+      {
+        "tu_tieng_Han": "그거",
+        "id": "62251",
+        "nghia_id": "2",
+        "chu_Han": "앞에서 이미 이야기한 대상을 가리키는 말.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "cái đó, việc đó, điều đó",
+            "giai_nghia": "Từ chỉ đối tượng đã nói đến ở phía trước."
+          }
+        ],
+        "grade_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62251",
+        "cau": [
+          1,
+          2
+        ],
+        "xu_ly": "giữ trong VOICE; 그건 chỉ hộp đã nói"
+      },
+      {
+        "tu_tieng_Han": "나란히",
+        "id": "16302",
+        "nghia_id": "2",
+        "chu_Han": "선이나 면이 서로 평행하게.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "song song",
+            "giai_nghia": "Đường thẳng hay mặt phẳng song hành với nhau."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302",
+        "cau": [
+          9
+        ],
+        "xu_ly": "giữ trong VOICE; đặt hai dây song song để so chiều dài"
+      },
+      {
+        "tu_tieng_Han": "구슬",
+        "id": "36375",
+        "nghia_id": "2",
+        "chu_Han": "유리나 사기 등으로 둥글게 만든 놀이 도구.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bi, viên bi ",
+            "giai_nghia": "Đồ chơi làm thành hình tròn bằng sứ hoặc thuỷ tinh. "
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36375",
+        "cau": [
+          12
+        ],
+        "xu_ly": "giữ trong VOICE; các viên bi đựng trong túi"
+      },
+      {
+        "tu_tieng_Han": "칠하다",
+        "id": "28124",
+        "nghia_id": "1",
+        "chu_Han": "물체의 겉면에 어떤 액체나 물감을 바르다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sơn, quét sơn, tô màu",
+            "giai_nghia": "Quét màu nước hay chất lỏng nào đó lên bề mặt của vật thể"
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28124",
+        "cau": [
+          16
+        ],
+        "xu_ly": "giữ trong VOICE; không sơn màu; phương án dùng 바르다 trong kho"
+      },
+      {
+        "tu_tieng_Han": "승합차",
+        "id": "65779",
+        "nghia_id": "1",
+        "chu_Han": "많은 사람을 태울 수 있는 대형 자동차.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "xe nhiều chỗ, xe khách",
+            "giai_nghia": "Xe ô tô cỡ lớn có thể chở được hơn mười người."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65779",
+        "cau": [
+          23,
+          24
+        ],
+        "xu_ly": "giữ trong VOICE; xe nhiều chỗ thuê để chuyển hộp"
+      },
+      {
+        "tu_tieng_Han": "굵기",
+        "id": "33703",
+        "nghia_id": "1",
+        "chu_Han": "물건의 둘레나 너비가 큰 정도.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "độ rộng lớn, mức to lớn",
+            "giai_nghia": "Mức độ to lớn về chiều rộng hay chu vi của đồ vật."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33703",
+        "cau": [
+          25,
+          26
+        ],
+        "xu_ly": "giữ trong VOICE; độ lớn tiết diện dây, không phải giọng"
+      },
+      {
+        "tu_tieng_Han": "버티다",
+        "id": "14497",
+        "nghia_id": "6",
+        "chu_Han": "무게나 압력 등을 견디다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "chịu",
+            "giai_nghia": "Chịu đựng sức nặng hay áp lực."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497",
+        "cau": [
+          25,
+          26
+        ],
+        "xu_ly": "giữ trong VOICE; chịu sức nặng, không phải kiên trì ý kiến"
+      },
+      {
+        "tu_tieng_Han": "느슨하다",
+        "id": "40430",
+        "nghia_id": "1",
+        "chu_Han": "잡아매거나 묶은 끈, 매듭 등이 살짝 풀어져 헐겁다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "lỏng lẻo",
+            "giai_nghia": "Dây buộc, nút thắt được nới ra và lỏng lẻo."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40430",
+        "cau": [
+          9
+        ],
+        "xu_ly": "đã loại sau sửa J1; máy từng nêu 느슨, literal này không có mục; đối chiếu tính từ 느슨하다"
+      },
+      {
+        "tu_tieng_Han": "당기다",
+        "id": "61381",
+        "nghia_id": "2",
+        "chu_Han": "어디에 매어져 있는 줄을 자기 쪽으로 당겨 팽팽하게 만들다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "kéo, lôi",
+            "giai_nghia": "Kéo sợi dây đang cột vào đâu đó về phía mình và làm cho căng ra."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381",
+        "cau": [
+          12
+        ],
+        "xu_ly": "đã thay bằng 조이다 trong kho"
+      },
+      {
+        "tu_tieng_Han": "저쪽",
+        "id": "75761",
+        "nghia_id": "1",
+        "chu_Han": "말하는 사람과 듣는 사람으로부터 멀리 있는 곳이나 방향을 가리키는 말.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "đằng kia, chỗ ấy, phía đó ",
+            "giai_nghia": "Từ chỉ phương hướng hay nơi chốn xa với người đang nói và nghe. "
+          }
+        ],
+        "grade_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75761",
+        "cau": [
+          7
+        ],
+        "xu_ly": "đã thay bằng 시장 trong kho"
+      },
+      {
+        "tu_tieng_Han": "여분",
+        "id": "67717",
+        "nghia_id": "1",
+        "chu_Han": "어떤 양을 채우고 남은 부분.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "phần thừa ra, phần dôi ra",
+            "giai_nghia": "Phần còn thừa lại sau khi lấp đầy một lượng nào đó."
+          }
+        ],
+        "grade_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67717",
+        "cau": [
+          20
+        ],
+        "xu_ly": "đã thay bằng 하나 더 hoặc 두 개 trong kho"
+      },
+      {
+        "tu_tieng_Han": "망가뜨리다",
+        "id": "51594",
+        "nghia_id": "1",
+        "chu_Han": "부수거나 깨거나 또는 고장 나게 해서 완전히 못 쓰게 만들다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "phá hoại, phá hỏng, phá vỡ",
+            "giai_nghia": "Đập phá, làm vỡ hay làm hỏng khiến cho hoàn toàn không dùng được."
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=51594",
+        "cau": [
+          20
+        ],
+        "xu_ly": "đã thay bằng 부러지다 trong kho"
+      },
+      {
+        "tu_tieng_Han": "객석",
+        "id": "22484",
+        "nghia_id": "1",
+        "chu_Han": "극장이나 경기장 등에서 입장객 혹은 관람객들이 앉는 자리.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ghế khách, ghế khán giả",
+            "giai_nghia": "Chỗ khách tham quan hoặc tham dự ngồi ở những nơi như rạp hát hoặc sân thi đấu. "
+          }
+        ],
+        "grade_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22484",
+        "cau": [
+          29,
+          30
+        ],
+        "xu_ly": "đã loại khi chuyển nghề ánh sáng sân khấu sang điều chỉnh ánh sáng chụp sản phẩm"
+      }
+    ],
+    "vocab_source": "vocab/krdict_han_viet.jsonl; khóa tu_tieng_Han + id + nghĩa; chỉ mục/nghĩa/cấp/link, không lấy ví dụ",
+    "vocab_kept_unique": 7,
+    "unverified_retained_words": [],
+    "grade_note": "KRDICT 초/중/고급 chỉ tham khảo; không tự gán exactTOPIK1–6",
+    "self_solution": "Đã thử bốn phương án từng câu và từng nhóm chung; kết luận đúng một đáp án trong tự kiểm, không thay cho giải mù",
+    "exception_strategy": "Câu3 mọi nhiễu J5 do thư viện đồ thị chỉ có J5; không gán mã tranh sai cho đồ thị",
+    "draft_sha256": "455f4cdbe38b618ae7f01039725812227189110fb3425512892c846a2e65c5c3"
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 7,
+      "de_kia": "PBT-T2-0074",
+      "cau_kia": 5,
+      "score": 0.53,
+      "phan_loai_tu_kiem": "chỉ trùng bề mặt, giữ",
+      "ly_do": "Cùng câu cảm ơn thông dụng 알려 주셔서 고마워요; tình huống này báo mưa để mang ô, đề kia hỏi mua tem gửi bưu thiếp. Thông tin cần nghe khác; điểm nội dung0.06, đáp án1.00. Chưa có phán quyết reviewer."
+    },
+    {
+      "cau": 1,
+      "de_kia": "PBT-T2-0077",
+      "cau_kia": 1,
+      "score": 0.58,
+      "phan_loai_tu_kiem": "chỉ trùng bề mặt, giữ",
+      "ly_do": "Trùng placeholder (그림 1_1.png), không trùng vật/hành động đo: đặt thẻ xe nằm ngửa trên vùng quầy cạnh hộp chìa khóa khác dựng đĩa lớn/nhỏ lên hai tầng giá bếp. Điểm nội dung0.15, đáp án1.00. Không đổi tên tệp để né máy; chưa có phán quyết reviewer."
+    },
+    {
+      "cau": 3,
+      "de_kia": "PBT-T2-0081",
+      "cau_kia": 3,
+      "phan_loai_tu_kiem": "đã sửa",
+      "ly_do": "Ban đầu cùng tăng-giảm-tăng theo bốn tuần. Đã soạn lại thông tin thành cực đại tuần2 và tuần3=tuần4 với cả bốn đồ thị mới; không chỉ đổi số. Lần cuối không còn cặp này."
+    },
+    {
+      "cau": 9,
+      "de_kia": "PBT-T2-0082",
+      "cau_kia": 9,
+      "phan_loai_tu_kiem": "đã sửa",
+      "ly_do": "Ban đầu cùng kiểm dây trước lúc xuất phát. Đã đổi thành đối chiếu hai chiều dài dây tạp dề trước khi cắt, khác quyết định kiểm nút buộc túi trước vận chuyển; lần cuối không còn cặp này."
+    },
+    {
+      "cau": 29,
+      "de_kia": "PBT-T2-0065",
+      "cau_kia": 29,
+      "phan_loai_tu_kiem": "đã sửa",
+      "ly_do": "Ban đầu cùng nghề ánh sáng sân khấu bám diễn viên. Đã chuyển sang nghề điều khiển ánh sáng chụp sản phẩm, đo phản xạ chai/tấm tản sáng/kiểm mực nước; không chuyển vị trí diễn viên. Giữ đúng chủ đề nghề điều khiển ánh sáng; lần cuối không còn cặp này."
+    }
+  ],
+  "chu_de": {
+    "1": "Đặt thẻ xe nằm ngửa lên quầy, không bỏ vào hộp chìa khóa",
+    "2": "Lấy hộp bút lớn ở bên phải ngăn dưới",
+    "3": "Đơn đặt chỗ theo tuần: 20,50,30,30; cực đại tuần2, tuần3=4",
+    "4": "Chấp nhận nhờ giữ cửa khi hai tay mang đồ",
+    "5": "Đổi lịch tập từ sáng sang chiều",
+    "6": "Đổi nhiệm vụ chỉ đường sang phát đồ vì đau họng",
+    "7": "Cảm ơn lời báo trời mưa",
+    "8": "Đáp lời từ chối mời ăn vì có hẹn với em",
+    "9": "Nữ so hai dây buộc tạp dề có cùng chiều dài trước khi cắt",
+    "10": "Nữ lấy bảng tên trong phong bì tại văn phòng",
+    "11": "Nữ lấy hai cốc, nam mang ấm, bánh đã bày",
+    "12": "Nữ đổi túi đựng bi lớn hơn thay siết dây",
+    "13": "Lớp tranh in từ bản gỗ; tự mang tạp dề",
+    "14": "Thi tháp giấy; đồng chiều cao xét dùng ít giấy hơn",
+    "15": "Lịch kiểm máy lọc nước theo cơ sở",
+    "16": "Nghề làm vật gỗ nhỏ theo thớ gỗ; không sơn màu",
+    "17": "Chọn chương quan tâm trước trong sách có các chương độc lập",
+    "18": "Hỏi người phụ trách về cách nộp tranh, không suy từ năm trước",
+    "19": "Chọn màu giấy để dễ đọc chữ",
+    "20": "Mang thước thứ hai để dự phòng",
+    "21–22": "Xếp bàn triển lãm chậu cây và chừa lối đi cho khách",
+    "23–24": "Đặt xe lớn chuyển hộp từ9đến15giờ; sáu vạn won",
+    "25–26": "Nghề kiểm dây: lực phá hủy, lặp lực nhỏ, điều kiện ướt",
+    "27–28": "Đổi thứ tự cuộc họp: nghe trải nghiệm trước, giới thiệu sau; giữ giờ/phòng",
+    "29–30": "Nghề điều chỉnh ánh sáng chụp sản phẩm: phản xạ chai, tấm trắng/đen và kiểm mực nước"
+  },
+  "limitations": [
+    "Chưa gộp de-nhap.md, kiểm chủ đề/đa dạng toàn đề hoặc toàn lô.",
+    "Chưa giải mù, duyệt bản ngữ, evals; không tuyên bố ĐẠT EVALS VÒNG1.",
+    "Không tạo media, upload Miwiz, Telegram, cấp mã hoặc gọi agents.",
+    "Hai cặp J1 còn được máy nêu; nhận định không cùng ý là tự kiểm của người soạn, chờ vai duyệt độc lập.",
+    "Không chạy riêng b1_da_dung.py kiem vì lời giao chỉ định runner part-check; đã đọc bảng da-dung và chạy J1.",
+    "Cảnh báo ngữ pháp regex ban đầu đã diễn đạt lại; bản cuối0CHẶN/0CẢNH BÁO.",
+    "Không mở đề cũ/giáo trình/reviewer; chỉ đọc trích cặp mà công cụ J1 trả về."
+  ]
+}

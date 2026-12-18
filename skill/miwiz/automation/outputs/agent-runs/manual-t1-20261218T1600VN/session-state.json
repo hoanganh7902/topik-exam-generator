@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "run_id": "manual-t1-20261218T1600VN",
+  "created_at": "2026-12-18T15:43:37+07:00",
+  "updated_at": "2026-12-18T16:10:39+07:00",
+  "profile": "codex",
+  "phase": "agent-dispatch-duyet-A",
+  "exams": {
+    "PBT-T1-0087": {
+      "status": "pending",
+      "phase": "bootstrap"
+    }
+  },
+  "context_cache": {
+    "summary": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/manual-t1-20261218T1600VN/context-cache/rules-summary.md",
+    "hashes": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/manual-t1-20261218T1600VN/context-cache/rules-hashes.json",
+    "rules_changed": false
+  },
+  "current_files": [
+    "plan.json",
+    "tasks/PBT-T1-0087-duyet-A.json"
+  ],
+  "last_error": null,
+  "history": [
+    {
+      "at": "2026-12-18T15:43:49+07:00",
+      "from": "bootstrap",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T15:43:49+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T15:52:40+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T15:52:40+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T16:03:33+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T16:03:33+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-duyet-A"
+    },
+    {
+      "at": "2026-12-18T16:03:33+07:00",
+      "from": "agent-task-duyet-A",
+      "to": "agent-dispatch-giai-mu"
+    },
+    {
+      "at": "2026-12-18T16:03:33+07:00",
+      "from": "agent-dispatch-giai-mu",
+      "to": "agent-dispatch-duyet-A"
+    },
+    {
+      "at": "2026-12-18T16:07:45+07:00",
+      "from": "agent-dispatch-duyet-A",
+      "to": "agent-task-sua-loi"
+    },
+    {
+      "at": "2026-12-18T16:07:45+07:00",
+      "from": "agent-task-sua-loi",
+      "to": "agent-dispatch-sua-loi"
+    },
+    {
+      "at": "2026-12-18T16:10:38+07:00",
+      "from": "agent-dispatch-sua-loi",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T16:10:38+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-duyet-A"
+    },
+    {
+      "at": "2026-12-18T16:10:38+07:00",
+      "from": "agent-task-duyet-A",
+      "to": "agent-dispatch-giai-mu"
+    },
+    {
+      "at": "2026-12-18T16:10:39+07:00",
+      "from": "agent-dispatch-giai-mu",
+      "to": "agent-dispatch-duyet-A"
+    }
+  ]
+}

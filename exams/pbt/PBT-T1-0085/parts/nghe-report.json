@@ -1,0 +1,366 @@
+{
+  "part": "nghe",
+  "da_soan": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "checks": {
+    "runtime": "doctor: Native Python 3.9 runtime OK",
+    "doc_goi": "Đã đọc đủ ba doc-het, có HẾT TỆP 1/3, 2/3, 3/3 và HẾT GÓI. Lượt đọc đầu bị host cắt output nên đã đọc bổ sung phần bị cắt.",
+    "nhip": "Đã ghi và kiểm 1–14 (4 nhóm), 15–26 (4 nhóm), 27–30 (2 nhóm cuối). Các lượt kiểm sớm bị bộ kiểm định dạng yêu cầu cả VOICE chưa soạn ở ngoài khoảng.",
+    "structure": "part-check --final: kiểm 30 câu, 0 lỗi; 14 ghi chú từ vựng trong hạn mức. Các độ dài mục tiêu đều không còn ghi chú lệch bậc.",
+    "grammar": "0 CHẶN, 0 CẢNH BÁO, 1 ghi chú; không dùng ngoại lệ ngữ pháp.",
+    "j1": "Đã sửa câu 2 từ hỏi giá vở sang số tờ; còn hai cặp nghi ngờ bề mặt, xem nghi_ngo_j1.",
+    "dap_an_da_dung": "Đã đổi câu 7 từ 그릇 가게 sang 상가 để tránh trùng đề soạn song song. Ngoại lệ tên ảnh 15–16 được giải thích riêng.",
+    "tu_giai": "Đã đối chiếu lần lượt bốn lựa chọn của mỗi câu và viết lý do cho cả ba nhiễu. Đây là tự kiểm soạn, không phải giải mù độc lập hay evals.",
+    "final_exit_code": 1,
+    "final_stop_reason": "J1 còn 2 cặp nghi ngờ bề mặt ở câu 8 và 15; đã ghi lý do từng cặp. Runner dừng tại J1, chưa tới kiểm đáp án đã dùng và thông tin trùng chủ đề.",
+    "dap_an_da_dung_kiem_rieng": "b1_da_dung.py kiem: chỉ còn cảnh báo tên ảnh câu 15, 16; có 2 ngoại lệ với lý do. Câu 7 sau khi đổi sang 상가 không còn cảnh báo."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 2,
+      "de_doi_chieu": [
+        "PBT-T1-0047:1",
+        "PBT-T1-0051:1"
+      ],
+      "xu_ly": "Đã viết lại: hỏi số tờ của một cuốn vở thay hỏi giá; lượt kiểm sau không còn nêu cặp này."
+    },
+    {
+      "cau": 8,
+      "de_doi_chieu": "PBT-T1-0062:8",
+      "cung_y": false,
+      "ly_do": "Chỉ trùng địa điểm sân trượt. Đề này nói mặt băng đông người và nơi thuê giày; đoạn đối chiếu do máy đưa ra nói người mới trượt sợ và nhờ nắm tay. Hai thông tin cần suy luận khác nhau. Địa điểm mới có một đề dùng theo da-dung."
+    },
+    {
+      "cau": 15,
+      "de_doi_chieu": "PBT-T1-0083:15",
+      "cung_y": false,
+      "ly_do": "Máy so đáp án là tên tệp 15_3.png, không phải nội dung tranh. Đề này đặt trống trước nữ để nữ đánh; đoạn đối chiếu là gấp báo thành thuyền, khác vật, hành động, tình huống và cảnh."
+    }
+  ],
+  "chu_de": {
+    "1": "nhà sách: có bán cuốn sách",
+    "2": "số tờ trong vở",
+    "3": "kính khách để trên quầy",
+    "4": "quốc gia của bản đồ",
+    "5": "nhờ giữ cửa khi mang đồ",
+    "6": "đổi lịch hẹn sang ngày kia",
+    "7": "tòa nhà thương mại nhiều cửa hàng",
+    "8": "thuê giày tại sân trượt",
+    "9": "xếp ghế tròn để thảo luận trong phòng học",
+    "10": "xếp ghế bên đàn ở phòng nhạc",
+    "11": "chỗ đặt hộp bút",
+    "12": "tìm kéo trong hộp",
+    "13": "câu lạc bộ tuyển thành viên",
+    "14": "vật liệu lớp thủ công",
+    "15": "đặt trống cho nữ đánh",
+    "16": "thực hành phết mật ong lên bánh",
+    "17": "mua nước trước lấy túi ở nhà",
+    "18": "mua bánh sáng hôm sau",
+    "19": "kiểm số xe trước gọi tên tại sân trường",
+    "20": "mượn máy ảnh cho chuyến dã ngoại",
+    "21": "ăn trưa rồi nhận bóng tại kho",
+    "22": "trao đổi với giáo viên trước đăng ký bơi",
+    "23": "mượn bàn lớn ít sử dụng",
+    "24": "sửa ô giữ kỷ niệm",
+    "25-26": "kêu gọi đăng ký cho mượn đồ giữa hàng xóm",
+    "27-28": "thủ tục mượn ghế cho buổi diễn rối",
+    "29-30": "sửa bánh xe vali trước chuyến đi"
+  },
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [
+    {
+      "cau": 15,
+      "ly_do": "Đáp án là tên ảnh bắt buộc 15_3.png theo vị trí ③ của khung, không phải nội dung ngôn ngữ tái sử dụng. Cảnh trống đặt trước nữ khác hoàn toàn tranh gấp thuyền của 0083; không đổi mã ảnh để né máy."
+    },
+    {
+      "cau": 16,
+      "ly_do": "Đáp án là tên ảnh 16_4.png theo vị trí ④ của khung; tên ảnh quy chuẩn giống giữa đề không đồng nghĩa trùng hành động. Đề này đo nam phết mật ong lên bánh; J1 không nêu cặp cùng ý ở câu 16."
+    }
+  ],
+  "danh_chung_tu_vung": [
+    {
+      "cau": [
+        23
+      ],
+      "tu_tieng_Han": "귀찮다",
+      "id": "37050",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "phiền phức, bực mình",
+          "giai_nghia": "Ghét và khó chịu."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37050"
+    },
+    {
+      "cau": [
+        17
+      ],
+      "tu_tieng_Han": "꺼내다",
+      "id": "62265",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "rút ra, lôi ra, lấy ra",
+          "giai_nghia": "Khiến cho đồ vật đang ở trong ra ngoài."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62265"
+    },
+    {
+      "cau": [
+        23
+      ],
+      "tu_tieng_Han": "두다",
+      "id": "67470",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "đặt, để",
+          "giai_nghia": "Đặt ở chỗ nào đó."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67470"
+    },
+    {
+      "cau": [
+        18
+      ],
+      "tu_tieng_Han": "딱딱하다",
+      "id": "15087",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "cứng, cứng cáp",
+          "giai_nghia": "Rất rắn và  cứng."
+        }
+      ],
+      "krdict_trinh_do": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15087"
+    },
+    {
+      "cau": [
+        29,
+        30
+      ],
+      "tu_tieng_Han": "떨어지다",
+      "id": "89796",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "rơi, rớt",
+          "giai_nghia": "Rơi từ trên xuống dưới."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89796"
+    },
+    {
+      "cau": [
+        29,
+        30
+      ],
+      "tu_tieng_Han": "바퀴",
+      "id": "15443",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "vòng quay, bánh xe",
+          "giai_nghia": "Vật được làm thành hình tròn để quay hay lăn đi."
+        }
+      ],
+      "krdict_trinh_do": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15443"
+    },
+    {
+      "cau": [
+        29,
+        30
+      ],
+      "tu_tieng_Han": "사흘",
+      "id": "62144",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "(Không có từ tương ứng)",
+          "giai_nghia": "Ba ngày."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62144"
+    },
+    {
+      "cau": [
+        24
+      ],
+      "tu_tieng_Han": "새것",
+      "id": "83551",
+      "nghia_id": "2",
+      "nghia": [
+        {
+          "tu_tuong_duong": "đồ mới ",
+          "giai_nghia": "Đồ vật chưa sử dụng lần nào."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83551"
+    },
+    {
+      "cau": [
+        27,
+        28
+      ],
+      "tu_tieng_Han": "신분증",
+      "id": "65903",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "chứng minh thư, giấy tờ tùy thân",
+          "giai_nghia": "Thẻ hoặc giấy tờ chứng minh thân phận hay nơi thuộc về của cá nhân."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65903"
+    },
+    {
+      "cau": [
+        8
+      ],
+      "tu_tieng_Han": "얼음",
+      "id": "67327",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "(cục) nước đá",
+          "giai_nghia": "Cái rắn do nước đóng băng."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67327"
+    },
+    {
+      "cau": [
+        25,
+        26
+      ],
+      "tu_tieng_Han": "여러분",
+      "id": "28028",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "các bạn, các quí vị",
+          "giai_nghia": "Cách gọi trân trọng cho ngôi thứ hai số nhiều."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28028"
+    },
+    {
+      "cau": [
+        20
+      ],
+      "tu_tieng_Han": "이거",
+      "id": "71128",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "cái này",
+          "giai_nghia": "Từ chỉ cái ở gần người nói hoặc cái mà người nói đang nghĩ đến."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71128"
+    },
+    {
+      "cau": [
+        25,
+        26
+      ],
+      "tu_tieng_Han": "이웃",
+      "id": "31487",
+      "nghia_id": "2",
+      "nghia": [
+        {
+          "tu_tuong_duong": "hàng xóm, người láng giềng",
+          "giai_nghia": "Nhà ở gần nhà mà mình đang sống. Hoặc người sống ở đó."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=31487"
+    },
+    {
+      "cau": [
+        21
+      ],
+      "tu_tieng_Han": "창고",
+      "id": "71808",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "kho, nhà kho",
+          "giai_nghia": "Nơi tập hợp hoặc để vào các loại đồ vật."
+        }
+      ],
+      "krdict_trinh_do": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71808"
+    },
+    {
+      "cau": [
+        13
+      ],
+      "tu_tieng_Han": "회원",
+      "id": "73243",
+      "nghia_id": "1",
+      "nghia": [
+        {
+          "tu_tuong_duong": "hội viên",
+          "giai_nghia": "Người tạo nên tổ chức nào đó."
+        }
+      ],
+      "krdict_trinh_do": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73243"
+    }
+  ],
+  "ghi_chu_tu_vung": "Cấp KRDICT sơ/trung/cao chỉ tham khảo, không phải exactTOPIK1–6. Chọn đồng thời tu_tieng_Han, id và nghĩa phù hợp; không lấy ví dụ. 천하다 là phân tích nhầm thiên về tính từ trong thiên và gỗ; đã thay bằng 나무하고 풀, không còn dùng vải. 딱딱 trong 딱딱해져요 đối chiếu mục 딱딱하다 nghĩa cứng, không lấy mục phó từ tượng thanh. 바퀴 chọn bánh xe, không chọn con gián hay đơn vị vòng.",
+  "limitations": [
+    "Chưa có giải mù hay duyệt bản ngữ độc lập; không phải ĐẠT EVALS VÒNG 1.",
+    "Không media/evals/upload/Telegram/agents theo phạm vi giao việc.",
+    "Kịch bản dẫn đề theo từng tệp sẽ do bước gộp và b4_gen_scripts sinh; phần bàn giao hiện có đầy đủ đoạn thoại nguồn, mẫu 보기 và tám mô tả tranh.",
+    "part-check --final trả lỗi khi J1 còn cặp bề mặt dù đã có lý do; không sửa script hoặc tự nhận toàn bộ runner đạt. Cổng đáp án đã dùng phía sau J1 được kiểm riêng bằng b1_da_dung và ghi ngoại lệ rõ ràng."
+  ],
+  "tu_chua_xac_minh": []
+}

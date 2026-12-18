@@ -1,0 +1,506 @@
+[
+ {
+  "ma_muc": "B3",
+  "cau": null,
+  "muc": "GHI CHÚ",
+  "mo_ta": "[Nghe] 27 từ ngoài kho giáo trình: 겨울옷 (câu 11; KRDICT 초급); 길쭉 (câu 21,22; KRDICT không có); 녹음기 (câu 20; KRDICT 중급); 눈여겨보다 (câu 25,26; KRDICT 고급); 당기다 (câu 25,26; KRDICT 중급); 매듭 (câu 19; KRDICT 고급); 모서리 (câu 43,44; KRDICT 고급); 북소리 (câu 39; KRDICT 고급); 색종이 (câu 13; KRDICT 중급); 선원 (câu 33,34; KRDICT 고급); 손바닥 (câu 39,40; KRDICT 초급); 손뼉 (câu 39,40; KRDICT 중급); 악보 (câu 39,40; KRDICT 고급); 엮다 (câu 43,44; KRDICT 중급); 옆문 (câu 15; KRDICT 중급); 이곳 (câu 43,44; KRDICT 초급); 이름표 (câu 21,22; KRDICT 중급); 작업장 (câu 43,44; KRDICT 고급); 잡아당기다 (câu 25,26; KRDICT 중급); 저희 (câu 25,26; KRDICT 초급); 정확도 (câu 33,34; KRDICT 고급); 제각각 (câu 39,40; KRDICT 고급); 책갈피 (câu 13; KRDICT 고급); 클립 (câu 10; KRDICT 고급); 항해 (câu 33,34; KRDICT 고급); 헤엄치다 (câu 37,38; KRDICT 중급); 휘어지다 (câu 43,44; KRDICT 고급)",
+  "tang": 1,
+  "sua": "Chỉ để biết: ghi vào báo cáo từ ngoài giáo trình."
+ },
+ {
+  "ma_muc": "B4",
+  "cau": null,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] từ '현재' là từ khóa đáp án đúng của 3 câu (102, 103, 104); tối đa 2",
+  "tang": 1,
+  "sua": "Đổi từ khóa ở các câu thừa."
+ },
+ {
+  "ma_muc": "B3",
+  "cau": null,
+  "muc": "GHI CHÚ",
+  "mo_ta": "[Đọc] 34 từ ngoài kho giáo trình: 겉모습 (câu 73,74,80; KRDICT 중급); 그곳 (câu 86,96,97; KRDICT 초급); 깔다 (câu 75,76; KRDICT 중급); 나란히 (câu 93; KRDICT 중급); 낡다 (câu 102,103,104; KRDICT 중급); 내려놓다 (câu 96,97; KRDICT 중급); 내키다 (câu 58; KRDICT 고급); 단서 (câu 94; KRDICT 고급); 덮다 (câu 77,78; KRDICT 중급); 동선 (câu 98,99; KRDICT 고급); 뒤섞이다 (câu 93; KRDICT 고급); 맴돌다 (câu 77,78; KRDICT 고급); 모형 (câu 73,74; KRDICT 고급); 문틈 (câu 96,97; KRDICT 중급); 물그릇 (câu 86; KRDICT không có); 바깥쪽 (câu 88; KRDICT 초급); 벽시계 (câu 96,97; KRDICT 중급); 쓸모없다 (câu 85; KRDICT 중급); 안내실 (câu 62; KRDICT không có); 엎다 (câu 102,103,104; KRDICT 고급); 옥상 (câu 63; KRDICT 고급); 완성도 (câu 89; KRDICT 고급); 윗글 (câu 74,76,78; KRDICT không có); 자물쇠 (câu 77,78; KRDICT 중급); 작업대 (câu 77,78; KRDICT 고급); 전시장 (câu 80; KRDICT 중급); 지탱 (câu 92; KRDICT 고급); 직후 (câu 71,86; KRDICT 중급); 질문자 (câu 82; KRDICT không có); 초침 (câu 96,97; KRDICT 고급); 출발점 (câu 100,101; KRDICT 중급); 펌프 (câu 64; KRDICT 고급); 학습실 (câu 81; KRDICT không có); 한동안 (câu 75,76; KRDICT 중급)",
+  "tang": 1,
+  "sua": "Chỉ để biết: ghi vào báo cáo từ ngoài giáo trình."
+ },
+ {
+  "ma_muc": "D3",
+  "cau": 77,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 77 (Đọc 23): mức khó khung 'khó', độ dài 276 chữ thuộc khoảng 'dễ' (kiểm các đòn bẩy khác ở vòng 2)",
+  "tang": 1,
+  "sua": "Mức khó thực của câu lệch mức khó khung: chỉnh đòn bẩy (độ dài, mức suy luận, độ gần của nhiễu) cho khớp cột muc_kho."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 10,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 10: 1/2 từ vượt trần cho phép: 클립(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 13,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 13: 1/4 từ vượt trần cho phép: 책갈피(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 15,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 15: 1/4 từ vượt trần cho phép: 옆문(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 19,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 19: 1/1 từ vượt trần cho phép: 매듭(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 21,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 21: 1/2 từ vượt trần cho phép: 길쭉(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 22,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 22: 1/2 từ vượt trần cho phép: 길쭉(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 25,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 25: 4/5 từ vượt trần cho phép: 눈여겨보다(ngoài kho), 당기다(ngoài kho), 잡아당기다(ngoài kho), 저희(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 26,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 26: 4/5 từ vượt trần cho phép: 눈여겨보다(ngoài kho), 당기다(ngoài kho), 잡아당기다(ngoài kho), 저희(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 33,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 33: 2/5 từ vượt trần cho phép: 선원(ngoài kho), 항해(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 34,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 34: 2/5 từ vượt trần cho phép: 선원(ngoài kho), 항해(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 37,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 37: 1/5 từ vượt trần cho phép: 헤엄치다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 38,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 38: 1/5 từ vượt trần cho phép: 헤엄치다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 39,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 39: 2/7 từ vượt trần cho phép: 손뼉(ngoài kho), 악보(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 40,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 40: 2/7 từ vượt trần cho phép: 손뼉(ngoài kho), 악보(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 43,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 43: 3/8 từ vượt trần cho phép: 엮다(ngoài kho), 이곳(ngoài kho), 휘어지다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 44,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 44: 3/8 từ vượt trần cho phép: 엮다(ngoài kho), 이곳(ngoài kho), 휘어지다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 58,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 58 (Đọc 4): 1/1 từ vượt trần cho phép: 내키다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 63,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 63 (Đọc 9): 1/2 từ vượt trần cho phép: 옥상(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 64,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 64 (Đọc 10): 1/2 từ vượt trần cho phép: 펌프(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 71,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 71 (Đọc 17): 1/4 từ vượt trần cho phép: 직후(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 73,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 73 (Đọc 19): 1/2 từ vượt trần cho phép: 모형(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 74,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 74 (Đọc 20): 2/2 từ vượt trần cho phép: 모형(ngoài kho), 윗글(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 76,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 76 (Đọc 22): 2/4 từ vượt trần cho phép: 깔다(ngoài kho), 윗글(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 77,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 77 (Đọc 23): 3/6 từ vượt trần cho phép: 덮다(ngoài kho), 맴돌다(ngoài kho), 자물쇠(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 78,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 78 (Đọc 24): 4/6 từ vượt trần cho phép: 덮다(ngoài kho), 맴돌다(ngoài kho), 윗글(ngoài kho), 자물쇠(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 85,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 85 (Đọc 31): 1/6 từ vượt trần cho phép: 쓸모없다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 86,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 86 (Đọc 32): 2/8 từ vượt trần cho phép: 그곳(ngoài kho), 직후(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 92,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 92 (Đọc 38): 1/5 từ vượt trần cho phép: 지탱(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 93,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 93 (Đọc 39): 2/6 từ vượt trần cho phép: 나란히(ngoài kho), 뒤섞이다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 94,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 94 (Đọc 40): 1/6 từ vượt trần cho phép: 단서(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 96,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 96 (Đọc 42): 4/24 từ vượt trần cho phép: 그곳(ngoài kho), 내려놓다(ngoài kho), 문틈(ngoài kho), 초침(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 97,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 97 (Đọc 43): 4/24 từ vượt trần cho phép: 그곳(ngoài kho), 내려놓다(ngoài kho), 문틈(ngoài kho), 초침(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 98,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 98 (Đọc 44): 1/8 từ vượt trần cho phép: 동선(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 99,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 99 (Đọc 45): 1/8 từ vượt trần cho phép: 동선(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 102,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 102 (Đọc 48): 2/14 từ vượt trần cho phép: 낡다(ngoài kho), 엎다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 103,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 103 (Đọc 49): 2/14 từ vượt trần cho phép: 낡다(ngoài kho), 엎다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 104,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 104 (Đọc 50): 2/14 từ vượt trần cho phép: 낡다(ngoài kho), 엎다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "G3",
+  "cau": 3,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] số Hán Hàn '이십' đi với đơn vị thuần Hàn '명' trong '이십 명'",
+  "tang": 1,
+  "sua": "Đơn vị 시, 시간, 살, 개, 명, 권, 잔, 마리, 병 đi với số thuần Hàn (한, 두, 세...)."
+ },
+ {
+  "ma_muc": "G3",
+  "cau": 3,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] số Hán Hàn '사십' đi với đơn vị thuần Hàn '명' trong '사십 명'",
+  "tang": 1,
+  "sua": "Đơn vị 시, 시간, 살, 개, 명, 권, 잔, 마리, 병 đi với số thuần Hàn (한, 두, 세...)."
+ },
+ {
+  "ma_muc": "G3",
+  "cau": 3,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] số Hán Hàn '삼십' đi với đơn vị thuần Hàn '명' trong '삼십 명'",
+  "tang": 1,
+  "sua": "Đơn vị 시, 시간, 살, 개, 명, 권, 잔, 마리, 병 đi với số thuần Hàn (한, 두, 세...)."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 15,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] từ tuyệt đối '모두' ở phương án ③",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 16,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] từ tuyệt đối '모두' ở phương án ②",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 24,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] từ tuyệt đối '모두' ở phương án ①",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 22,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 24,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 26,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 28,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 30,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Nghe] câu chép nguyên văn từ giáo trình: '들은 내용과 같은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 70,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] từ tuyệt đối '모두' ở phương án ②",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 70,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] từ tuyệt đối '전혀' ở phương án ①",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 80,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] từ tuyệt đối '모두' ở phương án ②",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 83,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] từ tuyệt đối '모두' ở phương án ④",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 99,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] từ tuyệt đối '모두' ở phương án ①",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 101,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] từ tuyệt đối '누구나' ở phương án ①",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "D6",
+  "cau": 104,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] từ tuyệt đối '언제나' ở phương án ②",
+  "tang": 1,
+  "sua": "Bỏ từ tuyệt đối hoặc thêm vào cả các phương án khác để không lộ đáp án."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 73,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] câu chép nguyên văn từ giáo trình: '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ },
+ {
+  "ma_muc": "D5",
+  "cau": 3,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "3 nhiễu chỉ dùng một chiến lược (J5); quy tắc: ít nhất 2 chiến lược khác nhau",
+  "tang": 1,
+  "sua": "Đổi một nhiễu sang chiến lược khác trong cùng họ (chung.md mục 4) và sửa nhãn cho đúng."
+ },
+ {
+  "ma_muc": "B1",
+  "cau": 75,
+  "muc": "GHI CHÚ",
+  "mo_ta": "câu 75 (Đọc 21): 1/4 từ vượt trần cho phép: 깔다(ngoài kho)",
+  "tang": 1,
+  "sua": "Chỉ để biết: số từ vượt trần còn trong giới hạn nhóm."
+ },
+ {
+  "ma_muc": "J3",
+  "cau": 75,
+  "muc": "CẢNH BÁO",
+  "mo_ta": "[Đọc] câu chép nguyên văn từ giáo trình: '( )에 들어갈 말로 가장 알맞은 것을 고르십시오.'",
+  "tang": 1,
+  "sua": "Diễn đạt lại bằng tình huống khác."
+ }
+]

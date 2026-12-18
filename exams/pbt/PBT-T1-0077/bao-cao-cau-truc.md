@@ -1,0 +1,53 @@
+# Báo cáo cấu trúc: PBT-T1-0077
+
+Số câu đọc được: 70/70.
+
+## Lỗi
+
+(không có)
+
+## Ghi chú
+
+- câu 15: mức khó khung 'vừa', độ dài 29 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 17: mức khó khung 'vừa', độ dài 88 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 20: mức khó khung 'vừa', độ dài 86 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 22: mức khó khung 'dễ', độ dài 87 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 23: mức khó khung 'dễ', độ dài 92 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 24: mức khó khung 'dễ', độ dài 89 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 27: mức khó khung 'vừa', độ dài 180 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 43: mức khó khung 'vừa', độ dài 55 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 44: mức khó khung 'vừa', độ dài 55 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 45: mức khó khung 'vừa', độ dài 53 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 46: mức khó khung 'dễ', độ dài 50 chữ thuộc khoảng 'vừa' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 47: mức khó khung 'vừa', độ dài 59 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 51: mức khó khung 'dễ', độ dài 117 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 53: mức khó khung 'vừa', độ dài 134 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 65: mức khó khung 'dễ', độ dài 142 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 69: mức khó khung 'dễ', độ dài 146 chữ thuộc khoảng 'khó' (kiểm các đòn bẩy khác ở vòng 2)
+- câu 14: 1/1 từ vượt trần cho phép: 나물(cấp 3)
+- câu 25: 4/5 từ vượt trần cho phép: 돌려주다(cấp 3), 별(cấp 3), 안내소(cấp 5), 여러분(cấp 3)
+- câu 26: 4/5 từ vượt trần cho phép: 돌려주다(cấp 3), 별(cấp 3), 안내소(cấp 5), 여러분(cấp 3)
+- câu 27: 3/3 từ vượt trần cho phép: 꺼내다(cấp 3), 생각나다(cấp 3), 점심시간(cấp 6)
+- câu 28: 3/3 từ vượt trần cho phép: 꺼내다(cấp 3), 생각나다(cấp 3), 점심시간(cấp 6)
+- câu 29: 2/4 từ vượt trần cho phép: 돌려주다(cấp 3), 신분증(cấp 3)
+- câu 30: 2/4 từ vượt trần cho phép: 돌려주다(cấp 3), 신분증(cấp 3)
+- câu 36: 1/1 từ vượt trần cho phép: 찢어지다(cấp 3)
+- câu 44: 1/1 từ vượt trần cho phép: 칫솔(ngoài kho)
+- câu 46: 1/1 từ vượt trần cho phép: 대신(cấp 3)
+- câu 47: 1/1 từ vượt trần cho phép: 익다(cấp 3)
+- câu 51: 3/3 từ vượt trần cho phép: 가득(cấp 3), 꺼내다(cấp 3), 움직이다(cấp 3)
+- câu 52: 3/3 từ vượt trần cho phép: 가득(cấp 3), 꺼내다(cấp 3), 움직이다(cấp 3)
+- câu 55: 2/3 từ vượt trần cho phép: 마르다(cấp 3), 젖다(cấp 3)
+- câu 56: 2/3 từ vượt trần cho phép: 마르다(cấp 3), 젖다(cấp 3)
+- câu 57: 1/4 từ vượt trần cho phép: 밥값(ngoài kho)
+- câu 59: 2/3 từ vượt trần cho phép: 가까이(cấp 3), 한참(cấp 3)
+- câu 60: 1/3 từ vượt trần cho phép: 한참(cấp 3)
+- câu 61: 3/6 từ vượt trần cho phép: 떨어지다(cấp 3), 바닥(cấp 4), 종이(cấp 3)
+- câu 62: 3/6 từ vượt trần cho phép: 떨어지다(cấp 3), 바닥(cấp 4), 종이(cấp 3)
+- câu 63: 1/1 từ vượt trần cho phép: 종이(cấp 3)
+- câu 65: 1/5 từ vượt trần cho phép: 평소(cấp 3)
+- câu 66: 1/5 từ vượt trần cho phép: 평소(cấp 3)
+- câu 67: 2/4 từ vượt trần cho phép: 멈추다(cấp 3), 문장(cấp 3)
+- câu 68: 2/4 từ vượt trần cho phép: 멈추다(cấp 3), 문장(cấp 3)
+- câu 69: 2/4 từ vượt trần cho phép: 서랍(cấp 4), 적히다(cấp 4)
+- câu 70: 2/4 từ vượt trần cho phép: 서랍(cấp 4), 적히다(cấp 4)

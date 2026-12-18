@@ -198,6 +198,23 @@ class TestGopPhan(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         self.assertLess(txt.index("### câu 25"), txt.index("### câu 49"))
 
+    def test_t1_hai_file_nghe_doc_duoc_gop_co_tieu_de_phan(self):
+        r, txt = self.gop({"doc.md": DOC_NHOM.split("\n", 2)[2], "nghe.md": NGHE_NHOM.split("\n", 2)[2]})
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertLess(txt.index("# PHẦN NGHE"), txt.index("### câu 25"))
+        self.assertLess(txt.index("### câu 25"), txt.index("# PHẦN ĐỌC"))
+        self.assertLess(txt.index("# PHẦN ĐỌC"), txt.index("### câu 49"))
+
+    def test_t1_tieu_de_phan_chi_khi_dung_ten_nghe_doc(self):
+        r, txt = self.gop({"doc-a.md": DOC_NHOM.split("\n", 2)[2], "nghe-a.md": NGHE_NHOM.split("\n", 2)[2]})
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertNotIn("# PHẦN", txt)        # tên cũ giữ hành vi cũ
+
+    def test_t1_cau_ngoai_khoang_phan_bi_chan(self):
+        r, _ = self.gop({"nghe.md": DOC_NHOM.split("\n", 2)[2]})      # câu 49 nằm trong file nghe
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("ngoài khoảng", r.stdout)
+
     def test_thieu_tieu_de_nhom_bi_chan(self):
         r, _ = self.gop({"nghe-a.md": NGHE_NHOM.split("\n", 2)[2].replace("## Nhóm 25–26\n", "")})
         self.assertEqual(r.returncode, 1)

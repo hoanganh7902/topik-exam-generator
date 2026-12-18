@@ -1,0 +1,60 @@
+{
+  "part": "nghe",
+  "da_soan": "1-30",
+  "checks": {
+    "1-14": "Đạt cấu trúc, J1 0 cặp nghi ngờ; đã thay tình huống các câu 2, 5, 6, 9 sau cảnh báo J1.",
+    "15-24": "Đạt cấu trúc, J1 0 cặp nghi ngờ.",
+    "25-30": "Đạt cấu trúc, J1 0 cặp nghi ngờ.",
+    "final": {"lenh": "scheduled_runner.py part-check PBT-T1-0082 nghe --final", "exit_code": 0, "cau": 30, "diem": 100, "khop_khung": true, "nhom": 10, "voice": 27, "hinh": 8, "nhieu": 30, "giai_thich": 30, "phan_bo_dap_an": {"①": 8, "②": 8, "③": 7, "④": 7}, "loi_cau_truc": 0, "chan_ngu_phap": 0, "canh_bao_ngu_phap": 0, "j1_cap_nghi_ngo": 0, "dap_an_da_dung_nhieu_de": 0, "ngoai_tran_trong_loi_nghe": ["6: 이기다, 1/1", "18: 돌려주다, 1/3", "24: 종이, 1/3"], "ngoai_tran_trong_phuong_an": 0},
+    "ghi_chu_ngu_phap": {"cau": 16, "mau": "어서+드리", "phan_loai": "Máy không thấy nguyên tổ hợp trong giáo trình; không phải cảnh báo mẫu quyển 3 trở lên.", "ly_do": "찾아서 드릴게요 kết hợp tìm rồi đưa cho người nghe; giữ cách nói tự nhiên, không ghi ngoại lệ vượt cấp."},
+    "canh_bao_chu_de_khong_chan": [
+      {"nhom": "1-4 / 17-21", "ly_do": "Chung 버스, 선생, 오늘; các tình huống hỏi hướng, vị trí giày khác với đổi buổi học, thuê xe và nghề kiểm vé."},
+      {"nhom": "11-14 / 17-21", "ly_do": "Chung danh từ đời sống và 수업; nhóm 11-14 nhận biết phạm trù buổi học bơi, nhóm 17 giải quyết buổi tennis không học được."},
+      {"nhom": "11-14 / 25-26", "ly_do": "바지 là nội dung hỏi quần áo tập và đặc điểm nhận dạng em bé; 선물, 여행 còn nằm ở nhiễu, không trùng mục đích thông báo."},
+      {"nhom": "11-14 / 27-28", "ly_do": "Chung 물건, 수업, 오전; nhóm ảnh xưa không phải buổi học, 수업 chỉ nằm ở phương án sai."},
+      {"nhom": "17-21 / 27-28", "ly_do": "Chung người và các từ thời gian; triển lãm ảnh xưa khác thuê xe, lịch học và nghề trên tàu."},
+      {"nhom": "17-21 / 29-30", "ly_do": "Chung từ thời gian, chỗ và điện thoại; giao dịch tham quan ga khác tin nhắn người bỏ chuyến và thuê xe."},
+      {"nhom": "22-24 / 25-26", "ly_do": "Cùng 아이, 선물 nhưng cuộc chạy có quà khác thông báo tìm gia đình; quà chỉ là nhiễu ở câu 25."},
+      {"nhom": "22-24 / 29-30", "ly_do": "Cùng từ bắt đầu, trẻ và cần thiết; chương trình tham quan khác quan điểm về bản đồ, giày tập và quà cho trẻ."},
+      {"nhom": "25-26 / 29-30", "ly_do": "Đều có trẻ và nhân viên ga; một bên tìm gia đình cho bé đi lạc, một bên đăng ký hoạt động tham quan."},
+      {"nhom": "27-28 / 29-30", "ly_do": "Chung từ sáng, chiều, thứ bảy; xem ảnh thể thao xưa và tham quan ga có nội dung, điều kiện và mục tiêu khác nhau."}
+    ],
+    "tu_kiem_noi_dung": "Đã thử từng phương án; lý do loại từng nhiễu ghi tại mỗi câu. Đây là tự kiểm của người soạn, không phải evals độc lập."
+  },
+  "nghi_ngo_j1": [
+    {"cau": 6, "doi_chieu": "PBT-T1-0009 câu 6", "xu_ly": "Đổi chào lần đầu thành đáp tin thắng trận."},
+    {"cau": 2, "doi_chieu": "PBT-T1-0026 câu 4", "xu_ly": "Đổi đếm đồ vật thành xác nhận phương tiện đi hôm nay."},
+    {"cau": 5, "doi_chieu": "PBT-T1-0055 câu 5", "xu_ly": "Đổi xách hộ hành lý thành đưa khăn dùng khi quên mang."},
+    {"cau": 9, "doi_chieu": "PBT-T1-0079 câu 8; PBT-T1-0081 câu 9", "xu_ly": "Đổi ngã tư thành leo cầu thang với túi nặng; đáp án 계단."},
+    {"cau": 8, "doi_chieu": "PBT-T1-0079 câu 10", "xu_ly": "Kiểm cuối phát hiện cùng ý qua cầu; đổi thành đi bộ trong đường ngầm, xe chạy phía trên; đáp án 지하도. Chạy final lại không còn cặp nghi ngờ."},
+    {"cau": 7, "doi_chieu": "Đáp án 광장 ở PBT-T1-0078 và PBT-T1-0081", "xu_ly": "Đổi thành cổng chính nhà thi đấu, đáp án 정문; final không còn đáp án trùng nhiều đề."}
+  ],
+  "chu_de": {
+    "1-4": "Hướng đến ga; phương tiện hôm nay; vị trí giày; người đưa vé",
+    "5-6": "Nhận khăn khi quên mang; đáp tin thắng trận",
+    "7-10": "Cổng chính nhà thi đấu; đường ngầm đi bộ; cầu thang; tiệm giặt đồ thể thao",
+    "11-14": "Hành lý lên tàu; quần áo tập; buổi học bơi; tên người bạn mới",
+    "15-16": "Cất bóng vào hộp; tìm sách trong túi trên tàu",
+    "17-21": "Nghỉ một buổi tennis; lời nhắn người không đi tàu; thuê xe đạp theo ngày; đổi chỗ hẹn chạy ven sông; giới thiệu nghề kiểm vé tàu",
+    "22-24": "Chữ lớn trên bản đồ ga; dùng giày sẵn có khi mới học; ghi nhận mọi trẻ hoàn thành cuộc chạy",
+    "25-26": "Thông báo tìm gia đình cho bé đang ở văn phòng ga",
+    "27-28": "Xem ảnh thể thao xưa tại nhà thi đấu",
+    "29-30": "Đăng ký tham quan ga cùng con"
+  },
+  "dan_chung_tu_vung": [
+    {"cau": [6], "tu_tieng_Han": "이기다", "id": "71688", "nghia_id": "1", "nghia": "thắng trong thi đấu", "cap_kho_du_an": 3, "grade_KRDICT": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71688", "xu_ly": "Giữ trong lời nghe, 1/1 từ ngoài trần được phép; không ở đáp án. Chọn nghĩa thắng trận, không phải đồng âm nhào trộn id 71609."},
+    {"cau": [18], "tu_tieng_Han": "돌려주다", "id": "66267", "nghia_id": "1", "nghia": "trả lại thứ đã nhận cho chủ", "cap_kho_du_an": 3, "grade_KRDICT": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66267", "xu_ly": "Giữ trong lời nghe, 1/3 từ ngoài trần được phép; phương án dùng 주다 trong kho cấp 1."},
+    {"cau": [24], "tu_tieng_Han": "종이", "id": "75802", "nghia_id": "1", "nghia": "giấy để viết và vẽ", "cap_kho_du_an": 3, "grade_KRDICT": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802", "xu_ly": "Giữ trong lời nghe, 1/3 từ ngoài trần được phép, không ở phương án."},
+    {"cau": [8], "tu_tieng_Han": "강물", "id": "62662", "nghia_id": "1", "nghia": "nước sông", "cap_kho_du_an": 4, "grade_KRDICT": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62662", "xu_ly": "Đã bỏ, thay bằng 강 có trong kho cấp 1–2."},
+    {"cau": [13], "tu_tieng_Han": "저희", "id": "71231", "nghia_id": "1", "nghia": "chúng tôi, dạng khiêm nhường", "grade_KRDICT": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231", "xu_ly": "Ngoài kho bị máy nêu ở bản đầu; đã bỏ, dùng 학생들."},
+    {"cau": [20], "tu_tieng_Han": "이쪽", "id": "71694", "nghia_id": "1", "nghia": "phía này gần người nói", "grade_KRDICT": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71694", "xu_ly": "Ngoài kho bị máy nêu ở bản đầu; đã bỏ, dùng 여기."},
+    {"cau": [5], "tu_may_neu": "주무", "tu_tieng_Han": "주무", "id": "75172", "nghia_id": "1", "nghia": "quản lý chính, đảm trách công việc văn phòng", "grade_KRDICT": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75172", "xu_ly": "Đồng âm sai ngữ cảnh: máy tách nhầm 주무세요. Không dùng mục từ này để chứng minh nghĩa ngủ; đã bỏ cả phương án khỏi bản hiện hành."}
+  ],
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [],
+  "limitations": [
+    "Grade KRDICT chỉ là sơ/trung/cao, không xác nhận exact TOPIK 1–6.",
+    "Chỉ soạn và tự kiểm phần nghe; chưa làm evals độc lập, media, upload hay Telegram.",
+    "Kịch bản lời dẫn và lặp audio tự sinh khi điều phối gộp; chưa chạy bước sinh kịch bản/media trong tác vụ này."
+  ]
+}

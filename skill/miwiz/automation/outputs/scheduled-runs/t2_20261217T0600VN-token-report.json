@@ -1,0 +1,28 @@
+{
+  "report_type": "token_usage",
+  "run_id": "t2_20261217T0600VN",
+  "automation_id": "t-o-v-ng-5-topik-ii-l-c-23-gi",
+  "scope": "Toan bo luot tao va dang 5 de PBT-T2-0084 den PBT-T2-0088, gom phien chinh, tac nhan con, evals, sua loi va thu lai",
+  "captured_at": "2026-12-17T11:09:50+07:00",
+  "usage_access": "unavailable",
+  "source": [
+    "System-provided usage metadata available to the current host",
+    "skill/miwiz/automation/outputs/agent-runs/t2_20261217T0600VN task receipts",
+    "No per-thread usage record was exposed in the permitted metadata/log scope"
+  ],
+  "models_observed": [
+    "gpt-6.1-sol",
+    "gpt-5.6-sol"
+  ],
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "output_tokens": null,
+    "reasoning_output_tokens": null,
+    "total_tokens": null
+  },
+  "by_model": [],
+  "by_exam_or_stage": [],
+  "missing": "Khong truy cap duoc so lieu usage he thong cho phien chinh va cac phien tac nhan cua run nay. Khong suy doan va khong tai su dung so lieu cua run khac; cached input khong duoc cong trung.",
+  "status": "tam thoi thieu so lieu tong hop; bao cao da chot theo du lieu thuc te truy cap duoc"
+}

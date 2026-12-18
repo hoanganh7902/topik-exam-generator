@@ -1,0 +1,40 @@
+{
+  "part": "nghe",
+  "da_soan": ["1-4", "5-6", "7-10", "11-14", "15-16", "17-21", "22-24", "25-26", "27-28", "29-30"],
+  "checks": {
+    "part_check_final": "0 lỗi cấu trúc; 0 CHẶN ngữ pháp (10 CẢNH BÁO mẫu ngữ pháp quyển 3+ ở câu 22, 25, 26, 29, 30); J1 (b5_check_part): 0 cặp nghi ngờ sau khi viết lại câu 3, 4, 6, 9, 10, 14, 29, 30",
+    "so_lan_chay_part_check": 9,
+    "da_dung_kiem": "chưa chạy b1_da_dung.py kiem (lời giao việc không cho phép lệnh đó); tự đối chiếu da-dung.md bằng mắt, không dùng lại đáp án đã liệt kê ở nhóm 1-4, 5-6, 7-10, 11-14, 29-30",
+    "tu_ngoai_tran": [
+      {"tu": "우리", "cau": "8, 10 (đã bỏ ở 10 sau khi sửa), 24", "id_krdict": "17182", "tu_loai": "대명사", "grade_krdict": "초급", "nghia": "chúng ta, chúng tôi (dùng như 'nhà tôi' trong 우리 집)", "ghi_chu": "máy xếp cấp 3; tham khảo grade KRDICT, không tự nhận exactTOPIK"},
+      {"tu": "시민", "cau": "25, 26", "id_krdict": "71099", "tu_loai": "명사", "grade_krdict": "초급", "nghia": "thị dân, công dân (dùng trong tên 시민 수영장 = hồ bơi của thành phố)", "ghi_chu": "máy xếp cấp 4; nằm ở lời thoại, không nằm ở phương án"},
+      {"tu": "대신", "cau": "27, 28", "id_krdict": "66262", "tu_loai": "명사", "grade_krdict": "중급", "nghia": "(sự) thay vì, thay cho (dùng trong 걷는 대신)", "ghi_chu": "chọn nghĩa thứ hai; máy xếp cấp 3; nằm ở lời thoại, không nằm ở phương án"}
+    ]
+  },
+  "nghi_ngo_j1": [
+    "câu 3, 4, 6, 9, 10, 14, 29, 30 từng bị J1 nghi cùng ý với đề cũ (PBT-T1-0008, 0021, 0007/0028/0041, 0032, 0025, 0024/0063, 0001); đã viết lại tình huống khác hẳn, lần kiểm cuối 0 cặp nghi ngờ",
+    "địa điểm 7-10 và phạm trù 11-14 dùng đáp án ít dùng: 사거리, 관리 사무실, 다리, 바다 / 가방, 간식, 교재, 반찬; 사거리, 관리 사무실 và 가방, 교재 nằm ở danh sách ÍT DÙNG hoặc chưa có trong da-dung.md"
+  ],
+  "chu_de": {
+    "1": "hỏi thời gian đến Hàn Quốc", "2": "giờ hẹn gặp", "3": "nơi đi trong kỳ nghỉ", "4": "khoảng cách đến trường",
+    "5": "xin lỗi vì chưa làm bài tập", "6": "lời chia tay trước khi về quê",
+    "7": "ngã tư", "8": "văn phòng quản lý tòa nhà", "9": "cầu", "10": "biển",
+    "11": "túi xách", "12": "đồ ăn vặt", "13": "giáo trình", "14": "món ăn kèm",
+    "15": "đạp xe ở công viên", "16": "nấu ăn cùng bạn ở nhà",
+    "17": "hẹn xem phim cuối tuần", "18": "mua táo làm quà ở cửa hàng trái cây", "19": "học thi tiếng Hàn sau giờ làm",
+    "20": "hẹn ăn trưa ở quán mới", "21": "đổi giày cỡ lớn",
+    "22": "dọn dẹp nhà trong ngày nghỉ", "23": "ngủ sớm vì mệt", "24": "sở thích vẽ tranh",
+    "25-26": "thông báo hồ bơi thành phố đóng cửa thay nước",
+    "27-28": "kế hoạch du lịch nhà truyền thống ở làng núi",
+    "29-30": "hỏi việc làm thêm ở trường trong kỳ nghỉ"
+  },
+  "limitations": [
+    "chưa chạy b1_da_dung.py kiem và b5_check_chu_de.py vì ngoài phạm vi lệnh được phép",
+    "độ dài tính bằng máy đạt, nhưng một số câu sát giới hạn dưới: câu 19 (khó, cần ≥84 chữ Hàn) và câu 25 (≥133) chưa kiểm vị trí chính xác trong khoảng",
+    "chưa kiểm phân bố chiến lược nhiễu bằng script; đã đếm tay (họ A tối đa 5, họ B1 ≤9, họ C3 ≤8)",
+    "mã chiến lược của một số nhiễu ở họ B (câu 8-14, 27) mang tính gần đúng vì nhiễu là địa điểm/phạm trù không có từ khóa chung",
+    "câu 14 (반찬) và câu 12 (간식) là phạm trù hơi gần 음식 (đã dùng 7 đề), chưa chắc J1 người duyệt coi là khác",
+    "bảng tra krdict chỉ cho 3 từ máy cảnh báo; 사거리, 관리 사무실, 바다, 반찬, 간식 pass kiểm máy nên không tra thêm",
+    "khối HÌNH câu 15-16 chưa kiểm bằng công cụ dựng ảnh; mô tả tranh chưa được xem bằng mắt"
+  ]
+}

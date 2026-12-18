@@ -1,0 +1,507 @@
+{
+  "part": "doc",
+  "da_soan": {
+    "tu_cau": 31,
+    "den_cau": 70,
+    "so_cau": 40
+  },
+  "checks": {
+    "trang_thai": "ĐẠT part-check PBT-T1-0082 doc --final trên bản cuối; mã thoát 0",
+    "pham_vi_da_kiem": [
+      "31-39",
+      "40-48",
+      "49-56",
+      "57-58",
+      "59-64",
+      "65-70"
+    ],
+    "cau_truc": {
+      "so_cau": 40,
+      "tong_diem": 100,
+      "loi": 0,
+      "phan_bo_dap_an": {
+        "①": 10,
+        "②": 10,
+        "③": 10,
+        "④": 10
+      }
+    },
+    "j1": {
+      "cap_nghi_ngo": 0,
+      "so_de_doi_chieu": 81,
+      "nguong": 0.45
+    },
+    "da_dung": {
+      "trung_tu_hai_de": 0
+    },
+    "ngu_phap": {
+      "chan": 0,
+      "canh_bao": 2,
+      "ngoai_le": "Chỉ câu lệnh chuẩn bắt buộc tại câu 52 và 63."
+    },
+    "do_dai_chu_Han": {
+      "31": 18,
+      "32": 20,
+      "33": 20,
+      "34": 16,
+      "35": 12,
+      "36": 17,
+      "37": 15,
+      "38": 13,
+      "39": 16,
+      "40": 25,
+      "41": 70,
+      "42": 53,
+      "43": 56,
+      "44": 55,
+      "45": 46,
+      "46": 44,
+      "47": 43,
+      "48": 42,
+      "49": 101,
+      "50": 101,
+      "51": 106,
+      "52": 106,
+      "53": 131,
+      "54": 131,
+      "55": 140,
+      "56": 140,
+      "57": 72,
+      "58": 73,
+      "59": 142,
+      "60": 142,
+      "61": 145,
+      "62": 145,
+      "63": 118,
+      "64": 118,
+      "65": 140,
+      "66": 140,
+      "67": 133,
+      "68": 133,
+      "69": 149,
+      "70": 149
+    },
+    "do_dai_phuong_an": "Đã đếm máy các nhóm 31–48, 57–60, 63–64 trong khoảng design-guide.",
+    "loai_cho_trong": {
+      "vi_to": [
+        49,
+        55,
+        67
+      ],
+      "lien_tu": [
+        51,
+        65
+      ],
+      "cum": [
+        53,
+        61,
+        69
+      ]
+    },
+    "tu_thu_dap_an": "Đã thử từng phương án; lý do loại từng nhiễu ghi tại câu tương ứng; thứ tự 57–58 và chèn 59 có mạch liên kết duy nhất theo các lựa chọn.",
+    "canh_bao_chu_de": [
+      {
+        "nhom": [
+          "31-33",
+          "34-39"
+        ],
+        "ly_do": "Từ ở 보기/phương án nhiễu; ngoại hình, ghi chú, hỏng hóc khác các tình huống điền."
+      },
+      {
+        "nhom": [
+          "31-33",
+          "40-42"
+        ],
+        "ly_do": "Danh từ giá, giờ, địa chỉ xuất hiện ở phương án; phạm trù chủ đề khác quảng cáo/lịch/đăng ký."
+      },
+      {
+        "nhom": [
+          "40-42",
+          "67-68"
+        ],
+        "ly_do": "Lịch sửa đồ khác quy tắc bỏ đồ cồng kềnh; chỉ chung từ 가구/날짜/물건."
+      },
+      {
+        "nhom": [
+          "49-50",
+          "59-60"
+        ],
+        "ly_do": "Cốc có nắp tránh đổ trà khác nhận diện bát cơm bằng nhãn tên; chung bối cảnh công ty."
+      }
+    ]
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31": "ngoại hình cha và con",
+    "32": "ghi chú việc cần làm",
+    "33": "thiết bị không hoạt động",
+    "34": "múc canh ra bát",
+    "35": "chia trái cây",
+    "36": "đi chậm trên đường tuyết",
+    "37": "tiết kiệm điện",
+    "38": "tiếng xe tại nhà xa đường",
+    "39": "đèn bàn",
+    "40": "quảng cáo quạt",
+    "41": "lịch sửa ghế/bàn/cửa",
+    "42": "đăng ký bàn làm việc",
+    "43": "chia món mẹ gửi với đồng nghiệp",
+    "44": "chìa khóa mở văn phòng",
+    "45": "mang quần áo vào khi mưa",
+    "46": "giường nhỏ cho phòng hẹp",
+    "47": "ghi chép chi tiêu",
+    "48": "ghế đọc sách thoải mái",
+    "49": "cốc có nắp tránh đổ trà",
+    "50": "cốc có nắp tránh đổ trà",
+    "51": "cho mắt nghỉ khi dùng máy tính",
+    "52": "cho mắt nghỉ khi dùng máy tính",
+    "53": "bật tiếng cuộc gọi hình với bà",
+    "54": "bật tiếng cuộc gọi hình với bà",
+    "55": "dùng lại giấy một mặt và bảo vệ thông tin cá nhân",
+    "56": "dùng lại giấy một mặt và bảo vệ thông tin cá nhân",
+    "57": "bỏ viên đá trong giày",
+    "58": "đổi chỗ uống cà phê tránh mùi",
+    "59": "ghi tên bát để tránh nhận nhầm bữa trưa",
+    "60": "ghi tên bát để tránh nhận nhầm bữa trưa",
+    "61": "dụng cụ nối bút chì ngắn",
+    "62": "dụng cụ nối bút chì ngắn",
+    "63": "thay đổi nơi nhận bưu phẩm",
+    "64": "thay đổi nơi nhận bưu phẩm",
+    "65": "cất khăn sau khi khô",
+    "66": "cất khăn sau khi khô",
+    "67": "quy tắc bỏ đồ cồng kềnh",
+    "68": "quy tắc bỏ đồ cồng kềnh",
+    "69": "điều chỉnh ánh sáng cho rau tại nhà",
+    "70": "điều chỉnh ánh sáng cho rau tại nhà"
+  },
+  "ngoai_le_ngu_phap": [
+    {
+      "cau": 52,
+      "mau": "ᆫ지",
+      "ly_do": "Cảnh báo ở câu lệnh chuẩn 무엇에 대한 내용인지 맞는 것을 고르십시오. Lời giao yêu cầu chép nguyên văn design-guide; đây là chỉ dẫn đề, không phải mẫu mới trong nội dung bài đọc."
+    },
+    {
+      "cau": 63,
+      "mau": "었+는지",
+      "ly_do": "Cảnh báo ở câu lệnh chuẩn 왜 윗글을 썼는지 맞는 것을 고르십시오. Giữ nguyên câu lệnh bắt buộc của design-guide theo lời giao việc; không đưa mẫu này vào đoạn đọc."
+    }
+  ],
+  "ngoai_le_da_dung": [],
+  "limitations": [
+    "Chỉ soạn và tự kiểm phần Đọc; chưa giải mù hoặc duyệt bản ngữ độc lập.",
+    "Không thực hiện evals, tạo media, upload, Telegram hoặc agents.",
+    "Hai ngoại lệ ngữ pháp thuộc câu lệnh chuẩn vẫn cần người duyệt bản ngữ xét.",
+    "윗글/윗 chưa có mục từ nguyên dạng trong kho KRDICT cục bộ; giữ nguyên chỉ dẫn bắt buộc, không xác nhận exactTOPIK."
+  ],
+  "tu_ngoai_giao_trinh": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "bang_dan_chung": [
+      {
+        "tu_tieng_Han": "널다",
+        "id": "42812",
+        "nghia_id": "1",
+        "nghia_Han": "볕을 쬐거나 바람을 쐬어 말리기 위하여 펼쳐 놓다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "phơi",
+            "giai_nghia": "Trải rộng ra phơi nắng hay hong gió để làm khô."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42812"
+      },
+      {
+        "tu_tieng_Han": "덜다",
+        "id": "14375",
+        "nghia_id": "1",
+        "nghia_Han": "일정한 수량이나 부피에서 일부를 떼어 내다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bớt ra, bớt đi",
+            "giai_nghia": "Lấy ra một phần từ số lượng hay khối lượng nhất định."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14375"
+      },
+      {
+        "tu_tieng_Han": "두다",
+        "id": "67470",
+        "nghia_id": "1",
+        "nghia_Han": "어떤 곳에 놓다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "đặt, để",
+            "giai_nghia": "Đặt ở chỗ nào đó."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67470"
+      },
+      {
+        "tu_tieng_Han": "뚜껑",
+        "id": "54161",
+        "nghia_id": "1",
+        "nghia_Han": "그릇이나 상자, 펜 등의 열린 윗부분을 덮거나 막는 물건.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "nắp, vung",
+            "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161"
+      },
+      {
+        "tu_tieng_Han": "마르다",
+        "id": "64677",
+        "nghia_id": "1",
+        "nghia_Han": "물기가 다 날아가서 없어지다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "khô",
+            "giai_nghia": "Hơi nước bay đi hết nên không còn nữa."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64677"
+      },
+      {
+        "tu_tieng_Han": "막",
+        "id": "49923",
+        "nghia_id": "1",
+        "nghia_Han": "바로 지금.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "vừa mới",
+            "giai_nghia": "Ngay lúc này."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=49923"
+      },
+      {
+        "tu_tieng_Han": "문장",
+        "id": "57177",
+        "nghia_id": "2",
+        "nghia_Han": "서술, 물음, 명령, 감탄 등의 형식을 통하여 하나의 완결된 뜻을 나타내는, 말과 글을 이루는 기본 단위.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "câu",
+            "giai_nghia": "Đơn vị cơ bản tạo thành lời nói và câu chữ, thể hiện ý nghĩa hoàn chỉnh thông qua dạng trần thuật, nghi vấn, mệnh lệnh, cảm thán..."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177"
+      },
+      {
+        "tu_tieng_Han": "물기",
+        "id": "15419",
+        "nghia_id": "1",
+        "nghia_Han": "축축한 물의 기운.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "hơi nước, nước",
+            "giai_nghia": "Hơi của nước ẩm."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15419"
+      },
+      {
+        "tu_tieng_Han": "버튼",
+        "id": "58465",
+        "nghia_id": "1",
+        "nghia_Han": "전기 장치에서 손가락으로 눌러 조작할 수 있게 만들어 놓은 장치.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "công tắc",
+            "giai_nghia": "Thiết bị được tạo ra  ở các thiết bị điện, để có thể ấn và thao tác bằng ngón tay."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58465"
+      },
+      {
+        "tu_tieng_Han": "복도",
+        "id": "59542",
+        "nghia_id": "1",
+        "nghia_Han": "건물 안에서 여러 방으로 통하게 만들어 놓은 통로.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "hành lang",
+            "giai_nghia": "Lối đi lại được tạo ra một cách thông giữa các phòng trong tòa nhà."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59542"
+      },
+      {
+        "tu_tieng_Han": "새것",
+        "id": "83551",
+        "nghia_id": "2",
+        "nghia_Han": "아직 한 번도 사용하지 않은 물건.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "đồ mới ",
+            "giai_nghia": "Đồ vật chưa sử dụng lần nào."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83551"
+      },
+      {
+        "tu_tieng_Han": "안내문",
+        "id": "23344",
+        "nghia_id": "1",
+        "nghia_Han": "어떤 내용을 소개하여 알려 주는 글.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "tờ hướng dẫn",
+            "giai_nghia": "Chữ viết giới thiệu hay cho biết một nội dung nào đó."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=23344"
+      },
+      {
+        "tu_tieng_Han": "옆집",
+        "id": "71723",
+        "nghia_id": "1",
+        "nghia_Han": "옆에 있는 집.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "nhà bên, nhà hàng xóm ",
+            "giai_nghia": "Nhà ở bên cạnh. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71723"
+      },
+      {
+        "tu_tieng_Han": "월말",
+        "id": "70003",
+        "nghia_id": "1",
+        "nghia_Han": "그달의 끝 무렵.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "cuối tháng",
+            "giai_nghia": "Khoảng cuối của tháng đó."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70003"
+      },
+      {
+        "tu_tieng_Han": "이용료",
+        "id": "73470",
+        "nghia_id": "1",
+        "nghia_Han": "이용한 값으로 내는 돈.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "phí sử dụng",
+            "giai_nghia": "Tiền trả cho việc sử dụng."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73470"
+      },
+      {
+        "tu_tieng_Han": "젖다",
+        "id": "64729",
+        "nghia_id": "1",
+        "nghia_Han": "액체가 스며들어 축축해지다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ẩm ướt ",
+            "giai_nghia": "Chất lỏng ngấm vào nên trở nên ướt. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64729"
+      },
+      {
+        "tu_tieng_Han": "종이",
+        "id": "75802",
+        "nghia_id": "1",
+        "nghia_Han": "나무를 원료로 하여 얇게 만든, 글씨를 쓰고 그림을 그리고 인쇄를 하는 등 여러 가지 일에 쓰는 물건.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "giấy",
+            "giai_nghia": "Cái được làm mỏng từ nguyên liệu gỗ, dùng vào nhiều việc như viết chữ, vẽ tranh và in ấn..."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802"
+      },
+      {
+        "tu_tieng_Han": "줄이다",
+        "id": "62102",
+        "nghia_id": "2",
+        "nghia_Han": "수나 양을 원래보다 적게 하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "giảm bớt",
+            "giai_nghia": "Làm cho số hay lượng ít hơn ban đầu."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62102"
+      },
+      {
+        "tu_tieng_Han": "햇빛",
+        "id": "72476",
+        "nghia_id": "1",
+        "nghia_Han": "해의 빛.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ánh mặt trời",
+            "giai_nghia": "Tia sáng của mặt trời."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72476"
+      },
+      {
+        "tu_tieng_Han": "화면",
+        "id": "91689",
+        "nghia_id": "2",
+        "nghia_Han": "영화가 비치는 막이나 텔레비전 따위에 나타나는 영상, 또는 그 영상이 나타나는 면.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "màn hình, màn ảnh",
+            "giai_nghia": "Video thể hiện trên ti vi hay màn hình chiếu phim. Hoặc mặt thể hiện hình ảnh trình chiếu đó."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91689"
+      }
+    ],
+    "ghi_chu_cap": "Cấp 3–5 máy nêu là cấp xuất hiện trong kho giáo trình; KRDICT 초급/중급/고급 chỉ tham khảo, không chứng minh exactTOPIK1–6.",
+    "chu_dan_chuan": [
+      {
+        "tu": "문장",
+        "cau": [
+          59
+        ],
+        "ly_do": "Từ thuộc câu lệnh chuẩn, nghĩa câu văn."
+      }
+    ],
+    "chua_xac_minh": [
+      {
+        "tu": "윗글",
+        "ket_qua": "Không có mục từ khớp nguyên dạng trong kho KRDICT cục bộ; xuất hiện trong chỉ dẫn chuẩn, không tự gán cấp."
+      },
+      {
+        "tu": "윗",
+        "ket_qua": "Máy tách 윗글 thành 윗; không có mục từ khớp nguyên dạng, không gán nhầm đồng âm; giữ câu lệnh chuẩn."
+      }
+    ],
+    "da_thay_bo": [
+      "당기다",
+      "커튼",
+      "발로",
+      "창밖"
+    ],
+    "chu_y_dong_am": "Loại 발로 id 56799 (sự biểu hiện) khỏi dẫn chứng động tác bằng chân; câu đã viết lại. 마르다 chọn 64677 nghĩa khô, 막 chọn 49923 nghĩa vừa mới, 문장 chọn 57177 nghĩa 2, 두다 chọn 67470 nghĩa đặt/để."
+  }
+}

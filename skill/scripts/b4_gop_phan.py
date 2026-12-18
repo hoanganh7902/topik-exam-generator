@@ -5,7 +5,8 @@
 
 Mỗi file phần chỉ chứa các khối `## Nhóm a–b` (không có dòng '# PHẦN'). Tên file quyết định phần và thứ tự:
   TOPIK II: nghe*.md -> PHẦN NGHE, viet*.md -> PHẦN VIẾT, doc*.md -> PHẦN ĐỌC (sắp theo tên trong cùng phần)
-  TOPIK I : mọi *.md xếp theo tên, không có dòng '# PHẦN'
+  TOPIK I : đúng hai file nghe.md (câu 1–30) + doc.md (câu 31–70) -> '# PHẦN NGHE' / '# PHẦN ĐỌC' (từ 2026-12-17);
+            tên file khác thì mọi *.md xếp theo số câu, không có dòng '# PHẦN' (cách cũ)
 Quy tắc gộp:
   - nhóm bị chia đôi giữa hai file (khối đầu của file sau có khoảng câu nằm TRONG khoảng của khối cuối file trước, ví dụ
     '## Nhóm 79–81' rồi '## Nhóm 80–81') thì bỏ dòng '## Nhóm' và dòng '**Câu lệnh:**' của khối đầu file sau, nối các câu vào nhóm trước;
@@ -23,6 +24,7 @@ import t2num as T  # noqa: E402
 NHOM = re.compile(r"^##\s+Nhóm\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$", re.M)
 CAU = re.compile(r"^###\s+câu\s+(\d+)", re.M)
 TIEU = {"nghe": "# PHẦN NGHE", "viet": "# PHẦN VIẾT", "doc": "# PHẦN ĐỌC"}
+T1_RANGE = {"nghe": (1, 30), "doc": (31, 70)}
 
 
 def phan_cua(ten):
@@ -83,8 +85,11 @@ def main():
     if not files:
         sys.exit(f"Không có file phần nào trong {pd}")
     nhom = {"nghe": [], "viet": [], "doc": [], None: []}
+    # TOPIK I soạn theo hai phần nghe.md (câu 1–30) và doc.md (câu 31–70): gộp có dòng '# PHẦN NGHE/ĐỌC' như de-nhap.md T1
+    # (2026-12-17). Tên file khác (cách cũ) thì giữ nguyên hành vi: một khối, không dòng '# PHẦN'.
+    t1_phan = loai == "T1" and all(f in ("nghe.md", "doc.md") for f in files)
     for f in files:
-        nhom[phan_cua(f) if loai == "T2" else None].append(f)
+        nhom[phan_cua(f) if (loai == "T2" or t1_phan) else None].append(f)
     if loai == "T1":
         # TOPIK I: thứ tự theo SỐ CÂU nhỏ nhất trong file (nghe 1–30 trước đọc 31–70), không theo tên file
         # (2026-12-10: tên doc-a.md xếp trước nghe-a.md theo bảng chữ cái làm Đọc chạy lên trước Nghe)
@@ -96,14 +101,16 @@ def main():
         sys.exit("TOPIK II: tên file phần phải bắt đầu bằng nghe, viet hoặc doc: " + ", ".join(nhom[None]))
     loi, ghi_chu, out = [], [], []
     seen = {}
-    for part in (("nghe", "viet", "doc") if loai == "T2" else (None,)):
+    for part in (("nghe", "viet", "doc") if loai == "T2" else ("nghe", "doc") if t1_phan else (None,)):
         txt = ""
         for f in nhom[part]:
             noi_dung = open(os.path.join(pd, f), encoding="utf-8").read().strip() + "\n"
             loi += kiem_cau_truc_phan(f, noi_dung)
             for n in map(int, CAU.findall(noi_dung)):
-                if part and T.out_of_range(part, n):
+                if part and loai == "T2" and T.out_of_range(part, n):
                     loi.append(f"{f}: câu {n} ngoài khoảng của phần {part} {T.PART_RANGE[part]}")
+                if part and t1_phan and not T1_RANGE[part][0] <= n <= T1_RANGE[part][1]:
+                    loi.append(f"{f}: câu {n} ngoài khoảng của phần {part} {T1_RANGE[part]}")
                 if n in seen:
                     loi.append(f"câu {n} trùng giữa {seen[n]} và {f}")
                 seen[n] = f

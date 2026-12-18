@@ -1,0 +1,634 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn hành động tiếp theo (Nghe 9–12) · TOPIK II cấp 3",
+  "nhan": "CẨM NANG TOPIK II · CẤP 3 · NGHE",
+  "ten": "Câu 9–12: Chọn hành động tiếp theo của người nữ",
+  "thong_ke": "<b>4 câu</b> · <b>8 điểm</b> · mỗi câu nghe <b>1 lần</b>",
+  "tran_tu_vung": 3
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 3. Đọc bản đồ, học bảng việc thường gặp và ngữ pháp chỉ thứ tự, làm 3 câu mẫu rồi mới luyện đề."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Đọc trước 4 hành động",
+     "Gạch động từ của từng phương án. Trong lúc nghe, đánh dấu việc nào đã xong, việc nào bị bỏ, việc nào của người nam"
+    ],
+    [
+     "Nghe một lần",
+     "Câu 1–20 chỉ phát 1 lần. Hai lượt cuối quyết định đáp án"
+    ],
+    [
+     "Từ vựng",
+     "12 từ chỉ việc ở văn phòng, cửa hàng, trường học và từ chỉ thứ tự"
+    ],
+    [
+     "Ngữ pháp",
+     "-을게요 (2급) · -어 놓다 · -는 대신에 · -을 테니까 · -은 다음에 · -어야겠다 · -자마자"
+    ],
+    [
+     "Bẫy phương án",
+     "Việc đã xong · việc của người kia · việc bị bỏ · việc không liên quan · việc làm sau"
+    ],
+    [
+     "Luyện 15 phút",
+     "Đọc 4 hành động → nghe một lần → ghi thứ tự các việc → chọn → chép hai lượt cuối"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 3"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 9–12: mỗi câu 2 điểm · cộng <b>8 điểm</b>"
+    ],
+    [
+     "Cấp 3 cần",
+     "120/300 tổng. Chia đều ba phần: Nghe khoảng 40/100, tức 20 câu đúng trên 50"
+    ],
+    [
+     "Vùng cần chắc",
+     "Câu 1–20 cộng tối đa 40 điểm và chỉ phát 1 lần. Câu nào sai ở đây phải bù bằng câu 21–50, hoặc bằng Đọc, Viết, vì cấp tính theo tổng điểm"
+    ],
+    [
+     "Kết quả cần có",
+     "Tuần 4 của lộ trình cấp 3: không nhầm việc của người nam với việc của người nữ"
+    ],
+    [
+     "Năng lực cần có",
+     "Nghe được phần lớn hội thoại thường ngày (mô tả cấp 3 của NIIED)"
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn chọn ngay một phương án rồi chuyển sang đọc phương án câu sau."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오."
+    ],
+    [
+     "Hội thoại",
+     "Người nam và người nữ, 4–5 lượt, kết thúc bằng một quyết định hoặc thỏa thuận"
+    ],
+    [
+     "Độ dài",
+     "64–126 chữ Hàn"
+    ],
+    [
+     "Số lần nghe",
+     "1 lần"
+    ],
+    [
+     "Phương án",
+     "4 hành động ngắn, mỗi hành động khoảng 5–9 chữ Hàn, đuôi -는다 / -ㄴ다"
+    ],
+    [
+     "Câu khó hơn ở đâu",
+     "Hội thoại đổi ý một hai lần. Hành động cuối không nói thẳng, phải suy từ thỏa thuận"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc, nghe gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    38,
+    50
+   ],
+   "dong": [
+    [
+     "1",
+     "4 phương án, trước khi nghe",
+     "Gạch động từ. Nhớ đề hỏi việc của <b>người nữ</b>"
+    ],
+    [
+     "2",
+     "Các lượt giữa",
+     "Gạch bỏ: việc đã xong (-었어요, -어 놨어요), việc bị bỏ (-는 대신에, 안 해도 돼요), việc của người nam"
+    ],
+    [
+     "3",
+     "Hai lượt cuối",
+     "Người nữ nói -을게요, -어야겠어요, hoặc người nam đề nghị và người nữ đồng ý → việc làm ngay sau hội thoại"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Kinh nghiệm của người thi:</b> đáp án là việc người nữ làm <b>ngay sau</b> hội thoại. Câu có -은 다음에, -고 나서 thì việc đứng trước làm trước."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: việc thường gặp và từ chỉ thứ tự"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Nghĩa",
+    "Phương án thường viết"
+   ],
+   "rong": [
+    22,
+    32,
+    46
+   ],
+   "dong": [
+    [
+     "<b>신청</b>",
+     "việc đăng ký",
+     "신청하다 → 신청서를 낸다"
+    ],
+    [
+     "<b>예약 / 예매</b>",
+     "đặt trước / mua vé trước",
+     "식당을 예약한다 · 표를 예매한다"
+    ],
+    [
+     "<b>취소</b>",
+     "sự hủy",
+     "Việc bị hủy thì không còn là đáp án"
+    ],
+    [
+     "<b>확인</b>",
+     "sự xác nhận, kiểm tra",
+     "날짜를 확인한다"
+    ],
+    [
+     "<b>접수</b>",
+     "việc tiếp nhận (hồ sơ, đăng ký)",
+     "병원에서 접수를 한다"
+    ],
+    [
+     "<b>제출</b>",
+     "sự nộp",
+     "서류를 제출한다"
+    ],
+    [
+     "<b>연락</b>",
+     "sự liên lạc",
+     "친구에게 연락한다"
+    ],
+    [
+     "<b>정리</b>",
+     "sự sắp xếp, dọn dẹp",
+     "회의실을 정리한다"
+    ],
+    [
+     "<b>알아보다</b>",
+     "tìm hiểu",
+     "가격을 알아본다"
+    ],
+    [
+     "<b>꺼내다</b>",
+     "lấy ra",
+     "가방에서 카드를 꺼낸다"
+    ],
+    [
+     "<b>먼저 / 미리</b>",
+     "trước tiên / trước (khi việc xảy ra)",
+     "Báo thứ tự: việc nào làm trước"
+    ],
+    [
+     "<b>그동안</b>",
+     "trong khoảng thời gian đó",
+     "Việc người kia làm cùng lúc"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cần nghe ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    15,
+    35,
+    30
+   ],
+   "dong": [
+    [
+     "<b>-을게요</b> (2급, nhắc lại)",
+     "(tôi) sẽ",
+     "Dùng khi người nói hứa, nhận làm ngay. Không dùng cho việc của người khác",
+     "제가 지금 표를 예매할게요."
+    ],
+    [
+     "<b>-어 놓다 / -어 두다</b> (3급)",
+     "làm sẵn",
+     "Dùng khi việc đã làm xong từ trước. Không dùng cho việc sắp làm",
+     "자료는 다 만들어 놨어요."
+    ],
+    [
+     "<b>-는 대신에</b> (3급)",
+     "thay vì",
+     "Dùng khi đổi việc này lấy việc khác. Việc đứng trước 대신에 bị bỏ",
+     "등산하는 대신에 미술관에 가요."
+    ],
+    [
+     "<b>-을 테니까</b> (3급)",
+     "(tôi) sẽ ... nên (bạn)",
+     "Dùng khi người nói nhận một việc rồi đề nghị người kia làm việc khác. Vế sau thường là lời đề nghị, nhờ, không phải câu kể",
+     "제가 연락할 테니까 표를 사 주세요."
+    ],
+    [
+     "<b>-은 다음에</b> (3급)",
+     "sau khi",
+     "Dùng khi nói thứ tự hai việc. Việc đứng trước làm trước",
+     "밥을 먹은 다음에 가요."
+    ],
+    [
+     "<b>-어야겠다</b> (-어야겠-, 3급)",
+     "chắc phải",
+     "Dùng khi người nói tự quyết định việc phải làm. Không dùng để sai người khác",
+     "지금 은행에 가야겠어요."
+    ],
+    [
+     "<b>-자마자</b> (3급)",
+     "vừa ... là",
+     "Dùng khi việc sau xảy ra ngay sau việc trước. Không dùng thì quá khứ ở vế trước",
+     "회의가 끝나자마자 연락할게요."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Nghe",
+    "Phương án bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    20,
+    32,
+    22,
+    26
+   ],
+   "dong": [
+    [
+     "Việc đã xong (N1)",
+     "여자: 자료는 다 만들어 놨어요.",
+     "<s style=\"color:#A32D2D\">자료를 만든다.</s>",
+     "놨어요: đã làm xong"
+    ],
+    [
+     "Việc của người kia (N2)",
+     "남자: 저는 친구들한테 연락해 볼게요.",
+     "<s style=\"color:#A32D2D\">친구들에게 연락한다.</s>",
+     "Người liên lạc là người nam"
+    ],
+    [
+     "Việc bị bỏ, bị đổi (N3)",
+     "등산하는 대신에 미술관에 가요.",
+     "<s style=\"color:#A32D2D\">등산 가방을 싼다.</s>",
+     "대신에: leo núi đã bị bỏ"
+    ],
+    [
+     "Không liên quan kết luận (N4)",
+     "여자: 카드를 꺼낼게요.",
+     "<s style=\"color:#A32D2D\">다른 가게에 간다.</s>",
+     "Không ai nói tới cửa hàng khác"
+    ],
+    [
+     "Việc làm sau, không phải ngay sau",
+     "여자: 복사한 다음에 회의실에 갈게요.",
+     "<s style=\"color:#A32D2D\">회의실에 간다.</s>",
+     "-은 다음에: photo trước, sang phòng họp sau"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: chia việc ở văn phòng"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "남자",
+     "수미 씨, 오후 회의 자료는 준비됐어요?"
+    ],
+    [
+     "여자",
+     "네, 자료는 다 만들어 놨어요. 이제 복사만 하면 돼요."
+    ],
+    [
+     "남자",
+     "그런데 우리 층 복사기가 고장 나서 지금 수리하는 중이에요."
+    ],
+    [
+     "여자",
+     "그래요? 그럼 3층 사무실에 가서 복사해 올게요."
+    ],
+    [
+     "남자",
+     "네, 그동안 저는 회의실을 정리해 놓을게요."
+    ]
+   ],
+   "pa": [
+    "① 회의 자료를 만든다.",
+    "② 회의실을 정리한다.",
+    "③ 3층 사무실에 간다.",
+    "④ 복사기를 고친다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Đề hỏi việc của người nữ. Gạch: 만든다 / 정리한다 / 간다 / 고친다"
+    ],
+    [
+     "2",
+     "Người nữ: <b>3층 사무실에 가서 복사해 올게요</b> → việc ngay sau là sang văn phòng tầng 3"
+    ],
+    [
+     "① sai",
+     "<b>만들어 놨어요</b>: tài liệu đã làm xong (việc đã xong)"
+    ],
+    [
+     "② sai",
+     "<b>저는 회의실을 정리해 놓을게요</b>: việc của người nam (việc của người kia)"
+    ],
+    [
+     "④ sai",
+     "Máy đang được sửa, không ai nói người nữ sửa (không liên quan kết luận)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> 3층 사무실에 간다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: không có hóa đơn"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "여자",
+     "어제 이 바지를 샀는데 좀 작아서요. 큰 것으로 바꿀 수 있어요?"
+    ],
+    [
+     "남자",
+     "네, 바꿔 드릴게요. 영수증 가지고 오셨어요?"
+    ],
+    [
+     "여자",
+     "아, 영수증을 집에 두고 왔어요. 다시 가져와야 할까요?"
+    ],
+    [
+     "남자",
+     "카드로 사셨으면 그 카드만 있어도 됩니다."
+    ],
+    [
+     "여자",
+     "다행이네요. 잠깐만요, 가방에서 카드를 꺼낼게요."
+    ]
+   ],
+   "pa": [
+    "① 영수증을 가지러 간다.",
+    "② 가방에서 카드를 꺼낸다.",
+    "③ 작은 바지를 산다.",
+    "④ 바지를 바꿔 준다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Gạch: 가지러 간다 / 꺼낸다 / 산다 / 바꿔 준다"
+    ],
+    [
+     "2",
+     "Người nữ định về lấy hóa đơn, người nam nói chỉ cần thẻ. Lượt cuối: <b>카드를 꺼낼게요</b>"
+    ],
+    [
+     "① sai",
+     "Về nhà lấy hóa đơn đã bị bỏ vì chỉ cần thẻ (việc bị đổi)"
+    ],
+    [
+     "③ sai",
+     "Người nữ cần quần to hơn, không ai nói mua quần nhỏ (không liên quan kết luận)"
+    ],
+    [
+     "④ sai",
+     "<b>바꿔 드릴게요</b>: việc đổi hàng là của người nam (việc của người kia)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ②</b> 가방에서 카드를 꺼낸다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3: đổi kế hoạch"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "남자",
+     "수미 씨, 내일 등산 가는 거 잊지 않았지요?"
+    ],
+    [
+     "여자",
+     "그럼요. 그런데 내일 비가 많이 온다고 해서 걱정이에요."
+    ],
+    [
+     "남자",
+     "저도 들었어요. 그럼 등산하는 대신에 미술관에 가는 게 어때요?"
+    ],
+    [
+     "여자",
+     "좋아요. 제가 지금 바로 미술관 표를 예매할게요."
+    ],
+    [
+     "남자",
+     "고마워요. 저는 다른 친구들한테 연락해 볼게요."
+    ]
+   ],
+   "pa": [
+    "① 등산 가방을 싼다.",
+    "② 친구들에게 연락한다.",
+    "③ 내일 날씨를 알아본다.",
+    "④ 미술관 표를 예매한다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Gạch: 가방을 싼다 / 연락한다 / 날씨를 알아본다 / 예매한다"
+    ],
+    [
+     "2",
+     "<b>등산하는 대신에 미술관</b> → bỏ leo núi. Người nữ: <b>지금 바로 미술관 표를 예매할게요</b>"
+    ],
+    [
+     "① sai",
+     "Leo núi đã bị bỏ (việc bị đổi)"
+    ],
+    [
+     "② sai",
+     "<b>저는 ... 연락해 볼게요</b>: việc của người nam (việc của người kia)"
+    ],
+    [
+     "③ sai",
+     "<b>비가 많이 온다고 해서</b>: người nữ đã biết thời tiết (việc đã xong)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> 미술관 표를 예매한다."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 15 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Đọc 4 hành động câu 9–12 của một đề, gạch động từ"
+    ],
+    [
+     "2",
+     "Nghe một lần như thi thật. Ghi tắt từng việc theo thứ tự, đánh dấu ✓ đã xong, ✗ bị bỏ, N của người nam"
+    ],
+    [
+     "3",
+     "Chọn, đối chiếu đáp án"
+    ],
+    [
+     "4",
+     "Câu sai: chép chính tả hai lượt cuối, ghi loại bẫy vào sổ lỗi"
+    ],
+    [
+     "5",
+     "Đọc đuổi cả hội thoại theo audio. Ôn sổ lỗi sau 1 ngày và sau 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 3:</b> dạng này nằm ở tuần 4. Lộ trình là gợi ý của Miwiz, khoảng 45–60 phút mỗi ngày cho phần Nghe. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 3 · Câu 9–12 (đề xuất 22 thẻ, chưa tạo)."
+  }
+ ]
+}

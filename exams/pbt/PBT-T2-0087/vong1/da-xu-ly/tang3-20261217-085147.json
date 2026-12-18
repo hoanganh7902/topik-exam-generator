@@ -1,0 +1,299 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104
+ ],
+ "loi": [
+  {
+   "ma_muc": "A5",
+   "cau": 40,
+   "muc": "CHẶN",
+   "mo_ta": "Đáp án đúng ① viết \"앞쪽 관객 자리은\". 자리 kết thúc bằng nguyên âm, phải kết hợp với 는, không phải 은. [người duyệt nêu]",
+   "sua": "Đổi \"앞쪽 관객 자리은\" thành \"앞쪽 관객 자리는\"; giữ đáp án ①."
+  },
+  {
+   "ma_muc": "A2",
+   "cau": 94,
+   "muc": "CHẶN",
+   "mo_ta": "Vị trí ④ trực tiếp nhất nhưng chưa duy nhất. Câu chèn \"뒤따르는 개미가 그 길을 지날 때마다 같은 물질을 더 남기므로 그 길의 냄새는 한층 강해진다\" nêu cơ chế tăng mùi nói chung, không giới hạn vào đường ngắn. Đặt tại ① sau câu đầu về kiến để chất mùi trên đường về tổ vẫn có tiền ngữ cho 그 길; câu kế về các kiến khác theo mùi nối tự nhiên. Tại ② sau câu các kiến khác theo mùi cũng có tiền ngữ và mạch giải thích hợp lý. Khi đã giải thích cơ chế tăng mùi sớm, câu cuối \"이렇게 냄새가 짙어진 짧은 길로 ...\" vẫn nối được với câu ngay trước về nhiều kiến qua đường ngắn. Không thể bác vị trí sớm chỉ bằng lý do chưa giới thiệu đường ngắn. [người duyệt nêu]",
+   "sua": "Ràng buộc câu chèn vào tần suất so sánh ở câu trước ㉣: \"이처럼 같은 시간에 더 많은 개미가 지나는 그 길에는 같은 물질이 더 많이 쌓여 냄새가 한층 강해진다.\" Sau sửa thử lại đủ bốn vị trí và giải mù lại câu 94."
+  }
+ ],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: [Nghe/장치] 15 đo lịch kiểm phía nam/thứ Ba, 29 đo người ra tín hiệu sân khấu, 30 đo dừng và kiểm an toàn khi có sự cố. Danh từ chung 장치 không phải cùng thông tin quyết định đáp án; giữ thống kê, không cần đổi câu. / chấp nhận: [Đọc/다른] 86 đo sai số bước chân, 91 đo tự xét phán đoán qua cuộc đời khác, 98 đo nhu cầu hỗ trợ khác nhau. 다른 là từ quan hệ chung, không cùng từ khóa nội dung gây lộ hay cùng ý đáp án. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 2,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã xem cặp trong bao-cao-cung-y.md: 0083/2 chọn hộp nhỏ đóng nắp tầng trên theo cỡ/tầng/nắp; 0087/2 chọn nữ lấy túi hồ sơ có quai theo vật/hướng/người. Cùng kệ và lấy xuống không đủ cùng tình huống–thông tin–đáp án. Điểm đáp án 1.00 do cùng tên tệp (그림 2_3.png), không chứng minh cùng nội dung. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Bốn phương án đều đồ thị số liệu; trong họ J, J5 là nhãn cho đồ thị. Các nhiễu hoán đổi các cặp giờ khác nhau, chỉ ③ đủ 20–30–50–30. D5 mềm; không đổi sang nhãn tranh để đủ hình thức. (A)"
+  },
+  {
+   "ma_muc": "G3",
+   "cau": 14,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Lời đọc thực tế là 열 시, 두 명, đều đúng thuần Hàn, không có giờ 오십시. 준비해 오십시오 là mệnh lệnh trang trọng, không phải số 50. Mưa đổi nơi nhưng không đổi giờ; cảnh báo nhận chuỗi sai. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 22,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 24,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④/반드시 bắt tiêu chuẩn trong và ngoài nhà giống nhau, trái 기준도 달라질 수 있다. Sai do nội dung; ①/② còn đo các phép thử riêng và ③ đúng bước so/ghi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④/항상 cố định động tác diễn viên, trái 매번 똑같지는 않아요. ② đúng xử lý sự cố; không chọn chỉ bằng nhận diện từ tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 34,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 36,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 38,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 42,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④/언제나 xóa giới hạn đàn hồi, trái quả cân quá nặng gây biến dạng vĩnh viễn. ① đúng yêu cầu kiểm phục hồi sau bỏ lực. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 47,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: ②/항상 biến tác dụng có thể có của nghỉ thành bảo đảm thành tích, điều lời nghe bác rõ. Sai quan hệ và mức khẳng định, không chỉ do một từ. / chấp nhận: ①/반드시 buộc quyết việc kế tiếp, trái 바로 결정하지 않아도 괜찮습니다. Quyết riêng, không gộp mất cảnh báo 항상 ở ②; ③ đúng khả năng thấy phần thừa khi nghỉ. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi \"들은 내용과 같은 것을 고르십시오.\" là câu lệnh chuẩn chọn thông tin đúng, phải giữ nguyên khuôn. Cảnh báo chỉ nêu câu lệnh trùng, không có bằng chứng sao chép đoạn nghe/phương án. Không đổi câu lệnh để né trùng. Chấp nhận riêng J3, không xóa lỗi nội dung khác trong loi. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ③/모두 nói giữ tất cả nến tại hội quán, trái quyền mang về. Bỏ 모두 vẫn sai nơi giữ sản phẩm. ④ có căn cứ trực tiếp. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 76,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ④/모두 thêm việc người kể lau lá và đã vào ăn. Mưa rửa lá và người kể còn đứng ngắm; bỏ 모두 vẫn thêm hành động không có. ① đúng thời điểm mở đoạn. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 91,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ②/언제나 áp chuẩn chọn đúng cho nhân vật, trái truyện không đưa tri thức có đáp án sẵn mà khiến độc giả tự xét. ③ cần hiểu tác dụng tự phản tỉnh, không chỉ mẹo từ tuyệt đối. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 92,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ③/반드시 đòi trả lời chi tiết, trái lời hỏi thăm không gây gánh nặng và không đòi câu trả lời lớn. Sai hành vi giao tiếp; ④ khái quát chia sẻ chuyện nhỏ. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 93,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Các vị trí trước cùng thiếu tiền ngữ quá trình ma sát cho 이 과정; ㉠ còn cắt hiện tượng–nguyên nhân, có thể mô tả thêm H2. ④ nối ma sát→chuyển nhiệt→vật liệu. D5 mềm; không viết lại chỉ để đổi nhãn. (A)"
+  },
+  {
+   "ma_muc": "B8",
+   "cau": 94,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 한층 trong 냄새는 한층 강해진다 là phó từ mức độ càng/hơn nữa, không phải số tầng. Không đổi thành 일층. Chấp nhận riêng B8; câu 94 vẫn CHẶN A2 về vị trí chèn. (A)"
+  },
+  {
+   "ma_muc": "D5",
+   "cau": 97,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] ① sai nguồn bản đồ và trí nhớ, ② sai giếng đã thành tòa nhà, ④ trái quyết định giữ tên tiệm. Ba dữ kiện phân biệt dù cùng C3; ③ đúng chủ tiệm nhớ loại bánh thường chọn. D5 mềm, không cần sửa chỉ để đổi nhãn. (A)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-17",
+  "ket_luan": "không đạt"
+ }
+}

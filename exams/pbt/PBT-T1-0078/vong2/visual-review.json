@@ -1,0 +1,35 @@
+{
+  "exam": "PBT-T1-0078",
+  "reviewer": "/root/dieu_phoi_pbt_t1_0076_106c758a0330",
+  "reviewed_at": "2026-12-16T14:22:55.223215",
+  "images_reviewed": 12,
+  "pdf_pages_reviewed": {
+    "de-thi.pdf": 16,
+    "dap-an.pdf": 1,
+    "script-nghe.pdf": 4
+  },
+  "status": "passed",
+  "findings": "Đã làm rõ xanh dương trong mô tả và tạo lại 15_1/15_2 đúng 파란 공. Đã xem đủ 12 ảnh và mọi trang PDF cuối; chữ, ảnh, câu lệnh và phân trang rõ, không cắt hoặc chồng.",
+  "sha256": {
+    "ouput/Topik1/PBT-T1-0078/anh/15_1.png": "72552f14e06e87c66b610728d321870fbd1205bce8c3ff8884ae4003b6129623",
+    "ouput/Topik1/PBT-T1-0078/anh/15_2.png": "ccf9e2276eed9e88027b9d74ce8e54176062db369f15d65965206aa4c78bbdd4",
+    "ouput/Topik1/PBT-T1-0078/anh/15_3.png": "766d5c901010f27517444058305827bf9eb348a83117b141d42404e869040caa",
+    "ouput/Topik1/PBT-T1-0078/anh/15_4.png": "77517551df3e465d3f56164f36f38ecf812527eb5ccee244149948502caf14d4",
+    "ouput/Topik1/PBT-T1-0078/anh/16_1.png": "06db94ca890571a484e7172cd23b9633f318fe68dac703a832c3899f4593efd3",
+    "ouput/Topik1/PBT-T1-0078/anh/16_2.png": "0b8e981b9c5011182dd3fc16e31eea518c8eb089d4ea76fa6d5cbcf7b5a9afc4",
+    "ouput/Topik1/PBT-T1-0078/anh/16_3.png": "3abf1016a53823acb87e3b65fb9a3e37560ffeac2b2fcb30ac0eef23dc1ca6b3",
+    "ouput/Topik1/PBT-T1-0078/anh/16_4.png": "31aeb1e27d9f114e7980f38dd5e32cc5ad08275578b2b62461d5b4f709c9b135",
+    "ouput/Topik1/PBT-T1-0078/anh/40_info.png": "aa1fcec3a1951e1d199fea6e4158b9b172862ccb19b2826675fe43d4701d9ffd",
+    "ouput/Topik1/PBT-T1-0078/anh/41_info.png": "d70745bf5871d643b33b777fe7761136221f8d1024dc410d9d1a200c6f87a3a6",
+    "ouput/Topik1/PBT-T1-0078/anh/42_info.png": "cbfbd2d0c92cfbe5c93a0ac620ba1cf5409ff52ef84349eeb3864927d5013ae5",
+    "ouput/Topik1/PBT-T1-0078/anh/63_info.png": "aa7d3fc6226b84a276c6ac194ae44900afe1f8b5d82ca9811e6ac929f3b973dc",
+    "ouput/Topik1/PBT-T1-0078/dap-an.pdf": "5c7f242c17212438886f2a66abf04cec358e762ef2cd5b420b7b91b0b023824b",
+    "ouput/Topik1/PBT-T1-0078/de-thi.pdf": "5da770da524fb1b2b5c55062c3cec0189138e6f7ce0a5b3c5132dcee291ca351",
+    "ouput/Topik1/PBT-T1-0078/script-nghe.pdf": "e4ff148a33aa8ef35140268bdffd0d54445264d5aba18f801232a01342a1a38c"
+  },
+  "not_performed": [
+    "Nghe audio bằng tai",
+    "U2 bằng người",
+    "U3 dữ liệu thí sinh"
+  ]
+}

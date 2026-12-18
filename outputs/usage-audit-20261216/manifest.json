@@ -1,0 +1,16 @@
+{
+  "exported_at": "2026-12-16T16:22:41.731646+07:00",
+  "request_rows": 2187,
+  "tool_rows": 2397,
+  "files": [
+    "summary.json",
+    "export_usage.py",
+    "requests.jsonl",
+    "README.md",
+    "tools.csv",
+    "requests.csv",
+    "sessions.csv"
+  ],
+  "validation": "PASS: unique request IDs, tool joins, token arithmetic",
+  "maximum_tool_usage_link_distance_seconds": 2.752
+}

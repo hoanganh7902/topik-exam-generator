@@ -1,0 +1,528 @@
+{
+  "part": "doc",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "checks": {
+    "part_check_cac_khoang": [
+      "31-45",
+      "46-54",
+      "55-58",
+      "59-60",
+      "61-66",
+      "67-70"
+    ],
+    "cau_truc": "Đạt 40 câu, 0 lỗi, 20 ghi chú từ vựng trong ngưỡng cho phép; không còn ghi chú độ dài lệch khoảng khung.",
+    "J1": "0 cặp nghi ngờ ở lần kiểm cuối, so với 83 đề.",
+    "final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T1-0084 doc --final",
+      "exit_code": 0,
+      "cau": 40,
+      "loi_cau_truc": 0,
+      "ghi_chu_cau_truc": 20,
+      "chan_ngu_phap": 0,
+      "canh_bao_ngu_phap": 2,
+      "ngoai_le_ngu_phap": 2,
+      "J1_cap_nghi_ngo": 0,
+      "so_de_so_sanh": 83,
+      "dap_an_trung_tu_hai_de": 0,
+      "canh_bao_chu_de": 5
+    },
+    "tu_giai": "Đã thử bốn lựa chọn của từng câu; câu 57 theo mạch lá đổi màu → hỏi → lý do → hành động; câu 58 theo mạch mua → rửa → dùng; câu 59 bắt buộc trước cụm 붙인 잎.",
+    "kiem_da_dung": "Không có đáp án nào đã dùng ở từ 2 đề cùng nhóm.",
+    "doi_chieu_khung_bang_may": {
+      "so_cau": 40,
+      "tong_diem": 100,
+      "phan_bo_dap_an": {
+        "②": 10,
+        "④": 10,
+        "①": 10,
+        "③": 10
+      },
+      "so_nhom": 16,
+      "so_hinh": 4,
+      "so_dong_nhieu": 40,
+      "so_dong_giai_thich": 40
+    }
+  },
+  "nghi_ngo_j1": [
+    {
+      "cap": "37/0067-35 và 37/0082-36",
+      "xu_ly": "Viết lại thành xe khởi hành khi đèn xanh, đáp án 출발합니다."
+    },
+    {
+      "cap": "35/0079-38",
+      "xu_ly": "Viết lại dấu hiệu cửa hàng không nhận tiền mặt; đáp án thẻ khác đáp án tính tiền."
+    },
+    {
+      "cap": "58/0079-58",
+      "xu_ly": "Đổi sang cốc nhựa nhẹ cho trẻ, rửa cốc rồi rót sữa; lượt kiểm sau không còn cặp nghi ngờ."
+    },
+    {
+      "cap": "55/0061-55",
+      "xu_ly": "Cùng gốc động từ nhưng khác tình huống: chèn vải trong hộp so với nhét thức ăn vào tủ lạnh. Đổi phương án thành 넣어 주면; lần final không còn cặp nghi ngờ."
+    }
+  ],
+  "chu_de": {
+    "31": "liên lạc bằng tin nhắn",
+    "32": "đường đi bộ",
+    "33": "địa chỉ",
+    "34": "đón taxi",
+    "35": "trả bằng thẻ",
+    "36": "đổi cỡ giày",
+    "37": "xe khởi hành khi đèn xanh",
+    "38": "túi trái cây nặng",
+    "39": "đi bộ sau mưa",
+    "40": "mài dao",
+    "41": "bảng giá làm sạch giày",
+    "42": "thuê túi du lịch",
+    "43": "giờ nhà tắm",
+    "44": "sổ ghi giờ dùng máy tính",
+    "45": "cách mở cửa tòa nhà",
+    "46": "ăn ít muối",
+    "47": "nghỉ ngắn buổi trưa",
+    "48": "đặt bát nóng trên bàn",
+    "49-50": "chuẩn bị bữa sáng nhanh",
+    "51-52": "chuẩn bị bài thuyết trình",
+    "53-54": "chuẩn bị ảnh tặng bố",
+    "55-56": "chèn vải bảo vệ vật trong hộp",
+    "57": "xử lý lá cây đổi màu",
+    "58": "cốc thủy tinh và cốc nhựa cho trẻ",
+    "59-60": "lưu kỷ niệm bằng lá ép trong sổ",
+    "61-62": "học kiểm tra nhãn áo",
+    "63-64": "mời nhân viên mới tập xếp sách",
+    "65-66": "học bằng giải thích lại",
+    "67-68": "lịch sử tên ngõ",
+    "69-70": "dùng chung chổi và giúp hàng xóm"
+  },
+  "ngoai_le_ngu_phap": [
+    {
+      "cau": 52,
+      "mau": "ᆫ지",
+      "ly_do": "Chỉ xuất hiện trong câu lệnh chuẩn bắt buộc 무엇에 대한 내용인지 맞는 것을 고르십시오. Design-guide yêu cầu giữ nguyên văn; không dùng mẫu trong nội dung soạn."
+    },
+    {
+      "cau": 63,
+      "mau": "었+는지",
+      "ly_do": "Chỉ xuất hiện trong câu lệnh chuẩn bắt buộc 왜 윗글을 썼는지 맞는 것을 고르십시오. Giữ nguyên theo design-guide; không khẳng định đây là mẫu thuộc quyển 1–2."
+    }
+  ],
+  "ngoai_le_da_dung": [],
+  "tra_tu": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "luu_y": "Grade 초급/중급/고급 của KRDICT chỉ tham khảo, không quy đổi thành exact TOPIK 1–6. Ghép đúng mục từ + id + nghĩa; 유리 là thủy tinh, 마르다 là khô, 문장 là câu, 자기 là bản thân.",
+    "dan_chung": [
+      {
+        "tu_tieng_Han": "그곳",
+        "id": "17207",
+        "nghia_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "nơi đó, chỗ đó",
+            "giai_nghia": "Từ chỉ nơi đã nói đến ở phía trước."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207",
+        "xu_ly": "Đã thay khỏi đề"
+      },
+      {
+        "tu_tieng_Han": "마르다",
+        "id": "64677",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "khô",
+            "giai_nghia": "Hơi nước bay đi hết nên không còn nữa."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64677",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "문장",
+        "id": "57177",
+        "nghia_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "câu",
+            "giai_nghia": "Đơn vị cơ bản tạo thành lời nói và câu chữ, thể hiện ý nghĩa hoàn chỉnh thông qua dạng trần thuật, nghi vấn, mệnh lệnh, cảm thán..."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "보관료",
+        "id": "58561",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "phí bảo quản, phí lưu giữ ",
+            "giai_nghia": "Tiền trả cho việc gửi và giữ đồ vật. "
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58561",
+        "xu_ly": "Đã thay khỏi đề"
+      },
+      {
+        "tu_tieng_Han": "빗자루",
+        "id": "60220",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "cái chổi",
+            "giai_nghia": "Dụng cụ quét rác hay bụi."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60220",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "생각나다",
+        "id": "62323",
+        "nghia_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "nghĩ đến, nhớ ra, chợt nhớ",
+            "giai_nghia": "Nhớ ra sự kiện hay việc đã qua."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62323",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "설명서",
+        "id": "63246",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "bản giải thích, bản hướng dẫn ",
+            "giai_nghia": "Bài viết giải thích cách sử dụng, lý do, nội dung của sự vật hay sự việc."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63246",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "속도",
+        "id": "64215",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "tốc độ ",
+            "giai_nghia": "Việc vật thể chuyển động hoặc công việc được tiến hành nhanh. "
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64215",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "쌓이다",
+        "id": "65098",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "chất đống, chồng chất, bám dày",
+            "giai_nghia": "Nhiều đồ vật được đặt chồng lên nhau tầng tầng lớp lớp."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65098",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "옆집",
+        "id": "71723",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "nhà bên, nhà hàng xóm ",
+            "giai_nghia": "Nhà ở bên cạnh. "
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71723",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "움직이다",
+        "id": "58166",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "động đậy, cựa quậy, nhúc nhích",
+            "giai_nghia": "Tư thế hay vị trí được thay đổi. Hoặc là thay đổi vị trí hay tư thế. "
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58166",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "유리",
+        "id": "70459",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "thủy tinh",
+            "giai_nghia": "Vật liệu trong suốt, cứng và dễ vỡ, được sử dụng làm cửa sổ hay gương."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70459",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "이런",
+        "id": "17869",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "như thế này",
+            "giai_nghia": "Trạng thái, hình dáng, tính chất… như thế này."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17869",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "자기",
+        "id": "57310",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "chính mình, tự mình, bản thân mình",
+            "giai_nghia": "Từ chỉ lại người đã nói đến ở trước."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57310",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "줄이다",
+        "id": "62102",
+        "nghia_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "giảm bớt",
+            "giai_nghia": "Làm cho số hay lượng ít hơn ban đầu."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62102",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "짐작",
+        "id": "29021",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "sự suy đoán, sự phỏng đoán",
+            "giai_nghia": "Sự phỏng đoán, suy nghĩ về sự tình hay tình hình..."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=29021",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "플라스틱",
+        "id": "72401",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "nhựa",
+            "giai_nghia": "Vật chất có thể gia nhiệt hay áp lực để tạo hình dạng một cách dễ dàng."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72401",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      },
+      {
+        "tu_tieng_Han": "햇빛",
+        "id": "72476",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "ánh mặt trời",
+            "giai_nghia": "Tia sáng của mặt trời."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72476",
+        "xu_ly": "Nghĩa đối chiếu theo ngữ cảnh; chỉ tham khảo grade KRDICT"
+      }
+    ],
+    "ngoai_kho_chua_xac_minh": [
+      {
+        "tu_tieng_Han": "윗글",
+        "xu_ly": "Không có mục từ chính xác trong KRDICT cục bộ. Giữ chỉ vì nằm trong câu lệnh chuẩn bắt buộc; không tự gán cấp."
+      },
+      {
+        "tu_tieng_Han": "윗",
+        "xu_ly": "Không có mục từ chính xác trong KRDICT cục bộ; máy tách từ 윗글 ở câu lệnh 63. Không tự nhận là mục từ độc lập hay gán cấp."
+      },
+      {
+        "tu_tieng_Han": "다솔",
+        "xu_ly": "Không có mục từ trong KRDICT; đã bỏ tên hư cấu và thay bằng 도서관."
+      }
+    ],
+    "bo신": [
+      {
+        "id": "59276",
+        "tu_tieng_Han": "보신",
+        "trinh_do": "고급",
+        "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59276",
+        "nghia": [
+          {
+            "id": "1",
+            "nghia": [
+              {
+                "tu_tuong_duong": "sự tự bảo vệ ",
+                "giai_nghia": "Việc giữ gìn cơ thể hay sự an toàn của bản thân. "
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "59277",
+        "tu_tieng_Han": "보신",
+        "trinh_do": "고급",
+        "link_tra_cuu": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59277",
+        "nghia": [
+          {
+            "id": "1",
+            "nghia": [
+              {
+                "tu_tuong_duong": "sự bồi bổ",
+                "giai_nghia": "Việc ăn thức ăn hay uống thuốc tốt cho cơ thể nên bổ sung được chất dinh dưỡng cho cơ thể.  "
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bo신_xu_ly": "Máy từng tách 보신 từ dạng tôn kính của 보다. Đã thay đáp án thành 받으신; không lấy nghĩa từ đồng âm làm bằng chứng."
+  },
+  "limitations": [
+    "Chỉ vai soạn: không chạy evals, không giải mù độc lập, không reviewer, không media/upload.",
+    "Hai cảnh báo ngữ pháp thuộc câu lệnh cố định được khai báo rõ để người duyệt độc lập xét.",
+    "Các từ vượt cấp kho còn lại nằm trong số lượng cho phép của từng dạng câu; 0 từ vượt trần trong phương án ở lần final. Hai mục ngoài kho chưa có bằng chứng KRDICT chính xác là 윗글 và mảnh tách 윗 trong câu lệnh bắt buộc.",
+    "Phân chủ đề theo lời giao; giữ đúng dạng câu chuẩn, nên chỉ 57–58 là sắp xếp, không chuyển 51–55 thành dạng sắp xếp. Còn 5 cảnh báo từ khóa giữa nhóm, đã nêu lý do từng cặp."
+  ],
+  "ghi_chu_chu_de": [
+    {
+      "nhom": [
+        "31-33",
+        "34-39"
+      ],
+      "tu_chung": [
+        "편지",
+        "학교",
+        "학생"
+      ],
+      "ly_do": "학교, 학생 nằm ở ví dụ cố định; địa chỉ trên thư khác các tình huống giao thông/thanh toán."
+    },
+    {
+      "nhom": [
+        "43-45",
+        "61-62"
+      ],
+      "tu_chung": [
+        "번호",
+        "처음",
+        "확인"
+      ],
+      "ly_do": "Giờ dùng máy tính và mở cửa tòa nhà khác kỹ năng kiểm nhãn áo trong công việc."
+    },
+    {
+      "nhom": [
+        "43-45",
+        "63-64"
+      ],
+      "tu_chung": [
+        "공책",
+        "번호",
+        "입구"
+      ],
+      "ly_do": "Từ công cụ và nơi chốn chung; thông báo tập xếp sách không lặp thông tin kiểm giờ dùng máy hay cách mở cửa."
+    },
+    {
+      "nhom": [
+        "43-45",
+        "67-68"
+      ],
+      "tu_chung": [
+        "설명",
+        "입구",
+        "처음"
+      ],
+      "ly_do": "Giải thích cách mở cửa khác tìm hiểu lịch sử tên ngõ."
+    },
+    {
+      "nhom": [
+        "46-48",
+        "49-50"
+      ],
+      "tu_chung": [
+        "식탁",
+        "음식",
+        "이제",
+        "점심"
+      ],
+      "ly_do": "Đúng phân chủ đề ăn uống/nghỉ ngơi của lời giao; từng mục đo khác: ít muối, nghỉ ngắn, không cầm bát nóng, chuẩn bị bữa sáng. Không dùng lại tình huống hoặc thông tin đáp án."
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "part": "nghe-b",
+  "da_soan": {
+    "exam": "PBT-T2-0086",
+    "cau": "31–50",
+    "so_cau": 20,
+    "diem": 40,
+    "so_voice_chung": 10,
+    "so_nhom": 10
+  },
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "tung_nhom": "Đã gọi trực tiếp part-check sau từng nhóm 31-32,33-34,35-36,37-38,39-40,41-42,43-44,45-46,47-48,49-50; sửa hết lỗi trước khi sang nhóm tiếp.",
+    "final": {
+      "command": "part-check PBT-T2-0086 nghe-b --final",
+      "exit_code": 0,
+      "cau_truc_loi": 0,
+      "ghi_chu_tu_ngoai_kho": 10,
+      "ngu_phap_chan": 0,
+      "ngu_phap_canh_bao": 0,
+      "j1_cap_nghi_ngo": 0,
+      "j1_so_de": 85,
+      "j1_de_dang_soan_song_song": 0
+    },
+    "dap_an": "Đủ 20 đáp án khớp khung.tsv; mỗi câu 2 điểm; đã tự đối chiếu từng phương án với lời nghe, không thấy phương án đúng thứ hai. Đây là tự kiểm của người soạn, không phải giải mù.",
+    "dinh_dang": "Mỗi nhóm có câu lệnh nguyên văn; mỗi VOICE có fence riêng; đủ câu giới thiệu loại chương trình cho 37–50; không có HÌNH trong phạm vi này.",
+    "tu_vung": "8 từ ngoài kho còn giữ trong lời nghe, không có từ ngoài kho trong phương án theo kiểm máy. Đã tra từng từ bằng đúng tu_tieng_Han + id + nghĩa trong KRDICT. Trình độ KRDICT chỉ tham khảo, không quy đổi exact TOPIK 1–6.",
+    "da_dung": "Đã đọc bảng da-dung.md; không có đáp án ngắn cấm trùng tại các nhóm được giao. Không chạy riêng b1_da_dung.py vì lời giao chỉ định runner part-check.",
+    "tu_thu": "31 nam duy trì nghe tự chọn;32 đưa phương án giảm bất tiện;33 tổng hợp lịch sử biểu đạt địa hình;34 nối điểm đồng cao;35 khai mạc;36 thuyết minh sau làm;37 cơ chế phản ứng thay cảm xúc;38 nước rời phần đỡ lá;39 biểu diễn tiếp theo;40 trải nghiệm sau diễn;41 nhiệt độ tác động vị/hương;42 lạnh làm yếu cảm nhận ngọt;43 nghề giấy vỏ cây;44 cách lắc khuôn;45 tăng nhám giúp giữ;46 ví dụ hai vai trò;47 bỏ giới hạn dòng họ;48 kỳ vọng có điều kiện;49 liên kết bước với đích;50 ví dụ và khuyên thực hành.",
+    "loi_da_sua": "Đã sửa độ dài 31,35,37,39,41,45,49 theo đo máy; bỏ từ ngoài kho khỏi phương án 35,36,37,38,39,46; diễn đạt lại 13 cảnh báo ngữ pháp ban đầu và cảnh báo mới ở 32 đến 0.",
+    "bang_dan_chung_KRDICT": [
+      {
+        "tu_tieng_Han": "건드리다",
+        "id": "16289",
+        "sense_id": "1",
+        "nghia_tieng_Han": "손으로 살짝 만지거나 무엇으로 대다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chạm, đụng",
+            "giai_nghia": "Chạm nhẹ bằng tay hoặc tiếp xúc bằng một vật gì đó."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16289",
+        "nhom": "37–38",
+        "xu_ly": "giữ"
+      },
+      {
+        "tu_tieng_Han": "굵기",
+        "id": "33703",
+        "sense_id": "1",
+        "nghia_tieng_Han": "물건의 둘레나 너비가 큰 정도.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "độ rộng lớn, mức to lớn",
+            "giai_nghia": "Mức độ to lớn về chiều rộng hay chu vi của đồ vật."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33703",
+        "nhom": "33–34",
+        "xu_ly": "giữ"
+      },
+      {
+        "tu_tieng_Han": "두드리다",
+        "id": "67476",
+        "sense_id": "1",
+        "nghia_tieng_Han": "소리가 나도록 잇따라 치거나 때리다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "gõ",
+            "giai_nghia": "Đập hoặc đánh liên hồi để phát ra tiếng."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476",
+        "nhom": "39–40,43–44",
+        "xu_ly": "giữ"
+      },
+      {
+        "tu_tieng_Han": "모형",
+        "id": "56053",
+        "sense_id": "1",
+        "nghia_tieng_Han": "어떤 물체의 실제 모양을 본떠서 만든 것.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "mô hình",
+            "giai_nghia": "Cái làm theo hình dáng thực tế của vật thể nào đó."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56053",
+        "nhom": "35–36",
+        "xu_ly": "giữ"
+      },
+      {
+        "tu_tieng_Han": "얽히다",
+        "id": "66966",
+        "sense_id": "1",
+        "nghia_tieng_Han": "끈이나 줄 등이 이리저리 엇갈려서 묶이거나 감기다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bị quấn rối, bị chằng chịt",
+            "giai_nghia": "Dây hay sợi… bị chằng chéo chỗ này chỗ khác nên bị cột hay quấn lại.  "
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66966",
+        "nhom": "43–44",
+        "xu_ly": "giữ"
+      },
+      {
+        "tu_tieng_Han": "이곳",
+        "id": "71130",
+        "sense_id": "1",
+        "nghia_tieng_Han": "말하는 사람에게 가까운 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi này",
+            "giai_nghia": "Từ chỉ nơi gần người nói."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+        "nhom": "35–36",
+        "xu_ly": "đã thay bằng 여기"
+      },
+      {
+        "tu_tieng_Han": "접히다",
+        "id": "77497",
+        "sense_id": "1",
+        "nghia_tieng_Han": "천이나 종이 등이 꺾여서 겹쳐지다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "được gấp, bị gập",
+            "giai_nghia": "Vải hay giấy được xếp lại thành lớp."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77497",
+        "nhom": "37–38",
+        "xu_ly": "giữ"
+      },
+      {
+        "tu_tieng_Han": "차분히",
+        "id": "78202",
+        "sense_id": "1",
+        "nghia_tieng_Han": "마음이 가라앉아 조용하게.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "một cách bình tĩnh và thận trọng, một cách trầm tĩnh",
+            "giai_nghia": "Một cách bình tĩnh và lặng lẽ, thái độ hay tâm trạng không vội vàng hay náo động."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78202",
+        "nhom": "35–36",
+        "xu_ly": "đã bỏ, giữ 표현해 보시기 바랍니다"
+      },
+      {
+        "tu_tieng_Han": "펴지다",
+        "id": "81993",
+        "sense_id": "3",
+        "nghia_tieng_Han": "굽은 것이 곧게 되다. 또는 움츠리거나 오므라든 것이 벌어지게 되다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "xòe ra, giang ra, duỗi ra",
+            "giai_nghia": "Cái đang uốn cong trở nên thẳng ra. Hoặc cái đang co quắp, rúm lại được mở ra."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81993",
+        "nhom": "37–38",
+        "xu_ly": "giữ"
+      },
+      {
+        "tu_tieng_Han": "풀어지다",
+        "id": "83639",
+        "sense_id": "3",
+        "nghia_tieng_Han": "뭉친 것이나 단단한 것 등이 엉기지 않도록 느슨하게 되다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "loãng, giãn nở",
+            "giai_nghia": "Cái tập trung hoặc cái cứng rắn trở nên lỏng lẻo đến mức không đông vón lại."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83639",
+        "nhom": "43–44",
+        "xu_ly": "giữ"
+      }
+    ],
+    "do_dai_chu_Han_do_bang_may": {
+      "31–32": 212,
+      "33–34": 277,
+      "35–36": 287,
+      "37–38": 264,
+      "39–40": 240,
+      "41–42": 268,
+      "43–44": 268,
+      "45–46": 296,
+      "47–48": 305,
+      "49–50": 278
+    },
+    "updated_at": "2026-12-17T00:39:26.547211+00:00"
+  },
+  "nghi_ngo_j1": [
+    {
+      "cap": "PBT-T2-0086 câu32 / PBT-T2-0069 câu32",
+      "diem_ban_dau": {
+        "tong": 0.48,
+        "noi_dung": 0.12,
+        "dap_an": 0.83
+      },
+      "phan_loai": "Chỉ trùng bề mặt cách mô tả thái độ, không cùng tình huống và thông tin cần nghe.",
+      "ly_do": "Đề này bàn giữ chương trình giới thiệu sách bệnh viện bằng nghe tự chọn qua điện thoại và bản chữ để không làm phiền người nghỉ. Bằng chứng máy ở đề0069 bàn điều kiện thiết bị của người đóng góp bản đồ âm thanh, chất lượng và khối lượng kiểm file; không phải chương trình sách hay quyền yên tĩnh của bệnh nhân.",
+      "xu_ly": "Cụ thể hóa đáp án32 thành đưa phương án giảm bất tiện nhằm duy trì hoạt động, thay câu mô tả thái độ chung. Kiểm cuối 0 cặp nghi ngờ; không mở đề cũ, chỉ dùng đoạn dẫn chứng runner cung cấp."
+    }
+  ],
+  "chu_de": {
+    "31–32": "Tranh luận chương trình giới thiệu sách trong bệnh viện: giữ chương trình qua nghe tự chọn.",
+    "33–34": "Lịch sử biểu đạt độ cao trên bản đồ địa hình.",
+    "35–36": "Khai mạc hội thi làm mô hình nhà tại chỗ.",
+    "37–38": "교양 프로그램: phản ứng lá cây khi chạm, cơ chế nước trong tế bào.",
+    "39–40": "대담: biểu diễn nghệ thuật gõ đá và trải nghiệm khán giả.",
+    "41–42": "강연: nhiệt độ làm thay đổi cảm nhận vị và hương.",
+    "43–44": "다큐멘터리: nghề làm giấy dó thủ công từ vỏ cây, tạo tờ và ép/phơi; dùng mô tả nguyên liệu phổ thông 나무껍질, không đổi thành nghề làm giấy máy hay gán sang 한지.",
+    "45–46": "강연: vai trò ma sát tùy mục đích, đi lại và mở ngăn kéo.",
+    "47–48": "대담: khôi phục lễ hội trống, bảo tồn nhịp cũ và mở rộng người tham gia; khác tùy bút nghề làm trống của phần Đọc.",
+    "49–50": "강연: chia nhỏ mục tiêu để bắt đầu, giữ liên kết với đích cuối; khác nghị luận phần Đọc về trách nhiệm và hoàn tất việc đã bắt đầu."
+  },
+  "limitations": [
+    "Chỉ soạn phần nghe-b; chưa gộp đề, chưa kiểm trùng chủ đề toàn đề hoặc phân bố đáp án toàn phần Nghe.",
+    "Chưa giải mù, duyệt bản ngữ hoặc evals vòng 1; không tuyên bố V1 PASS.",
+    "Không cấp mã, chạy agents, media, upload, Telegram hoặc sửa script/chuẩn/state. Không tạo inventory/preflight của điều phối trong vai nhận soạn phần; không bịa model/session/receipt.",
+    "J1 là sàng lọc máy kèm tự xét cặp nghi ngờ, không bảo đảm tuyệt đối không trùng ý.",
+    "Lần xem cấu trúc KRDICT ban đầu vô ý in đầu file có ví dụ của từ 가 ngoài phạm vi; sau đó chỉ lọc mục từ/nghĩa/cấp/link và không dùng hay lưu ví dụ vào đề/báo cáo.",
+    "Literal 누리집 và 상반 từng bị máy nêu nhưng không có mục từ đúng literal trong kho KRDICT cục bộ; đã thay bằng 홈페이지 và 서로 다른, không giữ từ chưa xác minh."
+  ]
+}

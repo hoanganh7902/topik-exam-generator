@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "plan_id": "da9efa3870d841edb99b9a1daccdd54d",
+  "exam": "PBT-T1-0081",
+  "role": "duyet-A",
+  "part": null,
+  "invocation_id": "9a9d21a4f85a",
+  "adapter": "codex",
+  "model": "gpt-6.1-sol",
+  "model_identity": "openai:gpt-6.1-sol",
+  "instruction": "/Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0081/vong1/luot/duyet-A.md",
+  "instruction_sha256": "f9e41918935a815e79b1641d2b60d16b2713aee5e3c3e5db533faba3130a4f85",
+  "tool": "collaboration.spawn_agent",
+  "arguments": {
+    "task_name": "duyet_a_pbt_t1_0081_9a9d21a4f85a",
+    "message": "Đọc và làm đúng file lời giao việc: /Users/jessikaa/MIWIZ/topik-exam-generator/exams/pbt/PBT-T1-0081/vong1/luot/duyet-A.md",
+    "model": "gpt-6.1-sol",
+    "fork_turns": "none",
+    "reasoning_effort": "high"
+  },
+  "status": "ready_to_dispatch"
+}

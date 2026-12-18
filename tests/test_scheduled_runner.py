@@ -371,5 +371,379 @@ class ScheduledRunnerTests(unittest.TestCase):
                     runner.verify_full("PBT-T1-0055")
 
 
+class PartCheckT1Tests(unittest.TestCase):
+    """part-check cho TOPIK I: J1 sớm mỗi lượt; --final chặn cảnh báo ngữ pháp B5 và đáp án đã dùng (có ngoại lệ kèm lý do)."""
+    DRAFT = ("## Nhóm 1–2\n\n**Câu lệnh:** x\n\n### câu 1 (4점; dễ; đáp án ①)\n\n```\n[VOICE | câu 1]\n가 : 안녕\n```\n\n① a   ② b   ③ c   ④ d\n\n"
+             "Nhiễu: A2\nGiải thích: A2\n")
+    B5 = "## CẢNH BÁO (mẫu chưa được dạy ở cấp 1–2)\n\n- câu 25: mẫu 'ᆫ+분' xuất hiện đầu ở quyển 3 (> 2): …신청한 분…\n"
+    SACH = "## CẢNH BÁO (mẫu chưa được dạy ở cấp 1–2)\n\n(không có)\n"
+    DA_DUNG_CB = 'PBT-T1-9990 nghe: 30 câu\nCẢNH BÁO câu 8 (nhóm 7-10): đáp án đúng "세탁소" đã dùng ở 3 đề: PBT-T1-0001\n'
+
+    def chay(self, code, part, scope="all", final=False, bao_cao=None, report=None, da_dung=(0, "Không có đáp án nào trùng nhiều đề."),
+             bo_bao_cao=False, dinh_dang=None):
+        calls, infos, lay = [], [], []
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp) / "exams/pbt" / code
+            (d / "parts").mkdir(parents=True)
+            (d / "khung.tsv").write_text("so_cau\tky_nang\n1\tNghe\n", encoding="utf-8")
+            (d / "parts" / (part + ".md")).write_text(self.DRAFT, encoding="utf-8")
+            if report is not None:
+                (d / "parts" / (part + "-report.json")).write_text(json.dumps(report, ensure_ascii=False), encoding="utf-8")
+            if not bo_bao_cao:
+                bc = Path(tmp) / ".runtime/part-checks" / code / part / code
+                bc.mkdir(parents=True)
+                (bc / "bao-cao-ngu-phap.md").write_text(bao_cao if bao_cao is not None else self.SACH, encoding="utf-8")
+
+            def gia_lay(script, args, env):
+                lay.append((Path(script).name, list(args)))
+                return da_dung
+            im_lang = patch.object(runner, "chay_im_lang", lambda script, args, env: (1, dinh_dang)) if dinh_dang is not None \
+                else patch.object(runner, "chay_im_lang", lambda script, args, env: (0, "Kiểm riêng: 0 lỗi"))
+            with im_lang, patch.object(runner, "ROOT", Path(tmp)), \
+                    patch.object(runner, "call", lambda script, args, env: calls.append((Path(script).name, list(args)))), \
+                    patch.object(runner, "call_info", lambda script, args, env: infos.append((Path(script).name, list(args)))), \
+                    patch.object(runner, "lay_dau_ra", gia_lay):
+                runner.part_check(code, part, {}, scope, final)
+        return calls, infos, lay
+
+    def test_phan_t1_hop_le_va_pham_vi_mac_dinh(self):
+        calls, infos, lay = self.chay("PBT-T1-9990", "nghe")
+        self.assertEqual(calls[0][0], "b5_check_structure.py")
+        self.assertEqual(calls[0][1][calls[0][1].index("--cau") + 1], "1-30")
+        self.assertEqual((infos, lay), ([], []))
+        calls, _, _ = self.chay("PBT-T1-9990", "doc", "31-33")
+        self.assertEqual(calls[0][1][calls[0][1].index("--cau") + 1], "31-33")
+
+    def test_moi_luot_t1_chay_j1_som_con_t2_thi_khong(self):
+        calls, _, _ = self.chay("PBT-T1-9990", "nghe")
+        self.assertEqual([n for n, _ in calls], ["b5_check_structure.py", "b5_check_part.py"])
+        self.assertEqual(calls[1][1], ["PBT-T1-9990", "nghe"])
+        calls, _, _ = self.chay("PBT-T2-9990", "doc-a")
+        self.assertEqual([n for n, _ in calls], ["b5_check_structure.py"])
+
+    def test_pham_vi_ngoai_phan_bi_tu_choi(self):
+        with self.assertRaisesRegex(ValueError, "ngoài phần"):
+            self.chay("PBT-T1-9990", "nghe", "29-31")
+
+    def test_ten_phan_t2_khong_dung_cho_t1_va_nguoc_lai(self):
+        with self.assertRaises(ValueError):
+            self.chay("PBT-T1-9990", "nghe-a")
+        with self.assertRaises(ValueError):
+            self.chay("PBT-T2-9990", "nghe")
+
+    def test_final_t1_dat_khi_sach(self):
+        calls, infos, lay = self.chay("PBT-T1-9990", "nghe", final=True)
+        names = [n for n, _ in calls]
+        self.assertIn("b5_check_grammar.py", names)
+        self.assertEqual(names.count("b5_check_part.py"), 1)         # J1 một lần ở --final
+        self.assertNotIn("b5_check_mo_ho.py", names)
+        self.assertEqual(lay, [("b1_da_dung.py", ["kiem", "PBT-T1-9990", "nghe"])])
+        self.assertEqual([n for n, _ in infos], ["b5_check_chu_de.py"])
+        self.assertIn("--so-de", infos[0][1])
+
+    def test_final_t1_chan_canh_bao_ngu_phap_chua_xu_ly(self):
+        with self.assertRaisesRegex(RuntimeError, "câu 25 mẫu 'ᆫ\\+분' \\(quyển 3\\)|câu 25"):
+            self.chay("PBT-T1-9990", "nghe", final=True, bao_cao=self.B5)
+
+    def test_final_t1_ngoai_le_ngu_phap_co_ly_do_thi_qua(self):
+        report = {"ngoai_le_ngu_phap": [{"cau": 25, "mau": "ᆫ+분", "ly_do": "mẫu thuộc cấp 1–2, máy ghép nhầm"}]}
+        self.chay("PBT-T1-9990", "nghe", final=True, bao_cao=self.B5, report=report)
+
+    def test_ngoai_le_thieu_ly_do_hoac_sai_mau_van_chan(self):
+        for report in ({"ngoai_le_ngu_phap": [{"cau": 25, "mau": "ᆫ+분", "ly_do": "ngắn"}]},
+                       {"ngoai_le_ngu_phap": [{"cau": 25, "mau": "mẫu khác", "ly_do": "lý do đủ dài để qua"}]},
+                       {"ngoai_le_ngu_phap": [{"cau": "25", "mau": "ᆫ+분", "ly_do": "lý do đủ dài để qua"}]}):
+            with self.subTest(report=report), self.assertRaisesRegex(RuntimeError, "ngoại lệ"):
+                self.chay("PBT-T1-9990", "nghe", final=True, bao_cao=self.B5, report=report)
+
+    def test_ngoai_le_toi_da_sau_cai(self):
+        bao_cao = "".join(f"- câu {n}: mẫu 'p{n}' xuất hiện đầu ở quyển 3 (> 2): x\n" for n in range(1, 9))
+        report = {"ngoai_le_ngu_phap": [{"cau": n, "mau": f"p{n}", "ly_do": "lý do đủ dài để qua"} for n in range(1, 9)]}
+        with self.assertRaisesRegex(RuntimeError, "câu 7 mẫu 'p7'.*câu 8 mẫu 'p8'"):
+            self.chay("PBT-T1-9990", "nghe", final=True, bao_cao=bao_cao, report=report)
+
+    def test_final_t1_khong_co_bao_cao_ngu_phap_thi_bao_loi(self):
+        with self.assertRaisesRegex(RuntimeError, "Không thấy báo cáo ngữ pháp"):
+            self.chay("PBT-T1-9990", "nghe", final=True, bo_bao_cao=True)
+
+    def test_final_t1_chan_dap_an_da_dung_va_ngoai_le(self):
+        with self.assertRaisesRegex(RuntimeError, "câu 8"):
+            self.chay("PBT-T1-9990", "nghe", final=True, da_dung=(1, self.DA_DUNG_CB))
+        self.chay("PBT-T1-9990", "nghe", final=True, da_dung=(1, self.DA_DUNG_CB),
+                  report={"ngoai_le_da_dung": [{"cau": 8, "ly_do": "nhóm 7–10 đã cạn địa điểm chưa dùng"}]})
+
+    def test_loi_that_cua_da_dung_khong_duoc_coi_la_dat(self):
+        with self.assertRaisesRegex(RuntimeError, "báo lỗi"):
+            self.chay("PBT-T1-9990", "nghe", final=True, da_dung=(1, "Không thấy phần soạn: x"))
+
+    LOI_GEN = ("LỖI:\n - bản nháp chưa có câu: 31, 32\n - nhóm 1–4: <보기> không có đáp án mẫu (cần dòng '정답: ❶' hoặc dấu ❶ ở phương án)\n"
+               " - 42_info.png: loại D thiếu 'Phần AI vẽ'\n - câu Nghe chưa có khối [VOICE]: 31, 32, 33\n")
+
+    def test_loi_dinh_dang_that_chan_ngay_luc_soan_con_loi_do_chi_co_mot_phan_thi_bo_qua(self):
+        with self.assertRaisesRegex(RuntimeError, "Lỗi định dạng.*<보기> không có đáp án mẫu.*Phần AI vẽ"):
+            self.chay("PBT-T1-9990", "nghe", dinh_dang=self.LOI_GEN)
+
+    def test_chi_co_dong_chua_co_cau_hoac_voice_ngoai_phan_thi_khong_loi(self):
+        chi_do_thieu_phan = "LỖI:\n - bản nháp chưa có câu: 31, 32\n - câu Nghe chưa có khối [VOICE]: 31, 32, 33\n"
+        self.chay("PBT-T1-9990", "nghe", dinh_dang=chi_do_thieu_phan)
+
+    def test_thieu_voice_cua_cau_trong_phan_nghe_la_loi_that(self):
+        with self.assertRaisesRegex(RuntimeError, "khối \\[VOICE\\]: 4, 5"):
+            self.chay("PBT-T1-9990", "nghe", dinh_dang="LỖI:\n - câu Nghe chưa có khối [VOICE]: 4, 5, 31\n")
+
+    def test_loi_dinh_dang_cung_chan_o_phan_t2_va_phan_doc(self):
+        with self.assertRaisesRegex(RuntimeError, "Lỗi định dạng"):
+            self.chay("PBT-T2-9990", "doc-a", dinh_dang=" - [HÌNH] sai khuôn\n".replace(" - ", "LỖI:\n - "))
+        with self.assertRaisesRegex(RuntimeError, "Lỗi định dạng"):
+            self.chay("PBT-T1-9990", "doc", "31-33", dinh_dang="LỖI:\n - 63_info.png: loại D thiếu 'Phần AI vẽ'\n")
+
+    def test_loc_loi_dinh_dang_theo_khoang_cau(self):
+        out = "LỖI:\n - bản nháp chưa có câu: 1\n - câu Nghe chưa có khối [VOICE]: 1, 2, 31\n - x\n"
+        self.assertEqual(runner.loi_dinh_dang_cua_phan(out, 1, 30), ["câu Nghe chưa có khối [VOICE]: 1, 2, 31", "x"])
+        self.assertEqual(runner.loi_dinh_dang_cua_phan(out, 31, 70), ["x"] if False else ["câu Nghe chưa có khối [VOICE]: 1, 2, 31", "x"])
+        self.assertEqual(runner.loi_dinh_dang_cua_phan(out, 40, 70), ["x"])
+        self.assertEqual(runner.loi_dinh_dang_cua_phan("không có lỗi", 1, 30), [])
+
+    def test_final_t2_giu_nguyen_khong_them_kiem_t1(self):
+        calls, infos, lay = self.chay("PBT-T2-9990", "doc-a", final=True, bo_bao_cao=True)
+        self.assertIn("b5_check_mo_ho.py", [n for n, _ in calls])
+        self.assertEqual((infos, lay), ([], []))
+
+    def test_call_info_khong_nem_loi_khi_script_tra_ma_khac_0(self):
+        with patch.object(runner.subprocess, "run") as run:
+            runner.call_info("x.py", ["a"], {})
+        self.assertEqual(run.call_args.kwargs["check"], False)
+
+
+class AgentTheoLoTests(unittest.TestCase):
+    """agent-task / agent-dispatch nhận nhiều phần trong MỘT lệnh để phiên điều phối đỡ tốn lượt gọi."""
+    RUN = "t2_test"
+
+    def dung(self, tmp, ma="PBT-T2-0099", phan=("nghe-a", "nghe-b", "viet", "doc-a", "doc-b"), co_phan=None):
+        import sys
+        sys.path.insert(0, str(SOURCE.parent.parent / "scripts"))
+        import agent_runtime as ar
+        runtime = {"schema_version": 1, "adapter": "codex", "observed_at": "2026-12-18T07:00:00+07:00",
+                   "capabilities": {k: True for k in ("isolated_contexts", "read_files", "write_files", "run_checks", "json_results")},
+                   "models": {m: {"available": True, "identity": i, "reasoning_efforts": ["high"]} for m, i in
+                              (("gpt-6.1-sol", "openai:gpt-6.1"), ("gpt-5.6-sol", "openai:gpt-5.6"), ("gpt-6-sol", "openai:gpt-6"))}}
+        d = Path(tmp) / "skill/miwiz/automation/outputs/agent-runs" / self.RUN
+        ar.write(d / "plan.json", ar.resolve("codex", runtime))
+        for p in (co_phan if co_phan is not None else phan):
+            f = Path(tmp) / "exams/pbt" / ma / "giao-viec" / (p + ".md")
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text("Lời giao việc phần " + p + " theo nhịp mới", encoding="utf-8")
+        return d
+
+    def chay(self, tmp, action, ma, role, parts=None, tat_ca=False):
+        import agent_runtime as ar
+        goc = ar.task
+        with patch.object(runner, "ROOT", Path(tmp)), \
+                patch.object(ar, "task", side_effect=lambda p, r, e, part: goc(p, r, e, part, root=Path(tmp))):
+            return runner.agent_theo_lo(action, self.RUN, ma, role, parts, tat_ca)
+
+    def test_giao_ca_lo_nam_phan_t2_trong_mot_lenh(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = self.dung(tmp)
+            ra = self.chay(tmp, "agent-task", "PBT-T2-0099", "soan", tat_ca=True)
+            self.assertEqual(len(ra), 5)
+            self.assertTrue(all(x.startswith("ready_to_dispatch: ") for x in ra))
+            for p in ("nghe-a", "nghe-b", "viet", "doc-a", "doc-b"):
+                self.assertTrue((d / "tasks" / f"PBT-T2-0099-soan-{p}.json").is_file())
+
+    def test_tat_ca_phan_t1_chi_nghe_va_doc(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = self.dung(tmp, "PBT-T1-0099", phan=("nghe", "doc"))
+            ra = self.chay(tmp, "agent-task", "PBT-T1-0099", "soan", tat_ca=True)
+            self.assertEqual(len(ra), 2)
+            self.assertEqual(sorted(p.name for p in (d / "tasks").iterdir()), ["PBT-T1-0099-soan-doc.json", "PBT-T1-0099-soan-nghe.json"])
+
+    def test_nhieu_phan_chon_tay_va_mot_phan_van_chay_nhu_cu(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = self.dung(tmp)
+            self.assertEqual(len(self.chay(tmp, "agent-task", "PBT-T2-0099", "soan", ["nghe-a", "doc-b"])), 2)
+            self.assertEqual(len(self.chay(tmp, "agent-task", "PBT-T2-0099", "soan", ["viet"])), 1)
+            self.assertEqual(len(list((d / "tasks").iterdir())), 3)
+
+    def test_dispatch_ca_lo_kiem_lai_tung_phan(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.dung(tmp)
+            self.chay(tmp, "agent-task", "PBT-T2-0099", "soan", tat_ca=True)
+            ra = self.chay(tmp, "agent-dispatch", "PBT-T2-0099", "soan", tat_ca=True)
+            self.assertEqual(len(ra), 5)
+            self.assertTrue(all("validated_for_dispatch" in x for x in ra))
+
+    def test_dispatch_phat_hien_loi_giao_viec_doi_sau_khi_giao(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.dung(tmp)
+            self.chay(tmp, "agent-task", "PBT-T2-0099", "soan", tat_ca=True)
+            (Path(tmp) / "exams/pbt/PBT-T2-0099/giao-viec/viet.md").write_text("Đã bị sửa sau khi giao", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                self.chay(tmp, "agent-dispatch", "PBT-T2-0099", "soan", tat_ca=True)
+
+    def test_mot_phan_loi_thi_khong_ghi_tep_nao_cua_lo(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = self.dung(tmp, co_phan=["nghe-a", "nghe-b", "doc-a", "doc-b"])      # thiếu lời giao việc phần viet
+            with self.assertRaisesRegex(ValueError, "Thiếu lời giao việc"):
+                self.chay(tmp, "agent-task", "PBT-T2-0099", "soan", tat_ca=True)
+            self.assertFalse((d / "tasks").exists() and any((d / "tasks").iterdir()))
+
+    def test_tu_choi_dung_lan_hai_cach_chon_phan_phan_lap_va_vai_khac(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.dung(tmp)
+            with self.assertRaises(ValueError):
+                self.chay(tmp, "agent-task", "PBT-T2-0099", "soan", ["viet"], tat_ca=True)
+            with self.assertRaises(ValueError):
+                self.chay(tmp, "agent-task", "PBT-T2-0099", "soan", ["viet", "viet"])
+            with self.assertRaises(ValueError):
+                self.chay(tmp, "agent-task", "PBT-T2-0099", "giai-mu", tat_ca=True)
+            with self.assertRaises(ValueError):
+                self.chay(tmp, "agent-task", "PBT-T2-0099", "soan", ["nghe"])         # phần của T1 không dùng cho T2
+
+    def test_cac_vai_khac_khong_co_phan_van_chay(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.dung(tmp)
+            f = Path(tmp) / "exams/pbt/PBT-T2-0099/vong1/luot/giai-mu.md"
+            f.parent.mkdir(parents=True)
+            f.write_text("Đọc bản mù", encoding="utf-8")
+            ra = self.chay(tmp, "agent-task", "PBT-T2-0099", "giai-mu")
+            self.assertEqual(len(ra), 1)
+            self.assertTrue((Path(tmp) / "skill/miwiz/automation/outputs/agent-runs" / self.RUN / "tasks/PBT-T2-0099-giai-mu.json").is_file())
+
+
+class LenhGopTests(unittest.TestCase):
+    """Lệnh con vong và ap-dung-sua: đối số cố định, không nhận đường dẫn hay lệnh tùy ý (Scheduled chỉ cho lệnh con của runner)."""
+    def chay(self, *argv):
+        goi = []
+        with patch.object(runner.sys, "argv", ["runner", *argv]), patch.object(runner, "environment", return_value={}), \
+                patch.object(runner, "call", lambda script, args, env: goi.append((Path(script).name, list(args)))):
+            runner.main()
+        return goi
+
+    def test_vong_truoc_dung_thu_muc_cua_runner_va_co_gop(self):
+        goi = self.chay("vong", "truoc", "PBT-T1-0081", "--gop")
+        self.assertEqual(goi, [("b5_vong.py", ["truoc", "PBT-T1-0081", "--thu-muc", str(runner.ROOT), "--gop"])])
+
+    def test_vong_sau_che_do_va(self):
+        self.assertEqual(self.chay("vong", "sau", "PBT-T2-0089", "--che-do-va"),
+                         [("b5_vong.py", ["sau", "PBT-T2-0089", "--che-do-va"])])
+        self.assertEqual(self.chay("vong", "sau", "PBT-T2-0089"), [("b5_vong.py", ["sau", "PBT-T2-0089"])])
+
+    def test_vong_cac_co_chi_dung_dung_pha(self):
+        with self.assertRaises(ValueError):
+            self.chay("vong", "sau", "PBT-T2-0089", "--gop")
+
+    def test_ap_dung_sua_tep_va_co_dinh(self):
+        goi = self.chay("ap-dung-sua", "PBT-T1-0081", "--cho-phep", "7,8", "--thu")
+        self.assertEqual(goi, [("b4_ap_dung_sua.py", ["PBT-T1-0081", "--va", "exams/pbt/PBT-T1-0081/vong1/luot/va.json",
+                                                      "--cho-phep", "7,8", "--thu"])])
+
+    def test_ap_dung_sua_tu_choi_cho_phep_khong_hop_le_va_khong_co_tuy_chon_duong_dan(self):
+        for xau in ("7;rm", "7, 8", "abc"):
+            with self.subTest(cho_phep=xau), self.assertRaises(ValueError):
+                self.chay("ap-dung-sua", "PBT-T1-0081", "--cho-phep", xau)
+        with self.assertRaises(SystemExit):                 # không có tùy chọn --va: đường dẫn không đổi được
+            self.chay("ap-dung-sua", "PBT-T1-0081", "--va", "/etc/passwd")
+        with self.assertRaises(SystemExit):
+            self.chay("ap-dung-sua", "khong-phai-ma")
+
+    def test_rules_nguon_cho_phep_hai_lenh_moi_va_co_vi_du_khop(self):
+        rules = (runner.ROOT / "skill/miwiz/topik-scheduled.rules").read_text(encoding="utf-8")
+        for lenh in ('"vong"', '"ap-dung-sua"', '"quota"'):
+            self.assertIn(lenh, rules)
+        self.assertIn("scheduled_runner.py vong truoc", rules)
+        self.assertIn("scheduled_runner.py ap-dung-sua", rules)
+
+
+class QuotaTests(unittest.TestCase):
+    """KPI 5 đề mỗi loại mỗi ngày, tối đa 2 đề mỗi phiên, không chồng phiên."""
+    DAY = "2026-12-17"
+    NOW = __import__("datetime").datetime.strptime("2026-12-17T12:00:00+0700", "%Y-%m-%dT%H:%M:%S%z").timestamp()
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        base = Path(self.temp.name)
+        self.state, self.receipts = base / "state", base / "receipts"
+        self.state.mkdir()
+        self.receipts.mkdir()
+        for name, path in (("STATE", self.state), ("RECEIPTS", self.receipts)):
+            patcher = patch.object(runner, name, path)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def done(self, code, when="2026-12-17 09:00:00", verified=True, result="PASS"):
+        (self.state / (code + ".json")).write_text(json.dumps({"ma": code, "xong": when}))
+        if verified:
+            (self.state / (code + "-verified.json")).write_text(json.dumps({"result": result, "exam": code}))
+
+    def run_started(self, name, sent_at, finished=None):
+        folder = self.receipts / name
+        folder.mkdir()
+        (folder / "start.json").write_text(json.dumps({"status": "sent", "event": "start", "sent_at": sent_at}))
+        if finished:
+            (folder / (finished + ".json")).write_text(json.dumps({"status": "sent"}))
+
+    def q(self, level="2", **kw):
+        return runner.quota(level, self.DAY, now=self.NOW, **kw)
+
+    def test_empty_day_runs_two_exams(self):
+        r = self.q()
+        self.assertEqual((r["decision"], r["exams_this_session"], r["done"], r["missing"]), ("chay", 2, 0, 5))
+
+    def test_two_two_one_then_stop(self):
+        expected = {0: 2, 1: 2, 2: 2, 3: 2, 4: 1}
+        for n in range(5):
+            self.assertEqual(self.q()["exams_this_session"], expected[n], n)
+            self.done(f"PBT-T2-00{70 + n}")
+        r = self.q()
+        self.assertEqual((r["decision"], r["exams_this_session"], r["done"]), ("dung-da-du", 0, 5))
+
+    def test_failed_session_is_made_up_by_the_next_one(self):
+        self.done("PBT-T2-0070")      # phiên trước chỉ xong 1 đề
+        self.assertEqual(self.q()["exams_this_session"], 2)
+        for code in ("PBT-T2-0071", "PBT-T2-0072", "PBT-T2-0073"):
+            self.done(code)
+        self.assertEqual(self.q()["exams_this_session"], 1)
+
+    def test_only_verified_exams_of_the_day_and_level_count(self):
+        self.done("PBT-T2-0070", when="2026-12-16 23:59:59")
+        self.done("PBT-T2-0071", verified=False)
+        self.done("PBT-T2-0072", result="FAIL")
+        self.done("PBT-T1-0070")
+        (self.state / "PBT-T2-0073.json").write_text("not json")
+        self.assertEqual(self.q("2")["done"], 0)
+        self.assertEqual(self.q("1")["done"], 1)
+        self.done("PBT-T2-0074")
+        self.assertEqual(self.q("2")["done_codes"], ["PBT-T2-0074"])
+
+    def test_running_session_blocks_both_levels(self):
+        self.run_started("t1_run", "2026-12-17T11:00:00+0700")
+        for level in ("1", "2"):
+            r = self.q(level)
+            self.assertEqual((r["decision"], r["exams_this_session"], r["active_runs"]), ("dung-dang-chay", 0, ["t1_run"]))
+
+    def test_finished_failed_or_dead_sessions_do_not_block(self):
+        self.run_started("a_complete", "2026-12-17T11:00:00+0700", "complete")
+        self.run_started("b_failed", "2026-12-17T11:00:00+0700", "failed")
+        self.run_started("c_dead", "2026-12-17T05:59:00+0700")     # 6 giờ 1 phút trước, không complete/failed
+        self.assertEqual(self.q()["decision"], "chay")
+
+    def test_own_run_is_skipped(self):
+        self.run_started("own", "2026-12-17T11:30:00+0700")
+        self.assertEqual(self.q(skip_run="own")["decision"], "chay")
+        self.assertEqual(self.q()["decision"], "dung-dang-chay")
+
+    def test_run_without_start_receipt_is_ignored(self):
+        (self.receipts / "empty").mkdir()
+        self.assertEqual(self.q()["decision"], "chay")
+
+    def test_invalid_level_or_day_is_rejected(self):
+        with self.assertRaises(ValueError):
+            runner.quota("3", self.DAY, now=self.NOW)
+        with self.assertRaises(ValueError):
+            runner.quota("2", "17/12/2026", now=self.NOW)
+
+
 if __name__ == "__main__":
     unittest.main()

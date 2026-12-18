@@ -1,0 +1,81 @@
+{
+  "part": "viet",
+  "da_soan": {
+    "ma_de": "PBT-T2-0086",
+    "cau": [51, 52, 53, 54],
+    "tong_diem": 100,
+    "tep": "exams/pbt/PBT-T2-0086/parts/viet.md",
+    "sha256": "0172f73f381502eefe19cf6f1a1fa0cf2d66fc36730dc2bea1b7efe6ce2d510a",
+    "hoan_tat_luc": "2026-12-17T07:59:21+07:00",
+    "khoi_viet": 4,
+    "khoi_hinh": 2,
+    "khoi_voice": 0,
+    "ghi_chu_khung": "Viết không có đáp án trắc nghiệm hoặc mức khó trong khung gốc; tiêu đề giữ điểm 10/10/30/50, không tự gán 2점 hay đáp án ①."
+  },
+  "checks": {
+    "doctor": {"exit_code": 0, "ket_qua": "Native Python 3.9 runtime OK; không phải kiểm model."},
+    "part_check_tung_nhom": [
+      {"cau": "51-51", "exit_code": 0, "loi": 0, "ghi_chu": 0},
+      {"cau": "52-52", "exit_code": 0, "loi": 0, "ghi_chu": 0},
+      {"cau": "53-53", "exit_code": 0, "loi": 0, "ghi_chu": 0},
+      {"cau": "54-54", "exit_code": 0, "loi": 0, "ghi_chu": 0}
+    ],
+    "part_check_final": {
+      "lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0086 viet --final",
+      "exit_code": 0,
+      "cau_truc_loi": 0,
+      "cau_truc_ghi_chu": 0,
+      "ngu_phap_chan": 0,
+      "ngu_phap_canh_bao": 0,
+      "ngu_phap_ghi_chu": 0,
+      "j1_cap_nghi_ngo": 0,
+      "j1_so_de_doi_chieu": 85,
+      "j1_de_chi_co_parts": 0,
+      "j1_nguong": 0.45
+    },
+    "do_dai": {
+      "phuong_phap": "Python native 3.9, cùng phép đo của b5_check_structure: lấy Đáp án mẫu đến Lỗi thường gặp, gộp dòng, đếm len gồm dấu cách và dấu câu; không tính ngắt đoạn.",
+      "cau_53": {"ky_tu": 280, "yeu_cau": [200, 300]},
+      "cau_54": {"ky_tu": 669, "yeu_cau": [600, 700]}
+    },
+    "tu_kiem_noi_dung": {
+      "51": "㉠ hỏi khả năng tham gia cuối tuần: ngày thường có lớp, câu sau chọn sáng thứ bảy nếu được. ㉡ hỏi nơi nhận: mẫu đã tải nhưng hướng dẫn không có nơi nộp. Mỗi chỗ có câu chuẩn và hai biến thể, mỗi biến thể đúng một câu.",
+      "52": "㉠ là hiểu dễ hơn nhờ nối ý đã nghĩ với thông tin mới; ㉡ là kiểm tra dự đoán vì không phải lúc nào cũng trùng nội dung thực. Không đóng cứng chỉ một cách diễn đạt.",
+      "53": "Đường sáu điểm 2018–2023: 160/150/140/120/110/100 lít/người/ngày; chênh hai đầu 60. Mẫu nêu mọi điểm, hai nguyên nhân và đúng năm. Gọi sáu mốc/năm khảo sát, không nói chênh lệch thời gian hai đầu là sáu năm. Dữ liệu giả định được ghi rõ; không thêm dự báo hay ý kiến.",
+      "54": "Bốn đoạn mở–ưu điểm–hạn chế–giải pháp/kết luận, trả lời cả ba gợi ý; có ví dụ chia sẻ ngày tổ chức, chọn thông báo cần thiết, thời gian di chuyển/nghỉ và dự phòng khi máy hỏng. Không chép câu đề, không dùng danh sách trong bài mẫu.",
+      "barem": "51–52: 5 điểm mỗi chỗ. 53: 7+7+16=30; 54: 12+12+26=50, dẫn chiếu nguyên mức A–F tại PBT-standard.md mục 5."
+    },
+    "tu_vung": {
+      "phuong_phap": "Quét toàn bộ phần Viết bằng kiwipiepy.Kiwi từ .runtime/topik-macos-py39/lib qua /usr/bin/python3; lấy mọi đoạn chữ Hàn trong câu lệnh, văn bản, lớp chữ/số liệu, mẫu, biến thể và ghi chú. KEEP như b5_check_structure: NNG,NP,VV,VA,VX,MAG,MM,XR; VV/VA/VX thêm 다; đối chiếu literal với cột word của vocab_final.tsv. Không bỏ qua vì runner chưa quét Viết, không chỉ quét từ chuyên ngành.",
+      "ngoai_kho_ban_dau": {"관리소": [53], "낡다": [53], "보관실": [51], "샤워기": [53], "수도관": [53], "알림": [54]},
+      "ngoai_kho_ban_cuoi": {"관리소": [53], "낡다": [53], "샤워기": [53], "수도관": [53]},
+      "ngoai_kho_chua_xac_minh_con_giu": [],
+      "nguon_doi_chieu": "vocab/krdict_han_viet.jsonl; lọc tu_tieng_Han và id, chỉ đọc mục từ, nghĩa, cấp và link; không xuất/chép ví dụ.",
+      "bang_dan_chung": [
+        {"tu_tieng_Han": "관리소", "id": "30360", "nghia_id": "1", "nghia": "시설이나 건물을 유지하거나 개량하는 일을 하는 곳.", "nghia_viet": "Cơ quan/phòng quản lí chịu trách nhiệm duy trì hoặc tu sửa công trình, thiết bị.", "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30360", "cau": [53], "xu_ly": "Giữ trong tài liệu và mẫu: 수도 관리소, cơ quan quản lý hệ thống cấp nước."},
+        {"tu_tieng_Han": "낡다", "id": "36846", "nghia_id": "1", "nghia": "물건이 오래되어 허름하다.", "nghia_viet": "Cũ, đồ vật lâu ngày sờn.", "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846", "cau": [53], "xu_ly": "Giữ 낡은 수도관: ống nước cũ; không dùng nghĩa 2 về tư tưởng/chế độ cổ hủ."},
+        {"tu_tieng_Han": "샤워기", "id": "62297", "nghia_id": "1", "nghia": "여러 개의 작은 구멍에서 비처럼 물을 뿜어내는 목욕용 기구.", "nghia_viet": "Vòi hoa sen dùng để tắm.", "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62297", "cau": [53], "xu_ly": "Giữ trong nguyên nhân cho sẵn và mẫu, với mô tả 물을 적게 쓰는."},
+        {"tu_tieng_Han": "수도관", "id": "64676", "nghia_id": "1", "nghia": "수도의 물이 흐르는 관.", "nghia_viet": "Ống dẫn nước sinh hoạt.", "trinh_do_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64676", "cau": [53], "xu_ly": "Giữ trong nguyên nhân và mẫu về thay ống để giảm nước rò rỉ."},
+        {"tu_tieng_Han": "보관실", "id": null, "nghia_id": null, "trinh_do_krdict": null, "link": null, "cau": [51], "xu_ly": "Không tìm thấy literal trong kho KRDICT đã giao; thay 기록 보관실 담당자 bằng 기록 보관 담당자. Không còn giữ từ chưa xác minh."},
+        {"tu_tieng_Han": "알림", "id": null, "nghia_id": null, "trinh_do_krdict": null, "link": null, "cau": [54], "xu_ly": "Không tìm thấy literal trong kho KRDICT đã giao; thay bằng 미리 알려 주도록 설정하다. Quét lại không còn ngoài kho ở câu 54."}
+      ],
+      "luu_y_cap": "Nhãn sơ/trung/cao KRDICT chỉ tham khảo, không khẳng định exactTOPIK 1–6. Bốn từ ngoài kho được giữ ở tài liệu/mẫu câu 53, không phải phương án trắc nghiệm hoặc chỗ trống 51–52; cần reviewer thẩm định sự phù hợp."
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư hỏi tham gia hỗ trợ sắp xếp tài liệu kho lưu trữ vào cuối tuần và nơi gửi đăng ký.",
+    "52": "Dự đoán nội dung trước khi đọc giúp hiểu và cần đối chiếu khi đọc.",
+    "53": "Đồ thị đường lượng nước dùng bình quân sáu năm, vòi sen tiết kiệm và thay ống cũ.",
+    "54": "Lợi ích, hạn chế và cách sử dụng lịch điện tử hợp lý.",
+    "doi_chieu_phan_khac": "Đối chiếu danh sách chủ đề trong giao-viec/viet.md, không đọc nội dung phần của tác nhân khác. 52 tập trung dự đoán/kiểm chứng khi đọc, khác việc chọn thứ tự đọc; 54 tập trung công cụ lịch điện tử và cách dùng, khác hội thoại đổi lịch/họp. Chưa chạy kiểm chủ đề toàn đề."
+  },
+  "limitations": [
+    "Đây chỉ là phần soạn, chưa giải mù, duyệt bản ngữ/thẩm định hoặc ĐẠT EVALS VÒNG 1.",
+    "Chưa gộp vào de-nhap.md, chưa kiểm cấp toàn đề/lô, chưa tạo media/PDF, chưa upload Miwiz hoặc gửi Telegram.",
+    "Không cấp mã mới, không gọi agents/evals, không sửa script, chuẩn hoặc quyền. Trong đề chỉ tạo parts/viet.md và parts/viet-report.json; runner tự tạo tệp kiểm dưới .runtime/part-checks theo thiết kế.",
+    "Chưa chạy riêng b1_da_dung.py kiem vì lời giao chỉ yêu cầu runner part-check trực tiếp và chỉ ghi hai tệp; đã đọc bảng da-dung và chạy J1 cuối phần.",
+    "Host tự nhận GPT-6; không có công cụ xác nhận gpt-6.1-sol/profile soạn hoặc inventory/preflight model trong phiên. Không tạo inventory/receipt giả; cần điều phối xác minh điều kiện model trước khi dùng kết quả như một vai đã đạt preflight.",
+    "Không đọc đề cũ, giáo trình, reviewer hoặc bí mật. J1 đọc tập đề qua script được giao; không dùng đầu ra script làm bằng chứng model hay kết luận evals."
+  ]
+}

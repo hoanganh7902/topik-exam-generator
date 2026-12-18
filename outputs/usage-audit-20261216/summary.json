@@ -1,0 +1,26 @@
+{
+  "TOPIK-I-manual-20261216": {
+    "requests": 636,
+    "sessions": 32,
+    "tools": 623,
+    "totals": {
+      "input_uncached_tokens": 1932504,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 89465898,
+      "output_tokens": 283683,
+      "total_tokens": 91682085
+    }
+  },
+  "TOPIK-II-0600-20261216": {
+    "requests": 1551,
+    "sessions": 54,
+    "tools": 1774,
+    "totals": {
+      "input_uncached_tokens": 5752380,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 192423840,
+      "output_tokens": 869302,
+      "total_tokens": 199045522
+    }
+  }
+}

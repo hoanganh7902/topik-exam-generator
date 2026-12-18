@@ -1,0 +1,31 @@
+{
+ "da_kiem": [
+  4,
+  15,
+  19,
+  20,
+  22,
+  45,
+  67
+ ],
+ "loi": [],
+ "quyet_dinh": [
+  {
+   "ma_muc": "J1",
+   "cau": 15,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đối chiếu đúng cặp 15 ↔ 15 trong bao-cao-cung-y.md: đề này hỏi đặt trống ở đâu, đáp án là đặt trống trước người nữ trong phòng nhạc; PBT-T1-0083 hỏi hoạt động trong lớp thủ công, đáp án là cô giáo gấp báo thành thuyền. Khác tình huống, thông tin cần hiểu và nội dung tranh đúng. Cùng chỉ số ③ và tên tệp 15_3.png không chứng minh cùng ý; điểm nội dung của cặp chỉ 0.16. Không cần viết lại câu. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi bị báo trùng là câu lệnh cố định '㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.', không phải đoạn văn, dữ kiện hay nội dung đáp án chép từ giáo trình. Quy tắc mục 7 yêu cầu giữ nguyên văn câu lệnh. Cảnh báo này không cung cấp bằng chứng sao chép nội dung câu hỏi; giữ nguyên câu lệnh. (A)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-18",
+  "ket_luan": "đạt"
+ }
+}

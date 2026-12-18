@@ -1,0 +1,312 @@
+{
+  "part": "nghe",
+  "ma_de": "PBT-T1-0081",
+  "da_soan": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "checks": {
+    "trang_thai": "ĐẠT part-check --final; chưa phải kết quả evals",
+    "lenh_cuoi": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T1-0081 nghe --final",
+    "exit_code": 0,
+    "cac_dot_da_kiem": [
+      "1-14",
+      "15-24",
+      "25-30"
+    ],
+    "cau_truc": {
+      "loi": 0,
+      "so_cau": 30,
+      "tong_diem": 100,
+      "so_nhom": 10,
+      "khoi_voice": 27,
+      "khoi_hinh": 8,
+      "nhiễu": 30,
+      "giai_thich": 30,
+      "phan_bo_dap_an": {
+        "①": 8,
+        "②": 8,
+        "③": 7,
+        "④": 7
+      }
+    },
+    "do_dai_loi": 0,
+    "ngu_phap": {
+      "chan": 0,
+      "canh_bao": 0,
+      "ghi_chu": 2,
+      "ngoai_le": 0
+    },
+    "j1": {
+      "cap_nghi_ngo_cuoi": 0,
+      "so_de_doi_chieu": 80
+    },
+    "dap_an_da_dung": {
+      "vuot_nguong": 0,
+      "ngoai_le": 0
+    },
+    "tu_vung": {
+      "ghi_chu_may": 9,
+      "so_muc_tu_duoc_may_neu": 8,
+      "tu_ghep_tra_bo_sung": [
+        "사물함"
+      ],
+      "vi_tri": "Các từ ngoài trần được giữ chỉ trong lời nghe, trong hạn từng nhóm; không dùng ở phương án.",
+      "chua_xac_minh": []
+    },
+    "chu_de": {
+      "canh_bao_thong_tin": 11,
+      "nhan_dinh": "Máy đếm danh từ chung như 센터, 수업, 오늘, 이야기, 주말. Các tình huống đo khác nhau đã liệt kê theo câu; các câu dùng chung đoạn giữ cùng chủ đề."
+    },
+    "tu_thu_phuong_an": "Người soạn tự thử cả bốn phương án của từng câu, ghi lý do loại từng nhiễu tại câu. Không phải giải mù độc lập."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 1,
+      "de_doi_chieu": "PBT-T1-0024",
+      "cau_doi_chieu": 3,
+      "diem_ban_dau": 0.52,
+      "nhan_dinh": "Ban đầu trùng nguyên đáp án 네, 빌릴 수 있어요.; tình huống mang sách về khác thuê xe đạp một giờ.",
+      "xu_ly": "Đã đổi đáp án thành 네, 집에서 읽으세요. và sửa giải thích; kiểm lại không còn cặp nghi ngờ."
+    }
+  ],
+  "chu_de": {
+    "1": "Xin mang sách về đọc tại nhà",
+    "2": "Tầng hẹn gặp giáo viên",
+    "3": "Đồ thể thao trong túi",
+    "4": "Chờ chị sau buổi gặp",
+    "5": "Cảm ơn giúp bê ghế",
+    "6": "Chúc mừng em bé ra đời",
+    "7": "Quảng trường giữa các tòa nhà",
+    "8": "Qua cầu trên sông",
+    "9": "Bốn hướng đường tại ngã tư",
+    "10": "Gặp tại cổng chính trường",
+    "11": "Khăn quàng cổ giữ ấm",
+    "12": "Hộp bút chứa bút chì và tẩy",
+    "13": "Tìm chìa khóa treo cạnh cửa",
+    "14": "Sổ tay ghi hẹn bỏ túi",
+    "15": "Chia việc lau bàn và ghế ở trung tâm",
+    "16": "Phân nhạc cụ trống và piano",
+    "17": "Tìm chủ cốc sau buổi gặp",
+    "18": "Lấy máy ảnh ở nhà",
+    "19": "Chờ ngoài bãi xe với dù ướt",
+    "20": "Hủy giờ sử dụng máy tính thư viện vì đón con",
+    "21": "Chia bút chì cho lớp vẽ",
+    "22": "Chuyền micro để nhóm thảo luận nghe rõ",
+    "23": "Muốn đi bộ cùng nhau đến chỗ hẹn",
+    "24": "Giữ cách đăng ký lớp trực tiếp",
+    "25": "Thông báo vị trí mới của tủ cất túi",
+    "26": "Chi tiết tủ ở cạnh cầu thang tầng một",
+    "27": "Rủ tham gia lớp làm hoa giấy cuối tuần",
+    "28": "Trung tâm cho mượn kéo",
+    "29": "Xin mượn sách lâu thêm vì chưa đọc xong",
+    "30": "Em có thể trả sách hộ"
+  },
+  "dan_chung_tu_vung": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "luu_y": "Sơ/trung/cao của KRDICT chỉ tham khảo, không quy đổi thành exact TOPIK 1–6. Cấp 3/4 trong log là cấp kho dự án; những từ giữ lại tuân hạn ngoài trần của nhóm.",
+    "bang": [
+      {
+        "tu_tieng_Han": "꺼내다",
+        "id": "62265",
+        "nghia_id": "1",
+        "nghia_Han": "안에 있는 물건을 밖으로 나오게 하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "rút ra, lôi ra, lấy ra",
+            "giai_nghia": "Khiến cho đồ vật đang ở trong ra ngoài."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62265",
+        "cau": [
+          18
+        ],
+        "xac_minh": "Đã khớp mục từ, id và nghĩa 1 trong bản KRDICT cục bộ; không lấy ví dụ."
+      },
+      {
+        "tu_tieng_Han": "들리다",
+        "id": "70783",
+        "nghia_id": "1",
+        "nghia_Han": "소리가 귀를 통해 알아차려지다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "được nghe, bị nghe",
+            "giai_nghia": "Âm thanh được nhận biết qua tai."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70783",
+        "cau": [
+          22
+        ],
+        "xac_minh": "Đã khớp mục từ, id và nghĩa 1 trong bản KRDICT cục bộ; không lấy ví dụ."
+      },
+      {
+        "tu_tieng_Han": "목소리",
+        "id": "69464",
+        "nghia_id": "1",
+        "nghia_Han": "사람의 목구멍에서 나는 소리.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "giọng nói, tiếng nói",
+            "giai_nghia": "Âm thanh phát ra từ cổ họng của người."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69464",
+        "cau": [
+          22
+        ],
+        "xac_minh": "Đã khớp mục từ, id và nghĩa 1 trong bản KRDICT cục bộ; không lấy ví dụ."
+      },
+      {
+        "tu_tieng_Han": "옆집",
+        "id": "71723",
+        "nghia_id": "1",
+        "nghia_Han": "옆에 있는 집.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "nhà bên, nhà hàng xóm ",
+            "giai_nghia": "Nhà ở bên cạnh. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71723",
+        "cau": [
+          24
+        ],
+        "xac_minh": "Đã khớp mục từ, id và nghĩa 1 trong bản KRDICT cục bộ; không lấy ví dụ."
+      },
+      {
+        "tu_tieng_Han": "옮기다",
+        "id": "67843",
+        "nghia_id": "1",
+        "nghia_Han": "한곳에서 다른 곳으로 이동하게 하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "chuyển",
+            "giai_nghia": "Làm cho di dịch từ nơi này sang nơi khác."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67843",
+        "cau": [
+          25,
+          26
+        ],
+        "xac_minh": "Đã khớp mục từ, id và nghĩa 1 trong bản KRDICT cục bộ; không lấy ví dụ."
+      },
+      {
+        "tu_tieng_Han": "젖다",
+        "id": "64729",
+        "nghia_id": "1",
+        "nghia_Han": "액체가 스며들어 축축해지다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ẩm ướt ",
+            "giai_nghia": "Chất lỏng ngấm vào nên trở nên ướt. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64729",
+        "cau": [
+          19
+        ],
+        "xac_minh": "Đã khớp mục từ, id và nghĩa 1 trong bản KRDICT cục bộ; không lấy ví dụ."
+      },
+      {
+        "tu_tieng_Han": "종이",
+        "id": "75802",
+        "nghia_id": "1",
+        "nghia_Han": "나무를 원료로 하여 얇게 만든, 글씨를 쓰고 그림을 그리고 인쇄를 하는 등 여러 가지 일에 쓰는 물건.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "giấy",
+            "giai_nghia": "Cái được làm mỏng từ nguyên liệu gỗ, dùng vào nhiều việc như viết chữ, vẽ tranh và in ấn..."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802",
+        "cau": [
+          27,
+          28
+        ],
+        "xac_minh": "Đã khớp mục từ, id và nghĩa 1 trong bản KRDICT cục bộ; không lấy ví dụ."
+      },
+      {
+        "tu_tieng_Han": "태어나다",
+        "id": "72180",
+        "nghia_id": "1",
+        "nghia_Han": "사람이나 동물 등이 형태를 갖추어 어미의 몸 밖으로 나오다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sinh ra, ra đời",
+            "giai_nghia": "Con người hay động vật có hình thể và ra khỏi cơ thể mẹ."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72180",
+        "cau": [
+          6
+        ],
+        "xac_minh": "Đã khớp mục từ, id và nghĩa 1 trong bản KRDICT cục bộ; không lấy ví dụ."
+      },
+      {
+        "tu_tieng_Han": "사물함",
+        "id": "61240",
+        "nghia_id": "1",
+        "nghia_Han": "공공시설을 이용할 때 개인의 물건을 넣어 둘 수 있게 만든 네모난 통.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ngăn đồ cá nhân ",
+            "giai_nghia": "Thùng 4 cạnh được làm để có thể để đồ vật cá nhân khi sử dụng thiết bị (dịch vụ) công cộng. "
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61240",
+        "cau": [
+          25,
+          26
+        ],
+        "xac_minh": "Rà bổ sung thủ công: từ ghép ngoài kho không được máy nêu riêng; dùng trong lời nghe, không trong phương án; cùng 옮기다 vẫn dưới hạn 5 từ."
+      }
+    ]
+  },
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [],
+  "limitations": [
+    "Chỉ soạn phần nghe; chưa có giải mù hay duyệt bản ngữ độc lập.",
+    "Không thực hiện evals, media, upload, Telegram hoặc phần đọc.",
+    "Kịch bản VOICE/HÌNH trong bản soạn là nội dung nguồn; không sinh âm thanh, hình hoặc kịch bản đọc mở rộng.",
+    "Kiểm tự động còn 11 cảnh báo thông tin về danh từ chung giữa nhóm; chưa có đối chiếu nội dung phần đọc trong phiên này."
+  ]
+}

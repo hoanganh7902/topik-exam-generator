@@ -1,0 +1,47 @@
+{
+  "part": "nghe",
+  "da_soan": {"tu_cau": 1, "den_cau": 30, "so_cau": 30, "so_nhom": 10, "kich_ban_tranh": 8},
+  "checks": {
+    "runtime": "doctor: Native Python 3.9 runtime OK",
+    "pham_vi": "Chỉ ghi parts/nghe.md và parts/nghe-report.json; không agents/evals/media/upload/Telegram.",
+    "cau_truc": "part-check --final: 30 câu, 0 lỗi; chỉ ghi chú từ 인쇄 ở câu 7 nằm trong hạn mức 1 từ ngoài trần.",
+    "ngu_phap": "0 CHẶN, 0 CẢNH BÁO ở lần kiểm toàn phần trước bàn giao; không giữ ngoại lệ ngữ pháp.",
+    "j1": "0 cặp nghi ngờ, ngưỡng 0.45, so với 85 đề, trong đó 1 đề đang soạn song song.",
+    "final": "part-check PBT-T1-0086 nghe --final: exit 0; 0 lỗi cấu trúc, 0 CHẶN/0 CẢNH BÁO ngữ pháp, 0 cặp nghi ngờ J1. Giữ hai ngoại lệ đáp án đã dùng ở câu 9 và 16. Sau đó chỉ sửa lý do nhiễu tiếng Việt câu 26 cho khớp phương án đã viết.",
+    "chu_de_may": "11 cảnh báo thông tin về các danh từ chung giữa nhóm; không chặn. Các tình huống cụ thể đã liệt kê trong chu_de. Các nhóm đặt chỗ/đổi giờ/tham gia hoạt động được phân công cùng mảng đời sống nên có chung từ nền; chưa kiểm với phần đọc.",
+    "tu_giai": "Đã thử từng phương án ở cả 30 câu; mỗi câu có lý do riêng cho ba nhiễu. Câu 12 đã bỏ phạm trù 그릇 quá rộng để không cạnh tranh với 냄비.",
+    "do_dai": {"1":9,"2":10,"3":9,"4":9,"5":18,"6":16,"7":23,"8":20,"9":24,"10":22,"11":21,"12":20,"13":22,"14":17,"15":24,"16":33,"17":57,"18":56,"19":56,"20":64,"21":99,"22":102,"23":128,"24":85,"25-26":137,"27-28":195,"29-30":204},
+    "cach_dem": "Đếm chữ Hàn bằng máy, bỏ nhãn người nói và tín hiệu 딩동댕; không ước lượng. Độ dài từng đoạn nằm trong khoảng chung và do_dai_muc_tieu của khung.",
+    "ghi_chu_runner": "Khi phần chưa đủ 30 câu, part-check --cau vẫn kiểm VOICE của toàn phần: 1-14 và 15-24 đã đạt cấu trúc trước khi tiếp tục, nhưng bị báo thiếu VOICE của các câu chưa soạn. Đã kiểm lại khi đủ phần; không sửa runner."
+  },
+  "nghi_ngo_j1": [
+    {"cau":2,"doi_chieu":"PBT-T1-0002 câu 1; PBT-T1-0034 câu 2","xu_ly":"Đã viết lại: từ hỏi chủ sở hữu chuyển sang xác nhận bút chì bên trong hộp; đáp án và thông tin cần nghe đều đổi. Kiểm lại không còn nghi ngờ."},
+    {"cau":1,"doi_chieu":"PBT-T1-0071 câu 3","xu_ly":"Đã viết lại từ hỏi tầng sang hỏi giá sách hướng dẫn được phát miễn phí; kiểm lại không còn nghi ngờ."},
+    {"cau":7,"doi_chieu":"PBT-T1-0084 câu 7","xu_ly":"Đã đổi toàn bộ tình huống và đáp án sang tác giả trao đổi tiến độ xuất bản tại 출판사; kiểm lại không còn nghi ngờ."}
+  ],
+  "chu_de": {
+    "1":"giá tập sách hướng dẫn", "2":"bút chì trong hộp bút", "3":"kính trong túi", "4":"thao tác đồng hồ",
+    "5":"nhờ tìm sách", "6":"cảm ơn giúp nâng thùng", "7":"tiến độ in sách ở nhà xuất bản", "8":"giảng đường có buổi học",
+    "9":"kiểm tra bát đựng canh trong bếp", "10":"hỏi mua nồi và đồ đựng ở cửa hàng", "11":"thìa trẻ em", "12":"công dụng nồi",
+    "13":"giải thưởng hát", "14":"thi nói", "15":"dán tranh trong lớp", "16":"cất bóng cho hội thi ở sân trường",
+    "17":"mượn túi đi núi tại nhà người quen", "18":"chọn mũ đi biển tại cửa hàng", "19":"mượn máy ảnh tại điểm cho thuê", "20":"chọn ghế đi câu cạnh xe",
+    "21":"đổi chỗ ngồi xem biểu diễn qua điện thoại", "22":"bắt đầu buổi gặp sớm để kịp xe", "23":"hỏi món phù hợp trước khi đặt nhà hàng", "24":"cùng tham gia học nhảy",
+    "25-26":"đổi giờ chăm hoa tại khu nhà ở", "27-28":"đặt vé kịch tập thể ở công ty", "29-30":"mượn phòng chia tay bạn học đàn"
+  },
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [
+    {"cau":9,"ly_do":"Giữ 부엌 vì yêu cầu câu 9-12 kiểm đồ dùng bếp; tên nơi thông dụng cấp 1-2 phù hợp bối cảnh này đã bão hòa trong da-dung.md. Không dùng từ cấp cao hay đổi tên đồng nghĩa để né kiểm. Tình huống bát đựng canh trên bàn ăn và người nam nhận rửa đã đạt J1 với 0 cặp; vẫn cần người duyệt xét ngoại lệ đáp án đã dùng ở ba đề."},
+    {"cau":16,"ly_do":"Máy so chuỗi [16_4.png] trùng tên tệp của đề khác, không phải cùng nội dung. Tên tệp theo số câu/phương án và đáp án ④ bị cố định bởi khung nên giữ đúng quy ước. Tranh ở đây phân biệt thùng lớn nhận bóng và thùng nhỏ rỗng; J1 không thấy cặp trùng ý. Cần người duyệt xác nhận nội dung tranh."}
+  ],
+  "dan_chung_tu_vung": [
+    {"cau":[7],"tu_tieng_Han":"인쇄","id":"25101","nghia_id":"1","nghia":"sự in ấn: chụp chữ, bài viết hoặc hình ảnh lên giấy hay vải bằng máy","trinh_do_krdict":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=25101","nguon":"vocab/krdict_han_viet.jsonl; tra khớp cả tu_tieng_Han và id, chỉ trích mục từ/nghĩa/cấp/link, không lấy ví dụ","cap_kho_du_an":3,"quyet_dinh":"Giữ trong lời nghe, không có trong phương án, đúng giới hạn tối đa một từ ngoài trần của nhóm 7-10. KRDICT trung cấp chỉ tham khảo, không quy đổi thành exact TOPIK."}
+  ],
+  "tu_ngoai_kho_chua_xac_minh": [],
+  "limitations": [
+    "Đây là bản soạn và tự kiểm, chưa qua giải mù hay duyệt bản ngữ độc lập; không tuyên bố đạt evals.",
+    "Hai ngoại lệ đáp án đã dùng cần người duyệt xét: địa điểm 부엌 là giới hạn kho trong phạm vi chủ đề được giao, chuỗi [16_4.png] là tên ảnh cố định. Cảnh báo tạm thời ở câu 10 đã biến mất khi đề đang soạn song song được cập nhật; đã bỏ ngoại lệ không còn cần thiết.",
+    "Chưa tạo audio, ảnh hay PDF; các khối VOICE là nội dung nghe. Lời dẫn đầy đủ và phần tự sinh do quy trình ghép/sinh kịch bản của điều phối xử lý sau.",
+    "Chưa gộp phần đọc và chưa kiểm toàn đề; chủ đề do bộ kiểm phát hiện chỉ là thông tin, cần xem cùng phần đọc khi ghép.",
+    "Các từ vượt trần/ngoài kho bị nêu ở bản thử khác đã được thay khỏi bản cuối; bản cuối chỉ giữ 인쇄 với dẫn chứng nêu trên."
+  ]
+}

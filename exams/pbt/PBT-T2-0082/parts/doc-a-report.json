@@ -1,0 +1,703 @@
+{
+  "part": "doc-a",
+  "ma_de": "PBT-T2-0082",
+  "da_soan": {
+    "cau": "55–79 (Đọc 1–25)",
+    "so_cau": 25,
+    "diem": 50,
+    "so_nhom": 10,
+    "so_hinh": 6,
+    "tep": "parts/doc-a.md",
+    "sha256": "61b9cead40ed251b459f529806fef0918f310f1b528d0d6df1c2bcb1670fdcab"
+  },
+  "checks": {
+    "runtime": "Native Python 3.9; doctor OK",
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0082 doc-a --final",
+    "exit_code": 0,
+    "cau_truc": {
+      "loi": 0,
+      "ghi_chu": 10,
+      "ngoai_kho": 9,
+      "do_dai": 1
+    },
+    "ngu_phap": {
+      "CHAN": 0,
+      "CANH_BAO": 0
+    },
+    "sap_xep": "Máy: không lỗi chắc chắn. Tác giả tự ráp đủ bốn phương án 67/68/69; lý do riêng trong Nhiễu. Chưa giải độc lập.",
+    "J1": {
+      "cap_nghi_ngo": 0,
+      "so_de": 81,
+      "de_dang_soan": 3,
+      "nguong": 0.45
+    },
+    "kiem_tung_nhom": [
+      "55–56",
+      "57–58",
+      "59–62",
+      "63–66",
+      "67–69",
+      "70–72",
+      "73–74",
+      "75–76",
+      "77–78",
+      "79"
+    ],
+    "do_dai_va_tu_vung": {
+      "phuong_phap": "Parser dự án; số chữ Hàn đoạn chung cho từng câu. Tỷ lệ token Kiwi KEEP trên nội dung cộng phương án, tra cấp tối thiểu từ vocab_final.tsv; thống kê phụ chưa ghép danh từ như runner. Hình được đo riêng từ lớp chữ; không chịu giới hạn chữ của đoạn thường.",
+      "so_do": [
+        {
+          "cau": 55,
+          "chu_Han": 13,
+          "TB_phuong_an": 3.0,
+          "cap12_phan_tram": 100.0,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 1
+        },
+        {
+          "cau": 56,
+          "chu_Han": 16,
+          "TB_phuong_an": 3.0,
+          "cap12_phan_tram": 83.3,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 1
+        },
+        {
+          "cau": 57,
+          "chu_Han": 18,
+          "TB_phuong_an": 5.0,
+          "cap12_phan_tram": 93.3,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 1
+        },
+        {
+          "cau": 58,
+          "chu_Han": 19,
+          "TB_phuong_an": 6.25,
+          "cap12_phan_tram": 100.0,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 1
+        },
+        {
+          "cau": 59,
+          "chu_Han": 36,
+          "TB_phuong_an": 3.25,
+          "cap12_phan_tram": 77.8,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 5
+        },
+        {
+          "cau": 60,
+          "chu_Han": 33,
+          "TB_phuong_an": 4.0,
+          "cap12_phan_tram": 76.2,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 3
+        },
+        {
+          "cau": 61,
+          "chu_Han": 63,
+          "TB_phuong_an": 4.0,
+          "cap12_phan_tram": 71.9,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 4
+        },
+        {
+          "cau": 62,
+          "chu_Han": 95,
+          "TB_phuong_an": 4.0,
+          "cap12_phan_tram": 92.5,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 5
+        },
+        {
+          "cau": 63,
+          "chu_Han": 69,
+          "TB_phuong_an": 18.25,
+          "cap12_phan_tram": 86.2,
+          "cap56_phan_tram": 1.7,
+          "so_cau_van": 2
+        },
+        {
+          "cau": 64,
+          "chu_Han": 98,
+          "TB_phuong_an": 18.5,
+          "cap12_phan_tram": 77.8,
+          "cap56_phan_tram": 6.3,
+          "so_cau_van": 5
+        },
+        {
+          "cau": 65,
+          "chu_Han": 129,
+          "TB_phuong_an": 20.75,
+          "cap12_phan_tram": 76.1,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 5
+        },
+        {
+          "cau": 66,
+          "chu_Han": 77,
+          "TB_phuong_an": 18.75,
+          "cap12_phan_tram": 70.7,
+          "cap56_phan_tram": 12.1,
+          "so_cau_van": 4
+        },
+        {
+          "cau": 67,
+          "chu_Han": 97,
+          "TB_phuong_an": 4.0,
+          "cap12_phan_tram": 71.4,
+          "cap56_phan_tram": 5.7,
+          "so_cau_van": 4
+        },
+        {
+          "cau": 68,
+          "chu_Han": 106,
+          "TB_phuong_an": 4.0,
+          "cap12_phan_tram": 73.7,
+          "cap56_phan_tram": 0.0,
+          "so_cau_van": 4
+        },
+        {
+          "cau": 69,
+          "chu_Han": 113,
+          "TB_phuong_an": 4.0,
+          "cap12_phan_tram": 82.0,
+          "cap56_phan_tram": 8.0,
+          "so_cau_van": 4
+        },
+        {
+          "cau": 70,
+          "chu_Han": 109,
+          "TB_phuong_an": 10.0,
+          "cap12_phan_tram": 60.3,
+          "cap56_phan_tram": 6.9,
+          "so_cau_van": 4
+        },
+        {
+          "cau": 71,
+          "chu_Han": 124,
+          "TB_phuong_an": 12.5,
+          "cap12_phan_tram": 76.6,
+          "cap56_phan_tram": 1.6,
+          "so_cau_van": 4
+        },
+        {
+          "cau": 72,
+          "chu_Han": 134,
+          "TB_phuong_an": 11.5,
+          "cap12_phan_tram": 67.7,
+          "cap56_phan_tram": 1.6,
+          "so_cau_van": 5
+        },
+        {
+          "cau": 73,
+          "chu_Han": 161,
+          "TB_phuong_an": 3.75,
+          "cap12_phan_tram": 69.6,
+          "cap56_phan_tram": 8.9,
+          "so_cau_van": 6
+        },
+        {
+          "cau": 74,
+          "chu_Han": 161,
+          "TB_phuong_an": 19.25,
+          "cap12_phan_tram": 65.8,
+          "cap56_phan_tram": 7.9,
+          "so_cau_van": 6
+        },
+        {
+          "cau": 75,
+          "chu_Han": 150,
+          "TB_phuong_an": 8.25,
+          "cap12_phan_tram": 73.1,
+          "cap56_phan_tram": 4.5,
+          "so_cau_van": 6
+        },
+        {
+          "cau": 76,
+          "chu_Han": 150,
+          "TB_phuong_an": 20.75,
+          "cap12_phan_tram": 77.5,
+          "cap56_phan_tram": 4.5,
+          "so_cau_van": 6
+        },
+        {
+          "cau": 77,
+          "chu_Han": 296,
+          "TB_phuong_an": 7.75,
+          "cap12_phan_tram": 74.1,
+          "cap56_phan_tram": 4.6,
+          "so_cau_van": 14
+        },
+        {
+          "cau": 78,
+          "chu_Han": 296,
+          "TB_phuong_an": 19.0,
+          "cap12_phan_tram": 78.9,
+          "cap56_phan_tram": 3.3,
+          "so_cau_van": 14
+        },
+        {
+          "cau": 79,
+          "chu_Han": 12,
+          "TB_phuong_an": 28.5,
+          "cap12_phan_tram": 58.1,
+          "cap56_phan_tram": 7.0,
+          "so_cau_van": 0
+        }
+      ]
+    },
+    "bang_tra_ngoai_kho": [
+      {
+        "tu_tieng_Han": "경연",
+        "id": "30777",
+        "nghia_id": "1",
+        "nghia_Han": "여럿이 모여 예술이나 기술 등의 실력을 겨룸.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sự tranh tài, cuộc tranh tài, sự tranh đua",
+            "giai_nghia": "Việc nhiều đối tượng đo tranh thực lực."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30777",
+        "giu_o_cau": [],
+        "trang_thai": "đã thay; vẫn tra theo mọi từ máy từng nêu"
+      },
+      {
+        "tu_tieng_Han": "깔개",
+        "id": "38438",
+        "nghia_id": "1",
+        "nghia_Han": "앉거나 눕기 위해 바닥에 까는 얇고 넓적한 물건.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "chiếu",
+            "giai_nghia": "Vật mỏng và rộng, được trải trên sàn nhà để nằm hoặc ngồi."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38438",
+        "giu_o_cau": [],
+        "trang_thai": "đã thay; vẫn tra theo mọi từ máy từng nêu"
+      },
+      {
+        "tu_tieng_Han": "깔다",
+        "id": "32553",
+        "nghia_id": "4",
+        "nghia_Han": "무엇을 밑에 놓고 그 위를 누르다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "lót",
+            "giai_nghia": "Đặt cái gì bên dưới và đè lên trên."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32553",
+        "giu_o_cau": [
+          67
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "끄떡없다",
+        "id": "37866",
+        "nghia_id": "1",
+        "nghia_Han": "어떤 어려운 일이 있어도 흔들리지 않고 그대로이다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "không lay chuyển, không hề hấn, không ăn thua",
+            "giai_nghia": "Cho dù có điều khó khăn gì cũng không lung lay mà cứ y nguyên như vậy."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37866",
+        "giu_o_cau": [
+          77,
+          78
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "나뭇잎",
+        "id": "38858",
+        "nghia_id": "1",
+        "nghia_Han": "나무의 줄기나 가지에 달린 잎.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "lá cây",
+            "giai_nghia": "Những lá mọc ra từ thân hay cành cây."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38858",
+        "giu_o_cau": [
+          68
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "낡다",
+        "id": "36846",
+        "nghia_id": "1",
+        "nghia_Han": "물건이 오래되어 허름하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "cũ",
+            "giai_nghia": "Đồ vật lâu ngày sờn."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+        "giu_o_cau": [
+          67
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "단단히",
+        "id": "42162",
+        "nghia_id": "3",
+        "nghia_Han": "느슨하지 않고 튼튼하게.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "một cách chặt chẽ, một cách chặt khít",
+            "giai_nghia": "Một cách không lỏng lẻo mà rắn chắc."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42162",
+        "giu_o_cau": [
+          77,
+          78
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "망가뜨리다",
+        "id": "51594",
+        "nghia_id": "1",
+        "nghia_Han": "부수거나 깨거나 또는 고장 나게 해서 완전히 못 쓰게 만들다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "phá hoại, phá hỏng, phá vỡ",
+            "giai_nghia": "Đập phá, làm vỡ hay làm hỏng khiến cho hoàn toàn không dùng được."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=51594",
+        "giu_o_cau": [],
+        "trang_thai": "đã thay; vẫn tra theo mọi từ máy từng nêu"
+      },
+      {
+        "tu_tieng_Han": "매듭",
+        "id": "55563",
+        "nghia_id": "1",
+        "nghia_Han": "끈이나 실 등을 매어서 생긴 마디.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "maedeup; nút thắt, nơ",
+            "giai_nghia": "Nút thắt có được do cột dây hay chỉ..."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55563",
+        "giu_o_cau": [
+          77,
+          78
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "맴돌다",
+        "id": "55108",
+        "nghia_id": "3",
+        "nghia_Han": "같은 생각이나 느낌 등이 반복되다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "luẩn quẩn",
+            "giai_nghia": "Suy nghĩ hay cảm xúc giống nhau được lặp đi lặp lại."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55108",
+        "giu_o_cau": [
+          77,
+          78
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "물감",
+        "id": "56174",
+        "nghia_id": "1",
+        "nghia_Han": "그림을 그리거나, 천이나 옷에 물을 들일 때 쓰는 재료.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "mực nhuộm, màu mực, màu nước",
+            "giai_nghia": "Vật liệu dùng khi nhuộm vải vóc hay quần áo, hoặc khi vẽ tranh."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56174",
+        "giu_o_cau": [
+          59
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "물줄기",
+        "id": "56132",
+        "nghia_id": "1",
+        "nghia_Han": "강이나 내 등에 흐르는 물의 줄기.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "dòng chảy, dòng nước",
+            "giai_nghia": "Dòng nước chảy ở sông hay suối."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56132",
+        "giu_o_cau": [],
+        "trang_thai": "đã thay; vẫn tra theo mọi từ máy từng nêu"
+      },
+      {
+        "tu_tieng_Han": "물통",
+        "id": "56148",
+        "nghia_id": "1",
+        "nghia_Han": "물을 담아 두는 통.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bình nước",
+            "giai_nghia": "Bình đựng nước."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56148",
+        "giu_o_cau": [
+          64
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "방석",
+        "id": "57929",
+        "nghia_id": "1",
+        "nghia_Han": "방바닥, 의자, 소파 등에 앉을 때에 엉덩이 아래에 깔고 앉는 네모지거나 둥근 모양의 깔개.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "cái đệm ngồi, cái đệm ghế, tấm nệm ghế",
+            "giai_nghia": "Tấm trải hình tròn hoặc hình vuông trải xuống dưới mông khi ngồi trên sàn, ghế, ghế sô pha v.v...."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57929",
+        "giu_o_cau": [
+          67
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "분하다",
+        "id": "60263",
+        "nghia_id": "1",
+        "nghia_Han": "억울한 일을 당하거나 될 듯한 일이 되지 않아서 매우 화가 나다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "phẫn nộ, bực mình, tức giận",
+            "giai_nghia": "Rất bực bội vì gặp phải việc ấm ức hoặc việc tưởng thành nhưng lại không thành ."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60263",
+        "giu_o_cau": [],
+        "trang_thai": "đã thay; vẫn tra theo mọi từ máy từng nêu"
+      },
+      {
+        "tu_tieng_Han": "산길",
+        "id": "15674",
+        "nghia_id": "1",
+        "nghia_Han": "산에 나 있는 길.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "đường núi",
+            "giai_nghia": "Lối đi trong núi."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15674",
+        "giu_o_cau": [
+          66
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "억울하다",
+        "id": "15095",
+        "nghia_id": "1",
+        "nghia_Han": "잘못한 것도 없이 피해를 입어 속이 상하고 답답하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "uất ức, oan ức",
+            "giai_nghia": "Đau lòng và bực bội vì không có gì sai mà phải chịu thiệt hại."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15095",
+        "giu_o_cau": [],
+        "trang_thai": "đã thay; vẫn tra theo mọi từ máy từng nêu"
+      },
+      {
+        "tu_tieng_Han": "얽히다",
+        "id": "66966",
+        "nghia_id": "2",
+        "nghia_Han": "무엇에 이리저리 관련이 되다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bị phụ thuộc, bị gò bó, bị trói buộc",
+            "giai_nghia": "Trở nên có liên quan chỗ này chỗ khác với cái gì đó."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66966",
+        "giu_o_cau": [
+          62
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "엮다",
+        "id": "67622",
+        "nghia_id": "1",
+        "nghia_Han": "끈이나 실 등의 여러 가닥을 이리저리 걸어 묶어서 어떤 물건을 만들다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "kết, bện, đan",
+            "giai_nghia": "Buộc nhiều sợi chỉ hoặc dây vào rồi làm thành cái gì đó."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67622",
+        "giu_o_cau": [
+          77,
+          78
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "이곳",
+        "id": "71130",
+        "nghia_id": "2",
+        "nghia_Han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "nơi này",
+            "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+        "giu_o_cau": [
+          66
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "제본",
+        "id": "75688",
+        "nghia_id": "1",
+        "nghia_Han": "여러 장의 종이를 한꺼번에 엮거나 붙여 책으로 만듦.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sự đóng (sách)",
+            "giai_nghia": "Việc đính hoặc gắn nhiều tờ giấy vào một lượt để làm thành sách."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75688",
+        "giu_o_cau": [],
+        "trang_thai": "đã thay; vẫn tra theo mọi từ máy từng nêu"
+      },
+      {
+        "tu_tieng_Han": "줄기",
+        "id": "79400",
+        "nghia_id": "1",
+        "nghia_Han": "식물을 받치고 뿌리에서 빨아들인 수분이나 양분을 나르며, 잎이나 가지, 열매 등이 붙는 부분.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "thân cây",
+            "giai_nghia": "Phần đỡ lấy thực vật, nơi cành, lá hay quả  bám vào và là bộ phận đưa nước hay chất dinh dưỡng hút từ gốc lên đi khắp các bộ phận của cây."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79400",
+        "giu_o_cau": [
+          70
+        ],
+        "trang_thai": "giữ trong nội dung; không ở phương án"
+      },
+      {
+        "tu_tieng_Han": "후련하다",
+        "id": "88066",
+        "nghia_id": "2",
+        "nghia_Han": "마음에 답답하게 맺혔던 것이 풀려 시원하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sảng khoái, thoải mái",
+            "giai_nghia": "Cái đang khúc mắc trong lòng một cách khó chịu được giải tỏa và thấy thoải mái."
+          }
+        ],
+        "cap_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=88066",
+        "giu_o_cau": [],
+        "trang_thai": "đã thay; vẫn tra theo mọi từ máy từng nêu"
+      }
+    ],
+    "can_to_Kiwi": [
+      {
+        "literal": "억울",
+        "exact": "không có mục riêng; đã tra 억울하다 15095 nghĩa 1; đã bỏ phương án"
+      },
+      {
+        "literal": "후련",
+        "exact": "không có mục riêng; đã tra 후련하다 88066 nghĩa 2; đã bỏ phương án"
+      }
+    ],
+    "cap_tu": "KRDICT sơ/trung/cao chỉ tham khảo; không gán exact TOPIK1–6.",
+    "ghi_chu_77": "Nguồn khung riêng 77/78 đều vừa; do_dai_muc_tieu 280–305. Giữ 296 chữ. Máy báo mức khó chung khó khi quét nhom_chung 23-24 của toàn khung gồm cả phần khác; chưa sửa script hoặc khung. Đã đối chiếu: Nghe23 khó và Nghe24 vừa cùng nhom_chung 23-24; không thay khung nguồn.",
+    "thoi_gian": "2026-12-16T01:29:53.943261+00:00",
+    "tieu_de": "25/25 tiêu đề đúng điểm, mức khó và đáp án theo khung.tsv nguồn"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "Điều kiện mục đích: ngủ sớm để đi học ngày mai",
+    "56": "Tiền rơi trong lúc mặc áo",
+    "57": "Mở lại đường ngay sau thi công",
+    "58": "Khả năng đã lỡ: đến sớm thì bắt được xe",
+    "59": "Khăn trải bảo vệ bàn vẽ",
+    "60": "Túi giữ sách áo khỏi nước ẩm",
+    "61": "Bảng giá sửa máy in",
+    "62": "Đăng ký ghi âm câu chuyện hiện vật",
+    "63": "Lịch chăm sóc vườn trường",
+    "64": "Điều kiện mượn dụng cụ làm vườn",
+    "65": "Tin lớp làm giấy tái chế, người học chọn nguyên liệu",
+    "66": "Tin trạm nghỉ trên đường núi",
+    "67": "Thay đệm ngồi cũ",
+    "68": "Phơi, bố trí và dán lá làm tranh",
+    "69": "Lắp giá treo rồi điều chỉnh vị trí tránh cửa",
+    "70": "Rãnh vỏ cây dẫn nước mưa",
+    "71": "Không khí ẩm làm mực lâu khô",
+    "72": "Máy nhận giọng nói dựa ngữ cảnh",
+    "73–74": "Tự do tạo hình bột giấy và biểu đạt",
+    "75–76": "Chờ quan sát diễn biến hoa nở",
+    "77–78": "Tùy bút xấu hổ vì khoe độ bền giỏ trước khi kiểm tra",
+    "79": "Tác phẩm đá giành giải hội thi vật liệu tự nhiên"
+  },
+  "limitations": [
+    "Chưa gộp master, kiểm chủ đề toàn đề/lô, giải mù, duyệt bản ngữ hoặc ĐẠT EVALS VÒNG 1.",
+    "Không agents/cấp mã/media/upload/Telegram; không đọc đề cũ, giáo trình, reviewer hay bí mật. Runner tự so J1 theo chỉ định.",
+    "Chưa chạy b1_da_dung kiem riêng; đã đọc bảng đáp án đã dùng và chạy J1 qua runner. Chỉ gọi các kiểm runner được lời giao chỉ định.",
+    "Phân biệt chủ đề được giao: 65 làm tờ giấy tái chế, 73 tạo hình tự do bằng bột giấy; 77 là cảnh xấu hổ vì khoe giỏ, khác nghe43 nghề làm giỏ; 79 kết quả chấm tác phẩm đá, khác nghe35 khai mạc hội thi. Cần điều phối kiểm toàn đề.",
+    "Mọi từ ngoài kho máy từng nêu đều có bảng tra, kể cả từ đã bỏ. Hai literal XR chưa có mục riêng đã ánh xạ dạng tính từ và bỏ; không giữ từ chưa xác minh."
+  ]
+}

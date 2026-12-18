@@ -1,0 +1,495 @@
+{
+  "part": "nghe-b",
+  "exam": "PBT-T2-0084",
+  "updated_at": "2026-12-16T23:20:17.074Z",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "doctor": "PASS native Python 3.9",
+    "runner": "scheduled_runner.py part-check PBT-T2-0084 nghe-b",
+    "tung_nhom": "Đã chạy trực tiếp --cau cho từng cặp 31–32 tới 49–50, sửa lỗi trước khi chuyển nhóm",
+    "final": {
+      "argument": "--final",
+      "exit_code": 0,
+      "cau": 20,
+      "loi_cau_truc": 0,
+      "ghi_chu_cau_truc": 12,
+      "grammar_chan": 0,
+      "grammar_canh_bao": 8,
+      "j1_pairs": 0,
+      "j1_threshold": 0.45,
+      "reference_exams": 83,
+      "parallel_exams": 0
+    },
+    "do_dai": [
+      {
+        "nhom": "31–32",
+        "chu_Han": 229,
+        "luot_thoai": 4
+      },
+      {
+        "nhom": "33–34",
+        "chu_Han": 260,
+        "luot_thoai": 1
+      },
+      {
+        "nhom": "35–36",
+        "chu_Han": 277,
+        "luot_thoai": 1
+      },
+      {
+        "nhom": "37–38",
+        "chu_Han": 219,
+        "luot_thoai": 2
+      },
+      {
+        "nhom": "39–40",
+        "chu_Han": 270,
+        "luot_thoai": 2
+      },
+      {
+        "nhom": "41–42",
+        "chu_Han": 284,
+        "luot_thoai": 1
+      },
+      {
+        "nhom": "43–44",
+        "chu_Han": 288,
+        "luot_thoai": 1
+      },
+      {
+        "nhom": "45–46",
+        "chu_Han": 298,
+        "luot_thoai": 1
+      },
+      {
+        "nhom": "47–48",
+        "chu_Han": 317,
+        "luot_thoai": 2
+      },
+      {
+        "nhom": "49–50",
+        "chu_Han": 282,
+        "luot_thoai": 1
+      }
+    ],
+    "khung": "20/20 điểm, mức khó, vị trí đáp án theo khung; 10/10 đoạn trong khoảng độ dài mục tiêu",
+    "tu_ngoai_kho": {
+      "so_muc_thuc_te": 16,
+      "phuong_an": 0,
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "가령",
+          "id": "16412",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "예를 들어.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "giả như, giả tỉ như",
+              "giai_nghia": "Nêu ví dụ."
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16412"
+        },
+        {
+          "tu_tieng_Han": "겉면",
+          "id": "31339",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "사물의 겉에 있거나 보이는 면.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "mặt ngoài",
+              "giai_nghia": "Mặt nhìn thấy hoặc ở ngoài đồ vật."
+            }
+          ],
+          "trinh_do": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=31339"
+        },
+        {
+          "tu_tieng_Han": "굵기",
+          "id": "33703",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "물건의 둘레나 너비가 큰 정도.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "độ rộng lớn, mức to lớn",
+              "giai_nghia": "Mức độ to lớn về chiều rộng hay chu vi của đồ vật."
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33703"
+        },
+        {
+          "tu_tieng_Han": "느슨하다",
+          "id": "40430",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "잡아매거나 묶은 끈, 매듭 등이 살짝 풀어져 헐겁다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "lỏng lẻo",
+              "giai_nghia": "Dây buộc, nút thắt được nới ra và lỏng lẻo."
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40430"
+        },
+        {
+          "tu_tieng_Han": "단단하다",
+          "id": "28370",
+          "nghia_id": "4",
+          "nghia_tieng_Han": "상태가 느슨하지 않고 튼튼하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "chặt, cứng",
+              "giai_nghia": "Trạng thái không lỏng lẻo mà rắn chắc."
+            }
+          ],
+          "trinh_do": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28370"
+        },
+        {
+          "tu_tieng_Han": "단조롭다",
+          "id": "41990",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "변화가 없이 단순하고 지루하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "đơn điệu ",
+              "giai_nghia": "Đơn giản và nhàm chán, không có sự thay đổi. "
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=41990"
+        },
+        {
+          "tu_tieng_Han": "덮다",
+          "id": "67468",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "trùm, che",
+              "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+            }
+          ],
+          "trinh_do": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468"
+        },
+        {
+          "tu_tieng_Han": "뭉치다",
+          "id": "57121",
+          "nghia_id": "3",
+          "nghia_tieng_Han": "한 덩어리가 되게 하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "làm thành khối, làm thành cục",
+              "giai_nghia": "Làm thành một khối. "
+            }
+          ],
+          "trinh_do": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57121"
+        },
+        {
+          "tu_tieng_Han": "버려지다",
+          "id": "14495",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "필요가 없어진 물건이 쓰이지 않거나 내던져지다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bị vứt bỏ",
+              "giai_nghia": "Thứ không cần thiết không được dùng hoặc bị ném bỏ."
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14495"
+        },
+        {
+          "tu_tieng_Han": "부력",
+          "id": "59632",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "액체나 기체 속에 있는 물체를 위로 떠오르게 하는 힘.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sức nổi",
+              "giai_nghia": "Sức mạnh làm nổi vật thể trong chất khí hay chất lỏng lên trên."
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59632"
+        },
+        {
+          "tu_tieng_Han": "부피",
+          "id": "26783",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "물체가 차지하는 공간의 크기.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thể tích",
+              "giai_nghia": "Độ lớn của không gian mà vật thể chiếm giữ."
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26783"
+        },
+        {
+          "tu_tieng_Han": "접히다",
+          "id": "77497",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "천이나 종이 등이 꺾여서 겹쳐지다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "được gấp, bị gập",
+              "giai_nghia": "Vải hay giấy được xếp lại thành lớp."
+            }
+          ],
+          "trinh_do": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77497"
+        },
+        {
+          "tu_tieng_Han": "줄기",
+          "id": "79400",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "식물을 받치고 뿌리에서 빨아들인 수분이나 양분을 나르며, 잎이나 가지, 열매 등이 붙는 부분.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thân cây",
+              "giai_nghia": "Phần đỡ lấy thực vật, nơi cành, lá hay quả  bám vào và là bộ phận đưa nước hay chất dinh dưỡng hút từ gốc lên đi khắp các bộ phận của cây."
+            }
+          ],
+          "trinh_do": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79400"
+        },
+        {
+          "tu_tieng_Han": "직후",
+          "id": "28963",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "어떤 일이 일어난 바로 뒤.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "ngay sau khi",
+              "giai_nghia": "Ngay sau lúc việc gì đó xảy ra."
+            }
+          ],
+          "trinh_do": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28963"
+        },
+        {
+          "tu_tieng_Han": "찰흙",
+          "id": "78289",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "끈끈한 성질이 있는 흙.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "đất sét",
+              "giai_nghia": "Đất có tính chất dẻo."
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78289"
+        },
+        {
+          "tu_tieng_Han": "흐트러지다",
+          "id": "89202",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "겉모습, 자세, 태도 등이 단정하지 않은 상태가 되다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bừa bãi, ngổn ngang, bừa bộn",
+              "giai_nghia": "Vẻ ngoài, tư thế, thái độ…trở thành trạng thái không chỉnh tề."
+            }
+          ],
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89202"
+        }
+      ],
+      "nhan_may_can_quy_ve_muc_tu": [
+        {
+          "nhan": "단조",
+          "muc_tu": "단조롭다",
+          "id": "41990",
+          "ly_do": "Ngữ cảnh đơn điệu. Không dùng 단조 id41986 nghĩa giọng thứ."
+        },
+        {
+          "nhan": "느슨",
+          "muc_tu": "느슨하다",
+          "id": "40430",
+          "ly_do": "Mối nối lỏng; dùng nghĩa1 theo liên kết, không nghĩa tinh thần hay quy định."
+        },
+        {
+          "nhan": "단단",
+          "muc_tu": "단단하다",
+          "id": "28370",
+          "ly_do": "Nghĩa4 trạng thái kết nối chặt, không nghĩa1 độ cứng vật liệu."
+        }
+      ],
+      "tu_da_thay_da_tra": [
+        {
+          "tu_tieng_Han": "쓰임",
+          "id": "600476",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "재료나 도구, 수단이 실제로 사용되는 곳. 또는 그 용도.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự sử dụng",
+              "giai_nghia": "Vật liệu, công cụ và phương tiện thực sự được sử dụng. Hoặc là mục đích sử dụng."
+            }
+          ],
+          "trinh_do": "없음",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476",
+          "trang_thai": "Đã thay bằng diễn đạt trong kho; không còn trong bản cuối"
+        },
+        {
+          "tu_tieng_Han": "반기다",
+          "id": "15444",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "그리던 사람을 만나거나 좋은 일이 생겼을 때 기뻐하며 대하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "hân hoan, mừng rỡ",
+              "giai_nghia": "Phấn khởi khi gặp được người mong nhớ hay có việc tốt xảy ra."
+            }
+          ],
+          "trinh_do": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15444",
+          "trang_thai": "Đã thay bằng diễn đạt trong kho; không còn trong bản cuối"
+        },
+        {
+          "tu_tieng_Han": "아까워하다",
+          "id": "66456",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "아깝게 생각하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "tiếc",
+              "giai_nghia": "Thấy đáng tiếc."
+            }
+          ],
+          "trinh_do": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66456",
+          "trang_thai": "Đã thay bằng diễn đạt trong kho; không còn trong bản cuối"
+        }
+      ],
+      "muc_khong_khop_nghia": [
+        {
+          "tu_tieng_Han": "밀어내다",
+          "id": "56372",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "강제로 자리나 직위에서 물러나게 하다.",
+          "trinh_do": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56372",
+          "quyet_dinh": "Không xác minh được nghĩa vật lý dịch chuyển nước bằng mục này. Đã thay bằng 옆으로 이동한 물 / 물속에서 차지하는 공간; phương án dùng 밀다 trong kho."
+        }
+      ],
+      "thay_the_khac": "쓰임 → 용도 (kho cấp4); 반기다 → 기뻐하다; 아까워하다 → 낭비라고 여기다. Loại từ ngoài kho khỏi mọi phương án.",
+      "gioi_han_cap": "Sơ/trung/cao KRDICT chỉ tham khảo. Không ánh xạ thành exact TOPIK1–6; cấp chính xác của 16 từ còn ngoài kho chưa xác minh."
+    },
+    "grammar_review": [
+      {
+        "cau": [
+          31,
+          32
+        ],
+        "mau": "ᆫ다는데",
+        "nhan_xet": "한다는데요 là cấu trúc truyền đạt thông tin mở đối thoại; cảnh báo không thấy trong giáo trình, chưa phải lỗi chắc chắn."
+      },
+      {
+        "cau": [
+          44
+        ],
+        "mau": "ᆯ수록+등",
+        "nhan_xet": "등 ở đây là danh từ đèn trong 등을, không phải ngữ pháp liệt kê; 고정할수록 ... 접을 수 있다 có ngữ pháp hợp lệ dù phương án sai theo nội dung."
+      },
+      {
+        "cau": [
+          47,
+          48
+        ],
+        "mau": "ᆫ다는+데",
+        "nhan_xet": "열린다는 데에는 chỉ sự việc lễ hội mở lại, cấu trúc danh hóa hợp lệ; giữ cho reviewer xác nhận."
+      },
+      {
+        "cau": [
+          47,
+          48,
+          50
+        ],
+        "mau": "려+하",
+        "nhan_xet": "유지하려 한다 / 숨기려 한다 diễn đạt ý định; cảnh báo đối chiếu giáo trình, không tự xóa bằng chứng."
+      }
+    ],
+    "tu_giai": "Tự thử đủ4 phương án từng câu; căn cứ đúng và lý do sai riêng đã ghi trong Nhiễu. Đây không phải giải mù độc lập.",
+    "da_dung": "Đã đọc da-dung.md; các đáp án đúng nội dung của phần này khác danh sách đáp án ngắn lặp đã nêu. Không chạy thêm CLI ngoài runner được giao."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": [
+    {
+      "nhom": "31–32",
+      "noi_dung": "Tranh luận vị trí đọc truyện tại nhà ga để bảo vệ việc nghe thông báo"
+    },
+    {
+      "nhom": "33–34",
+      "noi_dung": "Lịch sử cách thể hiện vị trí sao trên bản đồ"
+    },
+    {
+      "nhom": "35–36",
+      "noi_dung": "Khai mạc hội thi đồ tái chế và tiêu chí giữ đặc tính vật liệu"
+    },
+    {
+      "nhom": "37–38",
+      "noi_dung": "Cây giữ nước qua lá, thân và lớp ngoài"
+    },
+    {
+      "nhom": "39–40",
+      "noi_dung": "Giới thiệu và thử âm nhạc cụ tre"
+    },
+    {
+      "nhom": "41–42",
+      "noi_dung": "Ánh sáng ảnh hưởng màu vải nhìn thấy"
+    },
+    {
+      "nhom": "43–44",
+      "noi_dung": "Kỹ thuật làm đèn lồng gấp, trọng tâm khung và giấy"
+    },
+    {
+      "nhom": "45–46",
+      "noi_dung": "Lực nổi qua thí nghiệm cùng lượng đất sét khác hình"
+    },
+    {
+      "nhom": "47–48",
+      "noi_dung": "Khôi phục lễ hội thu hoạch, giữ cùng làm/cùng ăn"
+    },
+    {
+      "nhom": "49–50",
+      "noi_dung": "Ghi quá trình và nguyên nhân ngay sau hoạt động để cải tiến lần sau"
+    }
+  ],
+  "limitations": [
+    "Chỉ soạn phần 31–50 và báo cáo. Không tạo/sửa bản nháp gộp, khung, state hoặc phần khác.",
+    "Còn 12 ghi chú từ vựng và 8 cảnh báo ngữ pháp như kết quả runner; không tuyên bố hết cảnh báo.",
+    "Không đọc đề cũ, giáo trình, reviewer hoặc bí mật. Kết quả J1 là sàng lọc máy, không bảo đảm tuyệt đối khác ý.",
+    "Chưa giải mù, duyệt bản ngữ/evals, gộp đề, tạo media, upload hay Telegram. Không gọi agents.",
+    "Không tuyên bố ĐẠT EVALS VÒNG 1."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "part": "nghe-a",
+  "da_soan": {"ma_de": "PBT-T2-0081", "cau": "1–30", "so_cau": 30, "diem": 60, "voice": 25, "hinh": 12, "tep": "exams/pbt/PBT-T2-0081/parts/nghe-a.md"},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "nhom_da_kiem_ngay_sau_khi_ghi": ["1-3", "4-8", "9-12", "13-16", "17-20", "21-22", "23-24", "25-26", "27-28", "29-30"],
+    "final": {"lenh": "part-check PBT-T2-0081 nghe-a --final", "exit_code": 0, "cau": 30, "loi_cau_truc": 0, "ghi_chu_cau_truc": 6, "ngu_phap_chan": 0, "ngu_phap_canh_bao": 0, "j1_cap_nghi_ngo": 0, "j1_so_de": 80, "j1_de_dang_soan": 2, "j1_nguong": 0.45},
+    "do_dai_chu_Han_dem_bang_may": {"1":85,"2":52,"3":112,"4":36,"5":33,"6":49,"7":74,"8":75,"9":122,"10":96,"11":99,"12":103,"13":102,"14":135,"15":140,"16":165,"17":165,"18":96,"19":89,"20":97,"21-22":186,"23-24":194,"25-26":224,"27-28":239,"29-30":274},
+    "ghi_chu_23": "Máy báo mức khó khung 'khó', nhưng khung.tsv thực tế câu 23 là vừa, câu 24 dễ; cả hai do_dai_muc_tieu vừa (180–196). Đã giữ đúng nhãn gốc và đoạn chung 194 chữ. Không sửa khung hay script.",
+    "ghi_chu_tu_ngoai_kho_ban_cuoi": [{"cau":[9],"tu":["자물쇠"],"so_tu":1,"gioi_han":2},{"cau":[13],"tu":["나뭇잎","물감"],"so_tu":2,"gioi_han":4},{"cau":[14],"tu":["텐트"],"so_tu":1,"gioi_han":4},{"cau":[21,22],"tu":["뚜껑"],"so_tu":1,"gioi_han":2}],
+    "quy_tac_tu_vung": "Các từ ngoài kho còn lại chỉ ở lời nghe, không ở phương án hay chỗ trống. Cấp KRDICT chỉ tham khảo, không quy đổi thành exact TOPIK 1–6.",
+    "tra_tu": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "cach_tra": "Đọc JSONL bằng Ruby, lọc đúng tu_tieng_Han, chọn id mục từ và id nghĩa; chỉ xuất mục từ/nghĩa/cấp/link, không lấy ví dụ.",
+      "bang_dan_chung": [
+        {"tu_tieng_Han":"자물쇠","id":"73552","id_nghia":"1","nghia":"ổ khóa: thiết bị khóa vật có thể đóng mở","grade":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73552","xu_ly":"Giữ trong lời nghe câu 9; không chọn nghĩa 2 khóa cò súng. Phương án đã diễn đạt bằng 문이 안 잠기는 이유를 살핀다."},
+        {"tu_tieng_Han":"나뭇잎","id":"38858","id_nghia":"1","nghia":"lá cây mọc từ thân hoặc cành","grade":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38858","xu_ly":"Giữ lời nghe 13; phương án dùng 잎 trong kho."},
+        {"tu_tieng_Han":"물감","id":"56174","id_nghia":"1","nghia":"màu dùng để vẽ tranh hoặc nhuộm vải","grade":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56174","xu_ly":"Giữ lời nghe 13, nghĩa màu dùng in lá, không ở phương án."},
+        {"tu_tieng_Han":"텐트","id":"80166","id_nghia":"1","nghia":"lều nhỏ bằng bạt để che nắng, mưa, gió khi ở ngoài trời","grade":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=80166","xu_ly":"Giữ lời nghe 14; phương án diễn đạt bằng 세운 것, 필요한 재료."},
+        {"tu_tieng_Han":"뚜껑","id":"54161","id_nghia":"1","nghia":"nắp đậy phần mở của hộp hoặc đồ đựng","grade":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161","xu_ly":"Giữ lời nghe chung 21–22; không ở phương án."},
+        {"tu_tieng_Han":"큰길","id":"72173","id_nghia":"2","nghia":"đường lớn có nhiều người và xe qua lại","grade":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72173","xu_ly":"Đã thay bằng 넓은 길 ở câu 7; cũng đã đối chiếu nghĩa 1 đường lớn rộng."},
+        {"tu_tieng_Han":"당기다","id":"61381","id_nghia":"1","nghia":"kéo vật đến gần phía mình","grade":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381","xu_ly":"Đã thay hành động bằng 밀다 ở câu 9, đồng bộ lời nghe/phương án."},
+        {"tu_tieng_Han":"잠금장치","id":"73640","id_nghia":"1","nghia":"thiết bị dùng khóa cửa","grade":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73640","xu_ly":"Đã thay bằng 자물쇠 trong lời nghe và diễn đạt khác trong phương án 9."},
+        {"tu_tieng_Han":"잠금","id":null,"id_nghia":null,"nghia":null,"grade":null,"link":null,"xu_ly":"Không tìm thấy mục từ chính xác; không coi là đã xác minh độc lập. Máy tách từ 잠금장치; đã bỏ hoàn toàn cụm này. Tra bổ sung 잠그다 id 24866 nghĩa 1 khóa, không dùng id 73637 nghĩa ngâm/đầu tư."},
+        {"tu_tieng_Han":"잠그다","id":"24866","id_nghia":"1","nghia":"khóa cửa bằng khóa hoặc móc để người khác không mở được","grade":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24866","xu_ly":"Bằng chứng bổ sung cho căn tố khóa; không dùng làm bằng chứng mục từ riêng 잠금."},
+        {"tu_tieng_Han":"쓰임","id":"600476","id_nghia":"1","nghia":"công dụng hoặc nơi vật liệu, công cụ, phương tiện được sử dụng","grade":"없음","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476","xu_ly":"Đã thay bằng 사용 목적 trong phương án 19. KRDICT không gán cấp."},
+        {"tu_tieng_Han":"이곳","id":"71130","id_nghia":"1","nghia":"nơi này, nơi gần người nói","grade":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130","xu_ly":"Đã thay bằng 여기 trong lời nghe 23–24."},
+        {"tu_tieng_Han":"저희","id":"71231","id_nghia":"1","nghia":"chúng tôi, cách xưng khiêm nhường của một nhóm gồm người nói","grade":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231","xu_ly":"Đã thay bằng 직원 trong lời nghe 23–24."},
+        {"tu_tieng_Han":"분과","id":"59310","id_nghia":"1","nghia":"phân khoa, đơn vị nhỏ của một lĩnh vực chuyên môn","grade":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59310","xu_ly":"Loại bằng chứng đồng âm: trong bản đầu 분과도 là 분 (người) + 과 + 도, không phải phân khoa. Đã đổi cả cụm thành 음악 담당자와도 ở 29–30; không nhận nghĩa từ điển này là nghĩa trong câu."}
+      ]
+    },
+    "tu_kiem_noi_dung": "Đã thử từng phương án và ghi lý do sai riêng bằng mã chiến lược. Câu 3 đối chiếu đủ 200→300→250→400. Câu 9–12 tách việc đã làm, của nam và việc nữ sẽ làm. Câu 21–30 đối chiếu từng mệnh đề với đoạn nghe dùng chung. Không thay thế giải mù/duyệt độc lập."
+  },
+  "nghi_ngo_j1": [
+    {"cap":"0081 câu 2 ↔ 0051 câu 2","lan_dau":{"diem":0.58,"noi_dung":0.15,"dap_an":1.0},"xu_ly":"Không giữ tình huống chỉ lấy vật ở ngăn dưới. Đã viết lại lời nghe và ảnh thành hai người phối hợp: nữ giữ cửa, nam lấy khăn sau buổi tập; phương án ④ đảo hai vai. Tủ thấp chỉ xác định bối cảnh, không đối chiếu hai tầng như câu bị nêu.","phan_biet":"Cặp bị nêu đo hộp ngăn trên/dưới và số hộp trong tủ sấy; bản cuối đo loại đồ vật, hành động và ai giữ cửa/ai lấy khăn. Tên 2_3.png là chỉ số hình, không là nội dung đáp án. Không chỉ thay danh từ.","kiem_lai":"part-check --final exit 0, 0 cặp nghi ngờ trên 80 đề, gồm 2 đề đang soạn."}
+  ],
+  "chu_de": [
+    {"cau":"1","noi_dung":"Trải bản đồ lên bàn thay vì treo tường"},
+    {"cau":"2","noi_dung":"Nữ giữ cửa tủ thấp, nam lấy khăn sau vận động"},
+    {"cau":"3","noi_dung":"Số đơn giao theo bốn tuần"},
+    {"cau":"4","noi_dung":"Nhờ giữ chỗ khi đi mua nước"},
+    {"cau":"5","noi_dung":"Chấp nhận đổi sang phòng yên tĩnh"},
+    {"cau":"6","noi_dung":"Cảm ơn vì được nghỉ ca đi học"},
+    {"cau":"7","noi_dung":"Cảm ơn gián tiếp lời chỉ đường"},
+    {"cau":"8","noi_dung":"Tiếp nhận lời từ chối nhận bình hoa"},
+    {"cau":"9","noi_dung":"Nữ kiểm chỗ khóa cửa kho"},
+    {"cau":"10","noi_dung":"Nữ đem cốc vào phòng họp"},
+    {"cau":"11","noi_dung":"Nữ đến quầy lấy túi sau buổi diễn"},
+    {"cau":"12","noi_dung":"Nữ đi đổi dây đeo máy ảnh dài hơn"},
+    {"cau":"13","noi_dung":"Lớp in hình bằng lá, cần đem túi giấy"},
+    {"cau":"14","noi_dung":"Thông báo hội thi dựng lều, chấm độ chắc"},
+    {"cau":"15","noi_dung":"Tin lịch bảo dưỡng máy lọc nước ở nhà tập"},
+    {"cau":"16","noi_dung":"Phỏng vấn nghề làm đạo cụ múa và thử mẫu giấy"},
+    {"cau":"17","noi_dung":"Ưu tiên công việc người khác phải chờ"},
+    {"cau":"18","noi_dung":"Hỏi rõ tiêu chuẩn chọn tác phẩm"},
+    {"cau":"19","noi_dung":"Chọn vải theo công dụng chịu tải của túi"},
+    {"cau":"20","noi_dung":"Phỏng vấn việc đem pin dự phòng khi thu âm ngoài trời"},
+    {"cau":"21–22","noi_dung":"Góc trưng bày hạt nhỏ trong hộp, hạt lớn được chạm"},
+    {"cau":"23–24","noi_dung":"Hỏi thuê xe đạp chở hàng và phí giao xe"},
+    {"cau":"25–26","noi_dung":"Phỏng vấn nghề kiểm độ bền vải theo sản phẩm"},
+    {"cau":"27–28","noi_dung":"Sửa ô chọn trên phiếu đăng ký làm diều, ký tên bên cạnh"},
+    {"cau":"29–30","noi_dung":"Phỏng vấn nghề điều khiển ánh sáng theo vị trí diễn viên"}
+  ],
+  "limitations": [
+    "Chỉ bàn giao phần soạn nghe-a; chưa gộp de-nhap.md, chưa chạy evals vòng 1, chưa giải mù hoặc duyệt bản ngữ. Không tuyên bố ĐẠT EVALS VÒNG 1.",
+    "Chưa tạo media/PDF, upload Miwiz hay gửi Telegram; không gọi agents, không cấp mã mới.",
+    "Đã đọc da-dung.md và chạy J1 bằng runner. Không chạy riêng b1_da_dung.py kiem vì lời giao chỉ cho runner part-check và không dùng thư mục tạm.",
+    "Chủ đề đã đối chiếu danh sách phân công; cần điều phối kiểm chủ đề toàn đề/lô sau khi đủ các phần. Câu 19 là lựa chọn vật liệu của người mua; 25–26 là phép thử trong nghề và luồng gửi kết quả, không dùng lại thông tin đáp án.",
+    "Câu 23 còn ghi chú máy về nhãn khó khác khung gốc; giữ đúng khung.tsv và độ dài mục tiêu 194 chữ, chờ kiểm toàn đề.",
+    "잠금 không có mục từ chính xác đã xác minh nhưng đã bị loại khỏi bản cuối; không còn từ ngoài kho đang giữ mà thiếu bằng chứng nghĩa."
+  ]
+}

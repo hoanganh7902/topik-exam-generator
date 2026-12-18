@@ -1,0 +1,567 @@
+{
+  "part": "doc-a",
+  "da_soan": {
+    "exam": "PBT-T2-0080",
+    "range": [
+      55,
+      79
+    ],
+    "questions": 25,
+    "points": 50,
+    "image_scripts": 6
+  },
+  "checks": {
+    "groups_checked": [
+      "55-56",
+      "57-58",
+      "59-62",
+      "63-66",
+      "67-69",
+      "70-72",
+      "73-74",
+      "75-76",
+      "77-78",
+      "79-79"
+    ],
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0080 doc-a",
+    "final": {
+      "exit_code": 0,
+      "structure_errors": 0,
+      "vocabulary_notes": 7,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "mo_ho_definite_errors": 0
+    },
+    "ordering_self_review": {
+      "67": "나-라-다-가: hỏng đèn, ngắt điện tháo bóng, đối chiếu bóng cũ tìm mới, lắp thử; đã thử đủ bốn phương án",
+      "68": "나-라-가-다: ý định, thực hiện ý định và lấy giấy, cắt chính giấy ấy, viết dán nhãn hoàn thành; đã thử đủ bốn phương án",
+      "69": "나-가-라-다: mở kiện giới thiệu tấm gỗ, đối chiếu hình, bắt vít sau ghép, dựng giá đã bắt vít; đã thử đủ bốn phương án"
+    },
+    "vocab_method": "Native Python3.9.6, Kiwi trong .runtime/topik-macos-py39/lib; KEEP và load_kho của b5_check_structure. Tỷ lệ đo trên nội dung và bốn phương án; kiểm chính thức ngoài kho dùng phép ghép danh từ của runner. KRDICT grade chỉ tham khảo, không suy thành exactTOPIK1-6.",
+    "da_dung": "Đã đọc bảng của mã này, không dùng lại các đáp án bị liệt kê. Không gọi riêng b1_da_dung.py kiem vì script tạo TemporaryDirectory ngoài hai file phần; dùng runner J1 theo giao việc.",
+    "krdict_evidence": [
+      {
+        "word": "그제야",
+        "id": "37145",
+        "sense_id": "1",
+        "grade_reference_only": "중급",
+        "meaning_ko": "앞에서 이미 이야기한 바로 그때에야 비로소.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "phải đến khi ấy, phải đến lúc ấy   ",
+            "giai_nghia": "Chỉ đúng vào cái lúc đó như đã nói ngay phía trước. "
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37145",
+        "decision": "giữ",
+        "questions": [
+          77,
+          78
+        ]
+      },
+      {
+        "word": "깔다",
+        "id": "32553",
+        "sense_id": "1",
+        "grade_reference_only": "중급",
+        "meaning_ko": "바닥에 펴 놓다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "trải",
+            "giai_nghia": "Mở ra đặt xuống mặt sàn."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32553",
+        "decision": "đã thay bằng 놓다",
+        "questions": [
+          59
+        ]
+      },
+      {
+        "word": "나뭇결",
+        "id": "38839",
+        "sense_id": "1",
+        "grade_reference_only": "고급",
+        "meaning_ko": "목재나 나무의 표면에 나타난 무늬.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "thớ gỗ",
+            "giai_nghia": "Hoa văn trên bề mặt ván gỗ hay một khúc cây."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=38839",
+        "decision": "đã thay bằng 무늬",
+        "questions": [
+          70
+        ]
+      },
+      {
+        "word": "낡다",
+        "id": "36846",
+        "sense_id": "1",
+        "grade_reference_only": "중급",
+        "meaning_ko": "물건이 오래되어 허름하다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "cũ",
+            "giai_nghia": "Đồ vật lâu ngày sờn."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+        "decision": "giữ",
+        "questions": [
+          77,
+          78
+        ]
+      },
+      {
+        "word": "냉장",
+        "id": "20480",
+        "sense_id": "1",
+        "grade_reference_only": "중급",
+        "meaning_ko": "식품이나 약품을 신선한 상태로 두기 위해 낮은 온도에서 저장하는 것.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "sự đông lạnh",
+            "giai_nghia": "Việc bảo quản thực phẩm hay dược phẩm ở nhiệt độ thấp để giữ ở trạng thái tươi mới."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=20480",
+        "decision": "đã thay bằng 보관",
+        "questions": [
+          60
+        ]
+      },
+      {
+        "word": "다물다",
+        "id": "40526",
+        "sense_id": "1",
+        "grade_reference_only": "중급",
+        "meaning_ko": "윗입술과 아랫입술을 붙여 입을 닫다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "ngậm, khép (miệng)",
+            "giai_nghia": "Chạm môi trên vào môi dưới và khép miệng lại. "
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40526",
+        "decision": "giữ",
+        "questions": [
+          77,
+          78
+        ]
+      },
+      {
+        "word": "뚜껑",
+        "id": "54161",
+        "sense_id": "1",
+        "grade_reference_only": "중급",
+        "meaning_ko": "그릇이나 상자, 펜 등의 열린 윗부분을 덮거나 막는 물건.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "nắp, vung",
+            "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161",
+        "decision": "giữ",
+        "questions": [
+          60
+        ]
+      },
+      {
+        "word": "매트",
+        "id": "55214",
+        "sense_id": "4",
+        "grade_reference_only": "중급",
+        "meaning_ko": "방이나 마루 바닥에 까는 것.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "thảm",
+            "giai_nghia": "Vật để trải nền phòng hay sàn nhà."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55214",
+        "decision": "đã thay bằng 안전 발판 vì ngoài kho ở phương án",
+        "questions": [
+          59
+        ]
+      },
+      {
+        "word": "발밑",
+        "id": "56819",
+        "sense_id": "1",
+        "grade_reference_only": "고급",
+        "meaning_ko": "발의 밑이나 발의 아래. 또는 그 주변.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "dưới chân",
+            "giai_nghia": "Dưới bàn chân hoặc bên dưới bàn chân. Hay vùng lân cận đó."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56819",
+        "decision": "đã thay bằng 발",
+        "questions": [
+          59
+        ]
+      },
+      {
+        "word": "발판",
+        "id": "57029",
+        "sense_id": "1",
+        "grade_reference_only": "고급",
+        "meaning_ko": "오르내리거나 건너다니는 곳에 발을 디디도록 걸쳐 놓은 물건.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "thảm chùi chân",
+            "giai_nghia": "Vật được trải để dậm chân ở nơi lên xuống hay qua lại."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57029",
+        "decision": "kiểm bổ sung đúng nghĩa đáp án có trong kho",
+        "questions": [
+          59
+        ]
+      },
+      {
+        "word": "버티다",
+        "id": "14497",
+        "sense_id": "6",
+        "grade_reference_only": "중급",
+        "meaning_ko": "무게나 압력 등을 견디다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "chịu",
+            "giai_nghia": "Chịu đựng sức nặng hay áp lực."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14497",
+        "decision": "giữ",
+        "questions": [
+          70
+        ]
+      },
+      {
+        "word": "식수",
+        "id": "90735",
+        "sense_id": "1",
+        "grade_reference_only": "고급",
+        "meaning_ko": "먹을 물. 또는 먹을 수 있는 물.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "nước uống",
+            "giai_nghia": "Nước để uống. Hoặc nước có thể uống được."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90735",
+        "decision": "giữ",
+        "questions": [
+          66
+        ]
+      },
+      {
+        "word": "압력",
+        "id": "16159",
+        "sense_id": "1",
+        "grade_reference_only": "중급",
+        "meaning_ko": "누르는 힘.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "áp lực",
+            "giai_nghia": "Lực ép xuống."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16159",
+        "decision": "đã thay bằng 힘",
+        "questions": [
+          70
+        ]
+      },
+      {
+        "word": "오래되다",
+        "id": "89515",
+        "sense_id": "1",
+        "grade_reference_only": "초급",
+        "meaning_ko": "무엇이 시작되거나 생긴 후 지나간 시간이 길다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "lâu năm, cũ ",
+            "giai_nghia": "Thời gian trôi qua đã lâu sau khi cái nào đó bắt đầu hoặc xuất hiện. "
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89515",
+        "decision": "giữ",
+        "questions": [
+          77,
+          78
+        ]
+      },
+      {
+        "word": "전등",
+        "id": "74415",
+        "sense_id": "1",
+        "grade_reference_only": "고급",
+        "meaning_ko": "전기로 불을 밝히는 등.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "đèn điện",
+            "giai_nghia": "Đèn thắp sáng bằng điện."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74415",
+        "decision": "giữ",
+        "questions": [
+          67
+        ]
+      },
+      {
+        "word": "펌프",
+        "id": "81943",
+        "sense_id": "1",
+        "grade_reference_only": "고급",
+        "meaning_ko": "압력을 이용해 액체나 기체를 빨아올리거나 이동시키는 기계.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "máy bơm, bơm",
+            "giai_nghia": "Máy dùng áp lực để hút hoặc làm di chuyển không khí hay chất lỏng."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81943",
+        "decision": "giữ",
+        "questions": [
+          64
+        ]
+      }
+    ],
+    "krdict_unverified_removed": [
+      {
+        "word": "점토",
+        "reason": "Không có exact tu_tieng_Han trong kho cục bộ; không lấy mục đồng âm hoặc tự gán cấp.",
+        "replacement": "종이와 풀을 섞어 만든 반죽",
+        "questions": [
+          73,
+          74
+        ]
+      }
+    ],
+    "measurements": {
+      "55": {
+        "content_hangul": 13,
+        "option_mean_hangul": 4.25,
+        "low_1_2_percent": 100.0,
+        "high_5_6_percent": 0.0,
+        "content_tokens": 10
+      },
+      "56": {
+        "content_hangul": 13,
+        "option_mean_hangul": 4.5,
+        "low_1_2_percent": 88.89,
+        "high_5_6_percent": 0.0,
+        "content_tokens": 9
+      },
+      "57": {
+        "content_hangul": 22,
+        "option_mean_hangul": 6.5,
+        "low_1_2_percent": 100.0,
+        "high_5_6_percent": 0.0,
+        "content_tokens": 16
+      },
+      "58": {
+        "content_hangul": 21,
+        "option_mean_hangul": 6.0,
+        "low_1_2_percent": 70.59,
+        "high_5_6_percent": 5.88,
+        "content_tokens": 17
+      },
+      "59": {
+        "content_hangul": 38,
+        "option_mean_hangul": 3.75,
+        "low_1_2_percent": 66.67,
+        "high_5_6_percent": 0.0,
+        "content_tokens": 21
+      },
+      "60": {
+        "content_hangul": 42,
+        "option_mean_hangul": 2.75,
+        "low_1_2_percent": 73.68,
+        "high_5_6_percent": 0.0,
+        "content_tokens": 19
+      },
+      "61": {
+        "content_hangul": 45,
+        "option_mean_hangul": 4.0,
+        "low_1_2_percent": 75.0,
+        "high_5_6_percent": 0.0,
+        "content_tokens": 24
+      },
+      "62": {
+        "content_hangul": 62,
+        "option_mean_hangul": 4.0,
+        "low_1_2_percent": 77.42,
+        "high_5_6_percent": 0.0,
+        "content_tokens": 31
+      },
+      "63": {
+        "content_hangul": 93,
+        "option_mean_hangul": 18.25,
+        "low_1_2_percent": 77.78,
+        "high_5_6_percent": 8.33,
+        "content_tokens": 72
+      },
+      "64": {
+        "content_hangul": 122,
+        "option_mean_hangul": 21.5,
+        "low_1_2_percent": 78.67,
+        "high_5_6_percent": 2.67,
+        "content_tokens": 75
+      },
+      "65": {
+        "content_hangul": 46,
+        "option_mean_hangul": 18.5,
+        "low_1_2_percent": 75.0,
+        "high_5_6_percent": 0.0,
+        "content_tokens": 44
+      },
+      "66": {
+        "content_hangul": 90,
+        "option_mean_hangul": 20.5,
+        "low_1_2_percent": 76.67,
+        "high_5_6_percent": 3.33,
+        "content_tokens": 60
+      },
+      "67": {
+        "content_hangul": 110,
+        "option_mean_hangul": 4.0,
+        "low_1_2_percent": 73.08,
+        "high_5_6_percent": 1.92,
+        "content_tokens": 52
+      },
+      "68": {
+        "content_hangul": 97,
+        "option_mean_hangul": 4.0,
+        "low_1_2_percent": 76.19,
+        "high_5_6_percent": 0.0,
+        "content_tokens": 42
+      },
+      "69": {
+        "content_hangul": 93,
+        "option_mean_hangul": 4.0,
+        "low_1_2_percent": 72.22,
+        "high_5_6_percent": 8.33,
+        "content_tokens": 36
+      },
+      "70": {
+        "content_hangul": 136,
+        "option_mean_hangul": 11.0,
+        "low_1_2_percent": 77.42,
+        "high_5_6_percent": 4.84,
+        "content_tokens": 62
+      },
+      "71": {
+        "content_hangul": 106,
+        "option_mean_hangul": 12.75,
+        "low_1_2_percent": 77.78,
+        "high_5_6_percent": 9.26,
+        "content_tokens": 54
+      },
+      "72": {
+        "content_hangul": 118,
+        "option_mean_hangul": 13.25,
+        "low_1_2_percent": 77.36,
+        "high_5_6_percent": 3.77,
+        "content_tokens": 53
+      },
+      "73": {
+        "content_hangul": 161,
+        "option_mean_hangul": 3.5,
+        "low_1_2_percent": 71.43,
+        "high_5_6_percent": 5.36,
+        "content_tokens": 56
+      },
+      "74": {
+        "content_hangul": 161,
+        "option_mean_hangul": 20.5,
+        "low_1_2_percent": 71.79,
+        "high_5_6_percent": 5.13,
+        "content_tokens": 78
+      },
+      "75": {
+        "content_hangul": 161,
+        "option_mean_hangul": 11.0,
+        "low_1_2_percent": 65.79,
+        "high_5_6_percent": 3.95,
+        "content_tokens": 76
+      },
+      "76": {
+        "content_hangul": 161,
+        "option_mean_hangul": 21.0,
+        "low_1_2_percent": 64.04,
+        "high_5_6_percent": 3.37,
+        "content_tokens": 89
+      },
+      "77": {
+        "content_hangul": 322,
+        "option_mean_hangul": 4.25,
+        "low_1_2_percent": 78.57,
+        "high_5_6_percent": 0.89,
+        "content_tokens": 112
+      },
+      "78": {
+        "content_hangul": 322,
+        "option_mean_hangul": 18.25,
+        "low_1_2_percent": 81.2,
+        "high_5_6_percent": 0.75,
+        "content_tokens": 133
+      },
+      "79": {
+        "content_hangul": 14,
+        "option_mean_hangul": 24.0,
+        "low_1_2_percent": 77.27,
+        "high_5_6_percent": 2.27,
+        "content_tokens": 44
+      }
+    },
+    "media_content_note": "Câu59-64 là hình/bảng nên số chữ không áp giới hạn đoạn chữ; 63=93 và64=122 chỉ là số máy tham khảo. Sáu hình có code fence riêng. Bảng64 có đủ3hàng/2cột số, không suy thêm dữ liệu.",
+    "updated_at": "2026-12-16T07:15:51.966489+07:00",
+    "khung_titles": "25/25 tiêu đề đúng đáp án, điểm và mức khó theo runner; số câu liên tiếp55–79.",
+    "lengths": "Tất cả độ dài đoạn chữ và TBphương án trong khoảng guide; mốc dài/ngắn khớp khung. Các đoạn chung73=161,75=161,77=322chữ;6/6/13câu văn. Tỷ lệ cấp1–2/cấp5–6 trong các khoảng guide theo phép đo Kiwi đã ghi."
+  },
+  "nghi_ngo_j1": {
+    "pairs": [],
+    "threshold": 0.45,
+    "compared_exams": 79,
+    "parallel_exams": 1,
+    "interpretation": "Máy không nêu cặp cần phân xử. Không coi đây là chứng nhận không trùng ý của reviewer."
+  },
+  "chu_de": {
+    "55": "ăn hết bánh do bạn tặng",
+    "56": "em mặc áo mới cười trước gương",
+    "57": "đi tàu điện thay xe buýt lúc tắc đường",
+    "58": "quen tay nấu ăn khi sống một mình",
+    "59": "miếng lót sàn bếp chống trượt",
+    "60": "hộp cứng giữ lạnh khi đi dã ngoại",
+    "61": "phí in áp phích theo kích cỡ",
+    "62": "đăng ký sửa, sơn lại khung ảnh",
+    "63": "lịch tưới vườn cộng đồng và bỏ tưới khi đất ướt",
+    "64": "bảng phí thuê và tiền cọc dụng cụ sửa xe đạp",
+    "65": "lớp làm nến tại trung tâm",
+    "66": "trạm nước uống công viên không cung cấp cốc giấy",
+    "67": "thay bóng đèn",
+    "68": "làm và dán nhãn hộp",
+    "69": "lắp giá sách",
+    "70": "hướng vân gỗ và sức chịu lực",
+    "71": "loại ánh sáng ảnh hưởng màu nhìn thấy",
+    "72": "bố trí toàn khuôn mặt trong nhận diện",
+    "73-74": "khám phá tạo hình bằng vật liệu giấy trộn keo",
+    "75-76": "quan sát rễ qua thành trong suốt có giấy đen che",
+    "77-78": "thợ đồng hồ hối tiếc tự thay âm thanh kỷ niệm",
+    "79": "hội thi biến vải bỏ đi thành vật mới"
+  },
+  "limitations": [
+    "Chưa giải mù hoặc duyệt bản ngữ độc lập; không tự nhận ĐẠT EVALS VÒNG 1.",
+    "Chưa gộp master, kiểm chủ đề toàn đề/toàn lô, tạo media, PDF hoặc upload; không Telegram, không gọi agents.",
+    "Không đọc đề cũ, giáo trình, reviewer, bí mật hay nội dung các phần khác. Trùng chủ đề toàn đề cần điều phối kiểm theo phân công.",
+    "점토 không có mục đúng nguyên dạng trong KRDICT cục bộ; đã thay bằng mô tả 종이와 풀을 섞어 만든 반죽, không gán cấp giả.",
+    "Chỉ ghi hai file phần trong dự án; runner tự quản scratch .runtime/part-checks. Automation memory được ghi riêng theo yêu cầu hệ thống."
+  ]
+}

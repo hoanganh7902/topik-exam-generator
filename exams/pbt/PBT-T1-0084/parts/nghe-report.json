@@ -1,0 +1,83 @@
+{
+  "part": "nghe",
+  "da_soan": {"exam": "PBT-T1-0084", "cau": "1-30", "so_cau": 30, "so_nhom": 10, "tep": "parts/nghe.md"},
+  "checks": {
+    "lenh_cuoi": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T1-0084 nghe --final",
+    "exit_code": 0,
+    "cau_truc": {"loi": 0, "ghi_chu_tu_vuot_tran": 7, "noi_dung": "Đủ 30 câu; điểm, mức khó, đáp án theo khung; độ dài trong giới hạn; phương án không có từ vượt trần. Còn các từ vượt trần trong lời nghe, đều trong hạn mức từng nhóm, có bảng tra nghĩa bên dưới."},
+    "dinh_dang": "Qua kiểm định dạng của part-check: VOICE riêng, tám khối HÌNH A với literal Phần AI vẽ:, 715x475 px; có đáp án mẫu ❶ tại các nhóm có 보기.",
+    "ngu_phap": {"chan": 0, "canh_bao": 0, "ghi_chu": 0},
+    "j1": {"cap_nghi_ngo": 0, "nguong": 0.45, "so_de_doi_chieu": 83, "de_dang_soan_song_song": 1},
+    "dap_an_da_dung": "Không có đáp án đúng nào đã dùng ở từ hai đề cùng nhóm.",
+    "chu_de_may": {"so_cap_canh_bao_thong_tin": 11, "chan": false, "ghi_nhan": "Máy đối chiếu danh từ, gồm cả từ trong phương án nhiễu và câu hỏi như 내용, 이야기, 사람, 시간. Có các bối cảnh được phân công cùng trường nghĩa: đặt chỗ (21, 22, 27-28), sửa đồ (23, 25-26), hoạt động tập thể (24, 29-30). Đối tượng/thông tin đo khác nhau: đổi vé tàu, chọn phòng theo số người, đặt vé thuyền; giữ radio có giá trị tình cảm và thông báo nhận sửa đồ; nhóm hát mở cho mọi trình độ và đăng ký góp giọng kịch rối. Chưa có kết luận reviewer về đa dạng chủ đề."},
+    "kiem_theo_khoang": [
+      {"cau": "1-14", "ket_qua": "Sau sửa: 0 lỗi cấu trúc; bộ kiểm định dạng chưa thu hẹp theo --cau nên báo thiếu VOICE 15-30 chưa soạn. Đã khép lại bằng --final khi đủ 30 câu."},
+      {"cau": "15-24", "ket_qua": "Sau sửa: 0 lỗi cấu trúc; bộ kiểm định dạng báo thiếu VOICE 25-30 chưa soạn. Đã khép lại bằng --final."},
+      {"cau": "25-30", "ket_qua": "Sau sửa: 0 lỗi, 0 ghi chú cấu trúc. J1 nêu hai cặp ở câu 2 và 3; đã viết lại hai câu và kiểm toàn phần."}
+    ],
+    "tu_kiem_nguoi_soan": "Đã thử bốn phương án mỗi câu và ghi lý do riêng cho ba nhiễu. Đây là tự kiểm của người soạn, không phải giải mù hoặc duyệt bản ngữ độc lập."
+  },
+  "nghi_ngo_j1": [
+    {"cau": 2, "doi_chieu": "PBT-T1-0023 câu 1", "diem_ban_dau": 0.53, "xu_ly": "Đổi từ hỏi vị trí cất vé sang hỏi đã tìm thấy vé bị mất chưa; đáp án mới xác nhận tìm dưới ghế. Cặp ban đầu khác thông tin đích với đề cũ hỏi nơi đặt vé. Lần kiểm cuối không còn cặp nghi ngờ."},
+    {"cau": 3, "doi_chieu": "PBT-T1-0047 câu 1", "diem_ban_dau": 0.48, "xu_ly": "Bỏ tình huống hỏi tổng giá; đổi sang người bán hỏi số bánh cần lấy thêm, đáp án yêu cầu ba cái. Lần kiểm cuối không còn cặp nghi ngờ."}
+  ],
+  "chu_de": {
+    "1": "Hỏi quầy bán nước ở ga",
+    "2": "Tìm thấy vé mất dưới ghế",
+    "3": "Số bánh mua thêm tại ga",
+    "4": "Loại sách đã mua tại ga",
+    "5": "Nhờ cùng nâng hộp",
+    "6": "Đổi lịch hẹn sang ngày mai lúc ba giờ",
+    "7": "Giúp giáo sư đặt sách trong phòng nghiên cứu",
+    "8": "Hỏi lối ra sau giờ làm",
+    "9": "Kiểm thẻ cá nhân ở lối vào",
+    "10": "Mang giày và kiểm ô ở tiền sảnh",
+    "11": "Ví chứa tiền và thẻ",
+    "12": "Chìa khóa nhà và xe",
+    "13": "Vật liệu vải cho buổi làm thủ công",
+    "14": "Hôm nay có buổi học không",
+    "15": "Nhờ giữ đầu vải khi cắt ở lớp thủ công",
+    "16": "Lau cửa sổ lớp học",
+    "17": "Chọn chai nước nhỏ khi đi núi",
+    "18": "Chuẩn bị thuốc và giấy tờ khi đến bệnh viện",
+    "19": "Che chung ô và giữ tài liệu khô khi đi làm",
+    "20": "Mượn mũ vừa đầu khi đi biển",
+    "21": "Đổi giờ vé tàu đã đặt",
+    "22": "Chọn phòng họp theo số người",
+    "23": "Sửa radio là quà của bố để dùng tiếp",
+    "24": "Tham gia nhóm hát không đòi hỏi hát giỏi",
+    "25-26": "Thông báo nhận sửa miễn phí đồ nhỏ trong tòa nhà",
+    "27-28": "Đặt vé thuyền cho bốn người vào thứ Bảy",
+    "29-30": "Đăng ký đọc lời nhân vật trong kịch rối cho trẻ"
+  },
+  "tra_tu_vuot_tran": {
+    "nguon": "vocab/krdict_han_viet.jsonl; chỉ trích mục từ, nghĩa, cấp KRDICT và link, không dùng ví dụ",
+    "quy_uoc": "Cấp kho là kết quả máy của giáo trình, không phải exact TOPIK. Trình độ KRDICT 초급/중급/고급 chỉ là tham khảo; không quy đổi thành TOPIK 1-6. Những từ này chỉ có trong lời nghe, không có trong phương án, và nằm trong hạn mức từng nhóm.",
+    "bang_dan_chung": [
+      {"cau": [8], "tu_tieng_Han": "밀다", "id": "74177", "nghia_id": "1", "nghia": "Đẩy vật theo hướng mong muốn; ở đây đẩy cửa", "cap_kho_may": 6, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74177"},
+      {"cau": [17], "tu_tieng_Han": "물병", "id": "56311", "nghia_id": "1", "nghia": "Bình/chai chứa nước", "cap_kho_may": 4, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56311"},
+      {"cau": [18], "tu_tieng_Han": "신분증", "id": "65903", "nghia_id": "1", "nghia": "Giấy tờ/thẻ chứng minh thân phận", "cap_kho_may": 3, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65903"},
+      {"cau": [19], "tu_tieng_Han": "뛰어가다", "id": "14439", "nghia_id": "1", "nghia": "Chạy nhanh đến một nơi; ở đây chạy đến công ty", "cap_kho_may": 3, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14439"},
+      {"cau": [19], "tu_tieng_Han": "젖다", "id": "64729", "nghia_id": "1", "nghia": "Bị chất lỏng ngấm, trở nên ướt; tài liệu bị mưa làm ướt", "cap_kho_may": 3, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64729"},
+      {"cau": [19], "tu_tieng_Han": "충분히", "id": "72148", "nghia_id": "1", "nghia": "Đầy đủ, không thiếu; ô đủ lớn cho hai người", "cap_kho_may": 3, "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72148"},
+      {"cau": [20], "tu_tieng_Han": "강하다", "id": "64002", "nghia_id": "2", "nghia": "Mức độ cao/mạnh; ánh nắng mạnh, không phải nghĩa vật liệu cứng của mục 22718", "cap_kho_may": 3, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64002"},
+      {"cau": [20], "tu_tieng_Han": "날아가다", "id": "58275", "nghia_id": "1", "nghia": "Bay đi trong không trung; mũ bị gió thổi bay", "cap_kho_may": 4, "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58275"},
+      {"cau": [20], "tu_tieng_Han": "햇빛", "id": "72476", "nghia_id": "1", "nghia": "Ánh mặt trời", "cap_kho_may": 3, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72476"},
+      {"cau": [21], "tu_tieng_Han": "창가", "id": "24893", "nghia_id": "1", "nghia": "Chỗ gần/cạnh cửa sổ; không phải bài hát 창가 mục 78774", "cap_kho_may": 4, "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24893"},
+      {"cau": [22], "tu_tieng_Han": "가까이", "id": "62494", "nghia_id": "1", "nghia": "Gần về khoảng cách, phó từ chỉ cách ngồi; không chọn danh từ 62493", "cap_kho_may": 3, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62494"},
+      {"cau": [22], "tu_tieng_Han": "들리다", "id": "70783", "nghia_id": "1", "nghia": "Âm thanh được nhận biết qua tai; không chọn đồng âm bị bệnh hoặc được nâng", "cap_kho_may": 3, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70783"},
+      {"cau": [22], "tu_tieng_Han": "우리", "id": "17182", "nghia_id": "1", "nghia": "Đại từ chúng ta gồm người nói, người nghe và cả nhóm năm người; không phải danh từ chuồng thú 70398", "cap_kho_may": 3, "trinh_do_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17182"}
+    ],
+    "chua_xac_minh_nghia": [],
+    "gioi_han": "Đã xác minh nghĩa và trình độ KRDICT cho các mục máy nêu còn lại; chưa có bằng chứng exact TOPIK cho từng từ, không tự gán cấp TOPIK."
+  },
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [],
+  "limitations": [
+    "Chỉ bàn giao phần nghe và báo cáo phần. Không sửa/gộp de-nhap.md hay phần đọc.",
+    "Không thực hiện vai giải mù, reviewer hay ghi kết quả evals. Chưa duyệt bản ngữ độc lập.",
+    "Chưa tạo hoặc kiểm trực quan media, audio, PDF; không upload, Telegram hay agents.",
+    "Các cảnh báo trùng danh từ giữa nhóm chỉ là thông tin của máy, chưa phải kết luận về chất lượng hoặc độ đa dạng toàn đề.",
+    "part-check tự ghi sản phẩm kiểm trong .runtime/part-checks; không sửa thủ công bất kỳ file nguồn nào ngoài hai file bàn giao."
+  ]
+}

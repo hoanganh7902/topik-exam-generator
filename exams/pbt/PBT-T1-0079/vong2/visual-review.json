@@ -1,0 +1,35 @@
+{
+  "exam": "PBT-T1-0079",
+  "reviewer": "/root/dieu_phoi_pbt_t1_0076_106c758a0330",
+  "reviewed_at": "2026-12-16T14:40:43.147144",
+  "images_reviewed": 12,
+  "pdf_pages_reviewed": {
+    "de-thi.pdf": 16,
+    "dap-an.pdf": 1,
+    "script-nghe.pdf": 4
+  },
+  "status": "passed",
+  "findings": "Đã xem đủ 12 ảnh và mọi trang PDF: các hành động sữa/tủ lạnh và bố giữ xe đúng; chữ, câu lệnh và phân trang rõ, không cắt hoặc chồng.",
+  "sha256": {
+    "ouput/Topik1/PBT-T1-0079/anh/15_1.png": "e5a7ab9b92694aba6fe562918a8c00a8449d7197aa3c16f8c683725d218cee10",
+    "ouput/Topik1/PBT-T1-0079/anh/15_2.png": "21f9630f00d9aa2f679fe4e17938010df5e2f242e217b66e1d8c451350b453f2",
+    "ouput/Topik1/PBT-T1-0079/anh/15_3.png": "e86fc382fa81b3a7f849c49d706afd1423ba956db9efc3bece9707486dc239d4",
+    "ouput/Topik1/PBT-T1-0079/anh/15_4.png": "849fa3d13d76916d9ef61d0173eca9079a99200bde8cf551a333413a4b531145",
+    "ouput/Topik1/PBT-T1-0079/anh/16_1.png": "26c715683be68be38ac52a743a168d31249765173f3362ac1838ac81f64a7776",
+    "ouput/Topik1/PBT-T1-0079/anh/16_2.png": "e997c71e33462271dec96279c08ac5e64204e4979245ac3f46938e6f39346d8d",
+    "ouput/Topik1/PBT-T1-0079/anh/16_3.png": "8ef0c82c864673667cdbf790ccdbaea0c4a741b4ff082d8f2ffa7e37c1cbdf5b",
+    "ouput/Topik1/PBT-T1-0079/anh/16_4.png": "883a7319fc0ffdeb6908d1b37296150dab63fe468b9bbec8faa68f8171facf7e",
+    "ouput/Topik1/PBT-T1-0079/anh/40_info.png": "369b9b367cc1d1edc9348f200b5ca9a761ce23187d5400a6904c285a478546a9",
+    "ouput/Topik1/PBT-T1-0079/anh/41_info.png": "bd6ecbb7edccbdc3c1363ac075e19227606e39e073edcdc7001efa229a337f14",
+    "ouput/Topik1/PBT-T1-0079/anh/42_info.png": "f478fc694192cf4ce15dd44d263dc6bd187b9a15b939cdf0e52ca212f791f779",
+    "ouput/Topik1/PBT-T1-0079/anh/63_info.png": "51b992fee5df03de1534fc4a57f23bb94b09a749675c69a5334c8c971d630eed",
+    "ouput/Topik1/PBT-T1-0079/dap-an.pdf": "fc76aa622633289e8deed8b806d2c61b085fc7c796596450dfc0fb335be9be1c",
+    "ouput/Topik1/PBT-T1-0079/de-thi.pdf": "fe246d8c4564f181e1d85eed4141ce941006eae183e73be3d6c18631bd8d5ecb",
+    "ouput/Topik1/PBT-T1-0079/script-nghe.pdf": "50510f7fe5347c3a6e8d0266acb003bb161ea38f92dd4adddba52e0fc859da3b"
+  },
+  "not_performed": [
+    "Nghe audio bằng tai",
+    "U2 bằng người",
+    "U3 dữ liệu thí sinh"
+  ]
+}

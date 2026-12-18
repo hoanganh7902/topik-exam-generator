@@ -1,0 +1,121 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn nội dung không đúng (Đọc 40–42) · TOPIK I cấp 1",
+  "nhan": "CẨM NANG TOPIK I · CẤP 1 · ĐỌC",
+  "ten": "Câu 40–42: Chọn nội dung không đúng",
+  "thong_ke": "<b>3 câu</b> · <b>9 điểm</b> · mỗi câu <b>3 điểm</b>"
+ },
+ "khoi": [
+  {"loai": "meo", "chu": "<b>💡 Cách dùng:</b> Đọc bản đồ, học bảng chữ và cách đọc số trên thông báo, làm 3 câu mẫu rồi mới luyện đề."},
+  {"loai": "h3", "chu": "🧭 Bản đồ bài học"},
+  {"loai": "bang", "cot": ["Công cụ", "Công thức"], "rong": [32, 68], "dong": [
+   ["Nhận dạng câu", "Thông báo, vé, thực đơn dạng hình. Hỏi câu KHÔNG đúng"],
+   ["Công thức 3 bước", "Đọc tiêu đề → dò từng phương án với văn bản, đánh O/X → chọn X duy nhất"],
+   ["Từ vựng", "Chữ hay gặp trên thông báo, vé · cách đọc số, giờ, tiền"],
+   ["Ngữ pháp cấp 1", "-을 수 있다 · -지 않다 · 부터 / 까지 · -으세요 · 만"],
+   ["Bẫy phương án", "Đổi giờ, ngày · đổi nơi · đổi giá, số lượng · đổi đối tượng · mục không có"],
+   ["Luyện 10 phút", "Đánh O/X từng phương án, ghi dòng văn bản làm căn cứ"]
+  ]},
+  {"loai": "h3", "chu": "🎯 Mục tiêu cấp 1"},
+  {"loai": "bang", "cot": ["", "Con số"], "rong": [32, 68], "dong": [
+   ["Điểm nhóm này", "Câu 40, 41, 42: mỗi câu 3 điểm · cộng <b>9 điểm</b>"],
+   ["Cấp 1 cần", "80/200 tổng. Chia đều hai phần: Đọc khoảng 40 điểm, tức 14–20 câu đúng"],
+   ["Nhóm này đóng góp", "9 trên 40 điểm Đọc cần có. Nằm trong vùng câu nên chắc 31–48"],
+   ["Năng lực cần có", "Đọc biển hiệu, từ chỉ dẫn cơ bản; đọc ghi chú, hóa đơn"]
+  ]},
+  {"loai": "h3", "chu": "📋 Dạng câu trong đề"},
+  {"loai": "bang", "cot": ["", "Trong đề"], "rong": [32, 68], "dong": [
+   ["Câu lệnh", "다음을 읽고 맞지 <u>않는</u> 것을 고르십시오."],
+   ["Văn bản", "Dạng hình hoặc biểu mẫu: thông báo, vé, thực đơn, bảng giá, lịch, thời khóa biểu, dự báo thời tiết"],
+   ["Trong một đề", "3 câu dùng 3 loại văn bản khác nhau"],
+   ["Phương án", "4 mệnh đề ngắn, trung bình 8–16 chữ. Ba khớp, một sai"],
+   ["Thời gian gợi ý", "Dò ngày, giờ, giá dưới 1 phút một câu"]
+  ]},
+  {"loai": "h3", "chu": "🔑 Công thức 3 bước"},
+  {"loai": "bang", "cot": ["Bước", "Đọc gì", "Làm gì"], "rong": [12, 38, 50], "dong": [
+   ["1", "Tiêu đề, dòng in đậm", "Biết loại văn bản: thông báo, vé hay thực đơn"],
+   ["2", "Từng phương án", "Gạch thông tin cần dò: ngày, giờ, nơi, giá, số lượng, đối tượng. Tìm dòng tương ứng, đánh O hoặc X"],
+   ["3", "4 dấu O/X", "Chọn phương án X. Phương án nói điều văn bản không có cũng là X"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Câu hỏi ngược:</b> ba phương án đúng là căn cứ để loại. Gặp phương án khớp thì gạch luôn, không dừng lại chọn nhầm."},
+  {"loai": "h3", "chu": "📚 Từ vựng: chữ hay gặp trên thông báo, vé"},
+  {"loai": "bang", "cot": ["Từ", "Nghĩa", "Ví dụ trên văn bản"], "rong": [20, 30, 50], "dong": [
+   ["<b>안내 · 안내하다</b>", "(sự) hướng dẫn, thông báo", "도서관 안내"],
+   ["<b>날짜</b>", "ngày tháng", "날짜: 4월 12일"],
+   ["<b>시간</b>", "thời gian, giờ", "시간: 오전 9시"],
+   ["<b>장소</b>", "nơi chốn, địa điểm", "장소: 시청 앞 공원"],
+   ["<b>표</b>", "vé", "표: 10,000원"],
+   ["<b>가격</b>", "giá", "가격: 3,000원"],
+   ["<b>층</b>", "tầng", "3층"],
+   ["<b>오전 / 오후</b>", "buổi sáng / buổi chiều", "오후 7시"],
+   ["<b>문을 열다 / 닫다</b>", "mở cửa / đóng cửa", "월요일에는 문을 닫습니다."],
+   ["<b>빌리다</b>", "mượn", "책을 빌릴 수 있습니다."],
+   ["<b>메뉴</b>", "thực đơn, món", "오늘의 메뉴"],
+   ["<b>손님</b>", "khách", "손님 안내"]
+  ]},
+  {"loai": "h4", "chu": "Số trên văn bản → cách viết trong phương án"},
+  {"loai": "bang", "cot": ["Trên văn bản", "Trong phương án", "Ghi nhớ"], "rong": [24, 34, 42], "dong": [
+   ["9시", "아홉 시", "Giờ đọc bằng số thuần Hàn"],
+   ["30분", "삼십 분", "Phút đọc bằng số Hán Hàn"],
+   ["10,000원", "만 원", "Tiền đọc bằng số Hán Hàn, 10.000 là 만"],
+   ["5,000원", "오천 원", "Số trước 천, 만 đọc bằng số Hán Hàn"],
+   ["오후 7시", "저녁 일곱 시", "Phương án có thể viết 오후 7시 thành 저녁"],
+   ["6월, 10월", "유월, 시월", "Hai tháng đọc khác quy tắc"]
+  ]},
+  {"loai": "h3", "chu": "📐 Ngữ pháp cấp 1 cần đọc ra"},
+  {"loai": "bang", "cot": ["Ngữ pháp", "Nghĩa", "Dùng khi", "Ví dụ"], "rong": [18, 17, 37, 28], "dong": [
+   ["<b>-을 수 있다 / 없다</b>", "có thể / không thể", "Dùng khi nói việc được phép hoặc làm được. Không dùng để nói việc đã xảy ra", "책을 빌릴 수 있습니다."],
+   ["<b>-지 않다</b>", "không", "Dùng khi phủ định động từ, tính từ trong văn viết. Không dùng với 이다", "일요일에는 문을 열지 않습니다."],
+   ["<b>부터 / 까지</b>", "từ / đến", "Dùng khi chỉ thời gian bắt đầu, kết thúc. Không dùng 부터 cho nơi xuất phát khi đi lại, khi đó dùng 에서", "아홉 시부터 여섯 시까지"],
+   ["<b>-으세요 / -세요</b>", "hãy, xin mời", "Dùng khi thông báo yêu cầu, mời người đọc làm gì. Không dùng để kể việc", "표를 사세요."],
+   ["<b>~만</b>", "chỉ", "Dùng khi giới hạn đối tượng, thời gian. Không dùng chồng lên trợ từ chủ ngữ, tân ngữ", "토요일만 문을 엽니다."],
+   ["<b>~에서</b>", "ở, tại", "Dùng khi chỉ nơi diễn ra sự kiện. Không dùng với 있다, 없다", "공원에서 콘서트를 합니다."]
+  ]},
+  {"loai": "h3", "chu": "⚠️ Bẫy hay gặp"},
+  {"loai": "bang", "cot": ["Bẫy", "Văn bản ghi", "Phương án bẫy", "Vì sao sai"], "rong": [22, 26, 26, 26], "dong": [
+   ["Đổi giờ, ngày", "시간: 오전 9시", "<s style=\"color:#A32D2D\">오전 열 시에 문을 엽니다.</s>", "9시 là 아홉 시"],
+   ["Đổi nơi", "장소: 시청 앞 공원", "<s style=\"color:#A32D2D\">시청 안에서 합니다.</s>", "앞 là phía trước, 안 là bên trong"],
+   ["Đổi giá, số lượng", "표: 10,000원", "<s style=\"color:#A32D2D\">표는 천 원입니다.</s>", "10,000 là 만, không phải 천"],
+   ["Đổi đối tượng, điều kiện", "책: 한 사람 다섯 권", "<s style=\"color:#A32D2D\">학생만 빌릴 수 있습니다.</s>", "Văn bản không giới hạn học sinh"],
+   ["Mục không có trong văn bản", "Thực đơn không ghi ngày nghỉ", "<s style=\"color:#A32D2D\">일요일에 문을 닫습니다.</s>", "Không có căn cứ thì là X"]
+  ]},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 1: thông báo"},
+  {"loai": "doan", "tieu_de": "하나 도서관 안내", "chu": "• 시간: 오전 9시 ~ 오후 6시<br>• 월요일: 문을 닫습니다.<br>• 책: 한 사람이 다섯 권까지 일주일 동안 빌릴 수 있습니다.", "pa": ["① 월요일에는 도서관 문을 닫습니다.", "② 아침 아홉 시에 문을 엽니다.", "③ 책을 열 권 빌릴 수 있습니다.", "④ 책을 일주일 동안 빌릴 수 있습니다."]},
+  {"loai": "bang", "cot": ["Phương án", "Dò với văn bản"], "rong": [18, 82], "dong": [
+   ["① O", "Dòng 월요일: 문을 닫습니다"],
+   ["② O", "오전 9시 = 아침 아홉 시"],
+   ["③ X", "Văn bản ghi 다섯 권까지. Đổi số lượng"],
+   ["④ O", "Dòng 책: 일주일 동안"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ③</b> 책을 열 권 빌릴 수 있습니다."},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 2: vé"},
+  {"loai": "doan", "tieu_de": "봄 콘서트", "chu": "• 날짜: 4월 12일 토요일 오후 7시<br>• 장소: 시청 앞 공원<br>• 표: 10,000원 (학생 5,000원)", "pa": ["① 콘서트는 토요일에 합니다.", "② 콘서트는 시청 안에서 합니다.", "③ 학생 표는 오천 원입니다.", "④ 콘서트는 저녁에 시작합니다."]},
+  {"loai": "bang", "cot": ["Phương án", "Dò với văn bản"], "rong": [18, 82], "dong": [
+   ["① O", "Dòng 날짜 ghi 토요일"],
+   ["② X", "Văn bản ghi 시청 앞 공원: ngoài trời, trước tòa thị chính. Đổi nơi"],
+   ["③ O", "학생 5,000원 = 오천 원"],
+   ["④ O", "오후 7시 = buổi tối"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ②</b> 콘서트는 시청 안에서 합니다."},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 3: thực đơn"},
+  {"loai": "doan", "tieu_de": "하나 식당", "chu": "• 김밥 3,000원<br>• 라면 4,000원<br>• 비빔밥 7,000원<br>• 시간: 오전 10시 ~ 오후 9시", "pa": ["① 김밥이 제일 쌉니다.", "② 비빔밥은 칠천 원입니다.", "③ 저녁에도 밥을 먹을 수 있습니다.", "④ 이 식당은 일요일에 문을 닫습니다."]},
+  {"loai": "bang", "cot": ["Phương án", "Dò với văn bản"], "rong": [18, 82], "dong": [
+   ["① O", "3,000원 là giá thấp nhất"],
+   ["② O", "비빔밥 7,000원 = 칠천 원"],
+   ["③ O", "Mở đến 오후 9시"],
+   ["④ X", "Văn bản không nói ngày nghỉ. Mục không có trong văn bản"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ④</b> 이 식당은 일요일에 문을 닫습니다."},
+  {"loai": "h3", "chu": "🗓️ Luyện mỗi ngày: 10 phút"},
+  {"loai": "bang", "cot": ["Bước", "Làm gì"], "rong": [12, 88], "dong": [
+   ["1", "Làm câu 40–42 của một đề, bấm giờ 1 phút mỗi câu"],
+   ["2", "Đánh O/X cho cả 4 phương án, ghi dòng văn bản làm căn cứ"],
+   ["3", "Đối chiếu đáp án. Câu sai: ghi kiểu bẫy (giờ, nơi, giá, đối tượng, mục không có)"],
+   ["4", "Đọc một thông báo, thực đơn, vé thật bằng tiếng Hàn, đọc to các con số"],
+   ["5", "Ôn thẻ chữ và cách đọc số sau 1 ngày, 3 ngày và 1 tuần"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Lộ trình cấp 1:</b> dạng này nằm ở tuần 4. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK I trên Miwiz."},
+  {"loai": "p", "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Văn bản và câu ví dụ do Miwiz soạn, tên cửa hàng là tên hư cấu.</span>"},
+  {"loai": "meo", "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK I · Cấp 1 · Câu 40–42 (đề xuất 24 thẻ: 12 thẻ chữ trên thông báo, 6 thẻ cách đọc số, 6 thẻ trắc nghiệm; chưa tạo)."}
+ ]
+}

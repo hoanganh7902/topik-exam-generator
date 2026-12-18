@@ -1,0 +1,715 @@
+{
+  "part": "doc-a",
+  "da_soan": {
+    "ma": "PBT-T2-0083",
+    "cau": [
+      55,
+      79
+    ],
+    "so_cau": 25,
+    "diem": 50,
+    "nhom": 10,
+    "HINH": 6,
+    "thoi_diem": "2026-12-16T01:59:21.260430+00:00"
+  },
+  "checks": {
+    "doctor": "Native Python3.9 OK",
+    "tung_nhom": [
+      [
+        55,
+        56
+      ],
+      [
+        57,
+        58
+      ],
+      [
+        59,
+        62
+      ],
+      [
+        63,
+        66
+      ],
+      [
+        67,
+        69
+      ],
+      [
+        70,
+        72
+      ],
+      [
+        73,
+        74
+      ],
+      [
+        75,
+        76
+      ],
+      [
+        77,
+        78
+      ],
+      [
+        79,
+        79
+      ]
+    ],
+    "quy_trinh": "Kiểm trực tiếp runner sau từng nhóm, sửa CHẶN trước nhóm tiếp. Chỉnh sửa sau đó kiểm lại --final.",
+    "final": {
+      "exit": 0,
+      "cau_truc_loi": 0,
+      "ghi_chu": 11,
+      "ngu_phap_CHAN": 0,
+      "ngu_phap_CANH_BAO": 0,
+      "mo_ho_loi_chac_chan": 0,
+      "J1_cap": 0,
+      "J1_so_de": 82,
+      "J1_de_dang_soan": 4
+    },
+    "so_do": [
+      {
+        "cau": 55,
+        "chu_Han": 11,
+        "tb_phuong_an": 4.0,
+        "ty_le_cap_1_2": 100.0,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 56,
+        "chu_Han": 13,
+        "tb_phuong_an": 4.0,
+        "ty_le_cap_1_2": 80.0,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 57,
+        "chu_Han": 21,
+        "tb_phuong_an": 5.25,
+        "ty_le_cap_1_2": 100.0,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 58,
+        "chu_Han": 21,
+        "tb_phuong_an": 5.25,
+        "ty_le_cap_1_2": 93.75,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 59,
+        "chu_Han": 35,
+        "tb_phuong_an": 3.25,
+        "ty_le_cap_1_2": 75.0,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 60,
+        "chu_Han": 40,
+        "tb_phuong_an": 3.75,
+        "ty_le_cap_1_2": 87.5,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 61,
+        "chu_Han": 55,
+        "tb_phuong_an": 3.75,
+        "ty_le_cap_1_2": 76.67,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 62,
+        "chu_Han": 68,
+        "tb_phuong_an": 4.0,
+        "ty_le_cap_1_2": 87.1,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 63,
+        "chu_Han": 71,
+        "tb_phuong_an": 16.5,
+        "ty_le_cap_1_2": 73.91,
+        "ty_le_cap_5_6": 10.87
+      },
+      {
+        "cau": 64,
+        "chu_Han": 25,
+        "tb_phuong_an": 18.25,
+        "ty_le_cap_1_2": 91.43,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 65,
+        "chu_Han": 123,
+        "tb_phuong_an": 18.25,
+        "ty_le_cap_1_2": 70.83,
+        "ty_le_cap_5_6": 4.17
+      },
+      {
+        "cau": 66,
+        "chu_Han": 40,
+        "tb_phuong_an": 16.25,
+        "ty_le_cap_1_2": 75.76,
+        "ty_le_cap_5_6": 15.15
+      },
+      {
+        "cau": 67,
+        "chu_Han": 96,
+        "tb_phuong_an": 4.0,
+        "ty_le_cap_1_2": 80.56,
+        "ty_le_cap_5_6": 0.0
+      },
+      {
+        "cau": 68,
+        "chu_Han": 114,
+        "tb_phuong_an": 4.0,
+        "ty_le_cap_1_2": 79.49,
+        "ty_le_cap_5_6": 5.13
+      },
+      {
+        "cau": 69,
+        "chu_Han": 109,
+        "tb_phuong_an": 4.0,
+        "ty_le_cap_1_2": 71.79,
+        "ty_le_cap_5_6": 5.13
+      },
+      {
+        "cau": 70,
+        "chu_Han": 130,
+        "tb_phuong_an": 12.0,
+        "ty_le_cap_1_2": 70.31,
+        "ty_le_cap_5_6": 4.69
+      },
+      {
+        "cau": 71,
+        "chu_Han": 119,
+        "tb_phuong_an": 12.75,
+        "ty_le_cap_1_2": 66.1,
+        "ty_le_cap_5_6": 6.78
+      },
+      {
+        "cau": 72,
+        "chu_Han": 107,
+        "tb_phuong_an": 11.25,
+        "ty_le_cap_1_2": 70.83,
+        "ty_le_cap_5_6": 4.17
+      },
+      {
+        "cau": 73,
+        "chu_Han": 158,
+        "tb_phuong_an": 3.75,
+        "ty_le_cap_1_2": 68.52,
+        "ty_le_cap_5_6": 3.7
+      },
+      {
+        "cau": 74,
+        "chu_Han": 158,
+        "tb_phuong_an": 21.0,
+        "ty_le_cap_1_2": 74.68,
+        "ty_le_cap_5_6": 1.27
+      },
+      {
+        "cau": 75,
+        "chu_Han": 155,
+        "tb_phuong_an": 9.5,
+        "ty_le_cap_1_2": 77.42,
+        "ty_le_cap_5_6": 3.23
+      },
+      {
+        "cau": 76,
+        "chu_Han": 155,
+        "tb_phuong_an": 18.25,
+        "ty_le_cap_1_2": 76.39,
+        "ty_le_cap_5_6": 4.17
+      },
+      {
+        "cau": 77,
+        "chu_Han": 257,
+        "tb_phuong_an": 4.0,
+        "ty_le_cap_1_2": 82.42,
+        "ty_le_cap_5_6": 3.3
+      },
+      {
+        "cau": 78,
+        "chu_Han": 257,
+        "tb_phuong_an": 19.0,
+        "ty_le_cap_1_2": 84.48,
+        "ty_le_cap_5_6": 2.59
+      },
+      {
+        "cau": 79,
+        "chu_Han": 22,
+        "tb_phuong_an": 23.75,
+        "ty_le_cap_1_2": 76.74,
+        "ty_le_cap_5_6": 2.33
+      }
+    ],
+    "phuong_phap": "Parser và Kiwi nativePython3.9/runtime lib; tỷ lệ token KEEP nội dung + phương án, không quy đổi KRDICT thành exactTOPIK. Hình không tính độ dài văn bản.",
+    "ghi_chu_khung": [
+      "75/76 nguồn dễ/vừa và độ dài vừa144–158; đo155. Máy gom nhom_chung21-22 với Nghe nên báo khó.",
+      "77/78 nguồn đều dễ, mục tiêu ngắn<=280; đo257. Máy gom nhom_chung23-24 với Nghe nên báo khó. Không sửa chuẩn."
+    ],
+    "tra_tu": [
+      {
+        "tu_tieng_Han": "갈림길",
+        "id": "14714",
+        "nghia_id": "1",
+        "nghia_Han": "여러 갈래로 갈라진 길. 또는 길이 갈라지는 곳.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "đường rẽ, lối rẽ, ngã rẽ, chỗ rẽ",
+            "giai_nghia": "Đường được chia thành các ngả. Hoặc nơi đường chia ra."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14714",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "공방",
+        "id": "23300",
+        "nghia_id": "1",
+        "nghia_Han": "공예품을 만드는 작업을 하는 곳.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "phòng thủ công",
+            "giai_nghia": "Nơi làm các sản phẩm thủ công mỹ nghệ."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=23300",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "구슬",
+        "id": "36375",
+        "nghia_id": "1",
+        "nghia_Han": "보석이나 유리 등으로 둥글게 만든 물건.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "hạt, hột ",
+            "giai_nghia": "Đồ vật làm thành hình tròn bằng thuỷ tinh hoặc đá quý. "
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36375",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "굴러가다",
+        "id": "37534",
+        "nghia_id": "1",
+        "nghia_Han": "굴러서 가다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "lăn lóc, lăn tròn",
+            "giai_nghia": "Cuộn tròn và lăn đi."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37534",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "꿰다",
+        "id": "37786",
+        "nghia_id": "1",
+        "nghia_Han": "구멍을 통해 실이나 끈 등을 한쪽에서 다른 쪽으로 나가게 하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "xâu kim, xâu dây",
+            "giai_nghia": "Luồn chỉ hay dây xuyên lỗ từ bên này qua bên kia."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37786",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "낡다",
+        "id": "36846",
+        "nghia_id": "1",
+        "nghia_Han": "물건이 오래되어 허름하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "cũ",
+            "giai_nghia": "Đồ vật lâu ngày sờn."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "늘어놓다",
+        "id": "37864",
+        "nghia_id": "1",
+        "nghia_Han": "물건 등을 줄지어 벌여 놓다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bày biện, bày ra, trải ra",
+            "giai_nghia": "Xếp đồ đạc thành hàng để bày ra."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37864",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "늘이다",
+        "id": "63259",
+        "nghia_id": "1",
+        "nghia_Han": "어떤 것을 원래보다 더 길게 하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "kéo dài, kéo căng",
+            "giai_nghia": "Khiến cho cái gì đó dài hơn vốn có."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63259",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "단단하다",
+        "id": "28370",
+        "nghia_id": "1",
+        "nghia_Han": "사물이 어떤 힘에 의해 모양이 변하지 않을 정도로 딱딱하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "rắn chắc, chắc chắn",
+            "giai_nghia": "Vững chắc đến mức hình dạng sự vật không bị thay đổi bởi sức mạnh nào đó."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28370",
+        "xu_ly": "đã bỏ/thay"
+      },
+      {
+        "tu_tieng_Han": "당기다",
+        "id": "61381",
+        "nghia_id": "1",
+        "nghia_Han": "무엇을 잡아 자기 쪽으로 가까이 오게 하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "kéo ",
+            "giai_nghia": "Nắm cái gì đó và làm cho đến gần phía mình."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381",
+        "xu_ly": "đã bỏ/thay"
+      },
+      {
+        "tu_tieng_Han": "덮개",
+        "id": "47453",
+        "nghia_id": "1",
+        "nghia_Han": "무엇을 덮기 위해 쓰이는 물건.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "tấm phủ, tấm che, đồ để đậy",
+            "giai_nghia": "Đồ vật được dùng để đậy cái gì đó."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=47453",
+        "xu_ly": "đã bỏ/thay"
+      },
+      {
+        "tu_tieng_Han": "둔하다",
+        "id": "85694",
+        "nghia_id": "2",
+        "nghia_Han": "움직임이 무겁고 느리다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "lề mề",
+            "giai_nghia": "Cử động nặng nề và chậm chạp."
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=85694",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "뚜껑",
+        "id": "54161",
+        "nghia_id": "1",
+        "nghia_Han": "그릇이나 상자, 펜 등의 열린 윗부분을 덮거나 막는 물건.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "nắp, vung",
+            "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "물통",
+        "id": "56148",
+        "nghia_id": "1",
+        "nghia_Han": "물을 담아 두는 통.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bình nước",
+            "giai_nghia": "Bình đựng nước."
+          }
+        ],
+        "cap_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56148",
+        "xu_ly": "đã bỏ/thay"
+      },
+      {
+        "tu_tieng_Han": "뭉치다",
+        "id": "57121",
+        "nghia_id": "3",
+        "nghia_Han": "한 덩어리가 되게 하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "làm thành khối, làm thành cục",
+            "giai_nghia": "Làm thành một khối. "
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57121",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "쓰임",
+        "id": "600476",
+        "nghia_id": "1",
+        "nghia_Han": "재료나 도구, 수단이 실제로 사용되는 곳. 또는 그 용도.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sự sử dụng",
+            "giai_nghia": "Vật liệu, công cụ và phương tiện thực sự được sử dụng. Hoặc là mục đích sử dụng."
+          }
+        ],
+        "cap_KRDICT": "없음",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "쓱",
+        "id": "66547",
+        "nghia_id": "2",
+        "nghia_Han": "슬쩍 문지르거나 비비는 모양.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "vèo ",
+            "giai_nghia": "Hình ảnh lau hoặc trộn nhanh chóng.  "
+          }
+        ],
+        "cap_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66547",
+        "xu_ly": "đã bỏ/thay"
+      },
+      {
+        "tu_tieng_Han": "쓸쓸하다",
+        "id": "16735",
+        "nghia_id": "1",
+        "nghia_Han": "마음이 외롭고 허전하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "đơn độc, cô quạnh",
+            "giai_nghia": "Trong lòng cô độc và trống vắng."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16735",
+        "xu_ly": "đã bỏ/thay"
+      },
+      {
+        "tu_tieng_Han": "이튿날",
+        "id": "70753",
+        "nghia_id": "1",
+        "nghia_Han": "기준이 되는 날의 다음 날.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ngày thứ hai",
+            "giai_nghia": "Ngày sau ngày được coi là chuẩn."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70753",
+        "xu_ly": "đã bỏ/thay"
+      },
+      {
+        "tu_tieng_Han": "잡아당기다",
+        "id": "24754",
+        "nghia_id": "1",
+        "nghia_Han": "잡아서 자기 앞쪽으로 끌다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "lôi kéo",
+            "giai_nghia": "Nắm lấy và kéo về phía trước."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24754",
+        "xu_ly": "đã bỏ/thay"
+      },
+      {
+        "tu_tieng_Han": "팔찌",
+        "id": "82830",
+        "nghia_id": "1",
+        "nghia_Han": "팔목에 끼는, 금, 은, 가죽 등으로 만든 장식품.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "vòng tay, lắc",
+            "giai_nghia": "Đồ trang sức làm bằng vàng, bạc, da...đeo ở cổ tay."
+          }
+        ],
+        "cap_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82830",
+        "xu_ly": "giữ trong nội dung, không phương án"
+      },
+      {
+        "tu_tieng_Han": "호숫가",
+        "id": "86624",
+        "nghia_id": "1",
+        "nghia_Han": "호수를 둘러싼 가장자리.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ven hồ, bờ hồ",
+            "giai_nghia": "Bờ rìa bao quanh hồ."
+          }
+        ],
+        "cap_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=86624",
+        "xu_ly": "đã bỏ/thay"
+      },
+      {
+        "tu_tieng_Han": "누리집",
+        "xu_ly": "Không có mục exact; thay 홈페이지 trong kho."
+      },
+      {
+        "tu_tieng_Han": "점토",
+        "xu_ly": "Không có mục exact; thay 흙."
+      },
+      {
+        "tu_tieng_Han": "단단",
+        "xu_ly": "XR không exact; đối chiếu 단단하다28370 nghĩa1 rồi thay 굳다."
+      },
+      {
+        "tu_tieng_Han": "쓸쓸",
+        "xu_ly": "XR không exact; đối chiếu 쓸쓸하다16735 nghĩa1 rồi bỏ phương án."
+      },
+      {
+        "tu_tieng_Han": "초롱",
+        "xu_ly": "Đã bỏ tên hồ hư cấu. Mục80523 nghĩa1 là đèn lồng, không dùng gán cấp cho tên hồ."
+      }
+    ],
+    "tu_giu_chua_xac_minh": [],
+    "dong_am": [
+      "공방23300 nghĩa1 nơi thủ công; loại23303/23305.",
+      "늘이다63259 nghĩa1 kéo dài; không41673.",
+      "구슬36375 nghĩa1 hạt trang sức, không bi chơi nghĩa2.",
+      "둔하다85694 nghĩa2 vận động chậm.",
+      "뭉치다57121 nghĩa3 làm thành khối."
+    ],
+    "tu_thu_sap_xep": "Đã thử đủ4phươngán mỗi câu67–69, chi tiết lý do tại Nhiễu; không nhận là giải mù độc lập.",
+    "lich_su": "Một lần final gọi khi79 còn lỗi từ phươngán nên dừng ở cấu trúc; đã sửa và final sau cùng exit0. Cảnh báoᆯ+분 ở62 đã diễn đạt lại và kiểm sạch.",
+    "tieu_de_khop_khung": 25,
+    "chien_luoc_nhieu": {
+      "F3": 4,
+      "F2": 3,
+      "F4": 5,
+      "M4": 2,
+      "M3": 2,
+      "M1": 2,
+      "B2": 4,
+      "B4": 3,
+      "B1": 4,
+      "B3": 1,
+      "C3": 4,
+      "C5": 5,
+      "C7": 1,
+      "C8": 3,
+      "C1": 2,
+      "C6": 1,
+      "C4": 2,
+      "G2": 2,
+      "G4": 2,
+      "G1": 3,
+      "G3": 2,
+      "F5": 1,
+      "F1": 2,
+      "F7": 3,
+      "F6": 3,
+      "D3": 1,
+      "D1": 1,
+      "D5": 1,
+      "K1": 1,
+      "K4": 1,
+      "K2": 1,
+      "L3": 1,
+      "L2": 1,
+      "L4": 1
+    },
+    "bang_chung_tra_tu": "27mục, gồm13lemma giữ,9mục đãbỏ có từ+id+nghĩa,5mục exact/đồngâm đãbỏ. Chỉ lưu mục từ/nghĩa/cấp/link; không ví dụ."
+  },
+  "nghi_ngo_j1": {
+    "may": [],
+    "ket_qua": "0cặp nghi ngờ. Đã đọc da-dung.md; không đọc đề cũ.",
+    "gan_chu_de": [
+      {
+        "cap": "63/75–76",
+        "ly_do": "Lịch dịch vụ chậu ban công khác so sánh lá trong bóng râm và kiểm nhận xét."
+      },
+      {
+        "cap": "61/77–78",
+        "ly_do": "Báo giá phí sửa ô tô khác cảm xúc thợ xe đạp khi tìm tiếng động."
+      },
+      {
+        "cap": "62/Nghe35–36/79",
+        "ly_do": "Nhóm đi chụp kiến trúc khác khai mạc hội thi ảnh và thi đổi công dụng vật cũ."
+      },
+      {
+        "cap": "65/Nghe17–20",
+        "ly_do": "Điều kiện nhận giấy sau lớp khác chọn màu nhuộm."
+      },
+      {
+        "cap": "70/Nghe45–46",
+        "ly_do": "Lỗ thoát nhiệt ẩm mũ bảo hộ khác lực cản chuyển động."
+      }
+    ]
+  },
+  "chu_de": {
+    "55": "ngắt hành động hát để cười",
+    "56": "nhượng bộ nghĩ lâu vẫn không biết",
+    "57": "suy đoán qua dấu hiệu",
+    "58": "thay nước bằng trà",
+    "59": "vải lau màn hình",
+    "60": "hộp bảo quản bánh",
+    "61": "báo giá sửa ô tô",
+    "62": "đăng ký chụp kiến trúc",
+    "63": "lịch chăm chậu ban công",
+    "64": "bảng đồ dã ngoại",
+    "65": "lớp nhuộm giấy: nhận hôm sau",
+    "66": "trạm nghỉ ven hồ: giờ mở",
+    "67": "thay móc treo",
+    "68": "xếp hạt làm vòng",
+    "69": "lắp bảng chỉ dẫn",
+    "70": "lỗ thông khí mũ",
+    "71": "lạnh làm cao su khó giãn",
+    "72": "nhận biết chuyển động",
+    "73": "đất tự khô: thêm ưu điểm",
+    "74": "vật liệu giảm áp lực học",
+    "75": "so sánh lá trong bóng râm",
+    "76": "kiểm nhiều địa điểm",
+    "77": "thợ xe đạp: bế tắc",
+    "78": "thợ chạy thử tìm lỗi",
+    "79": "thi tái sử dụng vật cũ"
+  },
+  "limitations": [
+    "Chưa gộp/kiểm chủ đề toàn đề/giải mù/duyệt bản ngữ/evals/V1PASS.",
+    "Không media/upload/Telegram/agents/cấp mã.",
+    "Chưa b1_da_dung kiem riêng vì lời giao giới hạn runner; đã đọc bảng và kiểmJ1.",
+    "KRDICT sơ/trung/cao chỉ tham khảo, không xác nhận exactTOPIK1–6.",
+    "Chỉ ghi2file phần trong đề; runner tự tạo scratch.runtime/part-checks.",
+    "Không còn từ ngoài kho giữ chưa xác minh; các mục không exact đã bỏ/thay."
+  ]
+}

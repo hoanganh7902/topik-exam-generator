@@ -1,0 +1,172 @@
+{
+  "part": "viet",
+  "exam": "PBT-T2-0082",
+  "completed_at": "2026-12-16T08:05:13.553540+07:00",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "runtime": "doctor exit 0, native Python 3.9; Kiwi .runtime/topik-macos-py39/lib",
+    "scope": "Chỉ ghi parts/viet.md và parts/viet-report.json trong dự án. Không cấp mã hoặc gọi agents.",
+    "per_group": [
+      {
+        "cau": "51-51",
+        "exit_code": 0,
+        "structure_errors": 0,
+        "notes": 0
+      },
+      {
+        "cau": "52-52",
+        "exit_code": 0,
+        "structure_errors": 0,
+        "notes": 0
+      },
+      {
+        "cau": "53-53",
+        "exit_code": 0,
+        "structure_errors": 0,
+        "notes": 0
+      },
+      {
+        "cau": "54-54",
+        "exit_code": 0,
+        "structure_errors": 0,
+        "notes": 0
+      }
+    ],
+    "final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0082 viet --final",
+      "exit_code": 0,
+      "structure_errors": 0,
+      "structure_notes": 0,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "grammar_notes": 0,
+      "j1_pairs": 0,
+      "j1_exams": 81,
+      "j1_parallel_exams": 3
+    },
+    "sample_length_characters_including_spaces_and_punctuation": {
+      "53": 247,
+      "54": 617
+    },
+    "length_method": "Cùng phép đếm b5_check_structure: bỏ khoảng trắng đầu/cuối dòng và ngắt đoạn, giữ dấu cách và dấu câu trong câu.",
+    "points": {
+      "51": 10,
+      "52": 10,
+      "53": 30,
+      "54": 50,
+      "total": 100
+    },
+    "writing_blocks": 4,
+    "image_scripts": {
+      "51": "D email, 1654x1100, code-only; lớp chữ và thân thư khớp",
+      "53": "E đường, 1654x1100, code-only; một chuỗi, sáu mốc, đủ nguyên nhân"
+    },
+    "chart_parser": {
+      "parse_validate": "PASS, không render",
+      "rows": [
+        [
+          "2021년",
+          "120"
+        ],
+        [
+          "2022년",
+          "150"
+        ],
+        [
+          "2023년",
+          "180"
+        ],
+        [
+          "2024년",
+          "160"
+        ],
+        [
+          "2025년",
+          "210"
+        ],
+        [
+          "2026년",
+          "270"
+        ]
+      ],
+      "series": [
+        "수거량"
+      ]
+    },
+    "vocab_full_text": {
+      "method": "Kiwi native3.9 tokenize TOÀN VĂN từng câu, gồm câu lệnh, nội dung, mẫu, biến thể, lớp chữ, ý chính. Đối chiếu vocab_final.tsv theo lemma; VV/VA/VX thêm 다; gồm NNG/NNP/NP/VV/VA/VX/MAG/MM/XR, bỏ hư từ và số theo phép kiểm dự án.",
+      "results": {
+        "51": {
+          "content_tokens": 180,
+          "outside": []
+        },
+        "52": {
+          "content_tokens": 118,
+          "outside": [
+            {
+              "word": "훑어보다",
+              "tag": "VV",
+              "occurrences": 2
+            }
+          ]
+        },
+        "53": {
+          "content_tokens": 148,
+          "outside": []
+        },
+        "54": {
+          "content_tokens": 219,
+          "outside": []
+        }
+      },
+      "evidence": [
+        {
+          "word": "훑어보다",
+          "entry_id": "87741",
+          "sense_id": "1",
+          "meaning_ko": "한쪽 끝에서 다른 쪽 끝까지 쭉 보다.",
+          "meaning_vi": [
+            {
+              "tu_tuong_duong": "nhìn một lượt, nhìn lướt (từ đầu đến cuối)",
+              "giai_nghia": "Nhìn suốt từ phần cuối phía này đến phần cuối phía khác."
+            }
+          ],
+          "grade_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=87741",
+          "question": 52,
+          "location": "Văn bản, hai lần; không nằm trong đáp án mẫu hoặc biến thể",
+          "decision": "Giữ để diễn đạt đúng đọc lướt tiêu đề, đối chiếu nghĩa 1; không dùng nghĩa 2 xem xét kỹ.",
+          "exact_topik_level": null
+        }
+      ],
+      "unverified_retained": [],
+      "grade_note": "Sơ/trung/cao KRDICT chỉ tham khảo, không gán exact TOPIK 1–6.",
+      "lookup_note": "Lần tra đầu đã vô ý in trường nghĩa có ví dụ lồng nhau; đã tra lại với whitelist chỉ mục từ, ID, nghĩa, cấp và link. Báo cáo không lưu ví dụ."
+    },
+    "self_review": {
+      "51": "Thử từng mẫu/biến thể trong toàn thư: yêu cầu hỗ trợ phân loại và hồi đáp trước thứ Sáu, nhân viên chuyển hộp; bỏ tiền ngữ 께 để mọi biến thể đều ráp đúng.",
+      "52": "㉠ dự đoán; 이러한 예상 là tiền ngữ buộc liên kết. ㉡ kiểm dự đoán qua thân bài; câu sau yêu cầu sửa hiểu biết khi không khớp. Mỗi mẫu/biến thể một câu.",
+      "53": "Đủ 6 số, giảm 2024 và phục hồi, không thêm nguyên nhân ngoài tư liệu, chỉ mô tả lượng thu gom chứ không đánh đồng phát sinh rác.",
+      "54": "Mở/thân/kết; đủ lợi ích, tác hại phụ thuộc, biện pháp với ví dụ và căn cứ; đuôi văn viết, không chép câu dẫn."
+    },
+    "b1_da_dung": "Đã đọc bảng của mã; không chạy lệnh kiem riêng vì nó tạo TemporaryDirectory trong khi lời giao cấm /tmp. Runner final đã chạy J1."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư mời phân loại sách và ảnh trong kho tư liệu, hội viên không chuyển hộp.",
+    "52": "Đọc lướt tiêu đề để dự đoán rồi đọc thân bài kiểm chứng.",
+    "53": "Lượng rác tái chế thu gom 2021–2026; mở điểm, sửa cơ sở, khôi phục và giáo dục phân loại.",
+    "54": "Ứng dụng nhắc việc: hỗ trợ nhớ thời hạn, quá tải thông báo và phụ thuộc, tự chọn mức sử dụng."
+  },
+  "limitations": [
+    "Chưa gộp master hoặc kiểm trùng chủ đề toàn đề/lô; chưa giải mù, duyệt bản ngữ hay ĐẠT EVALS VÒNG 1.",
+    "Chưa tạo media/PDF, upload Miwiz hoặc gửi Telegram.",
+    "Chủ đề 54 gần nghe49–50 ở mức quản lý việc: bài viết tập trung bộ nhớ được hỗ trợ, gián đoạn do thông báo và phụ thuộc thiết bị; nghe được giao ý nghĩa xem lại kế hoạch. Chủ đề53 gần đọc65 ở bề mặt tái chế nhưng đo xu hướng thu gom và nguyên nhân, khác tin lớp làm giấy. Cần điều phối kiểm toàn đề khi gộp.",
+    "Không đọc đề cũ/giáo trình/reviewer hoặc nội dung các phần khác; J1 do runner chạy."
+  ]
+}

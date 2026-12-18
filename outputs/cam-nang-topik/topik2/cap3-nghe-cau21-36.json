@@ -1,0 +1,319 @@
+{
+ "hero": {
+  "ten_miwiz": "Nghe một đoạn, trả lời hai câu hỏi (Nghe 21–36) · TOPIK II cấp 3",
+  "nhan": "CẨM NANG TOPIK II · CẤP 3 · NGHE",
+  "ten": "Câu 21–36: Tám nhóm hai câu",
+  "thong_ke": "<b>16 câu</b> · <b>32 điểm</b> · mỗi đoạn nghe <b>2 lần</b>, trả lời <b>2 câu hỏi</b>",
+  "tran_tu_vung": 4
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 3 đã làm ổn câu 1–20. Đọc bản đồ và bảng tám nhóm, học cách chia việc cho lần nghe 1 và lần nghe 2, làm 3 câu mẫu rồi mới luyện đề."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": ["Công cụ", "Công thức"],
+   "rong": [32, 68],
+   "dong": [
+    ["Biết trước câu hỏi", "Tám nhóm có câu hỏi cố định. Câu thứ hai của mọi nhóm là <b>nội dung khớp</b>"],
+    ["Chia hai lần nghe", "Lần 1: nắm ý, trả lời câu dễ hơn. Lần 2: xác nhận, làm câu còn lại"],
+    ["Từ vựng", "15 từ hay gặp trong hội thoại công việc, phỏng vấn, tranh luận"],
+    ["Ngữ pháp cấp 3", "-잖아요 · -거든요 · -어야 · -어도 · -는 대신에 · -으면 좋겠다"],
+    ["Bẫy phương án", "Ý người kia · chi tiết không phải ý chính · đảo chủ thể · đổi số · đảo thứ tự · sai mức độ thái độ"],
+    ["Luyện 20 phút", "Đọc 2 câu hỏi, 8 phương án → nghe 2 lần như thi → chữa → chép câu chứa đáp án"]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 3"
+  },
+  {
+   "loai": "bang",
+   "cot": ["", "Con số"],
+   "rong": [32, 68],
+   "dong": [
+    ["Điểm nhóm này", "Câu 21–36: 16 câu, mỗi câu 2 điểm · cộng <b>32 điểm</b>"],
+    ["Cấp 3 cần", "120/300 tổng. Chia đều ba phần: Nghe khoảng 40/100, tức 20 câu đúng trên 50"],
+    ["Vùng cần chắc", "Câu 1–20. Nhóm 21–36 dài hơn (163–291 chữ Hàn), nhiều từ khó hơn. <b>Cấp 3 không cần chắc hết nhóm này</b>"],
+    ["Phép tính", "Đúng 15 câu trong 1–20 thì cần thêm khoảng 5 câu đúng trong 21–50 để đủ 20 câu. Câu nội dung khớp (22, 24, 26, 28, 30, 34, 36) là chỗ dễ lấy thêm nhất"],
+    ["Kết quả cần có", "Tuần 7 của lộ trình cấp 3: thử nhóm 21–24 khi câu 1–20 đã đúng ổn định"],
+    ["Năng lực cần có", "Hội thoại đơn giản về chủ đề xã hội quen thuộc, ý chính của phỏng vấn (mô tả cấp 3 của NIIED). Tranh luận là năng lực cấp 4, bài giảng là cấp 5, nên câu 31–34 khó với cấp 3"]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu thứ hai chưa chắc thì chọn phương án còn lại sau khi đã loại, rồi đọc ngay hai câu hỏi của nhóm sau."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề: tám nhóm"
+  },
+  {
+   "loai": "bang",
+   "cot": ["", "Trong đề"],
+   "rong": [32, 68],
+   "dong": [
+    ["Câu lệnh chung", "다음을 듣고 물음에 답하십시오."],
+    ["Số lần nghe", "2 lần mỗi đoạn"],
+    ["Mỗi nhóm", "Một đoạn nghe, hai câu hỏi. Câu thứ hai luôn là 들은 내용과 같은 것을 고르십시오."],
+    ["Phương án", "4 phương án mỗi câu, khoảng 13–20 chữ Hàn. Câu 29 là cụm danh từ chỉ nghề, ngắn hơn"]
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": ["Câu", "Bài nghe", "Câu hỏi thứ nhất", "Độ dài"],
+   "rong": [12, 30, 38, 20],
+   "dong": [
+    ["21–22", "Hội thoại công việc, 4 lượt", "Ý chính của người nam", "163–194 chữ"],
+    ["23–24", "Hội thoại, 4–6 lượt (điện thoại, quầy dịch vụ)", "Người nam đang làm gì: hỏi, đặt chỗ, nhờ, phàn nàn", "163–213 chữ"],
+    ["25–26", "Phỏng vấn: nữ hỏi, nam trả lời, 2 lượt", "Ý chính của người nam", "208–282 chữ"],
+    ["27–28", "Hội thoại, 4–5 lượt", "Ý đồ của người nam: phương án kết thúc bằng -려고, -기 위해", "173–242 chữ"],
+    ["29–30", "Phỏng vấn người làm một nghề", "Người nam là ai (nghề, vai)", "223–287 chữ"],
+    ["31–32", "Tranh luận, 3–4 lượt", "Ý chính và <b>thái độ</b> của người nam (câu 32)", "203–251 chữ"],
+    ["33–34", "Bài giảng một người", "Nội dung nói về điều gì (cụm danh từ)", "181–283 chữ"],
+    ["35–36", "Phát biểu chính thức: khai mạc, chào mừng, trao giải", "Người nam đang làm gì", "209–291 chữ"]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Câu nào dễ hơn:</b> câu nội dung khớp chỉ cần so từng phương án với điều đã nghe. Câu ý chính, ý đồ, thái độ phải hiểu cả đoạn. Người nhắm cấp 3 nên làm câu nội dung khớp trước trong lần nghe 1."
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức hai lần nghe"
+  },
+  {
+   "loai": "bang",
+   "cot": ["Lúc", "Nghe, đọc gì", "Làm gì"],
+   "rong": [18, 32, 50],
+   "dong": [
+    ["Trước khi nghe", "Hai câu hỏi và 8 phương án", "Biết nhóm hỏi gì (ý chính, việc đang làm, ý đồ, nghề, thái độ). Gạch chủ ngữ, số, phủ định ở 4 phương án nội dung"],
+    ["Lần nghe 1", "Cả đoạn, nhất là lượt đầu và lượt cuối", "Nắm ai nói với ai, về việc gì. Đánh ✓ ✗ cho câu nội dung khớp. Loại phương án ý chính là ý của người kia"],
+    ["Lần nghe 2", "Chỗ còn nghi", "Xác nhận câu đã chọn. Với ý chính, tìm câu chốt ở lượt cuối của người nam. Với thái độ, nghe cách nói: đồng ý một phần, phản đối, đề xuất"],
+    ["Sau lần 2", "Hai câu hỏi của nhóm sau", "Tô đáp án, không nghĩ lại nhóm cũ"]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Kinh nghiệm của người thi:</b> với ý chính, câu chốt thường nằm ở lượt cuối, sau 그런데, 하지만, 그래서. Với câu thái độ, phương án đúng hướng nhưng quá mạnh (강하게, 전혀) thường sai."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: công việc, phỏng vấn, tranh luận"
+  },
+  {
+   "loai": "bang",
+   "cot": ["Từ", "Nghĩa", "Đề dùng thế nào"],
+   "rong": [24, 30, 46],
+   "dong": [
+    ["<b>의견</b>", "ý kiến", "의견을 내다: nêu ý kiến. Hội thoại công việc, tranh luận"],
+    ["<b>온라인</b>", "trực tuyến (cấp 4)", "온라인 회의, 온라인으로 주문하다"],
+    ["<b>익숙하다</b>", "quen", "익숙해지다: dần quen với cách làm mới"],
+    ["<b>농사</b>", "việc làm nông", "농사를 짓다: làm nông. Phỏng vấn người làm nghề"],
+    ["<b>영양</b>", "dinh dưỡng", "맛과 영양: chủ đề ăn uống, sức khỏe"],
+    ["<b>신선하다</b>", "tươi", "신선함: độ tươi của thực phẩm"],
+    ["<b>세금</b>", "thuế (cấp 4)", "Tranh luận về dịch vụ công"],
+    ["<b>운영</b>", "sự điều hành, vận hành (cấp 4)", "운영하다: điều hành cửa hàng, thư viện"],
+    ["<b>이용자</b>", "người sử dụng (cấp 4)", "Người dùng dịch vụ công"],
+    ["<b>조사</b>", "sự điều tra, khảo sát", "조사해 보다: tranh luận đòi có số liệu trước"],
+    ["<b>인정</b>", "sự công nhận, thừa nhận (cấp 4)", "인정하다: nhận một phần ý người kia. Phương án thái độ"],
+    ["<b>제안</b>", "sự đề xuất", "제안하다: phương án thái độ hay gặp"],
+    ["<b>비판</b>", "sự phê phán (cấp 4)", "비판하다: phương án thái độ, thường là bẫy quá mạnh"],
+    ["<b>상대</b>", "đối phương, người kia (cấp 4)", "상대의 의견: ý của người đối thoại. Phương án thái độ"],
+    ["<b>태도</b>", "thái độ", "남자의 태도: câu 32"]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 3 cần nghe ra"
+  },
+  {
+   "loai": "bang",
+   "cot": ["Ngữ pháp", "Nghĩa", "Dùng khi", "Ví dụ"],
+   "rong": [20, 15, 35, 30],
+   "dong": [
+    ["<b>-잖아요</b> (3급)", "... mà (nhắc điều đã biết)", "Dùng khi đưa lý do người nghe cũng biết để thuyết phục. Không dùng để báo tin mới", "회의실까지 시간이 걸리잖아요."],
+    ["<b>-거든요</b> (3급)", "vì (giải thích)", "Dùng khi đưa lý do cho ý vừa nói. Câu ngay trước thường là ý chính", "맛은 똑같거든요."],
+    ["<b>-어야</b> (3급)", "phải ... thì mới", "Dùng khi nêu điều kiện bắt buộc. Vế sau chỉ xảy ra khi đủ điều kiện", "얼굴을 봐야 의견을 낼 수 있어요."],
+    ["<b>-어도</b> (3급)", "dù ... cũng", "Dùng khi vế sau không đổi dù có vế trước. Ý người nói thường ở vế sau", "크기가 작아도 맛은 같아요."],
+    ["<b>-는 대신에</b> (3급)", "thay vì, bù lại", "Dùng khi đưa cách làm khác hoặc điều bù lại. Dạng ngắn 대신 đứng đầu câu", "대신 회의 시간을 줄여 봅시다."],
+    ["<b>-으면 좋겠다</b> (3급)", "mong là, giá mà", "Dùng khi nêu đề xuất, mong muốn của mình một cách mềm. Trong tranh luận, câu này thường là ý chính", "먼저 열어 보면 좋겠습니다."],
+    ["<b>-고 있다</b> (1급) · <b>-을 수 있다</b> (1급)", "đang · có thể", "Nhắc lại: phương án thái độ luôn kết thúc bằng -고 있다", "제안하고 있다."]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": ["Câu hỏi", "Bẫy", "Ví dụ trong bài", "Vì sao sai"],
+   "rong": [16, 24, 34, 26],
+   "dong": [
+    ["Ý chính (21, 25, 31)", "Ý của người kia (D2)", "<s style=\"color:#A32D2D\">온라인 회의를 하면 시간을 아낄 수 있다.</s>", "Đó là ý của người nữ"],
+    ["Ý chính", "Chi tiết đúng, không phải ý chính (D1)", "<s style=\"color:#A32D2D\">도서관을 늦게까지 열면 전기 요금이 많이 든다.</s>", "Chỉ là một lý do người nam đưa ra"],
+    ["Ý chính", "Trái quan điểm (D3)", "<s style=\"color:#A32D2D\">모양이 예쁜 채소가 맛과 영양도 더 좋다.</s>", "Người nam nói vị và dinh dưỡng như nhau"],
+    ["Nội dung khớp", "Đảo chủ thể (C1)", "<s style=\"color:#A32D2D\">여자가 회의 시간을 줄이자고 했다.</s>", "Người nam đề nghị"],
+    ["Nội dung khớp", "Đổi số (C5)", "<s style=\"color:#A32D2D\">시장 가격보다 50% 싸게 판다.</s>", "Bài nói 30%"],
+    ["Nội dung khớp", "Đảo thứ tự (C8)", "<s style=\"color:#A32D2D\">채소 가게를 하다가 농사를 시작했다.</s>", "Làm nông trước, bán sau"],
+    ["Ý đồ (27)", "Kết quả thay cho mục đích (E3)", "Người nam nói để xin đổi lịch, phương án lại nêu việc lịch đã đổi", "Hỏi vì sao nói, không hỏi chuyện gì xảy ra sau đó"],
+    ["Việc đang làm, nghề (23, 29, 35)", "Vai của người khác (B6)", "Người nữ hỏi đặt chỗ, phương án gán việc đó cho người nam", "Nghe ai hỏi, ai trả lời"],
+    ["Thái độ (32)", "Đúng hướng, sai mức độ (K2)", "<s style=\"color:#A32D2D\">상대의 의견에 모두 찬성하고 있다.</s>", "Người nam chỉ nhận một phần"],
+    ["Thái độ", "Sai cách nói (K5)", "<s style=\"color:#A32D2D\">도서관 운영 방식을 강하게 비판하고 있다.</s>", "Người nam đề xuất, không phê phán"]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1 (câu 21–22): hội thoại công việc"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "Hội thoại ở công ty · nghe 2 lần",
+   "chu": "<b>여자:</b> 부장님, 다음 달부터 주간 회의를 온라인으로 하면 어떨까요? 다른 층 직원들은 회의실까지 오는 데 시간이 걸리잖아요.<br><b>남자:</b> 그 방법도 생각해 봤어요. 그런데 지난번에 온라인으로 회의했을 때 몇 사람만 계속 말하고 다른 사람들은 의견을 거의 내지 않았어요.<br><b>여자:</b> 그건 처음이라서 그랬을 거예요. 몇 번 하면 익숙해질 거예요.<br><b>남자:</b> 글쎄요. 저는 회의는 얼굴을 보면서 하는 게 좋다고 생각해요. 서로 얼굴을 봐야 편하게 의견을 낼 수 있거든요. 대신 회의 시간을 한 시간에서 삼십 분으로 줄여 봅시다.",
+   "hoi": "다음을 듣고 물음에 답하십시오.<br>21. 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+   "pa": [
+    "① 회의 시간을 줄이는 것이 가장 중요하다.",
+    "② 온라인 회의를 하면 시간을 아낄 수 있다.",
+    "③ 회의는 얼굴을 보면서 하는 것이 좋다.",
+    "④ 회의에서는 몇 사람만 말해도 된다.",
+    "<br><b>22. 들은 내용과 같은 것을 고르십시오.</b>",
+    "① 온라인 회의 때 의견이 적게 나왔다.",
+    "② 남자는 온라인 회의를 한 적이 없다.",
+    "③ 여자가 회의 시간을 줄이자고 했다.",
+    "④ 여자는 회의를 한 달에 한 번 하자고 했다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": ["Bước", "Giải"],
+   "rong": [18, 82],
+   "dong": [
+    ["Lần nghe 1", "Câu 22 trước: <b>몇 사람만 계속 말하고 ... 의견을 거의 내지 않았어요</b> → ① đúng. Nắm hai ý: người nữ muốn họp trực tuyến, người nam ngần ngại"],
+    ["Lần nghe 2", "Câu 21: người nam đáp 글쎄요 rồi nói <b>회의는 얼굴을 보면서 하는 게 좋다고 생각해요</b> → ③"],
+    ["21 ① sai", "Rút ngắn giờ họp chỉ là điều người nam đưa ra để bù lại, không phải ý chính (chi tiết, không phải ý chính)"],
+    ["21 ② sai", "Ý của người nữ (ý của người kia)"],
+    ["21 ④ sai", "Người nam chê việc chỉ vài người nói (trái quan điểm)"],
+    ["22 ② sai", "<b>지난번에 온라인으로 회의했을 때</b>: đã họp trực tuyến rồi (trái nội dung)"],
+    ["22 ③ sai", "Người nam đề nghị rút giờ họp (đảo chủ thể)"],
+    ["22 ④ sai", "주간 회의 là họp hằng tuần, không phải mỗi tháng một lần (đổi số)"]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: 21. ③</b> 회의는 얼굴을 보면서 하는 것이 좋다. · <b>22. ①</b> 온라인 회의 때 의견이 적게 나왔다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2 (câu 25–26): phỏng vấn"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "Phỏng vấn chủ cửa hàng rau · nghe 2 lần",
+   "chu": "<b>여자:</b> 사장님께서는 모양이 예쁘지 않은 채소만 모아서 팔고 계시는데요. 이 일을 어떻게 시작하시게 되었어요?<br><b>남자:</b> 제가 농사를 지어 보니까 모양이 조금 달라서 팔지 못하고 버리는 채소가 생각보다 많았어요. 크기가 작거나 모양이 고르지 않아도 맛과 영양은 다른 채소와 똑같거든요. 그래서 근처 마을에서 이런 채소를 모아 시장 가격보다 30% 정도 싸게 팔기 시작했어요. 처음에는 사는 사람이 거의 없었는데 지금은 한 달에 천 명 넘게 주문을 하세요. 저는 채소를 고를 때 겉모양보다 맛과 신선함을 먼저 봐야 한다고 생각해요. 그래야 버려지는 음식도 줄일 수 있으니까요.",
+   "hoi": "다음을 듣고 물음에 답하십시오.<br>25. 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+   "pa": [
+    "① 채소는 시장보다 인터넷에서 사는 것이 좋다.",
+    "② 채소는 겉모양보다 맛과 신선함을 보고 골라야 한다.",
+    "③ 모양이 예쁜 채소가 맛과 영양도 더 좋다.",
+    "④ 농사를 지으면 팔지 못하는 채소가 많이 생긴다.",
+    "<br><b>26. 들은 내용과 같은 것을 고르십시오.</b>",
+    "① 이 가게는 채소를 시장 가격보다 50% 싸게 판다.",
+    "② 남자는 채소 가게를 하다가 농사를 시작했다.",
+    "③ 크기가 작은 채소는 영양이 조금 부족하다.",
+    "④ 처음보다 지금 채소를 사는 사람이 많아졌다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": ["Bước", "Giải"],
+   "rong": [18, 82],
+   "dong": [
+    ["Lần nghe 1", "Câu 26: <b>처음에는 사는 사람이 거의 없었는데 지금은 한 달에 천 명 넘게</b> → ④ (nói lại bằng 많아졌다)"],
+    ["Lần nghe 2", "Câu 25: câu chốt ở cuối, có -는다고 생각해요: <b>겉모양보다 맛과 신선함을 먼저 봐야 한다고 생각해요</b> → ②"],
+    ["25 ① sai", "Có từ 시장 nhưng người nam không so chợ với mạng (đúng từ khóa, sai ý)"],
+    ["25 ③ sai", "Người nam nói vị và dinh dưỡng <b>똑같거든요</b> (trái quan điểm)"],
+    ["25 ④ sai", "Đây là điều người nam thấy khi làm nông, là lý do mở cửa hàng (chi tiết, không phải ý chính)"],
+    ["26 ① sai", "Bài nói 30% (đổi số)"],
+    ["26 ② sai", "Làm nông trước rồi mới bán (đảo thứ tự)"],
+    ["26 ③ sai", "Bài nói dinh dưỡng như nhau (trái nội dung)"]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: 25. ②</b> 채소는 겉모양보다 맛과 신선함을 보고 골라야 한다. · <b>26. ④</b> 처음보다 지금 채소를 사는 사람이 많아졌다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3 (câu 31–32): tranh luận"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "Tranh luận về giờ mở cửa thư viện · nghe 2 lần",
+   "chu": "<b>여자:</b> 요즘 퇴근 후에 도서관을 이용하고 싶어 하는 직장인이 많은데요. 공공 도서관을 밤 열한 시까지 여는 것에 대해 어떻게 생각하십니까?<br><b>남자:</b> 이용하는 사람들에게는 편리하겠지요. 하지만 늦게까지 문을 열면 직원을 더 뽑아야 하고 전기 요금도 많이 듭니다. 먼저 밤에 도서관을 이용할 사람의 수를 조사해 봐야 합니다.<br><b>여자:</b> 그래도 시민들이 낸 세금으로 운영하는 시설인데 시민들이 원하는 시간에 문을 여는 게 맞지 않을까요?<br><b>남자:</b> 그 말씀도 맞습니다. 그래서 저는 모든 도서관이 아니라 이용자가 많은 몇 곳에서 먼저 늦게까지 열어 보면 좋겠습니다. 이용하는 사람이 많으면 그때 늘려도 늦지 않습니다.",
+   "hoi": "다음을 듣고 물음에 답하십시오.<br>31. 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+   "pa": [
+    "① 공공 도서관의 이용 시간을 늘리면 안 된다.",
+    "② 직장인을 위해 모든 도서관을 늦게까지 열어야 한다.",
+    "③ 도서관을 늦게까지 열면 전기 요금이 많이 든다.",
+    "④ 몇 곳에서 먼저 운영해 본 뒤에 늘리는 것이 좋다.",
+    "<br><b>32. 남자의 태도로 가장 알맞은 것을 고르십시오.</b>",
+    "① 상대의 의견을 일부 인정하면서 다른 방법을 제안하고 있다.",
+    "② 상대의 의견에 모두 찬성하고 있다.",
+    "③ 도서관 운영 방식을 강하게 비판하고 있다.",
+    "④ 늦게까지 일할 직원들을 걱정하고 있다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": ["Bước", "Giải"],
+   "rong": [18, 82],
+   "dong": [
+    ["Lần nghe 1", "Người nữ muốn mở cửa đến 11 giờ đêm. Người nam: <b>편리하겠지요. 하지만</b> ... → không phản đối hẳn, có điều kiện"],
+    ["Lần nghe 2", "Câu 31: lượt cuối <b>몇 곳에서 먼저 늦게까지 열어 보면 좋겠습니다</b> → ④. Câu 32: <b>그 말씀도 맞습니다. 그래서 ... 열어 보면 좋겠습니다</b> = nhận một phần rồi đề xuất → ①"],
+    ["31 ① sai", "Người nam không cấm kéo dài giờ, chỉ muốn thử trước (trái quan điểm)"],
+    ["31 ② sai", "Ý của người nữ (ý của người kia)"],
+    ["31 ③ sai", "Một lý do người nam đưa ra (chi tiết, không phải ý chính)"],
+    ["32 ② sai", "Người nam chỉ đồng ý một phần (đúng hướng, sai mức độ)"],
+    ["32 ③ sai", "Người nam đề xuất, không phê phán (sai cách nói)"],
+    ["32 ④ sai", "Nhân viên được nhắc như một khoản chi phí, người nam không nói lo cho họ (cảm xúc không khớp ngữ cảnh)"]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: 31. ④</b> 몇 곳에서 먼저 운영해 본 뒤에 늘리는 것이 좋다. · <b>32. ①</b> 상대의 의견을 일부 인정하면서 다른 방법을 제안하고 있다."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 20 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": ["Bước", "Làm gì"],
+   "rong": [12, 88],
+   "dong": [
+    ["1", "Chọn hai nhóm của một đề (bắt đầu từ 21–22, 23–24). Đọc 2 câu hỏi, gạch chủ ngữ, số, phủ định ở 8 phương án"],
+    ["2", "Nghe 2 lần như thi thật. Lần 1 làm câu nội dung khớp, lần 2 làm câu ý chính, ý đồ hoặc thái độ"],
+    ["3", "Chữa. Ghi vào sổ lỗi: câu nào sai, loại bẫy nào"],
+    ["4", "Nghe lại đoạn, chép chính tả câu chứa đáp án của cả hai câu hỏi"],
+    ["5", "Đọc đuổi lượt cuối của người nam. Ôn sổ lỗi sau 1 ngày và sau 1 tuần"]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 3:</b> tuần 7 làm một đề và chữa, thử nhóm 21–24. Khi nhóm này đúng được khoảng một nửa thì luyện tiếp 25–30, sau cùng 31–36. Lộ trình là gợi ý của Miwiz, khoảng 45–60 phút mỗi ngày cho phần Nghe. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 3 · Câu 21–36 (đề xuất 27 thẻ, chưa tạo)."
+  }
+ ]
+}

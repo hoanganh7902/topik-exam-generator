@@ -1,0 +1,121 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-ii-l-c-23-gi",
+  "run_id": "t2_20261217T0600VN",
+  "started_at": "2026-12-17T06:00:00+07:00",
+  "updated_at": "2026-12-17T11:12:36+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "codes": [
+    "PBT-T2-0084",
+    "PBT-T2-0085",
+    "PBT-T2-0086",
+    "PBT-T2-0087",
+    "PBT-T2-0088"
+  ],
+  "notifications": {
+    "start": {
+      "status": "sent",
+      "message_id": 57,
+      "sent_at": "2026-12-17T06:02:42+07:00"
+    },
+    "complete": {
+      "status": "sent",
+      "message_id": 58,
+      "sent_at": "2026-12-17T11:12:36+07:00"
+    }
+  },
+  "phases": {
+    "inventory_preflight_doctor": "passed",
+    "authoring": "passed",
+    "blind_resolution": "passed",
+    "native_review": "passed",
+    "evals_v1": {
+      "status": "passed",
+      "passed_exams": 5,
+      "repair_rounds": {
+        "PBT-T2-0084": 0,
+        "PBT-T2-0085": 1,
+        "PBT-T2-0086": 1,
+        "PBT-T2-0087": 1,
+        "PBT-T2-0088": 2
+      }
+    },
+    "media": "passed",
+    "visual_review": {
+      "status": "passed",
+      "images_viewed": 100,
+      "pdf_pages_viewed": 223,
+      "audio": "machine checks only; no claim of full human audition"
+    },
+    "publish": "passed",
+    "verify": "passed",
+    "completion_notification": "sent"
+  },
+  "results": [
+    {
+      "exam": "PBT-T2-0084",
+      "lesson_ids": {"nv": 56826, "doc": 56827},
+      "deck_ids": {"nghe": 30088, "viet": 30089, "doc": 30090},
+      "cards": {"nghe": 50, "viet": 4, "doc": 50},
+      "urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-84-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56826",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-84-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56827"
+      },
+      "verify": "PASS"
+    },
+    {
+      "exam": "PBT-T2-0085",
+      "lesson_ids": {"nv": 56828, "doc": 56829},
+      "deck_ids": {"nghe": 30091, "viet": 30092, "doc": 30093},
+      "cards": {"nghe": 50, "viet": 4, "doc": 50},
+      "urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-85-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56828",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-85-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56829"
+      },
+      "verify": "PASS"
+    },
+    {
+      "exam": "PBT-T2-0086",
+      "lesson_ids": {"nv": 56830, "doc": 56831},
+      "deck_ids": {"nghe": 30094, "viet": 30095, "doc": 30096},
+      "cards": {"nghe": 50, "viet": 4, "doc": 50},
+      "urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-86-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56830",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-86-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56831"
+      },
+      "verify": "PASS"
+    },
+    {
+      "exam": "PBT-T2-0087",
+      "lesson_ids": {"nv": 56832, "doc": 56833},
+      "deck_ids": {"nghe": 30097, "viet": 30098, "doc": 30099},
+      "cards": {"nghe": 50, "viet": 4, "doc": 50},
+      "urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-87-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56832",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-87-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56833"
+      },
+      "verify": "PASS"
+    },
+    {
+      "exam": "PBT-T2-0088",
+      "lesson_ids": {"nv": 56834, "doc": 56835},
+      "deck_ids": {"nghe": 30100, "viet": 30101, "doc": 30102},
+      "cards": {"nghe": 50, "viet": 4, "doc": 50},
+      "urls": {
+        "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-88-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56834",
+        "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-88-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56835"
+      },
+      "verify": "PASS"
+    }
+  ],
+  "totals": {
+    "exams": 5,
+    "lessons": 10,
+    "decks": 15,
+    "cards": 520,
+    "listening_cards": 250,
+    "writing_cards": 20,
+    "reading_cards": 250
+  },
+  "errors": [],
+  "token_report": "skill/miwiz/automation/outputs/scheduled-runs/t2_20261217T0600VN-token-report.json"
+}

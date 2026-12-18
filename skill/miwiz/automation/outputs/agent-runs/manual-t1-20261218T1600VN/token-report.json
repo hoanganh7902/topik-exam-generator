@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "report_type": "token_usage",
+  "run_id": "manual-t1-20261218T1600VN",
+  "generated_at": "2026-12-18T16:16:12+07:00",
+  "usage_access": "unavailable",
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "cache_write_input_tokens": null,
+    "output_tokens": null,
+    "reasoning_output_tokens": null,
+    "total_tokens": null,
+    "cost": null
+  },
+  "events": [
+    {
+      "id": "agent-task:PBT-T1-0087:soan:nghe",
+      "at": "2026-12-18T15:43:49+0700",
+      "action": "agent-task",
+      "exam": "PBT-T1-0087",
+      "role": "soan",
+      "part": "nghe",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-dispatch:PBT-T1-0087:soan:nghe",
+      "at": "2026-12-18T15:43:49+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T1-0087",
+      "role": "soan",
+      "part": "nghe",
+      "status": "validated"
+    },
+    {
+      "id": "agent-task:PBT-T1-0087:soan:doc",
+      "at": "2026-12-18T15:52:40+0700",
+      "action": "agent-task",
+      "exam": "PBT-T1-0087",
+      "role": "soan",
+      "part": "doc",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-dispatch:PBT-T1-0087:soan:doc",
+      "at": "2026-12-18T15:52:40+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T1-0087",
+      "role": "soan",
+      "part": "doc",
+      "status": "validated"
+    },
+    {
+      "id": "agent-task:PBT-T1-0087:giai-mu:None",
+      "at": "2026-12-18T16:10:38+0700",
+      "action": "agent-task",
+      "exam": "PBT-T1-0087",
+      "role": "giai-mu",
+      "part": null,
+      "status": "prepared"
+    },
+    {
+      "id": "agent-task:PBT-T1-0087:duyet-A:None",
+      "at": "2026-12-18T16:10:38+0700",
+      "action": "agent-task",
+      "exam": "PBT-T1-0087",
+      "role": "duyet-A",
+      "part": null,
+      "status": "prepared"
+    },
+    {
+      "id": "agent-dispatch:PBT-T1-0087:giai-mu:None",
+      "at": "2026-12-18T16:10:38+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T1-0087",
+      "role": "giai-mu",
+      "part": null,
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T1-0087:duyet-A:None",
+      "at": "2026-12-18T16:10:38+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T1-0087",
+      "role": "duyet-A",
+      "part": null,
+      "status": "validated"
+    },
+    {
+      "id": "agent-task:PBT-T1-0087:sua-loi:None",
+      "at": "2026-12-18T16:07:45+0700",
+      "action": "agent-task",
+      "exam": "PBT-T1-0087",
+      "role": "sua-loi",
+      "part": null,
+      "status": "prepared"
+    },
+    {
+      "id": "agent-dispatch:PBT-T1-0087:sua-loi:None",
+      "at": "2026-12-18T16:07:45+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T1-0087",
+      "role": "sua-loi",
+      "part": null,
+      "status": "validated"
+    }
+  ],
+  "non_token_metrics": {
+    "agent_requests": 10,
+    "json_files_scanned": 9,
+    "bytes_scanned": 13335,
+    "current_files": [
+      "plan.json",
+      "tasks/PBT-T1-0087-duyet-A.json"
+    ],
+    "rules_changed": false
+  },
+  "usage_sources": [],
+  "missing": "Host chưa cung cấp usage token; không suy đoán."
+}

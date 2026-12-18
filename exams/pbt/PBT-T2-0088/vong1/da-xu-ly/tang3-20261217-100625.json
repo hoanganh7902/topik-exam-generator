@@ -1,0 +1,42 @@
+{
+ "da_kiem": [
+  3,
+  55,
+  73,
+  97,
+  98,
+  99
+ ],
+ "loi": [],
+ "quyet_dinh": [
+  {
+   "ma_muc": "D5",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Mục mềm. Không đếm lại nhãn: xét nghĩa, ① đảo ngày bằng nhau, ② đảo chiều nhiều/ít, ④ đảo ngày cao nhất. Ba nhiễu có lý do loại rõ; cùng J5 không tạo đáp án thứ hai. Không yêu cầu sửa nhãn chỉ để đủ số họ. (A)"
+  },
+  {
+   "ma_muc": "G3",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 사십 개 biểu thị 40 trong ngữ cảnh báo số liệu, phù hợp đồ thị. Với số hàng chục, số Hán Hàn có thể kết hợp đơn vị đếm 개; không thể áp tuyệt đối quy tắc chỉ dùng số thuần Hàn. Nguồn Kunsan giải thích hiện tượng theo độ lớn số và nêu 이십오 개 là cách dùng tự nhiên. Sửa 십 개 thành 열 개 đã đúng; không còn lỗi đọc số ở đây. / chấp nhận: 이십오 개 là 25, xuất hiện với 각각 cho thứ Ba và thứ Tư, khớp đồ thị ③. Nguồn Kunsan nêu trực tiếp cả 스물다섯 개 và 이십오 개 là cách dùng chấp nhận được; cảnh báo tự động đã khái quát quá chặt. / chấp nhận: 삼십오 개 là 35, đúng 25 cộng 열 개. Cùng ngữ cảnh số liệu hàng chục như 이십오 개, kết hợp Hán Hàn với 개 chấp nhận được, không có trộn hai hệ trong cùng một số; không tạo nghĩa số thứ hai khi nghe. (A)"
+  },
+  {
+   "ma_muc": "J1",
+   "cau": 3,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Đã đọc cặp 3↔3 với PBT-T2-0079 trong bao-cao-cung-y.md. Đề cũ: số chai nước bán trong ba ngày, 20–30–20, ngày cuối giảm bằng ngày đầu. Đề này: thu gom chai tái chế bốn ngày, 40–25–25–35, hai ngày giữa bằng nhau và ngày cuối tăng 10. Khác hành động, dữ kiện và quan hệ cần đối chiếu; chung loại đồ thị và tên tệp 3_3.png không phải cùng nội dung đáp án. Không kết luận cùng ý chỉ từ điểm 0.58. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 98,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 trong 모두의 소유 là của chung mọi người, không tự nó làm mệnh đề sai; điểm sai của ③ là suy quyền/kinh nghiệm chung thành nghĩa vụ 공개해야 한다, trái mở đầu văn bản. ① cũng có 만 và ② cũng mang nội dung sai thời điểm: không có dấu hiệu chỉ cần một từ tuyệt đối là tìm được ④. Chưa có bằng chứng lộ đáp án từ cách diễn đạt này. (A)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-17",
+  "ket_luan": "đạt"
+ }
+}

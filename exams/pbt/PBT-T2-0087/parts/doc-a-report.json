@@ -1,0 +1,738 @@
+{
+  "part": "doc-a",
+  "da_soan": {
+    "exam": "PBT-T2-0087",
+    "cau": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "so_cau": 25,
+    "diem": 50,
+    "file": "exams/pbt/PBT-T2-0087/parts/doc-a.md"
+  },
+  "checks": {
+    "thoi_diem": "2026-12-17T08:36:29.224614+07:00",
+    "doctor": "Native Python 3.9 runtime OK",
+    "nhom_da_kiem_truc_tiep": [
+      "55-56",
+      "57-58",
+      "59-62",
+      "63-66",
+      "67-69",
+      "70-72",
+      "73-74",
+      "75-76",
+      "77-78",
+      "79"
+    ],
+    "final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0087 doc-a --final",
+      "exit_code": 0,
+      "loi_cau_truc": 0,
+      "ghi_chu_cau_truc": 9,
+      "ngu_phap_CHAN": 0,
+      "ngu_phap_CANH_BAO": 0,
+      "sap_xep_loi_chac_chan": 0,
+      "j1_cap": 0,
+      "j1_so_de": 86,
+      "j1_de_chi_parts": 0
+    },
+    "dinh_dang": {
+      "so_thu_tu_lien_tuc": true,
+      "header_khop_khung": true,
+      "bon_phuong_an_mot_dong": true,
+      "hinh_code_fence_rieng": 6,
+      "voice": 0
+    },
+    "do_dai": [
+      {
+        "cau": 55,
+        "chu_Han_noi_dung": 12,
+        "do_dai_phuong_an": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "trung_binh_phuong_an": 3.0,
+        "dap_an": "④"
+      },
+      {
+        "cau": 56,
+        "chu_Han_noi_dung": 12,
+        "do_dai_phuong_an": [
+          4,
+          4,
+          5,
+          5
+        ],
+        "trung_binh_phuong_an": 4.5,
+        "dap_an": "②"
+      },
+      {
+        "cau": 57,
+        "chu_Han_noi_dung": 17,
+        "do_dai_phuong_an": [
+          5,
+          6,
+          6,
+          5
+        ],
+        "trung_binh_phuong_an": 5.5,
+        "dap_an": "②"
+      },
+      {
+        "cau": 58,
+        "chu_Han_noi_dung": 21,
+        "do_dai_phuong_an": [
+          5,
+          5,
+          5,
+          6
+        ],
+        "trung_binh_phuong_an": 5.25,
+        "dap_an": "④"
+      },
+      {
+        "cau": 59,
+        "chu_Han_noi_dung": 37,
+        "do_dai_phuong_an": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "trung_binh_phuong_an": 2.75,
+        "dap_an": "①"
+      },
+      {
+        "cau": 60,
+        "chu_Han_noi_dung": 40,
+        "do_dai_phuong_an": [
+          5,
+          5,
+          3,
+          3
+        ],
+        "trung_binh_phuong_an": 4.0,
+        "dap_an": "①"
+      },
+      {
+        "cau": 61,
+        "chu_Han_noi_dung": 51,
+        "do_dai_phuong_an": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "trung_binh_phuong_an": 3.5,
+        "dap_an": "①"
+      },
+      {
+        "cau": 62,
+        "chu_Han_noi_dung": 67,
+        "do_dai_phuong_an": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "trung_binh_phuong_an": 4.0,
+        "dap_an": "②"
+      },
+      {
+        "cau": 63,
+        "chu_Han_noi_dung": 45,
+        "do_dai_phuong_an": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "trung_binh_phuong_an": 16.0,
+        "dap_an": "③"
+      },
+      {
+        "cau": 64,
+        "chu_Han_noi_dung": 47,
+        "do_dai_phuong_an": [
+          15,
+          16,
+          15,
+          18
+        ],
+        "trung_binh_phuong_an": 16.0,
+        "dap_an": "④"
+      },
+      {
+        "cau": 65,
+        "chu_Han_noi_dung": 41,
+        "do_dai_phuong_an": [
+          18,
+          18,
+          19,
+          18
+        ],
+        "trung_binh_phuong_an": 18.25,
+        "dap_an": "④"
+      },
+      {
+        "cau": 66,
+        "chu_Han_noi_dung": 90,
+        "do_dai_phuong_an": [
+          18,
+          18,
+          21,
+          19
+        ],
+        "trung_binh_phuong_an": 19.0,
+        "dap_an": "③"
+      },
+      {
+        "cau": 67,
+        "chu_Han_noi_dung": 114,
+        "do_dai_phuong_an": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "trung_binh_phuong_an": 4.0,
+        "dap_an": "①"
+      },
+      {
+        "cau": 68,
+        "chu_Han_noi_dung": 116,
+        "do_dai_phuong_an": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "trung_binh_phuong_an": 4.0,
+        "dap_an": "③"
+      },
+      {
+        "cau": 69,
+        "chu_Han_noi_dung": 116,
+        "do_dai_phuong_an": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "trung_binh_phuong_an": 4.0,
+        "dap_an": "②"
+      },
+      {
+        "cau": 70,
+        "chu_Han_noi_dung": 123,
+        "do_dai_phuong_an": [
+          11,
+          10,
+          12,
+          12
+        ],
+        "trung_binh_phuong_an": 11.25,
+        "dap_an": "③"
+      },
+      {
+        "cau": 71,
+        "chu_Han_noi_dung": 129,
+        "do_dai_phuong_an": [
+          13,
+          15,
+          14,
+          12
+        ],
+        "trung_binh_phuong_an": 13.5,
+        "dap_an": "②"
+      },
+      {
+        "cau": 72,
+        "chu_Han_noi_dung": 115,
+        "do_dai_phuong_an": [
+          12,
+          11,
+          14,
+          12
+        ],
+        "trung_binh_phuong_an": 12.25,
+        "dap_an": "③"
+      },
+      {
+        "cau": 73,
+        "chu_Han_noi_dung": 141,
+        "do_dai_phuong_an": [
+          4,
+          4,
+          6,
+          3
+        ],
+        "trung_binh_phuong_an": 4.25,
+        "dap_an": "④"
+      },
+      {
+        "cau": 74,
+        "chu_Han_noi_dung": 0,
+        "do_dai_phuong_an": [
+          21,
+          20,
+          20,
+          20
+        ],
+        "trung_binh_phuong_an": 20.25,
+        "dap_an": "①"
+      },
+      {
+        "cau": 75,
+        "chu_Han_noi_dung": 172,
+        "do_dai_phuong_an": [
+          7,
+          7,
+          8,
+          7
+        ],
+        "trung_binh_phuong_an": 7.25,
+        "dap_an": "④"
+      },
+      {
+        "cau": 76,
+        "chu_Han_noi_dung": 0,
+        "do_dai_phuong_an": [
+          20,
+          19,
+          20,
+          21
+        ],
+        "trung_binh_phuong_an": 20.0,
+        "dap_an": "①"
+      },
+      {
+        "cau": 77,
+        "chu_Han_noi_dung": 293,
+        "do_dai_phuong_an": [
+          4,
+          5,
+          4,
+          3
+        ],
+        "trung_binh_phuong_an": 4.0,
+        "dap_an": "②"
+      },
+      {
+        "cau": 78,
+        "chu_Han_noi_dung": 0,
+        "do_dai_phuong_an": [
+          16,
+          19,
+          17,
+          18
+        ],
+        "trung_binh_phuong_an": 17.5,
+        "dap_an": "①"
+      },
+      {
+        "cau": 79,
+        "chu_Han_noi_dung": 12,
+        "do_dai_phuong_an": [
+          25,
+          27,
+          25,
+          24
+        ],
+        "trung_binh_phuong_an": 25.25,
+        "dap_an": "②"
+      }
+    ],
+    "do_dai_chung": {
+      "73-74": 141,
+      "75-76": 172,
+      "77-78": 293
+    },
+    "ghi_chu_do_dai": [
+      {
+        "cau": 64,
+        "ly_do": "47 chữ đúng biên dưới khung vừa (47–94); script phân loại <=47 là dễ. Đòn bẩy vừa là xác định bình đắt nhất rồi đếm hai bình nặng hơn, không đọc một ô."
+      },
+      {
+        "cau": 77,
+        "ly_do": "Khung gốc câu77 dễ, câu78 vừa; cả cặp yêu cầu 280–305 chữ, bản soạn293. Máy gom nhom_chung 23-24 trùng nhãn Nghe nên báo khó; giữ nguyên khung và độ dài gốc."
+      }
+    ],
+    "tu_ngoai_kho": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "phuong_phap": "Chọn đồng thời đúng tu_tieng_Han + id + nghĩa; chỉ đọc mục từ/nghĩa/cấp/link, không đọc ví dụ",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "낡다",
+          "id": "36846",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "물건이 오래되어 허름하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "cũ",
+              "giai_nghia": "Đồ vật lâu ngày sờn."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+          "cau": [
+            67,
+            77
+          ],
+          "xu_ly": "giữ trong đoạn"
+        },
+        {
+          "tu_tieng_Han": "단단히",
+          "id": "42162",
+          "nghia_id": "3",
+          "nghia_tieng_Han": "느슨하지 않고 튼튼하게.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "một cách chặt chẽ, một cách chặt khít",
+              "giai_nghia": "Một cách không lỏng lẻo mà rắn chắc."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42162",
+          "cau": [
+            67
+          ],
+          "xu_ly": "giữ trong đoạn"
+        },
+        {
+          "tu_tieng_Han": "튀어나오다",
+          "id": "82397",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "겉으로 툭 내밀어져 나오다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bắn ra, vọt ra, tuôn ra",
+              "giai_nghia": "Bị đẩy mạnh ra bên ngoài."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82397",
+          "cau": [
+            68
+          ],
+          "xu_ly": "giữ trong đoạn"
+        },
+        {
+          "tu_tieng_Han": "뒤집히다",
+          "id": "66946",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "위와 아래가 서로 바뀌다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "bị lật ngược",
+              "giai_nghia": "Phần trên và phần dưới được đổi cho nhau"
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66946",
+          "cau": [
+            69
+          ],
+          "xu_ly": "giữ trong đoạn"
+        },
+        {
+          "tu_tieng_Han": "모형",
+          "id": "56053",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "어떤 물체의 실제 모양을 본떠서 만든 것.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "mô hình",
+              "giai_nghia": "Cái làm theo hình dáng thực tế của vật thể nào đó."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56053",
+          "cau": [
+            70
+          ],
+          "xu_ly": "giữ: mô hình vật thể, không chọn nghĩa khuôn"
+        },
+        {
+          "tu_tieng_Han": "나란히",
+          "id": "16302",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "선이나 면이 서로 평행하게.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "song song",
+              "giai_nghia": "Đường thẳng hay mặt phẳng song hành với nhau."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302",
+          "cau": [
+            72
+          ],
+          "xu_ly": "giữ: hai ảnh đặt song song"
+        },
+        {
+          "tu_tieng_Han": "지점토",
+          "id": "76881",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "종이와 찰흙 등을 섞어 만든 공예 재료.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "đất sét, đất nặn",
+              "giai_nghia": "Chất liệu thủ công mỹ nghệ được tạo ra bằng cách trộn những thứ như giấy với đất sét. "
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=76881",
+          "cau": [
+            73
+          ],
+          "xu_ly": "giữ: vật liệu giấy trộn đất sét; thay 종이 점토 không có mục 점토 độc lập"
+        },
+        {
+          "tu_tieng_Han": "뜰",
+          "id": "15228",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "집에 딸려 있는 평평한 빈 땅.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sân trống",
+              "giai_nghia": "Khoảng đất trống bằng phẳng ở nhà."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15228",
+          "cau": [
+            75
+          ],
+          "xu_ly": "giữ trong đoạn"
+        },
+        {
+          "tu_tieng_Han": "맺히다",
+          "id": "55405",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "액체가 작은 방울을 지어 매달리다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "được đọng",
+              "giai_nghia": "Chất lỏng thành giọt nhỏ và đọng lại."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55405",
+          "cau": [
+            75
+          ],
+          "xu_ly": "giữ: nước đọng giọt, không chọn nghĩa kết quả/cảm xúc"
+        },
+        {
+          "tu_tieng_Han": "물방울",
+          "id": "56309",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "작고 동글동글한 물의 덩어리.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "giọt nước, hạt nước",
+              "giai_nghia": "Giọt nước nhỏ và tròn tròn."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56309",
+          "cau": [
+            75
+          ],
+          "xu_ly": "giữ trong đoạn; đã bỏ khỏi phương án 76"
+        },
+        {
+          "tu_tieng_Han": "초록",
+          "id": "80522",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "노란색과 파란색의 중간색으로, 짙은 풀과 같은 색.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "xanh lục, xanh lá cây",
+              "giai_nghia": "Màu giữa vàng và xanh, giống như màu cỏ đậm."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=80522",
+          "cau": [
+            75
+          ],
+          "xu_ly": "giữ: màu xanh lá; loại đồng âm 초록 80521 tóm tắt"
+        },
+        {
+          "tu_tieng_Han": "뚜껑",
+          "id": "54161",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "그릇이나 상자, 펜 등의 열린 윗부분을 덮거나 막는 물건.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "nắp, vung",
+              "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161",
+          "cau": [
+            77
+          ],
+          "xu_ly": "giữ: nắp vỏ máy"
+        },
+        {
+          "tu_tieng_Han": "뽀송하다",
+          "id": "601917",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "잘 말라서 물기가 없고 보드랍다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "khô ráo",
+              "giai_nghia": "Khô ráo nên không ẩm và mềm mại."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=601917",
+          "cau": [
+            60
+          ],
+          "xu_ly": "đã thay bằng 물기 없이; máy nêu gốc 뽀송 không có literal"
+        },
+        {
+          "tu_tieng_Han": "성터",
+          "id": "85267",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "성이 있었던 자리.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "nơi từng có thành quách",
+              "giai_nghia": "Chỗ đã từng có thành quách."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=85267",
+          "cau": [
+            66
+          ],
+          "xu_ly": "đã thay bằng 유적 thuộc kho, cả đoạn và phương án"
+        },
+        {
+          "tu_tieng_Han": "이곳",
+          "id": "71130",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "nơi này",
+              "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+          "cau": [
+            66
+          ],
+          "xu_ly": "đã thay bằng 거기 thuộc kho"
+        },
+        {
+          "tu_tieng_Han": "색칠",
+          "id": "63669",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "색깔이 나도록 칠을 함. 또는 그 칠.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự tô màu ",
+              "giai_nghia": "Việc tô cho lên màu. Hoặc sự bôi màu đó. "
+            }
+          ],
+          "trinh_do_KRDICT_tham_khao": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63669",
+          "cau": [
+            74
+          ],
+          "xu_ly": "đã thay bằng 색을 칠하는 것, sau đó rút gọn câu"
+        }
+      ],
+      "literal_khong_tim_thay": [
+        {
+          "tu": "뽀송",
+          "xu_ly": "Đối chiếu 뽀송하다601917 nghĩa1, rồi thay bằng vật liệu từ kho."
+        },
+        {
+          "tu": "점토",
+          "xu_ly": "Thay bằng 지점토76881 nghĩa1 đã xác minh."
+        }
+      ],
+      "tu_giu_chua_xac_minh": [],
+      "exact_TOPIK": false
+    },
+    "tu_giai_sap_xep": {
+      "67": "Duy nhất 다-가-라-나: giới thiệu móc -> tháo/đo -> theo kích thước/lắp -> thử cuối",
+      "68": "Duy nhất 나-라-가-다: vẽ đường -> cánh vượt đường -> sửa cánh -> như vậy hoàn thành thân rồi đuôi",
+      "69": "Duy nhất 다-라-가-나: nghiêng -> tìm khe/tấm -> tìm lắp ngược -> 그래서 sửa và hết nghiêng"
+    },
+    "tu_thu_phuong_an": "Đã thử cả4 từng câu; loại 그러므로 ở73 vì cũng có thể đúng, thay bằng 다시 말해; rút phương án74 về đúng khoảng trung bình cho phép.",
+    "da_dung": "Đã đọc toàn bảng; không dùng đáp án ngắn bị liệt kê từ2đề. 그 대신 thuộc mục ít dùng1; 자랑스럽다 không trong danh sách.",
+    "sha256": "e2e2b2dacbcebb6d16a740260d37a3bd6a95a6d56da5beb59a3686c052444442"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "55": "Mục đích đi ngân hàng rút tiền dùng ngày mai",
+    "56": "Mưa từ sáng gây đường trơn",
+    "57": "Lo em không biết đường nên đợi ở ga",
+    "58": "Gọi bạn ngay sau tin vui",
+    "59": "Bàn chải lông mềm làm sạch khe kính máy ảnh",
+    "60": "Gói hút ẩm đặt giữa quần áo",
+    "61": "Phí đóng giấy và bìa thành sách theo số tờ",
+    "62": "Đăng ký lưu giữ bưu thiếp, ghi nhận cả chữ mặt sau",
+    "63": "Lịch chăm sóc vườn trường và nơi cấp găng tay",
+    "64": "So sánh giá/khối lượng bốn bình nước dùng đi bộ",
+    "65": "Lớp làm nến: vật liệu do hội quán cấp và được mang thành phẩm về",
+    "66": "Trạm nghỉ miễn phí tại khu di tích, phải để xe đạp ngoài",
+    "67": "Thay móc áo trên tường: đo lỗ trước khi chọn móc mới",
+    "68": "Tạo hình cá bằng cánh hoa: sửa cánh thò ra trước thêm đuôi",
+    "69": "Lắp giá sách nghiêng: phát hiện và sửa tấm bị lắp ngược",
+    "70": "Thí nghiệm mô hình lỗ trên lá làm giảm lực gió",
+    "71": "So sánh độ nảy quả bóng cao su ở hai nhiệt độ, hồi phục khi ấm",
+    "72": "Thiết bị phát hiện chuyển động bằng so vị trí ở hai ảnh",
+    "73-74": "Lớp tạo hình bằng đất giấy thay đất phải nung khi thiếu thiết bị",
+    "75-76": "Ngắm sắc lá và giọt nước sau mưa, không rời mắt",
+    "77-78": "Người học sửa radio lần đầu tự sửa và đứng tên, tự hào",
+    "79": "Túi giành giải cao nhất cuộc thi sản phẩm vải"
+  },
+  "limitations": [
+    "Đây chỉ phần soạn55–79; chưa gộp hay kiểm chủ đề/phân bố chiến lược toàn đề/toàn lô.",
+    "Chưa giải mù độc lập, duyệt bản ngữ hay ĐẠT EVALS VÒNG1; tự thử đáp án không thay evals.",
+    "Phiên host khai báo GPT-6, không có bằng chứng xác nhận alias gpt-6.1-sol; không tự bịa inventory, preflight hoặc receipt. Điều phối cần xác minh trước công nhận vai/model.",
+    "Không cấp mã, agents, evals, media, upload, Telegram; chỉ hai file phần trong exams được ghi.",
+    "Không chạy b1_da_dung.py kiem riêng vì lời giao giới hạn lệnh kiểm vào runner part-check; đã đọc bảng và chạy J1 cuối.",
+    "Đề mục vật lý71 theo chủ đề được giao chỉ so phản ứng với nhiệt, khác bài Nghe45–46 về nguyên lý lực đàn hồi; cần người duyệt toàn đề xác nhận độ tách chủ đề.",
+    "Khoảng7ghi chú từ ngoài kho còn lại trong giới hạn từng nhóm, có dẫn chứng; cấp KRDICT chỉ tham khảo. Script không nêu 지점토 sau thay nhưng vẫn tra đầy đủ.",
+    "Runner có tệp kiểm trung gian tự sinh trong .runtime/part-checks, không chỉnh tay tệp chuẩn hoặc bản nháp tổng."
+  ]
+}

@@ -22,6 +22,20 @@ Hướng dẫn vận hành: [skill/SKILL.md](skill/SKILL.md). **Các quy tắc n
 
 Đề sau khi đạt evals vòng 1 đi thẳng sang tạo media; người dùng xem bản PDF cuối trong `ouput/` trước khi số hóa lên Miwiz.
 
+## Quy trình tiết kiệm token (2026-12-17/18)
+
+Chi phí chủ yếu là ngữ cảnh bị đọc lại ở mỗi lượt gọi, nên quy trình soạn, sửa và điều phối được rút lượt gọi và đầu vào, giữ nguyên các tầng kiểm. Chi tiết: [skill/soan-song-song.md](skill/soan-song-song.md), [skill/agents/dieu-phoi.md](skill/agents/dieu-phoi.md).
+
+| Công cụ | Việc |
+|---|---|
+| `skill/scripts/b4_giao_viec.py` + `skill/giao-viec-mau/` | Sinh lời giao việc soạn (T2 5 phần, T1 `nghe`/`doc`) từ `giao-viec/topic-plan.json`; cắt khung và gợi ý từ vựng theo phần |
+| `skill/scripts/b4_goi_doc.py` + `ban-do-muc.json` | Gộp tài liệu cần đọc thành `goi/<phần>/doc-het-*.md`, lược các mục không dành cho agent soạn |
+| `skill/scripts/b4_ap_dung_sua.py` (lệnh con runner `ap-dung-sua`) | Áp bản vá JSON vào `de-nhap.md`, chặn câu ngoài phiếu sửa, khôi phục khi lỗi |
+| `skill/scripts/b5_vong.py` (lệnh con runner `vong`) | Gộp các lệnh điều phối của một vòng evals |
+| `scheduled_runner.py quota`, `agent-task --tat-ca-phan` | Đếm KPI trong ngày (5 đề mỗi loại, mỗi phiên tối đa 2 đề); giao và kiểm cả lô agent một lệnh |
+
+Kết quả thử một phần (30 câu nghe T1) và tiêu chí chấp nhận: `outputs/thu-nghiem-t1-nghe/`, `outputs/tieu-chi-chap-nhan-giam-chi-phi.md`. Mức tiết kiệm token thật chưa đo (cần log gateway và bảng giá).
+
 ## Cấu trúc dự án
 
 | Đường dẫn | Nội dung |

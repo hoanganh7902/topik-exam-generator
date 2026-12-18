@@ -1,0 +1,492 @@
+{
+  "part": "doc",
+  "da_soan": {
+    "tu_cau": 31,
+    "den_cau": 70,
+    "so_cau": 40
+  },
+  "checks": {
+    "part_check_theo_khoang": [
+      {
+        "cau": "31-42",
+        "ket_qua": "exit 0; J1 0 cap"
+      },
+      {
+        "cau": "43-52",
+        "ket_qua": "exit 0; J1 0 cap"
+      },
+      {
+        "cau": "53-58",
+        "ket_qua": "exit 0; J1 0 cap"
+      },
+      {
+        "cau": "59-64",
+        "ket_qua": "exit 0; J1 0 cap"
+      },
+      {
+        "cau": "65-70",
+        "ket_qua": "Đã kiểm khoảng, sửa lỗi và xác nhận lại trong --final"
+      }
+    ],
+    "final": {
+      "lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T1-0081 doc --final",
+      "exit_code": 0,
+      "cau": 40,
+      "loi_cau_truc": 0,
+      "chan_ngu_phap": 0,
+      "canh_bao_ngu_phap_co_ngoai_le": 4,
+      "j1_cap_nghi_ngo": 0,
+      "so_de_doi_chieu": 80,
+      "dap_an_trung_tu_hai_de": 0
+    },
+    "tu_thu_dap_an": "Da thu tung phuong an; ly do loai tung nhieu ghi ngay sau cau. Thu tu 57: 나-가-다-라; 58: 나-가-라-다. Cau 59: can gioi thieu 물고기 truoc 그 물고기.",
+    "loai_cho_trong_dai": {
+      "cum_noi_dung": [
+        49,
+        55,
+        61
+      ],
+      "cung_goc_khac_duoi": [
+        53,
+        65,
+        69
+      ],
+      "lien_tu": [
+        51,
+        67
+      ]
+    },
+    "tu_vung": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "luu_y": "Grade KRDICT chi la tham khao so/trung/cao cap; khong suy thanh exact TOPIK 1-6.",
+      "bang_dan_chung": [
+        {
+          "tu_tieng_Han": "답",
+          "id": "14003",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "질문이나 문제가 요구하는 것을 밝혀 말함. 또는 그런 말.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sự giải đáp, lời giải, đáp án",
+              "giai_nghia": "Việc làm rõ điều mà câu hỏi hay vấn đề yêu cầu. Hoặc lời nói như thế."
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14003",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "체육",
+          "id": "89773",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "운동을 통해 몸을 튼튼하게 만드는 일. 또는 그런 목적으로 하는 운동.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "thể dục, thể dục thể thao",
+              "giai_nghia": "Việc làm cho cơ thể rắn chắc thông qua vận động. Hoặc sự vận động với mục đích đó."
+            }
+          ],
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89773",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "우리",
+          "id": "17182",
+          "nghia_id": "3",
+          "nghia_tieng_Han": "말하는 사람이 자기보다 높지 않은 사람에게 자기와 관련된 것을 친근하게 나타낼 때 쓰는 말.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "(của) chúng tôi",
+              "giai_nghia": "Khi nói vời người thấp hơn mình, từ người nói sử dụng để chỉ một sự thuộc về một đối tượng nào đó với thái độ  thân mật."
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17182",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "나머지",
+          "id": "59230",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "어떤 양을 채우고 남은 부분.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "phần còn lại, còn lại",
+              "giai_nghia": "Phần còn lại sau khi đong đầy lượng nào đó."
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59230",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "떨어지다",
+          "id": "89796",
+          "nghia_id": "11",
+          "nghia_tieng_Han": "달렸거나 붙었던 것이 갈라지거나 떼어지다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "sứt, rơi, tuột",
+              "giai_nghia": "Thứ vốn gắn vào hay dính vào bị tách ra hay rơi ra."
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89796",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "마르다",
+          "id": "64677",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "물기가 다 날아가서 없어지다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "khô",
+              "giai_nghia": "Hơi nước bay đi hết nên không còn nữa."
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64677",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "젖다",
+          "id": "64729",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "액체가 스며들어 축축해지다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "ẩm ướt ",
+              "giai_nghia": "Chất lỏng ngấm vào nên trở nên ướt. "
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64729",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "낮추다",
+          "id": "28405",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "아래에서 위까지의 길이를 짧게 하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "hạ thấp",
+              "giai_nghia": "Rút ngắn  độ dài từ dưới lên trên."
+            }
+          ],
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28405",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "문장",
+          "id": "57177",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "서술, 물음, 명령, 감탄 등의 형식을 통하여 하나의 완결된 뜻을 나타내는, 말과 글을 이루는 기본 단위.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "câu",
+              "giai_nghia": "Đơn vị cơ bản tạo thành lời nói và câu chữ, thể hiện ý nghĩa hoàn chỉnh thông qua dạng trần thuật, nghi vấn, mệnh lệnh, cảm thán..."
+            }
+          ],
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "향하다",
+          "id": "89810",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "어느 쪽을 정면이 되게 대하다.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "hướng về, nhìn về",
+              "giai_nghia": "Làm cho phía nào đó trở thành mặt chính diện."
+            }
+          ],
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89810",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "미리",
+          "id": "56292",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "어떤 일이 있기 전에 먼저.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "trước",
+              "giai_nghia": "Trước khi có việc nào đó."
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56292",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "실제로",
+          "id": "14112",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "거짓이나 상상이 아니고 현실적으로. 정말로.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "trong thực tế, trên thực tế ",
+              "giai_nghia": "Không phải giả dối hay tưởng tượng mà một cách hiện thực. Thật sự."
+            }
+          ],
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14112",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "달력",
+          "id": "60489",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "한 해의 달, 날, 요일, 절기, 행사일 등을 날짜에 따라 적어 놓은 것.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "lịch ",
+              "giai_nghia": "Cái ghi thứ, ngày, tháng, mùa, sự kiện trong một năm. "
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60489",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "메모지",
+          "id": "55527",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "메모를 하기 위한 종이. 또는 메모가 적힌 종이.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "giấy nhớ, giấy ghi chú",
+              "giai_nghia": "Giấy để ghi nhớ. Hoặc giấy viết nội dung cần ghi nhớ."
+            }
+          ],
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55527",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "종이",
+          "id": "75802",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "나무를 원료로 하여 얇게 만든, 글씨를 쓰고 그림을 그리고 인쇄를 하는 등 여러 가지 일에 쓰는 물건.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "giấy",
+              "giai_nghia": "Cái được làm mỏng từ nguyên liệu gỗ, dùng vào nhiều việc như viết chữ, vẽ tranh và in ấn..."
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802",
+          "trang_thai": "giu_trong_han_muc_cua_dang_cau"
+        },
+        {
+          "tu_tieng_Han": "교차로",
+          "id": "32426",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "여러 개의 도로가 서로 만나 엇갈리는 곳. 또는 서로 엇갈린 도로.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "đoạn đường giao nhau",
+              "giai_nghia": "Nơi một vài con đường gặp và cắt nhau. Hoặc con đường cắt nhau như vậy."
+            }
+          ],
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32426",
+          "trang_thai": "da_thay_bang_tu_trong_kho"
+        },
+        {
+          "tu_tieng_Han": "그곳",
+          "id": "17207",
+          "nghia_id": "2",
+          "nghia_tieng_Han": "앞에서 이미 이야기한 곳을 가리키는 말.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "nơi đó, chỗ đó",
+              "giai_nghia": "Từ chỉ nơi đã nói đến ở phía trước."
+            }
+          ],
+          "trinh_do_krdict": "초급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207",
+          "trang_thai": "da_thay_bang_tu_trong_kho"
+        },
+        {
+          "tu_tieng_Han": "단단히",
+          "id": "42162",
+          "nghia_id": "3",
+          "nghia_tieng_Han": "느슨하지 않고 튼튼하게.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "một cách chặt chẽ, một cách chặt khít",
+              "giai_nghia": "Một cách không lỏng lẻo mà rắn chắc."
+            }
+          ],
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42162",
+          "trang_thai": "da_thay_bang_tu_trong_kho"
+        },
+        {
+          "tu_tieng_Han": "던지기",
+          "id": "48651",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "원반, 포환, 창 등을 멀리 던져 그 거리를 재는 육상 경기.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "môn ném ",
+              "giai_nghia": "Môn điền kinh ném đĩa, tạ, lao... đi xa rồi đo cự li đó."
+            }
+          ],
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48651",
+          "trang_thai": "da_thay_bang_tu_trong_kho"
+        },
+        {
+          "tu_tieng_Han": "커튼",
+          "id": "72166",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "창이나 문을 가릴 수 있도록 그 위에 매달아 길게 늘어뜨린 천.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "rèm ",
+              "giai_nghia": "Miếng vải được treo dài từ trên xuống nhằm che cửa sổ hay cửa ra vào."
+            }
+          ],
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72166",
+          "trang_thai": "da_thay_bang_tu_trong_kho"
+        },
+        {
+          "tu_tieng_Han": "큰길",
+          "id": "72173",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "크고 넓은 길.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "đường to, đường lớn",
+              "giai_nghia": "Con đường lớn và rộng."
+            }
+          ],
+          "trinh_do_krdict": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72173",
+          "trang_thai": "da_thay_bang_tu_trong_kho"
+        },
+        {
+          "tu_tieng_Han": "쓸모",
+          "id": "66472",
+          "nghia_id": "1",
+          "nghia_tieng_Han": "쓸 만한 가치.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "công dụng, giá trị",
+              "giai_nghia": "Giá trị đáng dùng."
+            }
+          ],
+          "trinh_do_krdict": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66472",
+          "trang_thai": "da_thay_bang_tu_trong_kho"
+        }
+      ],
+      "chua_xac_minh": [
+        {
+          "tu": "윗글",
+          "ly_do": "Khong co muc tu dung nguyen dang trong kho KRDICT cuc bo. La tu trong cau lenh bat buoc cua design-guide; khong tu thay cau lenh."
+        },
+        {
+          "tu": "윗",
+          "ly_do": "Khong co muc tu nguyen dang; may tach tu 윗글 trong cau lenh bat buoc. Khong gan nghia dong am hoac tu 위 de gia xac minh."
+        }
+      ],
+      "nghia_can_luu_y": "던지기 48651 nghia 1 la mon nem dien kinh, khong du de xac minh chinh xac hoat dong cong dong 공 던지기; da bo. 마르다 dung 64677 nghia kho, khong dung dong am 51745 nghia cat vai; 우리 dung 17182, khong dung 70398 nghia chuong thu."
+    },
+    "ghi_chu_chu_de": [
+      {
+        "nhom": [
+          "43-45",
+          "61-62"
+        ],
+        "ly_do": "Trùng từ thị trường/bạn bè; một đoạn kể mua dưa, một đoạn làm bản đồ cho bạn, thông tin cần đọc và đáp án khác nhau."
+      },
+      {
+        "nhom": [
+          "43-45",
+          "63-64"
+        ],
+        "ly_do": "Cùng từ quán ăn; câu 44 kể công việc của em, nhóm 63-64 yêu cầu trả bát sau tiệc, mục đích và sự kiện khác nhau."
+      },
+      {
+        "nhom": [
+          "46-48",
+          "61-62"
+        ],
+        "ly_do": "Trùng từ làng/chuyển nhà/bạn; nhóm 46-48 hỏi ý chính về thẻ từ, đèn và bánh, nhóm 61-62 kể làm bản đồ."
+      }
+    ],
+    "doi_chieu_khung": "Đủ câu 31–70, tổng 100 điểm; ①②③④ mỗi đáp án 10 lần; điểm, mức khó và đáp án khớp khung."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31": "hoa van quan ao",
+    "32": "chu viet bang but",
+    "33": "luyen phat am",
+    "34": "treo ao",
+    "35": "chon giay",
+    "36": "rut tien ngan hang",
+    "37": "toc do di bo va chay",
+    "38": "bai thi kho",
+    "39": "dem tien",
+    "40": "bang gia rau dau",
+    "41": "lich the thao truong",
+    "42": "giat au phuc tai nha",
+    "43": "cat dua hau",
+    "44": "viec lam o quan an",
+    "45": "chuan bi do ngoai troi truoc mua",
+    "46": "hoc tu bang the",
+    "47": "den truoc nha giup nguoi qua duong",
+    "48": "thich banh nho",
+    "49-50": "giup ong xach gao",
+    "51-52": "la cay qua bon mua",
+    "53-54": "ghi ba viec lam tot",
+    "55-56": "lam kho giay bang bao",
+    "57": "doi vo co dong hep",
+    "58": "ha tuong cau de tre thay song",
+    "59-60": "tranh ca ben cua quan",
+    "61-62": "ve ban do loi di bo cho ban moi chuyen den",
+    "63-64": "quan an nhan lai bat sau tiec chung cu",
+    "65-66": "ghi nhan thung do",
+    "67-68": "mau ao tren anh va anh sang",
+    "69-70": "tai su dung lich lam giay ghi chu"
+  },
+  "ngoai_le_ngu_phap": [
+    {
+      "cau": 52,
+      "mau": "ᆫ지",
+      "ly_do": "Trong nguyen van cau lenh 무엇에 대한 내용인지 맞는 것을 고르십시오 cua design-guide; phai giu nguyen cau lenh."
+    },
+    {
+      "cau": 57,
+      "mau": "라",
+      "ly_do": "Ky hieu (라) va nhan 라 trong hoan vi sap xep, khong phai duoi cau ngu phap."
+    },
+    {
+      "cau": 58,
+      "mau": "라",
+      "ly_do": "Ky hieu (라) va nhan 라 trong hoan vi sap xep, khong phai duoi cau ngu phap."
+    },
+    {
+      "cau": 63,
+      "mau": "었+는지",
+      "ly_do": "Trong nguyen van cau lenh 왜 윗글을 썼는지 맞는 것을 고르십시오 cua design-guide; khong phai mau tu y them vao doan."
+    }
+  ],
+  "ngoai_le_da_dung": [],
+  "limitations": [
+    "Chi tu kiem phan soan; chua qua giai mu va duyet ban ngu doc lap.",
+    "Khong lam evals, media, upload, Telegram hay agent.",
+    "Hai dang 윗글 va 윗 chua co muc tu dung nguyen dang de xac minh trong KRDICT cuc bo; giu vi cau lenh chuan."
+  ]
+}

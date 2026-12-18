@@ -1,0 +1,100 @@
+{
+  "da_kiem": [
+    39,
+    62,
+    65
+  ],
+  "loi": [],
+  "quyet_dinh": [
+    {
+      "ma_muc": "J3",
+      "cau": 65,
+      "quyet_dinh": "chấp nhận",
+      "ly_do": "Chuỗi bị báo trùng là câu lệnh chuẩn “㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.”, không phải nội dung tình huống hoặc đoạn văn chép từ giáo trình. Mục 7 của quy tắc được cung cấp yêu cầu giữ nguyên văn câu lệnh. Riêng sự trùng câu lệnh này không đủ căn cứ kết luận sao chép nội dung; không cần diễn đạt lại."
+    }
+  ],
+  "ket_luan": "đạt",
+  "kiem_tra_chan": [
+    {
+      "cau": 39,
+      "phan_quyet": {
+        "A5": "Đạt: ngữ pháp, chính tả và cách viết trong văn bản cùng đáp án đúng không có lỗi rõ ràng.",
+        "B5": "Đạt: không phát hiện cấu trúc vượt trần cấp 1–2 rõ ràng trong phần được giao.",
+        "B7": "Đạt: giải bằng ngữ cảnh đời sống trong đoạn, không cần kiến thức chuyên môn hoặc văn hóa đặc thù.",
+        "C4": "Đạt: yêu cầu đọc hiểu nằm trong năng lực cấp 1–2.",
+        "F1": "Đạt: không có chủ đề cấm.",
+        "F2": "Đạt: không có tên người nổi tiếng, thương hiệu, tổ chức hoặc địa danh thật.",
+        "F3": "Đạt: không có thông tin cá nhân thật.",
+        "F4": "Đạt: không có định kiến; việc nhắc cha của người bạn ở đoạn 61–62 không gắn năng lực hoặc nghề nghiệp với giới.",
+        "F6": "Đạt: không giễu cợt văn hóa, quảng cáo hay khuyến khích hành vi nguy hiểm hoặc phân biệt.",
+        "F7": "Đạt: phù hợp mọi lứa tuổi và bối cảnh thi.",
+        "F8": "Không áp dụng: không có mô tả ảnh.",
+        "F9": "Không áp dụng: đây là câu Đọc, không có kịch bản voice.",
+        "G3": "Không áp dụng: không có số in cần đối chiếu với lời đọc.",
+        "G7": "Không áp dụng: đây là câu Đọc, không có âm thanh gây nghe nhầm.",
+        "H2": "Không áp dụng: không phải câu chọn tranh.",
+        "H4": "Không áp dụng: không có chi tiết ảnh cần vẽ.",
+        "H7": "Không áp dụng: không có hình hoặc mô tả hình.",
+        "A2": "Đạt: chỉ ④ 전등 giải quyết việc 책상 위가 어둡습니다; nồi, búp bê và dưa hấu không chiếu sáng bàn.",
+        "A4": "Đạt về tính sai xác định được: cả ba nhiễu đều không giải quyết việc thiếu ánh sáng; nhãn F1/F5 có chỗ gần nhau về cơ chế nhưng đây là mục mềm, không phải lỗi chặn.",
+        "A10": "Đạt: câu đầu nêu bàn tối, đủ căn cứ chọn vật chiếu sáng ở câu sau.",
+        "C1": "Đạt: đo khả năng chọn danh từ phù hợp ngữ cảnh sinh hoạt đơn giản.",
+        "D7": "Đạt: các câu 34–38 trong phần trích không cung cấp đáp án 전등 cho câu 39."
+      }
+    },
+    {
+      "cau": 62,
+      "phan_quyet": {
+        "A5": "Đạt: ngữ pháp, chính tả và cách viết trong văn bản cùng đáp án đúng không có lỗi rõ ràng.",
+        "B5": "Đạt: không phát hiện cấu trúc vượt trần cấp 1–2 rõ ràng trong phần được giao.",
+        "B7": "Đạt: giải bằng ngữ cảnh đời sống trong đoạn, không cần kiến thức chuyên môn hoặc văn hóa đặc thù.",
+        "C4": "Đạt: yêu cầu đọc hiểu nằm trong năng lực cấp 1–2.",
+        "F1": "Đạt: không có chủ đề cấm.",
+        "F2": "Đạt: không có tên người nổi tiếng, thương hiệu, tổ chức hoặc địa danh thật.",
+        "F3": "Đạt: không có thông tin cá nhân thật.",
+        "F4": "Đạt: không có định kiến; việc nhắc cha của người bạn ở đoạn 61–62 không gắn năng lực hoặc nghề nghiệp với giới.",
+        "F6": "Đạt: không giễu cợt văn hóa, quảng cáo hay khuyến khích hành vi nguy hiểm hoặc phân biệt.",
+        "F7": "Đạt: phù hợp mọi lứa tuổi và bối cảnh thi.",
+        "F8": "Không áp dụng: không có mô tả ảnh.",
+        "F9": "Không áp dụng: đây là câu Đọc, không có kịch bản voice.",
+        "G3": "Không áp dụng: không có số in cần đối chiếu với lời đọc.",
+        "G7": "Không áp dụng: đây là câu Đọc, không có âm thanh gây nghe nhầm.",
+        "H2": "Không áp dụng: không phải câu chọn tranh.",
+        "H4": "Không áp dụng: không có chi tiết ảnh cần vẽ.",
+        "H7": "Không áp dụng: không có hình hoặc mô tả hình.",
+        "A2": "Đạt: chỉ ① phù hợp. Người bạn đưa dụng cụ nối bút, qua đó chỉ cách dùng bút ngắn; ② nói luôn bỏ bút, trái với việc gom bút để dùng; ③ đảo người cho và đổi dụng cụ thành bút mới; ④ trái với 잡기 편했습니다.",
+        "A4": "Đạt: ba nhiễu sai lần lượt vì khái quát trái hành vi được kể, đảo vai và đổi vật, đảo tính chất dễ cầm thành khó cầm; các nhãn C6/C1/C3 phù hợp về nghĩa.",
+        "A10": "Đạt: 친구가 작은 도구를 주었습니다 cùng mô tả cách đặt bút vào dụng cụ đủ hỗ trợ 알려 주었습니다; không cần suy đoán người bạn học từ cha.",
+        "C1": "Đạt: đo nhận biết chi tiết đúng qua diễn đạt lại nội dung đoạn văn.",
+        "D7": "Đạt: câu 61 hỏi khả năng tiếp tục dùng bút, không khẳng định ai hướng dẫn cách dùng; vẫn phải đối chiếu đoạn để chọn câu 62."
+      }
+    },
+    {
+      "cau": 65,
+      "phan_quyet": {
+        "A5": "Đạt: 예를 들어 là hình thức đúng. 예가 들어 được đặt có chủ đích trong phương án sai và đã giải thích rõ, không phải lỗi ngữ pháp của văn bản hoặc đáp án đúng.",
+        "B5": "Đạt: không phát hiện cấu trúc vượt trần cấp 1–2 rõ ràng trong phần được giao.",
+        "B7": "Đạt: giải bằng ngữ cảnh đời sống trong đoạn, không cần kiến thức chuyên môn hoặc văn hóa đặc thù.",
+        "C4": "Đạt: yêu cầu đọc hiểu nằm trong năng lực cấp 1–2.",
+        "F1": "Đạt: không có chủ đề cấm.",
+        "F2": "Đạt: không có tên người nổi tiếng, thương hiệu, tổ chức hoặc địa danh thật.",
+        "F3": "Đạt: không có thông tin cá nhân thật.",
+        "F4": "Đạt: không có định kiến; việc nhắc cha của người bạn ở đoạn 61–62 không gắn năng lực hoặc nghề nghiệp với giới.",
+        "F6": "Đạt: không giễu cợt văn hóa, quảng cáo hay khuyến khích hành vi nguy hiểm hoặc phân biệt.",
+        "F7": "Đạt: phù hợp mọi lứa tuổi và bối cảnh thi.",
+        "F8": "Không áp dụng: không có mô tả ảnh.",
+        "F9": "Không áp dụng: đây là câu Đọc, không có kịch bản voice.",
+        "G3": "Không áp dụng: không có số in cần đối chiếu với lời đọc.",
+        "G7": "Không áp dụng: đây là câu Đọc, không có âm thanh gây nghe nhầm.",
+        "H2": "Không áp dụng: không phải câu chọn tranh.",
+        "H4": "Không áp dụng: không có chi tiết ảnh cần vẽ.",
+        "H7": "Không áp dụng: không có hình hoặc mô tả hình.",
+        "A2": "Đạt: chỉ ③ 예를 들어 nối được lời khuyên chung với ví dụ khăn vừa lau mặt. ① và ② cùng biểu thị đối lập nhưng không có ý đối lập ở đây; ④ không phải hình thức đúng của cụm dẫn ví dụ.",
+        "A4": "Đạt: ①/② sai vì quan hệ diễn ngôn, ④ sai vì hình thức cụm 예를 들어. Hai nhiễu đối lập trùng cơ chế là mục mềm; không tạo đáp án thứ hai.",
+        "A10": "Đạt: 젖은 수건 và 얼굴을 막 닦은 수건 thể hiện quan hệ loại chung–ví dụ ngay trong đoạn.",
+        "C1": "Đạt: đo nhận biết quan hệ liên kết giữa các câu để chọn cụm nối.",
+        "D7": "Đạt: câu 66 hỏi thời điểm cất khăn khi đã khô, không cho sẵn cụm nối hoặc khẳng định quan hệ ví dụ ở chỗ trống câu 65."
+      }
+    }
+  ]
+}

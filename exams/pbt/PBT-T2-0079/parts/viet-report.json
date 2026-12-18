@@ -1,0 +1,153 @@
+{
+  "part": "viet",
+  "ma_de": "PBT-T2-0079",
+  "updated_at": "2026-12-16T06:30:23.018495+07:00",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "diem": [
+    10,
+    10,
+    30,
+    50
+  ],
+  "draft_sha256": "9e7653503468e3506d9a2947e6bea8a9c794818d7187820d9503e4dfa85988e4",
+  "checks": {
+    "group_part_check": {
+      "51-51": "exit0: 0 lỗi, 0 ghi chú",
+      "52-52": "exit0: 0 lỗi, 0 ghi chú",
+      "53-53": "exit0: 0 lỗi, 0 ghi chú",
+      "54-54": "exit0: 0 lỗi, 0 ghi chú sau thay từ"
+    },
+    "final_structure": "0 lỗi, 0 ghi chú",
+    "grammar": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+    "j1": {
+      "pairs": 0,
+      "threshold": 0.45,
+      "comparison_exams": 78,
+      "parallel_exams_detected": 0
+    },
+    "morphology": {
+      "runtime": "/usr/bin/python3; Python 3.9.6; .runtime/topik-macos-py39/lib/kiwipiepy",
+      "scope": "Toàn văn viet.md: đề, chữ trong HÌNH, mẫu chuẩn, biến thể và mọi nhãn tiếng Hàn; không chỉ từ chuyên biệt.",
+      "keep_tags": [
+        "MAG",
+        "MM",
+        "NNG",
+        "NP",
+        "VA",
+        "VV",
+        "VX",
+        "XR"
+      ],
+      "method": "Kiwi.tokenize toàn nhóm, lọc từ nội dung theo KEEP của b5_check_structure; VV/VA/VX thêm 다; tra chính xác từng lemma trong vocab_final.tsv, không dùng suy đoán hay ghép từ để che từ ngoài kho; bỏ từ chức năng và số theo quy tắc dự án.",
+      "results": [
+        {
+          "cau": 51,
+          "sample_characters": null,
+          "content_tokens": 111,
+          "unique_content_lemmas": 55,
+          "level_token_counts": {
+            "1": 56,
+            "2": 21,
+            "5": 6,
+            "3": 28
+          },
+          "unknown": {}
+        },
+        {
+          "cau": 52,
+          "sample_characters": null,
+          "content_tokens": 96,
+          "unique_content_lemmas": 50,
+          "level_token_counts": {
+            "1": 37,
+            "2": 20,
+            "5": 7,
+            "3": 21,
+            "6": 6,
+            "4": 5
+          },
+          "unknown": {}
+        },
+        {
+          "cau": 53,
+          "sample_characters": 260,
+          "content_tokens": 107,
+          "unique_content_lemmas": 49,
+          "level_token_counts": {
+            "1": 43,
+            "3": 18,
+            "2": 23,
+            "5": 10,
+            "6": 9,
+            "4": 4
+          },
+          "unknown": {}
+        },
+        {
+          "cau": 54,
+          "sample_characters": 656,
+          "content_tokens": 230,
+          "unique_content_lemmas": 129,
+          "level_token_counts": {
+            "1": 123,
+            "3": 44,
+            "2": 47,
+            "4": 12,
+            "5": 3,
+            "6": 1
+          },
+          "unknown": {}
+        }
+      ],
+      "evidence": [
+        {
+          "tu_tieng_Han": "잡담",
+          "id": "73799",
+          "sense_id": "1",
+          "nghia_tieng_Han": "실속 없이 주고받는 말.",
+          "nghia_tieng_Viet": [
+            {
+              "tu_tuong_duong": "câu chuyện vu vơ, câu chuyện linh tinh",
+              "giai_nghia": "Lời nói qua lại không có nội dung chính."
+            }
+          ],
+          "grade_KRDICT": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73799",
+          "cau": 54,
+          "decision": "Đã thay bằng 공부와 관계없는 이야기 trong bài mẫu; bản cuối không còn từ ngoài kho.",
+          "exact_TOPIK_level": null
+        }
+      ],
+      "unverified_retained_words": [],
+      "warning": "Nhãn sơ/trung/cao của KRDICT không phải exact TOPIK1–6; số cấp token là phân loại kho dự án, không chứng nhận nghĩa đồng âm bằng từ điển."
+    },
+    "manual_context": {
+      "51": "Thử mẫu và hai biến thể mỗi chỗ: đều khớp lời nhờ hỗ trợ và hỏi tham dự; không tự thêm thời gian ngoài thư.",
+      "52": "Thử mẫu và hai biến thể: phân biệt dự đoán cấu trúc qua mục lục với kiểm chứng chi tiết qua thân bài.",
+      "53": "Đủ sáu giá trị, 36=3×12, mức tăng từng năm 3/4/5/4/8; chỉ nêu hai nguyên nhân đã in trong tài liệu.",
+      "54": "Đủ ba gợi ý, lợi ích có cơ chế; ba vấn đề tương ứng các biện pháp; mẫu văn xuôi bốn đoạn, không chép đề.",
+      "format": "4 khối VIẾT; HÌNH51 loạiD và HÌNH53 loạiE có fence riêng; không VOICE/phương án/Nhiễu; khung không gán độ khó/đáp án trắc nghiệm cho Viết.",
+      "rubric": "Theo PBT-standard mục5, không chép barem vào từng câu: 51/52 mỗi chỗ5; 53=7+7+16; 54=12+12+26; mứcA–F giữ nguyên nguồn."
+    },
+    "final_exit_code": 0
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Thư mời hỗ trợ phân loại tài liệu ảnh theo ngày chụp",
+    "52": "Hiệu quả và giới hạn xem mục lục trước khi đọc",
+    "53": "Đồ thị ĐƯỜNG số lượt thuê xe đạp công cộng 2021–2026, hai nguyên nhân",
+    "54": "Lợi ích, hạn chế và cách học hiệu quả cùng bạn"
+  },
+  "limitations": [
+    "Chỉ soạn phần Viết; chưa gộp bản nháp toàn đề, chưa giải mù/duyệt bản ngữ/evals vòng1; không tuyên bố V1 PASS.",
+    "Chưa tạo hoặc kiểm trực quan media/PDF, chưa upload Miwiz, không gửi Telegram và không gọi tác nhân.",
+    "Kiểm J1 ở ngưỡng0.45 không bảo đảm không trùng ý dưới ngưỡng; cần kiểm chủ đề toàn đề sau gộp. Bốn chủ đề bám đúng phân công, tránh chủ đề phần khác đã liệt kê.",
+    "Đã đọc da-dung.md (không có mục Viết51–54); không gọi riêng b1_da_dung kiem vì tạo scratch tạm ngoài hai file bàn giao; kiểm J1 qua runner đã hoàn thành.",
+    "Chưa kiểm độc lập tính đa dạng so với đề liền trước vì lời giao cấm đọc đề cũ; J1 được chạy bằng runner quy định."
+  ]
+}

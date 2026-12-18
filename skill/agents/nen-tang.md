@@ -8,7 +8,7 @@ ban đầu để thử, không chứng nhận chất lượng model tương đư
 
 | Vai | Claude Code | Codex |
 |---|---|---|
-| Điều phối | Opus | gpt-6.1-sol, high |
+| Điều phối | Sonnet (từ 2026-12-17, vai không phán đoán nội dung; trước là Opus) | gpt-6.1-sol, high |
 | Soạn, sửa | Sonnet | gpt-6.1-sol, high |
 | Giải mù | Sonnet, phiên riêng | gpt-5.6-sol, high, phiên riêng |
 | Duyệt A | Opus, phiên riêng | gpt-6.1-sol, high, phiên riêng |

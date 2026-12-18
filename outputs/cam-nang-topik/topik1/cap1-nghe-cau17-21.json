@@ -1,0 +1,128 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn nội dung giống (Nghe 17–21) · TOPIK I cấp 1",
+  "nhan": "CẨM NANG TOPIK I · CẤP 1 · NGHE",
+  "ten": "Câu 17–21: Chọn nội dung giống",
+  "thong_ke": "<b>5 câu</b> · <b>15 điểm</b> · mỗi câu nghe <b>2 lần</b>"
+ },
+ "khoi": [
+  {"loai": "meo", "chu": "<b>💡 Cách dùng:</b> Đọc bản đồ, học bảng cặp từ hay bị đổi, làm 2 câu mẫu rồi mới luyện đề."},
+  {"loai": "h3", "chu": "🧭 Bản đồ bài học"},
+  {"loai": "bang", "cot": ["Công cụ", "Công thức"], "rong": [32, 68], "dong": [
+   ["Đọc trước phương án", "Gạch chủ ngữ, số, giờ, nơi, phủ định trong 4 câu"],
+   ["Đánh dấu khi nghe", "Mỗi phương án ✓ hoặc ✗ theo thứ tự hội thoại"],
+   ["Từ vựng", "Cặp từ trái nghĩa và từ chỉ số, giờ hay bị đổi"],
+   ["Ngữ pháp cấp 1", "-을까요? · -지만 · 안 / 못 · -으러 · -았/었-"],
+   ["Bẫy phương án", "Đảo chủ thể · gán sai người · trái nội dung · không được nhắc · đổi số · tuyệt đối hóa"],
+   ["Luyện 10 phút", "Đọc phương án → nghe → chép câu chứa đáp án"]
+  ]},
+  {"loai": "h3", "chu": "🎯 Mục tiêu cấp 1"},
+  {"loai": "bang", "cot": ["", "Con số"], "rong": [32, 68], "dong": [
+   ["Điểm nhóm này", "Câu 17–21: mỗi câu 3 điểm · cộng <b>15 điểm</b>"],
+   ["Cấp 1 cần", "80/200 tổng. Chia đều hai phần: Nghe khoảng 40 điểm"],
+   ["Vị trí của nhóm", "Cấp 1 không cần chắc nhóm này. Vùng nên chắc là câu 1–16 (55 điểm)"],
+   ["Lấy thêm điểm", "Mỗi câu đúng ở đây bù một câu sai ở 1–16"],
+   ["Năng lực cần có", "Hiểu hội thoại đơn giản về chủ đề quen thuộc"]
+  ]},
+  {"loai": "tranh", "chu": "<b>Không để trống:</b> điểm chỉ tính câu đúng. Câu chưa chắc vẫn chọn một phương án rồi chuyển sang câu sau."},
+  {"loai": "h3", "chu": "📋 Dạng câu trong đề"},
+  {"loai": "bang", "cot": ["", "Trong đề"], "rong": [32, 68], "dong": [
+   ["Câu lệnh", "다음을 듣고 &lt;보기&gt;와 같이 대화 내용과 같은 것을 고르십시오."],
+   ["Hội thoại", "3–4 lượt giữa một người nam và một người nữ"],
+   ["Độ dài", "49–101 chữ Hàn"],
+   ["Số lần nghe", "2 lần"],
+   ["Phương án", "4 câu hoàn chỉnh, mỗi câu khoảng 11–17 chữ, chủ ngữ 남자는 / 여자는 / 두 사람은"],
+   ["Đáp án", "Đúng một câu khớp một chi tiết"]
+  ]},
+  {"loai": "h3", "chu": "🔑 Công thức 3 bước"},
+  {"loai": "bang", "cot": ["Bước", "Đọc, nghe gì", "Làm gì"], "rong": [12, 38, 50], "dong": [
+   ["1", "Trước khi nghe: 4 phương án", "Gạch chủ ngữ, số, giờ, nơi, 안 / 못 trong từng câu"],
+   ["2", "Lúc nghe: chi tiết đã gạch", "Đánh ✓ hoặc ✗ cho từng phương án khi nghe tới chi tiết đó"],
+   ["3", "Lần nghe 2: phương án còn lại", "Kiểm ai nói câu đó và có 안 / 못 không. Đáp án đúng hay nói lại bằng từ khác"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Thời gian đọc trước:</b> 4 phương án của một câu dài khoảng 45–65 chữ. Đọc ngay khi xong câu trước, không chờ hết lần nghe 2 nếu đã chắc."},
+  {"loai": "h3", "chu": "📚 Từ vựng: cặp từ hay bị đổi trong phương án"},
+  {"loai": "bang", "cot": ["Cặp từ", "Nghĩa", "Phương án bẫy đổi thế nào"], "rong": [26, 30, 44], "dong": [
+   ["<b>오전 / 오후</b>", "buổi sáng / buổi chiều", "Giữ giờ, đổi buổi"],
+   ["<b>어제 / 내일</b>", "hôm qua / ngày mai", "Đổi thời điểm"],
+   ["<b>사다 / 팔다</b>", "mua / bán", "Đổi vai người mua, người bán"],
+   ["<b>주다 / 받다</b>", "cho / nhận", "Đổi chiều đưa đồ vật"],
+   ["<b>가다 / 오다</b>", "đi / đến", "Đổi hướng"],
+   ["<b>혼자 / 같이</b>", "một mình / cùng nhau", "Đổi số người"],
+   ["<b>먼저 / 나중</b>", "trước / sau", "Đổi thứ tự"],
+   ["<b>싸다 / 비싸다</b>", "rẻ / đắt", "Đổi đánh giá giá tiền"],
+   ["<b>있다 / 없다</b>", "có / không có", "Đổi có thành không"],
+   ["<b>출발 / 도착</b>", "khởi hành / đến nơi", "Đổi lúc đi thành lúc đến"],
+   ["<b>시 / 분 / 원 / 명</b>", "giờ / phút / won / người", "Giữ đơn vị, đổi con số"]
+  ]},
+  {"loai": "h3", "chu": "📐 Ngữ pháp cấp 1 cần nghe ra"},
+  {"loai": "bang", "cot": ["Ngữ pháp", "Nghĩa", "Dùng khi", "Ví dụ"], "rong": [18, 17, 33, 32], "dong": [
+   ["<b>-을까요?</b>", "nhé?", "Dùng khi rủ, đề nghị. Lượt sau mới cho biết nhận lời hay từ chối", "같이 볼까요?"],
+   ["<b>-지만</b>", "nhưng", "Dùng khi vế sau trái với vế trước. Chi tiết đúng thường nằm ở vế sau", "비싸지만 좋아요."],
+   ["<b>안 / 못</b>", "không / không thể", "안 là không làm, 못 là muốn mà không làm được. Bỏ hoặc thêm hai từ này là bẫy trái nội dung", "내일은 못 가요."],
+   ["<b>-으러</b>", "để (đi, đến)", "Dùng với 가다, 오다 để nói mục đích. Phương án đúng hay dùng dạng này để nói lại", "선물을 사러 왔어요."],
+   ["<b>-았/었-</b>", "đã", "Dùng cho việc đã xong. Phương án đổi thì là bẫy", "어제 만났어요."]
+  ]},
+  {"loai": "h3", "chu": "⚠️ Bẫy hay gặp"},
+  {"loai": "bang", "cot": ["Bẫy", "Nghe", "Phương án bẫy", "Vì sao sai"], "rong": [20, 28, 28, 24], "dong": [
+   ["Đảo chủ thể", "여자: 저는 커피를 마셔요.", "<s style=\"color:#A32D2D\">남자는 커피를 마십니다.</s>", "Người nữ uống, không phải người nam"],
+   ["Gán sai người", "수미 씨가 노래를 잘해요.", "<s style=\"color:#A32D2D\">여자는 노래를 잘합니다.</s>", "Người hát giỏi là 수미"],
+   ["Trái nội dung", "내일은 시간이 없어요.", "<s style=\"color:#A32D2D\">여자는 내일 시간이 있습니다.</s>", "없다 đổi thành 있다"],
+   ["Không được nhắc", "주말에 등산을 했어요.", "<s style=\"color:#A32D2D\">여자는 산에서 사진을 찍었습니다.</s>", "Hội thoại không nói việc chụp ảnh"],
+   ["Đổi số", "세 시에 만나요.", "<s style=\"color:#A32D2D\">두 사람은 네 시에 만납니다.</s>", "3 giờ đổi thành 4 giờ"],
+   ["Tuyệt đối hóa", "주말에 운동을 해요.", "<s style=\"color:#A32D2D\">남자는 매일 운동을 합니다.</s>", "Cuối tuần đổi thành mỗi ngày"]
+  ]},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 1: chi tiết nói thẳng"},
+  {"loai": "hoithoai", "luot": [
+   ["남자", "수미 씨, 내일 같이 영화를 볼까요?"],
+   ["여자", "미안해요. 내일은 아르바이트를 해요. 토요일은 어때요?"],
+   ["남자", "좋아요. 그럼 토요일 오후 세 시에 극장 앞에서 만나요."]
+  ], "pa": [
+   "① 여자는 내일 영화를 봅니다.",
+   "② 남자는 토요일에 아르바이트를 합니다.",
+   "③ 두 사람은 오후 네 시에 만납니다.",
+   "④ 두 사람은 극장 앞에서 만납니다."
+  ]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Gạch: ① 여자 + 내일 · ② 남자 + 토요일 · ③ 네 시 · ④ 극장 앞"],
+   ["2", "Nghe: 내일 người nữ đi làm thêm · gặp lúc 3 giờ chiều thứ Bảy trước rạp"],
+   ["3", "Chỉ ④ khớp"],
+   ["① sai", "Ngày mai người nữ đi làm thêm, không xem phim (trái nội dung)"],
+   ["② sai", "Người làm thêm là người nữ, vào ngày mai (gán sai người)"],
+   ["③ sai", "Gặp lúc 3 giờ, không phải 4 giờ (đổi số)"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ④</b> 두 사람은 극장 앞에서 만납니다."},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 2: đáp án nói lại bằng từ khác"},
+  {"loai": "hoithoai", "luot": [
+   ["여자", "어서 오세요. 무엇을 찾으세요?"],
+   ["남자", "어머니 생신 선물을 사고 싶어요. 이 가방은 얼마예요?"],
+   ["여자", "오만 원이에요. 이 가방은 가볍고 예뻐요."],
+   ["남자", "조금 비싸요. 그럼 저 모자를 주세요."]
+  ], "pa": [
+   "① 남자는 가방을 샀습니다.",
+   "② 남자는 어머니 선물을 사러 왔습니다.",
+   "③ 가방은 사만 원입니다.",
+   "④ 여자는 모자를 삽니다."
+  ]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Gạch: ① 가방 + 샀습니다 · ② 선물 + 사러 · ③ 사만 원 · ④ 여자 + 모자"],
+   ["2", "Nghe: mua quà sinh nhật mẹ · túi 50.000 won, đắt · mua mũ"],
+   ["3", "② nói lại 생신 선물을 사고 싶어요 bằng -으러 왔습니다"],
+   ["① sai", "Thấy túi đắt nên mua mũ (trái nội dung)"],
+   ["③ sai", "Túi giá 50.000 won (đổi số)"],
+   ["④ sai", "Người mua mũ là người nam (đảo chủ thể)"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ②</b> 남자는 어머니 선물을 사러 왔습니다."},
+  {"loai": "h3", "chu": "🗓️ Luyện mỗi ngày: 10 phút"},
+  {"loai": "bang", "cot": ["Bước", "Làm gì"], "rong": [12, 88], "dong": [
+   ["1", "Đọc 4 phương án của 1–2 câu trong nhóm 17–21, gạch chi tiết"],
+   ["2", "Nghe 2 lần, đánh ✓ / ✗ từng phương án"],
+   ["3", "Mở script, tô câu chứa đáp án và câu chứa bẫy"],
+   ["4", "Ghi loại bẫy đã mắc vào sổ lỗi (đảo chủ thể, đổi số...)"],
+   ["5", "Ôn lại sổ lỗi sau 1 ngày và sau 1 tuần"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Lộ trình cấp 1:</b> dạng này nằm ở tuần 5, sau khi đã luyện câu 1–16. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK I trên Miwiz."},
+  {"loai": "p", "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"},
+  {"loai": "meo", "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK I · Cấp 1 · Câu 17–21 (đề xuất 20 thẻ, chưa tạo)."}
+ ]
+}

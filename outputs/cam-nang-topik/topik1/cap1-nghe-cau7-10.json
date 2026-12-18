@@ -1,0 +1,120 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn nơi chốn (Nghe 7–10) · TOPIK I cấp 1",
+  "nhan": "CẨM NANG TOPIK I · CẤP 1 · NGHE",
+  "ten": "Câu 7–10: Chọn nơi chốn",
+  "thong_ke": "<b>4 câu</b> · <b>13 điểm</b> · mỗi câu nghe <b>2 lần</b>"
+ },
+ "khoi": [
+  {"loai": "meo", "chu": "<b>💡 Cách dùng:</b> Đọc bản đồ, học bảng nơi chốn và từ khóa, làm 2 câu mẫu rồi mới luyện đề."},
+  {"loai": "h3", "chu": "🧭 Bản đồ bài học"},
+  {"loai": "bang", "cot": ["Công cụ", "Công thức"], "rong": [32, 68], "dong": [
+   ["Câu hỏi cố định", "여기는 어디입니까? → hai người đang nói ở đâu"],
+   ["Hai từ khóa", "Đồ vật + động từ → một nơi"],
+   ["Từ vựng", "16 nơi chốn cấp 1 và từ khóa của từng nơi"],
+   ["Ngữ pháp cấp 1", "-으세요 · -을까요? · -고 싶어요 · 에서 / 에"],
+   ["Bẫy phương án", "Nơi cùng nhóm · từ phụ · nơi sẽ đi · từ gần âm"],
+   ["Luyện 10 phút", "Nghe → gạch 2 từ khóa → nói tên nơi → nghe lại"]
+  ]},
+  {"loai": "h3", "chu": "🎯 Mục tiêu cấp 1"},
+  {"loai": "bang", "cot": ["", "Con số"], "rong": [32, 68], "dong": [
+   ["Điểm nhóm này", "Câu 7, 8, 9: 3 điểm · câu 10: 4 điểm · cộng <b>13 điểm</b>"],
+   ["Cấp 1 cần", "80/200 tổng. Chia đều hai phần: Nghe khoảng 40 điểm"],
+   ["Nhóm này đóng góp", "13 trên 40 điểm Nghe cần có. Câu 1–16 cộng 55 điểm, là vùng nên chắc"],
+   ["Năng lực cần có", "Hiểu hội thoại đơn giản về chủ đề quen thuộc"]
+  ]},
+  {"loai": "h3", "chu": "📋 Dạng câu trong đề"},
+  {"loai": "bang", "cot": ["", "Trong đề"], "rong": [32, 68], "dong": [
+   ["Câu lệnh", "여기는 어디입니까? &lt;보기&gt;와 같이 알맞은 것을 고르십시오."],
+   ["Hội thoại", "2 lượt, nghe cả hai lượt (không có chỗ trống)"],
+   ["Độ dài", "19–27 chữ Hàn"],
+   ["Số lần nghe", "2 lần"],
+   ["Phương án", "4 danh từ chỉ nơi chốn, in trên đề"],
+   ["Vai hay gặp", "Khách và nhân viên, bạn bè, người hỏi đường"]
+  ]},
+  {"loai": "h3", "chu": "🔑 Công thức 3 bước"},
+  {"loai": "bang", "cot": ["Bước", "Nghe gì", "Làm gì"], "rong": [12, 38, 50], "dong": [
+   ["1", "Ai nói với ai", "Khách và nhân viên → nơi làm dịch vụ. Hai bạn → nơi đang cùng ở"],
+   ["2", "Đồ vật và động từ", "Gạch 2 từ khóa: 책 + 사다, 책 + 빌리다, 우표 + 보내다"],
+   ["3", "Nơi đang đứng", "Ghép 2 từ khóa thành một nơi. Loại nơi chỉ được nhắc tới"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Hai lần nghe:</b> lần 1 gạch đồ vật · lần 2 gạch động từ. Cùng một đồ vật, động từ khác thì nơi khác."},
+  {"loai": "h3", "chu": "📚 Từ vựng: nơi chốn hay gặp"},
+  {"loai": "bang", "cot": ["Nơi", "Nghĩa", "Từ khóa hay nghe"], "rong": [20, 30, 50], "dong": [
+   ["<b>식당</b>", "quán ăn, nhà ăn", "메뉴, 인분, 맵다"],
+   ["<b>시장</b>", "chợ", "과일, 싸다, 얼마예요"],
+   ["<b>백화점</b>", "trung tâm thương mại", "층, 옷, 구두"],
+   ["<b>편의점</b>", "cửa hàng tiện lợi", "라면, 음료수"],
+   ["<b>서점</b>", "hiệu sách", "책, 사전, 사다"],
+   ["<b>도서관</b>", "thư viện", "책, 빌리다, 학생증"],
+   ["<b>은행</b>", "ngân hàng", "돈, 바꾸다, 찾다"],
+   ["<b>우체국</b>", "bưu điện", "우표, 편지, 보내다"],
+   ["<b>병원</b>", "bệnh viện", "아프다, 의사, 감기"],
+   ["<b>약국</b>", "hiệu thuốc", "약, 하루에 세 번"],
+   ["<b>공항</b>", "sân bay", "비행기, 여권, 출발"],
+   ["<b>여행사</b>", "công ty du lịch", "여행, 비행기 표, 제주도"],
+   ["<b>호텔</b>", "khách sạn", "방, 열쇠, 손님"],
+   ["<b>미용실</b>", "tiệm làm tóc", "머리, 길다"],
+   ["<b>영화관</b>", "rạp chiếu phim", "영화, 표, 몇 시"],
+   ["<b>정류장</b>", "trạm xe buýt", "버스, 기다리다, 타다"]
+  ]},
+  {"loai": "h3", "chu": "📐 Ngữ pháp cấp 1 cần nghe ra"},
+  {"loai": "bang", "cot": ["Ngữ pháp", "Nghĩa", "Dùng khi", "Ví dụ"], "rong": [18, 17, 33, 32], "dong": [
+   ["<b>-으세요</b>", "hãy, mời", "Nhân viên mời, chỉ dẫn khách. Không dùng khi khách nói về việc của mình", "이쪽으로 오세요."],
+   ["<b>-을까요?</b>", "nhé?, được không?", "Nhân viên hỏi khách muốn gì. Không dùng để kể việc đã xong", "뭘 드릴까요?"],
+   ["<b>-고 싶어요</b>", "muốn", "Khách nói việc muốn làm. Việc đó chỉ ra nơi", "돈을 바꾸고 싶어요."],
+   ["<b>에서</b>", "ở, tại", "Gắn sau nơi đang làm việc gì. Không dùng cho nơi sẽ đến", "여기에서 기다리세요."],
+   ["<b>에</b>", "đến, ở", "Gắn sau nơi sẽ đến. Nơi sẽ đến không phải nơi đang nói", "내일 병원에 가요."]
+  ]},
+  {"loai": "h3", "chu": "⚠️ Bẫy hay gặp"},
+  {"loai": "bang", "cot": ["Bẫy", "Nghe", "Phương án bẫy", "Vì sao sai"], "rong": [22, 26, 20, 32], "dong": [
+   ["Nơi cùng nhóm", "이 책을 빌리고 싶어요.", "<s style=\"color:#A32D2D\">서점</s>", "Có sách nhưng 빌리다 là ở thư viện"],
+   ["Từ phụ", "학생증 주세요.", "<s style=\"color:#A32D2D\">교실</s>", "학생증 chỉ là giấy tờ, việc chính là mượn sách"],
+   ["Nơi sẽ đi", "내일 병원에 가요.", "<s style=\"color:#A32D2D\">병원</s>", "Nơi sẽ đến, không phải nơi đang nói"],
+   ["Gần âm", "과일이 싸요. 시장에 자주 와요.", "<s style=\"color:#A32D2D\">시청</s>", "시청 nghe gần 시장"]
+  ]},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 1: một từ khóa rõ"},
+  {"loai": "hoithoai", "luot": [["남자", "저, 한국어 사전을 사고 싶어요. 어디에 있어요?"], ["여자", "저기 창문 옆에 있어요."]], "pa": [
+   "① 시장",
+   "② 서점",
+   "③ 도서관",
+   "④ 교실"
+  ]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Khách hỏi, người làm ở đó chỉ chỗ"],
+   ["2", "Từ khóa: <b>사전</b> + <b>사다</b>"],
+   ["3", "Nơi mua sách → 서점"],
+   ["① sai", "Nơi mua bán, nhưng không phải nơi mua sách (nơi cùng nhóm)"],
+   ["③ sai", "Có sách nhưng chỉ mượn, không mua (nơi cùng nhóm)"],
+   ["④ sai", "Học tiếng Hàn gợi tới lớp học, nhưng không ai mua sách ở đó (từ phụ)"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ②</b> 서점"},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 2: ghép hai chi tiết"},
+  {"loai": "hoithoai", "luot": [["여자", "이 책을 빌리고 싶어요."], ["남자", "학생증 주세요. 금요일까지 가지고 오세요."]], "pa": [
+   "① 서점",
+   "② 교실",
+   "③ 은행",
+   "④ 도서관"
+  ]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Người mượn và người làm ở đó"],
+   ["2", "Từ khóa: <b>책</b> + <b>빌리다</b>, thêm 학생증 và hạn trả 금요일까지"],
+   ["3", "Mượn sách, có hạn trả → 도서관"],
+   ["① sai", "Có sách nhưng là nơi mua (nơi cùng nhóm)"],
+   ["② sai", "학생증 gợi tới trường, nhưng là từ phụ"],
+   ["③ sai", "빌리다 cũng dùng khi vay tiền, nhưng thứ được mượn là 책 (từ phụ)"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ④</b> 도서관"},
+  {"loai": "h3", "chu": "🗓️ Luyện mỗi ngày: 10 phút"},
+  {"loai": "bang", "cot": ["Bước", "Làm gì"], "rong": [12, 88], "dong": [
+   ["1", "Nghe câu 7–10 của một đề, chưa nhìn phương án"],
+   ["2", "Ghi 2 từ khóa nghe được, tự nói tên nơi"],
+   ["3", "Mở phương án, chọn, đối chiếu đáp án"],
+   ["4", "Chép nơi và từ khóa chưa thuộc vào sổ lỗi"],
+   ["5", "Ôn lại sổ lỗi sau 1 ngày và sau 1 tuần"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Lộ trình cấp 1:</b> dạng này nằm ở tuần 3, học cùng câu 11–14. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK I trên Miwiz."},
+  {"loai": "p", "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"},
+  {"loai": "meo", "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK I · Cấp 1 · Câu 7–10 (đề xuất 22 thẻ, chưa tạo)."}
+ ]
+}

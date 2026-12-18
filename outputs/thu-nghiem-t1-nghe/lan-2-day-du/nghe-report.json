@@ -1,0 +1,37 @@
+{
+  "part": "nghe",
+  "da_soan": ["1-4", "5-6", "7-10", "11-14", "15-16", "17-21", "22-24", "25-26", "27-28", "29-30"],
+  "checks": {
+    "part_check_cau": "1-10, 8-16, 8-24, 17-24, 8-30 (0 lỗi cuối cùng); --final chạy lại sau khi sửa ngữ pháp",
+    "tu_ngoai_kho_da_tra": [
+      {"tu": "이곳", "id": "71130", "trinh_do_krdict": "초급", "nghia": "chỗ này, nơi này (đại từ)", "cau": "25-26", "ghi_chu": "ngoài kho vocab_final nhưng KRDICT cấp sơ, chỉ nằm trong thông báo, không ở phương án"},
+      {"tu": "정상", "id": "70879", "trinh_do_krdict": "고급", "nghia": "đỉnh, chóp (núi)", "cau": "10", "ghi_chu": "vượt trần (cấp 4 theo kho); dùng một từ duy nhất làm manh mối, không nằm ở phương án; chưa tìm được từ thay thế đủ rõ nghĩa 'đỉnh núi'"},
+      {"tu": "화면", "id": "91689", "trinh_do_krdict": "중급", "nghia": "màn hình", "cau": "13", "ghi_chu": "vượt trần cấp 3, không ở phương án"},
+      {"tu": "여러분", "id": "28028", "trinh_do_krdict": "초급", "nghia": "các bạn, quý vị", "cau": "25-26", "ghi_chu": "không ở phương án"},
+      {"tu": "두다", "id": "67470", "trinh_do_krdict": "초급", "nghia": "đặt, để", "cau": "29-30", "ghi_chu": "dùng nghĩa 'để quên' (두고 왔어요), không ở phương án"},
+      {"tu": "멀리", "id": "54965", "trinh_do_krdict": "초급", "nghia": "ở xa (phó từ)", "cau": "7", "ghi_chu": "máy ghi cấp 3, KRDICT cấp sơ"},
+      {"tu": "저쪽", "id": "75761", "trinh_do_krdict": "초급", "nghia": "phía kia (đại từ)", "cau": "8", "ghi_chu": "ngoài kho, KRDICT cấp sơ, không ở phương án"}
+    ]
+  },
+  "nghi_ngo_j1": [
+    "Các cặp nghi ngờ ở lượt đầu đã được viết lại: câu 8 (nhiều lần đổi tình huống và địa điểm đáp án vì trùng ý với đề cũ), câu 23 (cà phê và mất ngủ trùng đề cũ nên đổi sang chủ đề mắt đau do dùng máy tính), câu 29 (đổi giờ lớp tiếng Hàn trùng đề cũ nên đổi sang nhận giấy tờ tốt nghiệp). Lần chạy cuối J1 báo 0 cặp nghi ngờ."
+  ],
+  "chu_de": {
+    "1-4": "đi học bằng gì, ngày sinh, đang bận, kế hoạch nghỉ",
+    "5-6": "đề nghị xách giúp túi, cảm ơn vì đã giúp",
+    "7-10": "biển, bến xe buýt đường dài, văn phòng quản lý chung cư, núi",
+    "11-14": "đồ ăn nhẹ, phát âm, điện thoại, sách",
+    "15-16": "đạp xe ở công viên, làm kimbap ở nhà",
+    "17-21": "hẹn ở quán cà phê, mua mũ, học từ vựng, hẹn xem phim, đăng ký lớp tiếng Anh",
+    "22-24": "việc nhà, mắt đau do màn hình, vẽ tranh làm sở thích",
+    "25-26": "thông báo ngừng bến xe buýt vì sửa đường",
+    "27-28": "chuyến đi biển cuối tuần",
+    "29-30": "nhận giấy tờ tốt nghiệp ở văn phòng trường"
+  },
+  "limitations": [
+    "Chưa nghe audio, chưa xem tranh (chỉ có kịch bản HÌNH), chưa có giải mù hay duyệt bản ngữ.",
+    "Từ 정상 (cấp 4) ở câu 10 vượt trần cấp 2 và chỉ có ghi chú của máy, chưa thay.",
+    "Câu 8 (버스 터미널) đã đổi nhiều lần vì J1 báo trùng đề cũ và vì đáp án đã dùng ở nhiều đề.",
+    "Không có ngoại lệ ngữ pháp hay ngoại lệ đáp án đã dùng."
+  ]
+}

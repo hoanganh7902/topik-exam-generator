@@ -1,0 +1,24 @@
+{
+  "_ghi_chu": "Bản đồ mục lược khỏi gói đọc gộp (skill/scripts/b4_goi_doc.py). Chỉ lược mục KHÔNG dành cho tác nhân soạn. Mục không có trong bản đồ luôn được giữ. Không sửa các tệp chuẩn: bản đồ chỉ quyết định mục nào được chép vào goi/<phần>/doc-het-k.md; tệp gốc vẫn đọc được. Duyệt bởi người dùng 2026-12-18 (mức 'bản an toàn').",
+  "phien_ban": 1,
+  "luoc": [
+    {
+      "tep": "skill/soan-song-song.md",
+      "tieu_de": ["## 1.", "## 3.", "## 5."],
+      "phan": "*",
+      "ly_do": "việc của người điều phối (cấp mã, gộp và kiểm toàn đề, mức song song và lỗi 429), không phải của tác nhân soạn"
+    },
+    {
+      "tep": "standard/pbt/PBT-standard.md",
+      "tieu_de": ["## 7.", "## 8."],
+      "phan": "*",
+      "ly_do": "ghi chú quản lý dự án (điểm đã chốt theo đề xuất, việc còn lại), không phải quy tắc soạn"
+    },
+    {
+      "tep": "standard/pbt/PBT-standard.md",
+      "tieu_de": ["## 5."],
+      "phan": "tru:viet",
+      "ly_do": "yêu cầu phần Viết TOPIK II (câu 51–54), chỉ phần viet cần"
+    }
+  ]
+}

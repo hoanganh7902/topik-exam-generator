@@ -1,0 +1,98 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-ii-l-c-23-gi",
+  "run_id": "t2_20261216T0600VN",
+  "updated_at": "2026-12-16T11:24:10+07:00",
+  "phase": "complete",
+  "codes": [
+    "PBT-T2-0079",
+    "PBT-T2-0080",
+    "PBT-T2-0081",
+    "PBT-T2-0082",
+    "PBT-T2-0083"
+  ],
+  "completed": [
+    "PBT-T2-0079",
+    "PBT-T2-0080",
+    "PBT-T2-0081",
+    "PBT-T2-0082",
+    "PBT-T2-0083"
+  ],
+  "totals": {
+    "exams": 5,
+    "lessons": 10,
+    "decks": 15,
+    "cards": 520,
+    "images_viewed": 100,
+    "pdfs_viewed": 25,
+    "pdf_pages_viewed": 224,
+    "audio_machine_checked": 255
+  },
+  "model_preflight": "Three fresh probes PASS; gpt-6.1-sol, gpt-5.6-sol, gpt-6-sol",
+  "doctor": "PASS native Python 3.9 runtime/media",
+  "v1": {
+    "all_five_passed": true,
+    "review_config": "giai-mu + duyet-A; current CLAUDE/SKILL config; no stale B/doc/arbitration roles added",
+    "repair_rounds": {
+      "PBT-T2-0079": 1,
+      "PBT-T2-0080": 1,
+      "PBT-T2-0081": 1,
+      "PBT-T2-0082": 1,
+      "PBT-T2-0083": 1
+    }
+  },
+  "media": {
+    "all_five_passed": true,
+    "visual_evidence": "t2_20261216T0600VN-media-visual-check.md",
+    "notes": [
+      "0079: corrected two metadata lines that leaked into M9 before media passed",
+      "all audio was machine checked only; no claim of full manual audition"
+    ]
+  },
+  "publish_verify": {
+    "all_five_passed": true,
+    "receipts": [
+      "state-api/PBT-T2-0079-verified.json",
+      "state-api/PBT-T2-0080-verified.json",
+      "state-api/PBT-T2-0081-verified.json",
+      "state-api/PBT-T2-0082-verified.json",
+      "state-api/PBT-T2-0083-verified.json"
+    ]
+  },
+  "urls": [
+    {
+      "code": "PBT-T2-0079",
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-79-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56785",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-79-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56786"
+    },
+    {
+      "code": "PBT-T2-0080",
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-80-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56787",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-80-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56788"
+    },
+    {
+      "code": "PBT-T2-0081",
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-81-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56790",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-81-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56791"
+    },
+    {
+      "code": "PBT-T2-0082",
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-82-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56792",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-82-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56793"
+    },
+    {
+      "code": "PBT-T2-0083",
+      "nv": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-83-hangugeoneungryeogsiheom-topik-ii-deudgi-sseugi-nghe-viet--56794",
+      "doc": "https://miwiz.net/lesson/de-luyen-thi-topik-ii-so-83-hangugeoneungryeogsiheom-topik-ii-ilggi-doc--56795"
+    }
+  ],
+  "telegram": {
+    "start": 55,
+    "complete": 56,
+    "complete_sent_at": "2026-12-16T11:24:10+0700"
+  },
+  "token_report": "t2_20261216T0600VN-token-report.json",
+  "errors": [],
+  "active_agents": [],
+  "state_api_checked_at": "2026-12-16T11:19:02+07:00",
+  "note": "All five public exams were explicitly verified PASS. Telegram start and complete notifications have real message IDs. See token report for the unavailable system usage metadata status; no token total or cost was inferred."
+}

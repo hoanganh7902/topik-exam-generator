@@ -1,0 +1,43 @@
+{
+  "part": "nghe-a",
+  "da_soan": {"exam": "PBT-T2-0079", "cau": "1–30", "so_cau": 30, "voice_blocks": 25, "image_blocks": 12, "diem": 60},
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0079 nghe-a",
+    "tung_nhom": ["1-3: PASS sau sửa", "4-8: PASS sau sửa", "9-12: PASS", "13-16: PASS sau sửa", "17-20: PASS sau sửa", "21-22: PASS", "23-24: PASS sau sửa", "25-26: PASS", "27-28: PASS sau sửa", "29-30: PASS"],
+    "final": {"exit_code": 0, "cau_truc_loi": 0, "ngu_phap_chan": 0, "ngu_phap_canh_bao": 0, "j1_cap_nghi_ngo": 0, "j1_nguong": 0.45, "j1_so_de": 78, "j1_de_dang_soan_duoc_may_tim_thay": 0},
+    "khung": "Đối chiếu bằng máy: đủ 30 câu, mức khó và đáp án từng câu khớp khung.tsv; 2 điểm/câu.",
+    "voice_chu_Han_khong_nhan_vai": {"1": 69, "2": 39, "3": 76, "4": 38, "5": 62, "6": 64, "7": 50, "8": 50, "9": 94, "10": 73, "11": 111, "12": 92, "13": 150, "14": 162, "15": 162, "16": 167, "17": 91, "18": 166, "19": 88, "20": 162, "21–22": 182, "23–24": 171, "25–26": 278, "27–28": 237, "29–30": 263},
+    "ghi_chu_cuoi": [
+      "Câu 7: 조금씩 ngoài kho, 1/1 từ được phép trong lời nghe, không nằm trong phương án; đã tra đúng nghĩa.",
+      "Câu 23 và 24: cùng một từ 저희 trong voice chung, 1/2 từ được phép mỗi câu, không nằm trong phương án; đã tra đúng nghĩa.",
+      "Câu 21: máy ghi mức khung khó và độ dài vừa. Khung gốc câu 21 là vừa, câu 22 dễ; cả hai ghi mục tiêu 173–184. Giữ đoạn 182 chữ theo khung gốc, không kéo dài để chữa ghi chú trái khung. Điều phối cần lưu ý ghi chú tổng hợp mức khó nhóm chung ở bộ kiểm; không sửa script."
+    ],
+    "tu_thu_phuong_an": "Đã tự đối chiếu đủ 4 phương án/câu với voice và dữ liệu hình; từng nhiễu có mã và căn cứ loại trong bản soạn. Đây là tự kiểm của người soạn, không phải giải mù hay duyệt bản ngữ.",
+    "media_dinh_dang": "12 khối HÌNH và 25 VOICE có fence riêng; 8 tranh A có Phần AI vẽ và cảnh chung giữ người/trang phục; 715x475; 4 đồ thị E có Chuỗi trước Số liệu và đủ dữ liệu; chưa dựng media.",
+    "tu_ngoai_kho": {
+      "nguon": "vocab/krdict_han_viet.jsonl; tra theo cả tu_tieng_Han và id; chỉ giữ mục từ, nghĩa, cấp tham khảo và link, không chép ví dụ",
+      "luu_y_cap": "초급/중급/고급 là cấp KRDICT tham khảo, không xác nhận exact TOPIK 1–6.",
+      "bang_dan_chung": [
+        {"tu_tieng_Han": "조금씩", "id": "91751", "nghia_id": "1", "nghia": "từng chút một; liên tục với mức độ ít", "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91751", "cau": [7], "xu_ly": "Giữ trong lời nghe: hơi thoát dần khỏi lốp, đúng nghĩa 1."},
+        {"tu_tieng_Han": "저희", "id": "71231", "nghia_id": "1", "nghia": "chúng tôi; người nói và nhóm của mình trong cách xưng hô khiêm nhường", "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231", "cau": [23,24], "xu_ly": "Giữ trong lời khách thuê xe: nhóm khách tự bốc sách, không phải nghĩa 3 bọn họ."},
+        {"tu_tieng_Han": "이쪽", "id": "71694", "nghia_id": "1", "nghia": "bên này, phía này; hướng gần người nói", "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71694", "cau": [1], "xu_ly": "Đã thay bằng 여기 để nằm trong giới hạn kho."},
+        {"tu_tieng_Han": "저쪽", "id": "75761", "nghia_id": "1", "nghia": "đằng kia, phía đó; nơi xa người nói và người nghe", "trinh_do": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75761", "cau": [1], "xu_ly": "Đã thay bằng 저기."},
+        {"tu_tieng_Han": "단단히", "id": "42162", "nghia_id": "3", "nghia": "một cách chặt khít, không lỏng lẻo", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42162", "cau": [14], "xu_ly": "Đã bỏ khỏi phương án, diễn đạt lại bằng kiểm tra dây có dễ tuột không."},
+        {"tu_tieng_Han": "눈금", "id": "41549", "nghia_id": "1", "nghia": "vạch chia trên thước hoặc cân biểu thị chiều dài hoặc khối lượng", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=41549", "cau": [20], "xu_ly": "Đã thay bằng 숫자 trong lời nghe."},
+        {"tu_tieng_Han": "여분", "id": "67717", "nghia_id": "1", "nghia": "phần thừa ra sau khi đủ lượng cần thiết", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67717", "cau": [20], "xu_ly": "Đã bỏ, dùng 하나 더 cho ý dự phòng; không suy cấp TOPIK từ cấp KRDICT."},
+        {"tu_tieng_Han": "재촉", "id": "74364", "nghia_id": "1", "nghia": "sự thúc giục, liên tục yêu cầu làm nhanh", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74364", "cau": [23], "xu_ly": "Đã thay nhiễu bằng hỏi lý do sách đặt chưa đến."},
+        {"tu_tieng_Han": "분과", "id": "59310", "nghia_id": "1", "nghia": "phân khoa; lĩnh vực chuyên môn được chia nhỏ", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59310", "cau": [29,30], "xu_ly": "Không hợp ngữ cảnh: máy tách nhầm 분 + 과 trong 소리를 맡은 분과; đã viết lại 소리 담당자와, không gán nghĩa phân khoa cho câu này."}
+      ],
+      "chua_xac_minh": []
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {"1": "đặt khay lên quầy nhận bát", "2": "lấy sổ khỏi túi vải", "3": "số chai nước bán theo ngày", "4": "nhờ đổi chỗ tránh nắng", "5": "nhờ giữ hộp khi buộc dây", "6": "xin đổi ca sáng sang chiều", "7": "cảm ơn báo lốp xe xì hơi", "8": "từ chối nhận vé vì hẹn gia đình", "9": "kiểm tra dây kéo áo", "10": "đem bút màu cho trẻ", "11": "lấy giỏ hái trái cây", "12": "đổi khăn trải bàn bị ướt", "13": "lớp làm con dấu gỗ", "14": "hội thi buộc dây", "15": "lịch kiểm tra cửa sổ chung cư", "16": "nghề làm mũ sân khấu", "17": "chọn trình tự ôn phần chưa biết", "18": "hỏi rõ điều kiện tham gia", "19": "chọn kích thước khung theo chỗ đặt", "20": "mang thước dự phòng", "21–22": "bố trí góc trồng cây theo ánh sáng", "23–24": "thuê xe chở sách", "25–26": "kiểm tra độ bền keo theo môi trường", "27–28": "sửa lịch trực theo khối lượng việc", "29–30": "nghề vận hành máy chiếu"},
+  "limitations": [
+    "Đây là bàn giao bản soạn riêng nghe-a, chưa phải đề hoàn chỉnh hoặc ĐẠT EVALS VÒNG 1; chưa media, PDF, upload, Telegram hay gọi tác nhân.",
+    "Không cấp mã hay chạy preflight điều phối: thực hiện vai soạn được giao cho mã đã giữ, lời giao cấm agents. Không chứng nhận model/receipt của các vai khác.",
+    "J1 của runner không thấy phần đang soạn song song ở thời điểm kiểm; cần điều phối kiểm lại sau khi các phần/đề khác được ghi.",
+    "Chưa chạy riêng lệnh b1_da_dung kiem: nhánh kiem của script tạo TemporaryDirectory, trong khi lời giao cấm thư mục tạm; không sửa script hoặc đổi cách gọi để né. Đã đọc bảng da-dung và J1 phần trả 0 cặp. Chuỗi tên tệp tranh có trong bảng cũ không đồng nghĩa trùng tình huống.",
+    "Các chủ đề được giao có liên hệ bề mặt: 6 đổi ca cá nhân và 27–28 điều phối theo tải việc; 16 mũ sân khấu khác nghề làm nón của nghe-b; 20 thước dự phòng khác 29–30 chuyển máy chiếu khi lỗi. Chưa đọc nội dung các phần khác; điều phối cần kiểm chủ đề toàn đề theo phân công."
+  ]
+}

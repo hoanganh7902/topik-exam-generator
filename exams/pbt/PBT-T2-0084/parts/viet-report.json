@@ -1,0 +1,259 @@
+{
+  "part": "viet",
+  "exam": "PBT-T2-0084",
+  "completed_at": "2026-12-16T23:36:19.039452+00:00",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "doctor": "Native Python 3.9 runtime OK",
+    "group_part_checks": [
+      {
+        "cau": 51,
+        "scope": "51-51",
+        "exit_code": 0,
+        "errors": 0,
+        "notes": 0
+      },
+      {
+        "cau": 52,
+        "scope": "52-52",
+        "exit_code": 0,
+        "errors": 0,
+        "notes": 0
+      },
+      {
+        "cau": 53,
+        "scope": "53-53",
+        "exit_code": 0,
+        "errors": 0,
+        "notes": 0
+      },
+      {
+        "cau": 54,
+        "scope": "54-54",
+        "exit_code": 0,
+        "errors": 0,
+        "notes": 0
+      }
+    ],
+    "final_part_check": {
+      "exit_code": 0,
+      "structure_errors": 0,
+      "structure_notes": 0,
+      "grammar_blocking": 0,
+      "grammar_warnings": 0,
+      "grammar_notes": 0,
+      "j1_suspect_pairs": 0,
+      "j1_compared_exams": 83,
+      "j1_in_progress_exams": 0
+    },
+    "points": {
+      "51": 10,
+      "52": 10,
+      "53": 30,
+      "54": 50,
+      "total": 100
+    },
+    "sample_characters_including_spaces_and_punctuation": {
+      "53": 256,
+      "54": 635
+    },
+    "sample_counter": "Cùng quy tắc runner: nối xuống dòng, giữ khoảng trắng nội dòng; Python len, không ước lượng.",
+    "morphology": {
+      "runtime": "/usr/bin/python3 Python3.9 + .runtime/topik-macos-py39/lib/kiwipiepy",
+      "scope": "TOÀN VĂN mỗi câu: câu lệnh, khối VIẾT, nội dung và mọi lớp chữ HÌNH, tài liệu, đáp án mẫu và tất cả biến thể, lỗi thường gặp, barem, ý chính. Không chỉ quét từ chuyên biệt.",
+      "reference": "vocab/vocab_final.tsv",
+      "tags": [
+        "MAG",
+        "MM",
+        "NNG",
+        "NP",
+        "VA",
+        "VV",
+        "VX",
+        "XR"
+      ],
+      "normalization": "VV/VA/VX thêm 다; giữ nguyên từ loại khác, lọc token Hangul. Như KEEP của b5_check_structure, không tính trợ từ/đuôi/NNB/ký hiệu; NNP là tên hư cấu 가람, không gán cấp.",
+      "outside_by_question": {
+        "51": [
+          "감점"
+        ],
+        "52": [
+          "감점"
+        ],
+        "53": [],
+        "54": [
+          "같아지다",
+          "개수",
+          "구어체",
+          "균등"
+        ]
+      },
+      "outside_occurrences": {
+        "감점": [
+          {
+            "cau": 51,
+            "tag": "NNG",
+            "surface": "감점"
+          },
+          {
+            "cau": 52,
+            "tag": "NNG",
+            "surface": "감점"
+          }
+        ],
+        "개수": [
+          {
+            "cau": 54,
+            "tag": "NNG",
+            "surface": "개수"
+          }
+        ],
+        "같아지다": [
+          {
+            "cau": 54,
+            "tag": "VV",
+            "surface": "같아지"
+          }
+        ],
+        "구어체": [
+          {
+            "cau": 54,
+            "tag": "NNG",
+            "surface": "구어체"
+          }
+        ],
+        "균등": [
+          {
+            "cau": 54,
+            "tag": "NNG",
+            "surface": "균등"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "word": "감점",
+          "entry_id": "15229",
+          "sense_id": "1",
+          "grade_reference_only": "중급",
+          "meaning_ko": "잘못이나 실수에 대한 벌로 점수를 깎음.",
+          "meaning_vi": [
+            {
+              "tu_tuong_duong": "sự giảm điểm, sự trừ điểm",
+              "giai_nghia": "Sự bớt điểm như hình phạt đối với sai sót hay lỗi."
+            }
+          ],
+          "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15229",
+          "use": "Hướng dẫn barem 51,52; trừ điểm khi có lỗi."
+        },
+        {
+          "word": "같아지다",
+          "entry_id": "22770",
+          "sense_id": "1",
+          "grade_reference_only": "초급",
+          "meaning_ko": "같게 되다.",
+          "meaning_vi": [
+            {
+              "tu_tuong_duong": "trở nên giống nhau, trở nên tương tự nhau",
+              "giai_nghia": "Được giống nhau."
+            }
+          ],
+          "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22770",
+          "use": "Mẫu 54; gánh nặng trở nên bằng nhau."
+        },
+        {
+          "word": "개수",
+          "entry_id": "26573",
+          "sense_id": "1",
+          "grade_reference_only": "고급",
+          "meaning_ko": "하나씩 세는 물건의 수.",
+          "meaning_vi": [
+            {
+              "tu_tuong_duong": "số cái",
+              "giai_nghia": "Số lượng đồ vật được đếm từng cái một."
+            }
+          ],
+          "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26573",
+          "use": "Mẫu 54; số lượng đầu việc."
+        },
+        {
+          "word": "구어체",
+          "entry_id": "35684",
+          "sense_id": "1",
+          "grade_reference_only": "고급",
+          "meaning_ko": "사람들이 일상적인 대화에서 쓰는 말처럼 적은 문체.",
+          "meaning_vi": [
+            {
+              "tu_tuong_duong": "thể văn nói, thể khẩu ngữ",
+              "giai_nghia": "Văn phong được viết bằng những lời nói mà con người dùng trong hội thoại hàng ngày. "
+            }
+          ],
+          "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=35684",
+          "use": "Lỗi thường gặp 54; thể văn nói."
+        },
+        {
+          "word": "균등",
+          "entry_id": "35304",
+          "sense_id": "1",
+          "grade_reference_only": "고급",
+          "meaning_ko": "차이가 없이 고름.",
+          "meaning_vi": [
+            {
+              "tu_tuong_duong": "sự quân bình, sự bình đẳng",
+              "giai_nghia": "Sự đều nhau không có sự khác biệt."
+            }
+          ],
+          "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=35304",
+          "use": "Kiwi tách XR trong 불균등해질 ở Ý chính54; đối chiếu thêm cả từ 불균등."
+        },
+        {
+          "word": "불균등",
+          "entry_id": "60532",
+          "sense_id": "1",
+          "grade_reference_only": "고급",
+          "meaning_ko": "차이가 있어 고르지 않음.",
+          "meaning_vi": [
+            {
+              "tu_tuong_duong": "sự bất bình đẳng",
+              "giai_nghia": "Việc có khác biệt, không đồng đều."
+            }
+          ],
+          "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60532",
+          "use": "Ý chính54; gánh nặng không đồng đều. Tiền tố 불- mang nghĩa phủ định."
+        }
+      ],
+      "unverified_retained": [],
+      "exact_topik_claim": false
+    },
+    "semantic_self_check": {
+      "51": "Hai chỗ một câu; ㉠ xin phép giúp sắp xếp, ㉡ hỏi tiêu chí phân loại. Mỗi chỗ có hai biến thể; hỏi ngày hoặc xin nhận trợ giúp không khớp vai và câu sau.",
+      "52": "㉠ tập trung nội dung theo mục tiêu, ㉡ điều chỉnh mục tiêu khi phát hiện vấn đề mới. Đã thử ý ngược: ghi nhớ mọi chi tiết/giữ nguyên mục tiêu đều trái ngữ cảnh.",
+      "53": "Đường đơn, đủ sáu mốc 2021–2026, đơn vị nghìn lượt; 12,14,18,17,22,26; mẫu khớp mọi mốc, nêu đủ ba nhóm nguyên nhân; hơn hai lần đúng vì26>24.",
+      "54": "Văn xuôi ba đoạn: lợi ích thời gian và tôn trọng, hạn chế theo tần suất/chuẩn sạch, cách thỏa thuận và điều chỉnh. Trả lời đủ ba gợi ý, không chép đề, không gán vai theo giới."
+    },
+    "fixes": [
+      "Regex kiểm53/54 khớp 니다 ở 아니다 dù là văn viết; đã diễn đạt lại bằng 같아지지는 않는다, kiểm lại54 sạch. Không sửa script."
+    ],
+    "da_dung": "Đã đọc bảng; không có nhóm51–54 liệt kê đáp án ngắn đã dùng. Không chạy lệnh riêng ngoài phạm vi runner part-check."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Email xin phép hỗ trợ sắp xếp hồ sơ triển lãm và hỏi tiêu chí phân loại.",
+    "52": "Đọc mục tiêu trước tài liệu: tập trung thông tin, điều chỉnh khi có vấn đề mới.",
+    "53": "Biểu đồ đường lượt mượn sách2021–2026 kèm nguyên nhân thay đổi.",
+    "54": "Lợi ích, hạn chế và cách chia sẻ việc nhà."
+  },
+  "limitations": [
+    "Chỉ soạn phần được giao; chưa gộp hoặc kiểm chủ đề và đa dạng tài liệu toàn đề/lô.",
+    "Chưa giải mù/duyệt độc lập; không tuyên bố ĐẠT EVALS VÒNG1.",
+    "Không agents, media, evals, upload, Telegram hay cấp mã. Không có bằng chứng model alias từ host; không bịa inventory hoặc receipt.",
+    "Runner part-check cấu trúc không quét từ Viết; đã quét bổ sung toàn văn bằng Kiwi native3.9 và tra từng từ còn giữ theo từ+id+nghĩa, chỉ lấy mục/nghĩa/cấp/link, không ví dụ.",
+    "KRDICT sơ/trung/cao chỉ tham khảo, không tương đương exactTOPIK1–6.",
+    "Các báo cáo kiểm được runner tạo trong .runtime/part-checks; không sửa đề gộp, state hoặc phần khác."
+  ]
+}

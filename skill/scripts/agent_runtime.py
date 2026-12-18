@@ -76,6 +76,50 @@ def resolve(profile="codex", runtime=None, overrides=None, profiles=None, roles=
     return result
 
 
+QUY_TAC_CU = "Ngay sau MỖI nhóm"   # nhịp cũ, đã thay bằng ghi 3–4 nhóm rồi kiểm một lần (2026-12-15)
+
+
+def _chuan_hoa_loi_giao_viec(directory, exam, part, instruction):
+    """Lời giao việc soạn còn nhịp cũ hoặc chưa có thì sinh lại ĐÚNG phần này từ mẫu chuẩn
+    skill/giao-viec-mau và giao-viec/topic-plan.json (b4_giao_viec.py). Không đụng phần khác
+    vì biên nhận lưu mã băm từng tệp. Không có topic-plan.json thì giữ nguyên hành vi cũ:
+    tệp thiếu báo lỗi ở nơi gọi, tệp cũ còn nhịp cũ bị từ chối."""
+    co_tep = instruction.is_file()
+    if co_tep and QUY_TAC_CU not in instruction.read_text(encoding="utf-8"):
+        return
+    ke_hoach = directory / "giao-viec" / "topic-plan.json"
+    if not ke_hoach.is_file():
+        if co_tep:
+            raise ValueError("Lời giao việc còn nhịp kiểm cũ (sau MỖI nhóm) và thiếu giao-viec/topic-plan.json "
+                             "để sinh lại bằng skill/scripts/b4_giao_viec.py: " + str(instruction))
+        return
+    import sys
+    scripts = str(Path(__file__).resolve().parent)
+    if scripts not in sys.path:
+        sys.path.insert(0, scripts)
+    import b4_giao_viec
+    try:
+        b4_giao_viec.chay(exam, directory, str(ke_hoach), ghi_de=True, chi_phan=part)
+    except b4_giao_viec.Loi as e:
+        raise ValueError("Không sinh được lời giao việc " + part + ": " + str(e)) from e
+
+
+def _lam_moi_goi_doc(directory, exam, part, instruction):
+    """Lời giao việc soạn trỏ tới gói đọc gộp (doc-het-*.md) thì gói phải còn khớp mã băm các nguồn: lỗi thời (chuẩn,
+    khung hoặc gợi ý đổi) thì dựng lại ngay trước khi giao, để tác nhân không đọc bản cũ."""
+    if not instruction.is_file() or "doc-het-" not in instruction.read_text(encoding="utf-8"):
+        return
+    import sys
+    scripts = str(Path(__file__).resolve().parent)
+    if scripts not in sys.path:
+        sys.path.insert(0, scripts)
+    import b4_goi_doc
+    try:
+        b4_goi_doc.lam_moi_neu_can(exam, part, directory)
+    except b4_goi_doc.Loi as e:
+        raise ValueError("Không dựng được gói đọc gộp " + part + ": " + str(e)) from e
+
+
 def task(plan, role_id, exam, part=None, root=ROOT):
     """Return exact host arguments; the orchestrator must invoke the named tool."""
     if plan.get("status") not in ("inventory_checked", "handoff_only"):
@@ -89,9 +133,12 @@ def task(plan, role_id, exam, part=None, root=ROOT):
         raise ValueError("Chỉ vai soạn được chỉ định phần")
     directory = Path(root) / "exams/pbt" / exam
     if role_id == "soan":
-        if part not in ("nghe-a", "nghe-b", "viet", "doc-a", "doc-b"):
+        cho_phep = ("nghe", "doc") if "-T1-" in exam else ("nghe-a", "nghe-b", "viet", "doc-a", "doc-b")
+        if part not in cho_phep:
             raise ValueError("Vai soạn cần phần đã phân công")
         instruction = directory / "giao-viec" / (part + ".md")
+        _chuan_hoa_loi_giao_viec(directory, exam, part, instruction)
+        _lam_moi_goi_doc(directory, exam, part, instruction)
     elif role_id == "dieu-phoi":
         instruction = directory / "giao-viec/dieu-phoi.md"
     else:

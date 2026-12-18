@@ -1,0 +1,85 @@
+{
+  "ma": "PBT-T1-0082",
+  "phan": "nghe",
+  "tep": [
+    "doc-het-1.md",
+    "doc-het-2.md",
+    "doc-het-3.md"
+  ],
+  "max_bytes": 60000,
+  "max_dong": 1500,
+  "nguon": [
+    {
+      "nhan": "skill/agents/soan.md",
+      "sha256": "15a5c6da5c3b"
+    },
+    {
+      "nhan": "skill/soan-song-song.md",
+      "sha256": "d81239edcc53"
+    },
+    {
+      "nhan": "standard/pbt/PBT-standard.md",
+      "sha256": "b66c3eab7a7b"
+    },
+    {
+      "nhan": "design-guide/pbt/chung.md",
+      "sha256": "be621c0b44ad"
+    },
+    {
+      "nhan": "design-guide/pbt/topik1-nghe.md",
+      "sha256": "aa82aec4c8d5"
+    },
+    {
+      "nhan": "standard/media-standard.md",
+      "sha256": "77c931682c64"
+    },
+    {
+      "nhan": "skill/SKILL.md (mục Định dạng kịch bản)",
+      "sha256": "56a880fa4d1d"
+    },
+    {
+      "nhan": "exams/pbt/PBT-T1-0082/goi/nghe/khung.tsv",
+      "sha256": "2e1e9549bdec"
+    },
+    {
+      "nhan": "exams/pbt/PBT-T1-0082/goi/nghe/tu-goi-y.md",
+      "sha256": "f10c9497b9f9"
+    },
+    {
+      "nhan": "exams/pbt/PBT-T1-0082/da-dung.md",
+      "sha256": "313f036ff296"
+    }
+  ],
+  "luoc": [
+    {
+      "tep": "skill/soan-song-song.md",
+      "tieu_de": "## 1. Chuẩn bị (người điều phối)",
+      "byte": 1780
+    },
+    {
+      "tep": "skill/soan-song-song.md",
+      "tieu_de": "## 3. Gộp và kiểm toàn đề",
+      "byte": 3710
+    },
+    {
+      "tep": "skill/soan-song-song.md",
+      "tieu_de": "## 5. Mức song song và lỗi 429 (người dùng chốt 2026-12-08)",
+      "byte": 1468
+    },
+    {
+      "tep": "standard/pbt/PBT-standard.md",
+      "tieu_de": "## 5. Phần Viết TOPIK II [W24]",
+      "byte": 2273
+    },
+    {
+      "tep": "standard/pbt/PBT-standard.md",
+      "tieu_de": "## 7. Các điểm đã chốt theo đề xuất",
+      "byte": 665
+    },
+    {
+      "tep": "standard/pbt/PBT-standard.md",
+      "tieu_de": "## 8. Việc còn lại sau khi bạn duyệt",
+      "byte": 648
+    }
+  ]
+}

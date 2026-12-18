@@ -1,0 +1,214 @@
+{
+ "da_kiem": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "loi": [],
+ "quyet_dinh": [
+  {
+   "ma_muc": "B4",
+   "cau": null,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] chấp nhận: 이름 ở 42 thuộc thao tác viết tên trước/sau khi cất ô, ở 50 thuộc chi tiết ghi tên hoa vào sổ, ở 67 thuộc nội dung thuyết minh đồ cũ. Đây không phải ba câu cùng đo nghĩa từ 이름 hoặc cùng tình huống–thông tin–đáp án; không cần đổi nội dung chỉ vì đếm lặp token trong phương án. / chấp nhận: 함께 là trạng từ thông dụng: 21 đổi ghế ngồi cùng con, 24 muốn học nhảy vui cùng nhau, 27 chủ đề đặt vé xem kịch tập thể, 67 ghi cả tên và câu chuyện của đồ cũ. Bốn cơ chế trả lời khác nhau; từ lặp không phải bốn mục từ vựng mục tiêu giống nhau. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 18,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 ở ③ kiểm tra chính lời hỏi 모두 검은색이에요? và lời phủ định 아니요, 흰색도 있어요. Đây là đổi lượng hóa có căn cứ trong lời nghe; nhìn từ 모두 riêng lẻ không xác định được đáp án ②. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 23,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 언제나 ở ③ trái ý kiểm tra món phù hợp từng người; đáp án ② phải được xác định từ ưu tiên của người nữ, phân biệt với ý đặt chỗ nhanh của người nam ở ①. Nhiễu ③ dễ loại chỉ là chất lượng nhiễu, không tạo đáp án sai/không duy nhất. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 26,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi 들은 내용과 같은 것을 고르십시오. là câu lệnh dùng chung của dạng kiểm tra nội dung nghe, phải giữ nguyên theo quy tắc mục 7. Nội dung thông báo đổi giờ và mang găng tay được xét riêng; trùng câu lệnh không phải sao chép câu hỏi từ giáo trình. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 28,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi 들은 내용과 같은 것을 고르십시오. là câu lệnh dùng chung của dạng kiểm tra nội dung nghe, phải giữ nguyên theo quy tắc mục 7. Nội dung đổi ngày xem kịch, hạn trả tiền và ngày mua vé được xét riêng; trùng câu lệnh không phải sao chép câu hỏi từ giáo trình. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 30,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi 들은 내용과 같은 것을 고르십시오. là câu lệnh dùng chung của dạng kiểm tra nội dung nghe, phải giữ nguyên theo quy tắc mục 7. Nội dung mượn phòng 5–6 giờ, cho phép đồ ăn và cấm hát được xét riêng; trùng câu lệnh không phải sao chép câu hỏi từ giáo trình. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 40,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 누구나 ở ① khớp đúng lớp chữ 누구나 무료로 이용할 수 있습니다. và đây là phương án ĐÚNG nội dung trong câu hỏi chọn ý KHÔNG đúng. Không thể dùng quy tắc từ tuyệt đối để loại ①; đáp án ② trái nội quy không đi giày lên ghế. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 45,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 ở ④ kiểm tra đối lập giữa thích cả hai màu và chỉ mua váy vàng (노란 치마만 샀습니다). Lượng hóa có vai trò đọc hiểu thực, không tạo dấu hiệu đủ để chọn ② chỉ từ hình thức. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 49,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. là câu lệnh cố định cho chỗ trống, không phải đoạn đọc/phương án bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung nhìn hoa để gọi tên có ngữ cảnh và phương án riêng. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 51,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. là câu lệnh cố định cho chỗ trống, không phải đoạn đọc/phương án bị sao chép. Giữ nguyên câu lệnh theo mục 7; nội dung tự luyện từ bằng tranh có ngữ cảnh và phương án riêng. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 52,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 내용인지 nằm trong câu lệnh cố định 무엇에 대한 내용인지 맞는 것을 고르십시오., không phải cấu trúc yêu cầu thí sinh vận dụng để điền đáp án. Câu lệnh phải giữ nguyên văn theo mục 7; bài thực tế đo nhận biết chủ đề phương pháp học từ bằng tranh. Không suy từ lần xuất hiện đầu trong bảng trích giáo trình rằng câu lệnh chuẩn này làm bài vượt cấp 2. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 53,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. là câu lệnh chuẩn; phần cần giải là quan hệ nghe lời khuyên rồi bắt đầu viết nhật ký ngắn, không phải nội dung câu chép từ giáo trình. Giữ nguyên câu lệnh. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 모두 빼고 ở ① diễn tả lấy hết chăn ra, đối lập thao tác cho chăn vào hộp ở ②. Cần đọc quy trình so sánh hộp rỗng/hộp có chăn để chọn; bỏ 모두 không giải quyết vấn đề đo lường nào. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 55,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. là câu lệnh chuẩn, không phải nội dung thử âm thanh hộp có/không có chăn. Giữ nguyên theo mục 7. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 61,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 전혀 thuộc phủ định 전혀 안 아팠지만 ở ③, đối lập quan hệ nguyên nhân đau mắt–không vẽ tiếp và việc cho mắt nghỉ sau đó. Xét cả đoạn thì ① 너무 아파서 là cách nối phù hợp nhất; bản thân từ 전혀 không đủ chỉ ra đáp án. Không có cặp đồng nghĩa cùng đúng giữa ① và ③. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 61,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. là câu lệnh chuẩn; đoạn nghỉ mắt và các phương án quan hệ nguyên nhân được xét bằng nội dung riêng, không phải sao chép câu hỏi. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 62,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 전혀 쓰지 않습니다 ở ③ đối lập việc người viết vẫn đang làm việc bằng máy tính sau khi đổi cách nghỉ mắt. Đây là phủ định toàn phần của một hành động có trong đoạn; ④ cần đối chiếu kết quả mắt dễ chịu hơn. (A)"
+  },
+  {
+   "ma_muc": "B5",
+   "cau": 63,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 썼는지 nằm trong câu lệnh cố định 왜 윗글을 썼는지 맞는 것을 고르십시오., không nằm trong kiến thức cần vận dụng của tin nhắn. Bài đo mục đích xin đổi ngày trả sách; giữ nguyên câu lệnh theo mục 7. Mốc quyển 3 của mẫu trích tự động không tự chứng minh rằng dùng câu lệnh TOPIK này là vượt phạm vi. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 65,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. là câu lệnh cố định. Nội dung cần hoàn thành là ghi ngắn thông tin sức khỏe cần thiết trong sổ, không phải đoạn chép giáo trình; giữ câu lệnh. (A)"
+  },
+  {
+   "ma_muc": "D6",
+   "cau": 66,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] 긴 이야기를 모두 써야 합니다 ở ① trái chỉ dẫn 긴 이야기는 쓰지 말고 và 필요한 내용만 짧게. 모두 tham gia đối lập đầy đủ/thiết yếu, không phải dấu hiệu độc lập để biết ④ là đáp án. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 67,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. là câu lệnh cố định; bài đo tên và câu chuyện đi cùng đồ cũ bằng đoạn đọc và phương án riêng. Không coi trùng câu lệnh là sao chép nội dung; giữ nguyên theo mục 7. (A)"
+  },
+  {
+   "ma_muc": "J3",
+   "cau": 69,
+   "quyet_dinh": "chấp nhận",
+   "ly_do": "[người duyệt ảo] Chuỗi ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. là câu lệnh cố định; bài đo đồng thời vẽ tường và trò chuyện bằng đoạn đọc và phương án riêng. Không coi trùng câu lệnh là sao chép nội dung; giữ nguyên theo mục 7. (A)"
+  }
+ ],
+ "ky_duyet": {
+  "nguoi": "người duyệt ảo (mô phỏng)",
+  "ngay": "2026-12-18",
+  "ket_luan": "đạt"
+ }
+}

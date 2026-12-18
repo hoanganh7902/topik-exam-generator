@@ -1,0 +1,1228 @@
+{
+  "part": "nghe-a",
+  "exam": "PBT-T2-0080",
+  "run_time": "2026-12-16T06:48:27.056626+07:00",
+  "da_soan": {
+    "cau": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "so_cau": 30,
+    "diem": 60,
+    "voice": 25,
+    "hinh": 12
+  },
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0080 nghe-a",
+    "phap_vi_da_kiem": [
+      "1-3",
+      "4-8",
+      "9-12",
+      "13-16",
+      "17-20",
+      "21-22",
+      "23-24",
+      "25-26",
+      "27-28",
+      "29-30"
+    ],
+    "final": {
+      "exit_code": 0,
+      "cau_truc_loi": 0,
+      "ghi_chu": 16,
+      "ngu_phap_CHAN": 0,
+      "ngu_phap_CANH_BAO": 2,
+      "J1_cap_nghi_ngo": 0,
+      "so_de_so_sanh": 79,
+      "de_song_song": 1,
+      "nguong_J1": 0.45
+    },
+    "muc_kho_dap_an": "Đã đối chiếu trực tiếp 30 tiêu đề với khung.tsv bằng máy; khớp.",
+    "do_dai_voice": [
+      {
+        "cau": [
+          1
+        ],
+        "chu_Han": 100,
+        "luot_doc": 3,
+        "luot_hoi_thoai_co_o_trong": 3,
+        "muc_tieu": "dài (≥ 97 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 36,
+          "3-4": 2,
+          "5-6": 1,
+          "outside": 1
+        },
+        "ty_le": {
+          "1-2": 90.0,
+          "3-4": 5.0,
+          "5-6": 2.5,
+          "outside": 2.5
+        }
+      },
+      {
+        "cau": [
+          2
+        ],
+        "chu_Han": 97,
+        "luot_doc": 3,
+        "luot_hoi_thoai_co_o_trong": 3,
+        "muc_tieu": "dài (≥ 97 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 25,
+          "3-4": 10,
+          "5-6": 2,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 67.57,
+          "3-4": 27.03,
+          "5-6": 5.41,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          3
+        ],
+        "chu_Han": 99,
+        "luot_doc": 1,
+        "luot_hoi_thoai_co_o_trong": 1,
+        "muc_tieu": "dài (≥ 97 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 24,
+          "3-4": 3,
+          "5-6": 1,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 85.71,
+          "3-4": 10.71,
+          "5-6": 3.57,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          4
+        ],
+        "chu_Han": 68,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 3,
+        "muc_tieu": "dài (≥ 61 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 23,
+          "3-4": 1,
+          "5-6": 0,
+          "outside": 1
+        },
+        "ty_le": {
+          "1-2": 92.0,
+          "3-4": 4.0,
+          "5-6": 0.0,
+          "outside": 4.0
+        }
+      },
+      {
+        "cau": [
+          5
+        ],
+        "chu_Han": 41,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 3,
+        "muc_tieu": "ngắn (≤ 46 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 14,
+          "3-4": 1,
+          "5-6": 0,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 93.33,
+          "3-4": 6.67,
+          "5-6": 0.0,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          6
+        ],
+        "chu_Han": 49,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 3,
+        "muc_tieu": "vừa (46–61 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 13,
+          "3-4": 2,
+          "5-6": 0,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 86.67,
+          "3-4": 13.33,
+          "5-6": 0.0,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          7
+        ],
+        "chu_Han": 70,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 3,
+        "muc_tieu": "dài (≥ 61 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 23,
+          "3-4": 2,
+          "5-6": 0,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 92.0,
+          "3-4": 8.0,
+          "5-6": 0.0,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          8
+        ],
+        "chu_Han": 51,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 3,
+        "muc_tieu": "vừa (46–61 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 19,
+          "3-4": 0,
+          "5-6": 0,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 100.0,
+          "3-4": 0.0,
+          "5-6": 0.0,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          9
+        ],
+        "chu_Han": 115,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "dài (≥ 105 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 33,
+          "3-4": 6,
+          "5-6": 2,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 80.49,
+          "3-4": 14.63,
+          "5-6": 4.88,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          10
+        ],
+        "chu_Han": 126,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "dài (≥ 105 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 30,
+          "3-4": 7,
+          "5-6": 4,
+          "outside": 2
+        },
+        "ty_le": {
+          "1-2": 69.77,
+          "3-4": 16.28,
+          "5-6": 9.3,
+          "outside": 4.65
+        }
+      },
+      {
+        "cau": [
+          11
+        ],
+        "chu_Han": 126,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "dài (≥ 105 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 31,
+          "3-4": 9,
+          "5-6": 0,
+          "outside": 1
+        },
+        "ty_le": {
+          "1-2": 75.61,
+          "3-4": 21.95,
+          "5-6": 0.0,
+          "outside": 2.44
+        }
+      },
+      {
+        "cau": [
+          12
+        ],
+        "chu_Han": 71,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "ngắn (≤ 85 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 22,
+          "3-4": 2,
+          "5-6": 0,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 91.67,
+          "3-4": 8.33,
+          "5-6": 0.0,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          13
+        ],
+        "chu_Han": 168,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "dài (≥ 141 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 47,
+          "3-4": 9,
+          "5-6": 0,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 83.93,
+          "3-4": 16.07,
+          "5-6": 0.0,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          14
+        ],
+        "chu_Han": 109,
+        "luot_doc": 1,
+        "luot_hoi_thoai_co_o_trong": 1,
+        "muc_tieu": "ngắn (≤ 110 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 30,
+          "3-4": 6,
+          "5-6": 0,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 83.33,
+          "3-4": 16.67,
+          "5-6": 0.0,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          15
+        ],
+        "chu_Han": 127,
+        "luot_doc": 1,
+        "luot_hoi_thoai_co_o_trong": 1,
+        "muc_tieu": "vừa (110–141 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 33,
+          "3-4": 7,
+          "5-6": 2,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 78.57,
+          "3-4": 16.67,
+          "5-6": 4.76,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          16
+        ],
+        "chu_Han": 167,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 2,
+        "muc_tieu": "dài (≥ 141 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 43,
+          "3-4": 8,
+          "5-6": 2,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 81.13,
+          "3-4": 15.09,
+          "5-6": 3.77,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          17
+        ],
+        "chu_Han": 164,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "dài (≥ 140 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 43,
+          "3-4": 3,
+          "5-6": 1,
+          "outside": 1
+        },
+        "ty_le": {
+          "1-2": 89.58,
+          "3-4": 6.25,
+          "5-6": 2.08,
+          "outside": 2.08
+        }
+      },
+      {
+        "cau": [
+          18
+        ],
+        "chu_Han": 96,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 2,
+        "muc_tieu": "ngắn (≤ 114 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 36,
+          "3-4": 1,
+          "5-6": 0,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 97.3,
+          "3-4": 2.7,
+          "5-6": 0.0,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          19
+        ],
+        "chu_Han": 167,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "dài (≥ 140 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 44,
+          "3-4": 5,
+          "5-6": 0,
+          "outside": 2
+        },
+        "ty_le": {
+          "1-2": 86.27,
+          "3-4": 9.8,
+          "5-6": 0.0,
+          "outside": 3.92
+        }
+      },
+      {
+        "cau": [
+          20
+        ],
+        "chu_Han": 139,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 2,
+        "muc_tieu": "vừa (114–140 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 35,
+          "3-4": 10,
+          "5-6": 1,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 76.09,
+          "3-4": 21.74,
+          "5-6": 2.17,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          21,
+          22
+        ],
+        "chu_Han": 183,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "vừa (173–184 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 48,
+          "3-4": 6,
+          "5-6": 3,
+          "outside": 3
+        },
+        "ty_le": {
+          "1-2": 80.0,
+          "3-4": 10.0,
+          "5-6": 5.0,
+          "outside": 5.0
+        }
+      },
+      {
+        "cau": [
+          23,
+          24
+        ],
+        "chu_Han": 193,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "vừa (180–196 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 50,
+          "3-4": 5,
+          "5-6": 3,
+          "outside": 1
+        },
+        "ty_le": {
+          "1-2": 84.75,
+          "3-4": 8.47,
+          "5-6": 5.08,
+          "outside": 1.69
+        }
+      },
+      {
+        "cau": [
+          25,
+          26
+        ],
+        "chu_Han": 269,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 2,
+        "muc_tieu": "dài (≥ 257 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 52,
+          "3-4": 26,
+          "5-6": 3,
+          "outside": 0
+        },
+        "ty_le": {
+          "1-2": 64.2,
+          "3-4": 32.1,
+          "5-6": 3.7,
+          "outside": 0.0
+        }
+      },
+      {
+        "cau": [
+          27,
+          28
+        ],
+        "chu_Han": 239,
+        "luot_doc": 4,
+        "luot_hoi_thoai_co_o_trong": 4,
+        "muc_tieu": "dài (≥ 219 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 63,
+          "3-4": 14,
+          "5-6": 0,
+          "outside": 1
+        },
+        "ty_le": {
+          "1-2": 80.77,
+          "3-4": 17.95,
+          "5-6": 0.0,
+          "outside": 1.28
+        }
+      },
+      {
+        "cau": [
+          29,
+          30
+        ],
+        "chu_Han": 280,
+        "luot_doc": 2,
+        "luot_hoi_thoai_co_o_trong": 2,
+        "muc_tieu": "dài (≥ 266 chữ Hàn)",
+        "token_noi_dung": {
+          "1-2": 73,
+          "3-4": 12,
+          "5-6": 4,
+          "outside": 1
+        },
+        "ty_le": {
+          "1-2": 81.11,
+          "3-4": 13.33,
+          "5-6": 4.44,
+          "outside": 1.11
+        }
+      }
+    ],
+    "phuong_an": [
+      {
+        "cau": 1,
+        "do_dai_4_phuong_an": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "trung_binh": 2.0,
+        "dap_an": "①",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 2,
+        "do_dai_4_phuong_an": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "trung_binh": 2.0,
+        "dap_an": "②",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 3,
+        "do_dai_4_phuong_an": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "trung_binh": 3.0,
+        "dap_an": "①",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 4,
+        "do_dai_4_phuong_an": [
+          15,
+          16,
+          15,
+          14
+        ],
+        "trung_binh": 15.0,
+        "dap_an": "①",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 5,
+        "do_dai_4_phuong_an": [
+          13,
+          14,
+          13,
+          13
+        ],
+        "trung_binh": 13.25,
+        "dap_an": "②",
+        "muc_kho": "dễ"
+      },
+      {
+        "cau": 6,
+        "do_dai_4_phuong_an": [
+          13,
+          13,
+          14,
+          13
+        ],
+        "trung_binh": 13.25,
+        "dap_an": "④",
+        "muc_kho": "vừa"
+      },
+      {
+        "cau": 7,
+        "do_dai_4_phuong_an": [
+          14,
+          13,
+          13,
+          14
+        ],
+        "trung_binh": 13.5,
+        "dap_an": "④",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 8,
+        "do_dai_4_phuong_an": [
+          12,
+          12,
+          13,
+          13
+        ],
+        "trung_binh": 12.5,
+        "dap_an": "④",
+        "muc_kho": "vừa"
+      },
+      {
+        "cau": 9,
+        "do_dai_4_phuong_an": [
+          9,
+          10,
+          8,
+          7
+        ],
+        "trung_binh": 8.5,
+        "dap_an": "②",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 10,
+        "do_dai_4_phuong_an": [
+          8,
+          8,
+          6,
+          8
+        ],
+        "trung_binh": 7.5,
+        "dap_an": "①",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 11,
+        "do_dai_4_phuong_an": [
+          9,
+          9,
+          9,
+          7
+        ],
+        "trung_binh": 8.5,
+        "dap_an": "④",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 12,
+        "do_dai_4_phuong_an": [
+          8,
+          10,
+          9,
+          8
+        ],
+        "trung_binh": 8.75,
+        "dap_an": "③",
+        "muc_kho": "dễ"
+      },
+      {
+        "cau": 13,
+        "do_dai_4_phuong_an": [
+          14,
+          15,
+          14,
+          15
+        ],
+        "trung_binh": 14.5,
+        "dap_an": "②",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 14,
+        "do_dai_4_phuong_an": [
+          13,
+          14,
+          15,
+          13
+        ],
+        "trung_binh": 13.75,
+        "dap_an": "③",
+        "muc_kho": "dễ"
+      },
+      {
+        "cau": 15,
+        "do_dai_4_phuong_an": [
+          14,
+          16,
+          14,
+          15
+        ],
+        "trung_binh": 14.75,
+        "dap_an": "②",
+        "muc_kho": "vừa"
+      },
+      {
+        "cau": 16,
+        "do_dai_4_phuong_an": [
+          16,
+          15,
+          15,
+          16
+        ],
+        "trung_binh": 15.5,
+        "dap_an": "①",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 17,
+        "do_dai_4_phuong_an": [
+          16,
+          16,
+          17,
+          18
+        ],
+        "trung_binh": 16.75,
+        "dap_an": "④",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 18,
+        "do_dai_4_phuong_an": [
+          17,
+          18,
+          17,
+          16
+        ],
+        "trung_binh": 17.0,
+        "dap_an": "①",
+        "muc_kho": "dễ"
+      },
+      {
+        "cau": 19,
+        "do_dai_4_phuong_an": [
+          19,
+          18,
+          19,
+          18
+        ],
+        "trung_binh": 18.5,
+        "dap_an": "③",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 20,
+        "do_dai_4_phuong_an": [
+          16,
+          17,
+          17,
+          17
+        ],
+        "trung_binh": 16.75,
+        "dap_an": "②",
+        "muc_kho": "vừa"
+      },
+      {
+        "cau": 21,
+        "do_dai_4_phuong_an": [
+          14,
+          15,
+          15,
+          17
+        ],
+        "trung_binh": 15.25,
+        "dap_an": "④",
+        "muc_kho": "vừa"
+      },
+      {
+        "cau": 22,
+        "do_dai_4_phuong_an": [
+          14,
+          13,
+          16,
+          16
+        ],
+        "trung_binh": 14.75,
+        "dap_an": "④",
+        "muc_kho": "dễ"
+      },
+      {
+        "cau": 23,
+        "do_dai_4_phuong_an": [
+          15,
+          15,
+          17,
+          17
+        ],
+        "trung_binh": 16.0,
+        "dap_an": "③",
+        "muc_kho": "dễ"
+      },
+      {
+        "cau": 24,
+        "do_dai_4_phuong_an": [
+          16,
+          16,
+          15,
+          15
+        ],
+        "trung_binh": 15.5,
+        "dap_an": "④",
+        "muc_kho": "vừa"
+      },
+      {
+        "cau": 25,
+        "do_dai_4_phuong_an": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "trung_binh": 20.0,
+        "dap_an": "①",
+        "muc_kho": "dễ"
+      },
+      {
+        "cau": 26,
+        "do_dai_4_phuong_an": [
+          19,
+          20,
+          21,
+          19
+        ],
+        "trung_binh": 19.75,
+        "dap_an": "③",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 27,
+        "do_dai_4_phuong_an": [
+          16,
+          16,
+          16,
+          18
+        ],
+        "trung_binh": 16.5,
+        "dap_an": "④",
+        "muc_kho": "vừa"
+      },
+      {
+        "cau": 28,
+        "do_dai_4_phuong_an": [
+          21,
+          20,
+          19,
+          21
+        ],
+        "trung_binh": 20.25,
+        "dap_an": "①",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 29,
+        "do_dai_4_phuong_an": [
+          17,
+          19,
+          19,
+          16
+        ],
+        "trung_binh": 17.75,
+        "dap_an": "②",
+        "muc_kho": "khó"
+      },
+      {
+        "cau": 30,
+        "do_dai_4_phuong_an": [
+          20,
+          16,
+          18,
+          18
+        ],
+        "trung_binh": 18.0,
+        "dap_an": "①",
+        "muc_kho": "dễ"
+      }
+    ],
+    "tu_ngoai_kho": [
+      {
+        "tu_tieng_Han": "그거",
+        "id": "62251",
+        "nghia_id": "2",
+        "nghia_Han": "앞에서 이미 이야기한 대상을 가리키는 말.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "cái đó, việc đó, điều đó",
+            "giai_nghia": "Từ chỉ đối tượng đã nói đến ở phía trước."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62251",
+        "cau": [
+          4
+        ],
+        "xu_ly": "đã thay trong phương án bằng 그 기계",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "그곳",
+        "id": "17207",
+        "nghia_id": "2",
+        "nghia_Han": "앞에서 이미 이야기한 곳을 가리키는 말.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "nơi đó, chỗ đó",
+            "giai_nghia": "Từ chỉ nơi đã nói đến ở phía trước."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207",
+        "cau": [
+          29,
+          30
+        ],
+        "xu_ly": "giữ nơi vừa nhắc tới, không chọn nghĩa gần người nghe",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "꽃씨",
+        "id": "14646",
+        "nghia_id": "1",
+        "nghia_Han": "꽃의 씨앗.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "hạt hoa",
+            "giai_nghia": "Hạt của hoa."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14646",
+        "cau": [
+          21,
+          22
+        ],
+        "xu_ly": "giữ trong lời nghe, phương án dùng 꽃의 씨앗",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "나란히",
+        "id": "16302",
+        "nghia_id": "1",
+        "nghia_Han": "줄을 선 모양이 나오고 들어간 곳이 없이 고르고 가지런하게.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ngay ngắn, ngay hàng thẳng lối",
+            "giai_nghia": "Hình ảnh đứng xếp hàng thẳng tắp không nhô ra thụt vào."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302",
+        "cau": [
+          1
+        ],
+        "xu_ly": "giữ trong lời nghe; các vé xếp ngay hàng",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "더러워지다",
+        "id": "14367",
+        "nghia_id": "1",
+        "nghia_Han": "깨끗하던 것이 때가 생기고 지저분해지다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "trở nên bẩn, trở nên dơ",
+            "giai_nghia": "Thứ vốn sạch sẽ có vết và trở nên dơ bẩn."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14367",
+        "cau": [
+          19
+        ],
+        "xu_ly": "giữ nghĩa bị bẩn vật lý",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "뚜껑",
+        "id": "54161",
+        "nghia_id": "1",
+        "nghia_Han": "그릇이나 상자, 펜 등의 열린 윗부분을 덮거나 막는 물건.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "nắp, vung",
+            "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161",
+        "cau": [
+          23,
+          24
+        ],
+        "xu_ly": "giữ nghĩa nắp hộp",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "자루",
+        "id": "73507",
+        "nghia_id": "1",
+        "nghia_Han": "속에 물건을 담을 수 있게 헝겊 등으로 만든 큰 주머니.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bao, túi",
+            "giai_nghia": "Túi to làm bằng vải... để có thể chứa đồ vật bên trong."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73507",
+        "cau": [
+          10
+        ],
+        "xu_ly": "giữ nghĩa bao đựng; không chọn cán/đơn vị 73508; phương án dùng 봉투 trong kho",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "찍히다",
+        "id": "37218",
+        "nghia_id": "4",
+        "nghia_Han": "어떤 대상이 카메라로 비추어져 그 모양이 필름에 옮겨지다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "được chụp lại, được quay vào",
+            "giai_nghia": "Đối tượng nào đó được phản chiếu vào máy ảnh (máy quay) và hình ảnh đó được chuyển thành phim."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37218",
+        "cau": [
+          4
+        ],
+        "xu_ly": "giữ nghĩa được chụp, không chọn đồng âm 79623",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "차분히",
+        "id": "78202",
+        "nghia_id": "1",
+        "nghia_Han": "마음이 가라앉아 조용하게.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "một cách bình tĩnh và thận trọng, một cách trầm tĩnh",
+            "giai_nghia": "Một cách bình tĩnh và lặng lẽ, thái độ hay tâm trạng không vội vàng hay náo động."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78202",
+        "cau": [
+          17
+        ],
+        "xu_ly": "giữ trạng thái trầm tĩnh khi nói chuyện",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "찬장",
+        "id": "77934",
+        "nghia_id": "1",
+        "nghia_Han": "음식이나 그릇 등을 넣어 두는 장.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "tủ bếp, tủ đựng chén bát, chạn bát",
+            "giai_nghia": "Tủ đựng thức ăn hay bát đĩa..."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77934",
+        "cau": [
+          11
+        ],
+        "xu_ly": "giữ trong lời nghe, bỏ từ ngoài kho khỏi phương án",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "출력",
+        "id": "79127",
+        "nghia_id": "1",
+        "nghia_Han": "컴퓨터 등의 기기나 장치가 입력을 받아 일을 하고 밖으로 결과를 내는 일. 또는 그 결과.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "việc in ấn, đồ in ấn ",
+            "giai_nghia": "Việc các máy móc hay thiết bị như máy tính được nhập liệu và đưa kết quả ra bên ngoài. Hoặc kết quả đó."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79127",
+        "cau": [
+          27,
+          28
+        ],
+        "xu_ly": "giữ nghĩa xuất/in kết quả; không chọn nghĩa công suất 2",
+        "exact_TOPIK": null
+      }
+    ],
+    "ngu_phap_can_duyet": [
+      {
+        "cau": 20,
+        "mau": "다는+분",
+        "ngu_canh": "Lời phỏng vấn thuật quan điểm có người cho rằng không cần giấy; cấu trúc định ngữ trích dẫn. Chưa có kết luận reviewer."
+      },
+      {
+        "cau": 21,
+        "mau": "도록+놓",
+        "ngu_canh": "Phương án đúng diễn đạt mục đích bố trí cho dễ tìm. Chưa có kết luận reviewer."
+      }
+    ],
+    "ghi_chu_muc_kho": "Runner ghi khó cho 21 và 23, nhưng khung gốc 21=vừa,22=dễ,23=dễ,24=vừa; đoạn 21–22=183 và23–24=193 chữ đúng mục tiêu vừa. Không sửa khung/script để làm mất ghi chú.",
+    "b1_da_dung": "Đã đọc da-dung.md. Chưa chạy b1_da_dung.py kiem riêng vì script tạo TemporaryDirectory, trái giới hạn không /tmp. Runner J1 đã chạy."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "1": "xếp vé hai hàng trên bàn",
+    "2": "lấy sổ khỏi ngăn trên",
+    "3": "cốc bán theo ngày 40–20–40",
+    "4": "chụp ảnh có cả nhóm",
+    "5": "đổi ca trực",
+    "6": "mượn ghế",
+    "7": "đáp lời cảm ơn chỉ dẫn",
+    "8": "chấp nhận từ chối đi chung",
+    "9": "nữ lau mặt ngoài kính",
+    "10": "nữ lấy dây buộc cành",
+    "11": "nữ lấy khay",
+    "12": "đổi nhãn chai muối",
+    "13": "lớp làm giấy thủ công",
+    "14": "thi gấp hộp giấy",
+    "15": "lịch kiểm tra mái che cửa hàng",
+    "16": "quy trình sửa nhạc cụ",
+    "17": "chọn giờ tư vấn yên tĩnh",
+    "18": "xác nhận nơi họp",
+    "19": "chọn màu đồng phục theo môi trường làm việc",
+    "20": "bản sao hồ sơ",
+    "21–22": "bố trí quầy hạt giống",
+    "23–24": "thuê hộp vận chuyển",
+    "25–26": "nghề kiểm tra màu mực in",
+    "27–28": "xác nhận giờ trước sửa bảng lịch",
+    "29–30": "nghề điều phối sân khấu"
+  },
+  "limitations": [
+    "Chỉ tự kiểm phần soạn, chưa ĐẠT EVALS VÒNG 1; cần giải mù và duyệt bản ngữ độc lập, gồm hai cảnh báo ngữ pháp.",
+    "Chưa gộp bản tổng, kiểm trùng chủ đề toàn đề/lô hoặc phân bố nhiễu/đáp án toàn đề.",
+    "Tỷ lệ từ đo Kiwi với KEEP và quy tắc từ ghép của checker; là phép đo trong kho dự án, không chứng nhận exact TOPIK. Grade KRDICT chỉ tham khảo.",
+    "Chưa tạo hay xem media/PDF, chưa dựng lời dẫn âm thanh toàn đề, chưa upload/Telegram; không gọi agents, không cấp mã.",
+    "Không chạy riêng b1_da_dung kiem do thư mục tạm; kiểm J1 không thay hoàn toàn kiểm đáp án ngắn đã dùng."
+  ]
+}

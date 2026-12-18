@@ -32,6 +32,18 @@ LOAI = {
 }
 
 
+CHE_DO_VA = """### 9. CHẾ ĐỘ VÁ JSON (thay cho các bước 2–4 của mục 7; làm theo mục này, không dùng Edit trên `de-nhap.md`)
+
+1. Đọc các câu cần sửa (và đoạn chung của nhóm) trong `exams/pbt/{MA_DE}/de-nhap.md` hoặc `exams/pbt/{MA_DE}/vong1/luot/de-trich.md` bằng MỘT lần đọc. Nếu cần tra từ vựng thì gom các từ cần tra vào một lệnh grep.
+2. Ghi MỘT tệp `exams/pbt/{MA_DE}/vong1/luot/va.json` dạng `{"cau": {"8": "<khối câu 8>"}, "nhom": {"7-10": "<khối nhóm 7–10>"}}`:
+   - khối câu = toàn bộ từ dòng `### câu N (điểm; mức khó; đáp án X)` (GIỮ NGUYÊN dòng này) tới hết dòng `Giải thích:`, gồm cả khối VOICE/HÌNH, phương án, `Nhiễu:`, `Giải thích:`;
+   - khối nhóm = từ dòng `## Nhóm a–b` tới trước câu đầu tiên (câu lệnh, `<보기>`), chỉ đưa vào khi phải sửa phần này;
+   - chỉ đưa câu hoặc nhóm cần sửa; mỗi khối viết ĐẦY ĐỦ như trong đề; câu dùng chung một đoạn nghe thì sửa đoạn nghe trong khối của câu đầu.
+3. Chạy một lần: `/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py ap-dung-sua {MA_DE}` (tệp vá cố định là `exams/pbt/{MA_DE}/vong1/luot/va.json`; nếu phiếu sửa không nêu câu có đoạn nghe chung thì thêm `--cho-phep a,b,c`). Lệnh sao lưu, thay đúng các khối, sinh lại phần tự sinh, kiểm cấu trúc khoảng câu đã vá và TRẢ LẠI bản cũ nếu có lỗi (in lý do). Có lỗi thì sửa `va.json` rồi chạy lại.
+4. Không tự chạy `b4_gen_scripts.py` hoặc `b5_check_structure.py` thêm (script đã chạy). Báo lại theo mục 8, ghi rõ khối nào đã vá.
+"""
+
+
 def load_json(p, default):
     try:
         return json.load(open(p, encoding="utf-8"))
@@ -159,6 +171,38 @@ GON_DOC = ("\n\n> CHẾ ĐỘ GỌN (giảm số lượt gọi, 2026-12-15): n�
            "xong nhận xét đọc mù, giữ nguyên thứ tự này). Ghi kết quả bằng đúng MỘT lần Write rồi trả lời cuối.\n")
 
 
+GON_DUYET = ("\n\n> CHẾ ĐỘ GỌN (giảm số lượt gọi): nội dung đề, `design-guide/pbt/chung.md` mục 7 và 8, và các dòng có chữ M của bảng kiểm "
+             "`skill/evals/evals-vong1.md` đã được đính NGUYÊN VĂN ở các phụ lục cuối lời giao việc này; KHÔNG mở lại các file đó bằng Read/Grep/Glob. "
+             "Chỉ mở gói duyệt SAU khi đã viết xong nhận xét đọc mù, giữ nguyên thứ tự này. Ghi kết quả bằng đúng MỘT lần Write rồi trả lời cuối.\n")
+
+
+def muc_chung_7_8(text):
+    """Nguyên văn mục 7 và 8 của design-guide/pbt/chung.md (từ '## 7.' tới trước tiêu đề cấp 2 kế tiếp sau mục 8)."""
+    i = text.find("\n## 7.")
+    if i < 0:
+        return ""
+    sau = re.search(r"(?m)^## (?!7\.|8\.)", text[i + 1:])
+    return text[i + 1: i + 1 + sau.start()].rstrip("\n") + "\n" if sau else text[i + 1:].rstrip("\n") + "\n"
+
+
+def bang_kiem_m(text):
+    """Bảng kiểm của evals-vong1.md rút gọn đúng theo chỉ dẫn của lời giao việc duyệt ('làm các mục có chữ M ở cột Cách,
+    không làm các mục chỉ ghi [S]'): giữ nguyên văn mọi dòng ngoài bảng và mọi dòng bảng có chữ M ở cột Cách; bỏ dòng bảng chỉ [S] hoặc [N]."""
+    ra, bat_dau = [], False
+    for dong in text.splitlines():
+        if re.match(r"^## [A-L]\. ", dong):
+            bat_dau = True
+        if not bat_dau:
+            continue
+        if dong.startswith("|"):
+            o = [x.strip() for x in dong.strip().strip("|").split("|")]
+            if o and re.fullmatch(r"[A-L]\d+[a-z]?", o[0]):
+                if len(o) < 3 or "M" not in {x.strip() for x in o[2].split(",")}:
+                    continue
+        ra.append(dong)
+    return "\n".join(ra).rstrip("\n") + "\n" if ra else ""
+
+
 def tu_chua(d, luot, noi_tuyen, gon=False):
     """Làm mỗi lời giao việc trong luot/ dùng được ở ứng dụng bất kỳ: thêm chân hướng dẫn, và (khi --noi-tuyen) đính nội dung cần đọc.
     gon (mặc định bật ở dòng lệnh): đính sẵn bản mù (giải mù) hoặc đề/bản trích (đọc nội dung, duyệt) để tác nhân khỏi phải đọc từng file;
@@ -200,7 +244,15 @@ def tu_chua(d, luot, noi_tuyen, gon=False):
                 trich = os.path.join(luot, "de-trich.md")
                 nguon, nhan = (doc(trich), "vong1/luot/de-trich.md") if os.path.exists(trich) else (raw, "de-nhap.md, phần trước kịch bản tự sinh")
                 if nguon:
-                    t += GON_DOC + f"\n## Phụ lục: nội dung đề đã đính sẵn (file {nhan})\n\n" + nguon
+                    m78 = bang_m = ""
+                    if name.startswith("duyet"):
+                        m78 = muc_chung_7_8(doc(os.path.join(ROOT, "design-guide", "pbt", "chung.md")))
+                        bang_m = bang_kiem_m(doc(os.path.join(ROOT, "skill", "evals", "evals-vong1.md")))
+                    t += (GON_DUYET if (m78 and bang_m) else GON_DOC) + f"\n## Phụ lục: nội dung đề đã đính sẵn (file {nhan})\n\n" + nguon
+                    if m78 and bang_m:
+                        t += "\n## Phụ lục: design-guide/pbt/chung.md mục 7 và 8 (nguyên văn)\n\n" + m78
+                        t += ("\n## Phụ lục: bảng kiểm skill/evals/evals-vong1.md, chỉ các dòng có chữ M ở cột Cách (nguyên văn; "
+                              "các dòng chỉ [S] hoặc [N] đã lược vì lời giao việc bảo không làm)\n\n" + bang_m)
         open(fp, "w", encoding="utf-8").write(t + "\n" + CHAN_TRANG + "\n")
 
 
@@ -450,8 +502,10 @@ def gom(a):
         chan, canh = phieu_sua(d)
         ok = da_chap_nhan(d)
         txt = lambda xs: "\n".join("- " + x for x in xs) if xs else "(không có)"
-        open(f("sua-loi.md"), "w", encoding="utf-8").write(
-            fill(role_body("07-sua-loi.md"), **base, CHAN=txt(chan), CANH_BAO=txt(canh), KHONG_SUA=txt(ok[:30]) if ok else "(không có)"))
+        sua_loi = fill(role_body("07-sua-loi.md"), **base, CHAN=txt(chan), CANH_BAO=txt(canh), KHONG_SUA=txt(ok[:30]) if ok else "(không có)")
+        if getattr(a, "che_do_va", False):
+            sua_loi = sua_loi.rstrip("\n") + "\n\n" + CHE_DO_VA.replace("{MA_DE}", a.ma_de)
+        open(f("sua-loi.md"), "w", encoding="utf-8").write(sua_loi)
         print(f"Báo cáo exams/pbt/{a.ma_de}/bao-cao-vong1.md có phiếu sửa. Lời giao việc sửa lỗi: vong1/luot/sua-loi.md (vai 07); "
               f"sau khi sửa chạy lại: python3 skill/scripts/b5_round.py chuan-bi {a.ma_de}")
 
@@ -465,6 +519,7 @@ def main():
     ap.add_argument("--so-de", default=None)
     ap.add_argument("--khong-chia", action="store_true", help="cả hai bản duyệt cùng đọc mọi câu (mặc định: lượt từ 20 câu thì chia Nghe/Đọc)")
     ap.add_argument("--bo-qua-chua-gom", action="store_true", help="chuan-bi dù lượt trước chưa gom hết kết quả (sẽ bỏ kết quả đó)")
+    ap.add_argument("--che-do-va", action="store_true", help="gom: thêm vào sua-loi.md chế độ vá JSON (agent sửa ghi một va.json, script b4_ap_dung_sua.py áp dụng)")
     ap.add_argument("--noi-tuyen", action="store_true", help="đính nội dung cần đọc vào lời giao việc, để dùng ở ứng dụng không có công cụ đọc/ghi file")
     ap.add_argument("--khong-gon", action="store_true", help="tắt chế độ gọn (mặc định bật từ 2026-12-15): không đính sẵn bản mù/đề vào lời giao việc, tác nhân tự đọc từng file")
     ap.add_argument("--thu-muc", default=THU_MUC_MAC_DINH, help="đường dẫn thư mục dự án mà agent dùng để đọc/ghi file")

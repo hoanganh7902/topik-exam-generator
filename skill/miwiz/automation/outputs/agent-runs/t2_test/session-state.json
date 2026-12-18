@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "run_id": "t2_test",
+  "created_at": "2026-12-18T11:52:26+07:00",
+  "updated_at": "2026-12-18T16:23:33+07:00",
+  "profile": "codex",
+  "phase": "agent-task-soan",
+  "exams": {
+    "PBT-T2-0099": {
+      "status": "pending",
+      "phase": "bootstrap"
+    },
+    "PBT-T1-0099": {
+      "status": "pending",
+      "phase": "bootstrap"
+    }
+  },
+  "context_cache": {
+    "summary": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_test/context-cache/rules-summary.md",
+    "hashes": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_test/context-cache/rules-hashes.json",
+    "rules_changed": false
+  },
+  "current_files": [
+    "plan.json",
+    "tasks/PBT-T2-0099-soan-nghe.json"
+  ],
+  "last_error": "ValueError: Vai soạn cần phần đã phân công",
+  "history": [
+    {
+      "at": "2026-12-18T11:52:26+07:00",
+      "from": "bootstrap",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T11:52:26+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:52:26+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T11:52:26+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:52:26+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T11:52:27+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:52:34+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T11:52:34+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:52:34+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T11:52:34+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:52:34+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T11:52:34+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:32+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T11:53:32+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:32+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:32+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:32+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:32+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:50+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T11:53:50+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:50+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:50+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:50+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T11:53:50+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T14:04:12+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T14:04:12+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T14:04:12+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T14:04:12+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T14:04:12+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T14:04:12+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:06+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T16:21:06+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:06+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:06+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:06+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:06+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:41+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T16:21:41+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:41+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:41+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:41+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T16:21:41+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:22:41+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T16:22:41+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:22:41+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T16:22:41+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:22:41+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T16:22:41+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:23:33+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-18T16:23:33+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:23:33+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T16:23:33+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-18T16:23:33+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-18T16:23:33+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "automation_id": "t-o-v-ng-5-topik-ii-l-c-23-gi",
+  "run_id": "t2_20261216T0600VN",
+  "report_type": "token_usage",
+  "status": "unavailable",
+  "captured_at": "2026-12-16T11:21:45+07:00",
+  "scope": {
+    "parent_run": "current scheduled run",
+    "child_tasks": "all task receipts under skill/miwiz/automation/outputs/agent-runs/t2_20261216T0600VN",
+    "unrelated_sessions": "excluded"
+  },
+  "sources_checked": [
+    "current agent task receipts under agent-runs/t2_20261216T0600VN",
+    "Codex thread metadata available to this session",
+    "automation memory and prior usage-audit format for schema reference"
+  ],
+  "models_observed": {
+    "gpt-6.1-sol": {
+      "identity": "openai:gpt-6.1",
+      "roles": ["dieu-phoi", "soan", "duyet-A", "sua-loi"],
+      "probe": "PASS"
+    },
+    "gpt-5.6-sol": {
+      "identity": "openai:gpt-5.6",
+      "roles": ["giai-mu"],
+      "probe": "PASS"
+    },
+    "gpt-6-sol": {
+      "identity": "configured:gpt-6-sol",
+      "roles": [],
+      "probe": "PASS; self-reported model identity unavailable"
+    }
+  },
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "output_tokens": null,
+    "reasoning_output_tokens": null,
+    "total_tokens": null
+  },
+  "note": "No system-provided per-thread usage record for this current run was accessible in the permitted metadata/log scope at close time. Project task receipts contain model identity and task outcomes but no token counts. No token total or cost is inferred. A prior run usage audit was not reused because it belongs to a different run.",
+  "cutoff": "2026-12-16T11:21:45+07:00"
+}

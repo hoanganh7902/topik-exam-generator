@@ -1,0 +1,576 @@
+{
+  "part": "nghe-b",
+  "exam": "PBT-T2-0081",
+  "updated_at": "2026-12-16T07:34:53.014913+07:00",
+  "da_soan": {
+    "questions": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "count": 20,
+    "points": 40,
+    "voice_blocks": 10,
+    "image_blocks": 0,
+    "sha256": "9ac4f6756146d91ad2be03f14514c7f1bc64af0e0296b9d5e3481805b91a7d0d"
+  },
+  "checks": {
+    "doctor": "Native Python 3.9 runtime OK",
+    "part_check_groups": [
+      {
+        "range": "31-32",
+        "exit_code": 0
+      },
+      {
+        "range": "33-34",
+        "exit_code": 0
+      },
+      {
+        "range": "35-36",
+        "exit_code": 0
+      },
+      {
+        "range": "37-38",
+        "exit_code": 0
+      },
+      {
+        "range": "39-40",
+        "exit_code": 0
+      },
+      {
+        "range": "41-42",
+        "exit_code": 0
+      },
+      {
+        "range": "43-44",
+        "exit_code": 0
+      },
+      {
+        "range": "45-46",
+        "exit_code": 0
+      },
+      {
+        "range": "47-48",
+        "exit_code": 0
+      },
+      {
+        "range": "49-50",
+        "exit_code": 0
+      }
+    ],
+    "final": {
+      "exit_code": 0,
+      "structure_errors": 0,
+      "structure_notes": 12,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "j1_suspect_pairs": 0,
+      "j1_threshold": 0.45,
+      "compared_exams": 80,
+      "parallel_exams_included": 2
+    },
+    "frame_titles_matched": 20,
+    "metrics": [
+      {
+        "group": "31-32",
+        "hangul": 214,
+        "option_means": [
+          19.75,
+          21.25
+        ],
+        "vocab_1_2_pct": 75.41,
+        "vocab_5_6_pct": 4.92,
+        "within_guide": true
+      },
+      {
+        "group": "33-34",
+        "hangul": 240,
+        "option_means": [
+          13.75,
+          18
+        ],
+        "vocab_1_2_pct": 79.45,
+        "vocab_5_6_pct": 5.48,
+        "within_guide": true
+      },
+      {
+        "group": "35-36",
+        "hangul": 251,
+        "option_means": [
+          21.25,
+          22.75
+        ],
+        "vocab_1_2_pct": 67.5,
+        "vocab_5_6_pct": 3.75,
+        "within_guide": true
+      },
+      {
+        "group": "37-38",
+        "hangul": 264,
+        "option_means": [
+          21.5,
+          21.5
+        ],
+        "vocab_1_2_pct": 62.34,
+        "vocab_5_6_pct": 2.6,
+        "within_guide": true
+      },
+      {
+        "group": "39-40",
+        "hangul": 274,
+        "option_means": [
+          21.5,
+          20.25
+        ],
+        "vocab_1_2_pct": 55.56,
+        "vocab_5_6_pct": 9.88,
+        "within_guide": true
+      },
+      {
+        "group": "41-42",
+        "hangul": 285,
+        "option_means": [
+          20.25,
+          20.25
+        ],
+        "vocab_1_2_pct": 63.86,
+        "vocab_5_6_pct": 8.43,
+        "within_guide": true
+      },
+      {
+        "group": "43-44",
+        "hangul": 279,
+        "option_means": [
+          17.75,
+          22.75
+        ],
+        "vocab_1_2_pct": 56.04,
+        "vocab_5_6_pct": 7.69,
+        "within_guide": true
+      },
+      {
+        "group": "45-46",
+        "hangul": 247,
+        "option_means": [
+          18.75,
+          20
+        ],
+        "vocab_1_2_pct": 57.69,
+        "vocab_5_6_pct": 14.1,
+        "within_guide": true
+      },
+      {
+        "group": "47-48",
+        "hangul": 275,
+        "option_means": [
+          20.75,
+          20.75
+        ],
+        "vocab_1_2_pct": 55.95,
+        "vocab_5_6_pct": 11.9,
+        "within_guide": true
+      },
+      {
+        "group": "49-50",
+        "hangul": 277,
+        "option_means": [
+          19.75,
+          20
+        ],
+        "vocab_1_2_pct": 50.56,
+        "vocab_5_6_pct": 10.11,
+        "within_guide": true
+      }
+    ],
+    "measurement": "Đếm chữ Hàn theo b5_check_structure.han_len; Kiwi native Python 3.9; KEEP của dự án, từ ghép xử lý như cấu trúc; từ không có cấp vẫn tính mẫu số. Không ước lượng.",
+    "distractor_strategy_counts": {
+      "D5": 2,
+      "D2": 1,
+      "D3": 3,
+      "K2": 3,
+      "K1": 4,
+      "K5": 4,
+      "B1": 2,
+      "B2": 2,
+      "B4": 2,
+      "C8": 6,
+      "C3": 9,
+      "C5": 1,
+      "E4": 1,
+      "E1": 2,
+      "C4": 3,
+      "D1": 1,
+      "C7": 3,
+      "N5": 1,
+      "N4": 2,
+      "C6": 3,
+      "D4": 2,
+      "C1": 1,
+      "K4": 1,
+      "C2": 1
+    },
+    "author_self_check": "Tự đối chiếu 4 lựa chọn từng câu với toàn bộ đoạn; chi tiết có thật nhưng không phải ý chính được nêu rõ. Câu39 lời hứa cuối khóa nội dung tiếp theo. Đây là tự kiểm của tác giả, không thay giải mù/reviewer.",
+    "da_dung": "Đã đọc da-dung.md; không có danh sách đáp án ngắn lặp cho phạm vi này. Không chạy riêng b1_da_dung kiem vì dùng thư mục tạm; dùng kiểm J1 trong runner được giao.",
+    "krdict_evidence": [
+      {
+        "word": "가열",
+        "entry_id": "16293",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "sự gia nhiệt, sự làm nóng, sự đun nóng",
+            "giai_nghia": "Sự gia tăng sức nóng đối với vật chất nào đó."
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16293",
+        "decision": "giữ nghĩa nhiệt, không nghĩa bầu không khí",
+        "questions": [
+          41,
+          42
+        ]
+      },
+      {
+        "word": "남김없이",
+        "entry_id": "90982",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "không bỏ sót, toàn bộ, sạch sành sanh",
+            "giai_nghia": "Tất cả không bỏ sót dù chỉ một cái."
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90982",
+        "decision": "giữ",
+        "questions": [
+          35,
+          36
+        ]
+      },
+      {
+        "word": "두드리다",
+        "entry_id": "67476",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "gõ",
+            "giai_nghia": "Đập hoặc đánh liên hồi để phát ra tiếng."
+          }
+        ],
+        "krdict_grade": "중급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476",
+        "decision": "giữ ở 39–40; bỏ ở 43–44 vì nghĩa xử lý vỏ cây không đủ khớp",
+        "questions": [
+          39,
+          40
+        ]
+      },
+      {
+        "word": "마모",
+        "entry_id": "51786",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "sự mòn, sự bào mòn",
+            "giai_nghia": "Việc phần bị ma xát bị mòn và trở nên nhỏ đi hay mất đi."
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=51786",
+        "decision": "giữ",
+        "questions": [
+          45,
+          46
+        ]
+      },
+      {
+        "word": "박자",
+        "entry_id": "57341",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "nhịp, tiết điệu",
+            "giai_nghia": "Nhịp điệu sinh ra bởi những tiếng mạnh và yếu lặp đi lặp lại một cách có quy tắc trong âm nhạc. Hoặc đơn vị đó."
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57341",
+        "decision": "giữ",
+        "questions": [
+          39,
+          40
+        ]
+      },
+      {
+        "word": "신중히",
+        "entry_id": "91266",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "một cách thận trọng ",
+            "giai_nghia": "Một cách rất cẩn thận. "
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91266",
+        "decision": "giữ",
+        "questions": [
+          47,
+          48
+        ]
+      },
+      {
+        "word": "양면",
+        "entry_id": "90559",
+        "sense_id": "3",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "hai hướng, hai mặt",
+            "giai_nghia": "Hai phương hướng hay lĩnh vực."
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=90559",
+        "decision": "đã thay 두 측면",
+        "questions": [
+          46
+        ]
+      },
+      {
+        "word": "유보",
+        "entry_id": "70654",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "sự bảo lưu",
+            "giai_nghia": "Việc không xử lí ngay việc nào đó mà dời lại sau. "
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70654",
+        "decision": "đã thay 판단을 미루다",
+        "questions": [
+          50
+        ]
+      },
+      {
+        "word": "이곳",
+        "entry_id": "71130",
+        "sense_id": "2",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "nơi này",
+            "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+          }
+        ],
+        "krdict_grade": "초급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+        "decision": "đã bỏ",
+        "questions": [
+          43,
+          44
+        ]
+      },
+      {
+        "word": "종료",
+        "entry_id": "75288",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "sự chấm dứt, sự kết thúc, việc hoàn thành, việc kết thúc, việc chấm dứt",
+            "giai_nghia": "Việc một hành động hay công việc nào đó xong. Hoặc việc làm xong việc hay hành động đó."
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75288",
+        "decision": "giữ",
+        "questions": [
+          35,
+          36
+        ]
+      },
+      {
+        "word": "줄기",
+        "entry_id": "79400",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "thân cây",
+            "giai_nghia": "Phần đỡ lấy thực vật, nơi cành, lá hay quả  bám vào và là bộ phận đưa nước hay chất dinh dưỡng hút từ gốc lên đi khắp các bộ phận của cây."
+          }
+        ],
+        "krdict_grade": "중급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79400",
+        "decision": "giữ",
+        "questions": [
+          37,
+          38
+        ]
+      },
+      {
+        "word": "짚다",
+        "entry_id": "37048",
+        "sense_id": "3",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "chỉ ra",
+            "giai_nghia": "Chọn ra một cái trong nhiều cái và chỉ ra."
+          }
+        ],
+        "krdict_grade": "중급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37048",
+        "decision": "đã thay 지적하다; không nhầm 짚 rơm",
+        "questions": [
+          50
+        ]
+      },
+      {
+        "word": "추궁",
+        "entry_id": "79507",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "sự hỏi cung",
+            "giai_nghia": "Việc làm sáng tỏ điều sai trái bằng cách xét hỏi một cách kĩ lưỡng."
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79507",
+        "decision": "đã thay 책임을 묻다",
+        "questions": [
+          48
+        ]
+      },
+      {
+        "word": "학설",
+        "entry_id": "83826",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "học thuyết",
+            "giai_nghia": "Lý thuyết đưa ra và chủ trương về vấn đề mang tính học thuật."
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83826",
+        "decision": "đã thay 이론",
+        "questions": [
+          50
+        ]
+      },
+      {
+        "word": "휘어지다",
+        "entry_id": "87793",
+        "sense_id": "1",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "trở nên lượn vòng, trở nên uốn cong",
+            "giai_nghia": "Cái thẳng trở nên cong."
+          }
+        ],
+        "krdict_grade": "고급",
+        "url": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=87793",
+        "decision": "giữ",
+        "questions": [
+          37,
+          38
+        ]
+      }
+    ],
+    "krdict_missing": [],
+    "krdict_scope": "Tra toàn bộ từ ngoài kho máy từng nêu, kể cả từ đã bỏ; chọn word+entry_id+sense_id. Chỉ lấy mục từ/nghĩa/cấp/link, không ví dụ. Cấp sơ/trung/cao KRDICT là tham khảo, không suy ra exact TOPIK1–6."
+  },
+  "nghi_ngo_j1": {
+    "machine_pairs": [],
+    "topic_proximity_from_assignment_only": [
+      {
+        "pair": "Nghe37–38 / Đọc75–76",
+        "reason": "Cùng cây nhưng cơ chế hướng sáng so với quan sát cành sau gió; khác thông tin và đáp án."
+      },
+      {
+        "pair": "Nghe41–42 / Đọc70–72",
+        "reason": "Cùng nhiệt nhưng thay đổi kích thước gỗ và nước so với ảnh hưởng tới men; không cùng cơ chế cần hỏi."
+      },
+      {
+        "pair": "Nghe49–50 / Đọc89–92",
+        "reason": "Chia hành động theo quan hệ phụ thuộc để đạt đích; không khai thác động lực hoàn tất việc nhỏ."
+      },
+      {
+        "pair": "Nghe39–40 / Nghe47–48",
+        "reason": "Hiệu lệnh cùng tạo âm thanh và bảo tồn nghi lễ tưởng nhớ là hai vấn đề khác nhau."
+      },
+      {
+        "pair": "Nghe43–44 / Đọc102–104",
+        "reason": "Truyền nghề chỉ là nền cho phán đoán vật liệu; không hỏi nghị luận kế thừa trong sáng tạo."
+      }
+    ],
+    "scope": "Không đọc đề cũ hoặc nội dung phần khác; máy so J1 theo runner, các cặp trên đối chiếu danh sách chủ đề trong lời giao. Cần điều phối kiểm toàn đề."
+  },
+  "chu_de": [
+    {
+      "group": "31-32",
+      "topic": "tranh luận duy trì chương trình đọc thơ bệnh viện bằng hình thức tự chọn"
+    },
+    {
+      "group": "33-34",
+      "topic": "lịch sử cách ghi và biểu đạt quan sát mây"
+    },
+    {
+      "group": "35-36",
+      "topic": "khai mạc cuộc thi nấu ăn và tiêu chí tận dụng nguyên liệu"
+    },
+    {
+      "group": "37-38",
+      "topic": "cơ chế đổi hướng qua sinh trưởng của cây"
+    },
+    {
+      "group": "39-40",
+      "topic": "đối thoại giới thiệu hiệu lệnh tham gia trình diễn nhịp trống"
+    },
+    {
+      "group": "41-42",
+      "topic": "nhiệt và mất nước tác động tới kích thước gỗ"
+    },
+    {
+      "group": "43-44",
+      "topic": "phim tài liệu nghề làm giấy từ vỏ cây và phán đoán của nghệ nhân"
+    },
+    {
+      "group": "45-46",
+      "topic": "vai trò có lợi và bất lợi của ma sát"
+    },
+    {
+      "group": "47-48",
+      "topic": "đối thoại bảo tồn ý nghĩa nghi lễ của lễ hội thuyền"
+    },
+    {
+      "group": "49-50",
+      "topic": "chia mục tiêu theo hành động có liên kết với đích cuối"
+    }
+  ],
+  "limitations": [
+    "Chưa gộp de-nhap.md, chưa kiểm toàn đề/lô.",
+    "Chưa giải mù hoặc duyệt bản ngữ độc lập; không tuyên bố ĐẠT EVALS VÒNG1.",
+    "Chưa tạo media/PDF, upload Miwiz hoặc Telegram; không gọi agents.",
+    "Chỉ hai tệp của phần được soạn; runner tạo scratch kiểm theo cơ chế có sẵn.",
+    "Không đọc giáo trình/đề cũ/reviewer/bí mật; không sửa script/chuẩn/quyền."
+  ]
+}

@@ -88,6 +88,109 @@ class AgentRuntimeTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 ar.task(ar.resolve("codex", inventory()), "giai-mu", "PBT-T2-0054", "nghe-a", root=temp)
 
+    def _de_t2_gia(self, temp, noi_dung_cu):
+        """Đề T2 giả đủ khung 104 câu, tu-goi-y, topic-plan và lời giao việc cũ ở mọi phần."""
+        d = Path(temp) / "exams/pbt/PBT-T2-0099"
+        (d / "giao-viec").mkdir(parents=True)
+        (d / "khung.tsv").write_text("so_cau\tky_nang\n" + "".join(f"{i}\tX\n" for i in range(1, 105)), encoding="utf-8")
+        (d / "tu-goi-y.md").write_text("# Kho\n\n## Nghe 1-2 (trần cấp 6)\n- a\n\n## Đọc 1-2 (trần cấp 6)\n- b\n", encoding="utf-8")
+        kh = {p: "chủ đề " + p for p in ("nghe-a", "nghe-b", "viet", "doc-a", "doc-b")}
+        (d / "giao-viec/topic-plan.json").write_text(json.dumps(kh, ensure_ascii=False), encoding="utf-8")
+        for p in kh:
+            (d / "giao-viec" / (p + ".md")).write_text(noi_dung_cu, encoding="utf-8")
+        return d
+
+    def test_soan_instruction_with_old_pacing_is_regenerated_for_that_part_only(self):
+        with tempfile.TemporaryDirectory() as temp:
+            d = self._de_t2_gia(temp, "Ngay sau MỖI nhóm gọi part-check PBT-T2-0099 nghe-a")
+            task = ar.task(ar.resolve("codex", inventory()), "soan", "PBT-T2-0099", "nghe-a", root=temp)
+            moi = (d / "giao-viec/nghe-a.md").read_text(encoding="utf-8")
+            self.assertNotIn("Ngay sau MỖI nhóm", moi)
+            self.assertIn("3–4 nhóm liên tiếp", moi)
+            self.assertIn("PBT-T2-0099", moi)
+            self.assertTrue((d / "goi/nghe-a/khung.tsv").is_file())
+            # phần khác không bị đụng (biên nhận đã lưu mã băm của chúng)
+            self.assertIn("Ngay sau MỖI nhóm", (d / "giao-viec/nghe-b.md").read_text(encoding="utf-8"))
+            self.assertFalse((d / "goi/nghe-b").exists())
+            import hashlib
+            self.assertEqual(task["instruction_sha256"], hashlib.sha256(
+                (d / "giao-viec/nghe-a.md").read_bytes()).hexdigest())
+
+    def test_t1_soan_parts_are_nghe_and_doc_only(self):
+        with tempfile.TemporaryDirectory() as temp:
+            d = Path(temp) / "exams/pbt/PBT-T1-0099"
+            (d / "giao-viec").mkdir(parents=True)
+            (d / "giao-viec/nghe.md").write_text("Lời giao việc T1 theo nhịp mới", encoding="utf-8")
+            plan = ar.resolve("codex", inventory())
+            task = ar.task(plan, "soan", "PBT-T1-0099", "nghe", root=temp)
+            self.assertEqual(task["part"], "nghe")
+            for exam, part in (("PBT-T1-0099", "nghe-a"), ("PBT-T1-0099", "viet"), ("PBT-T2-0099", "nghe")):
+                with self.subTest(exam=exam, part=part), self.assertRaisesRegex(ValueError, "phần đã phân công"):
+                    ar.task(plan, "soan", exam, part, root=temp)
+
+    def test_t1_old_pacing_instruction_is_regenerated_from_topic_plan(self):
+        with tempfile.TemporaryDirectory() as temp:
+            d = Path(temp) / "exams/pbt/PBT-T1-0099"
+            (d / "giao-viec").mkdir(parents=True)
+            (d / "khung.tsv").write_text("so_cau\tky_nang\n" + "".join(f"{i}\tX\n" for i in range(1, 71)), encoding="utf-8")
+            (d / "tu-goi-y.md").write_text("# Kho\n\n## Nghe 1-4 (trần cấp 2)\n- a\n\n## Đọc 31-33 (trần cấp 2)\n- b\n", encoding="utf-8")
+            (d / "giao-viec/topic-plan.json").write_text(json.dumps({"nghe": "chủ đề nghe", "doc": "chủ đề đọc"}, ensure_ascii=False), encoding="utf-8")
+            (d / "giao-viec/doc.md").write_text("Ngay sau MỖI nhóm gọi part-check", encoding="utf-8")
+            ar.task(ar.resolve("codex", inventory()), "soan", "PBT-T1-0099", "doc", root=temp)
+            moi = (d / "giao-viec/doc.md").read_text(encoding="utf-8")
+            self.assertIn("parts/doc.md", moi)
+            self.assertNotIn("Ngay sau MỖI nhóm", moi)
+            self.assertTrue((d / "goi/doc/khung.tsv").is_file())
+
+    def test_t1_reading_bundle_is_built_and_refreshed_when_sources_change(self):
+        with tempfile.TemporaryDirectory() as temp:
+            d = Path(temp) / "exams/pbt/PBT-T1-0099"
+            (d / "giao-viec").mkdir(parents=True)
+            (d / "khung.tsv").write_text("so_cau\tky_nang\n" + "".join(f"{i}\tX\n" for i in range(1, 71)), encoding="utf-8")
+            (d / "tu-goi-y.md").write_text("# Kho\n\n## Nghe 1-4 (trần cấp 2)\n- a\n\n## Đọc 31-33 (trần cấp 2)\n- b\n", encoding="utf-8")
+            (d / "giao-viec/topic-plan.json").write_text(json.dumps({"nghe": "n", "doc": "d"}, ensure_ascii=False), encoding="utf-8")
+            (d / "giao-viec/doc.md").write_text("Ngay sau MỖI nhóm gọi part-check", encoding="utf-8")   # buộc sinh lại từ mẫu
+            plan = ar.resolve("codex", inventory())
+            ar.task(plan, "soan", "PBT-T1-0099", "doc", root=temp)
+            goi = d / "goi/doc"
+            self.assertTrue((goi / "doc-het-1.md").is_file())
+            truoc = (goi / "doc-het-1.md").read_text(encoding="utf-8") + (goi / "doc-het-2.md").read_text(encoding="utf-8")
+            self.assertNotIn("SO_CAU_MOI_9999", truoc)
+            # khung của phần đổi sau khi gói đã dựng: lần giao kế tiếp phải dựng lại gói
+            (goi / "khung.tsv").write_text("so_cau\tky_nang\n31\tSO_CAU_MOI_9999\n", encoding="utf-8")
+            ar.task(plan, "soan", "PBT-T1-0099", "doc", root=temp)
+            sau = "".join(p.read_text(encoding="utf-8") for p in sorted(goi.glob("doc-het-*.md")))
+            self.assertIn("SO_CAU_MOI_9999", sau)
+
+    def test_soan_instruction_up_to_date_is_left_alone(self):
+        with tempfile.TemporaryDirectory() as temp:
+            d = self._de_t2_gia(temp, "Lời giao việc đã theo nhịp mới")
+            ar.task(ar.resolve("codex", inventory()), "soan", "PBT-T2-0099", "viet", root=temp)
+            self.assertEqual((d / "giao-viec/viet.md").read_text(encoding="utf-8"), "Lời giao việc đã theo nhịp mới")
+            self.assertFalse((d / "goi").exists())
+
+    def test_soan_instruction_missing_is_generated_when_topic_plan_exists(self):
+        with tempfile.TemporaryDirectory() as temp:
+            d = self._de_t2_gia(temp, "x")
+            (d / "giao-viec/doc-a.md").unlink()
+            ar.task(ar.resolve("codex", inventory()), "soan", "PBT-T2-0099", "doc-a", root=temp)
+            self.assertIn("chủ đề doc-a", (d / "giao-viec/doc-a.md").read_text(encoding="utf-8"))
+
+    def test_soan_old_pacing_without_topic_plan_is_rejected_not_run(self):
+        with tempfile.TemporaryDirectory() as temp:
+            d = self._de_t2_gia(temp, "Ngay sau MỖI nhóm gọi part-check")
+            (d / "giao-viec/topic-plan.json").unlink()
+            with self.assertRaisesRegex(ValueError, "nhịp kiểm cũ"):
+                ar.task(ar.resolve("codex", inventory()), "soan", "PBT-T2-0099", "viet", root=temp)
+
+    def test_soan_missing_without_topic_plan_keeps_old_error(self):
+        with tempfile.TemporaryDirectory() as temp:
+            d = self._de_t2_gia(temp, "x")
+            (d / "giao-viec/topic-plan.json").unlink()
+            (d / "giao-viec/viet.md").unlink()
+            with self.assertRaisesRegex(ValueError, "Thiếu lời giao việc"):
+                ar.task(ar.resolve("codex", inventory()), "soan", "PBT-T2-0099", "viet", root=temp)
+
     def test_dispatch_rejects_stale_plan_changed_prompt_and_altered_context(self):
         with tempfile.TemporaryDirectory() as temp:
             instruction = Path(temp) / "exams/pbt/PBT-T2-0054/vong1/luot/giai-mu.md"

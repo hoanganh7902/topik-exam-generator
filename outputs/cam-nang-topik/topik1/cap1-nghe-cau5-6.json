@@ -1,0 +1,114 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn câu nói tiếp theo (Nghe 5–6) · TOPIK I cấp 1",
+  "nhan": "CẨM NANG TOPIK I · CẤP 1 · NGHE",
+  "ten": "Câu 5–6: Chọn câu nói tiếp theo",
+  "thong_ke": "<b>2 câu</b> · <b>7 điểm</b> · mỗi câu nghe <b>2 lần</b>"
+ },
+ "khoi": [
+  {"loai": "meo", "chu": "<b>💡 Cách dùng:</b> Đọc bản đồ, học bảng cặp câu xã giao, làm 2 câu mẫu rồi mới luyện đề."},
+  {"loai": "h3", "chu": "🧭 Bản đồ bài học"},
+  {"loai": "bang", "cot": ["Công cụ", "Công thức"], "rong": [32, 68], "dong": [
+   ["Nhận dạng tình huống", "Câu nghe đang chào, cảm ơn, xin lỗi, chúc mừng, mời hay nhờ"],
+   ["Cặp câu xã giao", "Mỗi tình huống có câu đáp quen → chọn câu đáp của cặp"],
+   ["Ngữ pháp cấp 1", "-으세요 · -을까요? · -겠습니다 · -았/었습니다 · -습니다"],
+   ["Bẫy phương án", "Sai chức năng · lặp từ khóa, đổi vị ngữ · đúng ngữ pháp, lạc tình huống"],
+   ["Luyện 10 phút", "Nghe câu đầu → tự nói câu tiếp → nghe lại"]
+  ]},
+  {"loai": "h3", "chu": "🎯 Mục tiêu cấp 1"},
+  {"loai": "bang", "cot": ["", "Con số"], "rong": [32, 68], "dong": [
+   ["Điểm nhóm này", "Câu 5: 4 điểm · câu 6: 3 điểm · cộng <b>7 điểm</b>"],
+   ["Cấp 1 cần", "80/200 tổng. Chia đều hai phần: Nghe khoảng 40 điểm"],
+   ["Nhóm này đóng góp", "7 trên 40 điểm Nghe cần có. Câu 1–16 cộng 55 điểm, là vùng nên chắc"],
+   ["Năng lực cần có", "Trả lời câu hỏi đơn giản về đời sống. Hiểu hội thoại đơn giản"]
+  ]},
+  {"loai": "h3", "chu": "📋 Dạng câu trong đề"},
+  {"loai": "bang", "cot": ["", "Trong đề"], "rong": [32, 68], "dong": [
+   ["Câu lệnh", "다음을 듣고 &lt;보기&gt;와 같이 이어지는 말을 고르십시오."],
+   ["Hội thoại", "2 lượt: một người nói, lượt nói tiếp để trống"],
+   ["Độ dài", "10–22 chữ Hàn"],
+   ["Số lần nghe", "2 lần"],
+   ["Phương án", "4 câu nói tiếp, in trên đề"],
+   ["Khác câu 1–4", "Câu nghe thường không phải câu hỏi: lời chào, lời cảm ơn, lời xin lỗi, lời chúc"]
+  ]},
+  {"loai": "h3", "chu": "🔑 Công thức 2 bước"},
+  {"loai": "bang", "cot": ["Bước", "Nghe gì", "Làm gì"], "rong": [12, 38, 50], "dong": [
+   ["1", "Câu nghe làm chức năng gì", "Gọi tên tình huống: chào, cảm ơn, xin lỗi, chúc mừng, mời, nhờ, gọi điện"],
+   ["2", "Câu đáp quen của tình huống đó", "Chọn câu đáp của cặp (bảng dưới). Loại câu đáp của tình huống khác"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Hai lần nghe:</b> lần 1 gọi tên tình huống · lần 2 kiểm ai đang đi, ai ở lại, ai nhận lời cảm ơn. Đọc trước 4 phương án trong lúc máy đọc số câu."},
+  {"loai": "h3", "chu": "📚 Từ vựng: cặp câu xã giao hay gặp"},
+  {"loai": "bang", "cot": ["Tình huống", "Câu nghe", "Câu nói tiếp", "Nghĩa câu nói tiếp"], "rong": [20, 28, 26, 26], "dong": [
+   ["Gặp lần đầu", "만나서 반갑습니다.", "네, 반갑습니다.", "Vâng, rất vui được gặp"],
+   ["Chia tay, mình ở lại", "안녕히 계십시오.", "안녕히 가십시오.", "Đi bình an nhé (nói với người đi)"],
+   ["Chia tay, mình đi", "안녕히 가십시오.", "안녕히 계십시오.", "Ở lại bình an nhé (nói với người ở lại)"],
+   ["Được cảm ơn", "정말 고마워요.", "아니에요.", "Không có gì"],
+   ["Được xin lỗi", "늦어서 미안해요.", "괜찮아요.", "Không sao"],
+   ["Được chúc mừng", "생일 축하해요.", "고마워요.", "Cảm ơn"],
+   ["Được mời ăn", "자, 식사하세요.", "잘 먹겠습니다.", "Tôi xin phép ăn ạ"],
+   ["Ăn xong", "식사 다 하셨어요?", "네, 잘 먹었습니다.", "Vâng, tôi ăn ngon rồi ạ"],
+   ["Được rủ", "같이 갈까요?", "네, 좋아요.", "Vâng, được đấy"],
+   ["Gọi điện", "여보세요.", "네, 여보세요.", "A lô"],
+   ["Khách vào", "어서 오세요.", "안녕하세요.", "Xin chào"],
+   ["Xin phép, gọi người lạ", "실례합니다.", "네, 말씀하세요.", "Vâng, anh/chị cứ nói"]
+  ]},
+  {"loai": "chuy", "chu": "<b>Hay nhầm:</b> 안녕히 가십시오 là người ở lại nói. 안녕히 계십시오 là người ra về nói. Lối nói đuôi -세요 dùng y như vậy. Nghe xem ai đang đi trước khi chọn."},
+  {"loai": "h3", "chu": "📐 Ngữ pháp cấp 1 cần nghe ra"},
+  {"loai": "bang", "cot": ["Ngữ pháp", "Nghĩa", "Dùng khi", "Nghe → Nói tiếp"], "rong": [18, 17, 33, 32], "dong": [
+   ["<b>-으세요</b>", "hãy, mời", "Dùng khi mời, nhờ lịch sự. Không dùng để nói về việc của chính mình", "여기 앉으세요.<br>→ 네, 감사합니다."],
+   ["<b>-을까요?</b>", "nhé?, được không?", "Dùng khi rủ hoặc đề nghị. Câu đáp là nhận lời hoặc từ chối, không đáp bằng thông tin", "같이 갈까요?<br>→ 네, 좋아요."],
+   ["<b>-겠습니다</b>", "sẽ, xin phép", "Dùng trong câu xã giao trước khi làm việc. Không dùng sau khi việc đã xong", "자, 식사하세요.<br>→ 잘 먹겠습니다."],
+   ["<b>-았/었습니다</b>", "đã", "Dùng trong câu xã giao sau khi việc đã xong. Không dùng trước khi làm", "식사 다 하셨어요?<br>→ 네, 잘 먹었습니다."],
+   ["<b>-습니다 / -어요</b>", "đuôi câu kính trọng", "Câu đáp giữ mức lịch sự của câu nghe. Không đổi sang lối nói thân mật", "감사합니다.<br>→ 아니에요."]
+  ]},
+  {"loai": "h3", "chu": "⚠️ Bẫy hay gặp"},
+  {"loai": "bang", "cot": ["Bẫy", "Nghe", "Phương án bẫy", "Vì sao sai"], "rong": [22, 22, 28, 28], "dong": [
+   ["Sai chức năng", "늦어서 미안해요.", "<s style=\"color:#A32D2D\">생일 축하해요.</s>", "Lời xin lỗi được đáp bằng lời chúc"],
+   ["Đổi vai đi và ở lại", "안녕히 계십시오.", "<s style=\"color:#A32D2D\">안녕히 계십시오.</s>", "Người ở lại không nói 계십시오"],
+   ["Lặp từ khóa, đổi vị ngữ", "생일 축하해요.", "<s style=\"color:#A32D2D\">네, 생일이에요.</s>", "Lặp 생일 nhưng không cảm ơn"],
+   ["Trước, sau lẫn nhau", "자, 식사하세요.", "<s style=\"color:#A32D2D\">잘 먹었습니다.</s>", "Chưa ăn đã nói câu sau khi ăn"],
+   ["Đúng ngữ pháp, lạc tình huống", "같이 갈까요?", "<s style=\"color:#A32D2D\">네, 학교예요.</s>", "Không nhận lời, không từ chối"]
+  ]},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 1: lời chúc mừng"},
+  {"loai": "hoithoai", "luot": [["여자", "민수 씨, 생일 축하해요. 이거 선물이에요."], ["남자", "________"]], "pa": [
+   "① 저도 반가워요.",
+   "② 고맙습니다.",
+   "③ 괜찮아요.",
+   "④ 네, 선물이에요."
+  ]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Tình huống: <b>축하해요</b> + tặng quà → người nam được chúc và nhận quà"],
+   ["2", "Được chúc, được tặng → đáp bằng lời cảm ơn"],
+   ["① sai", "Câu đáp khi gặp lần đầu (sai chức năng)"],
+   ["③ sai", "Câu đáp lời xin lỗi (sai chức năng)"],
+   ["④ sai", "Lặp từ 선물 nhưng không cảm ơn (lặp từ khóa, đổi vị ngữ)"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ②</b> 고맙습니다."},
+  {"loai": "h3", "chu": "✍️ Câu mẫu 2: gọi điện thoại"},
+  {"loai": "hoithoai", "luot": [["남자", "여보세요. 수미 씨 집이에요?"], ["여자", "________"]], "pa": [
+   "① 네, 잘 지내요.",
+   "② 네, 수미 씨 집에 가요.",
+   "③ 안녕히 계십시오.",
+   "④ 네, 잠시만 기다리세요."
+  ]},
+  {"loai": "bang", "cot": ["Bước", "Giải"], "rong": [18, 82], "dong": [
+   ["1", "Tình huống: <b>여보세요</b> → gọi điện, hỏi có đúng nhà Sumi không"],
+   ["2", "Đúng nhà → xác nhận và bảo chờ để gọi Sumi"],
+   ["① sai", "Câu đáp lời hỏi thăm 잘 지내요? (sai chức năng)"],
+   ["② sai", "Lặp 수미 씨 집 nhưng đổi thành việc đi (lặp từ khóa, đổi vị ngữ)"],
+   ["③ sai", "Lời chào ra về, cuộc gọi mới bắt đầu (sai chức năng)"]
+  ]},
+  {"loai": "nen", "chu": "<b>✅ Đáp án: ④</b> 네, 잠시만 기다리세요."},
+  {"loai": "h3", "chu": "🗓️ Luyện mỗi ngày: 10 phút"},
+  {"loai": "bang", "cot": ["Bước", "Làm gì"], "rong": [12, 88], "dong": [
+   ["1", "Nghe câu 5–6 của một đề, dừng trước phương án"],
+   ["2", "Gọi tên tình huống, tự nói to câu nói tiếp"],
+   ["3", "Mở phương án, chọn, đối chiếu đáp án"],
+   ["4", "Chép cặp câu chưa thuộc vào sổ lỗi"],
+   ["5", "Ôn lại sổ lỗi sau 1 ngày và sau 1 tuần"]
+  ]},
+  {"loai": "vidu", "chu": "<b>Lộ trình cấp 1:</b> dạng này nằm ở tuần 2, học cùng câu 1–4. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK I trên Miwiz."},
+  {"loai": "p", "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"},
+  {"loai": "meo", "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK I · Cấp 1 · Câu 5–6 (đề xuất 16 thẻ, chưa tạo)."}
+ ]
+}

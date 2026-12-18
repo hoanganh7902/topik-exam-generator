@@ -1,0 +1,190 @@
+{
+  "part": "viet",
+  "exam": "PBT-T2-0081",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "scope": "Chỉ soạn phần Viết; không cấp mã, điều phối agents hoặc tự ghi kết quả evals.",
+    "frame": "Đủ 4 câu, 100 điểm: 10/10/30/50. Khung để trống mức khó và đáp án trắc nghiệm cho Viết nên tiêu đề dùng tự luận, không tự gán đáp án ①.",
+    "part_check_per_group": [
+      {
+        "scope": "51",
+        "exit_code": 0,
+        "errors": 0,
+        "notes": 0
+      },
+      {
+        "scope": "52",
+        "exit_code": 0,
+        "errors": 0,
+        "notes": 0
+      },
+      {
+        "scope": "53",
+        "exit_code": 0,
+        "errors": 0,
+        "notes": 0
+      },
+      {
+        "scope": "54",
+        "exit_code": 0,
+        "errors": 0,
+        "notes": 0
+      }
+    ],
+    "final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0081 viet --final",
+      "exit_code": 0,
+      "structure_errors": 0,
+      "structure_notes": 0,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "grammar_notes": 0
+    },
+    "sample_lengths": {
+      "53": 266,
+      "54": 626,
+      "method": "len văn bản mẫu, tính cả dấu cách và dấu câu, bỏ xuống dòng giữa các đoạn theo cùng quy tắc của runner"
+    },
+    "blanks": "51 và 52 có đủ ㉠/㉡; mỗi chỗ có một câu mẫu và hai biến thể, đúng ngữ cảnh; lời giải thích phân biệt yêu cầu hỗ trợ/hỏi giờ khác và giới hạn dự đoán/đối chiếu khi đọc.",
+    "media_scripts": "Hai khối HÌNH riêng có code fence: 51 loại D 1654x945 và 53 loại E 1654x1300. Không VOICE/Nhiễu. Cột 2021/2026 có Chuỗi trước Số liệu, hai trục riêng; đủ 6 giá trị, khảo sát nhiều lựa chọn và 3 nguyên nhân. Code-only, không AI.",
+    "chart": "Chạy bộ 40→55, bơi 30→45, cầu lông 25→15; nguyên nhân lần lượt mở rộng đường chạy gần nhà, tăng bể bơi công cộng, tăng phí nhà thể thao. Mẫu không thêm số liệu, dự báo hay lời khuyên; tỷ lệ chọn nhiều hoạt động không cần cộng bằng 100.",
+    "rubric": "51/52 mỗi chỗ 5; 53: 7/7/16 (8×2), 54: 12/12/26 (13×2). Tham chiếu nguyên barem A–F tại standard/pbt/PBT-standard.md mục 5, không tự tạo thang mới.",
+    "da_dung": "Đã đọc da-dung.md: chỉ có nhóm trắc nghiệm, không có đáp án ngắn Viết 51–54 bị liệt kê.",
+    "corrected_machine_flag": "Lần đầu kiểm 54 báo đuôi -습니다 do regex khớp hậu tố 니다 của 아니다 trong 것은 아니다; đã diễn đạt lại thành 높이지는 않는다, giữ nguyên ý, rồi kiểm lại riêng 54 và final đều sạch.",
+    "vocab_note": "Runner bỏ qua kiểm từ Viết, vì vậy quét bổ sung toàn văn bằng Kiwi native Python3.9, gồm câu lệnh, đề, lớp chữ, mẫu, biến thể và ghi chú có chữ Hàn. Không chỉ tra từ chuyên biệt. Dẫn chứng chỉ lấy mục từ/nghĩa/cấp/link; không lấy ví dụ. Nhãn KRDICT không phải exact TOPIK1–6.",
+    "vocab_evidence": [
+      {
+        "token": "이용료",
+        "question": 53,
+        "tu_tieng_Han": "이용료",
+        "id": "73470",
+        "sense_id": "1",
+        "meaning_ko": "이용한 값으로 내는 돈.",
+        "meaning_vi": "phí sử dụng; tiền trả cho việc sử dụng",
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73470",
+        "decision": "Giữ: đúng nghĩa phí sử dụng nhà thể thao, nguyên nhân được nêu rõ trong tài liệu."
+      },
+      {
+        "token": "참여율",
+        "question": 53,
+        "tu_tieng_Han": "참여율",
+        "id": "600296",
+        "sense_id": "1",
+        "meaning_ko": "여러 사람이 같이 하는 어떤 일에 끼어들어 함께 일하는 비율.",
+        "meaning_vi": "tỷ lệ tham dự",
+        "krdict_grade": "없음",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600296",
+        "decision": "Giữ: tỷ lệ tham gia hoạt động thể thao, định nghĩa tiêu chí tham gia in rõ trên hình. Nguồn không gán cấp."
+      },
+      {
+        "token": "내려지",
+        "question": 54,
+        "tu_tieng_Han": "내려지다",
+        "id": "28424",
+        "sense_id": "2",
+        "meaning_ko": "결정 등이 정해지다.",
+        "meaning_vi": "được đưa ra; quyết định được đưa ra",
+        "krdict_grade": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28424",
+        "decision": "Giữ: 결정이 내려진 quá trình ra quyết định; không dùng nghĩa 1 di chuyển xuống, 3 trao huân chương hoặc 4 ban lệnh."
+      }
+    ],
+    "removed_vocab": [
+      {
+        "token": "%포인트",
+        "question": 53,
+        "lookup": "Không tìm thấy mục từ đúng literal trong KRDICT JSONL; không nhận mục đồng âm hoặc bịa cấp.",
+        "decision": "Đã bỏ cụm nêu chênh lệch khỏi mẫu; giữ đủ sáu tỷ lệ để mô tả tăng/giảm. Quét cuối không còn token này."
+      }
+    ],
+    "unverified_retained_vocab": [],
+    "kiwi_full_scan": {
+      "python": "3.9.6",
+      "runtime_lib": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/topik-macos-py39/lib",
+      "tags": [
+        "MAG",
+        "MM",
+        "NNG",
+        "NP",
+        "VA",
+        "VV",
+        "VX",
+        "XR"
+      ],
+      "normalization": "Chấp nhận token hoặc token+다 khi có trong vocab_final, chỉ kiểm token chứa chữ Hàn.",
+      "per_question": {
+        "51": {
+          "content_tokens": 91,
+          "outside_vocab": []
+        },
+        "52": {
+          "content_tokens": 85,
+          "outside_vocab": []
+        },
+        "53": {
+          "content_tokens": 139,
+          "outside_vocab": [
+            "이용료",
+            "참여율"
+          ]
+        },
+        "54": {
+          "content_tokens": 218,
+          "outside_vocab": [
+            "내려지"
+          ]
+        }
+      },
+      "verified_krdict_records": [
+        "내려지다",
+        "이용료",
+        "참여율"
+      ],
+      "unverified": []
+    }
+  },
+  "nghi_ngo_j1": {
+    "pairs": [],
+    "threshold": 0.45,
+    "compared_exams": 80,
+    "in_progress_exams": 2,
+    "result": "0 cặp nghi ngờ; không có cặp máy nêu cần phân tích hoặc sửa.",
+    "scope_note": "Không đọc đề cũ hoặc reviewer; J1 do runner đối chiếu. Cần tiếp tục kiểm toàn đề sau gộp."
+  },
+  "chu_de": [
+    {
+      "question": 51,
+      "topic": "Tin nhắn mời hỗ trợ phân loại/xếp sách và hỏi thời gian thay thế",
+      "within_exam": "Khác Đọc 80 về phục hồi kho sách: nhiệm vụ giao tiếp hẹn giờ hỗ trợ, không bàn phục hồi tư liệu."
+    },
+    {
+      "question": 52,
+      "topic": "Dự đoán trước khi đọc, kiểm chứng và điều chỉnh trong khi đọc",
+      "within_exam": "Khác chương trình đọc thơ và các đoạn học bằng thử nghiệm/câu hỏi; trọng tâm là quan hệ dự đoán–văn bản."
+    },
+    {
+      "question": 53,
+      "topic": "Tỷ lệ tham gia chạy bộ, bơi, cầu lông năm 2021/2026 và nguyên nhân",
+      "within_exam": "Khác thuê xe chở hàng và biểu đồ số đơn giao; đo mô tả tỷ lệ thể thao với 3 nguyên nhân cho sẵn."
+    },
+    {
+      "question": 54,
+      "topic": "Lợi ích, hạn chế và cách dùng bản ghi âm cuộc họp",
+      "within_exam": "Khác nguyên tắc lắng nghe: trọng tâm độ chính xác bản ghi, ngại phát biểu, bảo quản và khai thác dữ liệu."
+    }
+  ],
+  "limitations": [
+    "Chưa gộp de-nhap.md, chưa kiểm trùng chủ đề toàn đề; điều phối phải thực hiện sau khi các phần bàn giao.",
+    "Chưa giải mù/duyệt bản ngữ độc lập, chưa ĐẠT EVALS VÒNG 1.",
+    "Chưa chạy riêng b1_da_dung kiem vì lời giao chỉ cho phép runner part-check; đã đọc bảng và chạy J1.",
+    "Chưa tạo hoặc xem ảnh/PDF, không media/upload/Miwiz/Telegram."
+  ],
+  "checked_at": "2026-12-16T07:40:38.784854+07:00",
+  "draft_sha256": "f49ec6f595eb4aa92075ad7aeff96c4b47872f9e26c9bb6a5a4c0be57f2cb30b"
+}

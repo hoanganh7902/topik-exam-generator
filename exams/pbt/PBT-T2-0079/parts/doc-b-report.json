@@ -1,0 +1,705 @@
+{
+  "part": "doc-b",
+  "ma_de": "PBT-T2-0079",
+  "thoi_gian": "2026-12-16T06:47:13.465850+07:00",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0079 doc-b",
+    "nhom_da_kiem": [
+      "80-81",
+      "82-85",
+      "86-88",
+      "89-92",
+      "93-95",
+      "96-97",
+      "98-99",
+      "100-101",
+      "102-104"
+    ],
+    "final_exit_code": 0,
+    "cau": 25,
+    "diem": 50,
+    "cau_lenh_4_nhom_cuoi": "Giữ nguyên văn, số thật 42–50",
+    "cau_dap_an_muc_kho": "Khớp khung.tsv",
+    "cau_truc_loi": 0,
+    "cau_truc_ghi_chu": 10,
+    "ngu_phap": {
+      "CHAN": 0,
+      "CANH_BAO": 6,
+      "chi_tiet": [
+        {
+          "cau": [
+            84
+          ],
+          "mau": "려+하",
+          "nguoi_soan": "Ý định tăng phần ngân sách; mẫu không khớp danh mục máy, cần duyệt độc lập"
+        },
+        {
+          "cau": [
+            96,
+            97
+          ],
+          "mau": "던+쪽",
+          "nguoi_soan": "Định ngữ hồi tưởng với danh từ chỉ hướng; một đoạn chung bị báo hai lần, cần duyệt độc lập"
+        },
+        {
+          "cau": [
+            102,
+            103,
+            104
+          ],
+          "mau": "려+하",
+          "nguoi_soan": "Ý định của thiết kế quá khứ; một đoạn chung bị báo ba lần, cần duyệt độc lập"
+        }
+      ]
+    },
+    "mo_ho_may": "0 lỗi chắc chắn; không thay giải mù",
+    "thu_tung_vi_tri_chen": {
+      "93": "㉡: sau lỗ, trước chuyển động khí; các vị trí khác thiếu tiền ngữ hoặc đảo nhân quả",
+      "94": "㉠: giới thiệu hai nơi trú trước 이 두 후보; ba vị trí khác đều quá muộn",
+      "95": "㉡: giới thiệu ba chấm sau câu bị lược, trước 그 세 개의 점; ba vị trí khác không tạo được chuỗi tham chiếu"
+    },
+    "nhan_nhieu": "b5_check_nhan.kiem: []",
+    "do_dai_do_may": {
+      "80": {
+        "chu_Han": 13,
+        "TB_phuong_an_chu_Han": 25.25,
+        "so_cau_van": 0
+      },
+      "81": {
+        "chu_Han": 22,
+        "TB_phuong_an_chu_Han": 26.75,
+        "so_cau_van": 0
+      },
+      "82": {
+        "chu_Han": 137,
+        "TB_phuong_an_chu_Han": 10.0,
+        "so_cau_van": 5
+      },
+      "83": {
+        "chu_Han": 118,
+        "TB_phuong_an_chu_Han": 11.75,
+        "so_cau_van": 5
+      },
+      "84": {
+        "chu_Han": 134,
+        "TB_phuong_an_chu_Han": 11.75,
+        "so_cau_van": 5
+      },
+      "85": {
+        "chu_Han": 117,
+        "TB_phuong_an_chu_Han": 9.75,
+        "so_cau_van": 5
+      },
+      "86": {
+        "chu_Han": 175,
+        "TB_phuong_an_chu_Han": 23.75,
+        "so_cau_van": 5
+      },
+      "87": {
+        "chu_Han": 181,
+        "TB_phuong_an_chu_Han": 23.25,
+        "so_cau_van": 6
+      },
+      "88": {
+        "chu_Han": 161,
+        "TB_phuong_an_chu_Han": 21.25,
+        "so_cau_van": 5
+      },
+      "89": {
+        "chu_Han": 123,
+        "TB_phuong_an_chu_Han": 24.25,
+        "so_cau_van": 4
+      },
+      "90": {
+        "chu_Han": 165,
+        "TB_phuong_an_chu_Han": 24.5,
+        "so_cau_van": 5
+      },
+      "91": {
+        "chu_Han": 173,
+        "TB_phuong_an_chu_Han": 23.25,
+        "so_cau_van": 5
+      },
+      "92": {
+        "chu_Han": 174,
+        "TB_phuong_an_chu_Han": 25.5,
+        "so_cau_van": 5
+      },
+      "93": {
+        "chu_Han": 200,
+        "TB_phuong_an_chu_Han": 0.0,
+        "so_cau_van": 6
+      },
+      "94": {
+        "chu_Han": 208,
+        "TB_phuong_an_chu_Han": 0.0,
+        "so_cau_van": 6
+      },
+      "95": {
+        "chu_Han": 213,
+        "TB_phuong_an_chu_Han": 0.0,
+        "so_cau_van": 6
+      },
+      "96": {
+        "chu_Han": 405,
+        "TB_phuong_an_chu_Han": 4.5,
+        "so_cau_van": 19
+      },
+      "97": {
+        "chu_Han": 405,
+        "TB_phuong_an_chu_Han": 21.5,
+        "so_cau_van": 19
+      },
+      "98": {
+        "chu_Han": 278,
+        "TB_phuong_an_chu_Han": 14.0,
+        "so_cau_van": 10
+      },
+      "99": {
+        "chu_Han": 278,
+        "TB_phuong_an_chu_Han": 22.75,
+        "so_cau_van": 10
+      },
+      "100": {
+        "chu_Han": 311,
+        "TB_phuong_an_chu_Han": 23.75,
+        "so_cau_van": 9
+      },
+      "101": {
+        "chu_Han": 311,
+        "TB_phuong_an_chu_Han": 23.25,
+        "so_cau_van": 9
+      },
+      "102": {
+        "chu_Han": 366,
+        "TB_phuong_an_chu_Han": 25.0,
+        "so_cau_van": 10
+      },
+      "103": {
+        "chu_Han": 366,
+        "TB_phuong_an_chu_Han": 13.75,
+        "so_cau_van": 10
+      },
+      "104": {
+        "chu_Han": 366,
+        "TB_phuong_an_chu_Han": 25.0,
+        "so_cau_van": 10
+      }
+    },
+    "do_dai_khung": "Tất cả đoạn và TB phương án trong khoảng guide/khung; tiêu đề không cần dấu chấm; 93–95 gồm câu 보기, phương án ký hiệu không đếm chữ",
+    "tu_ngoai_kho": "16 dạng gốc giữ ở đoạn, không ở phương án; từng câu trong ngưỡng cho phép",
+    "bang_dan_chung_KRDICT": [
+      {
+        "token_may": "공방",
+        "tu_tieng_Han": "공방",
+        "id": "23300",
+        "sense_id": "1",
+        "nghia_Han": "공예품을 만드는 작업을 하는 곳.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "phòng thủ công",
+            "giai_nghia": "Nơi làm các sản phẩm thủ công mỹ nghệ."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=23300",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "공구",
+        "tu_tieng_Han": "공구",
+        "id": "22609",
+        "sense_id": "1",
+        "nghia_Han": "톱, 망치, 송곳 등 물건을 만들거나 고치는 데에 쓰는 기구나 도구.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "công cụ",
+            "giai_nghia": "Dụng cụ hay đồ dùng dùng trong việc sửa chữa hoặc làm đồ đạc như búa, cưa, mũi khoan v.v..."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22609",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "부피",
+        "tu_tieng_Han": "부피",
+        "id": "26783",
+        "sense_id": "1",
+        "nghia_Han": "물체가 차지하는 공간의 크기.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "thể tích",
+            "giai_nghia": "Độ lớn của không gian mà vật thể chiếm giữ."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26783",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "가락",
+        "tu_tieng_Han": "가락",
+        "id": "14847",
+        "sense_id": "3",
+        "nghia_Han": "음악에서 음의 높낮이의 흐름.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "Garak; nhịp",
+            "giai_nghia": "Giai điệu cao thấp của âm trong âm nhạc."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14847",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "건드리다",
+        "tu_tieng_Han": "건드리다",
+        "id": "16289",
+        "sense_id": "1",
+        "nghia_Han": "손으로 살짝 만지거나 무엇으로 대다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "chạm, đụng",
+            "giai_nghia": "Chạm nhẹ bằng tay hoặc tiếp xúc bằng một vật gì đó."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16289",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "돌기",
+        "tu_tieng_Han": "돌기",
+        "id": "48217",
+        "sense_id": "1",
+        "nghia_Han": "피부나 사물의 표면에 볼록하게 튀어나온 부분.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "chỗ sưng u, chỗ sưng bướu",
+            "giai_nghia": "Phần bị phồng lồi lên trên da hoặc bề mặt của sự vật."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48217",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "결함",
+        "tu_tieng_Han": "결함",
+        "id": "30381",
+        "sense_id": "1",
+        "nghia_Han": "전체를 완전하지 못하게 하여 흠이 되는 부분.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "điểm thiếu sót, lỗ hỏng",
+            "giai_nghia": "Phần thiếu sót làm cho không thể hoàn thành toàn bộ."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30381",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "나란히",
+        "tu_tieng_Han": "나란히",
+        "id": "16302",
+        "sense_id": "2",
+        "nghia_Han": "선이나 면이 서로 평행하게.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "song song",
+            "giai_nghia": "Đường thẳng hay mặt phẳng song hành với nhau."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "원문",
+        "tu_tieng_Han": "원문",
+        "id": "69804",
+        "sense_id": "1",
+        "nghia_Han": "다른 곳에 옮겨 적거나 다른 나라 말로 바꾸거나 고치고 다듬은 글이 아닌 원래의 글.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "nguyên văn, bản gốc",
+            "giai_nghia": "Đoạn văn nguyên bản không phải là đoạn văn đã được chỉnh sửa hoặc thay đổi sang một ngôn ngữ khác hay được sao chép lại từ một nơi khác."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69804",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "풀이",
+        "tu_tieng_Han": "풀이하다",
+        "id": "83647",
+        "sense_id": "1",
+        "nghia_Han": "모르거나 어려운 것을 알기 쉽게 밝혀 말하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "giải, giải nghĩa, giải thích",
+            "giai_nghia": "Làm sáng tỏ rồi nói một cách dễ hiểu để biết về điều khó khăn hoặc không biết"
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83647",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "낡다",
+        "tu_tieng_Han": "낡다",
+        "id": "36846",
+        "sense_id": "1",
+        "nghia_Han": "물건이 오래되어 허름하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "cũ",
+            "giai_nghia": "Đồ vật lâu ngày sờn."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=36846",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "네모나다",
+        "tu_tieng_Han": "네모나다",
+        "id": "41457",
+        "sense_id": "1",
+        "nghia_Han": "네모 모양으로 되어 있다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "hình vuông, hình tứ giác",
+            "giai_nghia": "Nó có hình vuông."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=41457",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "두드리다",
+        "tu_tieng_Han": "두드리다",
+        "id": "67476",
+        "sense_id": "1",
+        "nghia_Han": "소리가 나도록 잇따라 치거나 때리다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "gõ",
+            "giai_nghia": "Đập hoặc đánh liên hồi để phát ra tiếng."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "선명",
+        "tu_tieng_Han": "선명하다",
+        "id": "44897",
+        "sense_id": "1",
+        "nghia_Han": "뚜렷하고 분명하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "rõ rệt, rõ nét, rõ ràng",
+            "giai_nghia": "Rõ ràng và phân minh."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=44897",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "자루",
+        "tu_tieng_Han": "자루",
+        "id": "73508",
+        "sense_id": "1",
+        "nghia_Han": "손으로 다루는 연장이나 기구 등의 끝에 달린 손잡이.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "jaru; cán",
+            "giai_nghia": "Tay cầm ở phía cuối của những thứ sử dụng bằng tay như đồ dùng hay dụng cụ."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73508",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "특혜",
+        "tu_tieng_Han": "특혜",
+        "id": "82611",
+        "sense_id": "1",
+        "nghia_Han": "특별한 은혜나 혜택.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "đặc ân, đặc ưu",
+            "giai_nghia": "Ân huệ hay ưu đãi đặc biệt."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82611",
+        "giu_trong_ban_cuoi": true
+      },
+      {
+        "token_may": "일률",
+        "tu_tieng_Han": "일률",
+        "id": "72783",
+        "sense_id": "1",
+        "nghia_Han": "일을 처리하는 태도나 방식이 한결같음.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "đồng  loạt, nhất loạt, như nhau",
+            "giai_nghia": "Việc thái độ hay phương thức xử lý việc giống nhau."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72783",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "튀어나오다",
+        "tu_tieng_Han": "튀어나오다",
+        "id": "82397",
+        "sense_id": "1",
+        "nghia_Han": "겉으로 툭 내밀어져 나오다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bắn ra, vọt ra, tuôn ra",
+            "giai_nghia": "Bị đẩy mạnh ra bên ngoài."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82397",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "오래가다",
+        "tu_tieng_Han": "오래가다",
+        "id": "68087",
+        "sense_id": "1",
+        "nghia_Han": "상태나 현상이 긴 시간 동안 계속되다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "lâu, bền, dai ",
+            "giai_nghia": "Tình trạng hay hiện tượng được tiếp tục trong thời gian dài. "
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=68087",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "경과",
+        "tu_tieng_Han": "경과",
+        "id": "32305",
+        "sense_id": "3",
+        "nghia_Han": "일이 진행되는 과정.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "quá trình diễn biến, tiến trình",
+            "giai_nghia": "Quá trình sự việc được tiến hành."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32305",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "즉각",
+        "tu_tieng_Han": "즉각",
+        "id": "76794",
+        "sense_id": "1",
+        "nghia_Han": "바로 당장.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "tức khắc, tức thì",
+            "giai_nghia": "Ngay lập tức."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=76794",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "지탱",
+        "tu_tieng_Han": "지탱하다",
+        "id": "77805",
+        "sense_id": "1",
+        "nghia_Han": "어떤 것을 버티거나 견디거나 유지하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "giữ vững, giữ nguyên",
+            "giai_nghia": "Chịu đựng hoặc kiên nhẫn hoặc duy trì y nguyên sự vật nào đó."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77805",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "후련",
+        "tu_tieng_Han": "후련하다",
+        "id": "88066",
+        "sense_id": "2",
+        "nghia_Han": "마음에 답답하게 맺혔던 것이 풀려 시원하다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "sảng khoái, thoải mái",
+            "giai_nghia": "Cái đang khúc mắc trong lòng một cách khó chịu được giải tỏa và thấy thoải mái."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=88066",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "유보",
+        "tu_tieng_Han": "유보하다",
+        "id": "70739",
+        "sense_id": "1",
+        "nghia_Han": "어떤 일의 처리를 당장 하지 않고 뒤로 미루다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "bảo lưu",
+            "giai_nghia": "Không xử lí ngay việc nào đó mà dời lại sau. "
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70739",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "외형",
+        "tu_tieng_Han": "외형",
+        "id": "69169",
+        "sense_id": "1",
+        "nghia_Han": "사물의 겉모양.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "ngoại hình",
+            "giai_nghia": "Hình dáng bên ngoài của sự vật."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69169",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "같아지다",
+        "tu_tieng_Han": "같아지다",
+        "id": "22770",
+        "sense_id": "1",
+        "nghia_Han": "같게 되다.",
+        "nghia_Viet": [
+          {
+            "tu_tuong_duong": "trở nên giống nhau, trở nên tương tự nhau",
+            "giai_nghia": "Được giống nhau."
+          }
+        ],
+        "grade_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22770",
+        "giu_trong_ban_cuoi": false
+      },
+      {
+        "token_may": "원통",
+        "tu_tieng_Han": "원통",
+        "id_khong_phu_hop": "69560",
+        "nghia_khong_phu_hop": "uất hận; không phải khối trụ",
+        "xac_minh_nghia_can_dung": false,
+        "giu_trong_ban_cuoi": false,
+        "thay_bang": "둥근 기둥 / 기둥; được part-check xác nhận trong kho"
+      }
+    ],
+    "luu_y_cap": "초급/중급/고급 chỉ tham khảo KRDICT, không chứng minh exact TOPIK1–6",
+    "nguon_tra": "vocab/krdict_han_viet.jsonl; chỉ trích từ/nghĩa/cấp/link, không ví dụ"
+  },
+  "nghi_ngo_j1": {
+    "may": {
+      "cap": 0,
+      "nguong": 0.45,
+      "de_trong_so": 79,
+      "de_dang_soan_song_song": 1
+    },
+    "doi_chieu_chu_de": [
+      {
+        "cap": "85 và Nghe49–50",
+        "ly_do": "Chỉ cùng bề mặt dừng/nghỉ. 85 là lượt nói cho đối phương xử lý nghĩa; Nghe là nghỉ đúng lúc. Không dùng hồi phục sức/năng suất làm đáp án 85."
+      },
+      {
+        "cap": "89 và 92",
+        "ly_do": "89 đánh giá cá nhân qua hoàn thành lời hứa; 92 niềm tin vào tổ chức qua minh bạch cả thất bại, không dùng lời hứa hoàn thành."
+      },
+      {
+        "cap": "91 và 102–104",
+        "ly_do": "91 chuyện kể giúp hiểu trải nghiệm cá nhân; 102–104 lưu ngữ cảnh thiết kế và cho diễn giải mới để sáng tạo. Không dùng chuyện kể cá nhân làm lập luận nhóm cuối."
+      },
+      {
+        "cap": "80 và 96–97",
+        "ly_do": "80 tin xưởng gốm hoạt động lại; 96–97 tiểu thuyết mất không gian nghề cũ. Nghề/văn bản/mục tiêu đo khác."
+      }
+    ],
+    "khong_doc_de_cu": true
+  },
+  "chu_de": {
+    "80": "Phục hồi xưởng gốm",
+    "81": "Phòng dụng cụ dùng chung",
+    "82": "Diễn đạt mục tiêu bằng hành động",
+    "83": "Học qua phản chiếu quyết định",
+    "84": "Cân bằng nhu cầu ngân sách riêng và chung",
+    "85": "Khoảng dừng luân phiên hội thoại",
+    "86": "So lượng mưa theo diện tích và vị trí bình",
+    "87": "Cơ chế hộp nhạc quay tay",
+    "88": "Khoảng cách nhìn và khe tranh ghép",
+    "89": "Hoàn tất việc đã hứa",
+    "90": "Chấp nhận thời gian học chậm",
+    "91": "Giá trị câu chuyện trải nghiệm",
+    "92": "Minh bạch để duy trì niềm tin tổ chức",
+    "93": "Hấp thụ âm",
+    "94": "Cá chọn nơi trú qua kinh nghiệm",
+    "95": "Phê bình cách người dịch để lại khoảng suy nghĩ",
+    "96–97": "Tiểu thuyết người sửa giày trở lại phố cũ",
+    "98–99": "Công bằng cơ hội và khác biệt điều kiện",
+    "100–101": "Giới hạn áp dụng lời khuyên chung",
+    "102–104": "Ký ức lưu trữ nối tiếp sáng kiến"
+  },
+  "limitations": [
+    "Chưa ĐẠT EVALS VÒNG1: chưa giải mù và duyệt bản ngữ; 6 cảnh báo ngữ pháp chờ duyệt, không tự ghi reviewer.",
+    "Chưa kiểm toàn đề/lô, tỷ lệ từ theo cấp chính xác và exactTOPIK; KRDICT grade không thay cấp TOPIK.",
+    "Không chạy riêng b1_da_dung.py kiem vì tạo scratch ngoài hai file; đã đọc da-dung và kiểm J1 bằng runner được giao.",
+    "Không có nghĩa khối trụ của 원통 trong kho tra; đã bỏ và thay từ trong kho, không nhận nhầm đồng âm uất hận.",
+    "Chỉ ghi doc-b.md và doc-b-report.json trong dự án; runner tự tạo báo cáo scratch chuẩn dưới .runtime/part-checks.",
+    "Chưa gộp bản nháp tổng; không agents/evals/media/upload/Telegram theo lời giao."
+  ]
+}

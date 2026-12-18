@@ -1,0 +1,14 @@
+# Nhận xét trước khi mở gói duyệt — lượt sửa PBT-T2-0088
+
+Phạm vi: 3, 55, 73, 97, 98, 99; đọc đoạn dùng chung từ phụ lục lời giao, không mở de-nhap.md hoặc kết quả giải mù. Chưa mở gói duyệt hiện tại khi ghi file này.
+
+Giới hạn độc lập: bộ nhớ automation bắt buộc đọc ở đầu phiên đã chứa tóm tắt duyệt và sửa của lượt trước cho cùng đề. Do đó đây là nhận xét trước khi mở gói hiện tại, KHÔNG phải bằng chứng về một ngữ cảnh mù hoàn toàn mới. Host tự nhận GPT-6; chưa có bằng chứng xác nhận alias gpt-6.1-sol của profile duyệt A. Không tạo biên nhận model hoặc phiên độc lập giả.
+
+- Câu 3: chọn ③. Lời đọc cho 40–25–25–35, thứ Hai cao nhất; 그보다 chỉ mức 25 của hai ngày trước, 열 개 많은 cho 35. 열 개 là đúng dạng trước đơn vị đếm; không thấy lỗi mới trong sửa này. Các đồ thị còn lại sai vị trí hoặc chiều chênh lệch xác định được. Đồ thị mới chỉ kiểm trên mô tả, chưa kiểm ảnh/audio thật.
+- Câu 55: chọn ①. 찾으려고 nêu mục đích của hành động 미리 지도를 봤다. 찾는데도 cần một quan hệ nhượng bộ khác với nội dung đang cho; 찾거나 bỏ dở quan hệ lựa chọn; 찾더라도 đưa giả định nhượng bộ không được vế sau hỗ trợ. ④ mới không còn quan hệ hành động tìm đường đang diễn ra như 찾다가. Không thấy đáp án thứ hai có sức bảo vệ tương đương ① trong câu này.
+- Câu 73: chọn ④. Câu mới nói trẻ tin hình dạng bằng nhau thì độ dày bằng nhau; kiểm bằng tay lại cho thấy độ dày khác nhau. 그렇지만 nối đúng sự bác bỏ niềm tin. 그러면 không có kết quả thuận từ niềm tin ấy dẫn tới phát hiện ngược lại; 더구나 không bổ sung cùng chiều; 왜냐하면 không giải thích niềm tin. Đọc cả câu 74 để kiểm độc lập: 74 hỏi giá trị quá trình sờ và sửa vật liệu, không cung cấp cặp mệnh đề quyết định liên từ ở 73.
+- Câu 97: chọn ③. 남겨 뒀어요 và 이것만은 버리지 못했다 xác nhận còn giữ đôi giày ông từng sửa. ② mới nói đã vứt trước khi ông về, trái trực tiếp với vật bà đang đưa; ① trái việc đóng cửa và đi thành phố; ④ bịa người phụ nữ sẽ đi ngày mai và thời điểm đã sửa. Câu 96 kiểm tâm trạng được cần đến, không cho sẵn chi tiết giữ giày.
+- Câu 98: chọn ④. Cần hỏi ý người có mặt trong trải nghiệm trước khi công khai, phù hợp 공개할 내용과 범위를 먼저 설명하고 상대가 거절할 여지를 주어야 한다. Ba nhiễu sai chủ thể quyết định, thời điểm hoặc nghĩa vụ công khai.
+- Câu 99: chọn ④. Văn bản nói ảnh chuyển sang nơi khác và xóa bài chưa đủ giải quyết, nên khả năng bản ảnh còn sau xóa có căn cứ nội tại. ① phủ nhận lan truyền; ② đánh đồng ảnh với ký ức; ③ hoán đổi vai người đăng và người bị công khai hình ảnh. Câu này hỏi chi tiết lan truyền/xóa ảnh, không còn nhắc lại kết luận xin phép của 98; không thấy lộ đáp án chéo từ cặp phương án đúng.
+
+Đọc các mục thẩm định [M] và bảng kiểm bản ngữ theo trần TOPIK II cấp 3–6: chưa phát hiện lỗi cứng mới về tính duy nhất, ngữ pháp, đủ dữ kiện, mục tiêu đo, kiến thức nền, đạo đức, lời đọc hay mô tả hình trong sáu câu được giao. Không mở lại câu ngoài phạm vi để phán xét riêng; các câu lân cận chỉ làm ngữ cảnh. Chưa quyết cảnh báo của gói ở bước này.

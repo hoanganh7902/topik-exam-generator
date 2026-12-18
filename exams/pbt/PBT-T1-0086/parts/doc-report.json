@@ -1,0 +1,84 @@
+{
+  "part": "doc",
+  "da_soan": "31–70 (40 câu)",
+  "checks": {
+    "trang_thai": "ĐẠT KIỂM PHẦN SOẠN; chưa phải ĐẠT EVALS VÒNG 1",
+    "lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T1-0086 doc --final",
+    "exit_code": 0,
+    "cau": 40,
+    "cau_thieu": [],
+    "cau_thua": [],
+    "cau_truc": {"loi": 0, "ghi_chu_tu_vung_trong_dinh_muc": 15},
+    "dinh_dang": "Đạt kiểm cùng bộ sinh kịch bản; bốn khối HÌNH trong fence riêng, loại D có nhãn Phần AI vẽ.",
+    "ngu_phap": {"chan": 0, "canh_bao": 2, "ghi_chu": 2, "ngoai_le": "Hai cảnh báo nằm trong câu lệnh bắt buộc, xem ngoai_le_ngu_phap."},
+    "j1": {"cap_nghi_ngo_cuoi": 0, "so_de_doi_chieu": 85, "trong_do_dang_soan": 1, "nguong": 0.45},
+    "dap_an_da_dung": "Không có đáp án trùng từ hai đề trong cùng nhóm; không dùng ngoại lệ.",
+    "phan_bo_dap_an": {"①": 10, "②": 10, "③": 10, "④": 10},
+    "do_dai_do_bang_may": {
+      "49–50": {"chu_Han": 102, "so_cau": 6},
+      "51–52": {"chu_Han": 101, "so_cau": 6},
+      "53–54": {"chu_Han": 131, "so_cau": 6},
+      "55–56": {"chu_Han": 130, "so_cau": 6},
+      "59–60": {"chu_Han": 137, "so_cau": 6},
+      "61–62": {"chu_Han": 138, "so_cau": 7},
+      "65–66": {"chu_Han": 147, "so_cau": 6},
+      "67–68": {"chu_Han": 130, "so_cau": 6},
+      "69–70": {"chu_Han": 147, "so_cau": 8}
+    },
+    "loai_cho_trong": {"vi_to_cung_goc_va_cau_truc_noi": [49, 53, 61], "lien_tu": [51, 69], "cum_noi_dung": [55, 65, 67]},
+    "tu_giai": "Đã thử từng phương án; bổ sung điều kiện không nhìn thì chưa biết tên ở 49; dùng tiền ngữ tệp thu âm ở 57, tiêu đề ở 58, khăn ở 59 để khóa thứ tự và vị trí chèn.",
+    "canh_bao_chu_de": [
+      {"nhom": ["40–42", "67–68"], "tu_chung": ["마을", "사용", "이름"], "ly_do": "Tiện ích công cộng và triển lãm đồ cũ là hai chủ đề khác nhau; các danh từ hành chính chung không tạo cùng tình huống."},
+      {"nhom": ["49–50", "53–54"], "tu_chung": ["저녁", "지금", "처음"], "ly_do": "Nhân viên nhớ tên hoa khác người học viết nhật ký; các từ thời gian không phải chủ đề."},
+      {"nhom": ["51–52", "67–68"], "tu_chung": ["물건", "방법", "이름"], "ly_do": "Tự luyện từ bằng tranh khác trưng bày đồ cũ có câu chuyện; không cùng thông tin hay mục đích đọc."},
+      {"nhom": ["53–54", "61–62"], "tu_chung": ["시간", "저녁", "처음"], "ly_do": "Học viết nhật ký khác nghỉ mắt khi vẽ trên máy; chỉ trùng từ thời gian thông dụng."}
+    ]
+  },
+  "nghi_ngo_j1": [
+    {"cau": 53, "doi_chieu": "PBT-T1-0002 câu 53", "xu_ly": "Đã thay chỗ trống liên từ bằng cấu trúc nghe lời khuyên rồi viết nhật ký; đáp án mới 들은 후부터."},
+    {"cau": 57, "doi_chieu": "PBT-T1-0059 câu 58", "xu_ly": "Đã thay toàn bộ tình huống bài tập khó bằng quy trình thu âm, lưu tệp và tự sửa phát âm; thứ tự mới 나–다–라–가."}
+  ],
+  "chu_de": {
+    "31": "Xuất phát theo lịch tại ga", "32": "Thăm nhà bạn", "33": "Gặp em ở ga",
+    "34": "Tay vịn trên xe buýt", "35": "Thêm ớt vào canh", "36": "Lên xuống tàu ở cảng",
+    "37": "Đau răng không nhai bánh được", "38": "Đợi chuyến tàu sau", "39": "Cắt mì bằng kéo",
+    "40": "Ghế nghỉ công cộng", "41": "Lịch vệ sinh vòi nước", "42": "Cất ô có ghi tên",
+    "43": "Chọn bàn nhỏ", "44": "Giờ chụp ảnh gia đình", "45": "Chọn váy vừa người",
+    "46": "Dọn bàn trước khi về", "47": "Ghi việc trước khi làm", "48": "Ra ngoài nghỉ giờ trưa",
+    "49–50": "Nhân viên học tên hoa để tư vấn", "51–52": "Tự luyện từ bằng tranh",
+    "53–54": "Học viết nhật ký ngắn", "55–56": "So tiếng gõ hộp rỗng và hộp có chăn",
+    "57": "Thu âm tự sửa phát âm", "58": "Thêm tiêu đề vào ghi chép bài học",
+    "59–60": "Bọc bát bằng khăn để tránh tiếng va chạm", "61–62": "Nghỉ mắt khi làm việc trên máy",
+    "63–64": "Xin giữ sách tập cổ thêm vài ngày", "65–66": "Sổ ghi tình trạng sức khỏe trước khi khám",
+    "67–68": "Trưng bày đồ cũ và câu chuyện của dân làng", "69–70": "Vẽ tường và làm quen người cùng làng"
+  },
+  "limitations": [
+    "Chưa giải mù, duyệt bản ngữ, gộp đề, tạo media, evals toàn đề, upload hay Telegram; ngoài phạm vi lời giao việc.",
+    "KRDICT chỉ cung cấp nhãn sơ/trung/cao, không chứng minh exact TOPIK 1–6. Trần cấp dùng kho nội bộ; các từ vượt trần còn lại trong định mức của từng nhóm, không ở đáp án.",
+    "Không tìm thấy đầu mục trực tiếp 윗글 và 윗 trong bản KRDICT cục bộ. Hai dạng do máy phân tích câu lệnh chuẩn bắt buộc; giữ nguyên để đúng design-guide, không tự cấp độ cho chúng. Chưa xác minh bằng mục từ trực tiếp.",
+    "Bản thân vai soạn đã tự thử phương án, nhưng kết quả này không thay giải mù và duyệt bản ngữ độc lập."
+  ],
+  "ngoai_le_ngu_phap": [
+    {"cau": 52, "mau": "ᆫ지", "ly_do": "Nằm trong nguyên văn câu lệnh 무엇에 대한 내용인지 맞는 것을 고르십시오 của design-guide, phải giữ đúng mẫu bắt buộc."},
+    {"cau": 63, "mau": "었+는지", "ly_do": "Nằm trong nguyên văn câu lệnh 왜 윗글을 썼는지 맞는 것을 고르십시오 của design-guide, không phải ngữ pháp tự thêm vào văn bản."}
+  ],
+  "ngoai_le_da_dung": [],
+  "nguon_tra_tu": "vocab/krdict_han_viet.jsonl; chỉ trích mục từ, nghĩa, nhãn trình độ và liên kết, không trích ví dụ",
+  "tu_ngoai_kho": [
+    {"tu": "창밖", "cau": [61, 62], "id": "71810", "nghia_id": "1", "nghia": "Bên ngoài cửa sổ", "krdict_grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71810", "xac_minh": "Khớp đúng mục từ và nghĩa; có thể phân tích thành 창문 밖 nhưng giữ danh từ ghép tự nhiên, trong định mức."},
+    {"tu": "윗글", "cau": [50, 54, 56, 60, 62, 66, 68, 70], "id": null, "nghia": "Đoạn văn ở trên; cách dùng trong câu lệnh chuẩn", "krdict_grade": null, "link": null, "xac_minh": "Đã tra đúng chuỗi, không có đầu mục trực tiếp trong kho; chưa xác minh KRDICT trực tiếp. Không thay từ vì là câu lệnh chuẩn."},
+    {"tu": "윗", "cau": [63, 64], "id": null, "nghia": "Thành phần máy tách từ 윗글 trong câu lệnh chuẩn", "krdict_grade": null, "link": null, "xac_minh": "Đã tra đúng chuỗi, không có đầu mục trực tiếp; không tự suy ra cấp của toàn từ từ thành phần."}
+  ],
+  "tu_vuot_tran": [
+    {"tu": "비교", "cau": [55, 56], "cap_kho": 3, "id": "63521", "nghia_id": "1", "nghia": "Sự so sánh", "krdict_grade": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63521"},
+    {"tu": "녹음", "cau": [57], "cap_kho": 5, "id": "40704", "nghia_id": "1", "nghia": "Sự ghi âm; không dùng nghĩa tán lá ở id 24244", "krdict_grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40704"},
+    {"tu": "저장", "cau": [57], "cap_kho": 3, "id": "74621", "nghia_id": "1", "nghia": "Sự lưu trữ", "krdict_grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=74621"},
+    {"tu": "파일", "cau": [57], "cap_kho": 3, "id": "71308", "nghia_id": "2", "nghia": "Tệp máy vi tính; không dùng nghĩa bìa kẹp tài liệu", "krdict_grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71308"},
+    {"tu": "문장", "cau": [59], "cap_kho": 3, "id": "57177", "nghia_id": "2", "nghia": "Câu; nằm trong câu lệnh chuẩn, không phải nghĩa người văn hay hoặc biểu tượng id 56910", "krdict_grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177"},
+    {"tu": "부딪치다", "cau": [59, 60], "cap_kho": 3, "id": "85715", "nghia_id": "1", "nghia": "Va chạm vật lý", "krdict_grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=85715"},
+    {"tu": "안심", "cau": [59, 60], "cap_kho": 3, "id": "66427", "nghia_id": "1", "nghia": "Sự yên tâm; không dùng nghĩa thịt id 23469", "krdict_grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66427"},
+    {"tu": "화면", "cau": [61, 62], "cap_kho": 3, "id": "91689", "nghia_id": "2", "nghia": "Mặt hiển thị hình ảnh, màn hình", "krdict_grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91689"},
+    {"tu": "늦어지다", "cau": [61, 62], "cap_kho": 6, "id": "28340", "nghia_id": "1", "nghia": "Trở nên muộn hơn", "krdict_grade": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28340"},
+    {"tu": "긴장", "cau": [65, 66], "cap_kho": 3, "id": "43863", "nghia_id": "1", "nghia": "Sự căng thẳng trong lòng khi đến bệnh viện; không phải căng thẳng quan hệ hoặc cơ bắp", "krdict_grade": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=43863"}
+  ]
+}

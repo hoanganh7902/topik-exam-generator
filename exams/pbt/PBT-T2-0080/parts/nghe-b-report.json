@@ -1,0 +1,517 @@
+{
+  "part": "nghe-b",
+  "exam": "PBT-T2-0080",
+  "da_soan": {
+    "cau": "31–50",
+    "so_cau": 20,
+    "diem": 40,
+    "nhom": 10,
+    "voice": 10,
+    "file": "exams/pbt/PBT-T2-0080/parts/nghe-b.md"
+  },
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0080 nghe-b",
+    "per_group": "Đã gọi --cau sau mỗi nhóm và kiểm lại khi sửa; có một lần ghi 47–48 trước khi 45–46 hết lỗi từ trong phương án. Đã sửa và kiểm lại riêng cả hai nhóm thành công trước khi soạn 49–50.",
+    "final": {
+      "exit_code": 0,
+      "structure_errors": 0,
+      "structure_notes": 10,
+      "grammar_chan": 0,
+      "grammar_warnings": 4,
+      "J1_pairs": 0,
+      "exam_comparisons": 79,
+      "parallel_exams": 1,
+      "threshold": 0.45
+    },
+    "headers": "20/20 khớp điểm, mức khó, đáp án của khung.tsv; thứ tự 31–50; 10 VOICE trong 10 code fence riêng.",
+    "labels": "b5_check_nhan.kiem trực tiếp trên phần: []",
+    "answer_counts": {
+      "①": 2,
+      "②": 5,
+      "③": 8,
+      "④": 5
+    },
+    "answer_distribution_note": "Phân bố này là riêng phần 31–50, theo khung gốc; chưa phán định phân bố toàn phần Nghe.",
+    "length_and_vocab_method": "Đếm chữ [가-힣] không tính nhãn vai, trung bình 4 phương án; Kiwi trên lời nghe với KEEP và các phép ghép/tách danh từ của b5_check_structure, kho vocab_final.tsv. Tỷ lệ tính theo token nội dung, gồm token chưa khớp trong mẫu số. Không gán cấp từ mới bằng KRDICT.",
+    "manual_answer_check": "Đã thử bốn phương án từng câu; đáp án có căn cứ trực tiếp hoặc diễn đạt lại đúng lời nghe, mỗi nhiễu có lý do. 39 chọn minh họa hướng sáng, phân biệt nguyên lý khoảng cách đã nói. 47 phân biệt đề xuất bị bác với quyết định cuối.",
+    "grammar_pending": [
+      {
+        "cau": "47–48",
+        "mau": "ᆫ다는데",
+        "context": "의견이 부딪힌다는데요",
+        "note": "Lời dẫn gián tiếp nêu điều nghe được, máy không thấy mẫu trong giáo trình. Chưa có quyết định reviewer."
+      },
+      {
+        "cau": "47–48",
+        "mau": "려는+거",
+        "context": "즐거움은 이어 가려는 겁니다",
+        "note": "Nêu ý định duy trì niềm vui cùng múa, máy không thấy mẫu trong giáo trình. Chưa có quyết định reviewer."
+      }
+    ],
+    "format37": "Lời giao yêu cầu 강연, khung ghi 교양 프로그램. Giữ chủ đề và lời giới thiệu 강연 theo giao việc; dùng 2 lượt: câu hỏi khán giả nam và phần giảng nữ, đúng số lượt/ý chính nữ theo guide. Cần điều phối xác nhận khi kiểm toàn đề.",
+    "da_dung": "Đã đọc da-dung.md: không liệt kê đáp án ngắn lặp cho các cặp của nghe-b. Không gọi b1_da_dung.py kiem riêng vì tạo TemporaryDirectory trái giới hạn giao việc; đã chạy runner J1.",
+    "measured": [
+      {
+        "group": "31–32",
+        "hangul": 234,
+        "options_average": [
+          20.25,
+          22.75
+        ],
+        "tokens": 70,
+        "level12_pct": 75.71,
+        "level56_pct": 2.86
+      },
+      {
+        "group": "33–34",
+        "hangul": 244,
+        "options_average": [
+          14.5,
+          19.75
+        ],
+        "tokens": 76,
+        "level12_pct": 73.68,
+        "level56_pct": 3.95
+      },
+      {
+        "group": "35–36",
+        "hangul": 282,
+        "options_average": [
+          21.25,
+          22.0
+        ],
+        "tokens": 91,
+        "level12_pct": 65.93,
+        "level56_pct": 2.2
+      },
+      {
+        "group": "37–38",
+        "hangul": 210,
+        "options_average": [
+          20.75,
+          21.75
+        ],
+        "tokens": 65,
+        "level12_pct": 64.62,
+        "level56_pct": 13.85
+      },
+      {
+        "group": "39–40",
+        "hangul": 243,
+        "options_average": [
+          17.5,
+          22.0
+        ],
+        "tokens": 77,
+        "level12_pct": 61.04,
+        "level56_pct": 15.58
+      },
+      {
+        "group": "41–42",
+        "hangul": 260,
+        "options_average": [
+          21.0,
+          20.25
+        ],
+        "tokens": 78,
+        "level12_pct": 61.54,
+        "level56_pct": 2.56
+      },
+      {
+        "group": "43–44",
+        "hangul": 272,
+        "options_average": [
+          15.25,
+          22.0
+        ],
+        "tokens": 94,
+        "level12_pct": 58.51,
+        "level56_pct": 15.96
+      },
+      {
+        "group": "45–46",
+        "hangul": 267,
+        "options_average": [
+          20.5,
+          20.0
+        ],
+        "tokens": 86,
+        "level12_pct": 63.95,
+        "level56_pct": 9.3
+      },
+      {
+        "group": "47–48",
+        "hangul": 316,
+        "options_average": [
+          19.75,
+          20.75
+        ],
+        "tokens": 96,
+        "level12_pct": 63.54,
+        "level56_pct": 6.25
+      },
+      {
+        "group": "49–50",
+        "hangul": 271,
+        "options_average": [
+          20.0,
+          20.0
+        ],
+        "tokens": 84,
+        "level12_pct": 53.57,
+        "level56_pct": 8.33
+      }
+    ],
+    "measured_ranges_pass": true,
+    "vocab_evidence": [
+      {
+        "word": "되풀이",
+        "id": "48236",
+        "sense_id": "1",
+        "group": "33–34",
+        "status": "giữ",
+        "KRDICT_grade": "중급",
+        "meaning_ko": "같은 말이나 일을 자꾸 반복함. 또는 같은 일이 자꾸 일어남.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "(sự) lặp lại",
+            "giai_nghia": "Việc cứ lặp lại lời nói hay việc giống nhau. Hoặc cùng một việc cứ xảy ra."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48236"
+      },
+      {
+        "word": "바닷길",
+        "id": "56437",
+        "sense_id": "1",
+        "group": "33–34",
+        "status": "giữ",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "배를 타고 바다를 건너서 가는 길.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "đường biển",
+            "giai_nghia": "Đường biển dành cho tàu thuyền qua lại."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56437"
+      },
+      {
+        "word": "항해사",
+        "id": "86043",
+        "sense_id": "1",
+        "group": "33–34",
+        "status": "giữ",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "선장을 도와서 배를 운항하는 데 필요한 업무를 맡아 하는 선원.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "hoa tiêu",
+            "giai_nghia": "Thủy thủ được giao nhiệm vụ giúp đỡ cho thuyền trưởng và các công việc cần thiết cho việc vận hành con tàu."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=86043"
+      },
+      {
+        "word": "단서",
+        "id": "42202",
+        "sense_id": "1",
+        "group": "37–38",
+        "status": "giữ",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "문제를 해결하는 데 도움이 되는 사실.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "chứng cớ",
+            "giai_nghia": "Sự thật có ích cho việc giải quyết vấn đề."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42202"
+      },
+      {
+        "word": "골라내다",
+        "id": "18333",
+        "sense_id": "1",
+        "group": "43–44",
+        "status": "giữ",
+        "KRDICT_grade": "중급",
+        "meaning_ko": "여럿 가운데서 어떤 것을 구별해서 집어내다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "chọn ra, chọn lọc ra",
+            "giai_nghia": "Chọn lấy cái gì đó trong nhiều thứ."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=18333"
+      },
+      {
+        "word": "단단히",
+        "id": "42162",
+        "sense_id": "3",
+        "group": "43–44",
+        "status": "giữ",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "느슨하지 않고 튼튼하게.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "một cách chặt chẽ, một cách chặt khít",
+            "giai_nghia": "Một cách không lỏng lẻo mà rắn chắc."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42162"
+      },
+      {
+        "word": "덮다",
+        "id": "67468",
+        "sense_id": "1",
+        "group": "43–44",
+        "status": "giữ",
+        "KRDICT_grade": "중급",
+        "meaning_ko": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "trùm, che",
+            "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468"
+      },
+      {
+        "word": "볏짚",
+        "id": "58997",
+        "sense_id": "1",
+        "group": "43–44",
+        "status": "giữ",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "벼에서 낟알을 떨어내고 남은 줄기.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "rơm",
+            "giai_nghia": "Thân cây lúa còn lại sau khi đã tước hết hạt lúa."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58997"
+      },
+      {
+        "word": "손보다",
+        "id": "63972",
+        "sense_id": "1",
+        "group": "43–44",
+        "status": "giữ",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "흠이 없도록 잘 만지고 고치다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "sửa chữa, chỉnh sửa",
+            "giai_nghia": "Chạm vào và chỉnh sửa sao cho không có tì vết."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63972"
+      },
+      {
+        "word": "줌",
+        "id": "77163",
+        "sense_id": "2",
+        "group": "43–44",
+        "status": "giữ",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "한 손에 쥘 수 있는 양을 세는 단위.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "nắm",
+            "giai_nghia": "Đơn vị đếm lượng có thể nắm trong một bàn tay."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77163"
+      },
+      {
+        "word": "손뼉",
+        "id": "63975",
+        "sense_id": "1",
+        "group": "45–46",
+        "status": "giữ",
+        "KRDICT_grade": "중급",
+        "meaning_ko": "손 안쪽 전체의 바닥.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "lòng bàn tay",
+            "giai_nghia": "Toàn bộ phần bên trong của bàn tay."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63975"
+      },
+      {
+        "word": "커튼",
+        "id": "72166",
+        "sense_id": "1",
+        "group": "45–46",
+        "status": "giữ",
+        "KRDICT_grade": "중급",
+        "meaning_ko": "창이나 문을 가릴 수 있도록 그 위에 매달아 길게 늘어뜨린 천.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "rèm ",
+            "giai_nghia": "Miếng vải được treo dài từ trên xuống nhằm che cửa sổ hay cửa ra vào."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72166"
+      },
+      {
+        "word": "튀어나오다",
+        "id": "82397",
+        "sense_id": "1",
+        "group": "45–46",
+        "status": "giữ",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "겉으로 툭 내밀어져 나오다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "bắn ra, vọt ra, tuôn ra",
+            "giai_nghia": "Bị đẩy mạnh ra bên ngoài."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82397"
+      },
+      {
+        "word": "가령",
+        "id": "16412",
+        "sense_id": "2",
+        "group": "49–50",
+        "status": "giữ",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "예를 들어.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "giả như, giả tỉ như",
+            "giai_nghia": "Nêu ví dụ."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16412"
+      },
+      {
+        "word": "항해",
+        "id": "86039",
+        "sense_id": "1",
+        "group": "33–34",
+        "status": "đã thay",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "배를 타고 바다 위를 다님.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "hàng hải, sự vượt biển, sự du lịch trên biển",
+            "giai_nghia": "Việc đi lại trên biển bằng thuyền."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=86039"
+      },
+      {
+        "word": "멎다",
+        "id": "15993",
+        "sense_id": "1",
+        "group": "45",
+        "status": "đã thay",
+        "KRDICT_grade": "중급",
+        "meaning_ko": "소리나 행동 또는 움직이던 것이 멈추다.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "ngừng, dừng, tắt, nín ",
+            "giai_nghia": "Âm thanh, hành động hay cái đang chuyển động dừng lại."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15993"
+      },
+      {
+        "word": "만류",
+        "id": "50323",
+        "sense_id": "1",
+        "group": "50",
+        "status": "đã thay",
+        "KRDICT_grade": "고급",
+        "meaning_ko": "어떤 일을 하지 못하게 붙잡고 말림.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "sự ngăn cản, sự hạn chế",
+            "giai_nghia": "Việc giữ và ngăn cho không thể làm việc gì đó. "
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=50323"
+      },
+      {
+        "word": "저희",
+        "id": "71231",
+        "sense_id": "1",
+        "group": "47–48",
+        "status": "đã thay",
+        "KRDICT_grade": "초급",
+        "meaning_ko": "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말.",
+        "meaning_vi": [
+          {
+            "tu_tuong_duong": "chúng tôi, chúng em, chúng con",
+            "giai_nghia": "Từ người nói dùng để chỉ bản thân hoặc nhiều người trong đó có cả mình khi xưng hô với người có vai vế lớn hơn mình."
+          }
+        ],
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231"
+      },
+      {
+        "word": "짚다",
+        "id": "37048",
+        "status": "loại ánh xạ sai",
+        "group": "44",
+        "note": "Mục từ động từ tựa/sờ/chỉ/đoán không xác minh danh từ rơm 짚. Đã đổi phương án sang 재료; không gán cấp KRDICT cho danh từ bằng mục này.",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37048"
+      },
+      {
+        "word": "잔향",
+        "status": "không tìm thấy đúng nguyên dạng; đã thay",
+        "group": "45–46",
+        "id": null,
+        "note": "Không có mục từ phù hợp trong vocab/krdict_han_viet.jsonl; bỏ từ, diễn đạt nguyên lý bằng các từ trong kho, không tự gán cấp."
+      }
+    ],
+    "vocab_lookup_summary": {
+      "remaining_unique_outside": 14,
+      "verified_remaining": 14,
+      "unverified_remaining": 0,
+      "lookup_source": "vocab/krdict_han_viet.jsonl",
+      "excluded_homonym": "단서 90599 (điều khoản phụ); chọn 단서 42202 nghĩa1 (dấu hiệu/căn cứ)",
+      "no_examples_read_or_saved": true
+    }
+  },
+  "nghi_ngo_j1": [
+    {
+      "cap": "Nghe37–38 / Đọc94 (theo mô tả chủ đề giao việc)",
+      "nhan_dinh": "Gần lĩnh vực, chưa khẳng định đạt đa dạng toàn đề",
+      "ly_do": "Nghe đo vai trò dấu hiệu thị giác quanh tổ qua ví dụ cửa/phòng và thay đổi cảnh gần; không nói chim di trú, hướng Bắc hay điều hướng đường dài. Đọc94 được giao chim di trú định hướng. Không đọc phần Đọc hoặc đề cũ; cần điều phối so nội dung thực khi gộp."
+    },
+    {
+      "cap": "Nghe45–46 / Đọc93 (theo mô tả chủ đề giao việc)",
+      "nhan_dinh": "Gần lĩnh vực âm học, chưa khẳng định đạt đa dạng toàn đề",
+      "ly_do": "Nghe đo âm phản xạ về tai khác thời điểm và vật liệu hấp thụ, cách nói ví bóng nảy tường. Đọc93 được giao tán xạ âm thanh/chèn câu. Không đọc phần Đọc; cần kiểm đối chiếu toàn đề để loại trùng khái niệm."
+    },
+    {
+      "cap": "Nghe49–50 / Đọc102–104 (theo mô tả chủ đề giao việc)",
+      "nhan_dinh": "Liên hệ bề mặt tiến bộ/thay đổi",
+      "ly_do": "Nghe là ghi tiến độ làm căn cứ tự so sánh năng lực và chỉnh cách làm; không khẳng định thay đổi bền bỉ là điều kiện thành công. Đọc được giao sự bền bỉ của thay đổi. Cần điều phối kiểm nội dung thực, không tự tuyên bố toàn đề không trùng."
+    }
+  ],
+  "chu_de": {
+    "31–32": "Tranh luận về dừng truyện tại một lựa chọn để trẻ tham gia",
+    "33–34": "Lịch sử gộp ghi chép tàu thành bản đồ gió theo mùa",
+    "35–36": "Phát biểu khai mạc chợ sửa đồ, học bảo quản và thiếu linh kiện",
+    "37–38": "Nhận hướng tổ nhờ dấu hiệu thị giác quanh tổ",
+    "39–40": "Giới thiệu nghệ thuật bóng tay và minh họa hướng chiếu sáng",
+    "41–42": "Độ ẩm không khí làm giấy thay đổi; giữ độ ẩm ổn định",
+    "43–44": "Nghề làm mái rơm: đặt dưới lên trên để thoát nước",
+    "45–46": "Âm phản xạ quay về khác thời điểm và ảnh hưởng vật liệu",
+    "47–48": "Phục hồi lễ hội mặt nạ: giữ ý nghĩa, đưa giải thích ra trước diễn",
+    "49–50": "Ghi tiến độ làm căn cứ nhận ra tiến bộ và chỉnh cách làm"
+  },
+  "limitations": [
+    "Chỉ soạn phần được giao; chưa gộp master, chưa giải mù/duyệt bản ngữ hoặc ĐẠT EVALS VÒNG 1.",
+    "Chưa kiểm nội dung/chủ đề thực của các phần còn lại và toàn lô; J1 tự động không chứng minh toàn bộ nội dung khác nhau.",
+    "Chưa tạo media/PDF, upload, Telegram hoặc gọi agents, đúng phạm vi giao việc.",
+    "KRDICT 초/중/고급 chỉ tham khảo, không quy đổi thành exactTOPIK1–6.",
+    "잔향 không có mục từ đúng nguyên dạng trong kho KRDICT cục bộ; đã bỏ và giải thích bằng từ trong kho. 짚다 máy phân tích nhầm danh từ 짚 ở phương án, không dùng mục động từ để giả xác minh rơm; đã đổi cách viết."
+  ],
+  "updated_at": "2026-12-16T07:02:34.580276+07:00"
+}

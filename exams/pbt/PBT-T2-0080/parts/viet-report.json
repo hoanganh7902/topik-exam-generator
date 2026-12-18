@@ -1,0 +1,221 @@
+{
+  "part": "viet",
+  "exam": "PBT-T2-0080",
+  "completed_at": "2026-12-16T06:54:35.317069+07:00",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "doctor": "Native Python 3.9 runtime OK",
+    "group_checks": [
+      {
+        "scope": "51",
+        "exit_code": 0,
+        "structure_errors": 0,
+        "notes": 0
+      },
+      {
+        "scope": "52",
+        "exit_code": 0,
+        "structure_errors": 0,
+        "notes": 0
+      },
+      {
+        "scope": "53",
+        "exit_code": 0,
+        "structure_errors": 0,
+        "notes": 0
+      },
+      {
+        "scope": "54",
+        "exit_code": 0,
+        "structure_errors": 0,
+        "notes": 0
+      }
+    ],
+    "final_part_check": {
+      "exit_code": 0,
+      "structure_errors": 0,
+      "notes": 0,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "grammar_notes": 0
+    },
+    "frame": {
+      "question_numbers": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "points": [
+        10,
+        10,
+        30,
+        50
+      ],
+      "total": 100,
+      "difficulty_and_answer": "Khung để trống: tiêu đề ghi tự luận, không tự gán đáp án trắc nghiệm hoặc mức khó."
+    },
+    "sample_character_counts": {
+      "53": 266,
+      "54": 652
+    },
+    "count_method": "Theo runner: gộp đoạn bằng cách bỏ xuống dòng, giữ dấu cách và dấu câu; 53=200–300,54=600–700.",
+    "media_scripts": {
+      "writing_blocks": 4,
+      "image_blocks": 2,
+      "chart_parser_validate": "PASS; đường, sáu năm 2020–2025, một chuỗi, hai lớp chú thích; không dựng ảnh.",
+      "chart_values": [
+        10,
+        12,
+        15,
+        20,
+        28,
+        40
+      ],
+      "unit": "만 건",
+      "ratio_last_first": 4,
+      "largest_absolute_increase_year": 2025
+    },
+    "whole_text_kiwi": {
+      "runtime": "/usr/bin/python3 3.9 + .runtime/topik-macos-py39/lib",
+      "coverage": "Tất cả dòng có tiếng Hàn: câu lệnh, văn bản, lớp chữ ảnh, đề, bài mẫu, biến thể và các cụm Hàn trong lỗi thường gặp; bỏ nhãn tiếng Việt/ký hiệu trước tokenize, không chỉ quét thuật ngữ.",
+      "keep_tags": [
+        "NNG",
+        "NP",
+        "VV",
+        "VA",
+        "VX",
+        "MAG",
+        "MM",
+        "XR"
+      ],
+      "lemma_method": "VV/VA/VX thêm 다; đối chiếu đúng word trong vocab_final.tsv, không tự gộp từ để che ngoài kho.",
+      "results": {
+        "51": {
+          "content_tokens_by_level": {
+            "1": 57,
+            "2": 27,
+            "5": 8,
+            "3": 16,
+            "4": 6,
+            "6": 1
+          },
+          "outside": []
+        },
+        "52": {
+          "content_tokens_by_level": {
+            "1": 60,
+            "2": 29,
+            "5": 6,
+            "3": 21,
+            "4": 2,
+            "6": 4
+          },
+          "outside": []
+        },
+        "53": {
+          "content_tokens_by_level": {
+            "1": 70,
+            "3": 35,
+            "6": 7,
+            "2": 14,
+            "5": 5,
+            "4": 3,
+            "outside": 1
+          },
+          "outside": [
+            {
+              "word": "종료",
+              "tag": "NNG"
+            }
+          ]
+        },
+        "54": {
+          "content_tokens_by_level": {
+            "1": 118,
+            "3": 38,
+            "2": 31,
+            "4": 10,
+            "5": 19,
+            "6": 6
+          },
+          "outside": []
+        }
+      },
+      "retained_outside_words": [
+        "종료"
+      ],
+      "krdict_evidence": [
+        {
+          "word": "갑작스럽다",
+          "id": "16188",
+          "sense_id": "1",
+          "meaning_ko": "어떤 일이 갑자기 일어나 뜻밖이다.",
+          "meaning_vi": [
+            {
+              "tu_tuong_duong": "bất ngờ, đột ngột, bỗng dưng",
+              "giai_nghia": "Một việc gì đó xảy ra đột ngột ngoài dự đoán."
+            }
+          ],
+          "grade_reference_only": "중급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16188",
+          "decision": "Đã thay bằng 예상하지 못한 ở câu 54; Kiwi tách 갑작/MAG + 스럽, không tự gán mục từ cho 갑작."
+        },
+        {
+          "word": "종료",
+          "id": "75288",
+          "sense_id": "1",
+          "meaning_ko": "어떤 행동이나 일이 끝남. 또는 행동이나 일을 끝마침.",
+          "meaning_vi": [
+            {
+              "tu_tuong_duong": "sự chấm dứt, sự kết thúc, việc hoàn thành, việc kết thúc, việc chấm dứt",
+              "giai_nghia": "Việc một hành động hay công việc nào đó xong. Hoặc việc làm xong việc hay hành động đó."
+            }
+          ],
+          "grade_reference_only": "고급",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75288",
+          "decision": "Giữ ở bài mẫu 53; đúng nghĩa thời điểm hoạt động kết thúc."
+        }
+      ],
+      "unverified_items": [],
+      "removed_raw_item": {
+        "word": "갑작",
+        "exact_dictionary_entry_found": false,
+        "action": "Đã thay cả cụm; không giữ từ chưa xác minh."
+      },
+      "exact_topik_claim": false
+    },
+    "self_review": {
+      "51": "Mỗi chỗ một câu; mỗi chỗ có hai biến thể. ㉠ lời nhờ hỗ trợ; ㉡ xin tiêu chí chọn người, câu tiếp sau đề xuất thứ tự tiếp nhận.",
+      "52": "Mỗi chỗ một câu; mỗi chỗ có hai biến thể. Quan hệ lợi ích–nguyên nhân và bổ sung mạch toàn văn.",
+      "53": "Chỉ dùng dữ liệu/ nguyên nhân được cho, phân biệt lượt với người; bài mẫu hai đoạn.",
+      "54": "Ba câu hỏi gợi ý và bốn đoạn trả lời ưu điểm/nhược điểm/cách dùng; văn xuôi, không chép đoạn dẫn.",
+      "rubrics": "51–52 mỗi chỗ5;53=7+7+16;54=12+12+26; dẫn nguyên bảngA–F chuẩn, không tự đặt mức trừ."
+    }
+  },
+  "nghi_ngo_j1": {
+    "pairs": [],
+    "threshold": 0.45,
+    "compared_exams": 79,
+    "parallel_exams": 1,
+    "script": "runner part-check --final gọi b5_check_part.py",
+    "da_dung": "Đã đọc; không có nhóm Viết/đáp án ngắn tương ứng trong bảng. Chưa chạy riêng b1_da_dung.py kiem do dùng TemporaryDirectory trái lời giao không/tmp."
+  },
+  "chu_de": {
+    "51": "Email nhờ hỗ trợ phân loại ảnh theo địa điểm",
+    "52": "Đọc câu hỏi trước tài liệu và giữ mạch toàn văn",
+    "53": "Đường số lượt dùng thư viện2020–2025 và hai nguyên nhân",
+    "54": "Hai mặt của lịch học cố định và phân bổ linh hoạt theo mức hiểu"
+  },
+  "limitations": [
+    "Chỉ phần soạn; chưa gộp master, kiểm chủ đề toàn đề/lô, giải mù hoặc duyệt bản ngữ độc lập; chưa ĐẠT EVALS VÒNG1.",
+    "Chưa dựng/xem ảnh và PDF, chưa media/upload/Telegram/agents; không cấp mã mới.",
+    "KRDICT sơ/trung/cao chỉ tham khảo, không gán exact TOPIK1–6; từ ngoài kho còn giữ đã xác minh đúng từ/id/nghĩa.",
+    "J1 bằng máy không chứng minh tuyệt đối không trùng ý; báo cáo này không thay evals độc lập."
+  ]
+}

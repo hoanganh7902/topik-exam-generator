@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "run_id": "probe",
+  "created_at": "2026-12-18T11:52:35+07:00",
+  "updated_at": "2026-12-18T16:23:33+07:00",
+  "profile": "codex",
+  "phase": "agent-task-giai-mu",
+  "exams": {
+    "PBT-T2-0054": {
+      "status": "pending",
+      "phase": "bootstrap"
+    }
+  },
+  "context_cache": {
+    "summary": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/probe/context-cache/rules-summary.md",
+    "hashes": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/probe/context-cache/rules-hashes.json",
+    "rules_changed": false
+  },
+  "current_files": [
+    "plan.json",
+    "tasks/PBT-T2-0054-giai-mu.json"
+  ],
+  "last_error": null,
+  "history": [
+    {
+      "at": "2026-12-18T11:52:35+07:00",
+      "from": "bootstrap",
+      "to": "agent-task-giai-mu"
+    }
+  ]
+}

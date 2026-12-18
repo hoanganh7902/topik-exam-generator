@@ -1,0 +1,110 @@
+{
+  "part": "viet",
+  "da_soan": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "updated_at": "2026-12-17T09:50:27.526150+07:00",
+    "file_sha256": "6bb0d535c51d45fb1a835732c4995ca646faef5c2614fbb26acb36d327a50573",
+    "scope": "Chỉ soạn phần Viết; không phải kết luận ĐẠT EVALS VÒNG 1.",
+    "part_check": {
+      "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+      "groups": [
+        {
+          "cau": "51-52",
+          "exit_code": 0,
+          "loi": 0,
+          "ghi_chu": 0
+        },
+        {
+          "cau": "53",
+          "exit_code": 0,
+          "loi": 0,
+          "ghi_chu": 0
+        },
+        {
+          "cau": "54",
+          "exit_code": 0,
+          "loi": 0,
+          "ghi_chu": 0
+        }
+      ],
+      "recheck_after_edit": {
+        "cau": "51-53",
+        "exit_code": 0,
+        "loi": 0,
+        "ghi_chu": 0
+      },
+      "final": {
+        "exit_code": 0,
+        "cau": 4,
+        "diem": 100,
+        "structure_errors": 0,
+        "structure_notes": 0,
+        "grammar_blockers": 0,
+        "grammar_warnings": 0,
+        "grammar_notes": 0,
+        "j1_pairs": 0,
+        "j1_exams_compared": 87,
+        "j1_parts_only_exams": 0
+      }
+    },
+    "sample_characters_including_spaces_and_punctuation": {
+      "53": 247,
+      "54": 607
+    },
+    "length_method": "Chuẩn hóa mọi khoảng trắng/xuống đoạn thành một dấu cách rồi len(), cùng cách kiểm cấu trúc; không tính nhãn đáp án mẫu.",
+    "vocab_scan": {
+      "runtime": "3.9.6",
+      "kiwi_lib": "/Users/jessikaa/MIWIZ/topik-exam-generator/.runtime/topik-macos-py39/lib",
+      "scope": "TOÀN VĂN viet.md, gồm câu lệnh nhóm, đề, lớp chữ hình, đáp án mẫu, mọi biến thể, ý chính và phần lỗi thường gặp; không xóa số hay ghép lại các đoạn trước khi tokenize.",
+      "tags": [
+        "MAG",
+        "MM",
+        "NNG",
+        "NP",
+        "VA",
+        "VV",
+        "VX",
+        "XR"
+      ],
+      "normalization": "VV/VA/VX cộng 다; các tag khác giữ nguyên form; so từng mục với word của vocab_final.tsv; không dùng miễn trừ từ ghép.",
+      "content_token_occurrences": 502,
+      "token_occurrences_by_question": {
+        "51": 90,
+        "52": 112,
+        "53": 99,
+        "54": 195
+      },
+      "outside_vocabulary": {},
+      "outside_count": 0,
+      "krdict_evidence_table": [],
+      "krdict_note": "Không có từ ngoài kho còn giữ hoặc từ bị máy nêu cần tra; bảng dẫn chứng rỗng có chủ đích. Không đọc ví dụ KRDICT; không suy cấp TOPIK 1–6 từ trình độ KRDICT.",
+      "unverified_retained_words": []
+    },
+    "manual_review": {
+      "51": "Hai chỗ lần lượt xin hỗ trợ phân loại và hỏi giờ đến; cả mẫu lẫn mỗi biến thể là một câu; ㉡ nối câu sau xác nhận đến đúng giờ được báo.",
+      "52": "㉠ nắm toàn bài trước; ㉡ đọc thêm bản đầy đủ vì tóm tắt thiếu ví dụ/căn cứ. Đã thử cả biến thể trong văn cảnh.",
+      "53": "Đồ thị ĐƯỜNG; 6 điểm 2020–2025:80,60,40,50,70,100 vạn lượt; nguyên nhân giảm/tăng ghi trong lớp chữ để thí sinh thấy; mẫu bám số liệu, không thêm dự báo, có xuống đoạn.",
+      "54": "Văn xuôi chia đoạn, trả lời đủ lợi ích, khó khăn và giải pháp gắn từng khó khăn; đuôi văn viết, không chép đoạn dẫn.",
+      "barem": "51/52 mỗi chỗ5;53:7+7+16;54:12+12+26; mức A–F dẫn chiếu đúng PBT-standard mục5, không tự chia điểm thêm.",
+      "frame": "Khung không đặt mức khó/đáp án trắc nghiệm cho Viết; dùng tiêu đề tự luận và điểm10/10/30/50, không gán đáp án①."
+    }
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "51": "Tin nhắn xin hỗ trợ phân loại ảnh theo địa điểm và hỏi giờ gặp",
+    "52": "Đọc tóm tắt trước giúp nắm mạch nhưng cần đọc bản đầy đủ",
+    "53": "Lượt thuê ô tô 2020–2025 và nguyên nhân giảm rồi tăng",
+    "54": "Ưu nhược điểm của học tại nhà và cách tổ chức hiệu quả"
+  },
+  "limitations": [
+    "Chưa gộp bản nháp tổng, kiểm chủ đề toàn đề hoặc chạy evals độc lập; chưa ĐẠT EVALS VÒNG 1.",
+    "Không chạy agents, media, upload, Telegram; không cấp mã mới, sửa script, chuẩn hoặc quyền.",
+    "Đã đọc da-dung.md; không gọi riêng b1_da_dung.py kiem vì lời giao chỉ cho kiểm bằng runner part-check. Đã chạy J1 qua runner final, không có cặp nghi ngờ.",
+    "Host tự nhận GPT-6; chưa xác minh alias gpt-6.1-sol. Không tự tạo inventory hoặc receipt model, không thay vai evals."
+  ]
+}

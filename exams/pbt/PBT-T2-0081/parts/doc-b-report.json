@@ -1,0 +1,541 @@
+{
+  "part": "doc-b",
+  "exam": "PBT-T2-0081",
+  "updated_at": "2026-12-16T00:59:17.396252+00:00",
+  "draft_sha256": "f2f11f96b600247a75f4981ec7e6773eca440a5f4f2de693b742cab9cea8e42d",
+  "da_soan": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "nhom_da_kiem_exit0": [
+      "80-81",
+      "82-85",
+      "86-88",
+      "89-92",
+      "93-95",
+      "96-97",
+      "98-99",
+      "100-101",
+      "102-104"
+    ],
+    "final": {
+      "command": "part-check PBT-T2-0081 doc-b --final",
+      "exit_code": 0,
+      "cau": 25,
+      "diem": 50,
+      "loi_cau_truc": 0,
+      "ghi_chu_cau_truc": 6,
+      "ngu_phap_chan": 0,
+      "ngu_phap_canh_bao": 0,
+      "mo_ho_loi_chac_chan": 0,
+      "j1_cap_nghi_ngo": 0,
+      "j1_so_de": 81,
+      "j1_de_dang_soan": 3,
+      "j1_nguong": 0.45
+    },
+    "do_dai_chu_Han": {
+      "80": 18,
+      "81": 19,
+      "82": 166,
+      "83": 117,
+      "84": 121,
+      "85": 147,
+      "86": 177,
+      "87": 172,
+      "88": 147,
+      "89": 120,
+      "90": 124,
+      "91": 121,
+      "92": 122,
+      "93": 210,
+      "94": 186,
+      "95": 188,
+      "96": 404,
+      "97": 404,
+      "98": 299,
+      "99": 299,
+      "100": 362,
+      "101": 362,
+      "102": 368,
+      "103": 368,
+      "104": 368
+    },
+    "dap_an": {
+      "80": "①",
+      "81": "④",
+      "82": "③",
+      "83": "③",
+      "84": "②",
+      "85": "④",
+      "86": "④",
+      "87": "①",
+      "88": "①",
+      "89": "③",
+      "90": "③",
+      "91": "②",
+      "92": "②",
+      "93": "②",
+      "94": "④",
+      "95": "②",
+      "96": "①",
+      "97": "①",
+      "98": "③",
+      "99": "①",
+      "100": "②",
+      "101": "①",
+      "102": "①",
+      "103": "③",
+      "104": "③"
+    },
+    "tu_ngoai_kho_ban_cuoi": {
+      "눈금": [
+        86
+      ],
+      "자석": [
+        86
+      ],
+      "철제": [
+        86
+      ],
+      "광원": [
+        87
+      ],
+      "굴절": [
+        93
+      ],
+      "비스듬히": [
+        93
+      ],
+      "단서": [
+        94
+      ],
+      "굴러다니다": [
+        96,
+        97
+      ],
+      "내려놓다": [
+        96,
+        97
+      ]
+    },
+    "tra_KRDICT": [
+      {
+        "tu_tieng_Han": "광원",
+        "id": "30800",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "해, 별, 전구처럼 스스로 빛을 내는 물체.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nguồn sáng",
+            "giai_nghia": "Vật thể tự phát ra ánh sáng như bóng đèn điện, sao, mặt trời."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=30800",
+        "trang_thai": "giu trong doan, khong o phuong an",
+        "cau_ban_cuoi": [
+          87
+        ]
+      },
+      {
+        "tu_tieng_Han": "굴러다니다",
+        "id": "37540",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "물건이 아무렇게나 흩어져 있다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "vun vãi, rơi rãi",
+            "giai_nghia": "Đồ vật đang nằm rãi rác lung tung."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37540",
+        "trang_thai": "giu trong doan, khong o phuong an",
+        "cau_ban_cuoi": [
+          96,
+          97
+        ]
+      },
+      {
+        "tu_tieng_Han": "굴절",
+        "id": "33443",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "물이나 렌즈 등을 만나는 경계면에서 빛이나 소리 등의 진행 방향이 바뀌는 것.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự khúc xạ ",
+            "giai_nghia": "Hướng đi của những thứ như âm thanh, ánh sáng tại bề mặt tiếp xúc với nước hay thấu kính bị thay đổi."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33443",
+        "trang_thai": "giu trong doan, khong o phuong an",
+        "cau_ban_cuoi": [
+          93
+        ]
+      },
+      {
+        "tu_tieng_Han": "내려놓다",
+        "id": "59468",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "들고 있던 것을 아래에 놓다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "đặt xuống, để xuống, bỏ xuống",
+            "giai_nghia": "Đặt các đang cầm xuống dưới."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59468",
+        "trang_thai": "giu trong doan, khong o phuong an",
+        "cau_ban_cuoi": [
+          96,
+          97
+        ]
+      },
+      {
+        "tu_tieng_Han": "눈금",
+        "id": "41549",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "길이나 무게 등을 표시하기 위하여 자나 저울 등에 표시해 놓은 선.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "vạch chia",
+            "giai_nghia": "Vạch biểu thị trên cân hoặc thước để thể hiện độ dài hoặc khối lượng v.v..."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=41549",
+        "trang_thai": "giu trong doan, khong o phuong an",
+        "cau_ban_cuoi": [
+          86
+        ]
+      },
+      {
+        "tu_tieng_Han": "단서",
+        "id": "42202",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "문제를 해결하는 데 도움이 되는 사실.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chứng cớ",
+            "giai_nghia": "Sự thật có ích cho việc giải quyết vấn đề."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42202",
+        "trang_thai": "giu trong doan, khong o phuong an",
+        "cau_ban_cuoi": [
+          94
+        ]
+      },
+      {
+        "tu_tieng_Han": "두드리다",
+        "id": "67476",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "(속된 말로) 때리거나 치다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "đấm, đấm đá",
+            "giai_nghia": "(cách nói thông tục) Đánh hoặc đập."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476",
+        "trang_thai": "da thay/loai khoi ban cuoi",
+        "cau_ban_cuoi": []
+      },
+      {
+        "tu_tieng_Han": "벅차다",
+        "id": "58356",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "기쁘거나 희망에 차서 가슴이 뿌듯하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tràn ngập",
+            "giai_nghia": "Tâm trạng tràn đầy niềm vui hay niềm hy vọng."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58356",
+        "trang_thai": "da thay/loai khoi ban cuoi",
+        "cau_ban_cuoi": []
+      },
+      {
+        "tu_tieng_Han": "비스듬히",
+        "id": "60660",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "수평이나 수직이 되지 않고 한쪽으로 조금 기울어진 듯하게.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "một cách nghiêng nghiêng, một cách lệch lệch, một cách xiên xiên",
+            "giai_nghia": "Với vẻ không nằm dọc hay nằm ngang mà hơi nghiêng về một phía. "
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60660",
+        "trang_thai": "giu trong doan, khong o phuong an",
+        "cau_ban_cuoi": [
+          93
+        ]
+      },
+      {
+        "tu_tieng_Han": "억울하다",
+        "id": "15095",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "잘못한 것도 없이 피해를 입어 속이 상하고 답답하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "uất ức, oan ức",
+            "giai_nghia": "Đau lòng và bực bội vì không có gì sai mà phải chịu thiệt hại."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15095",
+        "trang_thai": "da thay/loai khoi ban cuoi",
+        "cau_ban_cuoi": []
+      },
+      {
+        "tu_tieng_Han": "우열",
+        "id": "93474",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "나음과 못함.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ưu liệt, trội kém, cao thấp, tốt xấu",
+            "giai_nghia": "Sự ưu việt và thấp kém."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=93474",
+        "trang_thai": "da thay/loai khoi ban cuoi",
+        "cau_ban_cuoi": []
+      },
+      {
+        "tu_tieng_Han": "자석",
+        "id": "73834",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "쇠붙이를 끌어당기는 힘을 띤 물체.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nam châm",
+            "giai_nghia": "Vật thể có khả năng hút sắt.  "
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73834",
+        "trang_thai": "giu trong doan, khong o phuong an",
+        "cau_ban_cuoi": [
+          86
+        ]
+      },
+      {
+        "tu_tieng_Han": "조급하다",
+        "id": "75583",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "참을성 없이 몹시 급하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nóng nảy",
+            "giai_nghia": "Rất nóng vội, không có tính kiên nhẫn."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75583",
+        "trang_thai": "da thay/loai khoi ban cuoi",
+        "cau_ban_cuoi": []
+      },
+      {
+        "tu_tieng_Han": "직후",
+        "id": "28963",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "어떤 일이 일어난 바로 뒤.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngay sau khi",
+            "giai_nghia": "Ngay sau lúc việc gì đó xảy ra."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28963",
+        "trang_thai": "da thay/loai khoi ban cuoi",
+        "cau_ban_cuoi": []
+      },
+      {
+        "tu_tieng_Han": "철제",
+        "id": "83822",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "쇠로 만듦. 또는 그런 물건.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chế tạo bằng sắt, đồ sắt",
+            "giai_nghia": "Việc làm bằng sắt. Hoặc đồ vật như vậy."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83822",
+        "trang_thai": "giu trong doan, khong o phuong an",
+        "cau_ban_cuoi": [
+          86
+        ]
+      },
+      {
+        "tu_tieng_Han": "풀이",
+        "id": "83642",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "수학에서, 어떤 문제가 요구하는 결과를 얻어 내는 일. 또는 그 결과.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự giải, lời giải, bài giải ",
+            "giai_nghia": "Việc làm ra kết quả mà vấn đề nào đó trong toán học yêu cầu. Hoặc kết quả đó. "
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83642",
+        "trang_thai": "da thay/loai khoi ban cuoi",
+        "cau_ban_cuoi": []
+      },
+      {
+        "tu_tieng_Han": "휘어지다",
+        "id": "87793",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "곧은 것이 구부러지다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "trở nên lượn vòng, trở nên uốn cong",
+            "giai_nghia": "Cái thẳng trở nên cong."
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=87793",
+        "trang_thai": "da thay/loai khoi ban cuoi",
+        "cau_ban_cuoi": []
+      },
+      {
+        "tu_tieng_Han": "흩다",
+        "id": "89631",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "모였던 것을 따로따로 떨어지게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "rải, rắc, tung ",
+            "giai_nghia": "Làm cho cái vốn tụ lại rơi ra riêng biệt. "
+          }
+        ],
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89631",
+        "trang_thai": "da thay/loai khoi ban cuoi",
+        "cau_ban_cuoi": []
+      }
+    ],
+    "muc_khong_tim_thay_literal": [
+      {
+        "tu": "억울",
+        "xu_ly": "Máy tách từ 억울하다; literal không có mục từ. Đã đối chiếu 억울하다/id15095/nghĩa1 rồi thay bằng 서운하다 trong kho."
+      },
+      {
+        "tu": "조급",
+        "xu_ly": "Máy tách từ 조급하다; literal không có mục từ. Đã đối chiếu 조급하다/id75583/nghĩa1 rồi thay bằng 초조하다 trong kho."
+      }
+    ],
+    "phan_biet_nghia": [
+      "단서 chọn id42202 nghĩa1 (dấu hiệu/chứng cớ giúp tìm vị trí); loại đồng âm id90599 (điều khoản ngoại lệ).",
+      "굴절 chọn id33443 nghĩa2 vật lý, không nghĩa1 uốn cong hay nghĩa3 biến đổi tư tưởng.",
+      "굴러다니다 chọn id37540 nghĩa2 đồ vật nằm rải rác, không nghĩa3 người lang thang.",
+      "두드리다 đã loại vì nghĩa tra được về đánh/gõ không đặc tả chính xác cử chỉ vỗ vai nhẹ; thay bằng nắm tay.",
+      "흩다 đã thay bằng 퍼뜨리다 trong kho để tránh dùng nghĩa phân tán vật thể cho ánh sáng."
+    ],
+    "tu_kiem_noi_dung": {
+      "dien_cho_trong": "Đã thử bốn lựa chọn ở mỗi câu; lý do loại từng phương án trong Nhiễu; không ghi thay kết quả giải mù.",
+      "chen_93": "Chỉ ㉡ có cả tiền ngữ 경계 trước 이 경계 và câu đổi hướng trước 이러한 방향 변화.",
+      "chen_94": "㉣ nối câu hỏi cách truyền vị trí với câu trả lời điệu nhảy, sau đó 이 춤.",
+      "chen_95": "㉡ nối hai cảnh với 이 두 장면/후자; đánh giá chọn cảnh sau phải đứng trước 이런 내 평가와 달리 và người em chọn cảnh trước.",
+      "nguon_c1_95": "Bài cảm nghĩ về 대담: khen chờ người nói, đối chiếu cảm nhận người em, chê kết luận vội, kỳ vọng cải thiện.",
+      "cau_lenh": "Bốn nhóm cuối giữ nguyên bốn dòng câu lệnh được giao; số câu phẳng 80–104 theo khung."
+    }
+  },
+  "nghi_ngo_j1": {
+    "ket_qua_may": [],
+    "doi_chieu_chu_de_gan_trong_loi_giao": [
+      {
+        "cap": "89 / Nghe49–50",
+        "ly_do": "Cùng nhắc việc nhỏ nhưng89 đo giảm gánh nặng tâm trí khi khép việc còn treo, không chia mục tiêu lớn thành bước; tránh dùng chiến lược chia mục tiêu."
+      },
+      {
+        "cap": "81 / Nghe13–16 lớp in lá",
+        "ly_do": "81 là tiêu đề mở xưởng dùng chung giảm chi phí; nhóm nghe là lớp học kỹ thuật in lá, không trùng thông tin hay đáp án."
+      },
+      {
+        "cap": "82 / 95",
+        "ly_do": "82 nguyên tắc lắng nghe nhu cầu khi ai đó tâm sự;95 cảm nghĩ nghệ thuật dẫn chương trình, so hai cảnh và phê bình kết luận vội; khác mục tiêu và kết luận."
+      },
+      {
+        "cap": "83 / 90",
+        "ly_do": "83 thao tác thử để hiểu công cụ mới;90 tự phát hiện bước suy luận sai trong bài tập để học phương pháp sửa. Không dùng tình huống hoặc đáp án thay danh từ."
+      },
+      {
+        "cap": "86 / 94",
+        "ly_do": "86 điều kiện dùng la bàn tránh vật gây lệch;94 ngôn ngữ điệu nhảy truyền vị trí thức ăn của ong; khác cơ chế và thông tin cần suy luận."
+      },
+      {
+        "cap": "96–97 / Đọc63 bồn cây",
+        "ly_do": "Tiểu thuyết trở về làng và xúc động vì lời hứa được chờ khác lịch chăm sóc bồn cây; không trùng thông tin cần đọc."
+      }
+    ]
+  },
+  "chu_de": {
+    "80": "Phục hồi kho sách ngập nước",
+    "81": "Mở xưởng in dùng chung giảm chi phí",
+    "82": "Lắng nghe nhu cầu trước khi khuyên",
+    "83": "Học sử dụng công cụ bằng thử nghiệm",
+    "84": "Cân bằng chi tiết và súc tích",
+    "85": "Câu hỏi kiểm sự hiểu thống nhất",
+    "86": "La bàn và vật gây lệch",
+    "87": "Hộp đèn và tấm tán sáng",
+    "88": "Tranh ghép và khoảng cách xem",
+    "89": "Hoàn thành việc nhỏ giảm gánh nặng tâm trí",
+    "90": "Học phương pháp tự sửa lời giải",
+    "91": "So sánh để hiểu đặc tính thay vì chỉ xếp hạng",
+    "92": "Giữ tò mò trước điều quen",
+    "93": "Khúc xạ ở ranh giới nước và không khí",
+    "94": "Ong truyền vị trí thức ăn bằng điệu nhảy",
+    "95": "Cảm nghĩ phê bình người dẫn chương trình",
+    "96–97": "Người trồng cây trở lại làng biển",
+    "98–99": "Lựa chọn và giá trị cơ hội bỏ qua",
+    "100–101": "Không lấy kinh nghiệm cá nhân bác trải nghiệm khác",
+    "102–104": "Kế thừa và biến đổi trong sáng tạo"
+  },
+  "limitations": [
+    "Chưa gộp master, chưa kiểm chủ đề toàn đề bằng runner topics; chỉ đối chiếu danh sách phân công.",
+    "Chưa giải mù/duyệt bản ngữ/evals vòng1; không tự nhận ĐẠT EVALS VÒNG1. Máy kiểm chèn chỉ xác nhận cấu trúc, cần người giải độc lập.",
+    "Không chạy riêng b1_da_dung.py kiem vì lời giao giới hạn runner part-check; đã đọc da-dung và tránh đáp án ngắn đã liệt kê.",
+    "Grade KRDICT sơ/trung/cao chỉ tham khảo, không quy đổi exactTOPIK1–6. Không còn từ giữ lại thiếu mục từ/nghĩa đã xác minh.",
+    "Không cấp mã/agents/media/upload/Telegram; không sửa bản nháp tổng, chuẩn, script hoặc quyền.",
+    "Lần tra đầu vô ý in cac_nghia có kèm ví dụ; đã tra lại với lọc chỉ mục từ/nghĩa/cấp/link và báo cáo không chứa ví dụ."
+  ]
+}

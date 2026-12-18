@@ -1,0 +1,435 @@
+{
+  "part": "doc",
+  "da_soan": {
+    "tu": 31,
+    "den": 70,
+    "so_cau": 40
+  },
+  "checks": {
+    "part_check_final": {
+      "exit_code": 0,
+      "pham_vi": "31-70",
+      "cau_truc_loi": 0,
+      "ngu_phap_chan": 0,
+      "ngu_phap_canh_bao": 2,
+      "ngoai_le": "Hai câu lệnh chuẩn 52 và 63, chi tiết ở ngoai_le_ngu_phap.",
+      "ghi_chu_tu_vung": 17,
+      "j1_nghi_ngo": 0,
+      "so_de_doi_chieu": 83,
+      "dap_an_da_dung_tu_2_de": 0,
+      "chu_de_canh_bao": 7
+    },
+    "cac_khoang_da_qua": [
+      "31-45",
+      "46-54",
+      "55-58",
+      "59-60",
+      "61-68",
+      "69-70"
+    ],
+    "khung": "40 tiêu đề khớp điểm, mức khó, đáp án của khung; đúng 100 điểm; mỗi vị trí đáp án 10 lần.",
+    "dien_khuyet": {
+      "cum_noi_dung": [
+        49,
+        55,
+        69
+      ],
+      "lien_tu": [
+        51,
+        61
+      ],
+      "vi_to_cung_goc": [
+        53,
+        65,
+        67
+      ]
+    },
+    "media": "Bốn kịch bản hình chữ 40/41/42/63; chưa tạo ảnh.",
+    "doc_sha256": "3161c36542887cd47df2bac6ce2d094ab61f598770ff0385be3628ad0ca3226d"
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 34,
+      "doi_chieu": "PBT-T1-0073:35; PBT-T1-0081:39",
+      "xu_ly": "Đã đổi hẳn từ nêm đường/đếm sang cất thức ăn thừa, đáp án 담습니다; lần cuối 0 nghi ngờ."
+    },
+    {
+      "cau": 36,
+      "doi_chieu": "PBT-T1-0081:34; PBT-T1-0073:38",
+      "xu_ly": "Đã bỏ treo đồ và giấy viết sai, chuyển sang bỏ sữa có mùi lạ; lần cuối 0 nghi ngờ."
+    },
+    {
+      "cau": 37,
+      "doi_chieu": "PBT-T1-0078:38",
+      "xu_ly": "Đã bỏ sinh nhật bố, chuyển sang đủ thành viên đã đến và chọn trạng từ 모두; lần cuối 0 nghi ngờ."
+    }
+  ],
+  "chu_de": {
+    "31": "Địa điểm đi dạo: công viên",
+    "32": "Bữa ăn thường ngày",
+    "33": "Đi làm buổi sáng",
+    "34": "Cất thức ăn thừa vào hộp",
+    "35": "Cốc vỡ do bị đập mạnh",
+    "36": "Bỏ sữa có mùi lạ",
+    "37": "Gia đình tụ họp đủ người",
+    "38": "Chó ngồi đợi ăn",
+    "39": "Giảm tiếng ti vi khi em ngủ",
+    "40": "Giờ dùng phòng nghỉ tại bến xe",
+    "41": "Giá phòng tại trung tâm và điều kiện trả tiền",
+    "42": "Bãi xe tạm đóng để vệ sinh",
+    "43": "Chọn suất phim phù hợp lịch làm",
+    "44": "Chọn ngày học làm bánh",
+    "45": "Đổi ngày đi sở thú vì hết vé",
+    "46": "Học từ bằng đọc thành tiếng",
+    "47": "Ăn sáng để có sức làm việc",
+    "48": "Đi bộ ít để duy trì vận động",
+    "57": "Chống cây sau gió mạnh",
+    "58": "Đặt ô ướt vào thùng",
+    "49-50": "Tư thế đặt sách để giảm mỏi mắt",
+    "51-52": "Bố trí thực phẩm trong tủ lạnh",
+    "53-54": "Tìm chiếc tất trong khăn sau khi giặt",
+    "55-56": "Đặt cây trong nhà vào mùa đông",
+    "59-60": "Viên đá kỷ niệm biển dùng để giữ giấy",
+    "61-62": "Ghi chi tiêu để tránh mua trùng",
+    "63-64": "Gia đình viết lời biết ơn mỗi tối",
+    "65-66": "Chào hỏi ngắn với người cùng tòa nhà",
+    "67-68": "Bản đồ tiện ích của làng",
+    "69-70": "Bốc số chỗ ngồi để trò chuyện với người mới"
+  },
+  "limitations": [
+    "Chưa giải mù, chưa duyệt bản ngữ, chưa có kết luận evals; chỉ soạn và tự kiểm phần đọc.",
+    "Hai ngoại lệ ngữ pháp thuộc câu lệnh chuẩn ở 52 và 63 vẫn cần người duyệt xét.",
+    "윗글 và 윗 chưa có bằng chứng từ điển khớp chính xác; được máy nêu ở câu lệnh bắt buộc.",
+    "Bảy cảnh báo trùng từ khóa chủ đề và 17 ghi chú định mức từ vựng được giữ đầy đủ trong báo cáo.",
+    "Không tạo media, gộp đề, upload hay gửi thông báo."
+  ],
+  "ngoai_le_ngu_phap": [
+    {
+      "cau": 52,
+      "mau": "ᆫ지",
+      "ly_do": "Mẫu nằm nguyên văn trong câu lệnh bắt buộc của design-guide: 무엇에 대한 내용인지 맞는 것을 고르십시오. Không phải cấu trúc đưa vào đoạn đọc."
+    },
+    {
+      "cau": 63,
+      "mau": "었+는지",
+      "ly_do": "Mẫu nằm nguyên văn trong câu lệnh bắt buộc của design-guide: 왜 윗글을 썼는지 맞는 것을 고르십시오. Giữ đúng chuẩn, không tự nhận đây là chứng cứ mẫu thuộc quyển 1–2."
+    }
+  ],
+  "ngoai_le_da_dung": [],
+  "giai_trinh_chu_de": [
+    [
+      "31–33",
+      "43–45",
+      "Tên thứ, buổi và công ty là từ chung; phân biệt phạm trù đi làm với lựa chọn lịch phim/lớp/vé."
+    ],
+    [
+      "31–33",
+      "63–64",
+      "Gia đình và buổi tối là từ chung; phân biệt phạm trù ăn uống/địa điểm với lời đề nghị viết biết ơn."
+    ],
+    [
+      "31–33",
+      "67–68",
+      "Bệnh viện, xe buýt, địa điểm là chi tiết phụ; khác nội dung nhận diện công viên và thiết kế bản đồ."
+    ],
+    [
+      "40–42",
+      "43–45",
+      "Tên thứ chỉ mốc thời gian; dịch vụ công cộng khác việc cá nhân chọn lịch."
+    ],
+    [
+      "40–42",
+      "49–50",
+      "Bàn, ghế, giờ là chi tiết nền; giá phòng khác tư thế đọc sách."
+    ],
+    [
+      "43–45",
+      "63–64",
+      "Em và tối chủ nhật là chi tiết phụ; mua vé/lớp học khác nhật ký biết ơn."
+    ],
+    [
+      "65–66",
+      "67–68",
+      "Tòa nhà, tên, người mới là từ chung; chào hỏi khác thông tin chỉ đường."
+    ]
+  ],
+  "tu_vung_dan_chung": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "ghi_chu": "Đối chiếu đúng mục từ, id và nghĩa; không lấy ví dụ. Cấp KRDICT sơ/trung/cao chỉ tham khảo, không quy đổi sang exact TOPIK 1–6. Từ vượt trần trong đoạn đều nằm trong định mức của nhóm; không có từ vượt trần trong phương án.",
+    "da_xac_minh": [
+      {
+        "tu_tieng_Han": "기울다",
+        "id": "32520",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "nghiêng, dốc",
+            "giai_nghia": "Một phía bị thấp hoặc bị xiên hơi lệch đi."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=32520",
+        "cau": [
+          57
+        ]
+      },
+      {
+        "tu_tieng_Han": "떨어지다",
+        "id": "89796",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "rơi, rớt",
+            "giai_nghia": "Rơi từ trên xuống dưới."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89796",
+        "cau": [
+          58
+        ]
+      },
+      {
+        "tu_tieng_Han": "묶다",
+        "id": "64741",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "cột, buộc ",
+            "giai_nghia": "Cột đồ vật lại bằng dây buộc..."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64741",
+        "cau": [
+          57
+        ]
+      },
+      {
+        "tu_tieng_Han": "문장",
+        "id": "57177",
+        "nghia_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "câu",
+            "giai_nghia": "Đơn vị cơ bản tạo thành lời nói và câu chữ, thể hiện ý nghĩa hoàn chỉnh thông qua dạng trần thuật, nghi vấn, mệnh lệnh, cảm thán..."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177",
+        "cau": [
+          59
+        ]
+      },
+      {
+        "tu_tieng_Han": "바닥",
+        "id": "62696",
+        "nghia_id": "4",
+        "nghia": [
+          {
+            "tu_tuong_duong": "nền, sàn",
+            "giai_nghia": "Phần dưới bên trong tòa nhà."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62696",
+        "cau": [
+          58
+        ]
+      },
+      {
+        "tu_tieng_Han": "심다",
+        "id": "64968",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "trồng, cấy, gieo",
+            "giai_nghia": "Chôn rễ hay hạt của cỏ hay cây… vào trong đất."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64968",
+        "cau": [
+          57
+        ]
+      },
+      {
+        "tu_tieng_Han": "쓰러지다",
+        "id": "16492",
+        "nghia_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "đổ, ngã ",
+            "giai_nghia": "Thứ đang đứng bị nghiêng sang một phía và đổ xuống."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16492",
+        "cau": [
+          57
+        ]
+      },
+      {
+        "tu_tieng_Han": "엘리베이터",
+        "id": "70973",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "thang máy",
+            "giai_nghia": "Trang thiết bị sử dụng động lực để vận chuyển người hay hành lý lên xuống."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70973",
+        "cau": [
+          65,
+          66
+        ]
+      },
+      {
+        "tu_tieng_Han": "옮기다",
+        "id": "67843",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "chuyển",
+            "giai_nghia": "Làm cho di dịch từ nơi này sang nơi khác."
+          }
+        ],
+        "trinh_do_krdict": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67843",
+        "cau": [
+          55,
+          56
+        ]
+      },
+      {
+        "tu_tieng_Han": "움직이다",
+        "id": "58166",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "động đậy, cựa quậy, nhúc nhích",
+            "giai_nghia": "Tư thế hay vị trí được thay đổi. Hoặc là thay đổi vị trí hay tư thế. "
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58166",
+        "cau": [
+          59,
+          60
+        ]
+      },
+      {
+        "tu_tieng_Han": "이웃",
+        "id": "31487",
+        "nghia_id": "2",
+        "nghia": [
+          {
+            "tu_tuong_duong": "hàng xóm, người láng giềng",
+            "giai_nghia": "Nhà ở gần nhà mà mình đang sống. Hoặc người sống ở đó."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=31487",
+        "cau": [
+          65,
+          66
+        ]
+      },
+      {
+        "tu_tieng_Han": "점점",
+        "id": "70871",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "dần dần, dần",
+            "giai_nghia": "Mức độ mà tăng thêm từng chút một theo thời gian trôi qua."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70871",
+        "cau": [
+          65,
+          66
+        ]
+      },
+      {
+        "tu_tieng_Han": "젖다",
+        "id": "64729",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "ẩm ướt ",
+            "giai_nghia": "Chất lỏng ngấm vào nên trở nên ướt. "
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64729",
+        "cau": [
+          58
+        ]
+      },
+      {
+        "tu_tieng_Han": "종이",
+        "id": "75802",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "giấy",
+            "giai_nghia": "Cái được làm mỏng từ nguyên liệu gỗ, dùng vào nhiều việc như viết chữ, vẽ tranh và in ấn..."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802",
+        "cau": [
+          59,
+          60,
+          69,
+          70
+        ]
+      },
+      {
+        "tu_tieng_Han": "찾아가다",
+        "id": "71812",
+        "nghia_id": "1",
+        "nghia": [
+          {
+            "tu_tuong_duong": "tìm đến, tìm gặp",
+            "giai_nghia": "Đi để gặp người nào đó hoặc để làm việc gì đó."
+          }
+        ],
+        "trinh_do_krdict": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71812",
+        "cau": [
+          67,
+          68
+        ]
+      }
+    ],
+    "chua_xac_minh": [
+      {
+        "tu_tieng_Han": "윗글",
+        "cau": [
+          50,
+          54,
+          56,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70
+        ],
+        "ket_qua": "Không có mục từ khớp chính xác; thuộc câu lệnh chuẩn bắt buộc, không thay câu lệnh để né kiểm."
+      },
+      {
+        "tu_tieng_Han": "윗",
+        "cau": [
+          63
+        ],
+        "ket_qua": "Không có mục từ khớp chính xác; máy tách từ 윗글 trong câu lệnh chuẩn. Chưa xác minh từ điển."
+      }
+    ]
+  }
+}

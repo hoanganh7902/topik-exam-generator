@@ -1,0 +1,634 @@
+{
+  "part": "nghe-b",
+  "exam": "PBT-T2-0087",
+  "created_at": "2026-12-17T08:23:58.998248+07:00",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "doctor": "Native Python 3.9 runtime OK",
+    "group_checks": "Gọi trực tiếp runner sau từng nhóm và kiểm lại nhóm đã sửa; tất cả lần kiểm cuối của từng nhóm exit 0.",
+    "final": {
+      "command": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0087 nghe-b --final",
+      "structure_errors": 0,
+      "structure_notes": 10,
+      "grammar_blockers": 0,
+      "grammar_warnings": 0,
+      "j1_pairs": 0,
+      "compared_exams": 86,
+      "parts_only_exams": 0
+    },
+    "so_cau": 20,
+    "tong_diem": 40,
+    "voice_blocks": 10,
+    "image_blocks": 0,
+    "khop_khung_diem_muc_dap_an": true,
+    "do_dai_loi_nghe": {
+      "31": {
+        "chu_Han": 249,
+        "khung": [
+          235,
+          251
+        ]
+      },
+      "33": {
+        "chu_Han": 274,
+        "khung": [
+          249,
+          283
+        ]
+      },
+      "35": {
+        "chu_Han": 288,
+        "khung": [
+          264,
+          291
+        ]
+      },
+      "37": {
+        "chu_Han": 266,
+        "khung": [
+          244,
+          268
+        ]
+      },
+      "39": {
+        "chu_Han": 281,
+        "khung": [
+          263,
+          283
+        ]
+      },
+      "41": {
+        "chu_Han": 261,
+        "khung": [
+          247,
+          269
+        ]
+      },
+      "43": {
+        "chu_Han": 290,
+        "khung": [
+          274,
+          292
+        ]
+      },
+      "45": {
+        "chu_Han": 299,
+        "khung": [
+          275,
+          303
+        ]
+      },
+      "47": {
+        "chu_Han": 319,
+        "khung": [
+          290,
+          321
+        ]
+      },
+      "49": {
+        "chu_Han": 277,
+        "khung": [
+          261,
+          284
+        ]
+      }
+    },
+    "do_dai_phuong_an": {
+      "31": {
+        "chu_Han": [
+          24,
+          21,
+          22,
+          22
+        ],
+        "trung_binh": 22.25,
+        "gioi_han": [
+          12.8,
+          22.8
+        ]
+      },
+      "32": {
+        "chu_Han": [
+          21,
+          26,
+          22,
+          21
+        ],
+        "trung_binh": 22.5,
+        "gioi_han": [
+          12.8,
+          22.8
+        ]
+      },
+      "33": {
+        "chu_Han": [
+          13,
+          14,
+          13,
+          16
+        ],
+        "trung_binh": 14.0,
+        "gioi_han": [
+          8.2,
+          20.2
+        ]
+      },
+      "34": {
+        "chu_Han": [
+          17,
+          20,
+          18,
+          17
+        ],
+        "trung_binh": 18.0,
+        "gioi_han": [
+          8.2,
+          20.2
+        ]
+      },
+      "35": {
+        "chu_Han": [
+          18,
+          21,
+          22,
+          21
+        ],
+        "trung_binh": 20.5,
+        "gioi_han": [
+          13,
+          22.8
+        ]
+      },
+      "36": {
+        "chu_Han": [
+          21,
+          20,
+          18,
+          20
+        ],
+        "trung_binh": 19.75,
+        "gioi_han": [
+          13,
+          22.8
+        ]
+      },
+      "37": {
+        "chu_Han": [
+          21,
+          19,
+          18,
+          19
+        ],
+        "trung_binh": 19.25,
+        "gioi_han": [
+          17.2,
+          22.2
+        ]
+      },
+      "38": {
+        "chu_Han": [
+          22,
+          20,
+          19,
+          20
+        ],
+        "trung_binh": 20.25,
+        "gioi_han": [
+          17.2,
+          22.2
+        ]
+      },
+      "39": {
+        "chu_Han": [
+          15,
+          18,
+          15,
+          15
+        ],
+        "trung_binh": 15.75,
+        "gioi_han": [
+          14.2,
+          23
+        ]
+      },
+      "40": {
+        "chu_Han": [
+          22,
+          18,
+          22,
+          20
+        ],
+        "trung_binh": 20.5,
+        "gioi_han": [
+          14.2,
+          23
+        ]
+      },
+      "41": {
+        "chu_Han": [
+          18,
+          17,
+          18,
+          20
+        ],
+        "trung_binh": 18.25,
+        "gioi_han": [
+          15,
+          21.2
+        ]
+      },
+      "42": {
+        "chu_Han": [
+          17,
+          21,
+          20,
+          21
+        ],
+        "trung_binh": 19.75,
+        "gioi_han": [
+          15,
+          21.2
+        ]
+      },
+      "43": {
+        "chu_Han": [
+          13,
+          12,
+          12,
+          15
+        ],
+        "trung_binh": 13.0,
+        "gioi_han": [
+          8.8,
+          23.2
+        ]
+      },
+      "44": {
+        "chu_Han": [
+          21,
+          26,
+          24,
+          21
+        ],
+        "trung_binh": 23.0,
+        "gioi_han": [
+          8.8,
+          23.2
+        ]
+      },
+      "45": {
+        "chu_Han": [
+          20,
+          17,
+          22,
+          21
+        ],
+        "trung_binh": 20.0,
+        "gioi_han": [
+          14.2,
+          20.8
+        ]
+      },
+      "46": {
+        "chu_Han": [
+          19,
+          19,
+          19,
+          21
+        ],
+        "trung_binh": 19.5,
+        "gioi_han": [
+          14.2,
+          20.8
+        ]
+      },
+      "47": {
+        "chu_Han": [
+          20,
+          18,
+          20,
+          19
+        ],
+        "trung_binh": 19.25,
+        "gioi_han": [
+          15.2,
+          20.8
+        ]
+      },
+      "48": {
+        "chu_Han": [
+          20,
+          21,
+          20,
+          19
+        ],
+        "trung_binh": 20.0,
+        "gioi_han": [
+          15.2,
+          20.8
+        ]
+      },
+      "49": {
+        "chu_Han": [
+          17,
+          16,
+          20,
+          18
+        ],
+        "trung_binh": 17.75,
+        "gioi_han": [
+          15.8,
+          20
+        ]
+      },
+      "50": {
+        "chu_Han": [
+          19,
+          17,
+          18,
+          21
+        ],
+        "trung_binh": 18.75,
+        "gioi_han": [
+          15.8,
+          20
+        ]
+      }
+    },
+    "tu_kiem_dap_an": "Đã thử đủ bốn phương án từng câu. Mỗi câu một đáp án phù hợp; từng nhiễu có mã và lý do sai. Đây là tự kiểm của vai soạn, chưa phải giải mù độc lập.",
+    "vocab_evidence": [
+      {
+        "tu_tieng_Han": "객석",
+        "id": "22484",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "극장이나 경기장 등에서 입장객 혹은 관람객들이 앉는 자리.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ghế khách, ghế khán giả",
+            "giai_nghia": "Chỗ khách tham quan hoặc tham dự ngồi ở những nơi như rạp hát hoặc sân thi đấu. "
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22484",
+        "cau": [
+          39,
+          40
+        ],
+        "xu_ly": "giu_trong_loi_nghe",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "깃털",
+        "id": "83298",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "새의 몸을 덮고 있는 털.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "lông vũ",
+            "giai_nghia": "Lông phủ trên phần thân chim."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=83298",
+        "cau": [
+          37,
+          38
+        ],
+        "xu_ly": "giu_trong_loi_nghe",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "당기다",
+        "id": "61381",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "무엇을 잡아 자기 쪽으로 가까이 오게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "kéo ",
+            "giai_nghia": "Nắm cái gì đó và làm cho đến gần phía mình."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61381",
+        "cau": [
+          43,
+          44
+        ],
+        "xu_ly": "giu_trong_loi_nghe",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "덮다",
+        "id": "67468",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "trùm, che",
+            "giai_nghia": "Phủ vật khác lên để cái gì đó không được nhìn thấy hoặc lộ ra."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468",
+        "cau": [
+          41,
+          42
+        ],
+        "xu_ly": "giu_trong_loi_nghe",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "두드리다",
+        "id": "67476",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "소리가 나도록 잇따라 치거나 때리다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "gõ",
+            "giai_nghia": "Đập hoặc đánh liên hồi để phát ra tiếng."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67476",
+        "cau": [
+          39,
+          40
+        ],
+        "xu_ly": "giu_trong_loi_nghe",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "반박",
+        "id": "57591",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "어떤 의견이나 주장 등에 반대하여 말함.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự phản bác",
+            "giai_nghia": " Việc nói phản đối với chủ trương hay ý kiến nào đó."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57591",
+        "cau": [
+          32
+        ],
+        "xu_ly": "da_thay_trong_phuong_an",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "영구",
+        "id": "67674",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "시간이 오래 지나도 변하지 않고 무한히 계속됨.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự vĩnh cửu, sự vĩnh hằng",
+            "giai_nghia": "Sự không biến đổi và tiếp tục một cách vô hạn dù trải qua khoảng thời gian dài."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67674",
+        "cau": [
+          45,
+          46
+        ],
+        "xu_ly": "giu_trong_loi_nghe",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "울림",
+        "id": "69335",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "소리가 무엇에 부딪혀 다시 울려 나오는 현상. 또는 그 소리.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự vang lại, sự dội lại",
+            "giai_nghia": "Hiện tượng âm thanh bị va vào cái gì đó rồi vang ra. Hoặc âm thanh ấy."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69335",
+        "cau": [
+          39,
+          40
+        ],
+        "xu_ly": "giu_trong_loi_nghe",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "이곳",
+        "id": "71130",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nơi này",
+            "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+        "cau": [
+          43,
+          44
+        ],
+        "xu_ly": "da_bo_khi_rut_ngan",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "철회",
+        "id": "77361",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "이미 제출했던 것이나 주장했던 것을 다시 거두어들이거나 취소함.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự thu hồi, sự rút lại",
+            "giai_nghia": "Sự hủy bỏ hay thu lại điều đã chủ trương hay điều đã đề xuất."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77361",
+        "cau": [
+          32
+        ],
+        "xu_ly": "da_thay_trong_phuong_an",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "탄성",
+        "id": "81447",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "물체에 외부에서 힘을 가하면 부피와 모양이 바뀌었다가, 그 힘을 없애면 본디의 모양으로 되돌아가려 하는 성질.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tính đàn hồi, tính co giãn",
+            "giai_nghia": "Tính chất mà vật thể khi bị tác động bởi ngoại lực thì thể tích và hình dạng bị biến đổi rồi lấy lại hình dạng ban đầu khi không còn lực tác động."
+          }
+        ],
+        "trinh_do_KRDICT_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=81447",
+        "cau": [
+          45,
+          46
+        ],
+        "xu_ly": "giu_trong_loi_nghe",
+        "exact_TOPIK": null
+      },
+      {
+        "tu_tieng_Han": "불가피",
+        "id": null,
+        "nghia_id": null,
+        "cau": [
+          48
+        ],
+        "xu_ly": "Khong co muc tu literal; da thay bang dien dat trong kho; khong giu trong ban cuoi",
+        "exact_TOPIK": null
+      }
+    ],
+    "unverified_retained_words": [],
+    "vocab_note": "Chỉ lấy từ, ID, nghĩa, cấp tham khảo và link; không suy ra exact TOPIK. 탄성 chọn ID81447 nghĩa vật lý, không phải ID81450 nghĩa cảm thán. Lượt khám phá schema ban đầu vô ý hiển thị ví dụ lồng trong mục 가; không dùng hoặc lưu ví dụ, đã lọc lại đúng trường trước khi tra các từ cần thiết.",
+    "source_sha256": "fa26cde21def5ea21191d69bbc1bf3afa0f53c1eb6edeb903b8b76988f4a9330"
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31–32": "Tranh luận chương trình kể chuyện ở trung tâm thiếu nhi",
+    "33–34": "Lịch sử cách biểu thị lượng mưa trên bản đồ",
+    "35–36": "Khai mạc hội thi làm đồ chơi",
+    "37–38": "Chương trình giải thích cách động vật giữ ấm",
+    "39–40": "Đại đàm giới thiệu biểu diễn nhạc cụ gỗ",
+    "41–42": "Bài giảng ảnh hưởng ánh sáng tới nảy mầm",
+    "43–44": "Phim tài liệu nghề làm mũ vải",
+    "45–46": "Bài giảng nguyên lý đàn hồi",
+    "47–48": "Đại đàm bảo tồn lễ hội hoa đăng",
+    "49–50": "Bài giảng ý nghĩa nghỉ giữa chừng"
+  },
+  "limitations": [
+    "Chỉ bàn giao phần soạn 31–50; chưa gộp hay kiểm chủ đề toàn đề/lô, chưa evals vòng 1, giải mù hoặc duyệt bản ngữ. Không tuyên bố ĐẠT EVALS VÒNG 1.",
+    "Không tạo media, PDF, upload, Telegram, agent, cấp mã hoặc receipt.",
+    "Host xác nhận GPT-6, chưa có bằng chứng alias gpt-6.1-sol hay preflight của điều phối; không giả inventory hoặc biên nhận model.",
+    "Đã đọc da-dung.md; chưa chạy riêng b1_da_dung.py kiem vì lời giao chỉ cho lệnh kiểm runner trực tiếp. J1 đã kiểm bằng runner final.",
+    "Runner tự tạo đầu ra kiểm trong .runtime/part-checks; trong thư mục đề chỉ ghi parts/nghe-b.md và parts/nghe-b-report.json."
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "part": "doc",
+  "da_soan": {
+    "tu_cau": 31,
+    "den_cau": 70,
+    "so_cau": 40
+  },
+  "checks": {
+    "status": "dat_part_check_final",
+    "cac_khoang_da_kiem": [
+      "31-42",
+      "43-50",
+      "51-56",
+      "57-58",
+      "59-60",
+      "61-66",
+      "67-70"
+    ],
+    "tu_giai": "Đã thử từng phương án; lý do nằm ở dòng Nhiễu của từng câu. Không thay kết quả giải mù độc lập.",
+    "lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T1-0087 doc --final",
+    "cau": 40,
+    "loi_cau_truc": 0,
+    "j1_cap_nghi_ngo": 0,
+    "so_de_doi_chieu": 86,
+    "dap_an_trung_tu_2_de": 0,
+    "ngu_phap_chan": 0,
+    "ngoai_le_ngu_phap": 4,
+    "ghi_chu_chu_de": [
+      {
+        "nhom": [
+          "31-33",
+          "40-42"
+        ],
+        "ly_do": "Chỉ chung điện thoại/ảnh; câu chủ đề tin nhắn khác dịch vụ ảnh và giày."
+      },
+      {
+        "nhom": [
+          "51-52",
+          "53-54"
+        ],
+        "ly_do": "Cùng phạm vi đi làm theo lời giao; một nhóm hướng dẫn tuyến đường, nhóm kia kể làm quen đồng nghiệp."
+      },
+      {
+        "nhom": [
+          "61-62",
+          "63-64"
+        ],
+        "ly_do": "Cùng học ngôn ngữ theo lời giao; luyện nói trước gương khác nhóm viết chữ."
+      }
+    ]
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 37,
+      "doi_chieu": "PBT-T1-0055 câu 34",
+      "xu_ly": "Đã viết lại từ hết tiết học sang đi qua cầu trước trường; kiểm sau sửa không còn cặp."
+    },
+    {
+      "cau": 49,
+      "doi_chieu": "PBT-T1-0010 câu 49",
+      "nhan_dinh": "Chỉ trùng bề mặt đáp án 들어가서; mèo nghỉ trong hộp tránh mưa khác người chơi tuyết vào nhà uống trà.",
+      "xu_ly": "Đã đổi bộ phương án sang 들어간 후에; kiểm sau sửa không còn cặp."
+    }
+  ],
+  "chu_de": {
+    "31": "tin nhắn ghi địa chỉ",
+    "32": "gặp bạn uống trà",
+    "33": "tin anh chuyển nhà",
+    "34": "ánh sáng phòng",
+    "35": "chạy đến lớp",
+    "36": "leo tầng sáu",
+    "37": "qua cầu trước trường",
+    "38": "sống chung với em",
+    "39": "gọt bút chì",
+    "40": "lớp làm túi bằng chỉ",
+    "41": "giá in ảnh",
+    "42": "nới giày",
+    "43": "giá vé nhà tắm",
+    "44": "giờ mở cửa tiệm mũ",
+    "45": "ngày nghỉ quán mì",
+    "46": "thay không khí phòng",
+    "47": "đi bộ tối mùa hè",
+    "48": "uống nước sáng",
+    "49-50": "hộp trú mưa cho mèo",
+    "51-52": "thử đường trước ngày đi làm",
+    "53-54": "làm quen đồng nghiệp",
+    "55-56": "danh sách thứ tự công việc",
+    "57": "hâm cơm",
+    "58": "chai nước làm ướt sách",
+    "59-60": "đá làm từ nước nho",
+    "61-62": "luyện nói trước gương",
+    "63-64": "nhóm luyện chữ hằng ngày",
+    "65-66": "tự giải lại bài sai",
+    "67-68": "hình nhận diện đường",
+    "69-70": "ghế dưới cây giúp người dân gặp nhau"
+  },
+  "ngoai_le_ngu_phap": [
+    {
+      "cau": 52,
+      "mau": "ᆫ지",
+      "ly_do": "Thuộc câu lệnh chuẩn 무엇에 대한 내용인지 맞는 것을 고르십시오, bắt buộc giữ nguyên design-guide; không phải ngữ pháp của đoạn tự soạn."
+    },
+    {
+      "cau": 57,
+      "mau": "라",
+      "ly_do": "라 là nhãn câu thứ tư (라) trong bài sắp xếp, không phải vĩ tố ngữ pháp. Máy nhận nhầm nhãn trong phương án."
+    },
+    {
+      "cau": 58,
+      "mau": "라",
+      "ly_do": "라 là nhãn câu thứ tư (라) trong bài sắp xếp, không phải vĩ tố ngữ pháp. Máy nhận nhầm nhãn trong phương án."
+    },
+    {
+      "cau": 63,
+      "mau": "었+는지",
+      "ly_do": "Thuộc câu lệnh chuẩn 왜 윗글을 썼는지 맞는 것을 고르십시오, bắt buộc giữ nguyên design-guide; không phải mẫu trong văn bản tự soạn."
+    }
+  ],
+  "ngoai_le_da_dung": [],
+  "limitations": [
+    "Chưa giải mù, duyệt bản ngữ hoặc evals; không tạo media, gộp đề, upload hay thông báo.",
+    "Cảnh báo từ vựng theo kho giáo trình khác cấp sơ/trung/cao KRDICT; không quy đổi KRDICT thành exact TOPIK 1–6.",
+    "Giữ dạng câu chuẩn của khung/design-guide: 51–56 là đọc đoạn điền và hiểu; sắp xếp chỉ ở 57–58. Mô tả chủ đề không thay bản đồ dạng câu chuẩn."
+  ],
+  "tu_vung_dan_chung": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "ghi_chu": "Tra theo cả mục từ và id, chọn nghĩa tương ứng với câu. Chỉ trích mục từ/nghĩa/cấp/link, không trích ví dụ. Grade KRDICT là tham khảo, không xác nhận exact TOPIK 1–6.",
+    "bang": [
+      {
+        "tu_tieng_Han": "가리다",
+        "id": "28767",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "막거나 감추어 보이거나 통하지 않게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "che, chặn",
+            "giai_nghia": "Ngăn hoặc chắn làm cho không thấy hoặc thông qua."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28767"
+      },
+      {
+        "tu_tieng_Han": "글자",
+        "id": "62490",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "말을 적는 기호.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "chữ viết, chữ",
+            "giai_nghia": "Ký hiệu ghi lại lời nói."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62490"
+      },
+      {
+        "tu_tieng_Han": "꺼내다",
+        "id": "62265",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "안에 있는 물건을 밖으로 나오게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "rút ra, lôi ra, lấy ra",
+            "giai_nghia": "Khiến cho đồ vật đang ở trong ra ngoài."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62265"
+      },
+      {
+        "tu_tieng_Han": "넓히다",
+        "id": "62344",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "면이나 바닥 등의 면적을 크게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nới rộng, mở rộng",
+            "giai_nghia": "Làm cho diện tích của bề mặt hay nền nhà to lên."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62344"
+      },
+      {
+        "tu_tieng_Han": "녹다",
+        "id": "28313",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "얼음이나 눈이 열을 받아서 물이 되다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tan, tan ra",
+            "giai_nghia": "Đá hay tuyết trở thành nước do chịu tác động của nhiệt."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28313"
+      },
+      {
+        "tu_tieng_Han": "답",
+        "id": "14003",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "질문이나 문제가 요구하는 것을 밝혀 말함. 또는 그런 말.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "sự giải đáp, lời giải, đáp án",
+            "giai_nghia": "Việc làm rõ điều mà câu hỏi hay vấn đề yêu cầu. Hoặc lời nói như thế."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14003"
+      },
+      {
+        "tu_tieng_Han": "데우다",
+        "id": "14380",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "찬 것을 따뜻하게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "hâm nóng, làm nóng lại",
+            "giai_nghia": "LLàm ấm cái đã nguội."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14380"
+      },
+      {
+        "tu_tieng_Han": "동네",
+        "id": "62417",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "사람들이 생활하는 여러 집이 모여 있는 곳.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "làng xóm, thôn xóm, khu phố",
+            "giai_nghia": "Nơi tập hợp nhiều nhà cửa sinh sống của con người."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62417"
+      },
+      {
+        "tu_tieng_Han": "뚜껑",
+        "id": "54161",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "그릇이나 상자, 펜 등의 열린 윗부분을 덮거나 막는 물건.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "nắp, vung",
+            "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161"
+      },
+      {
+        "tu_tieng_Han": "문장",
+        "id": "57177",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "서술, 물음, 명령, 감탄 등의 형식을 통하여 하나의 완결된 뜻을 나타내는, 말과 글을 이루는 기본 단위.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "câu",
+            "giai_nghia": "Đơn vị cơ bản tạo thành lời nói và câu chữ, thể hiện ý nghĩa hoàn chỉnh thông qua dạng trần thuật, nghi vấn, mệnh lệnh, cảm thán..."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177"
+      },
+      {
+        "tu_tieng_Han": "물병",
+        "id": "56311",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "물을 담는 병.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "bình nước, chai nước, lọ nước",
+            "giai_nghia": "Bình chứa nước."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56311"
+      },
+      {
+        "tu_tieng_Han": "새다",
+        "id": "16231",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "틈이나 구멍으로 기체나 액체가 빠져나가다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "rỉ, dột, xì",
+            "giai_nghia": "Chất khí hay chất lỏng thoát ra qua khe hở hay lỗ."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16231"
+      },
+      {
+        "tu_tieng_Han": "수업료",
+        "id": "64598",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "학생이 수업을 받는 대가로 내는 돈.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tiền học, học phí",
+            "giai_nghia": "Tiền của học sinh trả cho việc tiếp nhận bài giảng."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64598"
+      },
+      {
+        "tu_tieng_Han": "얼음",
+        "id": "67327",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "물이 얼어서 굳은 것.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "(cục) nước đá",
+            "giai_nghia": "Cái rắn do nước đóng băng."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67327"
+      },
+      {
+        "tu_tieng_Han": "없이",
+        "id": "89918",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "어떤 일이나 증상 등이 나타나지 않게.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "không có",
+            "giai_nghia": "Sự việc hay triệu chứng… nào đó không xuất hiện nữa."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89918"
+      },
+      {
+        "tu_tieng_Han": "외우다",
+        "id": "67856",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "말이나 글 등을 잊지 않고 기억하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "học thuộc ",
+            "giai_nghia": "Không quên mà nhớ lời nói hoặc chữ viết. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67856"
+      },
+      {
+        "tu_tieng_Han": "움직이다",
+        "id": "58166",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "위치나 자세가 바뀌다. 또는 위치나 자세를 바꾸다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "động đậy, cựa quậy, nhúc nhích",
+            "giai_nghia": "Tư thế hay vị trí được thay đổi. Hoặc là thay đổi vị trí hay tư thế. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58166"
+      },
+      {
+        "tu_tieng_Han": "젖다",
+        "id": "64729",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "액체가 스며들어 축축해지다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ẩm ướt ",
+            "giai_nghia": "Chất lỏng ngấm vào nên trở nên ướt. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64729"
+      },
+      {
+        "tu_tieng_Han": "종이",
+        "id": "75802",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "나무를 원료로 하여 얇게 만든, 글씨를 쓰고 그림을 그리고 인쇄를 하는 등 여러 가지 일에 쓰는 물건.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "giấy",
+            "giai_nghia": "Cái được làm mỏng từ nguyên liệu gỗ, dùng vào nhiều việc như viết chữ, vẽ tranh và in ấn..."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802"
+      },
+      {
+        "tu_tieng_Han": "햇빛",
+        "id": "72476",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "해의 빛.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ánh mặt trời",
+            "giai_nghia": "Tia sáng của mặt trời."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72476"
+      }
+    ],
+    "khong_tim_thay": [
+      {
+        "tu": "윗글",
+        "cau": [
+          50,
+          54,
+          56,
+          60,
+          62,
+          66,
+          68,
+          70
+        ],
+        "ket_qua": "Không có mục từ khớp chính xác trong JSONL; chưa xác minh KRDICT cho mục này. Giữ nguyên vì nằm trong câu lệnh chuẩn design-guide; không tự thay câu lệnh."
+      },
+      {
+        "tu": "윗",
+        "cau": [
+          63,
+          64
+        ],
+        "ket_qua": "Không có mục từ khớp chính xác trong JSONL; chưa xác minh. Đây là kết quả tách 윗글 trong câu lệnh chuẩn, không phải từ tự soạn."
+      }
+    ],
+    "da_thay": [
+      {
+        "tu": "둘이",
+        "ket_qua": "Không có mục từ khớp chính xác trong JSONL; đã bỏ từ này và giữ nghĩa sống cùng bằng 함께 ở đáp án."
+      },
+      {
+        "tu": "인화",
+        "id_dung": "72280",
+        "nghia": "sự in ảnh, sự rửa ảnh",
+        "trinh_do_KRDICT": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72280",
+        "xu_ly": "Đã bỏ khỏi hình câu 41; không nhầm với đồng âm id 72279 nghĩa dẫn lửa."
+      }
+    ]
+  }
+}
