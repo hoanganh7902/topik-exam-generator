@@ -15,6 +15,13 @@ Dùng:
 """
 import argparse, csv, glob, os, re, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import b5_check_nghe_t1 as N1  # noqa: E402
+
+# TOPIK I Nghe câu 1–14 từ PBT-T1-0088 (người dùng duyệt 2026-12-18): đáp án lấy từ danh sách chuẩn và được dùng lại như đề thật,
+# lời thoại ngắn theo khuôn; chỉ tính cùng ý khi lời thoại gần như y hệt (độ giống nội dung >= NGUONG_KHUON), không cộng điểm đáp án.
+NGUONG_KHUON = 0.85
+
 CAU = re.compile(r"^###\s+câu\s+(\d+)\s*\(([^)]*)\)", re.M)
 DAP_AN = re.compile(r"đáp án\s*([①②③④])")
 OPT = re.compile(r"([①②③④❶❷❸❹])\s*(.*?)(?=\s*[①②③④❶❷❸❹]|\s*$)", re.S)
@@ -155,6 +162,7 @@ def main():
         limit = int(0.2 * len(cur))  # số câu cùng ý tối đa (không quá 20%)
         flagged = []
         for n, q in cur.items():
+            khuon = N1.ap_dung(a.ma_de) and 1 <= n <= 14
             bq, ba = bigrams(q["noi_dung"]), bigrams(q["dap_an"])
             best = None
             for m, o in old.items():
@@ -168,6 +176,8 @@ def main():
                 # (2026-12-10: câu 34 ↔ 39 bị 0,58 chỉ vì cùng đáp án "에" dù nội dung chỉ giống 0,17).
                 ans_ok = (sc_c >= 0.15 and min(len(hangul(q["dap_an"])), len(hangul(o["dap_an"]))) >= 3) or (sc_a >= 0.8 and len(hangul(o["dap_an"])) >= 6)
                 sc = max(sc_c, 0.5 * sc_c + 0.5 * sc_a if ans_ok else 0.0)
+                if khuon:
+                    sc = sc_c if sc_c >= NGUONG_KHUON else 0.0
                 if sc >= a.nguong and (best is None or sc > best[0]):
                     best = (sc, m, o, sc_c, sc_a)
             if best:

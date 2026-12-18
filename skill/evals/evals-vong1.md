@@ -124,6 +124,7 @@ Nguồn đối chiếu: `reference-docs/item-design-docs-topik/_text/khung-danh-
 | D6 | Không lộ đáp án qua độ dài, từ tuyệt đối ("luôn", "tất cả"), lỗi ngữ pháp, hay cách diễn đạt khác biệt (đáp án đúng không luôn dài nhất hoặc ngắn nhất) | S, M | CẢNH BÁO | đã có (`b5_check_extra.py`: độ dài phương án, từ tuyệt đối) |
 | D7 | Độc lập giữa các câu: nội dung câu này không để lộ đáp án câu khác (nhất là các câu dùng chung đoạn văn) | M | CHẶN | mô hình |
 | D8 | Cân bằng nội dung: dạng tình huống, chức năng giao tiếp, chủ đề đa dạng; loại chỗ trống (liên từ, vĩ tố, cụm) mỗi loại không quá 40% | S | CẢNH BÁO | đã có (`b5_check_extra.py`: loại chỗ trống đọc từ dòng "Loại chỗ trống:"; dạng tình huống và chức năng do mô hình) |
+| D10 | TOPIK I Nghe theo khuôn đề thật (từ PBT-T1-0088, người dùng duyệt 2026-12-18): câu 1–2 có/không với 네/아니요 lặp danh từ; câu 3–4 từ nghi vấn cơ bản; câu 1–4 không 제일/가장/쯤/동안/-아도 되다/-ㄹ까요; câu 5–6 câu xã giao bảng A; câu 7–10 địa điểm bảng B có từ khóa gợi ý; câu 11–14 phạm trù bảng C không nằm nguyên văn trong lời thoại; câu 22–24 không 어떨까요/관련/스스로; câu 29–30 tối đa 3 con số (bảng ở `design-guide/pbt/topik1-nghe-dap-an.md`) | S | CHẶN | đã có (`b5_check_nghe_t1.py`, cả `part-check` phần nghe và tầng 1) |
 | D9 | Giới hạn: độ khó thực và độ phân biệt chỉ đo được bằng dữ liệu thí sinh thật; D3 và D4 là **ước lượng**, báo cáo ghi rõ là ước lượng | ghi chú | GHI CHÚ | — |
 
 ### D.1 Ma trận điểm ngưỡng (D4)

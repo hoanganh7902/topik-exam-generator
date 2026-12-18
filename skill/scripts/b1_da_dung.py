@@ -20,6 +20,16 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
 import b5_check_similar as S  # noqa: E402
+import b5_check_nghe_t1 as N1  # noqa: E402
+
+# TOPIK I Nghe câu 1–14 từ PBT-T1-0088 (người dùng duyệt 2026-12-18): đề thật lặp đáp án (은행, 서점, 고향, 고마워요...),
+# nên được dùng lại đáp án trong design-guide/pbt/topik1-nghe-dap-an.md; không liệt kê, không cảnh báo các câu này.
+MIEN_TU_DEN = (1, 14)
+
+
+def mien(ma, so_cau_dau):
+    """Câu/nhóm (theo số câu đầu) được miễn kiểm 'đã dùng' với đề ma."""
+    return N1.ap_dung(ma) and MIEN_TU_DEN[0] <= so_cau_dau <= MIEN_TU_DEN[1]
 
 TOI_DA = 12     # chỉ xét đáp án đến 12 chữ Hàn
 TOI_THIEU = 2   # từ 2 chữ Hàn trở lên (1 âm tiết như 에, 을 không mang thông tin)
@@ -95,6 +105,9 @@ def cmd_tao(a):
             "Không dùng lại các đáp án đúng dưới đây cho cùng nhóm câu (đã xuất hiện ở các đề khác). Chọn đáp án/chủ đề CHƯA có trong danh sách. "
             "Số trong ngoặc là số đề đã dùng. Chỉ liệt kê đáp án ngắn (đến 12 chữ Hàn) đã dùng từ 2 đề trở lên; nhóm không có mục nào thì không liệt kê (đáp án mở).", ""]
     for nhom in sorted(theo_nhom, key=lambda x: [int(p) for p in re.findall(r"\d+", x)] or [999]):
+        so = [int(p) for p in re.findall(r"\d+", nhom)]
+        if so and mien(a.ma, so[0]):
+            continue        # Nghe T1 1–14 từ 0088: đáp án lấy từ danh sách chuẩn, được dùng lại
         tat_ca = sorted(theo_nhom[nhom], key=lambda x: (-x[0], x[1]))
         muc = [x for x in tat_ca if x[0] >= 2]   # chỉ liệt kê đáp án đã dùng từ 2 đề trở lên (đáp án dùng 1 lần là đáp án mở, liệt kê chỉ làm file phình: 47 KB cho 1493 đáp án)
         if not muc:
@@ -143,7 +156,7 @@ def cmd_kiem(a):
     canh_bao = []
     for n, q in sorted(cur.items()):
         h = S.hangul(q["dap_an"])
-        if not la_thong_tin(h):
+        if mien(a.ma_de, n) or not la_thong_tin(h):
             continue
         lst = kho.get((q["nhom"], h), [])
         so_de = sorted({m for m, _, _ in lst})

@@ -416,8 +416,12 @@ class PartCheckT1Tests(unittest.TestCase):
 
     def test_moi_luot_t1_chay_j1_som_con_t2_thi_khong(self):
         calls, _, _ = self.chay("PBT-T1-9990", "nghe")
-        self.assertEqual([n for n, _ in calls], ["b5_check_structure.py", "b5_check_part.py"])
-        self.assertEqual(calls[1][1], ["PBT-T1-9990", "nghe"])
+        # phần nghe T1 còn chạy khuôn đề thật D10 (2026-12-18) trên đúng khoảng câu vừa ghi
+        self.assertEqual([n for n, _ in calls], ["b5_check_structure.py", "b5_check_nghe_t1.py", "b5_check_part.py"])
+        self.assertEqual(calls[1][1][-2:], ["--cau", "1-30"])
+        self.assertEqual(calls[2][1], ["PBT-T1-9990", "nghe"])
+        calls, _, _ = self.chay("PBT-T1-9990", "doc", "31-33")
+        self.assertNotIn("b5_check_nghe_t1.py", [n for n, _ in calls])
         calls, _, _ = self.chay("PBT-T2-9990", "doc-a")
         self.assertEqual([n for n, _ in calls], ["b5_check_structure.py"])
 

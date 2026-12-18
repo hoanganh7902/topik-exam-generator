@@ -234,15 +234,16 @@ def de_loai(ma_dap_an, nhom="7-10", so_cau=7):
 
 
 class TestDaDung(unittest.TestCase):
-    def tao_so(self, t, cac_de):
+    def tao_so(self, t, cac_de, nhom="7-10", so_cau=7):
         for ma, dap_an in cac_de.items():
-            khung, txt = de_loai(dap_an)
+            khung, txt = de_loai(dap_an, nhom, so_cau)
             write(os.path.join(t, ma, "khung.tsv"), khung)
             write(os.path.join(t, ma, "de-nhap.md"), txt)
 
     def test_kiem_bat_dap_an_da_dung_nhieu_de(self):
         with tempfile.TemporaryDirectory() as t:
-            self.tao_so(t, {"PBT-T1-9501": "우체국", "PBT-T1-9502": "우체국", "PBT-T1-9503": "우체국", "PBT-T1-9599": "우체국"})
+            # nhóm 15–16: Nghe 1–14 của đề từ PBT-T1-0088 được miễn (khuôn đề thật, 2026-12-18; xem test_b5_check_nghe_t1)
+            self.tao_so(t, {"PBT-T1-9501": "우체국", "PBT-T1-9502": "우체국", "PBT-T1-9503": "우체국", "PBT-T1-9599": "우체국"}, "15-16", 15)
             r = subprocess.run([sys.executable, os.path.join(SCRIPTS, "b1_da_dung.py"), "kiem", "PBT-T1-9599", "--so-de", t, "--so-lan", "2"], capture_output=True, text=True)
             self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
             self.assertIn("우체국", r.stdout)
