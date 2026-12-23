@@ -4,14 +4,14 @@ Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standa
 
 Độ dài tính bằng số chữ Hàn của đoạn và câu hỏi (không tính phương án); nhóm hai câu dùng chung một đoạn thì đoạn tính cho cả hai câu. Quy tắc chung ở `chung.md`.
 
-**Khuôn đề thật câu 31–48 (áp từ PBT-T1-0088, người dùng duyệt 2026-12-18):** câu 31–33 lấy phạm trù từ bảng C của `topik1-nghe-dap-an.md`; câu 34–39 theo cơ cấu loại chỗ trống cố định và đáp án từ quyển 1; từ nội dung từ quyển 2 trở đi gộp câu 31–48 tối đa 7% (đề thật 4,8–6,0%). Script `skill/scripts/b5_check_doc_t1.py` (mục D11) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.
+**Khuôn đề thật câu 31–48 (áp từ PBT-T1-0088, người dùng duyệt 2026-12-18):** câu 31–33 lấy phạm trù từ bảng C của `topik1-nghe-dap-an.md`; câu 34–39 theo cơ cấu loại chỗ trống cố định và đáp án từ quyển 1; số từ khác nhau từ quyển 2 trở đi (chỉ từ có trong kho, đếm mỗi từ một lần) gộp câu 31–48 tối đa 10% (đề thật 5–8%, đề mình trước đây 12–24%). Script `skill/scripts/b5_check_doc_t1.py` (mục D11) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.
 
 ### Câu 31–33: Chọn chủ đề của đoạn ngắn
 
 - **Câu lệnh chuẩn (giữ nguyên):** 무엇에 대한 내용입니까? <보기>와 같이 알맞은 것을 고르십시오.
 - **Đo (cố định):** Đọc đoạn văn tả ngắn, nắm chủ đề; dạng câu: Chọn chủ đề.
 - **Điểm (cố định):** 2, 2, 2.
-- **Bắt buộc của dạng câu:** Có <보기>. Hai câu ngắn cùng một chủ đề; 4 phương án là danh từ phạm trù ngắn, đáp án bao quát cả hai câu. **Đáp án đúng và 3 nhiễu lấy từ bảng C** của `topik1-nghe-dap-an.md` (dùng chung với Nghe 11–14). Đáp án là danh từ khái quát, **không nằm nguyên văn** trong hai câu (đề thật: 한국 사람 / 프랑스 사람 → 나라; 눈 / 코 → 얼굴; 아버지, 어머니 → 부모). Từ nội dung từ quyển 2 trở đi (kể cả ngoài kho) tối đa 8% của nhóm (đề thật 0–8%).
+- **Bắt buộc của dạng câu:** Có <보기>. Hai câu ngắn cùng một chủ đề; 4 phương án là danh từ phạm trù ngắn, đáp án bao quát cả hai câu. **Đáp án đúng phải thuộc bảng C** của `topik1-nghe-dap-an.md` (dùng chung với Nghe 11–14); 3 nhiễu nên lấy từ bảng C (ngoài bảng chỉ bị ghi chú). Đáp án là danh từ khái quát, **không nằm nguyên văn** trong hai câu (đề thật: 한국 사람 / 프랑스 사람 → 나라; 눈 / 코 → 얼굴; 아버지, 어머니 → 부모). Số từ khác nhau từ quyển 2 trở đi (chỉ tính từ có trong kho) tối đa 12% của nhóm (đề thật 0–8%).
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
   - Chủ ngữ (저/형/친구/vật) tùy chọn; ba câu của nhóm ba phạm trù khác nhau. Được dùng lại phạm trù đã làm đáp án ở đề khác (đề thật lặp 나라, 값); chỉ đoạn văn phải khác.
 - **Giới hạn:** nội dung 13–21 chữ Hàn, 2 câu; mỗi phương án trung bình 1–2 chữ; không có từ ngoài trần cấp 2.
@@ -23,7 +23,7 @@ Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standa
 - **Câu lệnh chuẩn (giữ nguyên):** <보기>와 같이 ( )에 들어갈 말로 가장 알맞은 것을 고르십시오.
 - **Đo (cố định):** Đọc đoạn văn tả ngắn, nắm văn cảnh; dạng câu: Chọn từ/cụm điền vào chỗ trống.
 - **Điểm (cố định):** 2, 2, 2, 3, 3, 2.
-- **Bắt buộc của dạng câu:** Có <보기>. Một đến hai câu ngắn, **đúng một chỗ trống ( )**; 4 phương án cùng từ loại. **Cơ cấu cố định của đề (cả 4 kỳ thật):** sáu đáp án đúng là đúng **1 trợ từ, 1 danh từ, 1 phó từ, 1 tính từ, 2 động từ**; câu 39 luôn là động từ trong cụm quen (마음에 듭니다, 사진을 찍습니다, 춤을 춥니다). Vị trí cụ thể của từng loại rút ngẫu nhiên trong ràng buộc này. **Đáp án đúng là từ quyển 1** (bài 1–15); phương án nhiễu dùng từ quyển 1–2. Từ nội dung từ quyển 2 trở đi (kể cả ngoài kho) tối đa 8% của nhóm (đề thật 4–7%). Hai câu của đoạn là câu đơn đuôi -ㅂ니다/-습니다, dấu hiệu nghĩa nằm ngay câu kia.
+- **Bắt buộc của dạng câu:** Có <보기>. Một đến hai câu ngắn, **đúng một chỗ trống ( )**; 4 phương án cùng từ loại. **Cơ cấu cố định của đề (cả 4 kỳ thật):** sáu đáp án đúng là đúng **1 trợ từ, 1 danh từ, 1 phó từ, 1 tính từ, 2 động từ**; vị trí của từng loại rút ngẫu nhiên (đề thật: câu 39 là động từ ở 7/8 kỳ, riêng kỳ 83 là trợ từ nên không có luật riêng cho câu 39); động từ thường là cụm quen (마음에 듭니다, 사진을 찍습니다, 춤을 춥니다). **Đáp án đúng là từ quyển 1** (bài 1–15); phương án nhiễu dùng từ quyển 1–2. Số từ khác nhau từ quyển 2 trở đi (chỉ tính từ có trong kho) tối đa 8% của nhóm (đề thật 5,0–5,6%). Hai câu của đoạn là câu đơn đuôi -ㅂ니다/-습니다, dấu hiệu nghĩa nằm ngay câu kia.
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
   - Chủ đề và bối cảnh câu tùy chọn. Được dùng lại đáp án đã có ở đề khác (đề thật lặp 아주, 우산, 식당...); chỉ đoạn văn phải khác.
 - **Giới hạn:** nội dung 10–19 chữ Hàn, 2 câu; mỗi phương án trung bình 1–6 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu.

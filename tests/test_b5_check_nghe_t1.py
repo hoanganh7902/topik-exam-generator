@@ -44,11 +44,13 @@ def de_nhap(over=None):
     return "## Nhóm 1–4\n\n" + "".join(cau(n, *d[n]) for n in sorted(d)) + "## Hết\n"
 
 
-def kiem(text):
+def kiem(text, ghi_chu=False):
     with tempfile.TemporaryDirectory() as tmp:
         p = os.path.join(tmp, "de-nhap.md")
-        open(p, "w", encoding="utf-8").write(text)
-        return C.kiem(C.doc_de(p), C.doc_danh_sach())
+        with open(p, "w", encoding="utf-8") as fh:
+            fh.write(text)
+        de, ds = C.doc_de(p), C.doc_danh_sach()
+        return C.ghi_chu(de, ds) if ghi_chu else C.kiem(de, ds)
 
 
 class TestKhuon(unittest.TestCase):
@@ -80,8 +82,51 @@ class TestKhuon(unittest.TestCase):
     def test_cau_7_10_dia_diem_hiem_va_thieu_tu_khoa(self):
         loi = kiem(de_nhap({8: (4, [("남자", "창문이 없어서 좀 어둡네요."), ("여자", "지하 일 층이에요.")], ["운동장", "공원", "극장", "지하실"])}))
         self.assertTrue(any(n == 8 and "bảng B" in s for n, s in loi))
-        loi = kiem(de_nhap({7: (1, [("남자", "약속 시간이 언제예요?"), ("여자", "세 시예요.")], ["약국", "꽃집", "극장", "식당"])}))
-        self.assertTrue(any(n == 7 and "từ khóa" in s for n, s in loi), loi)   # 약 trong 약속 không tính
+        # thiếu từ khóa gợi ý chỉ là GHI CHÚ (kiểm chứng ngoài mẫu 2026-12-23): không chặn, nhưng vẫn nêu cho người duyệt
+        text = de_nhap({7: (1, [("남자", "약속 시간이 언제예요?"), ("여자", "세 시예요.")], ["약국", "꽃집", "극장", "식당"])})
+        self.assertFalse([x for x in kiem(text) if x[0] == 7], kiem(text))
+        self.assertTrue(any(n == 7 and "từ khóa" in s for n, s in kiem(text, True)), kiem(text, True))   # 약 trong 약속 không tính
+
+    def test_tu_khoa_theo_do_vat_cua_de_that(self):
+        """Kỳ 83: 오렌지 → 시장, 구두 → 백화점; nhiễu 학교, 가구점 có ở đề thật."""
+        text = de_nhap({7: (4, [("남자", "어서 오세요. 뭘 드릴까요?"), ("여자", "오렌지 열 개 주세요.")], ["꽃집", "극장", "학교", "시장"]),
+                        9: (1, [("남자", "이 구두를 신어 보고 싶어요."), ("여자", "네. 이쪽으로 오세요.")], ["백화점", "여행사", "우체국", "박물관"]),
+                        10: (3, [("여자", "이 운동화 신어 봐도 돼요?"), ("남자", "네. 이쪽에 앉아서 신어 보세요.")], ["가구점", "여행사", "신발 가게", "안경 가게"])})
+        self.assertEqual([x for x in kiem(text) if x[0] in (7, 9, 10)], [])
+        self.assertEqual([x for x in kiem(text, True) if x[0] in (7, 9)], [])
+
+    def test_cau_xa_giao_co_tien_to_ne_va_yeu_bo_sung(self):
+        """Kỳ 91 câu 6: "여보세요." (dấu chấm) và các phương án mở bằng "네, " vẫn là câu xã giao hợp lệ."""
+        loi = kiem(de_nhap({6: (4, [("여자", "여보세요. 수미 씨 좀 바꿔 주세요."), ("남자", "____")],
+                                ["네, 어서 오세요.", "네, 잘 다녀오세요.", "네, 안녕히 주무세요.", "네, 잠깐만 기다리세요."])}))
+        self.assertEqual([x for x in loi if x[0] == 6], [])
+        loi = kiem(de_nhap({5: (3, [("남자", "안녕히 가세요."), ("여자", "____")], ["네, 들어오세요.", "네, 오랜만이에요.", "네, 안녕히 계세요.", "네, 여기 앉으세요."])}))
+        self.assertEqual([x for x in loi if x[0] == 5], [])
+        # vẫn chặn câu đáp theo nội dung dù có "네, "
+        loi = kiem(de_nhap({5: (2, [("남자", "방에 들어가도 될까요?"), ("여자", "____")], ["아니요, 안 추워요.", "네, 들어오셔도 돼요.", "벌써 먹었어요.", "안녕히 가세요."])}))
+        self.assertTrue(any(x[0] == 5 and "bảng A" in x[1] for x in loi), loi)
+
+    def test_cau_hoi_mot_tu_lap_danh_tu(self):
+        """Kỳ 91 câu 1: "학생이에요?" chỉ có một từ."""
+        ok = (2, [("남자", "학생이에요?"), ("여자", "____")], ["네, 학생이에요.", "네, 학생이 없어요.", "아니요, 학생이 와요.", "아니요, 학생이 좋아요."])
+        self.assertEqual([x for x in kiem(de_nhap({1: ok})) if x[0] == 1], [])
+        # kỳ 83 câu 2: danh từ một âm tiết, trợ từ đổi giữa các phương án (책을 / 책이)
+        tro = (4, [("여자", "책을 읽어요?"), ("남자", "____")], ["네. 책을 싫어해요.", "네. 책이 아니에요.", "아니요. 책이 있어요.", "아니요. 책을 안 읽어요."])
+        self.assertEqual([x for x in kiem(de_nhap({2: tro})) if x[0] == 2], [])
+        xau = (2, [("남자", "학생이에요?"), ("여자", "____")], ["네, 맞아요.", "네, 그래요.", "아니요, 아니에요.", "아니요, 몰라요."])
+        self.assertTrue(any(x[0] == 1 and "danh từ" in x[1] for x in kiem(de_nhap({1: xau}))))
+
+    def test_nhieu_ngoai_bang_chi_ghi_chu_dap_an_ngoai_bang_bi_chan(self):
+        """Đề thật có nhiễu ngoài bảng (bảng bỏ sót 7,7% phương án ở kỳ mới): nhiễu chỉ ghi chú, đáp án đúng ngoài bảng vẫn chặn."""
+        text = de_nhap({8: (2, [("여자", "어떻게 오셨어요?"), ("남자", "통장을 만들고 싶어요.")], ["시장", "은행", "기차역", "빨래방"]),
+                        5: (3, [("남자", "수미 씨, 연필 좀 주세요."), ("여자", "____")], ["괜찮아요.", "반가워요.", "여기 있어요.", "산책해요."]),
+                        13: (3, [("남자", "바람이 많이 불어요."), ("여자", "네. 비도 올 것 같아요.")], ["기분", "계획", "날씨", "취업"])})
+        self.assertEqual([x for x in kiem(text) if x[0] in (5, 8, 13)], [])
+        notes = kiem(text, True)
+        for n, w in ((8, "빨래방"), (5, "산책해요"), (13, "취업")):
+            self.assertTrue(any(x[0] == n and w in x[1] and "nhiễu" in x[1] for x in notes), (n, notes))
+        xau = de_nhap({8: (4, [("여자", "어떻게 오셨어요?"), ("남자", "통장을 만들고 싶어요.")], ["시장", "은행", "기차역", "빨래방"])})
+        self.assertTrue(any(x[0] == 8 and "đáp án đúng" in x[1] and "bảng B" in x[1] for x in kiem(xau)))
 
     def test_cau_11_14_dap_an_la_tu_vua_nghe(self):
         loi = kiem(de_nhap({11: (3, [("남자", "이 필통은 어디에 놓아요?"), ("여자", "필통은 저 안에 놓아요.")], ["가방", "시계", "필통", "책상"])}))
@@ -95,6 +140,13 @@ class TestKhuon(unittest.TestCase):
                                      ("여자", "아이는 다섯 살이고 셋째 주 토요일에 가요.")], ["가", "나", "다", "라"])}))
         self.assertTrue(any(n == 22 and "어떨까요" in s for n, s in loi))
         self.assertTrue(any(n == 29 and "con số" in s for n, s in loi))
+
+    def test_ibeon_khong_phai_con_so(self):
+        """Kỳ 83 và 96 câu 29 có "이번" (lần này): không tính là số 2 + đơn vị 번."""
+        d = de_nhap({29: (1, [("여자", "이번에 시장에 대한 책도 쓰셨지요?"), ("남자", "네. 지난 10년 동안 이 방송을 했습니다. 이번 책은 다섯 권입니다.")], ["가", "나", "다", "라"])})
+        self.assertEqual([x for x in kiem(d) if x[0] == 29], [])          # 10년, 다섯 권: 2 số
+        d = de_nhap({29: (1, [("여자", "한 시에 만나요. 열 명이 와요."), ("남자", "네. 삼십 분 전에 가요. 이천 원이에요. 두 시간 걸려요.")], ["가", "나", "다", "라"])})
+        self.assertTrue(any(x[0] == 29 and "con số" in x[1] for x in kiem(d)))
 
     def test_tu_khoa_goc_dong_tu(self):
         self.assertTrue(C.co_tu_khoa("돈을 바꾸다", "돈을 바꿔 주세요"))

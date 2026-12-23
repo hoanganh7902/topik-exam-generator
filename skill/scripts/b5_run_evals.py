@@ -270,7 +270,7 @@ def tang1(d, root, ma_de):
             else:
                 for x in kh:
                     items.append(issue(x["ma_muc"], x["cau"], x["muc"], x["mo_ta"], 1, x.get("sua")))
-                info.append((nhan, f"{len(kh)} CHẶN"))
+                info.append((nhan, f"{sum(x['muc'] == 'CHẶN' for x in kh)} CHẶN, {sum(x['muc'] == 'GHI CHÚ' for x in kh)} ghi chú"))
     # hình thức dòng "Nhiễu:" (số chiến lược, nhãn đúng phương án): script làm, tầng 2 không kiểm lại
     pn = subprocess.run([sys.executable, os.path.join(HERE, "b5_check_nhan.py"), ma_de, "--json"] + extra, capture_output=True, text=True)
     try:

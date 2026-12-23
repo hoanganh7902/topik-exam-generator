@@ -23,7 +23,7 @@ Lời thoại viết dạng `여자 :` / `남자 :` (hoặc `가 :` / `나 :` �
 - **Câu lệnh chuẩn (giữ nguyên):** 다음을 듣고 <보기>와 같이 이어지는 말을 고르십시오.
 - **Đo (cố định):** Nhận biết phản hồi phù hợp với tình huống hội thoại; dạng câu: Chọn câu nói tiếp theo.
 - **Điểm (cố định):** 4, 3.
-- **Bắt buộc của dạng câu:** Có <보기>. Lượt 1 là **MỘT câu xã giao quen thuộc** (được thêm tên gọi "민수 씨," hoặc "여보세요,"); lượt 2 để trống. Đáp án đúng và 3 nhiễu đều là **câu xã giao cố định** trong bảng A của `topik1-nghe-dap-an.md`; đáp án đúng lấy ở cột "Đáp án đúng". Không dùng câu đáp theo nội dung (네, 들어오셔도 돼요 / 제가 잡고 있을게요 / 모레 만날 수 있어요).
+- **Bắt buộc của dạng câu:** Có <보기>. Lượt 1 là **MỘT câu xã giao quen thuộc** (được thêm tên gọi "민수 씨," hoặc "여보세요,"); lượt 2 để trống. **Đáp án đúng phải là câu xã giao ở cột "Đáp án đúng" của bảng A** (`topik1-nghe-dap-an.md`); 3 nhiễu cũng là câu xã giao cố định, nên lấy từ bảng A (nhiễu ngoài bảng chỉ bị ghi chú). Không dùng câu đáp theo nội dung (네, 들어오셔도 돼요 / 제가 잡고 있을게요 / 모레 만날 수 있어요).
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
   - Hai câu của nhóm dùng hai tình huống khác nhau trong bảng A; kiểu lịch sự (-습니다 / -어요) theo lượt 1. Được dùng lại tình huống và đáp án đã có ở đề khác (đề thật cũng lặp).
 - **Giới hạn:** nội dung 10–22 chữ Hàn, 2 lượt thoại; mỗi phương án trung bình 4–7 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 14 chữ; vừa 14–18; dài ≥ 18.
@@ -35,7 +35,7 @@ Lời thoại viết dạng `여자 :` / `남자 :` (hoặc `가 :` / `나 :` �
 - **Câu lệnh chuẩn (giữ nguyên):** 여기는 어디입니까? <보기>와 같이 알맞은 것을 고르십시오.
 - **Đo (cố định):** Nghe hội thoại, suy luận tình huống; dạng câu: Chọn địa điểm diễn ra hội thoại.
 - **Điểm (cố định):** 3, 3, 3, 4.
-- **Bắt buộc của dạng câu:** Có <보기>. Hội thoại **2 lượt** diễn ra tại một địa điểm; 4 phương án là danh từ chỉ địa điểm. **Đáp án đúng và 3 nhiễu lấy từ bảng B** của `topik1-nghe-dap-an.md` (nơi có hoạt động đặc trưng, quen thuộc). Lời thoại có **ít nhất một từ khóa gợi ý** của đáp án (cột phải bảng B), nói thẳng; nhiễu không có từ khóa trong lời thoại. Không dùng bộ phận nhà/đường hay nơi hiếm (계단, 정문, 지하도, 빨래방, 항구, 광장...).
+- **Bắt buộc của dạng câu:** Có <보기>. Hội thoại **2 lượt** diễn ra tại một địa điểm; 4 phương án là danh từ chỉ địa điểm. **Đáp án đúng phải thuộc bảng B** của `topik1-nghe-dap-an.md` (nơi có hoạt động đặc trưng, quen thuộc); 3 nhiễu nên lấy từ bảng B (nhiễu ngoài bảng chỉ bị ghi chú, và vẫn phải là địa điểm quen thuộc). Lời thoại nên có **từ khóa hoặc đồ vật gợi ý** của đáp án (cột phải bảng B; đề thật gợi cả bằng đồ vật: 오렌지 → 시장, 구두 → 백화점), máy chỉ ghi chú khi thiếu; nhiễu không có từ khóa trong lời thoại. Không dùng bộ phận nhà/đường hay nơi hiếm (계단, 정문, 지하도, 빨래방, 항구, 광장...).
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
   - Người nói (nam/nữ), vai (khách/nhân viên, bạn bè); bốn câu của nhóm bốn địa điểm khác nhau. Được dùng lại địa điểm đã làm đáp án ở đề khác (đề thật lặp 은행, 서점...); chỉ lời thoại phải khác.
 - **Giới hạn:** nội dung 19–27 chữ Hàn, 2 lượt thoại; mỗi phương án trung bình 2–3.8 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu.

@@ -3,11 +3,13 @@
 Áp dụng cho đề từ **PBT-T1-0088** trở đi (Nghe câu 5–14 và Đọc câu 31–33; xem `topik1-nghe.md` và `topik1-doc.md`) (người dùng duyệt 2026-12-18, sau phản hồi "đề khó").
 Đề cũ hơn giữ quy tắc cũ. Script `skill/scripts/b5_check_nghe_t1.py` (D10) và `skill/scripts/b5_check_doc_t1.py` (D11) đọc thẳng các bảng A, B, C dưới đây
 (cột đầu bảng B, C và cột cuối bảng A; dòng "Câu nhiễu hay dùng"): sửa bảng là sửa kiểm.
+Bảng đã được kiểm chứng ngoài mẫu trên kỳ 83, 91, 96 (2026-12-23, `skill/scripts/b5_kiem_chung_de_that.py`); các mục thêm từ lần đó được ghi ☆ (đề thật chỉ làm nhiễu).
 Nguồn: đáp án và phương án nhiễu của 4 kỳ thật 41, 47, 52, 60 và kho từ `vocab/vocab_final.tsv` (cấp 1–2).
 Từ ghép có dấu cách (옷 가게, 사진관...) đã xuất hiện ở đề thật, ghép từ hai từ cấp 1.
 
 Quy tắc dùng:
-- Đáp án đúng Nghe 5–14 và Đọc 31–33 **chỉ lấy từ danh sách này** (A cho Nghe 5–6, B cho Nghe 7–10, C cho Nghe 11–14 và Đọc 31–33). Phương án nhiễu cũng lấy từ cùng danh sách.
+- **Đáp án đúng** Nghe 5–14 và Đọc 31–33 **chỉ lấy từ danh sách này** (A cho Nghe 5–6, B cho Nghe 7–10, C cho Nghe 11–14 và Đọc 31–33); máy kiểm CHẶN nếu đáp án đúng ngoài bảng.
+- **Phương án nhiễu** nên lấy từ cùng danh sách; nhiễu ngoài bảng chỉ bị GHI CHÚ (đề thật cũng dùng nhiễu ngoài bảng: kiểm chứng 8 kỳ cho thấy bảng bỏ sót trung bình 4 phương án mỗi kỳ mới, 7,7%, hầu hết là nhiễu). Nhiễu ngoài bảng vẫn phải là từ quyển 1–2 quen thuộc, không dùng từ hiếm.
 - **Được dùng lại đáp án** giữa các đề (đề thật lặp 은행, 서점, 고향, 고마워요... qua nhiều kỳ). Chống trùng chỉ xét lời thoại và tình huống, không xét đáp án.
 - Mỗi đề: không lặp đáp án đúng trong cùng một nhóm câu.
 - Không chép nguyên một câu của đề thật (lượt 1 + bộ 4 phương án): J2 vẫn chặn khi giống đề thật từ 0,85. Đổi lời thoại hoặc bộ phương án.
@@ -15,7 +17,7 @@ Quy tắc dùng:
 
 ## A. Câu 5–6: câu xã giao (lượt 1 → đáp án đúng)
 
-Lượt 1 là MỘT câu xã giao quen thuộc (có thể thêm tên người gọi: "민수 씨,"). Đáp án đúng là câu đáp cố định.
+Lượt 1 là MỘT câu xã giao quen thuộc (có thể thêm tên người gọi "민수 씨," hoặc "여보세요."/"여보세요," ở đầu). Đáp án đúng là câu đáp cố định.
 Phương án nhiễu: các câu xã giao khác trong bảng (đúng ngữ pháp nhưng sai tình huống).
 
 | Tình huống | Lượt 1 (ví dụ) | Đáp án đúng |
@@ -37,13 +39,16 @@ Phương án nhiễu: các câu xã giao khác trong bảng (đúng ngữ pháp 
 | Chúc mừng đỗ thi | 시험에 합격했어요. | 축하해요. |
 | Chúc cuối tuần | 주말 잘 보내세요. | 네, 주말 잘 보내세요. |
 | Khách ra về | 다음에 또 오세요. | 네, 안녕히 계세요. |
+| Đưa đồ (kỳ 64) ★ | 수미 씨, 연필 좀 주세요. | 네, 여기 있어요. |
 
-Câu nhiễu hay dùng ở đề thật ☆: 괜찮습니다 / 축하합니다 / 그렇습니다 / 잘 먹겠습니다 / 잘 지냈습니다 / 정말 오랜만입니다 / 실례합니다 / 반갑습니다 / 환영합니다 / 어서 오세요 / 미안해요 / 반가워요 / 네, 저도요 / 네, 부탁합니다 / 네, 전화 받으십시오 / 네, 다시 걸겠습니다 / 여기 앉으세요 / 네, 미안해요 / 네, 괜찮아요 / 잘 지냈어요 / 네, 오랜만이에요 / 안녕하세요 / 감사합니다 / 죄송합니다 / 다녀오겠습니다 / 잘 다녀오세요.
+Khi so với phương án, dấu "네, " hoặc "아니요, " đứng đầu được bỏ (đề thật dùng cả dạng có và không có: `네, 여기 앉으세요` và `여기 앉으세요`).
+
+Câu nhiễu hay dùng ở đề thật ☆: 괜찮습니다 / 축하합니다 / 그렇습니다 / 잘 먹겠습니다 / 잘 지냈습니다 / 정말 오랜만입니다 / 실례합니다 / 반갑습니다 / 환영합니다 / 어서 오세요 / 미안해요 / 반가워요 / 네, 저도요 / 네, 부탁합니다 / 네, 전화 받으십시오 / 네, 다시 걸겠습니다 / 여기 앉으세요 / 네, 미안해요 / 네, 괜찮아요 / 잘 지냈어요 / 네, 오랜만이에요 / 안녕하세요 / 감사합니다 / 죄송합니다 / 다녀오겠습니다 / 잘 다녀오세요 / 안녕히 주무세요 / 좋겠습니다 / 부탁해요 / 좋겠어요.
 
 ## B. Câu 7–10: địa điểm (đáp án → từ khóa gợi ý)
 
-Chỉ dùng **nơi có hoạt động đặc trưng** (dịch vụ, mua bán, phương tiện). Hội thoại có **ít nhất một từ khóa** ở cột phải,
-nói thẳng trong lời thoại. Không dùng bộ phận nhà/đường (부엌, 현관, 계단, 출구, 입구, 정문, 사거리, 다리, 지하도, 지하실),
+Chỉ dùng **nơi có hoạt động đặc trưng** (dịch vụ, mua bán, phương tiện). Hội thoại nên có **ít nhất một từ khóa hoặc đồ vật** ở cột phải
+gợi thẳng nơi đó (đề thật gợi bằng đồ vật: 오렌지 → 시장, 구두 → 백화점); máy kiểm chỉ GHI CHÚ khi thiếu, không chặn. Không dùng bộ phận nhà/đường (부엌, 현관, 계단, 출구, 입구, 정문, 사거리, 다리, 지하도, 지하실),
 không dùng nơi hiếm (빨래방, 상가, 스케이트장, 음악실, 항구, 광장, 출판사, 연구실...).
 
 | Đáp án | Từ khóa gợi ý (cấp 1–2) |
@@ -59,8 +64,8 @@ không dùng nơi hiếm (빨래방, 상가, 스케이트장, 음악실, 항구,
 | 사진관 ★ | 사진을 찍다, 여권 사진, 여권, 찍어, 찍습니다 |
 | 도서관 ★ | 책을 빌리다, 빌려, 조용히 |
 | 정류장 ★ | 번 버스, 버스가 오다 |
-| 백화점 ★ | 층, 할인 |
-| 시장 ☆ | 싸게, 한 개에, 한 근 |
+| 백화점 ★ | 층, 할인, 구두, 옷 |
+| 시장 ☆ | 싸게, 한 개에, 한 근, 오렌지 |
 | 빵집 ★ | 케이크, 빵 |
 | 꽃집 ☆ | 장미, 송이, 꽃 |
 | 옷 가게 ★ | 입어 보다, 바지, 치마, 사이즈 |
@@ -89,6 +94,7 @@ không dùng nơi hiếm (빨래방, 상가, 스케이트장, 음악실, 항구,
 | 문구점 | 공책, 볼펜, 연필 |
 | 동물원 | 동물 |
 | 교회 ☆ | (đề thật chỉ làm nhiễu) |
+| 가구점 ☆ / 학교 ☆ | (đề thật chỉ làm nhiễu) |
 
 Từ khóa so khớp theo gốc (bỏ 다; động từ chia dạng rút gọn thì liệt kê thêm, ví dụ 자르다 → 잘라). Từ khóa một âm tiết
 (약, 책, 빵, 꽃, 표, 층...) chỉ tính khi đứng thành từ riêng (không tính 약 trong 약속).
@@ -135,7 +141,7 @@ Hội thoại nói về một trường hợp cụ thể của phạm trù đó.
 | 방학 ★ | 월요일에는 수업이 없습니다. 학교에 가지 않습니다. (Đọc 31–33) |
 | 얼굴 ★ | 동생은 눈이 큽니다. 코는 작습니다. (Đọc 31–33) |
 | 부모 ★ | 아버지, 어머니는 서울에 삽니다. 회사에 다닙니다. (Đọc 31–33) |
-| 공부 ☆ / 누나 ☆ / 쇼핑 ☆ / 친구 ☆ | (đề thật Đọc 31–33 chỉ làm nhiễu) |
+| 공부 ☆ / 누나 ☆ / 쇼핑 ☆ / 친구 ☆ / 주말 ☆ / 학교 ☆ / 소개 ☆ / 사람 ☆ | (đề thật Đọc 31–33 chỉ làm nhiễu) |
 | 메뉴 ☆ / 시계 ☆ / 장소 ☆ / 번호 ☆ / 일 ☆ | (đề thật chỉ làm nhiễu) |
 
 Phương án nhiễu: 3 phạm trù khác trong bảng; được đặt **một** nhiễu cùng nhóm nghĩa với đáp án

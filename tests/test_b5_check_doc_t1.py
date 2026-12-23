@@ -52,12 +52,13 @@ def de_nhap(over=None, bo=()):
     return "## Nhóm 31–48\n\n" + "".join(cau(n, *d[n][:1], d[n][1], d[n][2]) for n in sorted(d) if n not in bo) + "## Hết\n"
 
 
-def kiem(text, cau_=None):
+def kiem(text, cau_=None, ghi_chu=False):
     with tempfile.TemporaryDirectory() as tmp:
         p = os.path.join(tmp, "de-nhap.md")
         with open(p, "w", encoding="utf-8") as fh:
             fh.write(text)
-        return D.kiem(D.doc_de(p), N1.doc_danh_sach(), cau_)
+        de, ds = D.doc_de(p), N1.doc_danh_sach()
+        return D.ghi_chu(de, ds, cau_) if ghi_chu else D.kiem(de, ds, cau_)
 
 
 class TestKhuonDoc(unittest.TestCase):
@@ -80,20 +81,38 @@ class TestKhuonDoc(unittest.TestCase):
                             37: (1, "저는 영화를 ( ). 재미있습니다.", ["봅니다", "마십니다", "갑니다", "읽습니다"])}))
         self.assertTrue(any((a, b) == (34, 39) and "cơ cấu" in s for a, b, s in loi), loi)
 
-    def test_cau_39_phai_la_dong_tu(self):
-        # đổi cặp 38 và 39: cơ cấu vẫn đủ, nhưng câu 39 thành tính từ
-        loi = kiem(de_nhap({37: (4, "저는 매일 아침 여섯 시에 ( ).", ["일어납니다", "마십니다", "갑니다", "읽습니다"]),
-                            39: (3, "이 가방은 ( ). 그래서 사고 싶습니다.", ["작습니다", "많습니다", "예쁩니다", "나쁩니다"])}))
-        self.assertTrue(any(a == 39 and "câu 39" in s for a, _, s in loi), loi)
+    def test_cau_39_la_tro_tu_van_hop_le(self):
+        """Kỳ 83 câu 39 là trợ từ (연필( ) 있습니다 → 만); cơ cấu 1+1+1+1+2 vẫn đúng, nên KHÔNG có luật riêng cho câu 39 (7/8 kỳ là động từ)."""
+        loi = kiem(de_nhap({34: (1, "저는 매일 아침 여섯 시에 ( ).", ["일어납니다", "마십니다", "갑니다", "읽습니다"]),
+                            39: (2, "저는 볼펜이 없습니다. 연필( ) 있습니다.", ["을", "만", "도", "로"])}))
+        self.assertEqual([x for x in loi if x[0] in (34, 39) or "cơ cấu" in x[2]], [], loi)
+
+    def test_nhieu_ngoai_bang_c_chi_ghi_chu(self):
+        """Câu 31–33: đáp án đúng ngoài bảng C bị chặn, còn nhiễu ngoài bảng C chỉ ghi chú (đề thật có nhiễu ngoài bảng)."""
+        nhieu = {32: (2, "김밥은 이천 원입니다. 라면은 삼천 원입니다.", ["맛", "값", "옷", "체조"])}      # 체조 là nhiễu, đáp án ② 값 thuộc bảng
+        self.assertEqual([x for x in kiem(de_nhap(nhieu)) if x[0] == 32], [])
+        self.assertTrue(any(n == 32 and "체조" in s and "nhiễu" in s for n, s in kiem(de_nhap(nhieu), ghi_chu=True)))
+        dap = {32: (4, "김밥은 이천 원입니다. 라면은 삼천 원입니다.", ["맛", "값", "옷", "체조"])}        # đáp án ④ 체조 ngoài bảng
+        self.assertTrue(any(x[0] == 32 and "đáp án đúng" in x[2] and "bảng C" in x[2] for x in kiem(de_nhap(dap))))
 
     def test_dap_an_34_39_tu_quyen_2(self):
         loi = kiem(de_nhap({38: (4, "머리가 많이 길었습니다. 머리를 ( ).", ["보냅니다", "배웁니다", "씁니다", "자릅니다"])}))
         self.assertTrue(any(a == 38 and "quyển 1" in s and "자릅니다" in s for a, _, s in loi), loi)
 
     def test_tu_quyen_2_vuot_nguong(self):
-        loi = kiem(de_nhap({31: (2, "팔을 위로 올립니다. 다리를 옆으로 폅니다.", ["맛", "나라", "시간", "기분"]),
-                            33: (4, "제 방에는 빛이 잘 들어옵니다. 밤에도 불이 밝습니다.", ["나이", "날씨", "요일", "방학"])}))
+        loi = kiem(de_nhap({31: (2, "팔을 위로 올립니다. 다리를 옆으로 폅니다.", ["체조", "나라", "시간", "기분"]),
+                            33: (4, "저는 형제가 두 명 있습니다. 무게가 많이 나갑니다.", ["형제", "나이", "날씨", "방학"])}))
         self.assertTrue(any((a, b) == (31, 33) and "quyển 2" in s for a, b, s in loi), loi)
+
+    def test_dem_theo_so_tu_khac_nhau_khong_theo_so_lan(self):
+        """Kỳ 96 câu 47 lặp 에어컨 7 lần: đếm theo lần xuất hiện cho ~70%, theo số từ khác nhau chỉ 1 từ."""
+        words = [("에어컨", 47)] * 7 + [("집", 3), ("가다", 1), ("먹다", 1)]
+        self.assertEqual(D.ty_le(words), 25.0)
+        self.assertEqual(D.ty_le([("xx", 99), ("집", 3)]), 0.0)           # ngoài kho không tính (B1/B3 báo riêng)
+        self.assertEqual(D.ty_le([]), 0.0)
+        lap = "저는 에어컨을 삽니다. 에어컨이 좋습니다. 에어컨을 집에 놓습니다. 에어컨이 있습니다."
+        loi = kiem(de_nhap({47: (1, lap, ["저는 에어컨을 삽니다.", "저는 에어컨이 좋습니다.", "저는 에어컨을 놓습니다.", "저는 에어컨이 없습니다."])}))
+        self.assertFalse([x for x in loi if (x[0], x[1]) == (31, 48)], loi)
 
     def test_phuong_an_43_48_qua_dai(self):
         dai = ["저는 어제 친구와 같이 영화를 봤습니다.", "친구는 어제 저와 함께 집에 갔습니다.", "저는 어제 책을 읽고 집에 갔습니다.", "영화가 아주 재미없어서 일찍 갔습니다."]

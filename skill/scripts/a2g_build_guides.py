@@ -491,7 +491,7 @@ def main():
     D = [f"# Design-guide TOPIK I PBT: Đọc (câu 31–70)", "",
          "Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Câu lệnh theo hướng dẫn câu lệnh NIIED hiện hành.", "",
          "Độ dài tính bằng số chữ Hàn của đoạn và câu hỏi (không tính phương án); nhóm hai câu dùng chung một đoạn thì đoạn tính cho cả hai câu. Quy tắc chung ở `chung.md`.", "",
-         "**Khuôn đề thật câu 31–48 (áp từ PBT-T1-0088, người dùng duyệt 2026-12-18):** câu 31–33 lấy phạm trù từ bảng C của `topik1-nghe-dap-an.md`; câu 34–39 theo cơ cấu loại chỗ trống cố định và đáp án từ quyển 1; từ nội dung từ quyển 2 trở đi gộp câu 31–48 tối đa 7% (đề thật 4,8–6,0%). Script `skill/scripts/b5_check_doc_t1.py` (mục D11) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.", ""]
+         "**Khuôn đề thật câu 31–48 (áp từ PBT-T1-0088, người dùng duyệt 2026-12-18):** câu 31–33 lấy phạm trù từ bảng C của `topik1-nghe-dap-an.md`; câu 34–39 theo cơ cấu loại chỗ trống cố định và đáp án từ quyển 1; số từ khác nhau từ quyển 2 trở đi (chỉ từ có trong kho, đếm mỗi từ một lần) gộp câu 31–48 tối đa 10% (đề thật 5–8%, đề mình trước đây 12–24%). Script `skill/scripts/b5_check_doc_t1.py` (mục D11) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.", ""]
     for (a, b), sp in t1.DOC.items():
         D += t1.section(a, b, sp, "doc")
     D += t1.doc_long()
