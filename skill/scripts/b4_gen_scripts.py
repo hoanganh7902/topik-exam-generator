@@ -38,11 +38,32 @@ GAP_2LAN_NGAN, GAP_2LAN_DAI = ("1 s", "1 s"), ("2,5 s", "2,2 s")  # quanh "다�
 GAP_2LAN_KHONG_LOI = "4 s"  # giữa hai lần đọc khi chưa có "다시 들으십시오" (TOPIK I câu 1–4)
 
 
-def rate_t1(n):
-    return "+0%"   # tốc độ bình thường (người dùng chốt 2026-12-04: voice -30%/-35% bị phản hồi là chậm quá); xem media-standard 1.3
+# CHUẨN ÂM THANH MỚI (người dùng chốt 2026-12-23, sau khi đo audio thật kỳ 83 T1 và kỳ 96 T2): áp từ PBT-T1-0088 và PBT-T2-0089; đề trước giữ chuẩn cũ.
+# Đo bằng ffmpeg silencedetect: đề thật T1 nói 3,1–3,3 âm tiết/giây, giọng cũ (rate 0%) 5,6–5,7; thời gian có tiếng T1 thật 16,5–16,9 phút so với 11,4–12,3
+# (tỉ lệ 1,4–1,5 mỗi câu); T2 thật 34,9 phút có tiếng so với 28,5 (1,22–1,25). Nghỉ chọn đáp án đo cùng cách: T1 thật 20 / 23 / 40,6 s (mình 25 / 26 / 46),
+# T2 thật 11,2–12,3 s ở mọi câu (mình 14–18); độ lệch đo +1 s so với giá trị đặt. Xem standard/media-standard.md 1.3, 1.5.
+# Chọn rate bằng cách tạo thử audio thật rồi so từng câu với audio đề thật (2026-12-23): T1 −35% cho thời lượng mỗi câu bằng 0,97–1,12 lần đề thật ở câu 8–20 và 25
+# (câu 21–24, 29 dài hơn 18–35% vì lời thoại của mình dài hơn đề thật); T2 −20% cho tổng ước lượng 64,5 phút vượt trần 62 của chuẩn T2, nên chọn −15%.
+MOI_T1_TU, MOI_T2_TU = 88, 89
+RATE_MOI = {"T1": "-35%", "T2": "-15%"}
 
 
-def nghi_cuoi(loai, n):
+def chuan_moi(ma):
+    m = re.fullmatch(r"PBT-(T[12])-(\d+)", ma or "")
+    return bool(m) and int(m.group(2)) >= (MOI_T1_TU if m.group(1) == "T1" else MOI_T2_TU)
+
+
+def rate_t1(n, moi=False):
+    if moi:
+        return RATE_MOI["T1"]
+    return "+0%"   # chuẩn cũ (2026-12-04): tốc độ bình thường; xem media-standard 1.3
+
+
+def nghi_cuoi(loai, n, moi=False):
+    if moi:
+        if loai == "T1":
+            return 40 if n == 30 else (19 if n <= 16 else 22)
+        return 11 if n <= 20 else 10
     if loai == "T1":
         return 45 if n == 30 else (24 if n <= 16 else 25)
     if n == 15:
@@ -158,7 +179,7 @@ def render(lines):
     return [f"{tag[r]} {t}".rstrip() for r, t in lines]
 
 
-def build_files(loai, groups):
+def build_files(loai, groups, moi=False):
     """Sinh danh sách tệp: [(tên, header, [dòng])]."""
     files = []
     mo_dau = ["(dẫn) " + MO_DAU_THONG_BAO, "(nghỉ 1 s)", "(nhạc 24 s)", "(nghỉ 3 s)"]
@@ -175,10 +196,10 @@ def build_files(loai, groups):
             s, e, lines = blk
             hai_lan = (loai == "T1") or (g["a"] >= 21)
             if loai == "T1":
-                rate = rate_t1(n)
+                rate = rate_t1(n, moi)
             else:
-                rate = "+0%"      # TOPIK II: tốc độ bình thường (người dùng chốt 2026-12-03); xem media-standard 1.3
-            nghi = nghi_cuoi(loai, n)
+                rate = RATE_MOI["T2"] if moi else "+0%"      # chuẩn cũ T2: tốc độ bình thường (2026-12-03); xem media-standard 1.3
+            nghi = nghi_cuoi(loai, n, moi)
             body = []
             if n == 1:
                 body += ["(dẫn) " + x for x in INTRO[loai]]
@@ -248,15 +269,18 @@ def check_hinh(texts):
 
 
 SEC_PER_CHAR_T2 = 0.4609 * 1.03 * 0.513   # lời đọc TOPIK II ở rate 0% (tốc độ bình thường): hiệu chỉnh 2026-12-03 trên audio thật 51 tệp của PBT-T2-0001 (51,3 phút)
-SEC_PER_CHAR_T1_RATE0 = 0.4609 * 1.03 * 0.68   # T1 ở rate 0%: ước từ hệ số -30%/-35% x ~0,68, CHƯA hiệu chỉnh trên audio thật
+SEC_PER_CHAR_T1_RATE0 = 0.4609 * 1.03 * 0.68   # T1 ở rate 0%: kiểm 2026-12-23 trên 3 đề đã có audio, sai số 1–2% (35,6 / 36,4 / 37,0 ước, 36,3 / 36,7 / 37,3 thật)
 SEC_PER_CHAR = 0.4609 * 1.03   # giây mỗi chữ Hàn (hồi quy trên 2 đề đã tạo audio, cộng 3% an toàn); sai số ~1–4%
 
 
 def uoc_thoi_luong(files, loai="T1"):
     """Ước lượng tổng thời lượng audio (phút) từ phần kịch bản tự sinh: chữ Hàn của các dòng nói nhân SEC_PER_CHAR
-    cộng tổng các quãng nghỉ, nhạc, chuông ghi trong dòng "(nghỉ … s)", "(nhạc … s)"."""
+    cộng tổng các quãng nghỉ, nhạc, chuông ghi trong dòng "(nghỉ … s)", "(nhạc … s)". Thời gian nói chia cho (1 + rate) của tệp
+    (rate đọc từ dòng đầu "[TỆP … | rate -35% | …]"); sai số ở rate 0%: 1–2% (T1 35,6 so với 36,3 phút, T2 58,0 so với 57,1)."""
     tong = 0.0
     for _name, _head, body in files:
+        mr = re.search(r"rate\s*([+-]?\d+)%", _head or "")
+        he_so = 1.0 / (1.0 + int(mr.group(1)) / 100.0) if mr else 1.0
         for l in body:
             m = re.match(r"\((nghỉ[^)]*?)([\d,]+) s\)", l)
             if m:
@@ -269,7 +293,7 @@ def uoc_thoi_luong(files, loai="T1"):
                 continue
             m = re.match(r"\((dẫn|nam|nữ)\) (.*)", l)
             if m:
-                tong += (SEC_PER_CHAR_T2 if loai == "T2" else SEC_PER_CHAR_T1_RATE0) * len(re.findall(r"[가-힣]", m.group(2)))
+                tong += he_so * (SEC_PER_CHAR_T2 if loai == "T2" else SEC_PER_CHAR_T1_RATE0) * len(re.findall(r"[가-힣]", m.group(2)))
     return tong / 60
 
 
@@ -315,7 +339,7 @@ def main():
     # voice
     groups, l2 = parse_nghe(raw)
     loi += l2
-    files = build_files(loai, groups)
+    files = build_files(loai, groups, chuan_moi(a.ma_de))
     nghe_cau = sorted(n for g in groups for s, (e, _) in g["voices"].items() for n in range(s, e + 1))
     exp_nghe = [int(r["so_cau"]) for r in khung if r["ky_nang"].strip().lower().startswith("nghe")]  # Nghe: khóa = số câu
     sai = [n for n in exp_nghe if n not in nghe_cau]
@@ -336,7 +360,7 @@ def main():
     uoc = uoc_thoi_luong(files, loai)
     if loai == "T1":
         # 2026-12-04: voice T1 đọc tốc độ bình thường; người dùng chốt lấy thời lượng tự nhiên, không rút/kéo cho vừa 40–42,5 (chuẩn cũ ứng với -30%/-35%)
-        print(f"Ước lượng thời lượng audio: {uoc:.1f} phút (chỉ tham khảo, hệ số T1 ở rate 0% chưa hiệu chỉnh; không có chuẩn thời lượng bắt buộc)")
+        print(f"Ước lượng thời lượng audio: {uoc:.1f} phút (tham khảo, sai số khoảng 2%; đề thật 39,8 phút; không có chuẩn thời lượng bắt buộc)")
     else:
         print(f"Ước lượng thời lượng audio: {uoc:.1f} phút (TOPIK II: chuẩn 50–62 ở tốc độ bình thường, cảnh báo ngoài 50–64)"
               + ("  <-- CẢNH BÁO: ngoài khoảng, rút gọn hoặc bổ sung hội thoại ở phần Nghe" if not 50 <= uoc <= 64 else ""))

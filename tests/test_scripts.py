@@ -530,10 +530,38 @@ Nhiễu: ① B1; ② B3; ④ B1.
 class TestToiUu(unittest.TestCase):
     def test_uoc_thoi_luong_cong_dung(self):
         import b4_gen_scripts as g
-        files = [("1-01", "[TỆP 1-01 | rate -30%]", ["(dẫn) 안녕하세요", "(nghỉ 4 s)", "(nam) 가나다", "(nhạc 10 s)"])]
-        phut = g.uoc_thoi_luong(files)
-        mong = (g.SEC_PER_CHAR_T1_RATE0 * (5 + 3) + 4 + 10) / 60
-        self.assertAlmostEqual(phut, mong, places=6)
+        body = ["(dẫn) 안녕하세요", "(nghỉ 4 s)", "(nam) 가나다", "(nhạc 10 s)"]
+        # rate 0%: thời gian nói = số chữ × hằng số; quãng nghỉ và nhạc cộng nguyên
+        phut = g.uoc_thoi_luong([("1-01", "[TỆP 1-01 | rate +0%]", body)])
+        self.assertAlmostEqual(phut, (g.SEC_PER_CHAR_T1_RATE0 * (5 + 3) + 4 + 10) / 60, places=6)
+        # rate -30%: chỉ thời gian nói bị chia cho 0,7; nghỉ và nhạc không đổi (chuẩn âm thanh mới 2026-12-23)
+        phut = g.uoc_thoi_luong([("1-01", "[TỆP 1-01 | rate -30%]", body)])
+        self.assertAlmostEqual(phut, (g.SEC_PER_CHAR_T1_RATE0 * (5 + 3) / 0.7 + 4 + 10) / 60, places=6)
+
+    def test_chuan_am_thanh_moi_chi_ap_tu_de_moi(self):
+        import b4_gen_scripts as g
+        self.assertFalse(g.chuan_moi("PBT-T1-0087"))
+        self.assertTrue(g.chuan_moi("PBT-T1-0088"))
+        self.assertFalse(g.chuan_moi("PBT-T2-0088"))
+        self.assertTrue(g.chuan_moi("PBT-T2-0089"))
+        self.assertFalse(g.chuan_moi("ABC"))
+        self.assertEqual((g.rate_t1(5), g.rate_t1(5, True)), ("+0%", g.RATE_MOI["T1"]))
+        # nghỉ chọn đáp án: cũ 24/25/45 và 13/15/17; mới 19/22/40 và 11/10
+        self.assertEqual([g.nghi_cuoi("T1", n) for n in (1, 17, 30)], [24, 25, 45])
+        self.assertEqual([g.nghi_cuoi("T1", n, True) for n in (1, 16, 17, 29, 30)], [19, 19, 22, 22, 40])
+        self.assertEqual([g.nghi_cuoi("T2", n) for n in (5, 14, 15)], [13, 15, 17])
+        self.assertEqual([g.nghi_cuoi("T2", n, True) for n in (1, 20, 21, 50)], [11, 11, 10, 10])
+
+    def test_build_files_chuan_moi_dat_rate_va_nghi(self):
+        import b4_gen_scripts as g
+        groups = [dict(a=1, b=1, lenh="x", gioi_thieu="", boki=None, dap_boki=None, voices={1: (1, [("nam", "가"), ("nu", "나")])})]
+        cu = {n: (h, b) for n, h, b in g.build_files("T1", groups)}
+        moi = {n: (h, b) for n, h, b in g.build_files("T1", groups, True)}
+        self.assertIn("rate +0%", cu["1-01"][0])
+        self.assertIn("rate -35%", moi["1-01"][0])
+        self.assertIn("(nghỉ chọn đáp án 24 s)", cu["1-01"][1])
+        self.assertIn("(nghỉ chọn đáp án 19 s)", moi["1-01"][1])
+        self.assertIn("rate +0%", moi["1-00"][0])           # tệp mở đầu giữ nguyên
 
     def test_dung_trich_chi_giu_nhom_can_test(self):
         import b5_round as r
@@ -885,8 +913,11 @@ class TestBuildFrame(unittest.TestCase):
 
     def test_nhom_bang_49_70_cung_co_muc_tieu(self):
         rows = {int(r["so_cau"]): r for r in self.build()}
+        # 59–60 vẫn có bậc độ dài; các nhóm đoạn dài có chỗ trống ㉠ (49–56, 61–62, 65–70) KHÔNG còn từ 2026-12-23
+        # (độ dài bám bảng trung bình 8 kỳ thật ở design-guide/pbt/topik1-doc-doan.md, máy kiểm D11)
+        self.assertTrue(rows[59]["do_dai_muc_tieu"])
         for n in (49, 61, 69):
-            self.assertTrue(rows[n]["do_dai_muc_tieu"], n)
+            self.assertEqual(rows[n]["do_dai_muc_tieu"], "", n)
 
     def test_cung_seed_cung_ket_qua(self):
         a, b = self.build("777"), self.build("777")

@@ -96,6 +96,68 @@ class TestKiemDuLieu(unittest.TestCase):
         self.assertEqual(json.loads(r.stdout)["ky"], "Ky_XX")
 
 
+def bo_sung():
+    d = {"ky": "Ky_99", "nghe": {}, "doc": {}}
+    for n in (15, 16):
+        d["nghe"][str(n)] = {"luot": [["남자", "어디에 가요?"], ["여자", "공원에 가요."]], "pa": []}
+    for n in (17, 18, 19, 20, 21, 27):
+        d["nghe"][str(n)] = {"luot": [["남자", "안녕하세요?"], ["여자", "네, 안녕하세요."], ["남자", "책을 사요."]], "pa": ["가나다", "나다라", "다라마", "라마바"]}
+    d["nghe"]["25"] = {"luot": [["여자", "안내 말씀 드립니다."]], "pa": ["가나다", "나다라", "다라마", "라마바"]}
+    for n in (26, 28, 29, 30):
+        d["nghe"][str(n)] = {"pa": ["가나다", "나다라", "다라마", "라마바"]}
+    for a, b in NM.NHOM_DOC:
+        doan = "저는 학교에 갑니다. ( ㉠ ) 공부합니다." if a not in (57, 59) else ("( ㉠ ) ( ㉡ ) ( ㉢ ) ( ㉣ ) 문장입니다." if a == 59 else "")
+        for n in (a, b):
+            q = {"stem": "(가) 하나. (나) 둘. (다) 셋. (라) 넷." if n in (57, 58) else "윗글의 내용과 같은 것을 고르십시오.", "pa": ["가나다", "나다라", "다라마", "라마바"]}
+            if n == a and n != 57:
+                q["doan"] = doan
+            d["doc"][str(n)] = q
+    return d
+
+
+class TestBoSung(unittest.TestCase):
+    def kiem(self, d):
+        tmp = tempfile.mkdtemp()
+        os.makedirs(os.path.join(tmp, "_ngoai_mau"))
+        with open(os.path.join(tmp, "_ngoai_mau", "Ky_99-bosung.json"), "w", encoding="utf-8") as fh:
+            json.dump(d, fh, ensure_ascii=False)
+        return NM.kiem_bosung(tmp, "Ky_99")[0]
+
+    def test_dung_khong_loi(self):
+        self.assertEqual(self.kiem(bo_sung()), [])
+
+    def test_thieu_cau_phuong_an_va_doan(self):
+        d = bo_sung()
+        del d["nghe"]["18"]
+        del d["doc"]["60"]
+        d["doc"]["51"]["doan"] = "không có chỗ trống"
+        d["doc"]["53"]["pa"] = ["a", "b", "c"]
+        loi = self.kiem(d)
+        self.assertTrue(any("thiếu câu nghe" in x and "18" in x for x in loi), loi)
+        self.assertTrue(any("thiếu câu đọc" in x and "60" in x for x in loi), loi)
+        self.assertTrue(any("câu 51" in x and "㉠" in x for x in loi), loi)
+        self.assertTrue(any("câu 53" in x and "4 phương án" in x for x in loi), loi)
+
+    def test_cau_59_va_57_58(self):
+        d = bo_sung()
+        d["doc"]["59"]["doan"] = "( ㉠ ) ( ㉡ ) thiếu"
+        d["doc"]["57"]["stem"] = "(가) một. (나) hai."
+        loi = self.kiem(d)
+        self.assertTrue(any("câu 59" in x and "㉠㉡㉢㉣" in x for x in loi), loi)
+        self.assertTrue(any("câu 57" in x and "(가)(나)(다)(라)" in x for x in loi), loi)
+
+    def test_cau_dau_nhom_phai_co_doan_va_khong_ky_hieu_tron(self):
+        d = bo_sung()
+        del d["doc"]["65"]["doan"]
+        d["doc"]["66"]["pa"][0] = "① 가나다"
+        loi = self.kiem(d)
+        self.assertTrue(any("câu 65" in x and "doan" in x for x in loi), loi)
+        self.assertTrue(any("①②③④" in x for x in loi), loi)
+
+    def test_thieu_tep(self):
+        self.assertTrue(NM.kiem_bosung(tempfile.mkdtemp(), "Ky_99")[0])
+
+
 class TestDuongDuLieuSach(unittest.TestCase):
     def test_nghe_va_doc_sach_co_dap_an(self):
         goc = tao_goc(du_lieu())

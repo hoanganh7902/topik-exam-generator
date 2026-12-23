@@ -38,10 +38,14 @@ Các tiêu chí dưới đây rút ra từ số đo đề thật **một lần**
 
 | Loại | rate |
 |---|---|
-| TOPIK I câu 1–26 (hội thoại ngắn, thông báo) | 0% (tốc độ bình thường; người dùng chốt 2026-12-04, trước đó −30% bị phản hồi là chậm quá) |
-| TOPIK I câu 27–30 (hội thoại dài) | 0% (tốc độ bình thường; trước đó −35%) |
-| TOPIK II độc thoại (bản tin, thông báo, bài giảng) | 0% (tốc độ bình thường; người dùng chốt 2026-12-03, trước đó −20%) |
-| TOPIK II hội thoại hai người | 0% (tốc độ bình thường; trước đó −35%) |
+| TOPIK I, mọi câu 1–30 | **−35%** (từ PBT-T1-0088; người dùng chốt 2026-12-23 sau khi đo audio đề thật; đề trước: 0%) |
+| TOPIK II, mọi câu 1–50 | **−15%** (từ PBT-T2-0089; người dùng chốt 2026-12-23; đề trước: 0%) |
+
+**Căn cứ đo (2026-12-23, ffmpeg silencedetect −40 dB, quãng nghỉ ≥ 0,4 s; audio thật kỳ 83 T1 và kỳ 96 T2 trong `exams/pbt/TOPIK_De_thi/*/Ky_NN/Audio_*.zip`):**
+- TOPIK I: đề thật nói 3,1–3,3 âm tiết/giây; giọng ở rate 0% là 5,6–5,7 (nhanh gấp 1,75). Thời gian có tiếng mỗi câu của đề thật gấp 1,4–1,5 lần của mình; tổng có tiếng 16,5–16,9 phút so với 11,4–12,3.
+- TOPIK II: thời gian có tiếng thật 34,9 phút so với 28,5 (gấp 1,22–1,25). −20% cho tổng ước lượng 64,5 phút, vượt trần 62 của chuẩn T2, nên chọn −15%.
+- Chọn bằng cách tạo thử audio thật rồi so từng câu với đề thật: T1 −35% cho thời lượng mỗi câu bằng 0,97–1,12 lần đề thật ở câu 8–20 và 25; câu 21–24 và 29 dài hơn 18–35% vì lời thoại của mình dài hơn đề thật.
+- **Tiền lệ ngược:** 2026-12-04 người dùng chốt rate 0% vì −30%/−35% bị phản hồi là chậm quá. Số đo cho thấy đề thật còn chậm hơn thế, nên 2026-12-23 đổi lại theo đề thật. Đổi một hằng số `RATE_MOI` ở `skill/scripts/b4_gen_scripts.py`.
 
 ### 1.4 Số lần đọc
 
@@ -59,12 +63,13 @@ Im lặng chọn đáp án (cuối tệp của câu):
 
 | Loại | Câu | Nghỉ |
 |---|---|---|
-| TOPIK I | 1–16 | 24 giây |
-| TOPIK I | 17–29 | 25 giây |
-| TOPIK I | 30 | 45 giây (kèm lời kết) |
-| TOPIK II | 1–12 | 13 giây |
-| TOPIK II | 13–14, 16–50 | 15 giây |
-| TOPIK II | 15 (có đồ thị) | 17 giây |
+| TOPIK I | 1–16 | 19 giây (từ PBT-T1-0088; trước đó 24) |
+| TOPIK I | 17–29 | 22 giây (trước đó 25) |
+| TOPIK I | 30 | 40 giây, kèm lời kết (trước đó 45) |
+| TOPIK II | 1–20 | 11 giây (từ PBT-T2-0089; trước đó 13–17) |
+| TOPIK II | 21–50 | 10 giây (trước đó 15) |
+
+Căn cứ: đo cùng cách trên audio thật, quãng nghỉ cuối đề thật T1 là 20,0 / 23,1–23,4 / 40,6 giây, T2 là 11,2–12,3 giây ở mọi câu; phương pháp đo cộng thêm khoảng 1 giây so với giá trị đặt.
 
 Quãng nghỉ trong câu:
 
@@ -178,9 +183,9 @@ Cấu trúc bộ tệp:
 
 - Có đủ số tệp (TOPIK I: 31, TOPIK II: 51).
 - Đúng định dạng và thông số ở mục 1.8.
-- Tổng thời lượng chênh không quá khoảng 2 phút so với thời gian làm bài (TOPIK I: 40 đến 42 phút). TOPIK II: do đọc tốc độ bình thường (mục 1.3), chấp nhận khoảng 50 đến 62 phút (người dùng chốt 2026-12-03; đề thật 62,0 phút, đề PBT-T2-0001 tạo ra 51,3 phút).
+- Tổng thời lượng chênh không quá khoảng 2 phút so với thời gian làm bài (TOPIK I: 40 đến 42 phút). TOPIK II: chấp nhận khoảng 50 đến 62 phút (đề thật 62,0 phút); với chuẩn âm thanh mới (rate −15%, nghỉ 11/10 giây, từ PBT-T2-0089) ước lượng khoảng 61–62 phút. TOPIK I: đề thật 39,8 phút; với chuẩn mới (rate −35%) ước lượng khoảng 43–45 phút vì lời thoại câu 21–24 và 29 của mình dài hơn đề thật 10–20%; không có chuẩn thời lượng bắt buộc cho T1.
 - Nghe lại các từ khó phát âm.
-- **Ghi chú đo TOPIK II (2026-12-03, PBT-T2-0001):** rate −20%/−35% ở mục 1.3 cho tổng thời lượng ước 67–70 phút với đề có tổng chữ Nghe nằm trong khoảng đề thật, vượt chuẩn 60–62 phút; chưa rõ do rate hay độ dài nội dung (mới tổng hợp thử 7 tệp, xem `skill/evals/evals-topik2.md` mục 5). Chờ quyết định trước khi đổi rate.
+- **Ghi chú đo TOPIK II (2026-12-03, PBT-T2-0001):** rate −20%/−35% ở mục 1.3 cho tổng thời lượng ước 67–70 phút với đề có tổng chữ Nghe nằm trong khoảng đề thật, vượt chuẩn 60–62 phút; chưa rõ do rate hay độ dài nội dung (mới tổng hợp thử 7 tệp, xem `skill/evals/evals-topik2.md` mục 5). **Cập nhật 2026-12-23:** đã chọn rate −15% cho T2 cùng nghỉ đáp án 11/10 giây (mục 1.3, 1.5), ước lượng 61–62 phút.
 
 ## Phần 2. Hình ảnh (ảnh)
 

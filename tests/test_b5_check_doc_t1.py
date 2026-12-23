@@ -158,6 +158,121 @@ class TestKhuonDoc(unittest.TestCase):
             self.assertEqual(D.kiem(d, ds), [], ky)
 
 
+def de_dai(he_so=1.0, cho={}, pa_trong=None):
+    """Đề 49–70 giả: độ dài mỗi câu = trung bình bảng × hệ số (cho: {câu: hệ số riêng}); pa_trong: {câu: [4 phương án ㉠]}."""
+    tb = D.doc_bang_doan()
+    mau_cum = ["책을 읽고 쉽니다", "잠을 자고 싶습니다", "일을 하기 시작합니다", "밥을 먹으러 갑니다"]
+    de2 = {n: dict(dai=int(round(v * cho.get(n, he_so))), pa=list(mau_cum)) for n, v in tb.items()}
+    for n, pa in (pa_trong or {}).items():
+        de2[n]["pa"] = pa
+    return de2
+
+
+LT_PA = ["그리고", "그래서", "그러면", "하지만"]
+VT_PA = ["먹지만", "먹거나", "먹는 데", "먹으면"]
+
+
+class TestDoanDoc(unittest.TestCase):
+    def test_bang_doan_doc_duoc(self):
+        tb = D.doc_bang_doan()
+        self.assertEqual(sorted(tb), [q for q in range(49, 71) if q not in (63, 64)])
+        self.assertTrue(all(70 < v < 200 for v in tb.values()), tb)
+        self.assertTrue(60 < tb[57] < 100 and 100 < tb[69] < 200)
+
+    def test_loai_cho_trong(self):
+        self.assertEqual(D.loai_cho_trong(LT_PA), "liên từ")
+        self.assertEqual(D.loai_cho_trong(VT_PA), "vĩ tố")
+        self.assertEqual(D.loai_cho_trong(["마음이 편할 때", "힘든 일을 할 때", "친구가 생길 때", "어떤 것을 선택할 때"]), "cụm")
+        self.assertEqual(D.loai_cho_trong(["졸업해도", "졸업하거나", "졸업하고 나서", "졸업하게 되면"]), "vĩ tố")   # 4 phương án chung 졸업하
+
+    def test_bang_trung_binh_khong_loi_do_dai(self):
+        tb = D.doc_bang_doan()
+        pa = {49: LT_PA, 51: VT_PA}     # 6 cụm + 1 liên từ + 1 vĩ tố: đúng cơ cấu đề thật
+        self.assertEqual(D.kiem_doan(de_dai(1.0, pa_trong=pa), tb), [])
+        self.assertEqual(D.kiem_doan(de_dai(1.08, pa_trong=pa), tb), [])         # thật: tới 1,10 so với 7 kỳ còn lại
+
+    def test_tung_cau_qua_1_30_bi_chan(self):
+        tb = D.doc_bang_doan()
+        loi = D.kiem_doan(de_dai(1.0, {59: 1.40}, {49: LT_PA, 51: VT_PA}), tb)
+        self.assertTrue(any((a, b) == (59, 59) and "1,30" in s.replace(".", ",") for a, b, s in loi), loi)
+        self.assertFalse([x for x in loi if x[0] != 59], loi)
+
+    def test_gop_vuot_nguong_bi_chan(self):
+        tb = D.doc_bang_doan()
+        loi = D.kiem_doan(de_dai(1.20, pa_trong={49: LT_PA, 51: VT_PA}), tb)
+        self.assertTrue(any("gộp" in s and b > a for a, b, s in loi), loi)
+        self.assertEqual(D.nguong_gop(8), 1.15)
+        self.assertEqual(D.nguong_gop(12), 1.12)
+
+    def test_it_cau_thi_khong_kiem_gop(self):
+        tb = D.doc_bang_doan()
+        de2 = {n: q for n, q in de_dai(1.25).items() if n <= 54}            # 6 câu, mỗi câu 1,25 × nhưng dưới 1,30: chưa kiểm gộp
+        self.assertEqual([x for x in D.kiem_doan(de2, tb) if "gộp" in x[2]], [])
+
+    def test_co_cau_cho_trong_8_cum_bi_chan(self):
+        tb = D.doc_bang_doan()
+        loi = D.kiem_doan(de_dai(1.0), tb)                                    # cả 8 chỗ là cụm
+        self.assertTrue(any("cơ cấu" in s and "cụm 8" in s for _, _, s in loi), loi)
+        loi = D.kiem_doan(de_dai(1.0, pa_trong={49: LT_PA, 51: LT_PA, 53: LT_PA}), tb)     # 3 liên từ
+        self.assertTrue(any("liên từ 3" in s for _, _, s in loi), loi)
+        loi = D.kiem_doan(de_dai(1.0, pa_trong={n: VT_PA for n in (49, 51, 53, 55, 61)} | {65: LT_PA}), tb)   # 5 vĩ tố
+        self.assertTrue(any("vĩ tố 5" in s for _, _, s in loi), loi)
+        loi = D.kiem_doan(de_dai(1.0, pa_trong={n: VT_PA for n in (49, 51, 53)} | {61: LT_PA}), tb)     # 3 vĩ tố + 1 liên từ + 4 cụm: hợp lệ (biên dưới của cụm)
+        self.assertEqual([x for x in loi if "cơ cấu" in x[2]], [], loi)
+        loi = D.kiem_doan(de_dai(1.0, pa_trong={n: VT_PA for n in (49, 51, 53, 55)} | {61: LT_PA}), tb)     # 4 vĩ tố + 1 liên từ: chỉ còn 3 cụm, ngoài 4–7
+        self.assertTrue(any("cụm 3" in s for _, _, s in loi), loi)
+        loi = D.kiem_doan(de_dai(1.0, pa_trong={n: VT_PA for n in (49, 51, 53, 55, 61)} | {65: LT_PA, 67: LT_PA}), tb)   # 2 liên từ
+        self.assertTrue(any("liên từ 2" in s for _, _, s in loi), loi)
+
+    def test_khong_co_lien_tu_chi_ghi_chu(self):
+        """Kỳ 96 thật không có liên từ nào nên không thể chặn; chỉ ghi chú (đề thật 7/8 kỳ có đúng 1)."""
+        tb = D.doc_bang_doan()
+        khong = de_dai(1.0, pa_trong={49: VT_PA, 51: VT_PA})
+        self.assertEqual([x for x in D.kiem_doan(khong, tb) if "cơ cấu" in x[2]], [])
+        self.assertTrue(any("liên từ" in s for _, s in D.ghi_chu_doan(khong)))
+        co = de_dai(1.0, pa_trong={49: LT_PA, 51: VT_PA})
+        self.assertEqual(D.ghi_chu_doan(co), [])
+        self.assertEqual(D.ghi_chu_doan({n: q for n, q in co.items() if n < 60}), [])      # chưa đủ 8 chỗ
+
+    def test_goc_mot_am_tiet_la_vi_to(self):
+        self.assertEqual(D.loai_cho_trong(["씻어서", "씻지만", "씻거나", "씻는데"]), "vĩ tố")
+        self.assertEqual(D.loai_cho_trong(["가게", "가서", "가거나", "가면서"]), "vĩ tố")
+        self.assertEqual(D.loai_cho_trong(["책을 읽고", "잠을 자고", "일을 하고", "밥을 먹고"]), "cụm")      # không chung âm tiết đầu
+
+    def test_pham_vi_cau_loc_loi(self):
+        tb = D.doc_bang_doan()
+        de2 = de_dai(1.0, {59: 1.40}, {49: LT_PA, 51: VT_PA})
+        self.assertTrue(D.kiem_doan(de2, tb, (59, 60)))
+        self.assertEqual(D.kiem_doan(de2, tb, (49, 52)), [])
+
+    def test_doc_de_dai_tinh_doan_chung_cong_cau_hoi(self):
+        text = ("## Nhóm 49–50\n\n**Câu lệnh:** 다음을 읽고 물음에 답하십시오.\n\n저는 매일 아침 일찍 일어납니다. ( ㉠ ) 운동을 합니다.\n\n\n"
+                "### câu 49 (2점; vừa; đáp án ①)\n\n㉠에 들어갈 말로 가장 알맞은 것을 고르십시오.\n\n① 그리고   ② 그래서   ③ 그러면   ④ 하지만\n\nNhiễu: x\n\n"
+                "### câu 50 (2점; vừa; đáp án ②)\n\n윗글의 내용과 같은 것을 고르십시오.\n\n① 가나   ② 다라   ③ 마바   ④ 사아\n\n")
+        with tempfile.TemporaryDirectory() as tmp:
+            p = os.path.join(tmp, "de-nhap.md")
+            with open(p, "w", encoding="utf-8") as fh:
+                fh.write(text)
+            de2 = D.doc_de_dai(p)
+        doan = len([c for c in "저는 매일 아침 일찍 일어납니다. 운동을 합니다." if "가" <= c <= "힣"])
+        cau49 = len([c for c in "㉠에 들어갈 말로 가장 알맞은 것을 고르십시오." if "가" <= c <= "힣"])
+        cau50 = len([c for c in "윗글의 내용과 같은 것을 고르십시오." if "가" <= c <= "힣"])
+        self.assertEqual((de2[49]["dai"], de2[50]["dai"]), (doan + cau49, doan + cau50))
+        self.assertEqual(de2[49]["pa"], ["그리고", "그래서", "그러면", "하지만"])
+
+    def test_thuc_te_bo_sung_dat(self):
+        """4 kỳ thật có dữ liệu bổ sung phải qua luật (kiểm chứng ngoài mẫu đã chạy bằng b5_kiem_chung_de_that.py --on-dinh)."""
+        import b5_kiem_chung_de_that as K
+        R = K.doan_that(os.path.join(ROOT, "exams", "pbt", "_text", "TOPIK_I"))
+        tb = D.doc_bang_doan()
+        ky = [k for k in R if all(q in R[k] for q in tb)]
+        if len(ky) < 4:
+            self.skipTest("thiếu dữ liệu đề thật bổ sung")
+        for k in ky:
+            de2 = {q: dict(dai=int(R[k][q]), pa=["a", "b", "c", "d"]) for q in tb}
+            self.assertEqual([x for x in D.kiem_doan(de2, tb) if "cơ cấu" not in x[2]], [], k)
+
+
 class TestChongTrungDoc(unittest.TestCase):
     def _so(self, ma_moi, n=34):
         tmp = tempfile.mkdtemp()

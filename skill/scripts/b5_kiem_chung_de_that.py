@@ -20,7 +20,7 @@ Không ghi gì vào repo; chỉ đọc. Mã thoát 1 nếu có lỗi CHẶN trê
 --so-sanh in thêm bảng % số từ khác nhau từ quyển 2 trở đi (câu 31–48 gộp, tính cả phương án 40–42): 4 kỳ hiệu chuẩn, các kỳ kiểm chứng
 và --de-minh đề T1 gần nhất của mình, để thấy khoảng cách giữa đề thật và đề mình.
 """
-import argparse, collections, glob, json, os, re, sys
+import argparse, collections, csv, glob, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
@@ -271,6 +271,42 @@ def so_sanh(goc, kys, n_minh):
     print(f"Ngưỡng D11 gộp: {D.NGUONG_GOP:.0f}% (theo số từ khác nhau). Đếm theo số lần xuất hiện nhạy với từ chủ đề bị lặp (kỳ 96: 에어컨 ×7).")
 
 
+POS_DOAN = [q for q in range(49, 71) if q not in (63, 64)]      # 63–64 là văn bản dạng hình, không có chữ để đo
+NHOM_DOAN = [(49, 50), (51, 52), (53, 54), (55, 56), (57, 58), (59, 60), (61, 62), (63, 64), (65, 66), (67, 68), (69, 70)]
+
+
+def doan_that(goc):
+    """{kỳ: {câu 49–70: số chữ Hàn của đoạn dùng chung + câu hỏi riêng}} cho các kỳ thật có dữ liệu: 4 kỳ hiệu chuẩn (topik1_measures.tsv, cột
+    body_chars) và các kỳ có tệp <Ky>-bosung.json (đoạn + câu hỏi; câu 57–58 chỉ gồm bốn câu (가)–(라))."""
+    out = collections.defaultdict(dict)
+    p = os.path.join(ROOT, "standard", "pbt", "_work", "topik1_measures.tsv")
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as fh:
+            for r in csv.DictReader(fh, delimiter="\t"):
+                if 49 <= int(r["q"]) <= 70:
+                    out[r["ky"]][int(r["q"])] = float(r["body_chars"])
+    H = lambda s: len(re.findall(r"[가-힣]", s))
+    for ky in KY_MAC_DINH:
+        d = NM.doc_bosung(goc, ky)
+        if not d:
+            continue
+        for a, b in NHOM_DOAN:
+            doan = d["doc"][str(a)].get("doan", "")
+            for n in (a, b):
+                out[ky][n] = float(H(doan) + H(d["doc"][str(n)]["stem"])) if n not in (57, 58) else float(H(d["doc"][str(n)]["stem"]))
+    return out
+
+
+def bang_doan(goc):
+    R = doan_that(goc)
+    rows = []
+    for q in POS_DOAN:
+        v = [R[k][q] for k in sorted(R) if q in R[k]]
+        if len(v) >= 6:
+            rows.append((q, sum(v) / len(v), min(v), max(v), len(v)))
+    return rows, sorted(R)
+
+
 def so_do(qs):
     """Các số đo có ngưỡng của D11 trên một bộ câu 31–48 đủ dữ liệu: gộp, nhóm 31–33, nhóm 34–39 (% số từ khác nhau từ quyển 2+), phương án 43–48."""
     if not all(n in qs for n in range(31, 49)):
@@ -323,14 +359,43 @@ def on_dinh(goc, kys, n_minh):
               + (f" | đề mình {min(mv):.1f}–{max(mv):.1f}, bị chặn {sum(x > NGUONG_HIEN_TAI[k] for x in mv)}/{len(mv)}" if mv else ""))
 
 
+def on_dinh_doan(goc, n_minh):
+    """Độ ổn định của luật độ dài đoạn Đọc 49–70 (D11): tỉ lệ độ dài / trung bình của 7 kỳ còn lại, gộp 20 vị trí; so với đề của mình."""
+    R = doan_that(goc)
+    pos = [q for q in POS_DOAN if sum(1 for k in R if q in R[k]) >= 6]
+    full = [k for k in R if all(q in R[k] for q in pos)]
+    if len(full) < 4:
+        print("\nĐỘ ỔN ĐỊNH LUẬT ĐỘ DÀI ĐOẠN 49–70: chưa đủ kỳ có dữ liệu")
+        return
+    ratio = lambda vals, excl=None: sum(vals[q] / (sum(R[k][q] for k in R if q in R[k] and k != excl) / sum(1 for k in R if q in R[k] and k != excl)) for q in pos) / len(pos)
+    thuc = {k: ratio(R[k], k) for k in full}
+    minh = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "exams", "pbt", "PBT-T1-*", "de-nhap.md")))[-n_minh:]:
+        de2 = D.doc_de_dai(f)
+        if all(q in de2 for q in pos):
+            minh[f.split(os.sep)[-2][-4:]] = ratio({q: de2[q]["dai"] for q in pos})
+    ng = D.nguong_gop(len(pos))
+    print(f"\nĐỘ ỔN ĐỊNH LUẬT ĐỘ DÀI ĐOẠN 49–70 ({len(full)} kỳ thật, {len(pos)} vị trí, ngưỡng gộp {ng:.2f}):")
+    print(f"  kỳ thật (so với 7 kỳ còn lại): {min(thuc.values()):.3f}–{max(thuc.values()):.3f}; vượt ngưỡng: {sum(v > ng for v in thuc.values())}/{len(thuc)}")
+    if minh:
+        print(f"  đề mình: {min(minh.values()):.3f}–{max(minh.values()):.3f}; bị chặn: {sum(v > ng for v in minh.values())}/{len(minh)}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ky", default=",".join(KY_MAC_DINH))
     ap.add_argument("--goc", default=GOC, help="thư mục chứa Ky_NN/Loi_thoai_*.txt và De_nghe_doc_*.txt")
     ap.add_argument("--so-sanh", action="store_true")
+    ap.add_argument("--bang-doan", action="store_true", help="in bảng độ dài trung bình đoạn Đọc 49–70 theo vị trí (dán vào design-guide/pbt/topik1-doc-doan.md)")
     ap.add_argument("--on-dinh", action="store_true", help="kiểm tra độ ổn định của ngưỡng D11 bằng cách bỏ lần lượt từng kỳ")
     ap.add_argument("--de-minh", type=int, default=10)
     a = ap.parse_args()
+    if a.bang_doan:
+        rows, kys_ = bang_doan(a.goc)
+        print(f"| Câu | TB thật ({len(kys_)} kỳ: {', '.join(k[-2:] for k in kys_)}) | Nhỏ nhất | Lớn nhất |\n|---|---|---|---|")
+        for q, tb, lo, hi, n in rows:
+            print(f"| {q} | {tb:.1f} | {lo:.0f} | {hi:.0f} |")
+        return 0
     ds = N1.doc_danh_sach()
     kys = [k.strip() for k in a.ky.split(",") if k.strip()]
     tong = 0
@@ -361,6 +426,7 @@ def main():
         so_sanh(a.goc, kys, a.de_minh)
     if a.on_dinh:
         on_dinh(a.goc, kys, a.de_minh)
+        on_dinh_doan(a.goc, a.de_minh)
     print("\n" + ("KẾT LUẬN: có %d lỗi CHẶN trên đề thật chưa dùng để hiệu chuẩn: chỉnh luật hoặc bảng." % tong if tong else
                   "KẾT LUẬN: không có lỗi CHẶN trên đề thật (ngoài nhiễu OCR)."))
     return 1 if tong else 0

@@ -4,7 +4,7 @@ Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standa
 
 Độ dài tính bằng số chữ Hàn của đoạn và câu hỏi (không tính phương án); nhóm hai câu dùng chung một đoạn thì đoạn tính cho cả hai câu. Quy tắc chung ở `chung.md`.
 
-**Khuôn đề thật câu 31–48 (áp từ PBT-T1-0088, người dùng duyệt 2026-12-18):** câu 31–33 lấy phạm trù từ bảng C của `topik1-nghe-dap-an.md`; câu 34–39 theo cơ cấu loại chỗ trống cố định và đáp án từ quyển 1; số từ khác nhau từ quyển 2 trở đi (chỉ từ có trong kho, đếm mỗi từ một lần) gộp câu 31–48 tối đa 10% (đề thật 5–8%, đề mình trước đây 12–24%). Script `skill/scripts/b5_check_doc_t1.py` (mục D11) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.
+**Khuôn đề thật câu 31–70 (áp từ PBT-T1-0088; câu 31–48 duyệt 2026-12-18, câu 49–70 duyệt 2026-12-23):** câu 31–33 lấy phạm trù từ bảng C của `topik1-nghe-dap-an.md`; câu 34–39 theo cơ cấu loại chỗ trống cố định và đáp án từ quyển 1; số từ khác nhau từ quyển 2 trở đi (chỉ từ có trong kho, đếm mỗi từ một lần) gộp câu 31–48 tối đa 10% (đề thật 5–8%, đề mình trước đây 12–24%); độ dài đoạn câu 49–70 và cơ cấu chỗ trống ㉠ theo `topik1-doc-doan.md`. Script `skill/scripts/b5_check_doc_t1.py` (mục D11) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.
 
 ### Câu 31–33: Chọn chủ đề của đoạn ngắn
 
@@ -74,20 +74,23 @@ Tám nhóm hai câu có chung hình thức: một đoạn văn dài, **câu đ�
 - **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 물음에 답하십시오. Câu đầu: ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. Câu sau: 윗글의 내용과 같은 것을 고르십시오. (Riêng 51–52: câu sau là 무엇에 대한 내용인지 맞는 것을 고르십시오; 69–70: 윗글의 내용으로 알 수 있는 것을 고르십시오.)
 - **Bắt buộc:** đúng **một** chỗ trống ㉠ trong đoạn; câu sau có 4 phương án là mệnh đề; loại văn bản (tùy bút hay văn giải thích) và điểm theo bảng dưới (cố định).
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
-  - **Loại chỗ trống ㉠:** chọn ngẫu nhiên cho từng chỗ trong ba loại: (a) liên từ (그래서/그러나/그리고/그러면), (b) cùng một gốc từ với 4 vĩ tố nối khác nhau (먹지만/먹거나/먹는 데/먹으면), (c) cụm vị ngữ hoặc cụm từ có nội dung khác nhau. Không cố định loại theo số câu.
+  - **Loại chỗ trống ㉠:** ba loại: (a) liên từ (그래서/그러나/그리고/그러면), (b) cùng một gốc từ với 4 vĩ tố nối khác nhau (먹지만/먹거나/먹는 데/먹으면), (c) cụm vị ngữ hoặc cụm từ có nội dung khác nhau. Vị trí từng loại rút ngẫu nhiên, nhưng **cơ cấu 8 chỗ phải đúng đề thật (8 kỳ): cụm 4–7, vĩ tố 0–4, liên từ 0–1** (đề thật có đúng 1 liên từ ở 7/8 kỳ; chi tiết `topik1-doc-doan.md`, máy kiểm D11 CHẶN khi lệch).
+  - **Độ dài đoạn:** bám trung bình theo từng câu của bảng trong `topik1-doc-doan.md` (đề thật 8 kỳ; lệch không quá khoảng ±10% mỗi câu); máy kiểm CHẶN khi một câu dài hơn 1,30 × trung bình hoặc khi trung bình tỉ lệ gộp vượt 1,12. Đề mình trước đây dài hơn đề thật ở mọi vị trí (+13% đến +42%).
   - Chủ đề, nhân vật, thì, mạch triển khai (nguyên nhân, so sánh, kể chuyện, giải thích); vị trí chỗ trống trong đoạn; kiểu câu chi tiết (xem họ C). Mỗi nhóm trong 8 nhóm dùng một chủ đề khác nhau.
 - **Họ phương án nhiễu áp dụng:** F (chỗ trống), C (câu chi tiết), B (câu chủ đề của 52), D hoặc C (câu 70 hỏi điều có thể biết).
 
-| Câu | Loại văn bản (cố định) | Điểm (cố định) | Nội dung (chữ) | Số câu trong đoạn | Từ ngoài trần tối đa | Khoảng chia độ dài |
-|---|---|---|---|---|---|---|
-| 49–50 | Tùy bút ngắn | 2, 2 | 91–119 | 5–7 | 2 | ngắn ≤ 100 chữ; vừa 100–110; dài ≥ 110 |
-| 51–52 | Văn giải thích | 3, 2 | 94–121 | 6 | 3 | ngắn ≤ 103 chữ; vừa 103–112; dài ≥ 112 |
-| 53–54 | Tùy bút ngắn | 2, 3 | 113–134 | 5–7 | 2 | ngắn ≤ 120 chữ; vừa 120–127; dài ≥ 127 |
-| 55–56 | Văn giải thích | 2, 3 | 94–152 | 4–8 | 3 | ngắn ≤ 113 chữ; vừa 113–133; dài ≥ 133 |
-| 61–62 | Tùy bút ngắn | 2, 2 | 100–146 | 5–8 | 6 | ngắn ≤ 115 chữ; vừa 115–131; dài ≥ 131 |
-| 65–66 | Văn giải thích | 2, 3 | 124–148 | 5–7 | 5 | ngắn ≤ 132 chữ; vừa 132–140; dài ≥ 140 |
-| 67–68 | Văn giải thích | 3, 3 | 125–145 | 5–6 | 4 | ngắn ≤ 132 chữ; vừa 132–138; dài ≥ 138 |
-| 69–70 | Tùy bút ngắn | 3, 3 | 135–151 | 7–8 | 4 | ngắn ≤ 140 chữ; vừa 140–146; dài ≥ 146 |
+| Câu | Loại văn bản (cố định) | Điểm (cố định) | Nội dung (chữ) | Số câu trong đoạn | Từ ngoài trần tối đa |
+|---|---|---|---|---|---|
+| 49–50 | Tùy bút ngắn | 2, 2 | 91–119 | 5–7 | 2 |
+| 51–52 | Văn giải thích | 3, 2 | 94–121 | 6 | 3 |
+| 53–54 | Tùy bút ngắn | 2, 3 | 113–134 | 5–7 | 2 |
+| 55–56 | Văn giải thích | 2, 3 | 94–152 | 4–8 | 3 |
+| 61–62 | Tùy bút ngắn | 2, 2 | 100–146 | 5–8 | 6 |
+| 65–66 | Văn giải thích | 2, 3 | 124–148 | 5–7 | 5 |
+| 67–68 | Văn giải thích | 3, 3 | 125–145 | 5–6 | 4 |
+| 69–70 | Tùy bút ngắn | 3, 3 | 135–151 | 7–8 | 4 |
+
+Không còn "khoảng chia độ dài" (ngắn/vừa/dài) cho các nhóm này từ PBT-T1-0088: độ khó không tăng bằng độ dài đoạn, vì đề thật rất ổn định về độ dài (xem `topik1-doc-doan.md`).
 
 - **Đòn bẩy độ khó:** độ dài đoạn; loại chỗ trống (liên từ nối hai câu rõ quan hệ là dễ, cụm vị ngữ phải hợp với hai câu liền kề là khó); câu chi tiết lặp lại một câu (dễ) hay diễn đạt lại (khó); câu 70 yêu cầu suy luận.
 

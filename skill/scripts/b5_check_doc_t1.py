@@ -20,6 +20,10 @@ Kiểm (mọi lỗi là CHẶN; nhóm chưa viết đủ thì chưa kiểm các 
               đề thật 31–33: 0–8,0%; 34–39: 5,0–5,6%; gộp (gồm phương án 40–42): 5,3–7,3% ở 4 kỳ hiệu chuẩn, 1,9–5,9% ở kỳ 91 và 96
               (hai kỳ này chỉ có 12 câu đủ dữ liệu OCR); đề mình 0078–0087: gộp 11,8–24,2%.
   câu 43–48 : độ dài trung bình phương án ≤ 15,5 chữ Hàn (đề thật 8 kỳ: 12,2–14,5, cao nhất ở kỳ 52; đề mình 14,2–17,3; biên 1,0 trên kỳ cao nhất).
+  câu 49–70 : độ dài đoạn theo từng vị trí so với bảng trung bình của 8 kỳ thật (design-guide/pbt/topik1-doc-doan.md): từng câu > 1,30 ×
+              trung bình là CHẶN; trung bình tỉ lệ gộp trên các câu đã viết (từ 8 câu) > 1,15 (dưới 10 câu) hoặc > 1,12 (từ 10 câu) là CHẶN.
+              Đề thật so với 7 kỳ còn lại: 0,92–1,10; đề mình 0078–0087: 1,13–1,20.
+  ㉠ (49, 51, 53, 55, 61, 65, 67, 69): khi đủ 8 chỗ, cơ cấu (cụm 4–7, vĩ tố 0–4, liên từ 0–1) đúng như 8 kỳ thật; ngoài khoảng là CHẶN.
 Mã thoát: 0 đạt hoặc không áp dụng, 1 có lỗi.
 """
 import argparse, csv, json, os, re, sys
@@ -31,6 +35,12 @@ sys.path.insert(0, HERE)
 import b5_check_nghe_t1 as N1  # noqa: E402
 
 KHO = os.path.join(ROOT, "vocab", "vocab_final.tsv")
+BANG_DOAN = os.path.join(ROOT, "design-guide", "pbt", "topik1-doc-doan.md")
+NGUONG_TUNG_CAU = 1.30                      # đề thật cao nhất 1,26 × trung bình ở một vị trí
+MIN_GOP_DOAN = 8
+CO_CAU_TRONG = {"cụm": (4, 7), "vĩ tố": (0, 4), "liên từ": (0, 1)}      # đề thật 8 kỳ, phân loại bằng loai_cho_trong
+VI_TRI_TRONG = (49, 51, 53, 55, 61, 65, 67, 69)
+LIEN_TU = {"그래서", "그러나", "그리고", "그러면", "하지만", "그런데", "그러니까", "그렇지만", "그래도", "또는", "따라서", "그러므로", "그렇지", "그래야"}
 NGUONG_31_33, NGUONG_34_39, NGUONG_GOP = 12.0, 8.0, 10.0
 PHUONG_AN_43_48_TB = 15.5      # nâng từ 15,0 (người dùng chốt 2026-12-23): kỳ 52 (14,5) sát mép 15,0 khi tính ngưỡng bỏ-một-kỳ
 CO_CAU = {"trợ từ": 1, "danh từ": 1, "phó từ": 1, "tính từ": 1, "động từ": 2}
@@ -163,6 +173,92 @@ def ghi_chu(de, ds, cau=None):
     return out
 
 
+def nguong_gop(p):
+    """Ngưỡng tỉ lệ gộp theo số câu đã viết (ít câu thì nhiễu hơn)."""
+    return 1.15 if p < 10 else 1.12
+
+
+def doc_bang_doan(p=BANG_DOAN):
+    """{câu: trung bình độ dài của 8 kỳ thật} đọc từ bảng markdown (| 49 | 110.1 | 100 | 125 |)."""
+    out = {}
+    with open(p, encoding="utf-8") as fh:
+        for l in fh:
+            m = re.match(r"\|\s*(\d+)\s*\|\s*([\d.]+)\s*\|", l)
+            if m and 49 <= int(m.group(1)) <= 70:
+                out[int(m.group(1))] = float(m.group(2))
+    return out
+
+
+def doc_de_dai(p):
+    """{n: dict(dai, pa)} cho câu 49–70 (trừ 63–64): dai = chữ Hàn của đoạn dùng chung của nhóm + câu hỏi riêng; pa = 4 phương án."""
+    with open(p, encoding="utf-8") as fh:
+        t = fh.read()
+    if "<!-- BẮT ĐẦU TỰ SINH -->" in t:
+        t = t[:t.index("<!-- BẮT ĐẦU TỰ SINH -->")]
+    h = lambda s: len(re.findall(r"[가-힣]", s))
+    grp = {}
+    for m in re.finditer(r"^## Nhóm (\d+)(?:\s*[–-]\s*(\d+))?\s*\n(.*?)(?=^### câu)", t, re.S | re.M):
+        a, b = int(m.group(1)), int(m.group(2) or m.group(1))
+        txt = re.sub(r"```.*?```", "", m.group(3), flags=re.S)
+        txt = re.sub(r"\*\*Câu (?:lệnh|giới thiệu):\*\*[^\n]*", "", txt)
+        txt = re.sub(r"<보기>.*?(?=\n\n\n|\Z)", "", txt, flags=re.S)
+        for n in range(a, b + 1):
+            grp[n] = h(txt)
+    out = {}
+    for m in re.finditer(r"^### câu (\d+)[^\n]*\n(.*?)(?=^##|\Z)", t, re.S | re.M):
+        n = int(m.group(1))
+        if not 49 <= n <= 70 or n in (63, 64):
+            continue
+        body = re.sub(r"```.*?```", "", m.group(2), flags=re.S)
+        body = re.split(r"\n(?:Nhiễu|Giải thích|Đáp án)\s*:", body)[0]
+        i = body.find("①")
+        pa = [x.strip() for x in re.split(r"[①②③④]", body[i:]) if x.strip()] if i >= 0 else []
+        out[n] = dict(dai=grp.get(n, 0) + h(body[:i] if i >= 0 else body), pa=pa)
+    return out
+
+
+def loai_cho_trong(pa):
+    """liên từ | vĩ tố | cụm cho 4 phương án của câu hỏi ㉠."""
+    o = [N1.hg(x) for x in pa]
+    if len(o) == 4 and all(x in LIEN_TU for x in o):
+        return "liên từ"
+    if len(o) == 4 and (len(os.path.commonprefix(o)) >= 2 or Counter(x[:2] for x in o).most_common(1)[0][1] >= 3):
+        return "vĩ tố"
+    if len(o) == 4 and len({x[:1] for x in o}) == 1 and max(len(x) for x in o) <= 6:
+        return "vĩ tố"      # gốc một âm tiết (먹지만 / 먹거나 / 먹는 데 / 먹으면): chung âm tiết đầu và ngắn; 7/32 chỗ ㉠ thật cần quy tắc này
+    return "cụm"
+
+
+def kiem_doan(de2, tb, cau=None):
+    """D11 phần Đọc 49–70. Trả [(câu đầu, câu cuối, mô tả)]."""
+    loi = []
+    co = {n: q for n, q in de2.items() if n in tb and q["dai"] > 0}
+    ty = {n: q["dai"] / tb[n] for n, q in co.items()}
+    trong = lambda a, b: not cau or not (b < cau[0] or a > cau[1])
+    for n in sorted(ty):
+        if ty[n] > NGUONG_TUNG_CAU and trong(n, n):
+            loi.append((n, n, f"đoạn dài {co[n]['dai']} chữ Hàn = {ty[n]:.2f} × trung bình đề thật ({tb[n]:.0f}); tối đa {NGUONG_TUNG_CAU:.2f} ×, nên bám trung bình"))
+    if len(ty) >= MIN_GOP_DOAN:
+        r = sum(ty.values()) / len(ty)
+        if r > nguong_gop(len(ty)) and trong(min(ty), max(ty)):
+            loi.append((min(ty), max(ty), f"độ dài đoạn gộp {len(ty)} câu = {r:.2f} × trung bình đề thật, tối đa {nguong_gop(len(ty)):.2f} "
+                        f"(đề thật 0,92–1,10): rút ngắn các đoạn dài nhất, bảng ở design-guide/pbt/topik1-doc-doan.md"))
+    if all(n in de2 and len(de2[n]["pa"]) == 4 for n in VI_TRI_TRONG) and trong(49, 69):
+        dem = Counter(loai_cho_trong(de2[n]["pa"]) for n in VI_TRI_TRONG)
+        sai = [f"{k} {dem.get(k, 0)} (đề thật {lo}–{hi})" for k, (lo, hi) in CO_CAU_TRONG.items() if not lo <= dem.get(k, 0) <= hi]
+        if sai:
+            loi.append((49, 69, "cơ cấu 8 chỗ trống ㉠ lệch đề thật: " + "; ".join(sai) + ". Đề thật: cụm 4–7, vĩ tố 0–4, liên từ 0–1"))
+    return loi
+
+
+def ghi_chu_doan(de2, cau=None):
+    """Không chặn: 8 chỗ ㉠ không có liên từ nào (đề thật có đúng 1 liên từ ở 7/8 kỳ; đề mình 0078–0087 chỉ 1/10 đề)."""
+    if all(n in de2 and len(de2[n]["pa"]) == 4 for n in VI_TRI_TRONG) and (not cau or not (69 < cau[0] or 49 > cau[1])):
+        if not any(loai_cho_trong(de2[n]["pa"]) == "liên từ" for n in VI_TRI_TRONG):
+            return [(49, "8 chỗ trống ㉠ không có chỗ nào là liên từ; đề thật có đúng 1 liên từ ở 7/8 kỳ (riêng kỳ 96 không có), nên cân nhắc đổi một chỗ")]
+    return []
+
+
 def van_ban(q, voi_stem=True):
     stem = BLANK.sub(" ", q["stem"]) if voi_stem else ""
     return stem + " " + " ".join(q["pa"].values())
@@ -241,6 +337,9 @@ def main():
         cau = (b[0], b[-1])
     de, ds = doc_de(os.path.join(root, a.ma_de, "de-nhap.md")), N1.doc_danh_sach()
     loi, notes = kiem(de, ds, cau), ghi_chu(de, ds, cau)
+    de2 = doc_de_dai(os.path.join(root, a.ma_de, "de-nhap.md"))
+    loi += kiem_doan(de2, doc_bang_doan(), cau)
+    notes += ghi_chu_doan(de2, cau)
     sua = "Sửa theo khuôn đề thật ở design-guide/pbt/topik1-doc.md và bảng C của topik1-nghe-dap-an.md."
     if a.json:
         print(json.dumps([dict(ma_muc="D11", cau=x, muc="CHẶN", mo_ta=(f"câu {x}–{y}: " if x != y else "") + s, sua=sua) for x, y, s in loi]

@@ -280,15 +280,18 @@ def doc_long():
     L.append("- **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 물음에 답하십시오. Câu đầu: ㉠에 들어갈 말로 가장 알맞은 것을 고르십시오. Câu sau: 윗글의 내용과 같은 것을 고르십시오. (Riêng 51–52: câu sau là 무엇에 대한 내용인지 맞는 것을 고르십시오; 69–70: 윗글의 내용으로 알 수 있는 것을 고르십시오.)")
     L.append("- **Bắt buộc:** đúng **một** chỗ trống ㉠ trong đoạn; câu sau có 4 phương án là mệnh đề; loại văn bản (tùy bút hay văn giải thích) và điểm theo bảng dưới (cố định).")
     L.append("- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**")
-    L.append("  - **Loại chỗ trống ㉠:** chọn ngẫu nhiên cho từng chỗ trong ba loại: (a) liên từ (그래서/그러나/그리고/그러면), (b) cùng một gốc từ với 4 vĩ tố nối khác nhau (먹지만/먹거나/먹는 데/먹으면), (c) cụm vị ngữ hoặc cụm từ có nội dung khác nhau. Không cố định loại theo số câu.")
+    L.append("  - **Loại chỗ trống ㉠:** ba loại: (a) liên từ (그래서/그러나/그리고/그러면), (b) cùng một gốc từ với 4 vĩ tố nối khác nhau (먹지만/먹거나/먹는 데/먹으면), (c) cụm vị ngữ hoặc cụm từ có nội dung khác nhau. Vị trí từng loại rút ngẫu nhiên, nhưng **cơ cấu 8 chỗ phải đúng đề thật (8 kỳ): cụm 4–7, vĩ tố 0–4, liên từ 0–1** (đề thật có đúng 1 liên từ ở 7/8 kỳ; chi tiết `topik1-doc-doan.md`, máy kiểm D11 CHẶN khi lệch).")
+    L.append("  - **Độ dài đoạn:** bám trung bình theo từng câu của bảng trong `topik1-doc-doan.md` (đề thật 8 kỳ; lệch không quá khoảng ±10% mỗi câu); máy kiểm CHẶN khi một câu dài hơn 1,30 × trung bình hoặc khi trung bình tỉ lệ gộp vượt 1,12. Đề mình trước đây dài hơn đề thật ở mọi vị trí (+13% đến +42%).")
     L.append("  - Chủ đề, nhân vật, thì, mạch triển khai (nguyên nhân, so sánh, kể chuyện, giải thích); vị trí chỗ trống trong đoạn; kiểu câu chi tiết (xem họ C). Mỗi nhóm trong 8 nhóm dùng một chủ đề khác nhau.")
     L.append("- **Họ phương án nhiễu áp dụng:** F (chỗ trống), C (câu chi tiết), B (câu chủ đề của 52), D hoặc C (câu 70 hỏi điều có thể biết).")
     L.append("")
-    L.append("| Câu | Loại văn bản (cố định) | Điểm (cố định) | Nội dung (chữ) | Số câu trong đoạn | Từ ngoài trần tối đa | Khoảng chia độ dài |")
-    L.append("|---|---|---|---|---|---|---|")
+    L.append("| Câu | Loại văn bản (cố định) | Điểm (cố định) | Nội dung (chữ) | Số câu trong đoạn | Từ ngoài trần tối đa |")
+    L.append("|---|---|---|---|---|---|")
     for a, b, kind in LONG:
         rows = by_g[("doc", f"{a}-{b}")]
-        L.append(f"| {a}–{b} | {kind} | {pts(a, b)} | {rng(rows, 'body_chars')} | {rng(rows, 'sents')} | {hi_max(rows)} | {tiers(rows) or '–'} |")
+        L.append(f"| {a}–{b} | {kind} | {pts(a, b)} | {rng(rows, 'body_chars')} | {rng(rows, 'sents')} | {hi_max(rows)} |")
+    L.append("")
+    L.append("Không còn \"khoảng chia độ dài\" (ngắn/vừa/dài) cho các nhóm này từ PBT-T1-0088: độ khó không tăng bằng độ dài đoạn, vì đề thật rất ổn định về độ dài (xem `topik1-doc-doan.md`).")
     L.append("")
     L.append("- **Đòn bẩy độ khó:** độ dài đoạn; loại chỗ trống (liên từ nối hai câu rõ quan hệ là dễ, cụm vị ngữ phải hợp với hai câu liền kề là khó); câu chi tiết lặp lại một câu (dễ) hay diễn đạt lại (khó); câu 70 yêu cầu suy luận.")
     L.append("")
@@ -341,7 +344,7 @@ def main():
           "2. Trong một đề, mỗi chiến lược chiếm tối đa 35% số nhiễu của họ (khi họ có từ 9 nhiễu trở lên). Hai câu liền kề cùng họ không dùng cùng tổ hợp chiến lược.",
           "3. **Vị trí đáp án đúng** ngẫu nhiên, đạt phân bố ở mục 6; không gắn một kiểu nhiễu với một vị trí.",
           "4. Độ dài và khung ngữ pháp của đáp án đúng không khác hệ thống với nhiễu; đáp án đúng không luôn là phương án dài nhất hoặc ngắn nhất.",
-          "5. **Loại chỗ trống** (liên từ, vĩ tố, cụm) chọn ngẫu nhiên; trong 8 nhóm đoạn dài của phần Đọc có ít nhất 2 loại khác nhau và mỗi loại không quá 4 chỗ.",
+          "5. **Loại chỗ trống** (liên từ, vĩ tố, cụm) chọn ngẫu nhiên; trong 8 nhóm đoạn dài của phần Đọc có ít nhất 2 loại khác nhau và mỗi loại không quá 4 chỗ. **Ngoại lệ TOPIK I từ PBT-T1-0088 (2026-12-23):** cơ cấu theo đề thật 8 kỳ (cụm 4–7, vĩ tố 0–4, liên từ 0–1), xem `topik1-doc-doan.md`.",
           "6. **Chủ đề và bối cảnh** không trùng giữa các nhóm trong đề (mục 2); được phép lặp với các đề khác. Nghe 30 câu dùng ít nhất 6 bối cảnh khác nhau.",
           "7. **Độ giống giữa hai đề:** tỉ lệ câu cùng ý với một câu của đề khác (cùng tình huống, cùng thông tin cần nghe hoặc đọc và cùng đáp án đúng, dù diễn đạt khác) không quá 20% so với bất kỳ đề nào trong sổ đề. Lặp chủ đề hoặc bối cảnh không tính là giống; nội dung câu hỏi và đáp án phải khác. **Ngoại lệ TOPIK I Nghe câu 1–14 và Đọc câu 31–39 (từ PBT-T1-0088, người dùng duyệt 2026-12-18):** đề thật lặp đáp án qua các kỳ (은행, 서점, 고향, 나라, 아주...), nên được dùng lại đáp án (Nghe 5–14 và Đọc 31–33 lấy từ danh sách `topik1-nghe-dap-an.md`); chỉ tính trùng khi lời thoại hoặc đoạn văn gần như y hệt.",
           "8. **Độ khó:** bậc từng câu rút ngẫu nhiên theo phân bố cố định của đề (bảng khung câu ở bước 3), không gắn một bậc với một số câu cố định giữa các đề.", ""]

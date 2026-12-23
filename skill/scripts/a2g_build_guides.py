@@ -451,7 +451,7 @@ def main():
           "2. Trong một đề, mỗi chiến lược chiếm tối đa 35% số nhiễu của họ (khi họ có từ 9 nhiễu trở lên). Hai câu liền kề cùng họ không dùng cùng tổ hợp chiến lược.",
           "3. **Vị trí đáp án đúng** ngẫu nhiên, đạt phân bố ở mục 7; không gắn một kiểu nhiễu với một vị trí.",
           "4. Độ dài và khung ngữ pháp của đáp án đúng không khác hệ thống với nhiễu; đáp án đúng không luôn là phương án dài nhất hoặc ngắn nhất.",
-          "5. **Loại chỗ trống** (liên từ, vĩ tố, cụm) chọn ngẫu nhiên; trong các nhóm điền chỗ trống của một phần Đọc có ít nhất 2 loại khác nhau và mỗi loại không quá 40% số chỗ trống.",
+          "5. **Loại chỗ trống** (liên từ, vĩ tố, cụm) chọn ngẫu nhiên; trong các nhóm điền chỗ trống của một phần Đọc có ít nhất 2 loại khác nhau và mỗi loại không quá 40% số chỗ trống. **Ngoại lệ TOPIK I từ PBT-T1-0088 (2026-12-23):** 8 chỗ ㉠ của phần Đọc theo cơ cấu đề thật 8 kỳ (cụm 4–7, vĩ tố 0–4, liên từ 0–1), xem `topik1-doc-doan.md`.",
           "6. **Chủ đề và bối cảnh** không trùng giữa các nhóm trong đề (mục 2); được phép lặp với các đề khác. Nghe TOPIK I dùng ít nhất 6 bối cảnh khác nhau; Nghe TOPIK II dùng ít nhất 8 chủ đề khác nhau.",
           "7. **Độ giống giữa hai đề:** tỉ lệ câu cùng ý với một câu của đề khác (cùng tình huống, cùng thông tin cần nghe hoặc đọc và cùng đáp án đúng, dù diễn đạt khác) không quá 20% so với bất kỳ đề nào trong sổ đề. Lặp chủ đề hoặc bối cảnh không tính là giống; nội dung câu hỏi và đáp án phải khác. **Ngoại lệ TOPIK I Nghe câu 1–14 và Đọc câu 31–39 (từ PBT-T1-0088, người dùng duyệt 2026-12-18):** đề thật lặp đáp án qua các kỳ (은행, 서점, 고향, 나라, 아주...), nên được dùng lại đáp án (Nghe 5–14 và Đọc 31–33 lấy từ danh sách `topik1-nghe-dap-an.md`); chỉ tính trùng khi lời thoại hoặc đoạn văn gần như y hệt.",
           "8. **Độ khó:** bậc từng câu rút ngẫu nhiên theo phân bố cố định của đề (bảng khung câu ở bước 3), không gắn một bậc với một số câu cố định giữa các đề.",
@@ -491,7 +491,7 @@ def main():
     D = [f"# Design-guide TOPIK I PBT: Đọc (câu 31–70)", "",
          "Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Câu lệnh theo hướng dẫn câu lệnh NIIED hiện hành.", "",
          "Độ dài tính bằng số chữ Hàn của đoạn và câu hỏi (không tính phương án); nhóm hai câu dùng chung một đoạn thì đoạn tính cho cả hai câu. Quy tắc chung ở `chung.md`.", "",
-         "**Khuôn đề thật câu 31–48 (áp từ PBT-T1-0088, người dùng duyệt 2026-12-18):** câu 31–33 lấy phạm trù từ bảng C của `topik1-nghe-dap-an.md`; câu 34–39 theo cơ cấu loại chỗ trống cố định và đáp án từ quyển 1; số từ khác nhau từ quyển 2 trở đi (chỉ từ có trong kho, đếm mỗi từ một lần) gộp câu 31–48 tối đa 10% (đề thật 5–8%, đề mình trước đây 12–24%). Script `skill/scripts/b5_check_doc_t1.py` (mục D11) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.", ""]
+         "**Khuôn đề thật câu 31–70 (áp từ PBT-T1-0088; câu 31–48 duyệt 2026-12-18, câu 49–70 duyệt 2026-12-23):** câu 31–33 lấy phạm trù từ bảng C của `topik1-nghe-dap-an.md`; câu 34–39 theo cơ cấu loại chỗ trống cố định và đáp án từ quyển 1; số từ khác nhau từ quyển 2 trở đi (chỉ từ có trong kho, đếm mỗi từ một lần) gộp câu 31–48 tối đa 10% (đề thật 5–8%, đề mình trước đây 12–24%); độ dài đoạn câu 49–70 và cơ cấu chỗ trống ㉠ theo `topik1-doc-doan.md`. Script `skill/scripts/b5_check_doc_t1.py` (mục D11) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.", ""]
     for (a, b), sp in t1.DOC.items():
         D += t1.section(a, b, sp, "doc")
     D += t1.doc_long()
