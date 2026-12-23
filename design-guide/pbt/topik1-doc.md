@@ -48,7 +48,7 @@ Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standa
 - **Câu lệnh chuẩn (giữ nguyên):** 다음을 읽고 내용이 같은 것을 고르십시오.
 - **Đo (cố định):** Đọc đoạn văn tả ngắn, nắm chi tiết; dạng câu: Chọn nội dung khớp.
 - **Điểm (cố định):** 3, 2, 3.
-- **Bắt buộc của dạng câu:** Đoạn **3 câu** về một việc trong ngày của người viết hoặc người thân; 4 phương án là mệnh đề; đúng một phương án khớp. Ngữ pháp quyển 1 là chính (-려고, -아서, -고 싶다, -지만); không dùng -다가, -기 때문에, định ngữ quá khứ dài (쓰다 남은, 제가 번 돈). Phương án câu 43–48 dài trung bình tối đa 15,0 chữ Hàn (đề thật 13,2, cao nhất 14,5).
+- **Bắt buộc của dạng câu:** Đoạn **3 câu** về một việc trong ngày của người viết hoặc người thân; 4 phương án là mệnh đề; đúng một phương án khớp. Ngữ pháp quyển 1 là chính (-려고, -아서, -고 싶다, -지만); không dùng -다가, -기 때문에, định ngữ quá khứ dài (쓰다 남은, 제가 번 돈). Phương án câu 43–48 dài trung bình tối đa 15,5 chữ Hàn (đề thật 8 kỳ: 12,2–14,5).
 - **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**
   - Nhân vật (저, gia đình, bạn bè), thì (quá khứ, hiện tại, dự định) tùy chọn; ba câu của nhóm dùng ba chủ đề khác nhau.
 - **Giới hạn:** nội dung 41–56 chữ Hàn, 3 câu; mỗi phương án trung bình 11–15.8 chữ; tối đa 1 từ ngoài trần cấp 2 mỗi câu. Khoảng chia độ dài: ngắn ≤ 46 chữ; vừa 46–51; dài ≥ 51.

@@ -115,7 +115,11 @@ class TestKhuonDoc(unittest.TestCase):
         self.assertFalse([x for x in loi if (x[0], x[1]) == (31, 48)], loi)
 
     def test_phuong_an_43_48_qua_dai(self):
-        dai = ["저는 어제 친구와 같이 영화를 봤습니다.", "친구는 어제 저와 함께 집에 갔습니다.", "저는 어제 책을 읽고 집에 갔습니다.", "영화가 아주 재미없어서 일찍 갔습니다."]
+        # trung bình 18,3 chữ Hàn, vượt ngưỡng 15,5 (nâng từ 15,0 ngày 2026-12-23)
+        dai = ["저는 어제 친구와 같이 영화를 보고 저녁을 먹었습니다.", "친구는 어제 저와 함께 집에 갔지만 책은 읽지 않았습니다.", "저는 어제 책을 읽고 일찍 집에 돌아갔습니다.", "영화가 아주 재미없어서 일찍 집에 갔습니다."]
+        self.assertGreater(sum(len(N1.hg(x)) for x in dai) / 4, D.PHUONG_AN_43_48_TB + 1)
+        ngan = ["저는 영화를 봤습니다.", "친구는 집에 갔습니다.", "저는 책을 읽었습니다.", "영화가 재미없었습니다."]
+        self.assertEqual([x for x in kiem(de_nhap({n: (DAT[n][0], DAT[n][1], ngan) for n in range(43, 49)})) if (x[0], x[1]) == (43, 48)], [])
         loi = kiem(de_nhap({n: (DAT[n][0], DAT[n][1], dai) for n in range(43, 49)}))
         self.assertTrue(any((a, b) == (43, 48) and "phương án" in s for a, b, s in loi), loi)
 

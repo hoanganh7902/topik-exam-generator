@@ -200,7 +200,7 @@ DOC = {
    levers=["Số mục tương tự cần đối chiếu (ít dễ hơn nhiều)."]),
  (43, 45): dict(title="Đoạn 3 câu: chọn nội dung khớp", cmd="다음을 읽고 내용이 같은 것을 고르십시오.", fam="C",
    fixed=["Đoạn **3 câu** về một việc trong ngày của người viết hoặc người thân; 4 phương án là mệnh đề; đúng một phương án khớp.",
-          "Ngữ pháp quyển 1 là chính (-려고, -아서, -고 싶다, -지만); không dùng -다가, -기 때문에, định ngữ quá khứ dài (쓰다 남은, 제가 번 돈). Phương án câu 43–48 dài trung bình tối đa 15,0 chữ Hàn (đề thật 13,2, cao nhất 14,5)."],
+          "Ngữ pháp quyển 1 là chính (-려고, -아서, -고 싶다, -지만); không dùng -다가, -기 때문에, định ngữ quá khứ dài (쓰다 남은, 제가 번 돈). Phương án câu 43–48 dài trung bình tối đa 15,5 chữ Hàn (đề thật 8 kỳ: 12,2–14,5)."],
    flex=["Nhân vật (저, gia đình, bạn bè), thì (quá khứ, hiện tại, dự định) tùy chọn; ba câu của nhóm dùng ba chủ đề khác nhau."],
    levers=["Phương án đúng lặp lại một câu (dễ) hay diễn đạt lại, kết hợp hai câu (khó).", "Độ dài đoạn."]),
  (46, 48): dict(title="Đoạn 3 câu: chọn ý chính của người viết", cmd="다음을 읽고 중심 내용을 고르십시오.", fam="D",

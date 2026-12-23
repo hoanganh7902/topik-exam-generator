@@ -19,7 +19,7 @@ Kiểm (mọi lỗi là CHẶN; nhóm chưa viết đủ thì chưa kiểm các 
               Từ ngoài kho không tính ở đây (B1/B3 báo riêng). Hiệu chuẩn trên 4 kỳ và kiểm chứng ngoài mẫu trên kỳ 91, 96 (2026-12-23):
               đề thật 31–33: 0–8,0%; 34–39: 5,0–5,6%; gộp (gồm phương án 40–42): 5,3–7,3% ở 4 kỳ hiệu chuẩn, 1,9–5,9% ở kỳ 91 và 96
               (hai kỳ này chỉ có 12 câu đủ dữ liệu OCR); đề mình 0078–0087: gộp 11,8–24,2%.
-  câu 43–48 : độ dài trung bình phương án ≤ 15,0 chữ Hàn (đề thật: TB 13,2, cao nhất 14,5 ở kỳ 52; đề mình 14,2–17,3).
+  câu 43–48 : độ dài trung bình phương án ≤ 15,5 chữ Hàn (đề thật 8 kỳ: 12,2–14,5, cao nhất ở kỳ 52; đề mình 14,2–17,3; biên 1,0 trên kỳ cao nhất).
 Mã thoát: 0 đạt hoặc không áp dụng, 1 có lỗi.
 """
 import argparse, csv, json, os, re, sys
@@ -32,7 +32,7 @@ import b5_check_nghe_t1 as N1  # noqa: E402
 
 KHO = os.path.join(ROOT, "vocab", "vocab_final.tsv")
 NGUONG_31_33, NGUONG_34_39, NGUONG_GOP = 12.0, 8.0, 10.0
-PHUONG_AN_43_48_TB = 15.0
+PHUONG_AN_43_48_TB = 15.5      # nâng từ 15,0 (người dùng chốt 2026-12-23): kỳ 52 (14,5) sát mép 15,0 khi tính ngưỡng bỏ-một-kỳ
 CO_CAU = {"trợ từ": 1, "danh từ": 1, "phó từ": 1, "tính từ": 1, "động từ": 2}
 PHO_TU_PHU = {"처음", "먼저", "아까", "제일", "모두", "함께", "같이", "다시", "아직", "벌써", "가끔", "별로", "아마"}   # kiwi gắn NNG
 NUM = "①②③④"
@@ -219,7 +219,7 @@ def kiem(de, ds, cau=None):
     if co(43, 48) and trong(43, 48):
         tb = sum(sum(len(N1.hg(x)) for x in de[n]["pa"].values()) / max(len(de[n]["pa"]), 1) for n in range(43, 49)) / 6
         if tb > PHUONG_AN_43_48_TB:
-            loi.append((43, 48, f"phương án câu 43–48 dài trung bình {tb:.1f} chữ Hàn, tối đa {PHUONG_AN_43_48_TB} (đề thật 13,2, cao nhất 14,5): rút gọn phương án"))
+            loi.append((43, 48, f"phương án câu 43–48 dài trung bình {tb:.1f} chữ Hàn, tối đa {PHUONG_AN_43_48_TB} (đề thật 12,2–14,5): rút gọn phương án"))
     return loi
 
 
