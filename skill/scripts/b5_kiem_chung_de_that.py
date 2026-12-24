@@ -359,6 +359,70 @@ def on_dinh(goc, kys, n_minh):
               + (f" | đề mình {min(mv):.1f}–{max(mv):.1f}, bị chặn {sum(x > NGUONG_HIEN_TAI[k] for x in mv)}/{len(mv)}" if mv else ""))
 
 
+def loi_thoai_that(goc):
+    """{kỳ: {câu: số chữ Hàn lời thoại}} cho 11 đoạn lời thoại Nghe 17–29 của 8 kỳ thật: 4 kỳ hiệu chuẩn (topik1_items.jsonl) và các kỳ có dữ liệu
+    chép tay (<Ky>.json cho 22–24 và 29, <Ky>-bosung.json cho 17–21, 25, 27). Cùng định nghĩa chữ với N1.chu_loi_thoai."""
+    out = collections.defaultdict(dict)
+    p = os.path.join(ROOT, "standard", "pbt", "_work", "topik1_items.jsonl")
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as fh:
+            for l in fh:
+                r = json.loads(l)
+                if r["q"] in N1.DOAN_NGHE:
+                    txt = r["passage"] if r["passage"].strip() else r["stem"]
+                    lt = [("", t) for t in re.split(r"(?:남자|여자)\s*:", txt)[1:]] or [("", txt)]
+                    out[r["ky"]][r["q"]] = N1.chu_loi_thoai(lt)
+    for ky in KY_MAC_DINH:
+        d, b = NM.doc_json(goc, ky) if os.path.exists(NM.duong_dan(goc, ky)) else None, NM.doc_bosung(goc, ky)
+        if not d or not b:
+            continue
+        for q in N1.DOAN_NGHE:
+            nguon = d["nghe"] if q in (22, 23, 24, 29) else b["nghe"]
+            out[ky][q] = N1.chu_loi_thoai([tuple(x) for x in nguon[str(q)]["luot"]])
+    return out
+
+
+def bang_loi_thoai(goc):
+    R = loi_thoai_that(goc)
+    rows = []
+    for q in N1.DOAN_NGHE:
+        v = [R[k][q] for k in sorted(R) if q in R[k]]
+        if len(v) >= 6:
+            rows.append((q, sum(v) / len(v), min(v), max(v), len(v)))
+    return rows, sorted(R), R
+
+
+def on_dinh_loi_thoai(goc, n_minh):
+    """Bỏ lần lượt từng kỳ thật: trần/sàn tính từ 7 kỳ còn lại có chặn nhầm kỳ bị bỏ không; trần tổng; số đề mình bị chặn."""
+    rows, kys, R = bang_loi_thoai(goc)
+    full = [k for k in kys if all(q in R[k] for q in N1.DOAN_NGHE)]
+    if len(full) < 4:
+        print("\nĐỘ ỔN ĐỊNH LUẬT ĐỘ DÀI LỜI THOẠI NGHE 17–29: chưa đủ kỳ có dữ liệu")
+        return
+    vuot = thap = 0
+    for k in full:
+        for q in N1.DOAN_NGHE:
+            o = [R[x][q] for x in full if x != k]
+            vuot += R[k][q] > max(o) * N1.HE_SO_TRAN
+            thap += R[k][q] < min(o) * N1.HE_SO_SAN
+    tong = {k: sum(R[k][q] for q in N1.DOAN_NGHE) for k in full}
+    tong_loo = [tong[k] > max(v for x, v in tong.items() if x != k) * 1.10 for k in full]
+    bang = N1.doc_bang_loi_thoai()
+    minh = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "exams", "pbt", "PBT-T1-*", "de-nhap.md")))[-n_minh:]:
+        de = N1.doc_de(f)
+        if all(q in de and de[q]["luot"] for q in N1.DOAN_NGHE):
+            minh[f.split(os.sep)[-2][-4:]] = de
+    chan = sum(1 for de in minh.values() if N1.kiem_loi_thoai(de, bang))
+    print(f"\nĐỘ ỔN ĐỊNH LUẬT ĐỘ DÀI LỜI THOẠI NGHE 17–29 ({len(full)} kỳ thật, 11 đoạn, trần ×{N1.HE_SO_TRAN}, sàn ×{N1.HE_SO_SAN}, trần tổng {N1.TONG_TRAN}):")
+    print(f"  bỏ một kỳ: số đoạn kỳ thật vượt trần của 7 kỳ còn lại {vuot}/{len(full) * 11}; thấp hơn sàn {thap}/{len(full) * 11}")
+    print(f"  tổng 11 đoạn: thật {min(tong.values())}–{max(tong.values())} (trung bình {sum(tong.values()) / len(tong):.0f}); bỏ một kỳ rồi cho phép +10%: kỳ thật vượt {sum(tong_loo)}/{len(full)}")
+    if minh:
+        t = [sum(N1.chu_loi_thoai(de[q]["luot"]) for q in N1.DOAN_NGHE) for de in minh.values()]
+        print(f"  đề mình: tổng {min(t)}–{max(t)} (trung bình {sum(t) / len(t):.0f}); bị chặn {chan}/{len(minh)}; đoạn vượt trần "
+              f"{sum(len([x for x in N1.kiem_loi_thoai(de, bang) if 'trần' in x[1] and 'tổng' not in x[1]]) for de in minh.values())}/{11 * len(minh)}")
+
+
 def on_dinh_doan(goc, n_minh):
     """Độ ổn định của luật độ dài đoạn Đọc 49–70 (D11): tỉ lệ độ dài / trung bình của 7 kỳ còn lại, gộp 20 vị trí; so với đề của mình."""
     R = doan_that(goc)
@@ -386,10 +450,17 @@ def main():
     ap.add_argument("--ky", default=",".join(KY_MAC_DINH))
     ap.add_argument("--goc", default=GOC, help="thư mục chứa Ky_NN/Loi_thoai_*.txt và De_nghe_doc_*.txt")
     ap.add_argument("--so-sanh", action="store_true")
+    ap.add_argument("--bang-loi-thoai", action="store_true", help="in bảng độ dài lời thoại Nghe 17–29 của 8 kỳ thật (dán vào design-guide/pbt/topik1-nghe-loi-thoai.md)")
     ap.add_argument("--bang-doan", action="store_true", help="in bảng độ dài trung bình đoạn Đọc 49–70 theo vị trí (dán vào design-guide/pbt/topik1-doc-doan.md)")
     ap.add_argument("--on-dinh", action="store_true", help="kiểm tra độ ổn định của ngưỡng D11 bằng cách bỏ lần lượt từng kỳ")
     ap.add_argument("--de-minh", type=int, default=10)
     a = ap.parse_args()
+    if a.bang_loi_thoai:
+        rows, kys_, _ = bang_loi_thoai(a.goc)
+        print(f"| Câu | TB thật ({len(kys_)} kỳ: {', '.join(k[-2:] for k in kys_)}) | Nhỏ nhất | Lớn nhất |\n|---|---|---|---|")
+        for q, tb, lo, hi, n in rows:
+            print(f"| {q} | {tb:.1f} | {lo} | {hi} |")
+        return 0
     if a.bang_doan:
         rows, kys_ = bang_doan(a.goc)
         print(f"| Câu | TB thật ({len(kys_)} kỳ: {', '.join(k[-2:] for k in kys_)}) | Nhỏ nhất | Lớn nhất |\n|---|---|---|---|")
@@ -427,6 +498,7 @@ def main():
     if a.on_dinh:
         on_dinh(a.goc, kys, a.de_minh)
         on_dinh_doan(a.goc, a.de_minh)
+        on_dinh_loi_thoai(a.goc, a.de_minh)
     print("\n" + ("KẾT LUẬN: có %d lỗi CHẶN trên đề thật chưa dùng để hiệu chuẩn: chỉnh luật hoặc bảng." % tong if tong else
                   "KẾT LUẬN: không có lỗi CHẶN trên đề thật (ngoài nhiễu OCR)."))
     return 1 if tong else 0

@@ -233,7 +233,7 @@ def fam_line(fam):
     return ", ".join(f"{f} ({FAM[f][0]})" for f in fam.split("+"))
 
 
-def limits(rows, nghe, img):
+def limits(rows, nghe, img, bo_bac=False):
     if img:
         s = "nội dung là hình hoặc biểu mẫu (không tính chữ)"
     else:
@@ -245,8 +245,21 @@ def limits(rows, nghe, img):
     s += f"; mỗi phương án trung bình {rng(rows, 'opt_chars')} chữ"
     hi = hi_max(rows)
     s += "; không có từ ngoài trần cấp 2" if hi == 0 else f"; tối đa {hi} từ ngoài trần cấp 2 mỗi câu"
-    t = None if img else tiers(rows)
+    t = None if (img or bo_bac) else tiers(rows)
     return s + (f". Khoảng chia độ dài: {t}" if t else "") + "."
+
+
+def gioi_han_loi_thoai(a, b):
+    """(sàn thấp nhất, trần cao nhất) chữ Hàn của lời thoại nhóm Nghe T1 17–30 theo bảng 8 kỳ thật `design-guide/pbt/topik1-nghe-loi-thoai.md`
+    (2026-12-24; áp từ PBT-T1-0088); None nếu không phải nhóm đó hoặc chưa có bảng. Khoảng cũ dựng từ body_chars (gồm cả câu hỏi) lệch với cách máy
+    kiểm đếm (chỉ lời thoại): cận dưới 117 ở câu 25 trong khi đề thật chỉ 106–119, nên chặn nhầm 38/112 câu của đề thật."""
+    if not 17 <= a <= 30:
+        return None
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import b5_check_nghe_t1 as N1
+    bang = N1.doc_bang_loi_thoai(str(ROOT / "design-guide" / "pbt" / "topik1-nghe-loi-thoai.md"))
+    ts = [N1.tran_san(bang, q) for q in range(a, b + 1) if q in bang]
+    return (min(x[0] for x in ts), max(x[1] for x in ts)) if ts else None
 
 
 def section(a, b, spec, part):
@@ -266,7 +279,11 @@ def section(a, b, spec, part):
     L.append("- **Bắt buộc của dạng câu:** " + " ".join(spec["fixed"]))
     L.append("- **Linh hoạt, chọn ngẫu nhiên và đa dạng hóa:**")
     L += [f"  - {x}" for x in spec["flex"]]
-    L.append(f"- **Giới hạn:** {limits(rows, nghe, img)}")
+    lt = gioi_han_loi_thoai(a, b) if nghe else None
+    gh = limits(rows, nghe, img, bo_bac=bool(lt))      # nhóm Nghe 17–30: bỏ bậc dài/ngắn (độ dài bám bảng đề thật, không tăng theo mức khó)
+    if lt:
+        gh = re.sub(r"nội dung \d+[–-]\d+ chữ Hàn", f"nội dung {lt[0]}–{lt[1]} chữ Hàn (lời thoại, không tính nhãn và chú thích; từng câu và tổng ở `topik1-nghe-loi-thoai.md`)", gh, count=1)
+    L.append(f"- **Giới hạn:** {gh}")
     L.append(f"- **Họ phương án nhiễu áp dụng:** {fam_line(spec['fam'])}. Rút chiến lược theo quy tắc ở `chung.md`, không gắn với số câu.")
     L.append("- **Đòn bẩy độ khó (chọn bậc cho từng câu theo phân bố của đề):** " + " ".join(spec["levers"]))
     L.append("")

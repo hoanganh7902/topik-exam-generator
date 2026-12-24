@@ -183,7 +183,7 @@ Cấu trúc bộ tệp:
 
 - Có đủ số tệp (TOPIK I: 31, TOPIK II: 51).
 - Đúng định dạng và thông số ở mục 1.8.
-- Tổng thời lượng chênh không quá khoảng 2 phút so với thời gian làm bài (TOPIK I: 40 đến 42 phút). TOPIK II: chấp nhận khoảng 50 đến 62 phút (đề thật 62,0 phút); với chuẩn âm thanh mới (rate −15%, nghỉ 11/10 giây, từ PBT-T2-0089) ước lượng khoảng 61–62 phút. TOPIK I: đề thật 39,8 phút; với chuẩn mới (rate −35%) ước lượng khoảng 43–45 phút vì lời thoại câu 21–24 và 29 của mình dài hơn đề thật 10–20%; không có chuẩn thời lượng bắt buộc cho T1.
+- Tổng thời lượng chênh không quá khoảng 2 phút so với thời gian làm bài (TOPIK I: 40 đến 42 phút). TOPIK II: chấp nhận khoảng 50 đến 62 phút (đề thật 62,0 phút); với chuẩn âm thanh mới (rate −15%, nghỉ 11/10 giây, từ PBT-T2-0089) ước lượng khoảng 61–62 phút. TOPIK I: đề thật 39,8 phút; với chuẩn mới (rate −35%) ước lượng khoảng 45 phút nếu lời thoại giữ độ dài cũ (dài hơn đề thật 2–39% ở câu 17–30); từ 2026-12-24 luật độ dài lời thoại (`design-guide/pbt/topik1-nghe-loi-thoai.md`) đưa tổng lời thoại về mức đề thật, ước tính còn khoảng 41–42 phút (tiết kiệm khoảng 3,4 phút = 200 chữ × 2 lần đọc × 0,5 giây/chữ ở −35%; ước tính, chưa đo trên đề thật của mình); không có chuẩn thời lượng bắt buộc cho T1.
 - Nghe lại các từ khó phát âm.
 - **Ghi chú đo TOPIK II (2026-12-03, PBT-T2-0001):** rate −20%/−35% ở mục 1.3 cho tổng thời lượng ước 67–70 phút với đề có tổng chữ Nghe nằm trong khoảng đề thật, vượt chuẩn 60–62 phút; chưa rõ do rate hay độ dài nội dung (mới tổng hợp thử 7 tệp, xem `skill/evals/evals-topik2.md` mục 5). **Cập nhật 2026-12-23:** đã chọn rate −15% cho T2 cùng nghỉ đáp án 11/10 giây (mục 1.3, 1.5), ước lượng 61–62 phút.
 

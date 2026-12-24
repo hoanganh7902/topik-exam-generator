@@ -21,6 +21,9 @@ Kiểm (CHẶN, trừ khi ghi GHI CHÚ):
   dùng từ ngoài bảng (kiểm chứng 8 kỳ: bảng bỏ sót trung bình 4 phương án mỗi kỳ mới, 7,7%, chủ yếu là nhiễu).
   câu 22–24: không dùng 어떨까요, 관련, 스스로.
   câu 29–30: lời thoại có tối đa 3 con số (giờ, tuổi, ngày, giá...).
+  câu 17–29 : ĐỘ DÀI LỜI THOẠI (2026-12-24, người dùng duyệt): mỗi đoạn (17–25, 27, 29; 26/28/30 dùng chung đoạn của câu đứng trước) có số chữ Hàn
+              (không tính nhãn 남자/여자 và chú thích trong ngoặc) trong [sàn, trần] của bảng 8 kỳ thật ở design-guide/pbt/topik1-nghe-loi-thoai.md
+              (trần = lớn nhất × 1,15; sàn = nhỏ nhất × 0,70); khi đủ 11 đoạn, tổng không quá 1200 (đề thật 914–1184, đề mình trước đây 1158–1282).
 Mã thoát: 0 đạt hoặc không áp dụng, 1 có lỗi CHẶN (GHI CHÚ không làm đổi mã thoát).
 Kiểm chứng ngoài mẫu (2026-12-23, kỳ 83, 91, 96 chưa dùng để hiệu chuẩn): skill/scripts/b5_kiem_chung_de_that.py.
 """
@@ -37,6 +40,9 @@ CAM_22_24 = ("어떨까요", "관련", "스스로")   # "-는 게 좋겠-" có �
 TRO_TU = ("에서", "하고", "으로", "이랑", "이", "가", "을", "를", "은", "는", "에", "도", "로", "와", "과", "의")
 SO = re.compile(r"(?<![가-힣])(\d+|한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|스무|첫째|둘째|셋째|넷째|"
                 r"[일이삼사오육칠팔구십백천만]{1,6})\s?(시간|시|살|분|원|명|개|월|일|주일|주|층|번|장|권|잔|병|달|년|째|인분|마리|송이|켤레|벌|대)(?![가-힣]*다)")
+LOI_THOAI = os.path.join(ROOT, "design-guide", "pbt", "topik1-nghe-loi-thoai.md")
+HE_SO_TRAN, HE_SO_SAN, TONG_TRAN = 1.15, 0.70, 1200       # trần từng đoạn, sàn từng đoạn (0,85 chặn nhầm 3/88 khi bỏ một kỳ, 0,70 thì 0/88), trần tổng 11 đoạn (đề thật 8 kỳ: 914–1184)
+DOAN_NGHE = (17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 29)    # 11 đoạn lời thoại khác nhau của Nghe 17–30
 SO_LOAI = ("이 시간", "한 번", "한번", "이번", "저번", "지난번")   # không phải con số (이번 = lần này bị tính nhầm 이 + 번; kiểm chứng kỳ 83, 96)
 
 
@@ -47,6 +53,33 @@ def ap_dung(ma):
 
 def hg(s):
     return re.sub(r"[^가-힣]", "", s or "")
+
+
+def chu_loi_thoai(luot):
+    """Số chữ Hàn của một đoạn lời thoại: bỏ nhãn người nói (đã tách khỏi luot) và chú thích trong ngoặc như (전화 목소리), (딩동댕).
+    Cùng định nghĩa dùng để dựng bảng đề thật (b5_kiem_chung_de_that.py --bang-loi-thoai)."""
+    return sum(len(re.findall(r"[가-힣]", re.sub(r"\([^)]*\)", "", t))) for _, t in luot)
+
+
+def doc_bang_loi_thoai(p=LOI_THOAI):
+    """{câu: (trung bình, nhỏ nhất, lớn nhất)} đọc từ bảng markdown (| 17 | 49.0 | 35 | 65 |); {} nếu chưa có tệp."""
+    if not os.path.exists(p):
+        return {}
+    out = {}
+    with open(p, encoding="utf-8") as fh:
+        for l in fh:
+            m = re.match(r"\|\s*(\d+)\s*\|\s*([\d.]+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|", l)
+            if m and 17 <= int(m.group(1)) <= 30:
+                out[int(m.group(1))] = (float(m.group(2)), int(m.group(3)), int(m.group(4)))
+    return out
+
+
+def tran_san(bang, n):
+    """(sàn, trần) chữ Hàn của đoạn lời thoại câu n theo bảng; None nếu bảng không có câu đó."""
+    if n not in bang:
+        return None
+    _, lo, hi = bang[n]
+    return int(lo * HE_SO_SAN), int(hi * HE_SO_TRAN)
 
 
 def bo_dap(s):
@@ -107,19 +140,24 @@ def doc_de(p):
     if "<!-- BẮT ĐẦU TỰ SINH -->" in t:
         t = t[:t.index("<!-- BẮT ĐẦU TỰ SINH -->")]
     out = {}
+    # Khối [VOICE | câu a–b] gắn cho MỌI câu từ a đến b, dù nằm trong thân câu a hay ngay dưới tiêu đề "## Nhóm" trước câu đầu nhóm (đề 0081–0086
+    # đặt ở dưới tiêu đề nhóm; bộ đọc cũ chỉ tìm trong thân từng câu nên bỏ sót câu 25, 27, 29 và luật "câu 29 tối đa 3 con số" không chạy, 2026-12-24)
+    voice = {}
+    for vm in re.finditer(r"\[VOICE \| câu (\d+)(?:\s*[–-]\s*(\d+))?[^\]]*\]\n(.*?)\n```", t, re.S):
+        lt = []
+        for l in vm.group(3).splitlines():
+            mm = re.match(r"\s*(남자|여자)\s*:\s*(.*)", l)
+            if mm:
+                lt.append((mm.group(1), mm.group(2).strip()))
+        for n in range(int(vm.group(1)), int(vm.group(2) or vm.group(1)) + 1):
+            voice[n] = lt
     for m in re.finditer(r"^### câu (\d+)\s*\(([^)]*)\)\s*\n(.*?)(?=^##|\Z)", t, re.S | re.M):
         n = int(m.group(1))
         if n > 30:
             continue
         da = re.search(r"đáp án\s*([①②③④])", m.group(2))
         body = m.group(3)
-        luot = []
-        v = re.search(r"\[VOICE \| câu \d+[^\]]*\]\n(.*?)\n```", body, re.S)
-        if v:
-            for l in v.group(1).splitlines():
-                mm = re.match(r"\s*(남자|여자)\s*:\s*(.*)", l)
-                if mm:
-                    luot.append((mm.group(1), mm.group(2).strip()))
+        luot = list(voice.get(n, []))
         rest = re.sub(r"```.*?```", "", body, flags=re.S)
         rest = re.split(r"\n(?:Nhiễu|Giải thích|Đáp án)\s*:", rest)[0]
         i = rest.find("①")
@@ -129,6 +167,32 @@ def doc_de(p):
                 pa[NUM.index(k) + 1] = " ".join(val.split())
         out[n] = dict(dap=NUM.index(da.group(1)) + 1 if da else None, luot=luot, pa=pa)
     return out
+
+
+def kiem_loi_thoai(de, bang, cau=None):
+    """Độ dài lời thoại Nghe 17–29 (CHẶN). Trả [(câu, mô tả)]. Bảng rỗng (chưa có tệp) thì không kiểm."""
+    loi, dai = [], {}
+    for n in DOAN_NGHE:
+        q = de.get(n)
+        ts = tran_san(bang, n)
+        if not q or not q["luot"] or not ts:
+            continue
+        L = chu_loi_thoai(q["luot"])
+        dai[n] = L
+        if cau and not cau[0] <= n <= cau[1]:
+            continue
+        tb, lo, hi = bang[n]
+        if L > ts[1]:
+            loi.append((n, f"lời thoại dài {L} chữ Hàn, trần {ts[1]} (đề thật 8 kỳ: {lo}–{hi}, trung bình {tb:.0f}); rút gọn, nên bám trung bình"))
+        elif L < ts[0]:
+            loi.append((n, f"lời thoại chỉ {L} chữ Hàn, sàn {ts[0]} (đề thật 8 kỳ: {lo}–{hi}, trung bình {tb:.0f})"))
+    if all(n in dai for n in DOAN_NGHE) and (not cau or (cau[0] <= DOAN_NGHE[0] and cau[1] >= DOAN_NGHE[-1])):
+        tong = sum(dai.values())
+        if tong > TONG_TRAN:
+            tb = sum(bang[n][0] for n in DOAN_NGHE)
+            loi.append((17, f"tổng lời thoại 11 đoạn câu 17–29 = {tong} chữ Hàn, trần {TONG_TRAN} (đề thật 8 kỳ: 914–1184, trung bình {tb:.0f}); "
+                            f"rút ngắn các đoạn đang vượt trung bình của bảng ở design-guide/pbt/topik1-nghe-loi-thoai.md"))
+    return loi
 
 
 def lap_danh_tu(hoi, pa):
@@ -246,6 +310,7 @@ def main():
         cau = (b[0], b[-1])
     de, ds = doc_de(p), doc_danh_sach()
     loi, notes = kiem(de, ds, cau), ghi_chu(de, ds, cau)
+    loi += kiem_loi_thoai(de, doc_bang_loi_thoai(), cau)
     sua = "Sửa theo khuôn đề thật ở design-guide/pbt/topik1-nghe.md và danh sách topik1-nghe-dap-an.md."
     if a.json:
         print(json.dumps([dict(ma_muc="D10", cau=n, muc="CHẶN", mo_ta=s, sua=sua) for n, s in loi]

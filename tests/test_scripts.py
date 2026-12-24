@@ -909,7 +909,8 @@ class TestBuildFrame(unittest.TestCase):
         # mọi câu trong cùng nhóm chung có cùng mục tiêu độ dài
         for g in {r["nhom_chung"] for r in rows if r["nhom_chung"]}:
             self.assertEqual(len({r["do_dai_muc_tieu"] for r in rows if r["nhom_chung"] == g}), 1, g)
-        self.assertGreater(dem, 30)  # nhiều nhóm có khoảng chia, gồm cả bảng nhóm 49–70
+        # còn các nhóm có bậc độ dài: Nghe 5–6, 11–14, 15–16; Đọc 31–48, 57–60. Nghe 17–30 (2026-12-24) và Đọc 49–56, 61–70 (2026-12-23) đã bỏ bậc
+        self.assertGreater(dem, 10)
 
     def test_nhom_bang_49_70_cung_co_muc_tieu(self):
         rows = {int(r["so_cau"]): r for r in self.build()}

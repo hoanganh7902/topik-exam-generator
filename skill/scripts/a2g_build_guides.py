@@ -484,7 +484,7 @@ def main():
     N = t1_hdr = [f"# Design-guide TOPIK I PBT: Nghe (câu 1–30)", "",
                   "Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Câu lệnh theo hướng dẫn câu lệnh NIIED hiện hành.", "",
                   "Lời thoại viết dạng `여자 :` / `남자 :` (hoặc `가 :` / `나 :` ở <보기>); lượt trả lời cần chọn để trống bằng `____`. Độ dài tính bằng số chữ Hàn của lời thoại. Quy tắc chung ở `chung.md`.", "",
-                  "**Khuôn đề thật (áp từ PBT-T1-0088, người dùng duyệt 2026-12-18):** câu 1–14 cố định dạng theo đề thật; đáp án câu 5–14 lấy từ `topik1-nghe-dap-an.md`. Script `skill/scripts/b5_check_nghe_t1.py` (mục D10) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.", ""]
+                  "**Khuôn đề thật (áp từ PBT-T1-0088, người dùng duyệt 2026-12-18):** câu 1–14 cố định dạng theo đề thật; đáp án câu 5–14 lấy từ `topik1-nghe-dap-an.md`. Độ dài lời thoại câu 17–29 (từng đoạn và tổng) theo bảng 8 kỳ thật ở `topik1-nghe-loi-thoai.md` (từ 2026-12-24). Script `skill/scripts/b5_check_nghe_t1.py` (mục D10) kiểm và CHẶN khi lệch. Đề trước PBT-T1-0088 giữ quy tắc cũ.", ""]
     for (a, b), sp in t1.NGHE.items():
         N += t1.section(a, b, sp, "nghe")
     (OUT / "topik1-nghe.md").write_text("\n".join(N), encoding="utf-8")

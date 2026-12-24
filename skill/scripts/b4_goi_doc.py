@@ -138,6 +138,8 @@ def danh_sach_nguon(ma, phan, thu_muc_de, root=ROOT):
     if m.group(1) == "PBT-T1":
         # danh sách đáp án chuẩn: Nghe 5–14 (D10) và Đọc 31–33 (D11), người dùng duyệt 2026-12-18; tệp chưa có thì bỏ qua
         ra.append(("design-guide/pbt/topik1-nghe-dap-an.md", root / "design-guide/pbt/topik1-nghe-dap-an.md", False, "tep"))
+        if phan == "nghe":     # độ dài lời thoại Nghe 17–29 (D10, 2026-12-24)
+            ra.append(("design-guide/pbt/topik1-nghe-loi-thoai.md", root / "design-guide/pbt/topik1-nghe-loi-thoai.md", False, "tep"))
         if phan == "doc":      # độ dài đoạn Đọc 49–70 và cơ cấu chỗ trống ㉠ (D11, 2026-12-23)
             ra.append(("design-guide/pbt/topik1-doc-doan.md", root / "design-guide/pbt/topik1-doc-doan.md", False, "tep"))
     ra.append(("standard/media-standard.md", root / "standard/media-standard.md", True, "tep"))

@@ -28,6 +28,9 @@ HAN = re.compile(r"[가-힣]")
 KEEP = {"NNG", "NP", "VV", "VA", "VX", "MAG", "MM", "XR"}  # bỏ NNB (것, 때문, 년...): danh từ phụ thuộc, không tính
 
 
+LEGACY_NGHE_17_30 = {(17, 21): (49, 101), (22, 24): (65, 129), (25, 26): (117, 141), (27, 28): (135, 196), (29, 30): (171, 230)}
+
+
 def han_len(s):
     return len(HAN.findall(s))
 
@@ -246,6 +249,11 @@ def main():
         if not cau:
             sys.exit(f"Không thấy câu nào trong khoảng {a.cau} của de-nhap.md")
     lim = load_limits(loai)
+    if loai == "T1" and not N1.ap_dung(a.ma_de):
+        # Đề trước PBT-T1-0088 giữ khoảng độ dài lời thoại cũ của Nghe 17–30 (guide nay dùng bảng 8 kỳ thật, 2026-12-24)
+        for k, (lo, hi) in LEGACY_NGHE_17_30.items():
+            if k in lim:
+                lim[k]["min"], lim[k]["max"] = lo, hi
     loi, ghi = layout_errors(text, lo_hi), []
 
     t2 = loai == "T2"
