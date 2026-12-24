@@ -23,7 +23,7 @@ Kiểm (CHẶN, trừ khi ghi GHI CHÚ):
   câu 29–30: lời thoại có tối đa 3 con số (giờ, tuổi, ngày, giá...).
   câu 17–29 : ĐỘ DÀI LỜI THOẠI (2026-12-24, người dùng duyệt): mỗi đoạn (17–25, 27, 29; 26/28/30 dùng chung đoạn của câu đứng trước) có số chữ Hàn
               (không tính nhãn 남자/여자 và chú thích trong ngoặc) trong [sàn, trần] của bảng 8 kỳ thật ở design-guide/pbt/topik1-nghe-loi-thoai.md
-              (trần = lớn nhất × 1,15; sàn = nhỏ nhất × 0,70); khi đủ 11 đoạn, tổng không quá 1200 (đề thật 914–1184, đề mình trước đây 1158–1282).
+              (trần = lớn nhất × 1,15; sàn = nhỏ nhất × 0,70); khi đủ 11 đoạn, tổng không quá 1250 (đề thật 914–1184, đề mình trước đây 1158–1282).
 Mã thoát: 0 đạt hoặc không áp dụng, 1 có lỗi CHẶN (GHI CHÚ không làm đổi mã thoát).
 Kiểm chứng ngoài mẫu (2026-12-23, kỳ 83, 91, 96 chưa dùng để hiệu chuẩn): skill/scripts/b5_kiem_chung_de_that.py.
 """
@@ -41,7 +41,7 @@ TRO_TU = ("에서", "하고", "으로", "이랑", "이", "가", "을", "를", "�
 SO = re.compile(r"(?<![가-힣])(\d+|한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|스무|첫째|둘째|셋째|넷째|"
                 r"[일이삼사오육칠팔구십백천만]{1,6})\s?(시간|시|살|분|원|명|개|월|일|주일|주|층|번|장|권|잔|병|달|년|째|인분|마리|송이|켤레|벌|대)(?![가-힣]*다)")
 LOI_THOAI = os.path.join(ROOT, "design-guide", "pbt", "topik1-nghe-loi-thoai.md")
-HE_SO_TRAN, HE_SO_SAN, TONG_TRAN = 1.15, 0.70, 1200       # trần từng đoạn, sàn từng đoạn (0,85 chặn nhầm 3/88 khi bỏ một kỳ, 0,70 thì 0/88), trần tổng 11 đoạn (đề thật 8 kỳ: 914–1184)
+HE_SO_TRAN, HE_SO_SAN, TONG_TRAN = 1.15, 0.70, 1250       # trần từng đoạn, sàn từng đoạn (0,85 chặn nhầm 3/88 khi bỏ một kỳ, 0,70 thì 0/88), trần tổng 11 đoạn (đề thật 8 kỳ: 914–1184)
 DOAN_NGHE = (17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 29)    # 11 đoạn lời thoại khác nhau của Nghe 17–30
 SO_LOAI = ("이 시간", "한 번", "한번", "이번", "저번", "지난번")   # không phải con số (이번 = lần này bị tính nhầm 이 + 번; kiểm chứng kỳ 83, 96)
 

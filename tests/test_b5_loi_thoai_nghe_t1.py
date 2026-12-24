@@ -97,7 +97,7 @@ class TestKiemLoiThoai(unittest.TestCase):
         self.assertTrue(any(n == 27 and "sàn" in s for n, s in loi), loi)
 
     def test_tong_vuot_tran_bi_chan_du_tung_doan_hop_le(self):
-        d = {q: C.tran_san(BANG, q)[1] for q in C.DOAN_NGHE}           # mọi đoạn đúng trần: tổng chắc chắn vượt 1200
+        d = {q: C.tran_san(BANG, q)[1] for q in C.DOAN_NGHE}           # mọi đoạn đúng trần: tổng chắc chắn vượt 1250
         loi = C.kiem_loi_thoai(doc(de_nhap(d)), BANG)
         self.assertTrue(any("tổng" in s for _, s in loi), loi)
         self.assertGreater(sum(d.values()), C.TONG_TRAN)

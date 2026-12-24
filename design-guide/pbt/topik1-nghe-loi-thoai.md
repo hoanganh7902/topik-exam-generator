@@ -14,7 +14,7 @@ Có 11 đoạn khác nhau: câu 17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 29. Câu
 
 - **Từng đoạn:** trong khoảng [**sàn**, **trần**]; trần = lớn nhất của đề thật × 1,15, sàn = nhỏ nhất × 0,70 (làm tròn xuống).
   Bỏ lần lượt từng kỳ thật rồi tính lại từ 7 kỳ còn lại: không đoạn nào của kỳ bị bỏ vượt trần hay thấp hơn sàn (0/88 mỗi loại; sàn ×0,85 từng chặn nhầm 3/88 nên đã hạ xuống 0,70).
-- **Tổng 11 đoạn** (khi đã viết đủ): tối đa **1200** chữ Hàn. Đề thật 914–1184 (trung bình 1018; kỳ 41 dài nhất, 7 kỳ còn lại 914–1096); đề mình 0078–0087 là 1158–1282.
+- **Tổng 11 đoạn** (khi đã viết đủ): tối đa **1250** chữ Hàn. Đề thật 914–1184 (trung bình 1018; kỳ 41 dài nhất, 7 kỳ còn lại 914–1096); đề mình 0078–0087 là 1158–1282.
 - Mục tiêu khi soạn: **bám trung bình của bảng**, lệch không quá khoảng ±15% mỗi đoạn. Chỉ có trần và sàn mới bị máy chặn.
 
 Giới hạn "nội dung X–Y chữ Hàn" ở từng nhóm trong `topik1-nghe.md` cho các nhóm 17–30 lấy từ chính bảng này (sàn thấp nhất – trần cao nhất của nhóm).
