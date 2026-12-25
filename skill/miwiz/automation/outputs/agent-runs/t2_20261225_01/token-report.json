@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "report_type": "token_usage",
+  "run_id": "t2_20261225_01",
+  "generated_at": "2026-12-25T09:32:27+07:00",
+  "usage_access": "unavailable",
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "cache_write_input_tokens": null,
+    "output_tokens": null,
+    "reasoning_output_tokens": null,
+    "total_tokens": null,
+    "cost": null
+  },
+  "events": [
+    {
+      "id": "agent-task:PBT-T2-0090:soan:nghe-a",
+      "at": "2026-12-25T09:32:07+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "nghe-a",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-task:PBT-T2-0090:soan:nghe-b",
+      "at": "2026-12-25T09:32:07+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "nghe-b",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-task:PBT-T2-0090:soan:viet",
+      "at": "2026-12-25T09:32:07+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "viet",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-task:PBT-T2-0090:soan:doc-a",
+      "at": "2026-12-25T09:32:07+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "doc-a",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-task:PBT-T2-0090:soan:doc-b",
+      "at": "2026-12-25T09:32:07+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "doc-b",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0090:soan:nghe-a",
+      "at": "2026-12-25T09:32:16+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "nghe-a",
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0090:soan:nghe-b",
+      "at": "2026-12-25T09:32:16+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "nghe-b",
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0090:soan:viet",
+      "at": "2026-12-25T09:32:16+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "viet",
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0090:soan:doc-a",
+      "at": "2026-12-25T09:32:16+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "doc-a",
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0090:soan:doc-b",
+      "at": "2026-12-25T09:32:16+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0090",
+      "role": "soan",
+      "part": "doc-b",
+      "status": "validated"
+    },
+    {
+      "id": "agent-task:PBT-T2-0091:soan:nghe-a",
+      "at": "2026-12-25T09:32:26+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "nghe-a",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-task:PBT-T2-0091:soan:nghe-b",
+      "at": "2026-12-25T09:32:26+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "nghe-b",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-task:PBT-T2-0091:soan:viet",
+      "at": "2026-12-25T09:32:26+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "viet",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-task:PBT-T2-0091:soan:doc-a",
+      "at": "2026-12-25T09:32:26+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "doc-a",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-task:PBT-T2-0091:soan:doc-b",
+      "at": "2026-12-25T09:32:27+0700",
+      "action": "agent-task",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "doc-b",
+      "status": "prepared"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0091:soan:nghe-a",
+      "at": "2026-12-25T09:32:27+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "nghe-a",
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0091:soan:nghe-b",
+      "at": "2026-12-25T09:32:27+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "nghe-b",
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0091:soan:viet",
+      "at": "2026-12-25T09:32:27+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "viet",
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0091:soan:doc-a",
+      "at": "2026-12-25T09:32:27+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "doc-a",
+      "status": "validated"
+    },
+    {
+      "id": "agent-dispatch:PBT-T2-0091:soan:doc-b",
+      "at": "2026-12-25T09:32:27+0700",
+      "action": "agent-dispatch",
+      "exam": "PBT-T2-0091",
+      "role": "soan",
+      "part": "doc-b",
+      "status": "validated"
+    }
+  ],
+  "non_token_metrics": {
+    "agent_requests": 20,
+    "json_files_scanned": 14,
+    "bytes_scanned": 16850,
+    "current_files": [
+      "plan.json",
+      "tasks/PBT-T2-0091-soan-nghe-a.json",
+      "tasks/PBT-T2-0091-soan-nghe-b.json",
+      "tasks/PBT-T2-0091-soan-viet.json",
+      "tasks/PBT-T2-0091-soan-doc-a.json",
+      "tasks/PBT-T2-0091-soan-doc-b.json"
+    ],
+    "rules_changed": false
+  },
+  "usage_sources": [],
+  "missing": "Host chưa cung cấp usage token; không suy đoán."
+}

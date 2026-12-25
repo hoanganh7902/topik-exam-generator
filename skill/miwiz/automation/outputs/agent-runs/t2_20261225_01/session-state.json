@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "run_id": "t2_20261225_01",
+  "created_at": "2026-12-25T09:29:16+07:00",
+  "updated_at": "2026-12-25T09:32:27+07:00",
+  "profile": "codex",
+  "phase": "agent-dispatch-soan",
+  "exams": {
+    "PBT-T2-0090": {
+      "status": "pending",
+      "phase": "bootstrap"
+    },
+    "PBT-T2-0091": {
+      "status": "pending",
+      "phase": "bootstrap"
+    }
+  },
+  "context_cache": {
+    "summary": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_20261225_01/context-cache/rules-summary.md",
+    "hashes": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/t2_20261225_01/context-cache/rules-hashes.json",
+    "rules_changed": false
+  },
+  "current_files": [
+    "plan.json",
+    "tasks/PBT-T2-0091-soan-nghe-a.json",
+    "tasks/PBT-T2-0091-soan-nghe-b.json",
+    "tasks/PBT-T2-0091-soan-viet.json",
+    "tasks/PBT-T2-0091-soan-doc-a.json",
+    "tasks/PBT-T2-0091-soan-doc-b.json"
+  ],
+  "last_error": null,
+  "history": [
+    {
+      "at": "2026-12-25T09:32:07+07:00",
+      "from": "bootstrap",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-25T09:32:16+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-25T09:32:26+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-25T09:32:27+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    }
+  ]
+}
