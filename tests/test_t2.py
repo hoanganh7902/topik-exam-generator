@@ -99,6 +99,71 @@ class TestT2Num(unittest.TestCase):
             self.assertEqual(k[55]["_so_that"], 1)
 
 
+class TestDifficultyT2(unittest.TestCase):
+    def test_tien_trinh_va_bat_bien_qua_100_seed(self):
+        import random
+        import b2_build_frame as g
+        for seed in range(100):
+            rows = g.add_random_tier("2", g.rows_for("2"), random.Random(seed))
+            self.assertEqual(g.check("2", rows), [])
+            self.assertEqual(g.check_random("2", rows), [])
+            for sk in ("Nghe", "Đọc"):
+                part = [r for r in rows if r[1] == sk]
+                self.assertTrue(all(r[8] in ("dễ", "vừa") for r in part[:12]))
+                self.assertTrue(all(r[8] in ("vừa", "khó") for r in part[36:]))
+            self.assertTrue(all(not r[8] and not r[10] for r in rows if r[1] == "Viết"))
+        for sk in ("Nghe", "Đọc"):
+            bad = [r[:] for r in rows]
+            next(r for r in bad if r[1] == sk and r[0] == 1)[8] = "khó"
+            self.assertTrue(g.check_random("2", bad))
+            bad = [r[:] for r in rows]
+            next(r for r in bad if r[1] == sk and r[0] == 50)[8] = "dễ"
+            self.assertTrue(g.check_random("2", bad))
+
+    def test_cli_keep_from_doc_so_phang_va_nghe_doc_khong_lan(self):
+        import b2_build_frame as g
+        with tempfile.TemporaryDirectory() as tmp:
+            first = os.path.join(tmp, "cu.tsv")
+            second = os.path.join(tmp, "moi.tsv")
+            cmd = [sys.executable, os.path.join(SCRIPTS, "b2_build_frame.py"), "2"]
+            subprocess.run(cmd + ["--seed", "123", "--out", first], check=True, capture_output=True)
+            with open(first, encoding="utf-8") as f:
+                rows = list(csv.DictReader(f, delimiter="\t"))
+            self.assertEqual([int(r["so_cau"]) for r in rows if r["ky_nang"] == "Đọc"], list(range(55, 105)))
+            # Giả lập khung cũ khác dải mới và khác đáp án giữa hai kỹ năng.
+            rows[0]["muc_kho"] = "khó"
+            next(r for r in rows if r["so_cau"] == "55")["muc_kho"] = "vừa"
+            with open(first, "w", encoding="utf-8", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
+                writer.writeheader()
+                writer.writerows(rows)
+            subprocess.run(cmd + ["--seed", "999", "--keep-from", first, "--out", second], check=True, capture_output=True)
+            self.assertEqual(g.read_keep(first), g.read_keep(second))
+            with open(second, encoding="utf-8") as f:
+                rebuilt = list(csv.DictReader(f, delimiter="\t"))
+            self.assertEqual([(r["so_cau"], r["so_cau_de"], r["diem"], r["nhom_dang"]) for r in rows],
+                             [(r["so_cau"], r["so_cau_de"], r["diem"], r["nhom_dang"]) for r in rebuilt])
+
+    def test_doan_chung_khong_bi_ep_tat_ca_dai(self):
+        import random
+        import b2_build_frame as g
+        levels = set()
+        for seed in range(40):
+            rows = g.add_random_tier("2", g.rows_for("2"), random.Random(seed))
+            for sk in ("Nghe", "Đọc"):
+                group = [r for r in rows if r[1] == sk and r[0] >= (49 if sk == "Nghe" else 48)]
+                self.assertEqual(len({r[8] for r in group}), 1)
+                self.assertEqual(len({r[11] for r in group}), 1)
+                levels.add(group[0][8])
+        self.assertEqual(levels, {"vừa", "khó"})
+
+    def test_cung_seed_cung_khung(self):
+        import random
+        import b2_build_frame as g
+        self.assertEqual(g.add_random_tier("2", g.rows_for("2"), random.Random(123)),
+                         g.add_random_tier("2", g.rows_for("2"), random.Random(123)))
+
+
 class TestParseT2(unittest.TestCase):
     def test_parse_cau_khoa_rieng_nghe_doc(self):
         cau = S.parse_cau(DE.replace("{MAU53}", "x"), "T2")

@@ -25,6 +25,21 @@ KINH_NGU = {"계시다": ("계시", "계세", "계십", "계셨", "계셔"), "�
 BO_QUA_TU = {"이다", "아니다", "있다", "없다", "하다", "되다"}  # từ chức năng đã nằm trong danh mục ngữ pháp 1급
 
 
+def ngoai_danh_muc():
+    """du-lieu/ngoai-danh-muc.tsv: từ \t trạng thái (duyet | de-xuat) \t lý do. Chỉ 'duyet' mới hết cảnh báo."""
+    out = {"duyet": {}, "de-xuat": {}}
+    p = os.path.join(HERE, "du-lieu", "ngoai-danh-muc.tsv")
+    if os.path.exists(p):
+        for line in open(p, encoding="utf-8"):
+            c = line.rstrip("\n").split("\t")
+            if len(c) >= 3 and not line.startswith("#") and c[1] in out:
+                out[c[1]][c[0]] = c[2]
+    return out
+
+
+NGOAI = ngoai_danh_muc()
+
+
 def nikl_levels():
     lv = {}
     for line in open(os.path.join(HERE, "du-lieu", "nikl-tu-vung-cap.tsv"), encoding="utf-8"):
@@ -69,7 +84,13 @@ def chu_han_vi_du(spec):
     sach = []
     for s in out:
         s = re.sub(r"<[^>]+>", " ", s).replace("&lt;", "<").replace("&gt;", ">")
-        if "고르십시오" in s or "쓰십시오" in s or "Nguồn:" in s:
+        if "고르십시오" in s or "쓰십시오" in s or "답하십시오" in s or "Nguồn:" in s:
+            continue
+        # phương án chỉ là một trợ từ, vĩ tố ngắn (을, 에서, 처럼): không phải từ nội dung
+        if re.fullmatch(r"\s*[①-④]?\s*[가-힣]{1,2}\s*", s):
+            continue
+        # ô giải thích chứa ký hiệu ngữ pháp (-을, -으시-) hoặc khung mẫu (○○, …): không phải câu ví dụ
+        if re.search(r"(?<![가-힣0-9])-[가-힣]", s) or "○" in s or "…" in s:
             continue
         # ký hiệu ngữ pháp (-아/어요, 이 / 가 아니에요, 이에요 / 예요): không phải câu ví dụ
         if s.strip().startswith(("-", "~")) or re.fullmatch(r"[가-힣 ]{1,6}( ?/ ?[가-힣 ]{1,8})+( \+ .*)?", s.strip()):
@@ -115,7 +136,7 @@ def kiem(path, kiwi, lv):
         loi.append(f"tran_tu_vung={tran} không hợp lệ (chỉ được từ {cap} đến {cap + 1})")
         tran = cap
     bang_txt = " ".join(x for b in k if b["loai"] == "bang" for d in b["dong"] for x in d)
-    vuot, la, tren = {}, {}, {}
+    vuot, la, tren, tt = {}, {}, {}, []
     for s in chu_han_vi_du(spec):
         # động từ kính ngữ Kiwi hay tách sai (계세요 → 계/NNG, 드세요 → 드세/VA): nhận theo cụm, rồi bỏ khỏi câu
         for goc, bo in KINH_NGU.items():
@@ -126,15 +147,22 @@ def kiem(path, kiwi, lv):
                 elif cap and n > cap:
                     vuot.setdefault(goc, (n, s.strip()[:40]))
             s = re.sub(r"(?<![가-힣])(" + "|".join(bo) + r")[가-힣]*", " ", s)
+        s = re.sub(r"\[[^\]]*\]", " ", s)              # phiên âm [업써요]
         # nhãn câu, nhãn chỗ trống của đề: (가)(나)(다)(라), ㉠㉡, ①②
         s = re.sub(r"\([가-하]\)|[㉠-㉣①-④]", " ", s)
         toks = kiwi.tokenize(s)
         for i, tok in enumerate(toks):
-            if tok.tag not in TAG_ND:
+            tag = tok.tag.split("-")[0]  # VV-I, VA-I (bất quy tắc) vẫn phải kiểm
+            if tag not in TAG_ND:
                 continue
-            w = tok.form + TAG_ND[tok.tag]
+            w = tok.form + TAG_ND[tag]
+            # gốc + 하 (따뜻/XR + 하/XSA) là một từ: 따뜻하다
+            if tag == "XR" and i + 1 < len(toks) and toks[i + 1].form == "하":
+                w = tok.form + "하다"
+                if w == "이러하다":
+                    continue  # 이러한: từ chỉ định, đã có trong ngữ pháp sơ cấp
             # danh từ + 님 (부모님, 선생님) là một mục từ riêng trong danh mục
-            if tok.tag == "NNG" and i + 1 < len(toks) and toks[i + 1].form == "님" and tok.form + "님" in lv:
+            if tag == "NNG" and i + 1 < len(toks) and toks[i + 1].form == "님" and tok.form + "님" in lv:
                 w = tok.form + "님"
             if w in BO_QUA_TU:
                 continue
@@ -150,12 +178,15 @@ def kiem(path, kiwi, lv):
         if goc not in bang_txt:
             loi.append(f"Từ trên cấp bài {w} ({n}급) phải có trong bảng từ vựng kèm nghĩa: «{s}»")
         else:
-            cb.append(f"Từ trên cấp bài (trong trần, đã giải nghĩa): {w} ({n}급)")
+            tt.append(f"{w} ({n}급)")
     for w, (n, s) in vuot.items():
         loi.append(f"Từ vượt cấp: {w} ({n}급) trong «{s}»")
     for w, s in la.items():
-        cb.append(f"Từ không có trong danh mục NIKL: {w} trong «{s}»")
-    return loi, cb
+        if w in NGOAI.get("duyet", {}):
+            continue
+        ly_do = NGOAI.get("de-xuat", {}).get(w)
+        cb.append(f"Từ không có trong danh mục NIKL: {w} trong «{s}»" + (f" [đề xuất cho phép: {ly_do}]" if ly_do else ""))
+    return loi, cb, tt
 
 
 def main():
@@ -166,9 +197,10 @@ def main():
     for p in sys.argv[1:]:
         if os.path.basename(p) == "da-dang.json":
             continue
-        loi, cb = kiem(p, kiwi, lv)
+        loi, cb, tt = kiem(p, kiwi, lv)
         tong += len(loi)
-        print(f"== {os.path.basename(p)}: {'ĐẠT' if not loi else 'CHẶN'} ({len(loi)} lỗi, {len(cb)} cảnh báo)")
+        print(f"== {os.path.basename(p)}: {'ĐẠT' if not loi else 'CHẶN'} ({len(loi)} lỗi, {len(cb)} cảnh báo)"
+              + (f" · từ trên cấp đã giải nghĩa: {', '.join(tt)}" if tt else ""))
         for x in loi: print("  LỖI", x)
         for x in cb: print("  CB ", x)
     sys.exit(1 if tong else 0)

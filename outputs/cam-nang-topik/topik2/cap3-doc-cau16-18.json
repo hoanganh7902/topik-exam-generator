@@ -1,0 +1,572 @@
+{
+ "hero": {
+  "ten_miwiz": "Điền nội dung (Đọc 16–18) · TOPIK II cấp 3",
+  "nhan": "CẨM NANG TOPIK II · CẤP 3 · ĐỌC",
+  "ten": "Câu 16–18: Điền nội dung vào chỗ trống",
+  "thong_ke": "<b>3 câu</b> · <b>6 điểm</b> · mỗi câu <b>một đoạn 3–5 câu</b> có một chỗ trống",
+  "tran_tu_vung": 4
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 3. Đọc bản đồ, học bảng từ nối quyết định chiều của chỗ trống, làm 3 câu mẫu (ba chức năng chỗ trống) rồi mới luyện đề."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng câu",
+     "Một đoạn 3–5 câu có một chỗ ( ). 4 phương án là cụm hoặc mệnh đề, đúng một cái hợp với cả đoạn"
+    ],
+    [
+     "Công thức 3 bước",
+     "Đọc câu trước và câu sau chỗ trống → xem từ nối, đuôi câu để biết chức năng → chọn cụm hợp với cả đoạn"
+    ],
+    [
+     "Chức năng chỗ trống",
+     "Nêu nguyên nhân (-기 때문이다) · đối lập (하지만, 그러나) · kết luận (그러므로, 이렇게 보면) · ví dụ (예를 들어)"
+    ],
+    [
+     "Bẫy phương án",
+     "Đúng một vế nhưng trái phần còn lại · từ có trong đoạn nhưng sai chỗ · sai quan hệ logic · đối nghĩa · khác nghĩa"
+    ],
+    [
+     "Luyện 15 phút",
+     "Che phương án, tự viết một cụm tiếng Việt cho chỗ trống, rồi mới so phương án"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 3"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 16–18: mỗi câu 2 điểm · cộng <b>6 điểm</b>"
+    ],
+    [
+     "Cấp 3 cần",
+     "120/300 tổng. Chia đều ba phần: Đọc khoảng 40/100, tức 20 câu đúng trên 50"
+    ],
+    [
+     "Vùng cần chắc",
+     "Câu 1–18 (văn bản ngắn), thêm vài câu 19–24. Câu 16–18 là nhóm cuối của vùng này và khó nhất trong vùng, vì phải hiểu cả đoạn. Cấp tính theo tổng điểm, bảng chia đều chỉ để ước lượng"
+    ],
+    [
+     "Chia giờ",
+     "Câu 1–18 (văn bản ngắn) khoảng 15 phút, tức chưa tới 1 phút một câu. Đây là gợi ý của Miwiz theo độ dài văn bản, không phải quy định"
+    ],
+    [
+     "Năng lực cần có",
+     "Đọc được bài đơn giản về chủ đề xã hội, văn hóa quen thuộc (cấp 3 của NIIED). Đoạn ở nhóm này có từ cấp 4, nên bài này giải nghĩa từ cấp 4 trong câu mẫu"
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn tô một phương án rồi đi tiếp, đánh dấu để quay lại nếu còn giờ."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "( )에 들어갈 말로 가장 알맞은 것을 고르십시오."
+    ],
+    [
+     "Văn bản",
+     "Một đoạn 3–5 câu, khoảng 93–136 chữ Hàn. Chủ đề khoa học thường thức, tâm lý, xã hội, văn hóa"
+    ],
+    [
+     "Phương án",
+     "4 cụm hoặc mệnh đề, mỗi phương án khoảng 7–17 chữ"
+    ],
+    [
+     "Từ vựng",
+     "53–78% từ nội dung là từ cấp 1–2, phần còn lại có từ cấp 3–4 và một ít từ cấp cao hơn"
+    ],
+    [
+     "Ba câu trong đề",
+     "Ba chức năng khác nhau: nguyên nhân, đối lập, ví dụ, kết luận. Chỗ trống có thể ở giữa đoạn hoặc trước kết luận"
+    ],
+    [
+     "Câu khó hơn ở đâu",
+     "Đoạn dài hơn. Chỗ trống cần cả đoạn, không chỉ câu liền kề. Các cụm nhiễu dùng lại từ của đoạn"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    30,
+    58
+   ],
+   "dong": [
+    [
+     "1",
+     "Câu chứa chỗ trống, câu trước và câu sau",
+     "Tìm từ nối và đuôi câu quanh ( ): -기 때문이다 → nguyên nhân; 하지만 → ý ngược câu trước; 이렇게 보면, 그러므로 → kết luận cả đoạn"
+    ],
+    [
+     "2",
+     "Cả đoạn",
+     "Viết nhanh ý chỗ trống bằng tiếng Việt trước khi nhìn phương án"
+    ],
+    [
+     "3",
+     "4 phương án",
+     "Chọn cụm khớp ý đã viết. Loại cụm đúng với một câu nhưng trái câu sau hoặc trái kết luận"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Câu sau chỗ trống hay là căn cứ:</b> ở câu mẫu 3, câu ngay sau ( ) nói giá giảm sau vài tháng. Chỗ trống phải nói về giá lúc mới ra, không nói về tính năng."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: từ nối và từ cấp 4 trong câu mẫu"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Cấp",
+    "Nghĩa",
+    "Cho biết gì"
+   ],
+   "rong": [
+    22,
+    10,
+    28,
+    40
+   ],
+   "dong": [
+    [
+     "<b>그러나 / 하지만</b>",
+     "2 / 1",
+     "nhưng",
+     "Chỗ trống sau nó ngược ý câu trước"
+    ],
+    [
+     "<b>반대로</b>",
+     "2",
+     "ngược lại",
+     "Câu sau nói trường hợp trái với câu trước"
+    ],
+    [
+     "<b>그러므로 / 따라서</b>",
+     "2 / 3",
+     "vì vậy, do đó",
+     "Kết luận, thường ở câu cuối"
+    ],
+    [
+     "<b>이렇게 보면</b>",
+     "2",
+     "xét như vậy thì",
+     "Kết luận rút ra từ các câu trước"
+    ],
+    [
+     "<b>예를 들어</b>",
+     "1",
+     "ví dụ",
+     "Chỗ trống sau nó là trường hợp cụ thể"
+    ],
+    [
+     "<b>왜냐하면</b>",
+     "2",
+     "bởi vì",
+     "Câu sau kết thúc bằng -기 때문이다"
+    ],
+    [
+     "<b>숨기다</b>",
+     "4",
+     "giấu",
+     "Từ trong câu mẫu 2"
+    ],
+    [
+     "<b>솔직하다</b>",
+     "4",
+     "thẳng thắn, thật thà",
+     "Từ trong câu mẫu 2"
+    ],
+    [
+     "<b>부끄러움</b>",
+     "4",
+     "sự xấu hổ",
+     "Từ trong phương án câu mẫu 2"
+    ],
+    [
+     "<b>해결</b>",
+     "3",
+     "giải quyết",
+     "해결하다: giải quyết vấn đề"
+    ],
+    [
+     "<b>기능</b>",
+     "3",
+     "chức năng, tính năng",
+     "Từ trong câu mẫu 3"
+    ],
+    [
+     "<b>내려가다</b>",
+     "2",
+     "đi xuống, giảm",
+     "값이 내려가다: giá giảm"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 3 cần đọc ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    16,
+    36,
+    28
+   ],
+   "dong": [
+    [
+     "<b>-기 때문이다</b> (2급, nhắc lại)",
+     "là vì",
+     "Dùng ở câu giải thích lý do của câu trước. Chỗ trống đứng trước nó phải là nguyên nhân, không phải kết quả",
+     "길이 막혔기 때문이다."
+    ],
+    [
+     "<b>-으려면</b> (3급)",
+     "muốn ... thì",
+     "Dùng khi nêu cách để đạt điều mong muốn, hay ở câu kết luận. Không dùng cho việc đã xảy ra",
+     "잘 자려면 커피를 줄여야 한다."
+    ],
+    [
+     "<b>-게 되다</b> (2급, nhắc lại)",
+     "rốt cuộc thành ra",
+     "Dùng khi nêu kết quả không do mình chủ ý. Không dùng cho việc tự quyết định",
+     "같은 실수를 다시 하게 된다."
+    ],
+    [
+     "<b>-다가</b> (3급)",
+     "rồi (mới)",
+     "Dùng khi làm việc trước một lúc rồi chuyển sang việc sau. Không dùng khi hai việc khác chủ ngữ",
+     "조금 기다렸다가 산다."
+    ],
+    [
+     "<b>-어지다</b> (3급)",
+     "trở nên",
+     "Dùng khi nói trạng thái thay đổi. Không dùng với động từ chỉ việc làm có chủ ý",
+     "머리가 맑아진다."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Đoạn nói",
+    "Phương án bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    22,
+    28,
+    22,
+    28
+   ],
+   "dong": [
+    [
+     "Đúng một vế, trái phần còn lại (F7)",
+     "Câu sau: giá giảm sau vài tháng, kết luận: nên chờ",
+     "<s style=\"color:#A32D2D\">오래 쓴 휴대 전화는 고장이 자주 난다</s>",
+     "Hợp với việc mua ngay nhưng trái kết luận \"chờ rồi mua\""
+    ],
+    [
+     "Từ có trong đoạn, sai chỗ (F5)",
+     "실수를 하면 부끄러워서 숨긴다",
+     "<s style=\"color:#A32D2D\">부끄러움을 느끼게 하는</s>",
+     "Lấy lại từ của câu đầu, nhưng câu cuối cần kết luận tích cực"
+    ],
+    [
+     "Sai quan hệ logic (F3)",
+     "하지만 ( )",
+     "<s style=\"color:#A32D2D\">새 제품은 기능이 더 좋다</s>",
+     "Sau 하지만 phải là ý ngược, phương án lặp lại ý câu trước"
+    ],
+    [
+     "Đối nghĩa (F6)",
+     "누워도 잠이 잘 오지 않는다",
+     "<s style=\"color:#A32D2D\">피곤을 더 느끼게 하기</s>",
+     "Mệt hơn thì dễ ngủ, ngược với việc không ngủ được"
+    ],
+    [
+     "Cùng loại, sai nghĩa (F1)",
+     "커피가 몇 시간 동안 ( ) 때문이다",
+     "<s style=\"color:#A32D2D\">몸을 따뜻하게 해 주기</s>",
+     "Đúng ngữ pháp nhưng không giải thích việc mất ngủ"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: chỗ trống nêu nguyên nhân"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "chu": "피곤할 때 커피를 마시면 잠이 깨고 머리가 맑아지는 것을 느낄 수 있다. 그런데 저녁 늦게 커피를 마시면 밤에 누워도 잠이 잘 오지 않는다. 커피가 몇 시간 동안 ( ) 때문이다. 그래서 밤에 잠을 잘 자려면 저녁에는 커피를 마시지 않는 것이 좋다.",
+   "pa": [
+    "① 몸을 따뜻하게 해 주기",
+    "② 우리 몸을 깨어 있게 하기",
+    "③ 피곤을 더 느끼게 하기",
+    "④ 머리를 맑게 해 주지 못하기"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Sau ( ) là <b>때문이다</b>: chỗ trống là lý do của câu trước <b>누워도 잠이 잘 오지 않는다</b> (nằm mà không ngủ được)"
+    ],
+    [
+     "2",
+     "Lý do mất ngủ: cà phê giữ cơ thể tỉnh trong vài giờ → ②. Khớp câu đầu <b>잠이 깨고</b>"
+    ],
+    [
+     "① sai",
+     "Đúng ngữ pháp nhưng không giải thích vì sao không ngủ được (cùng loại, sai nghĩa, F1)"
+    ],
+    [
+     "③ sai",
+     "Mệt hơn thì dễ ngủ, ngược với việc mất ngủ (đối nghĩa, F6)"
+    ],
+    [
+     "④ sai",
+     "Trái câu đầu: cà phê làm 머리가 맑아진다 (đúng một vế, trái phần còn lại, F7)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ②</b> 우리 몸을 깨어 있게 하기"
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: chỗ trống là kết luận cả đoạn"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "chu": "많은 사람들은 실수를 하면 부끄러워서 그 실수를 숨기려고 한다. 그러나 실수를 숨기면 실수의 이유를 생각해 볼 기회가 없어서 같은 실수를 다시 하게 된다. 반대로 자신의 실수를 솔직하게 말하는 사람은 주변 사람들의 도움을 받아 문제를 빨리 해결할 수 있다. 이렇게 보면 실수는 ( ) 기회가 될 수 있다.",
+   "pa": [
+    "① 다른 사람에게 숨겨야 하는",
+    "② 부끄러움을 느끼게 하는",
+    "③ 더 많은 것을 배울 수 있는",
+    "④ 다른 사람을 도와줄 수 있는"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "<b>이렇게 보면</b> ... <b>기회가 될 수 있다</b>: kết luận tích cực về lỗi sai, rút từ cả đoạn"
+    ],
+    [
+     "2",
+     "Giấu lỗi thì lặp lại lỗi; nói thật thì được giúp và giải quyết nhanh. Lỗi sai là cơ hội học thêm → ③"
+    ],
+    [
+     "① sai",
+     "Ngược lời khuyên của đoạn: nên nói thật, không nên giấu (đối nghĩa, F6)"
+    ],
+    [
+     "② sai",
+     "Lấy lại 부끄러워서 ở câu đầu, không phải cơ hội tốt (từ có trong đoạn, sai chỗ, F5)"
+    ],
+    [
+     "④ sai",
+     "Đoạn nói người xung quanh giúp mình, không nói mình giúp người khác (đúng một vế, trái phần còn lại, F7)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> 더 많은 것을 배울 수 있는"
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3: chỗ trống đối lập ở giữa đoạn"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "chu": "새 휴대 전화가 나오면 바로 사는 사람들이 있다. 새 제품은 기능이 더 좋고 디자인도 멋지기 때문이다. 하지만 ( ). 몇 달만 지나도 같은 제품의 값이 많이 내려간다. 그러므로 지금 쓰는 휴대 전화에 큰 문제가 없으면 조금 기다렸다가 사는 것도 좋은 방법이다.",
+   "pa": [
+    "① 새 제품은 처음 나왔을 때 값이 가장 비싸다",
+    "② 새 제품은 기능이 더 좋다",
+    "③ 오래 쓴 휴대 전화는 고장이 자주 난다",
+    "④ 디자인이 멋진 제품이 많이 팔린다"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Trước ( ) là <b>하지만</b>: ý ngược với lý do mua ngay. Câu sau: <b>몇 달만 지나도 값이 많이 내려간다</b>"
+    ],
+    [
+     "2",
+     "Ý ngược + chuẩn bị cho câu về giá: lúc mới ra giá đắt nhất → ①"
+    ],
+    [
+     "② sai",
+     "Lặp ý câu trước, không ngược ý sau 하지만 (sai quan hệ logic, F3)"
+    ],
+    [
+     "③ sai",
+     "Là lý do nên mua máy mới, trái kết luận chờ rồi mua (đúng một vế, trái phần còn lại, F7)"
+    ],
+    [
+     "④ sai",
+     "Lấy lại 디자인 của câu trước, không nối được với câu về giá (từ có trong đoạn, sai chỗ, F5)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> 새 제품은 처음 나왔을 때 값이 가장 비싸다"
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 15 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Làm câu 16–18 của 1 đề, khoảng 1,5 phút mỗi câu"
+    ],
+    [
+     "2",
+     "Trước khi xem phương án: khoanh từ nối quanh ( ) và viết ý chỗ trống bằng tiếng Việt"
+    ],
+    [
+     "3",
+     "Chấm. Câu sai: tìm câu trong đoạn làm căn cứ cho đáp án, ghi phương án đã chọn thuộc bẫy F nào"
+    ],
+    [
+     "4",
+     "Đọc lại cả đoạn với đáp án, gạch chân từ cấp 4 chưa biết, tra 한국어기초사전"
+    ],
+    [
+     "5",
+     "Đưa từ nối và từ mới vào thẻ, ôn sau 1 ngày, 3 ngày, 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 3:</b> dạng này nằm ở tuần 5. Hết tuần 6, mốc là đúng ổn định câu 1–18. Lộ trình là gợi ý của Miwiz cho người đã học xong nội dung cấp 3. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Văn bản và câu ví dụ do Miwiz soạn, tên người và địa danh là tên hư cấu.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 3 · Câu 16–18 (đề xuất 20 thẻ: 12 thẻ từ nối và từ cấp 4, 5 thẻ ngữ pháp, 3 thẻ trắc nghiệm theo câu mẫu; chưa tạo)."
+  }
+ ]
+}

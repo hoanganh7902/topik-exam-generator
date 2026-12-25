@@ -1,0 +1,29 @@
+{
+  "exam": "PBT-T1-0090",
+  "reviewer": "assistant visual inspection",
+  "images_reviewed": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40_post.png",
+    "41_hair.png",
+    "42_music.png",
+    "63_cup.png"
+  ],
+  "pdf_pages_reviewed": 21,
+  "scene_unique_answers": {
+    "15": 3,
+    "16": 3
+  },
+  "result": "pass",
+  "not_reviewed": [
+    "M5 human listening",
+    "U2 human instructional review",
+    "U3 candidate statistics"
+  ]
+}

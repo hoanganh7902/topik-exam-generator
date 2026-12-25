@@ -109,9 +109,14 @@ Sửa các câu trong phiếu sửa rồi kiểm tra lại câu mới hoặc đ�
 
 ## Kiểm thử
 
+Trên macOS, dùng runtime native của dự án (Python 3.9, thư viện trong `.runtime/topik-macos-py39/lib`):
+
 ```bash
-python3 tests/run_tests.py
+/usr/bin/python3 skill/miwiz/scheduled_runner.py doctor
+/usr/bin/python3 skill/miwiz/scheduled_runner.py test all
 ```
+
+Không đặt `PYTHONPATH=skill/.pylibs` trên macOS: bộ thư viện này có binary Linux, không tương thích Mach-O. Runner tự thiết lập thư viện, font và công cụ media đúng cho máy. Trên môi trường khác đã cài đủ thư viện tương thích, dùng `python3 tests/run_tests.py`.
 
 Đây là kiểm thử công cụ; chất lượng nội dung đề vẫn cần được kiểm qua quy trình evals.
 

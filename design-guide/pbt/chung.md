@@ -13,7 +13,7 @@ Mỗi đề soạn ra phải **đúng cấu trúc chuẩn** và mỗi đề ph�
 - Với TOPIK I và TOPIK II Nghe, Đọc: 4 phương án ①②③④, đúng một đáp án. Với TOPIK II Viết: độ dài, điểm, barem (xem `PBT-standard.md`, mục 5).
 - Các điều kiện hợp lệ ở mục 7 và danh mục cấm ở mục 8.
 
-**Linh hoạt (phải đa dạng hóa, chọn ngẫu nhiên cho mỗi đề):** chủ đề và bối cảnh, từ vựng cụ thể, nhân vật, kiểu phương án nhiễu, loại chỗ trống, hình thức câu trả lời, vị trí đáp án đúng, độ khó từng câu, độ dài trong giới hạn; ở phần Viết là chủ đề, loại tài liệu và dạng câu hỏi gợi ý. **Không gán các thứ này theo số câu.** Ví dụ không được quy định "câu 28 luôn đảo chủ thể" hay "câu 29 luôn là lý do của nhân vật khác".
+**Linh hoạt (phải đa dạng hóa, chọn ngẫu nhiên cho mỗi đề):** chủ đề và bối cảnh, từ vựng cụ thể, nhân vật, kiểu phương án nhiễu, loại chỗ trống, hình thức câu trả lời, vị trí đáp án đúng, độ khó trong giới hạn từng dạng câu, độ dài trong giới hạn; ở phần Viết là chủ đề, loại tài liệu và dạng câu hỏi gợi ý. **Không gán các thứ này theo số câu.** Ví dụ không được quy định "câu 28 luôn đảo chủ thể" hay "câu 29 luôn là lý do của nhân vật khác".
 
 ## 2. Chủ đề và bối cảnh
 
@@ -166,7 +166,7 @@ Các ngưỡng dưới đây là **tham số mặc định**, chỉnh được k
 5. **Loại chỗ trống** (liên từ, vĩ tố, cụm) chọn ngẫu nhiên; trong các nhóm điền chỗ trống của một phần Đọc có ít nhất 2 loại khác nhau và mỗi loại không quá 40% số chỗ trống. **Ngoại lệ TOPIK I từ PBT-T1-0088 (2026-12-23):** 8 chỗ ㉠ của phần Đọc theo cơ cấu đề thật 8 kỳ (cụm 4–7, vĩ tố 0–4, liên từ 0–1), xem `topik1-doc-doan.md`.
 6. **Chủ đề và bối cảnh** không trùng giữa các nhóm trong đề (mục 2); được phép lặp với các đề khác. Nghe TOPIK I dùng ít nhất 6 bối cảnh khác nhau; Nghe TOPIK II dùng ít nhất 8 chủ đề khác nhau.
 7. **Độ giống giữa hai đề:** tỉ lệ câu cùng ý với một câu của đề khác (cùng tình huống, cùng thông tin cần nghe hoặc đọc và cùng đáp án đúng, dù diễn đạt khác) không quá 20% so với bất kỳ đề nào trong sổ đề. Lặp chủ đề hoặc bối cảnh không tính là giống; nội dung câu hỏi và đáp án phải khác. **Ngoại lệ TOPIK I Nghe câu 1–14 và Đọc câu 31–39 (từ PBT-T1-0088, người dùng duyệt 2026-12-18):** đề thật lặp đáp án qua các kỳ (은행, 서점, 고향, 나라, 아주...), nên được dùng lại đáp án (Nghe 5–14 và Đọc 31–33 lấy từ danh sách `topik1-nghe-dap-an.md`); chỉ tính trùng khi lời thoại hoặc đoạn văn gần như y hệt.
-8. **Độ khó:** bậc từng câu rút ngẫu nhiên theo phân bố cố định của đề (bảng khung câu ở bước 3), không gắn một bậc với một số câu cố định giữa các đề.
+8. **Độ khó (Nghe T1, đính chính 2026-12-24):** không chia đều 1/3 rồi xáo toàn bài. Câu 1–4 giữ cơ bản (nhãn dễ); 5–14 chỉ dễ/vừa; từ 15 nhãn dễ/vừa/khó chỉ so tương đối trong cùng nhóm dạng. Xáo trong nhóm, không ép đủ 10 câu khó toàn phần Nghe. Đây là chính sách soạn để giữ khuôn đề thật, không phải tỷ lệ độ khó thống kê do NIIED công bố. Dạng câu, từ vựng, ngữ pháp và độ dài theo guide luôn ưu tiên hơn nhãn. TOPIK II Nghe/Đọc: câu thật 1–12 dễ/vừa, 13–36 dễ/vừa/khó, 37–50 vừa/khó; chỉ xáo trong nhóm dạng (xem `topik2-phan-bo-do-kho.md`). Đọc T1 giữ quy tắc hiện hành.
 9. **TOPIK II Viết:** chủ đề câu 52, tài liệu câu 53 và chủ đề câu 54 chọn ngẫu nhiên; hai đề liên tiếp không dùng cùng loại tài liệu câu 53 và cùng dạng ba câu hỏi gợi ý của câu 54.
 
 ## 6. Độ khó

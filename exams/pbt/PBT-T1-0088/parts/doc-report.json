@@ -1,0 +1,361 @@
+{
+  "part": "doc",
+  "da_soan": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "checks": {
+    "part_check_ranges": [
+      "31-42",
+      "43-52",
+      "53-58",
+      "59-60",
+      "61-68",
+      "69-70"
+    ],
+    "structure": "40 câu, 0 lỗi; 22 ghi chú ở lượt final cuối",
+    "D11": "Đạt, 0 ghi chú; cơ cấu 7 cụm và 1 liên từ",
+    "J1": "1 cặp nghi ngờ câu 51 với PBT-T1-0082 câu 51; nội dung 0.15, đáp án 1.00; có bằng chứng khác tình huống, chờ người duyệt độc lập xét",
+    "grammar": "0 CHẶN; 2 CẢNH BÁO thuộc nguyên văn câu lệnh chuẩn, đã khai ngoại lệ",
+    "vocabulary": "Đã tra từng mục bị nêu; cấp KRDICT chỉ tham khảo, không khẳng định cấp TOPIK chính xác",
+    "final": "Exit 1 vì J1 còn cặp nghi ngờ; không tuyên bố part-check --final đạt"
+  },
+  "ngoai_le_ngu_phap": [
+    {
+      "cau": 52,
+      "mau": "ᆫ지",
+      "ly_do": "Chỉ nằm trong câu lệnh chuẩn bắt buộc của design-guide: 무엇에 대한 내용인지 맞는 것을 고르십시오. Không có mẫu này trong đoạn hay phương án; không sửa câu lệnh chuẩn để né kiểm."
+    },
+    {
+      "cau": 63,
+      "mau": "었+는지",
+      "ly_do": "Chỉ nằm trong câu lệnh chuẩn bắt buộc của design-guide: 왜 윗글을 썼는지 맞는 것을 고르십시오. Không có mẫu này trong đoạn hay phương án; giữ nguyên câu lệnh theo yêu cầu."
+    }
+  ],
+  "ngoai_le_da_dung": [],
+  "nghi_ngo_j1": [
+    {
+      "cau": 51,
+      "de_doi_chieu": "PBT-T1-0082",
+      "cau_doi_chieu": 51,
+      "diem_tong": 0.58,
+      "diem_noi_dung": 0.15,
+      "diem_dap_an": 1.0,
+      "phan_loai_tu_kiem": "trùng liên từ nhưng khác tình huống và thông tin; chờ reviewer độc lập",
+      "bang_chung": {
+        "de_moi": "Gom tiền xu vào hộp: ban đầu ít tiền, tích lũy đều sẽ đủ mua sách; liên từ đối lập ít ban đầu với nhiều về sau.",
+        "de_cu_theo_J1": "Mỏi mắt khi nhìn màn hình máy tính: nhìn xa giúp mắt nghỉ; liên từ đối lập nhìn màn hình với nhìn xa.",
+        "giao_nhau": "Đáp án 하지만 và câu lệnh điền chỗ trống cố định; không cùng tình huống hay thông tin đọc."
+      },
+      "xu_ly": "Đã thay toàn đoạn tắt tivi ban đầu bằng đoạn gom tiền xu. J1 từng đạt 0 cặp theo khoảng, final vẫn nghi ngờ trên. Không đổi luật, không xác nhận J1 đạt; bàn giao để reviewer xét."
+    }
+  ],
+  "chu_de": {
+    "31": "anh chị em – phạm trù gia đình",
+    "32": "gió và mưa – thời tiết",
+    "33": "váy và quần – trang phục",
+    "34": "vị trí người thân – trợ từ",
+    "35": "dụng cụ viết – danh từ",
+    "36": "kích thước phòng – phó từ",
+    "37": "không khí mát trong phòng – tính từ",
+    "38": "nhảy múa – động từ",
+    "39": "rửa tay – động từ",
+    "40": "giờ mở cửa thư viện",
+    "41": "vé vào vườn hoa",
+    "42": "áp phích lớp làm bánh",
+    "43": "bố sửa đồng hồ",
+    "44": "dọn phòng buổi sáng",
+    "45": "làm người tuyết",
+    "46": "mong chuyến đi biển cùng ông",
+    "47": "thích đôi giày chị tặng",
+    "48": "vui vì mèo trở về",
+    "49-50": "cây trong nhà thiếu ánh nắng",
+    "51-52": "gom tiền xu tiết kiệm",
+    "53-54": "ghi tên phòng trên hộp chuyển nhà",
+    "55-56": "hái lá xà lách lớn, giữ lá nhỏ",
+    "57": "viết và gửi thư cho em",
+    "58": "phơi đồ ngoài nhà",
+    "59-60": "chèn gỗ sửa chân ghế ngắn",
+    "61-62": "giấy cảm nhận của độc giả trong sách thư viện nhỏ",
+    "63-64": "tin nhắn đổi chỗ học vẽ ngoài vườn",
+    "65-66": "vai trò địa chỉ người gửi khi thư hoàn về",
+    "67-68": "để ô khô trước khi cất",
+    "69-70": "công chuyện bố từng sợ nước, con có động lực học bơi"
+  },
+  "dan_chung_tu_vung": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "pham_vi": "Mọi mục ngoài kho còn trong bản nháp và các mục vượt trần được lượt đầy đủ nêu; không lấy ví dụ từ điển.",
+    "bang": [
+      {
+        "tu_tieng_Han": "꺼내다",
+        "id": "62265",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "안에 있는 물건을 밖으로 나오게 하다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "rút ra, lôi ra, lấy ra",
+            "giai_nghia": "Khiến cho đồ vật đang ở trong ra ngoài."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62265"
+      },
+      {
+        "tu_tieng_Han": "동전",
+        "id": "48655",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "구리 등으로 동그랗게 만든 돈.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "tiền xu, đồng xu",
+            "giai_nghia": "Tiền được làm tròn bằng đồng..."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48655"
+      },
+      {
+        "tu_tieng_Han": "마르다",
+        "id": "64677",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "물기가 다 날아가서 없어지다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "khô",
+            "giai_nghia": "Hơi nước bay đi hết nên không còn nữa."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64677"
+      },
+      {
+        "tu_tieng_Han": "멈추다",
+        "id": "46133",
+        "nghia_id": "3",
+        "nghia_tieng_Han": "계속 움직이지 않다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ngừng, chết (máy), đứng lại",
+            "giai_nghia": "Không tiếp tục vận hành."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=46133"
+      },
+      {
+        "tu_tieng_Han": "문장",
+        "id": "57177",
+        "nghia_id": "2",
+        "nghia_tieng_Han": "서술, 물음, 명령, 감탄 등의 형식을 통하여 하나의 완결된 뜻을 나타내는, 말과 글을 이루는 기본 단위.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "câu",
+            "giai_nghia": "Đơn vị cơ bản tạo thành lời nói và câu chữ, thể hiện ý nghĩa hoàn chỉnh thông qua dạng trần thuật, nghi vấn, mệnh lệnh, cảm thán..."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177"
+      },
+      {
+        "tu_tieng_Han": "상추",
+        "id": "62984",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "잎이 쭈글쭈글하고 넓은, 주로 쌈을 싸서 먹는 녹색 채소.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "rau xà lách ",
+            "giai_nghia": "Rau xanh chủ yếu dùng để gói ăn, lá nhăn nhăn và rộng bản. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62984"
+      },
+      {
+        "tu_tieng_Han": "이때",
+        "id": "71134",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "바로 지금. 또는 바로 앞에서 이야기한 때.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "lúc này",
+            "giai_nghia": "Ngay bây giờ. Hoặc thời điểm vừa đề cập trước đó."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71134"
+      },
+      {
+        "tu_tieng_Han": "입장권",
+        "id": "73458",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "행사나 공연 등이 열리는 장소 안으로 들어가는 것을 허락하는 표.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "vé vào cửa, vé vào cổng",
+            "giai_nghia": "Vé cho phép việc đi vào bên trong địa điểm mà chương trình hay buổi công diễn được diễn ra. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=73458"
+      },
+      {
+        "tu_tieng_Han": "점점",
+        "id": "70871",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "시간이 지남에 따라 정도가 조금씩 더.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "dần dần, dần",
+            "giai_nghia": "Mức độ mà tăng thêm từng chút một theo thời gian trôi qua."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70871"
+      },
+      {
+        "tu_tieng_Han": "젖다",
+        "id": "64729",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "액체가 스며들어 축축해지다.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ẩm ướt ",
+            "giai_nghia": "Chất lỏng ngấm vào nên trở nên ướt. "
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64729"
+      },
+      {
+        "tu_tieng_Han": "조각",
+        "id": "24575",
+        "nghia_id": "3",
+        "nghia_tieng_Han": "한 물건에서 따로 떼어 내거나 떨어져 나온 작은 부분을 세는 단위.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "mảnh, miếng",
+            "giai_nghia": "Đơn vị đếm những phần nhỏ bị tách riêng ra hay tách rời ra khỏi một vật nào đó."
+          }
+        ],
+        "trinh_do_KRDICT": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24575"
+      },
+      {
+        "tu_tieng_Han": "종이",
+        "id": "75802",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "나무를 원료로 하여 얇게 만든, 글씨를 쓰고 그림을 그리고 인쇄를 하는 등 여러 가지 일에 쓰는 물건.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "giấy",
+            "giai_nghia": "Cái được làm mỏng từ nguyên liệu gỗ, dùng vào nhiều việc như viết chữ, vẽ tranh và in ấn..."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802"
+      },
+      {
+        "tu_tieng_Han": "햇빛",
+        "id": "72476",
+        "nghia_id": "1",
+        "nghia_tieng_Han": "해의 빛.",
+        "nghia_tieng_Viet": [
+          {
+            "tu_tuong_duong": "ánh mặt trời",
+            "giai_nghia": "Tia sáng của mặt trời."
+          }
+        ],
+        "trinh_do_KRDICT": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72476"
+      }
+    ],
+    "chua_xac_minh": [
+      {
+        "tu_tieng_Han": "윗글",
+        "ket_qua": "Không có mục từ nguyên dạng trong JSONL; chỉ thuộc câu lệnh chuẩn cố định. Không suy ra exact TOPIK."
+      },
+      {
+        "tu_tieng_Han": "윗",
+        "ket_qua": "Không có mục từ nguyên dạng trong JSONL; bộ tách tách từ 윗글 của câu lệnh 63–64. Không đổi câu lệnh chuẩn."
+      }
+    ],
+    "da_thay_the": [
+      {
+        "tu": "옥상",
+        "id": "22046",
+        "trinh_do_KRDICT": "고급",
+        "nghia": "sân thượng",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22046",
+        "thay_bang": "집 앞"
+      },
+      {
+        "tu": "널다",
+        "id": "42812",
+        "trinh_do_KRDICT": "중급",
+        "nghia": "phơi",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42812",
+        "thay_bang": "옷을 걸다"
+      },
+      {
+        "tu": "우리",
+        "id": "17182",
+        "nghia_id": "3",
+        "trinh_do_KRDICT": "초급",
+        "nghia": "của chúng tôi, đại từ liên hệ thân thuộc; không lấy đồng âm chuồng/cũi id 70398",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17182",
+        "thay_bang": "빵 만들기 교실"
+      }
+    ]
+  },
+  "tu_giai_lai": {
+    "57": "Thứ tự duy nhất trong 4 phương án: giới thiệu thư→그 편지 và địa chỉ→gửi/gọi→nhận cuộc gọi.",
+    "58": "Giặt→phòng lạnh nên còn ướt→그래서 mang ra nắng→khô; các nhiễu đảo tiền ngữ, nguyên nhân hoặc thời gian.",
+    "59": "Vị trí ㉡: vấn đề chân ngắn đứng trước 그래서; lấy gỗ phải đứng trước 그 나무. Ba chỗ còn lại thiếu nguyên nhân hoặc tiền ngữ.",
+    "khac": "Đã thử bốn lựa chọn của từng câu; lý do loại từng nhiễu nằm trong doc.md. Đây là tự kiểm của người soạn, không phải giải mù hoặc duyệt bản ngữ."
+  },
+  "limitations": [
+    "Chưa chạy evals độc lập, media hoặc upload; thuộc điều phối.",
+    "Câu 59 có ghi chú độ dài theo nhãn khó cũ; giữ đoạn gọn theo khuôn 49–70 mới, độ khó nằm ở liên kết 그 나무 và 그래서.",
+    "Giờ thư viện 40 và cảm nhận sách 61–62 cùng miền thư viện nhưng khác sự kiện và thông tin cần đo; gửi thư 57 và địa chỉ hoàn thư 65–66 cũng là hai nhiệm vụ khác nhau.",
+    "Hai mẫu trong câu lệnh cố định 52/63 vẫn để người duyệt độc lập xét ngoại lệ.",
+    "Final còn 1 nghi ngờ J1 ở câu 51, bằng chứng phân biệt được ghi đầy đủ. Cần điều phối/reviewer giải quyết trước khi coi phần này đạt toàn bộ."
+  ]
+}

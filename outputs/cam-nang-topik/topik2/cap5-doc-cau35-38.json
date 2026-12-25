@@ -1,0 +1,586 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn chủ đề (Đọc 35–38) · TOPIK II cấp 5",
+  "nhan": "CẨM NANG TOPIK II · CẤP 5 · ĐỌC",
+  "ten": "Câu 35–38: Đọc đoạn văn, chọn chủ đề",
+  "thong_ke": "<b>4 câu</b> · <b>8 điểm</b> · mỗi câu <b>một đoạn 3–5 câu</b>, 4 phương án là câu khái quát",
+  "tran_tu_vung": 6
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 5, và câu 35–38 nằm trong vùng cấp 5 cần chắc. Đọc bản đồ, học bảng bẫy, làm 3 câu mẫu (ý chính sau 따라서, ý chính kèm điều kiện sau 하지만, ý chính ngầm qua ví dụ) rồi mới luyện đề. Người đã học bài cấp 4 cùng dạng đọc lướt phần từ nối, dừng ở câu mẫu 2 và 3."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng câu",
+     "Một đoạn 3–5 câu, khoảng 120–180 chữ Hàn, lập luận hoặc giải thích. 4 phương án là câu khái quát, đáp án là chủ đề của cả đoạn"
+    ],
+    [
+     "Công thức 3 bước",
+     "Tìm câu chứa ý của người viết (đầu, giữa, cuối đoạn hoặc ngầm) → gạch từ nối dẫn ý (하지만, 그러므로, 따라서) → chọn phương án nói đúng ý đó, vừa độ rộng"
+    ],
+    [
+     "Vị trí ý chính",
+     "Câu cuối sau 따라서, 그러므로; câu sau 하지만 (hay kèm một điều kiện); hoặc ngầm qua ví dụ, phải tự rút ra"
+    ],
+    [
+     "Khác cấp 4",
+     "Ý chính có thêm điều kiện (\"không dừng ở việc làm, mà còn phải kiểm tra\"). Phương án nhiễu lấy nửa đầu của ý, hoặc lấy chi tiết đúng. Đoạn ngầm dùng ví dụ nhỏ mà ý rút ra phải khái quát hơn ví dụ"
+    ],
+    [
+     "Bẫy phương án",
+     "Chi tiết đúng nhưng không phải ý chính · trái quan điểm người viết · quá hẹp hoặc quá rộng · dùng từ khóa nhưng ý sai · ý của ví dụ"
+    ],
+    [
+     "Luyện 15 phút",
+     "Mỗi ngày 2 đoạn, tự viết chủ đề bằng một câu tiếng Việt trước khi mở phương án"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 5"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 35–38: mỗi câu 2 điểm · cộng <b>8 điểm</b>"
+    ],
+    [
+     "Cấp 5 cần",
+     "190/300 tổng. Chia đều ba phần: Đọc khoảng 64/100, tức 32 câu đúng trên 50. Cấp tính theo tổng điểm, bảng chia đều chỉ để ước lượng; vì Viết khó lấy điểm, Đọc thường phải gánh nhiều hơn"
+    ],
+    [
+     "Vùng cần chắc",
+     "Câu 1–41 phần lớn (cách Miwiz suy từ bảng độ dài và độ khó, không phải quy định). Câu 35–38 nằm trong vùng đó và là nhóm chọn ý chính mà cấp 5 cần làm chắc: đoạn 120–180 chữ, đề tài xã hội, khoa học, kinh tế quen thuộc. Nên nhắm đúng ít nhất ba trong bốn câu"
+    ],
+    [
+     "Cách lấy thêm điểm",
+     "Phương án đúng thường là câu khái quát vừa độ rộng, chứa ý của người viết. Loại phương án chỉ là chi tiết, phương án trái ý, rồi so hai phương án còn lại xem cái nào bao hết đoạn, kể cả điều kiện đi kèm. Đây là gợi ý của Miwiz, không phải quy định"
+    ],
+    [
+     "Chia giờ",
+     "Chia 70 phút theo mục F1 của cẩm nang tổng: câu 1–18 khoảng 15 phút, câu 19–41 khoảng 30 phút, câu 42–50 khoảng 20 phút, kiểm phiếu 5 phút. Gợi ý của Miwiz theo độ dài văn bản, không phải quy định. Mỗi đoạn khoảng 1,5 phút"
+    ],
+    [
+     "Năng lực cần có",
+     "Cấp 5 của NIIED: đọc được bài về chính trị, kinh tế, xã hội, khoa học; phần lớn bài báo; thơ, truyện tương đối dễ; tùy bút, truyện: suy luận, nắm thái độ tác giả (mô tả cấp 5 của NIIED)"
+    ]
+   ]
+  },
+  {
+   "loai": "chuy",
+   "chu": "<b>Nói thật về mục tiêu:</b> cấp 5 cần khoảng 32 câu đúng trên 50. Nhóm 35–38 có bốn câu cùng một dạng, nên nếu nắm được cách tìm ý chính thì đây là chỗ lấy điểm đều nhất trong vùng 25–41. Ngược lại, đoạn ngầm qua ví dụ (như câu mẫu 3) là loại cấp 5 hay mất điểm. Không ai hứa trước được kết quả; con số 32 là ước tính từ bảng chia đều."
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn tô một phương án rồi đi tiếp, đánh dấu để quay lại nếu còn giờ."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음 글의 주제로 가장 알맞은 것을 고르십시오."
+    ],
+    [
+     "Văn bản",
+     "Một đoạn 3–5 câu, khoảng 120–180 chữ Hàn, lập luận hoặc giải thích. Bốn câu trong đề thuộc bốn chủ đề khác nhau: xã hội, khoa học, kinh tế, giáo dục, văn hóa"
+    ],
+    [
+     "Phương án",
+     "4 câu khái quát, mỗi câu trung bình khoảng 19–26 chữ"
+    ],
+    [
+     "Từ vựng",
+     "Từ cấp 1–2 chiếm 44–68%; phần còn lại có từ cấp 3–5 và một ít từ cao hơn"
+    ],
+    [
+     "Vị trí luận điểm",
+     "Đầu đoạn, cuối đoạn hoặc ngầm qua ví dụ"
+    ],
+    [
+     "Câu khó hơn ở đâu",
+     "Luận điểm nêu ngầm qua ví dụ; đoạn dài và trừu tượng; phương án nhiễu dùng từ khóa của đoạn"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    30,
+    58
+   ],
+   "dong": [
+    [
+     "1",
+     "Câu đầu, câu cuối, câu sau 하지만 hoặc 따라서",
+     "Tìm câu có đuôi -어야 한다, -는 것이 필요하다, -해 나가야 한다: đó là ý của người viết"
+    ],
+    [
+     "2",
+     "Từ nối giữa các câu",
+     "하지만 đổi chiều, 그러므로 và 따라서 dẫn kết luận. Câu sau từ nối là ý chính hoặc căn cứ của ý chính"
+    ],
+    [
+     "3",
+     "4 phương án",
+     "Loại phương án chỉ là chi tiết, phương án trái ý, phương án quá hẹp hoặc quá rộng. Chọn câu bao được cả đoạn, kể cả điều kiện đi kèm"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Khi không có câu kết luận:</b> câu mẫu 3 chỉ kể một việc ở sân bay và kết quả. Hỏi \"việc này cùng chứng minh điều gì, nếu thay sân bay bằng chỗ khác\" rồi viết thành một câu: một thiết kế nhỏ có thể đổi hành vi mà không cần ép buộc."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: từ trong câu mẫu"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ trong câu mẫu",
+    "Cấp",
+    "Nghĩa"
+   ],
+   "rong": [
+    30,
+    14,
+    56
+   ],
+   "dong": [
+    [
+     "<b>일정</b>",
+     "4",
+     "lịch trình, kế hoạch theo ngày giờ"
+    ],
+    [
+     "<b>흐려지다</b>",
+     "ngoài DM",
+     "trở nên mờ đi"
+    ],
+    [
+     "<b>상당</b>",
+     "6",
+     "khá nhiều, đáng kể (상당 부분: phần đáng kể)"
+    ],
+    [
+     "<b>즉시</b>",
+     "4",
+     "ngay lập tức"
+    ],
+    [
+     "<b>의존하다</b>",
+     "4",
+     "dựa vào, phụ thuộc"
+    ],
+    [
+     "<b>습관</b>",
+     "2",
+     "thói quen"
+    ],
+    [
+     "<b>야생</b>",
+     "5",
+     "hoang dã"
+    ],
+    [
+     "<b>나뉘다</b>",
+     "4",
+     "bị chia ra"
+    ],
+    [
+     "<b>통로</b>",
+     "5",
+     "lối đi (생태 통로: hành lang sinh thái cho động vật)"
+    ],
+    [
+     "<b>보완</b>",
+     "4",
+     "sự bổ sung, sửa cho đủ"
+    ],
+    [
+     "<b>겨냥하다</b>",
+     "6",
+     "nhắm vào (mục tiêu)"
+    ],
+    [
+     "<b>눈에 띄다</b>",
+     "4",
+     "nổi bật, dễ thấy (눈에 띄게 줄다: giảm thấy rõ)"
+    ],
+    [
+     "<b>벌금</b>",
+     "3",
+     "tiền phạt"
+    ],
+    [
+     "<b>매기다</b>",
+     "6",
+     "định (giá, mức) rồi áp vào (벌금을 매기다: phạt tiền)"
+    ],
+    [
+     "<b>강요</b>",
+     "4",
+     "sự ép buộc"
+    ],
+    [
+     "<b>장치</b>",
+     "5",
+     "thiết bị, cơ chế"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 5 cần đọc ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    16,
+    36,
+    28
+   ],
+   "dong": [
+    [
+     "<b>-곤 하다</b> (5급, -고는 하다)",
+     "hay, thường",
+     "Dùng khi nói một việc lặp lại nhiều lần, thành thói quen. Không dùng cho việc chỉ xảy ra một lần",
+     "다르게 떠오르곤 한다."
+    ],
+    [
+     "<b>-을수록</b> (4급, nhắc lại)",
+     "càng ... càng",
+     "Dùng khi mức độ ở vế sau đổi theo mức độ ở vế trước. Không dùng khi hai vế không cùng tăng hay giảm",
+     "오래된 기억일수록 더 흐려진다."
+    ],
+    [
+     "<b>-도록</b> (3급)",
+     "để cho, sao cho",
+     "Dùng khi nêu mục đích hoặc mức mà hành động hướng tới. Hay đứng trước việc người viết khuyên làm",
+     "규칙을 지키도록 벌금을 매긴다."
+    ],
+    [
+     "<b>-다고 해서 ... -는 것은 아니다</b> (ghép từ -다고, 3급, và -는 것이 아니다)",
+     "dù ... cũng không có nghĩa là ...",
+     "Dùng khi phủ nhận một suy luận quen thuộc, thường đứng ngay trước ý chính. Không dùng khi vế đầu chưa phải điều người ta tưởng đúng",
+     "만들었다고 해서 동물이 이용하는 것은 아니다."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Phương án sai",
+    "Vì sao sai"
+   ],
+   "rong": [
+    30,
+    36,
+    34
+   ],
+   "dong": [
+    [
+     "Chi tiết, không phải ý chính (D1)",
+     "<s style=\"color:#A32D2D\">사람들은 일정이나 아이디어를 머릿속에 담아 두는 것을 선호한다.</s>",
+     "Là điều đoạn nêu ở câu 1 để phản bác, không phải điều muốn kết luận"
+    ],
+    [
+     "Trái quan điểm người viết (D3)",
+     "<s style=\"color:#A32D2D\">중요한 일은 기억에 의존해서 처리하는 연습을 해야 한다.</s>",
+     "Đoạn nói trí nhớ dễ mờ đi và đòi ghi lại ngay"
+    ],
+    [
+     "Trái nội dung (D3)",
+     "<s style=\"color:#A32D2D\">생태 통로를 만들기만 하면 동물이 차에 치이는 일이 사라진다.</s>",
+     "Đoạn nói làm lối đi chưa chắc có động vật dùng"
+    ],
+    [
+     "Quá mạnh, vượt ý người viết (D4)",
+     "<s style=\"color:#A32D2D\">야생동물이 사는 숲에는 새 도로를 만들지 말아야 한다.</s>",
+     "Đoạn không đề nghị ngừng làm đường, chỉ nói phải kiểm tra lối đi"
+    ],
+    [
+     "Dùng từ khóa, ý sai (D5)",
+     "<s style=\"color:#A32D2D\">공항에서는 이용자에게 필요한 안내를 눈에 잘 띄게 붙여야 한다.</s>",
+     "Có chữ 안내 của đoạn, nhưng đoạn nói sân bay không dán thông báo"
+    ],
+    [
+     "Ý của ví dụ (D6)",
+     "<s style=\"color:#A32D2D\">화장실을 깨끗하게 쓰려면 청소하는 사람을 더 많이 두어야 한다.</s>",
+     "Đoạn không bàn nhân công dọn dẹp; chuyện nhà vệ sinh chỉ là ví dụ"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1 (xã hội, đời sống): ý chính ở câu cuối sau 따라서"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음 글의 주제로 가장 알맞은 것을 고르십시오.",
+   "chu": "35. 중요한 일정이나 아이디어가 떠오르면 머릿속에 담아 두면 된다고 생각하는 사람이 많다. 그런데 사람의 기억은 시간이 지나면 빠르게 흐려지고 같은 내용도 나중에는 다르게 떠오르곤 한다. 실제로 하루만 지나도 들은 내용의 상당 부분을 잊는 경우가 흔하다. 따라서 중요한 내용은 떠오른 즉시 짧게라도 적어 두는 습관이 필요하다.",
+   "pa": [
+    "① 사람들은 일정이나 아이디어를 머릿속에 담아 두는 것을 선호한다.",
+    "② 오래된 기억일수록 새로운 기억보다 더 정확하게 떠오른다.",
+    "③ 기억은 쉽게 흐려지므로 중요한 내용은 바로 적어 두는 습관이 필요하다.",
+    "④ 중요한 일은 기억에 의존해서 처리하는 연습을 해야 한다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    20,
+    80
+   ],
+   "dong": [
+    [
+     "Câu chủ đề",
+     "Câu cuối sau <b>따라서</b>: <b>떠오른 즉시 짧게라도 적어 두는 습관이 필요하다</b>. Câu 2–3 là lý do: trí nhớ mờ nhanh"
+    ],
+    [
+     "Đáp án",
+     "Trí nhớ dễ mờ nên cần ghi lại ngay → ③"
+    ],
+    [
+     "① sai",
+     "Là điều câu 1 nêu để phản bác, không phải kết luận (D1)"
+    ],
+    [
+     "② sai",
+     "Ngược đoạn: đoạn nói trí nhớ mờ đi theo thời gian (D3)"
+    ],
+    [
+     "④ sai",
+     "Ngược ý người viết: đoạn đòi ghi lại, không đòi dựa vào trí nhớ (D3)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> 기억은 쉽게 흐려지므로 중요한 내용은 바로 적어 두는 습관이 필요하다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2 (môi trường, khoa học): ý chính sau 하지만, kèm điều kiện"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음 글의 주제로 가장 알맞은 것을 고르십시오.",
+   "chu": "36. 도로가 늘어나면서 야생동물이 사는 숲이 둘로 나뉘는 곳이 많아졌다. 길을 건너다 차에 치이는 동물도 늘고 있다. 이를 막기 위해 동물이 도로 위나 아래로 다닐 수 있는 생태 통로를 만들기도 한다. 하지만 통로를 만들었다고 해서 동물이 이용하는 것은 아니다. 통로가 동물이 다니던 길에서 멀거나 입구가 막혀 있으면 동물이 지나가지 않기 때문이다. 따라서 통로는 만드는 데서 끝나지 않고 동물이 실제로 다니는지 확인하며 고쳐 나가야 한다.",
+   "pa": [
+    "① 생태 통로는 만든 뒤에도 동물이 이용하는지 살피며 보완해야 한다.",
+    "② 도로가 늘면서 야생동물의 숲이 둘로 나뉘는 곳이 많아졌다.",
+    "③ 생태 통로를 만들기만 하면 동물이 차에 치이는 일이 사라진다.",
+    "④ 야생동물이 사는 숲에는 새 도로를 만들지 말아야 한다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    20,
+    80
+   ],
+   "dong": [
+    [
+     "Câu chủ đề",
+     "Câu sau <b>하지만</b> đổi chiều: làm lối đi chưa đủ. Câu cuối sau <b>따라서</b>: phải kiểm tra việc dùng rồi sửa"
+    ],
+    [
+     "Đáp án",
+     "Lối đi sinh thái cần được theo dõi và sửa sau khi làm → ①"
+    ],
+    [
+     "② sai",
+     "Chi tiết đúng ở câu 1 nhưng chỉ là bối cảnh, không phải chủ đề (D1)"
+    ],
+    [
+     "③ sai",
+     "Trái nội dung: đoạn nói làm lối đi không đảm bảo động vật dùng (D3)"
+    ],
+    [
+     "④ sai",
+     "Quá mạnh, đoạn không đề nghị ngừng làm đường (D4)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> 생태 통로는 만든 뒤에도 동물이 이용하는지 살피며 보완해야 한다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3 (kinh tế hành vi): ý chính ngầm qua ví dụ"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음 글의 주제로 가장 알맞은 것을 고르십시오.",
+   "chu": "37. 한 공항이 남자 화장실 소변기 안쪽에 작고 까만 파리 그림을 붙였다. 사람들은 그림을 보면 자연스럽게 그곳을 겨냥해서 소변을 보았고 바닥에 튀는 물이 눈에 띄게 줄었다. 청소에 드는 시간과 비용도 함께 크게 줄어들었다. 공항은 이용자에게 조심하라는 안내문을 붙이거나 벌금을 매기겠다고 알리지 않았다.",
+   "pa": [
+    "① 공공장소에서는 이용자에게 규칙을 지키도록 벌금을 매겨야 한다.",
+    "② 강요하지 않아도 작은 장치로 사람들의 행동을 바꿀 수 있다.",
+    "③ 화장실을 깨끗하게 쓰려면 청소하는 사람을 더 많이 두어야 한다.",
+    "④ 공항에서는 이용자에게 필요한 안내를 눈에 잘 띄게 붙여야 한다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    20,
+    80
+   ],
+   "dong": [
+    [
+     "Câu chủ đề",
+     "Đoạn không có câu kết luận. Câu cuối nói rõ sân bay <b>không</b> dán thông báo, không dọa phạt; câu 1–3 cho thấy hành vi vẫn đổi"
+    ],
+    [
+     "Rút ra",
+     "Một hình vẽ nhỏ đổi được hành vi mà không cần ép buộc; chuyện nhà vệ sinh chỉ là ví dụ"
+    ],
+    [
+     "Đáp án",
+     "Không ép buộc, chỉ cần thiết kế nhỏ → ②"
+    ],
+    [
+     "① sai",
+     "Ngược lại cách sân bay làm: không dọa phạt (D3)"
+    ],
+    [
+     "③ sai",
+     "Đoạn không bàn nhân công dọn dẹp; đó là một chi tiết ví dụ (D6)"
+    ],
+    [
+     "④ sai",
+     "Có chữ 안내 nhưng đoạn nói sân bay không dán thông báo (D5)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ②</b> 강요하지 않아도 작은 장치로 사람들의 행동을 바꿀 수 있다."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 15 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Chọn 2 đoạn câu 35–38 trong một đề, bấm giờ 2 phút mỗi đoạn"
+    ],
+    [
+     "2",
+     "Gạch câu chứa ý của người viết và từ nối 하지만, 따라서, 그러므로; viết chủ đề bằng một câu tiếng Việt"
+    ],
+    [
+     "3",
+     "Mở phương án, chọn, chấm. Câu sai: ghi bẫy đã mắc (chi tiết, trái ý, nửa ý, từ khóa, ví dụ) vào sổ lỗi"
+    ],
+    [
+     "4",
+     "Gạch chân từ lạ, đoán nghĩa theo văn cảnh rồi tra 한국어기초사전"
+    ],
+    [
+     "5",
+     "Đưa từ mới vào thẻ, ôn sau 1 ngày, 3 ngày, 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 5:</b> lộ trình 8 tuần của cấp 5 dành tuần 4 cho câu 32–41; tuần 6–7 làm 2 đề đầy đủ mỗi tuần rồi chữa. Với câu 35–38, mục tiêu là đúng ít nhất ba trong bốn câu trong các đề luyện. Lộ trình là gợi ý của Miwiz cho người đã học xong nội dung cấp 5. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz. Giáo trình miễn phí: 누리-세종학당 (nuri.iksi.or.kr). Dùng AI khi luyện chỉ để soát lỗi sau khi tự làm; mang thiết bị AI vào phòng thi bị cấm thi."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Đoạn văn và câu ví dụ do Miwiz soạn; câu mẫu 3 mô tả một biện pháp thiết kế nhà vệ sinh được nhiều tài liệu về kinh tế học hành vi nhắc tới, ở đây chỉ dùng như tình huống minh họa, không nêu tên nơi, không nêu số liệu.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 5 · Câu 35–38 (đề xuất 22 thẻ: 5 thẻ bẫy, 10 thẻ từ trong câu mẫu, 5 thẻ ngữ pháp, 2 thẻ trắc nghiệm theo đoạn; chưa tạo)."
+  }
+ ]
+}

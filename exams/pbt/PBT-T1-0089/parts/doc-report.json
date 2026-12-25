@@ -1,0 +1,74 @@
+{
+  "part": "doc",
+  "da_soan": "31–70; đủ 40 câu, 16 nhóm",
+  "checks": [
+    {"lenh":"scheduled_runner.py part-check PBT-T1-0089 doc --final","ket_qua":"ĐẠT; exit 0","pham_vi":"31–70","cau_truc":"0 lỗi; 19 ghi chú","D11":"đạt, 0 ghi chú","ngu_phap":"0 CHẶN; 2 cảnh báo trong câu lệnh chuẩn, có ngoại lệ bên dưới","J1":"0 cặp nghi ngờ, so với 89 đề T1, gồm 1 đề đang soạn song song","dap_an_da_dung":"không có đáp án đã dùng từ 2 đề cùng nhóm"},
+    {"kiem":"nhịp soạn","ket_qua":"Đã kiểm các khoảng 31–45, 46–54, 55–58, 57–64, 65–70; sửa lỗi cấu trúc/từ vựng/ngữ pháp phát hiện trước khi bàn giao."},
+    {"kiem":"tự giải sắp xếp/chèn/điền","ket_qua":"Đã thử bốn phương án từng câu; 57: viết bài→thiếu giấy→lấy giấy→in/nộp; 58: đến công viên→muốn dọn→thiếu găng→quyết định mang găng; 59: nhận giấy→cần ghép bàn→vẽ. Lý do loại nhiễu ghi ngay từng câu."},
+    {"kiem":"cơ cấu tám chỗ trống","ket_qua":"5 cụm (53,55,61,67,69), 2 vĩ tố (49,65), 1 liên từ (51); D11 đã đạt."},
+    {"kiem":"tra KRDICT","ket_qua":"Đã tra từ máy nêu trong bản cuối và hai mục ngoài kho đã bỏ; chỉ ghi mục từ/nghĩa/cấp/link trong bảng dẫn chứng, không ghi ví dụ."}
+  ],
+  "ngoai_le_ngu_phap": [
+    {"cau":52,"mau":"ᆫ지","ly_do":"Đây là câu lệnh bắt buộc nguyên văn của design-guide TOPIK I nhóm 51–52, không phải ngữ pháp tự đưa vào đoạn hay phương án; không được sửa câu lệnh chuẩn."},
+    {"cau":63,"mau":"었+는지","ly_do":"Đây là câu lệnh bắt buộc nguyên văn của design-guide TOPIK I câu 63, không phải mẫu đưa vào nội dung soạn; giữ theo khuôn đề thật đã duyệt."}
+  ],
+  "ngoai_le_da_dung": [],
+  "nghi_ngo_j1": [],
+  "lich_su_xu_ly_j1": [
+    {"cau":51,"de_cu":"PBT-T1-0033","cau_cu":51,"ket_luan":"chỉ trùng bề mặt","ly_do":"Cùng liên từ chỉ kết quả nhưng câu này nói tự lấy cơm vừa đủ để giảm thức ăn thừa; đề cũ nói chọn quần áo vừa người khi học việc. Khác tình huống và thông tin cần hiểu."},
+    {"cau":51,"de_cu":"PBT-T1-0042","cau_cu":51,"ket_luan":"chỉ trùng bề mặt","ly_do":"Cùng đáp án liên từ; câu này về cách lấy cơm ở căng tin, đề cũ về lợi ích của quýt và vỏ quýt, không cùng nội dung."},
+    {"cau":51,"de_cu":"PBT-T1-0055","cau_cu":51,"ket_luan":"chỉ trùng bề mặt","ly_do":"Cùng đáp án liên từ; câu này giảm cơm thừa bằng cách lấy vừa đủ, đề cũ giải thích nước đọng ngoài cốc lạnh, không cùng tình huống hay thông tin."},
+    {"cau":51,"de_cu":"PBT-T1-0063","cau_cu":51,"ket_luan":"chỉ trùng bề mặt","ly_do":"Cùng đáp án liên từ; câu này về cơm thừa, đề cũ chuẩn bị cặp và quần áo buổi tối để khỏi vội buổi sáng, khác cả quan hệ sự việc cụ thể."},
+    {"cau":57,"de_cu":"PBT-T1-0059","cau_cu":57,"ket_luan":"chỉ trùng bề mặt, đã đổi cách gán nhãn","ly_do":"Cùng hoán vị và từ giấy; câu này in bài tập nhưng thiếu giấy, đề cũ đọc thông báo thiếu ngày rồi hỏi bạn. Khác sự việc, quan hệ và thông tin cần xếp."},
+    {"cau":32,"de_cu":"PBT-T1-0002","cau_cu":33,"ket_luan":"đã viết lại","ly_do":"Câu mưa và gió ban đầu gần như nguyên văn; đã đổi thành tuyết rơi và lạnh. J1 bản cuối không còn cặp."},
+    {"cau":57,"de_cu":"PBT-T1-0072","cau_cu":58,"ket_luan":"đã viết lại toàn tình huống","ly_do":"Bản nhặt bóng trả chủ gần mạch nhặt chìa trả chủ; đã thay bằng in bài tập khi thiếu giấy."}
+  ],
+  "ghi_chu_j1":"Đã đổi đáp án câu 51 thành 그래야 để nhấn điều kiện phải làm đúng cách mới giảm cơm thừa; đã đổi nhãn sắp xếp câu 57. Kiểm cuối không còn cặp nghi ngờ.",
+  "chu_de": {
+    "31–33":"Phạm trù trái cây, thời tiết tuyết/lạnh, giờ học/ngủ",
+    "34–39":"Từ cơ bản: vị trí sách, nước uống, gần trường, bài dễ, đọc sách, làm cơm cuộn",
+    "40–42":"Ba dịch vụ/biểu mẫu khác nhau: thực đơn căng tin, giờ bảo tàng, tin lớp bơi",
+    "43–45":"Ba việc trong ngày: tưới cây, đọc bài trước lớp, chờ giáo viên mở lớp",
+    "46–48":"Ba mong muốn cụ thể: đến thư viện mới, đi bộ bên biển, làm lại chiếc bánh",
+    "49–50":"Gấp thuyền giấy ngày chủ nhật",
+    "51–52":"Tự lấy cơm vừa đủ để giảm thức ăn thừa",
+    "53–54":"Cắt tóc trước ngày chụp ảnh học sinh",
+    "55–56":"Học sinh tự đặt câu hỏi để ôn thi",
+    "57–58":"In bài tập khi thiếu giấy; dự định dọn rác công viên có găng",
+    "59–60":"Vẽ tranh trên tờ giấy lớn cần ghép hai bàn",
+    "61–62":"Sự kiện quan sát sao sau khi mây tan",
+    "63–64":"Thông báo dùng nhà vệ sinh khác khi sửa tòa một",
+    "65–66":"Cách đọc hình thời tiết và thông tin giờ",
+    "67–68":"Lau nước trên giày để lối đi trong trường an toàn",
+    "69–70":"Giúp cho chó ăn vào chủ nhật và thay đổi cảm xúc"
+  },
+  "ghi_chu_mem": [
+    {"cau":"59–60","ly_do":"Kiểm cấu trúc đo riêng đoạn chung 108 chữ, báo ngắn hơn nhãn vừa của nhóm. D11 đo đoạn cộng câu hỏi đã đạt. Câu 59 dễ nhờ tiền ngữ rõ; câu 60 khó hơn do phải kết hợp bước ghép bàn và chỗ vẽ. Không tăng đoạn chỉ để đạt bậc cũ."},
+    {"nhom":"40–42/63–64","ly_do":"Chung các từ hướng dẫn, buổi sáng, sử dụng, trưa, lớp học; ba dịch vụ biểu mẫu và thông báo sửa nhà vệ sinh là các tình huống khác nhau."},
+    {"nhom":"43–45/46–48 và 43–45/63–64","ly_do":"Từ chung là hôm nay/ngày mai, lớp học, trưa; không phải thông tin hay tình huống cần trả lời trùng nhau."},
+    {"nhom":"59–60/61–62","ly_do":"Hai sự kiện cuối tuần khác nhau: vẽ tranh khổ lớn và quan sát sao. Từ 그림 ở 61 chỉ nằm trong một nhiễu sai, không phải chủ đề đoạn."}
+  ],
+  "bang_dan_chung_tu_vung": [
+    {"tu_tieng_Han":"종이","id":"75802","nghia_id":"1","nghia":"giấy","cap_KRDICT":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802","cau":[49,50,57,59,60],"ghi_chu":"Kho dự án cấp 3; KRDICT sơ cấp chỉ là tham khảo, không tự suy ra exactTOPIK. Từ ngữ cảnh, không ở phương án đúng."},
+    {"tu_tieng_Han":"습관","id":"65105","nghia_id":"1","nghia":"thói quen, tập quán","cap_KRDICT":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65105","cau":[51,52],"ghi_chu":"Từ trong đoạn giải thích; nằm trong số từ ngoài trần được phép."},
+    {"tu_tieng_Han":"자기","id":"57310","nghia_id":"1","nghia":"chính mình, bản thân mình; chỉ lại người đã nói trước","cap_KRDICT":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57310","cau":[51,52],"ghi_chu":"Chọn nghĩa quy chiếu các học sinh và đĩa của mình; không dùng mục đồng âm đồ sứ 73935."},
+    {"tu_tieng_Han":"문장","id":"57177","nghia_id":"2","nghia":"câu, đơn vị lời nói thể hiện một ý hoàn chỉnh","cap_KRDICT":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177","cau":[59],"ghi_chu":"Nằm trong câu lệnh chuẩn; không chọn nghĩa người văn hay hoặc mục đồng âm biểu tượng 56910."},
+    {"tu_tieng_Han":"완성","id":"22147","nghia_id":"1","nghia":"sự hoàn thành","cap_KRDICT":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22147","cau":[59,60],"ghi_chu":"Từ ngữ cảnh hoàn thành bức tranh, nằm trong giới hạn ngoài trần."},
+    {"tu_tieng_Han":"망원경","id":"15922","nghia_id":"1","nghia":"kính viễn vọng, dụng cụ nhìn vật ở xa rõ hơn","cap_KRDICT":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15922","cau":[61,62],"ghi_chu":"Ngoài kho dự án; một dụng cụ cụ thể trong ngữ cảnh quan sát sao, không có ở phương án/chỗ trống. Cả nhóm chỉ 2–3/6 từ ngoài trần. Không tự coi nhãn KRDICT là cấp TOPIK; cần người duyệt xét riêng mức phù hợp."},
+    {"tu_tieng_Han":"별","id":"58366","nghia_id":"1","nghia":"sao, thiên thể trên bầu trời đêm","cap_KRDICT":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58366","cau":[61,62],"ghi_chu":"Kho dự án cấp 3; chọn danh từ ngôi sao, không chọn quán hình từ đặc biệt 83164."},
+    {"tu_tieng_Han":"나타내다","id":"66316","nghia_id":"4","nghia":"thể hiện, biểu thị hay tượng trưng điều gì","cap_KRDICT":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66316","cau":[65,66],"ghi_chu":"Nghĩa biểu thị thời gian, không phải nghĩa xuất hiện/lộ diện."},
+    {"tu_tieng_Han":"숫자","id":"65425","nghia_id":"1","nghia":"chữ số","cap_KRDICT":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65425","cau":[65,66],"ghi_chu":"Dùng chữ số để ghi giờ, không dùng nghĩa lượng thống kê."},
+    {"tu_tieng_Han":"돌보다","id":"61310","nghia_id":"1","nghia":"chăm sóc, bảo vệ và trông coi một đối tượng","cap_KRDICT":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=61310","cau":[69,70],"ghi_chu":"Chăm động vật; không chọn nghĩa quản lý công việc. Chỉ nằm trong đoạn, không nằm ở phương án đúng."},
+    {"tu_tieng_Han":"윗글","id":null,"nghia_id":null,"nghia":"chưa xác minh bằng mục từ độc lập trong dữ liệu KRDICT cục bộ","cap_KRDICT":null,"link":null,"cau":[50,54,56,62,64,66,70],"ghi_chu":"Đã tra chính xác, không tìm thấy mục từ. Từ thuộc câu lệnh cố định chỉ văn bản phía trên; không thay câu lệnh chuẩn để né máy."},
+    {"tu_tieng_Han":"윗","id":null,"nghia_id":null,"nghia":"chưa xác minh mục từ độc lập; mảnh tách máy từ câu lệnh 윗글","cap_KRDICT":null,"link":null,"cau":[60,63,68],"ghi_chu":"Đã tìm cả 윗 và 윗-, không thấy mục từ độc lập. Giữ nguyên câu lệnh chuẩn, không gán nghĩa/cấp bằng suy đoán."},
+    {"tu_tieng_Han":"그곳","id":"17207","nghia_id":"2","nghia":"nơi đó, nơi đã nói đến phía trước","cap_KRDICT":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207","cau":[46],"trang_thai":"đã bỏ khỏi bản cuối","ghi_chu":"Máy đã từng nêu ngoài kho; đã lược từ để rút gọn câu, vẫn tra đúng nghĩa quy chiếu thư viện mới."},
+    {"tu_tieng_Han":"르","id":null,"nghia_id":null,"nghia":"chưa xác minh; mảnh phân tích khi phương án cũ có trợ từ 를","cap_KRDICT":null,"link":null,"cau":[34],"trang_thai":"đã bỏ khỏi bản cuối","ghi_chu":"Đã tra chính xác không thấy mục từ; đã thay bộ trợ từ bằng 에/에서/부터/까지, bản cuối không còn cảnh báo."}
+  ],
+  "luu_y_cap_tu_vung":"Các nhãn cấp 3–6 do kho dự án gắn và nhãn 초급/중급/고급 của KRDICT là hai hệ khác nhau. Bảng này không chứng nhận exactTOPIK1–6. Mọi từ ngoài trần ở bản cuối nằm trong giới hạn máy cho phép và không nằm ở phương án đúng.",
+  "limitations": [
+    "Chưa làm giải mù, duyệt bản ngữ, evals toàn đề, media, upload hoặc Telegram; đúng giới hạn vai soạn.",
+    "Hai mẫu cảnh báo ngữ pháp được giữ chỉ vì chúng nằm trong câu lệnh chuẩn bắt buộc; cần reviewer xét ngoại lệ.",
+    "윗글/윗 chưa có chứng cứ mục từ độc lập trong KRDICT cục bộ; ghi rõ từng mục trong bảng, không tự suy cấp.",
+    "망원경 được KRDICT gắn 고급; dù chỉ là một danh từ ngữ cảnh và trong hạn mức, cần người duyệt xét riêng độ phù hợp với TOPIK I."
+  ]
+}

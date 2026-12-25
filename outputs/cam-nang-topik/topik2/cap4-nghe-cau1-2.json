@@ -1,0 +1,614 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn tranh (Nghe 1–2) · TOPIK II cấp 4",
+  "nhan": "CẨM NANG TOPIK II · CẤP 4 · NGHE",
+  "ten": "Câu 1–2: Chọn tranh",
+  "thong_ke": "<b>2 câu</b> · <b>4 điểm</b> · mỗi câu nghe <b>1 lần</b>",
+  "tran_tu_vung": 4
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 4. Đọc bản đồ, học bảng từ và ngữ pháp cấp 4, làm 3 câu mẫu rồi mới luyện đề. Bài học không có ảnh: 4 tranh được tả bằng chữ."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "So tranh trước",
+     "Trong lúc máy đọc câu lệnh, xem 4 tranh và tìm điểm khác. Cấp 4: các tranh thường khác nhau ở thời điểm (trước, đang, sau lúc nói) nhiều hơn ở đồ vật"
+    ],
+    [
+     "Nghe một lần",
+     "Câu 1–20 chỉ phát 1 lần. Nghe xong chọn ngay, không chờ nghe lại"
+    ],
+    [
+     "Từ vựng",
+     "12 từ cấp 3–4 về việc nhà, bưu điện, rác sinh hoạt, mưa gió"
+    ],
+    [
+     "Ngữ pháp cấp 4",
+     "-는 바람에 · -는 사이에 · -는 줄 모르다 · -을 뻔하다 · -는 김에, cùng -을 테니까, -어 놓다 (cấp 3 nhắc lại)"
+    ],
+    [
+     "Bẫy phương án",
+     "Cảnh trước lời nói · cảnh sau lời nói · nguyên nhân thay cho hành động · sai bối cảnh · đổi người làm · điều bị cấm thành việc đang làm"
+    ],
+    [
+     "Luyện 15 phút",
+     "Xem tranh → ghi thời điểm của từng tranh → nghe một lần → chọn → chép lượt thoại nghe sai"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 4"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 1, 2: mỗi câu 2 điểm · cộng <b>4 điểm</b>"
+    ],
+    [
+     "Cấp 4 cần",
+     "150/300 tổng. Chia đều ba phần: Nghe khoảng 50/100, tức 25 câu đúng trên 50"
+    ],
+    [
+     "Vùng cần chắc",
+     "Câu 1–20 cộng tối đa 40 điểm và chỉ phát 1 lần. Nếu đúng gần hết 20 câu này thì chỉ cần thêm khoảng 5 câu trong 21–36 để đủ 25 câu. Nhóm 37–50 cấp 4 chưa cần chắc hết (cách chia vùng là Miwiz suy từ bảng điểm, không phải quy định)"
+    ],
+    [
+     "Cách lấy thêm điểm",
+     "Câu sai ở 1–20 bù trước bằng nhóm 21–36, rồi mới tới 37–50. Cấp tính theo tổng ba phần nên Đọc, Viết cũng bù được. Người viết yếu cần nhiều câu Nghe hơn bảng chia đều"
+    ],
+    [
+     "Kết quả cần có",
+     "Tuần 2 của lộ trình cấp 4 (câu 1–12 dồn một lượt): chọn đúng cả hai câu tranh khi chỉ nghe một lần, kể cả khi tranh khác nhau ở việc đã xong, đang làm hay sắp làm"
+    ],
+    [
+     "Năng lực cần có",
+     "Nghe được hội thoại về chủ đề quen thuộc và nghĩa hàm ẩn trong bài nói có ngữ cảnh phức tạp (mô tả cấp 4 của NIIED)"
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn chọn ngay một phương án rồi chuyển sang đọc phương án câu sau."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음을 듣고 가장 알맞은 그림 또는 그래프를 고르십시오. (câu 1–3 dùng chung)"
+    ],
+    [
+     "Hội thoại",
+     "Người nam và người nữ, 1–3 lượt về một tình huống. Câu 1 và câu 2 ở hai bối cảnh khác nhau"
+    ],
+    [
+     "Độ dài",
+     "38–126 chữ Hàn"
+    ],
+    [
+     "Số lần nghe",
+     "1 lần"
+    ],
+    [
+     "Phương án",
+     "4 tranh, không có chữ. Chỉ một tranh khớp"
+    ],
+    [
+     "Câu khó hơn ở đâu",
+     "Cấp 4: lời thoại ở phần dài của khung (gần 100 chữ), 3 lượt. Có chuyện đã xảy ra (-는 바람에, -는 사이에) và việc sắp làm (-을 테니까) trong cùng một lời. Nhiều tranh khớp một nửa lời thoại, chỉ một tranh khớp cảnh lúc hai người đang nói"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Nhìn, nghe gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    38,
+    50
+   ],
+   "dong": [
+    [
+     "1",
+     "4 tranh, trước khi nghe",
+     "Ghi nhanh điểm khác: nơi chốn, đồ đang mở hay đóng, ai cầm gì, việc xong hay chưa. Đoán xem tranh nào là cảnh trước, cảnh sau"
+    ],
+    [
+     "2",
+     "Lượt 1 và lượt 2",
+     "Nơi chốn và sự cố. Gạch việc đã xảy ra (-는 바람에, -는 사이에, -었어요): đó là lý do, không phải cảnh cần chọn"
+    ],
+    [
+     "3",
+     "Lượt 3",
+     "Việc đang làm hoặc sắp làm ngay (-을 테니까, -어 드릴게요, -어 놓고): chọn tranh khớp lúc lời cuối vừa nói xong. Loại tranh vẽ việc làm sau đó"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Một lần nghe:</b> lượt 1–2 dùng để loại tranh sai nơi, sai bối cảnh. Lượt 3 quyết định giữa 2 tranh còn lại. Chọn xong chuyển ngay sang xem 4 tranh câu sau."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: việc nhà, bưu điện, rác sinh hoạt"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Nghĩa",
+    "Tranh thường vẽ"
+   ],
+   "rong": [
+    22,
+    32,
+    46
+   ],
+   "dong": [
+    [
+     "<b>포장</b>",
+     "việc gói, đóng gói",
+     "Người gói hộp, dán băng keo ở quầy"
+    ],
+    [
+     "<b>부딪히다</b>",
+     "va, đụng vào",
+     "Hộp, người va vào nhau, đồ bị móp"
+    ],
+    [
+     "<b>망가지다</b>",
+     "bị hỏng, bị hư",
+     "Hộp bị móp, đồ vật bị gãy"
+    ],
+    [
+     "<b>상하다</b>",
+     "hỏng, ôi (thức ăn)",
+     "Trái cây thâm, thức ăn để lâu"
+    ],
+    [
+     "<b>젖다</b>",
+     "ướt",
+     "Quần áo ướt, sàn ướt sau cơn mưa"
+    ],
+    [
+     "<b>널다</b>",
+     "phơi, trải ra cho khô",
+     "Quần áo treo trên dây ngoài ban công"
+    ],
+    [
+     "<b>닦다</b>",
+     "lau, chùi",
+     "Người quỳ lau sàn, lau bàn"
+    ],
+    [
+     "<b>걸레</b>",
+     "giẻ lau",
+     "Giẻ trong tay người lau nhà"
+    ],
+    [
+     "<b>쓰레기</b>",
+     "rác",
+     "Thùng rác, chỗ phân loại rác ở chung cư"
+    ],
+    [
+     "<b>떼다</b>",
+     "bóc, gỡ ra",
+     "Bóc lớp nhựa khỏi chai, tem khỏi hộp"
+    ],
+    [
+     "<b>비닐</b>",
+     "nilon, lớp nhựa mỏng",
+     "Lớp nhựa bọc quanh chai, túi nilon"
+    ],
+    [
+     "<b>가위</b>",
+     "cái kéo",
+     "Người cầm kéo cắt giấy, cắt lớp nhựa bọc chai"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 4 cần nghe ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    15,
+    35,
+    30
+   ],
+   "dong": [
+    [
+     "<b>-는 바람에</b> (4급)",
+     "vì ... nên (kết quả xấu ngoài ý muốn)",
+     "Dùng khi một việc ngoài ý muốn gây ra kết quả không tốt. Không dùng khi vế sau là đề nghị hay rủ rê",
+     "비가 오는 바람에 빨래가 다 젖었어요."
+    ],
+    [
+     "<b>-는 사이에</b> (4급)",
+     "trong lúc",
+     "Dùng khi việc xảy ra giữa lúc người nói không có mặt hoặc không để ý. Không dùng khi hai việc do cùng một người làm cùng lúc",
+     "제가 나간 사이에 택배가 왔어요."
+    ],
+    [
+     "<b>-는 줄 모르다</b> (-는 줄, 4급)",
+     "không biết là",
+     "Dùng khi nói mình không hay biết việc đang xảy ra. Không dùng khi đã biết rõ",
+     "비가 오는 줄 몰랐어요."
+    ],
+    [
+     "<b>-을 뻔하다</b> (4급)",
+     "suýt nữa",
+     "Dùng khi việc gần xảy ra nhưng đã không xảy ra. Không dùng cho việc đã xảy ra thật",
+     "그냥 버릴 뻔했어요."
+    ],
+    [
+     "<b>-는 김에</b> (4급)",
+     "nhân tiện",
+     "Dùng khi tranh thủ làm thêm một việc trong lúc làm việc khác. Không dùng khi hai việc không đi cùng lượt",
+     "우체국에 가는 김에 이 상자도 부쳐 주세요."
+    ],
+    [
+     "<b>-을 테니까</b> (3급, nhắc lại)",
+     "tôi sẽ ... nên (bạn)",
+     "Dùng khi người nói nhận một việc rồi nhờ người kia làm việc khác. Vế đầu là việc sắp làm, chưa xảy ra",
+     "제가 가져올 테니까 기다려 주세요."
+    ],
+    [
+     "<b>-어 놓다</b> (3급, nhắc lại)",
+     "làm sẵn, để nguyên",
+     "Dùng khi kết quả của việc làm còn giữ nguyên đó. Không dùng cho việc đang làm dở",
+     "상자를 열어 놓고 기다리세요."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Nghe",
+    "Tranh bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    20,
+    28,
+    26,
+    26
+   ],
+   "dong": [
+    [
+     "Cảnh sau lời nói (J1)",
+     "제가 신문지를 가져올 테니까 상자를 열어 놓고 기다려 주세요.",
+     "<s style=\"color:#A32D2D\">Nhân viên đang nhét giấy vào hộp</s>",
+     "-을 테니까: mới đi lấy giấy, chưa nhét"
+    ],
+    [
+     "Nguyên nhân thay hành động (J1)",
+     "가방에 부딪히는 바람에 상자가 망가졌어요.",
+     "<s style=\"color:#A32D2D\">Người nữ đang va vào người đi đường</s>",
+     "-는 바람에: va đã xảy ra từ trước, chỉ là lý do"
+    ],
+    [
+     "Sai bối cảnh (J2)",
+     "내가 마트에 다녀오는 사이에 비가 왔나 봐.",
+     "<s style=\"color:#A32D2D\">Ngoài ban công trời nắng, đang phơi quần áo</s>",
+     "Trời đã mưa và quần áo đã ướt"
+    ],
+    [
+     "Đổi người làm (J3)",
+     "그건 내가 할 테니까 오빠는 바닥 물 좀 닦아 줘.",
+     "<s style=\"color:#A32D2D\">Người nữ quỳ lau sàn</s>",
+     "Người nam lau sàn, người nữ lo quần áo"
+    ],
+    [
+     "Điều bị cấm thành việc đang làm (J1)",
+     "비닐을 떼지 않고 그냥 버리면 안 되는데요.",
+     "<s style=\"color:#A32D2D\">Ném chai còn nguyên lớp nhựa bọc vào thùng</s>",
+     "-면 안 되다: đó là điều không được làm"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: gói lại hộp quà"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "남자",
+     "어서 오세요. 그 상자는 많이 망가졌네요. 무슨 일 있으셨어요?"
+    ],
+    [
+     "여자",
+     "추석 선물로 보낼 배인데요. 오는 길에 가방에 부딪히는 바람에 이렇게 됐어요. 안에 신문지를 더 넣고 다시 포장하고 싶은데요."
+    ],
+    [
+     "남자",
+     "그럼 배가 상하지 않았는지 먼저 확인해 봐야겠네요. 제가 신문지를 가져올 테니까 상자를 열어 놓고 기다려 주세요."
+    ]
+   ],
+   "pa": [
+    "① Tranh: ở bưu điện, chiếc hộp méo còn đóng nắp trên quầy, người nữ chỉ vào góc méo, nhân viên nam cúi nhìn",
+    "② Tranh: ở bưu điện, hộp mở nắp trên quầy, nhân viên nam đang nhét giấy báo vào hộp, người nữ đứng nhìn",
+    "③ Tranh: ở bưu điện, chiếc hộp méo đặt mở nắp trên quầy, người nữ đứng cạnh hộp, nhân viên nam quay đi về phía kệ phía sau",
+    "④ Tranh: ở bưu điện, hộp đã dán băng keo đặt trên cân, người nữ đưa thẻ cho nhân viên nam"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Điểm khác của 4 tranh: hộp đóng hay mở, ai đang cầm giấy, đã tới bước nào của việc gửi hàng"
+    ],
+    [
+     "2",
+     "<b>부딪히는 바람에</b> → hộp méo là chuyện đã xảy ra. <b>상자를 열어 놓고 기다려 주세요</b>, <b>가져올 테니까</b> → hộp mở, nhân viên đi lấy giấy, người nữ chờ"
+    ],
+    [
+     "① sai",
+     "Hộp chưa mở là cảnh lúc mới đến quầy, trước lời nói (cảnh trước lời nói)"
+    ],
+    [
+     "② sai",
+     "<b>가져올 테니까</b>: nhân viên mới đi lấy giấy, chưa nhét (cảnh sau lời nói)"
+    ],
+    [
+     "④ sai",
+     "Đóng gói xong và tính tiền là cảnh cuối, hội thoại chưa tới đó (cảnh sau lời nói)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> Hộp méo mở nắp, người nữ đứng cạnh, nhân viên quay đi lấy giấy."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: nhà bị mưa tạt"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "여자",
+     "오빠, 베란다에 널어 놓은 빨래가 다 젖었어. 내가 마트에 다녀오는 사이에 비가 왔나 봐."
+    ],
+    [
+     "남자",
+     "그러게. 방에서 일하고 있어서 비가 오는 줄도 몰랐어. 빨래는 세탁기에 다시 돌려야겠네."
+    ],
+    [
+     "여자",
+     "그건 내가 할 테니까 오빠는 창문 쪽 바닥에 흘린 물 좀 닦아 줘. 걸레는 저기 있어."
+    ]
+   ],
+   "pa": [
+    "① Tranh: trong nhà, ngoài cửa sổ trời vừa tạnh mưa, người nữ ôm giỏ quần áo ướt đi vào phòng giặt, người nam cầm giẻ lau sàn gần cửa sổ",
+    "② Tranh: ngoài ban công trời nắng, người nữ phơi quần áo lên dây, người nam đứng nhìn",
+    "③ Tranh: trong nhà, quần áo ướt vẫn treo trên dây ngoài ban công, hai người cùng quỳ lau sàn",
+    "④ Tranh: ngoài cửa sổ trời vừa đổ mưa, người nam vội đóng cửa sổ, người nữ xách túi đồ từ siêu thị vào nhà"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Điểm khác của 4 tranh: trời mưa hay nắng, quần áo ở đâu, ai lau sàn, ai lo quần áo"
+    ],
+    [
+     "2",
+     "<b>비가 왔나 봐</b>, <b>다 젖었어</b> → trời mưa, quần áo đã ướt. <b>그건 내가 할 테니까</b> → người nữ lo quần áo. <b>오빠는 ... 닦아 줘</b> → người nam lau sàn"
+    ],
+    [
+     "② sai",
+     "Quần áo đã bị mưa làm ướt, lúc nói không ai phơi dưới nắng (sai bối cảnh)"
+    ],
+    [
+     "③ sai",
+     "Người nữ nhận cho quần áo vào máy giặt, việc lau sàn giao cho người nam (đổi người làm, sai số người)"
+    ],
+    [
+     "④ sai",
+     "Đó là lúc mưa mới đến, trước lời nói; quần áo đã ướt rồi (cảnh trước lời nói)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> Ngoài cửa sổ vừa tạnh mưa, người nữ ôm quần áo ướt đi giặt, người nam lau sàn cạnh cửa sổ."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3: bóc lớp nhựa bọc chai trước khi bỏ"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "남자",
+     "저, 이 플라스틱 병은 비닐을 떼지 않고 그냥 버리면 안 되는데요."
+    ],
+    [
+     "여자",
+     "아, 그래요? 몰랐으면 그냥 버릴 뻔했네요. 비닐은 어떻게 떼요?"
+    ],
+    [
+     "남자",
+     "가위로 자르면 돼요. 마침 가위를 가져왔으니까 제가 도와 드릴게요. 병 안은 물로 씻어서 가져오시고요."
+    ]
+   ],
+   "pa": [
+    "① Tranh: ở chỗ phân loại rác, người nữ cầm chai dưới vòi nước để tráng, người nam đứng cạnh nhìn",
+    "② Tranh: ở chỗ phân loại rác, người nam ném chai còn nguyên lớp nhựa bọc vào thùng, người nữ đứng nhìn",
+    "③ Tranh: ở chỗ phân loại rác, người nam một mình cắt lớp nhựa bọc chai, người nữ đã đi về phía cửa tòa nhà",
+    "④ Tranh: ở chỗ phân loại rác, người nam cầm kéo cắt lớp nhựa bọc một chai, người nữ cầm hai chai khác đứng cạnh chờ"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Điểm khác của 4 tranh: ai cầm kéo, ai đang tráng chai, chai còn lớp nhựa bọc hay đã bóc, người nữ ở đâu"
+    ],
+    [
+     "2",
+     "<b>가위를 가져왔으니까 제가 도와 드릴게요</b> → người nam cầm kéo cắt lớp nhựa bọc chai. <b>비닐은 어떻게 떼요?</b> → người nữ đứng cạnh, chưa làm gì"
+    ],
+    [
+     "① sai",
+     "<b>씻어서 가져오시고요</b>: tráng chai là việc làm sau khi bóc lớp nhựa (cảnh sau lời nói)"
+    ],
+    [
+     "② sai",
+     "<b>떼지 않고 버리면 안 되는데요</b>: đó là điều không được làm (điều bị cấm thành việc đang làm)"
+    ],
+    [
+     "③ sai",
+     "<b>제가 도와 드릴게요</b>: người nữ đang đứng cạnh nhận giúp, chưa đi (sai số người, sai vị trí)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> Người nam cắt lớp nhựa bọc bằng kéo, người nữ cầm chai đứng cạnh."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 15 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Xem 4 tranh câu 1–2 của một đề, ghi bên cạnh mỗi tranh: cảnh trước, cảnh lúc nói hay cảnh sau"
+    ],
+    [
+     "2",
+     "Nghe một lần như thi thật, chọn ngay, đối chiếu đáp án"
+    ],
+    [
+     "3",
+     "Tả to từng tranh sai bằng một câu tiếng Hàn: 직원이 신문지를 넣고 있어요"
+    ],
+    [
+     "4",
+     "Câu nghe sai: chép chính tả ba lượt thoại, tô các đuôi -는 바람에, -을 테니까, -어 놓고, ghi sổ lỗi"
+    ],
+    [
+     "5",
+     "Đọc đuổi ba lượt thoại theo audio. Ôn sổ lỗi sau 1 ngày và sau 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 4:</b> dạng này nằm ở tuần 2 cùng câu 3 (đồ thị) và câu 4–12 (dồn một lượt). Tuần 6–7 làm 2 đề mỗi tuần và chữa. Lộ trình là gợi ý của Miwiz, khoảng 45–60 phút mỗi ngày cho phần Nghe. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 4 · Câu 1–2 (đề xuất 22 thẻ, chưa tạo)."
+  }
+ ]
+}

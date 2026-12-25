@@ -1,0 +1,554 @@
+{
+ "hero": {
+  "ten_miwiz": "Điền ngữ pháp (Đọc 1–2) · TOPIK II cấp 6",
+  "nhan": "CẨM NANG TOPIK II · CẤP 6 · ĐỌC",
+  "ten": "Câu 1–2: Điền ngữ pháp vào chỗ trống",
+  "thong_ke": "<b>2 câu</b> · <b>4 điểm</b> · mỗi câu <b>một câu văn</b> có một chỗ trống",
+  "tran_tu_vung": 6
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 6. Đọc bản đồ, học bảng 7 ngữ pháp cấp 6 và cách đọc vế sau, làm 3 câu mẫu rồi mới luyện đề."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng câu",
+     "Một câu hai vế, chỗ ( ) nằm cuối vế trước. 4 phương án cùng một gốc từ, chỉ khác đuôi nối hoặc cấu trúc. Ở cấp 6 đuôi nối thuộc nhóm ngữ pháp cấp 6 theo danh mục Viện Quốc ngữ, phần lớn là văn viết, cổ điển hoặc ít gặp ngoài đề"
+    ],
+    [
+     "Công thức 3 bước",
+     "Đọc vế sau trước → gọi tên quan hệ hai vế → thay phương án, kiểm chủ ngữ, thì và đuôi câu"
+    ],
+    [
+     "Ngữ pháp cấp 6",
+     "-느니만큼 · -을망정 · -는 한이 있어도 · -건만 · -을 바에 · -는 마당에 · -이라야"
+    ],
+    [
+     "Bẫy phương án",
+     "Sai quan hệ hai vế · đúng nghĩa nhưng sai ràng buộc đuôi câu · cùng gốc khác nghĩa · gần nghĩa khác sắc thái (-건만 / -을망정)"
+    ],
+    [
+     "Luyện 10 phút",
+     "Che phương án → đọc vế sau → đoán quan hệ → mở phương án → viết câu cho đuôi nhầm"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 6"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 1–2: mỗi câu 2 điểm · cộng <b>4 điểm</b>"
+    ],
+    [
+     "Cấp 6 cần",
+     "230/300 tổng. Chia đều ba phần: Đọc khoảng 78/100, tức 39 câu đúng trên 50, nghĩa là cả đề chỉ còn khoảng 11 câu được phép sai. Cấp tính theo tổng điểm, bảng chia đều chỉ để ước lượng; vì Viết khó lấy điểm, Đọc thường phải gánh nhiều hơn"
+    ],
+    [
+     "Vùng cần chắc",
+     "Cả đề, gồm đoạn dài 42–50 (cách Miwiz suy từ bảng độ dài và độ khó, không phải quy định). Câu 1–2 là hai câu ngắn nhất đề, nên cấp 6 cần đúng cả hai và làm nhanh; sai ở đây là mất điểm ở chỗ ít tốn giờ nhất, trong khi cả đề chỉ cho phép khoảng 11 câu sai"
+    ],
+    [
+     "Chia giờ",
+     "Câu 1–18 (văn bản ngắn) khoảng 15 phút, tức chưa tới 1 phút một câu. Đây là gợi ý của Miwiz theo độ dài văn bản, không phải quy định. Cấp 6 còn phải làm cả đoạn dài 42–50, nên nhóm đầu không nên vượt mức này"
+    ],
+    [
+     "Năng lực cần có",
+     "Đọc được bài giải thích, nghị luận chuyên môn, trừu tượng; tác phẩm văn học Hàn tiêu biểu (tình huống, tâm lý nhân vật); suy luận ý đồ người viết; bài nghiên cứu chuyên ngành (mô tả cấp 6 của NIIED)"
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn tô một phương án rồi đi tiếp, đánh dấu để quay lại nếu còn giờ."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "( )에 들어갈 말로 가장 알맞은 것을 고르십시오."
+    ],
+    [
+     "Câu đề",
+     "Một câu, hai vế, đúng một chỗ ( ). Khoảng 11–17 chữ Hàn"
+    ],
+    [
+     "Phương án",
+     "4 phương án cùng một gốc từ với đuôi nối hoặc cấu trúc khác nhau, mỗi phương án khoảng 3–5 chữ; ở cấp 6 đuôi dài hơn nên có thể tới 6–7 chữ"
+    ],
+    [
+     "Từ vựng",
+     "80–100% từ nội dung là từ cấp 1–2. Cái khó nằm ở ngữ pháp, không nằm ở từ"
+    ],
+    [
+     "Hai câu trong đề",
+     "Câu 1 và câu 2 kiểm hai quan hệ khác nhau: nguyên nhân, điều kiện, nhượng bộ, mục đích, thời gian, đối lập..."
+    ],
+    [
+     "Cấp 6 khác cấp 5 ở đâu",
+     "Đuôi nối là ngữ pháp cấp 6, nhiều đuôi mang sắc thái văn viết hoặc cổ, ít gặp trong hội thoại. Nhiễu cũng là các đuôi cấp 5–6 nghĩa gần nhau, đúng ở một mặt nhưng sai ràng buộc, nên phải đọc kỹ vế sau và đuôi câu"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    30,
+    58
+   ],
+   "dong": [
+    [
+     "1",
+     "Vế sau chỗ ( )",
+     "Xem đuôi câu và từ báo trước: nghĩa vụ (-어야 하다), quyết tâm (-겠다), cấm (-면 안 되다), so sánh (차라리). Từ đầu câu như 아무리 cũng khóa đáp án"
+    ],
+    [
+     "2",
+     "Quan hệ hai vế",
+     "Gọi tên quan hệ bằng tiếng Việt: \"vì ... nên (mức nặng)\", \"dù ... cũng\", \"dù phải ... cũng\", \"thà ... còn hơn\". Chưa gọi được tên thì chưa nhìn phương án"
+    ],
+    [
+     "3",
+     "Thay từng phương án",
+     "Chọn đuôi đúng quan hệ, rồi kiểm ràng buộc: vế sau là nghĩa vụ hay quyết tâm, vế trước là việc thật hay giả định"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Ràng buộc loại nhanh:</b> -느니만큼 nêu lý do có sức nặng, vế sau thường là nghĩa vụ, lời khuyên. -을망정 và -건만 đều là nhượng bộ nhưng -을망정 nhận bất lợi ở vế trước để giữ quyết tâm ở vế sau, còn -건만 nói kết quả trái với mong đợi. -는 한이 있어도 đi với quyết tâm. -을 바에 gần như luôn có 차라리 hoặc so sánh hai lựa chọn. -는 마당에 nêu hoàn cảnh nặng, vế sau thường là câu hỏi hay lời trách. -이라야 đặt điều kiện cần."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: từ báo trước quan hệ hai vế"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Cấp",
+    "Nghĩa",
+    "Hay đi với"
+   ],
+   "rong": [
+    20,
+    10,
+    30,
+    40
+   ],
+   "dong": [
+    [
+     "<b>아무리</b>",
+     "2",
+     "dù ... đến đâu",
+     "Nhượng bộ: 아무리 -을망정"
+    ],
+    [
+     "<b>차라리</b>",
+     "4",
+     "thà ... còn hơn",
+     "So sánh hai lựa chọn: -을 바에 차라리"
+    ],
+    [
+     "<b>반드시</b>",
+     "2",
+     "nhất định, chắc chắn",
+     "Quyết tâm hoặc nghĩa vụ ở vế sau"
+    ],
+    [
+     "<b>책임</b>",
+     "4",
+     "trách nhiệm",
+     "Vế trước nặng nên vế sau là nghĩa vụ: -느니만큼"
+    ],
+    [
+     "<b>형편</b>",
+     "4",
+     "hoàn cảnh, điều kiện sống",
+     "Vế trước của -을망정: 어려운 형편일망정"
+    ],
+    [
+     "<b>속이다</b>",
+     "4",
+     "lừa dối",
+     "Việc không nên làm ở vế sau"
+    ],
+    [
+     "<b>망하다</b>",
+     "4",
+     "phá sản, suy sụp",
+     "Vế trước của -는 한이 있어도"
+    ],
+    [
+     "<b>끝내</b>",
+     "3",
+     "cuối cùng, rốt cuộc",
+     "Kết quả trái mong đợi sau -건만"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 6 cần đọc ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    18,
+    16,
+    38,
+    28
+   ],
+   "dong": [
+    [
+     "<b>-느니만큼</b> (6급)",
+     "vì ... nên (mức nặng)",
+     "Dùng khi nêu lý do có sức nặng, vế sau là nghĩa vụ hay lời khuyên. Không dùng để kể kết quả đã xảy ra",
+     "중요한 일이니만큼 조심해야 한다."
+    ],
+    [
+     "<b>-을망정</b> (6급)",
+     "dù có ... đi nữa",
+     "Dùng khi nhận một bất lợi ở vế trước nhưng vế sau vẫn giữ nguyên. Không dùng khi vế sau là kết quả của vế trước",
+     "가난할망정 정직하게 살았다."
+    ],
+    [
+     "<b>-는 한이 있어도</b> (6급)",
+     "dù phải ... cũng",
+     "Dùng khi nói quyết tâm chấp nhận cái giá lớn. Không dùng khi vế sau không phải quyết tâm hay mong muốn",
+     "밤을 새우는 한이 있어도 끝내겠다."
+    ],
+    [
+     "<b>-건만</b> (6급)",
+     "dù ... mà vẫn",
+     "Dùng khi kết quả thực tế trái hẳn với mong đợi. Không dùng cho nghĩa vụ hay lời khuyên",
+     "기다렸건만 소식이 없다."
+    ],
+    [
+     "<b>-을 바에</b> (6급)",
+     "thà ... còn hơn",
+     "Dùng khi vế trước là lựa chọn không ưng ý, vế sau hay có 차라리. Không dùng để kể hành động đơn thuần",
+     "가기 싫을 바에 차라리 쉬어라."
+    ],
+    [
+     "<b>-는 마당에</b> (6급)",
+     "trong lúc ... như thế này",
+     "Dùng khi hoàn cảnh nặng nề, vế sau là câu hỏi hay lời trách. Không dùng cho việc bình thường",
+     "다 망한 마당에 웃음이 나오니?"
+    ],
+    [
+     "<b>-이라야</b> (6급)",
+     "phải là ... thì mới",
+     "Dùng khi chỉ ra điều kiện cần. Không dùng khi nhiều đối tượng cùng thỏa",
+     "어른이라야 들어갈 수 있다."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Câu",
+    "Phương án bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    20,
+    32,
+    20,
+    28
+   ],
+   "dong": [
+    [
+     "Sai quan hệ hai vế (F3)",
+     "이번 시험은 매우 ( ) 미리 준비해야 한다.",
+     "<s style=\"color:#A32D2D\">중요하건만</s>",
+     "-건만 là \"dù ... mà vẫn\"; vế sau là nghĩa vụ do lý do nặng → 중요하니만큼"
+    ],
+    [
+     "Đúng nghĩa, sai ràng buộc (F2)",
+     "회사가 ( ) 약속한 날짜는 꼭 지키겠다.",
+     "<s style=\"color:#A32D2D\">망할 바에는</s>",
+     "-을 바에 cần 차라리 và hai lựa chọn; vế sau là quyết tâm giữ ngày → 망하는 한이 있어도"
+    ],
+    [
+     "Cùng gốc, sai nghĩa (F1)",
+     "회사가 ( ) 약속한 날짜는 꼭 지키겠다.",
+     "<s style=\"color:#A32D2D\">망하는 이상</s>",
+     "-는 이상 là \"một khi đã\", vế sau là nghĩa vụ rút từ sự thật; ở đây vế sau là quyết tâm bất chấp cái giá"
+    ],
+    [
+     "Sai quan hệ hai vế (F3)",
+     "아무리 어려운 형편( ) 남을 속여서는 안 된다.",
+     "<s style=\"color:#A32D2D\">이니만큼</s>",
+     "-느니만큼 nêu lý do, nhưng 아무리 báo nhượng bộ → 일망정"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: lý do có sức nặng"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "chu": "이번 시험은 매우 ( ) 미리 준비해야 한다.",
+   "pa": [
+    "① 중요하건만",
+    "② 중요하니만큼",
+    "③ 중요할망정",
+    "④ 중요하더라도"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Vế sau: <b>미리 준비해야 한다</b>, một nghĩa vụ"
+    ],
+    [
+     "2",
+     "\"Vì kỳ thi rất quan trọng nên phải chuẩn bị trước\": lý do nặng dẫn tới nghĩa vụ → <b>-느니만큼</b>"
+    ],
+    [
+     "① sai",
+     "-건만 là \"dù ... mà vẫn\", nói kết quả trái mong đợi nên không nối với nghĩa vụ (sai quan hệ, F3)"
+    ],
+    [
+     "③ sai",
+     "-을망정 là nhượng bộ \"dù quan trọng\", rồi vế sau lại là việc nên làm; hai vế không khớp (sai quan hệ, F3)"
+    ],
+    [
+     "④ sai",
+     "-더라도 là nhượng bộ như -을망정, \"dù quan trọng cũng chuẩn bị trước\" không thành ý (cùng gốc, sai nghĩa, F1)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ②</b> 중요하니만큼"
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: nhận bất lợi để giữ nguyên tắc"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "chu": "아무리 어려운 형편( ) 남을 속여서는 안 된다.",
+   "pa": [
+    "① 이니만큼",
+    "② 이라야",
+    "③ 인 마당에",
+    "④ 일망정"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Đầu câu có <b>아무리</b>, vế sau là lời cấm <b>속여서는 안 된다</b>"
+    ],
+    [
+     "2",
+     "\"Dù hoàn cảnh khó đến đâu cũng không được lừa người\": nhận bất lợi nhưng giữ nguyên tắc → <b>-을망정</b>"
+    ],
+    [
+     "① sai",
+     "-느니만큼 nêu lý do, \"vì hoàn cảnh khó nên không được lừa\" không có ý nhượng bộ mà 아무리 đòi hỏi (sai quan hệ, F3)"
+    ],
+    [
+     "② sai",
+     "-이라야 là \"phải là ... thì mới\", đặt điều kiện cần, không hợp với 아무리 (sai ràng buộc, F2)"
+    ],
+    [
+     "③ sai",
+     "-는 마당에 nêu hoàn cảnh nặng rồi hay đi với câu hỏi hay lời trách; không đi với 아무리 (sai ràng buộc, F2)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> 일망정"
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3: quyết tâm chấp nhận cái giá lớn"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "chu": "회사가 ( ) 약속한 날짜는 꼭 지키겠다.",
+   "pa": [
+    "① 망하는 한이 있어도",
+    "② 망하는 이상",
+    "③ 망할 바에는",
+    "④ 망하기 일쑤여서"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Vế sau: <b>꼭 지키겠다</b>, một quyết tâm"
+    ],
+    [
+     "2",
+     "\"Dù công ty phải phá sản cũng giữ ngày đã hẹn\": quyết tâm chấp nhận cái giá lớn → <b>-는 한이 있어도</b>"
+    ],
+    [
+     "② sai",
+     "-는 이상 là \"một khi đã\", vế sau là nghĩa vụ rút từ sự thật; \"vì công ty đang phá sản nên giữ ngày hẹn\" không thành ý (cùng gốc, sai nghĩa, F1)"
+    ],
+    [
+     "③ sai",
+     "-을 바에는 cần 차라리 và hai lựa chọn; vế sau không so sánh gì (sai ràng buộc, F2)"
+    ],
+    [
+     "④ sai",
+     "-기 일쑤이다 là \"hay xảy ra\", mô tả thói quen, không hợp với quyết tâm \"지키겠다\" (sai quan hệ, F3)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> 망하는 한이 있어도"
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 10 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Lấy câu 1–2 của 2 đề (4 câu). Che phương án, đọc vế sau, ghi tên quan hệ bằng tiếng Việt"
+    ],
+    [
+     "2",
+     "Mở phương án, chọn trong khoảng 30 giây mỗi câu, chấm"
+    ],
+    [
+     "3",
+     "Mỗi phương án sai: ghi nó sai vì quan hệ (F3), ràng buộc đuôi câu (F2), nghĩa (F1) hay sắc thái (F4)"
+    ],
+    [
+     "4",
+     "Viết một câu ngắn của riêng mình cho mỗi đuôi đã nhầm, đối chiếu bảng ngữ pháp ở trên"
+    ],
+    [
+     "5",
+     "Đưa đuôi nhầm vào thẻ, ôn sau 1 ngày, 3 ngày, 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 6:</b> dạng này nằm ở tuần 2, học dồn cùng cả nhóm câu 1–31 và quay lại ở tuần 6 khi chữa đề. Lộ trình là gợi ý của Miwiz cho người đã học xong nội dung cấp 6. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Văn bản và câu ví dụ do Miwiz soạn, tên người và địa danh là tên hư cấu.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 6 · Câu 1–2 (đề xuất 18 thẻ: 7 thẻ ngữ pháp, 8 thẻ từ báo quan hệ, 3 thẻ trắc nghiệm theo câu mẫu; chưa tạo)."
+  }
+ ]
+}

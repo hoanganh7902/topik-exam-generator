@@ -423,7 +423,7 @@ def main():
           "- Mục tiêu đo và dạng câu của từng câu (dòng \"Đo (cố định)\" ở các file Nghe, Đọc, Viết), kể cả loại văn bản hoặc loại nguồn của từng câu.",
           "- Với TOPIK I và TOPIK II Nghe, Đọc: 4 phương án ①②③④, đúng một đáp án. Với TOPIK II Viết: độ dài, điểm, barem (xem `PBT-standard.md`, mục 5).",
           "- Các điều kiện hợp lệ ở mục 7 và danh mục cấm ở mục 8.", "",
-          "**Linh hoạt (phải đa dạng hóa, chọn ngẫu nhiên cho mỗi đề):** chủ đề và bối cảnh, từ vựng cụ thể, nhân vật, kiểu phương án nhiễu, loại chỗ trống, hình thức câu trả lời, vị trí đáp án đúng, độ khó từng câu, độ dài trong giới hạn; ở phần Viết là chủ đề, loại tài liệu và dạng câu hỏi gợi ý. **Không gán các thứ này theo số câu.** Ví dụ không được quy định \"câu 28 luôn đảo chủ thể\" hay \"câu 29 luôn là lý do của nhân vật khác\".", ""]
+          "**Linh hoạt (phải đa dạng hóa, chọn ngẫu nhiên cho mỗi đề):** chủ đề và bối cảnh, từ vựng cụ thể, nhân vật, kiểu phương án nhiễu, loại chỗ trống, hình thức câu trả lời, vị trí đáp án đúng, độ khó trong giới hạn từng dạng câu, độ dài trong giới hạn; ở phần Viết là chủ đề, loại tài liệu và dạng câu hỏi gợi ý. **Không gán các thứ này theo số câu.** Ví dụ không được quy định \"câu 28 luôn đảo chủ thể\" hay \"câu 29 luôn là lý do của nhân vật khác\".", ""]
     C += ["## 2. Chủ đề và bối cảnh", "",
           "- Mỗi nhóm câu rút **ngẫu nhiên** chủ đề riêng từ mục lục giáo trình; hai nhóm trong cùng một đề không dùng cùng chủ đề (trừ hai câu dùng chung một đoạn). TOPIK I rút chủ đề cấp 1–2; TOPIK II rút chủ đề cấp 3–6 và các lĩnh vực xã hội, khoa học, kinh tế, giáo dục, văn hóa, lịch sử, sức khỏe, tâm lý, môi trường.",
           ]
@@ -454,7 +454,7 @@ def main():
           "5. **Loại chỗ trống** (liên từ, vĩ tố, cụm) chọn ngẫu nhiên; trong các nhóm điền chỗ trống của một phần Đọc có ít nhất 2 loại khác nhau và mỗi loại không quá 40% số chỗ trống. **Ngoại lệ TOPIK I từ PBT-T1-0088 (2026-12-23):** 8 chỗ ㉠ của phần Đọc theo cơ cấu đề thật 8 kỳ (cụm 4–7, vĩ tố 0–4, liên từ 0–1), xem `topik1-doc-doan.md`.",
           "6. **Chủ đề và bối cảnh** không trùng giữa các nhóm trong đề (mục 2); được phép lặp với các đề khác. Nghe TOPIK I dùng ít nhất 6 bối cảnh khác nhau; Nghe TOPIK II dùng ít nhất 8 chủ đề khác nhau.",
           "7. **Độ giống giữa hai đề:** tỉ lệ câu cùng ý với một câu của đề khác (cùng tình huống, cùng thông tin cần nghe hoặc đọc và cùng đáp án đúng, dù diễn đạt khác) không quá 20% so với bất kỳ đề nào trong sổ đề. Lặp chủ đề hoặc bối cảnh không tính là giống; nội dung câu hỏi và đáp án phải khác. **Ngoại lệ TOPIK I Nghe câu 1–14 và Đọc câu 31–39 (từ PBT-T1-0088, người dùng duyệt 2026-12-18):** đề thật lặp đáp án qua các kỳ (은행, 서점, 고향, 나라, 아주...), nên được dùng lại đáp án (Nghe 5–14 và Đọc 31–33 lấy từ danh sách `topik1-nghe-dap-an.md`); chỉ tính trùng khi lời thoại hoặc đoạn văn gần như y hệt.",
-          "8. **Độ khó:** bậc từng câu rút ngẫu nhiên theo phân bố cố định của đề (bảng khung câu ở bước 3), không gắn một bậc với một số câu cố định giữa các đề.",
+          '8. **Độ khó (Nghe T1, đính chính 2026-12-24):** không chia đều 1/3 rồi xáo toàn bài. Câu 1–4 giữ cơ bản (nhãn dễ); 5–14 chỉ dễ/vừa; từ 15 nhãn dễ/vừa/khó chỉ so tương đối trong cùng nhóm dạng. Xáo trong nhóm, không ép đủ 10 câu khó toàn phần Nghe. Đây là chính sách soạn để giữ khuôn đề thật, không phải tỷ lệ độ khó thống kê do NIIED công bố. Dạng câu, từ vựng, ngữ pháp và độ dài theo guide luôn ưu tiên hơn nhãn. TOPIK II Nghe/Đọc: câu thật 1–12 dễ/vừa, 13–36 dễ/vừa/khó, 37–50 vừa/khó; chỉ xáo trong nhóm dạng (xem `topik2-phan-bo-do-kho.md`). Đọc T1 giữ quy tắc hiện hành.',
           "9. **TOPIK II Viết:** chủ đề câu 52, tài liệu câu 53 và chủ đề câu 54 chọn ngẫu nhiên; hai đề liên tiếp không dùng cùng loại tài liệu câu 53 và cùng dạng ba câu hỏi gợi ý của câu 54.", ""]
     C += ["## 6. Độ khó", "",
           f"- **TOPIK I:** không dùng điểm của câu làm bậc độ khó (kiểm trên {n_pt} nhóm có điểm khác nhau: câu điểm cao không nhất quán dài hơn hay khó từ hơn câu điểm thấp).",
@@ -503,17 +503,19 @@ def main():
     N2t = [f"# Design-guide TOPIK II PBT: Nghe (câu 1–50)", "",
            "Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Câu lệnh theo hướng dẫn câu lệnh NIIED hiện hành.", "",
            "Lời thoại viết dạng `여자 :` / `남자 :`; lượt cần chọn để trống bằng `____`. Độ dài tính bằng số chữ Hàn của lời thoại. Quy tắc chung (cố định và linh hoạt, thư viện nhiễu, quy tắc đa dạng, từ vựng, độ khó, cấm) ở `chung.md`.", ""]
+    N2t += ['**Phân bổ độ khó TOPIK II (2026-12-24):** Nghe và Đọc dùng số câu thật 1–50: câu 1–12 dễ/vừa, 13–36 dễ/vừa/khó, 37–50 vừa/khó. Chỉ xáo trong cùng nhóm dạng, không chia đều 1/3 rồi xáo toàn phần. Nhãn là mục tiêu biên soạn, không phải độ khó thống kê của NIIED; dạng câu, tỷ lệ từ và giới hạn độ dài trong guide luôn ưu tiên. Không bắt từng câu khó hơn câu đứng trước. Viết giữ khuôn 51–54, không gán nhãn ngẫu nhiên. Căn cứ và giới hạn: `topik2-phan-bo-do-kho.md`.', ""]
     for (a, b), sp in N2.items():
         N2t += section2(a, b, sp, "nghe")
     (OUT / "topik2-nghe.md").write_text("\n".join(N2t), encoding="utf-8")
     D2t = [f"# Design-guide TOPIK II PBT: Đọc (câu 1–50)", "",
            "Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Câu lệnh theo hướng dẫn câu lệnh NIIED hiện hành.", "",
            "Độ dài tính bằng số chữ Hàn của đoạn và câu hỏi (không tính phương án); nhóm hai câu dùng chung một đoạn thì đoạn tính cho cả hai câu. Quy tắc chung ở `chung.md`.", ""]
+    D2t += ['**Phân bổ độ khó TOPIK II (2026-12-24):** Nghe và Đọc dùng số câu thật 1–50: câu 1–12 dễ/vừa, 13–36 dễ/vừa/khó, 37–50 vừa/khó. Chỉ xáo trong cùng nhóm dạng, không chia đều 1/3 rồi xáo toàn phần. Nhãn là mục tiêu biên soạn, không phải độ khó thống kê của NIIED; dạng câu, tỷ lệ từ và giới hạn độ dài trong guide luôn ưu tiên. Không bắt từng câu khó hơn câu đứng trước. Viết giữ khuôn 51–54, không gán nhãn ngẫu nhiên. Căn cứ và giới hạn: `topik2-phan-bo-do-kho.md`.', ""]
     for (a, b), sp in D2.items():
         D2t += section2(a, b, sp, "doc")
     (OUT / "topik2-doc.md").write_text("\n".join(D2t), encoding="utf-8")
     V = [f"# Design-guide TOPIK II PBT: Viết (câu 51–54)", "",
-         "Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Phần Viết là câu tự luận: thay phương án nhiễu bằng **đáp án mẫu và barem**. Quy tắc chung ở `chung.md`.", "", VIET]
+         "Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Phần Viết là câu tự luận: thay phương án nhiễu bằng **đáp án mẫu và barem**. Quy tắc chung ở `chung.md`.", "", '**Phân bổ độ khó TOPIK II (2026-12-24):** Nghe và Đọc dùng số câu thật 1–50: câu 1–12 dễ/vừa, 13–36 dễ/vừa/khó, 37–50 vừa/khó. Chỉ xáo trong cùng nhóm dạng, không chia đều 1/3 rồi xáo toàn phần. Nhãn là mục tiêu biên soạn, không phải độ khó thống kê của NIIED; dạng câu, tỷ lệ từ và giới hạn độ dài trong guide luôn ưu tiên. Không bắt từng câu khó hơn câu đứng trước. Viết giữ khuôn 51–54, không gán nhãn ngẫu nhiên. Căn cứ và giới hạn: `topik2-phan-bo-do-kho.md`.', "", VIET]
     (OUT / "topik2-viet.md").write_text("\n".join(V), encoding="utf-8")
 
     h = []

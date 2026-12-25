@@ -38,14 +38,11 @@ GAP_2LAN_NGAN, GAP_2LAN_DAI = ("1 s", "1 s"), ("2,5 s", "2,2 s")  # quanh "다�
 GAP_2LAN_KHONG_LOI = "4 s"  # giữa hai lần đọc khi chưa có "다시 들으십시오" (TOPIK I câu 1–4)
 
 
-# CHUẨN ÂM THANH MỚI (người dùng chốt 2026-12-23, sau khi đo audio thật kỳ 83 T1 và kỳ 96 T2): áp từ PBT-T1-0088 và PBT-T2-0089; đề trước giữ chuẩn cũ.
-# Đo bằng ffmpeg silencedetect: đề thật T1 nói 3,1–3,3 âm tiết/giây, giọng cũ (rate 0%) 5,6–5,7; thời gian có tiếng T1 thật 16,5–16,9 phút so với 11,4–12,3
-# (tỉ lệ 1,4–1,5 mỗi câu); T2 thật 34,9 phút có tiếng so với 28,5 (1,22–1,25). Nghỉ chọn đáp án đo cùng cách: T1 thật 20 / 23 / 40,6 s (mình 25 / 26 / 46),
-# T2 thật 11,2–12,3 s ở mọi câu (mình 14–18); độ lệch đo +1 s so với giá trị đặt. Xem standard/media-standard.md 1.3, 1.5.
-# Chọn rate bằng cách tạo thử audio thật rồi so từng câu với audio đề thật (2026-12-23): T1 −35% cho thời lượng mỗi câu bằng 0,97–1,12 lần đề thật ở câu 8–20 và 25
-# (câu 21–24, 29 dài hơn 18–35% vì lời thoại của mình dài hơn đề thật); T2 −20% cho tổng ước lượng 64,5 phút vượt trần 62 của chuẩn T2, nên chọn −15%.
+# Nghỉ chọn đáp án mới áp từ T1-0088/T2-0089; đề trước giữ quãng nghỉ cũ.
+# 2026-12-24: người dùng yêu cầu giữ tốc độ +0% cho cả T1/T2.
+# Feedback nghe khó được xử lý bằng khuôn câu hỏi và nội dung, không giảm rate.
 MOI_T1_TU, MOI_T2_TU = 88, 89
-RATE_MOI = {"T1": "-35%", "T2": "-15%"}
+RATE_MOI = {"T1": "+0%", "T2": "+0%"}
 
 
 def chuan_moi(ma):

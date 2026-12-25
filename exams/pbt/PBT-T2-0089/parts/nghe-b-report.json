@@ -1,0 +1,208 @@
+{
+  "part": "nghe-b",
+  "da_soan": {
+    "pham_vi": "31–50",
+    "so_cau": 20,
+    "so_nhom": 10,
+    "tep": "parts/nghe-b.md",
+    "so_chu_Han_loi_thoai_khong_tinh_nhan_nguoi_noi": {
+      "31–32": 243,
+      "33–34": 199,
+      "35–36": 233,
+      "37–38": 255,
+      "39–40": 269,
+      "41–42": 257,
+      "43–44": 285,
+      "45–46": 288,
+      "47–48": 317,
+      "49–50": 283
+    }
+  },
+  "checks": {
+    "lenh_cuoi": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0089 nghe-b --final",
+    "exit_code": 0,
+    "cau_truc": "20 câu, 0 lỗi; 12 ghi chú do cùng đoạn nghe gắn hai câu, tương ứng 7 mục từ ngoài kho trong hạn mức cho phép",
+    "dinh_dang": "Đã qua kiểm định dạng trong part-check; mỗi VOICE ở một code fence riêng, phương án ①②③④ trên cùng một dòng, Câu giới thiệu có ở 37–50",
+    "ngu_phap": {
+      "chan": 0,
+      "canh_bao": 0,
+      "ghi_chu": 0,
+      "da_sua": [
+        "각자 읽게 두면 → 각자 읽으면",
+        "포기하려 한다 → 포기한다; 바꾸려 한다 → 바꿀 것을 제안한다"
+      ]
+    },
+    "kiem_theo_dot": [
+      {
+        "pham_vi": "31–38",
+        "ket_qua_noi_dung_sau_sua": "0 lỗi; lỗi định dạng lúc phần chưa đủ là yêu cầu VOICE các câu chưa soạn/ngoài phạm vi, đã hết khi chạy --final"
+      },
+      {
+        "pham_vi": "39–44",
+        "ket_qua_noi_dung_sau_sua": "0 lỗi; rút lời thoại 39–40 về 269 chữ Hàn; lỗi VOICE phần chưa đủ đã hết ở --final"
+      },
+      {
+        "pham_vi": "45–50",
+        "exit_code": 0,
+        "ket_qua": "0 lỗi; rút 47–48 về 317 chữ và 49–50 về 283 chữ, thay 충당 trong phương án"
+      }
+    ],
+    "tu_giai": "Đã tự thử bốn phương án từng câu; từng nhiễu ghi mã và lý do sai cụ thể. Đây là tự kiểm của tác nhân soạn, không phải giải mù hay duyệt bản ngữ.",
+    "tra_tu": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "cach_chon": "Khớp chính xác tu_tieng_Han + id mục từ + id nghĩa; không dùng ví dụ làm nội dung đề",
+      "luu_y_cap": "Trình độ KRDICT sơ/trung/cao chỉ là tham khảo, không tương đương chính xác TOPIK 1–6. 없음 nghĩa là KRDICT không gắn trình độ.",
+      "bang_dan_chung_tu_con_giu": [
+        {
+          "tu_tieng_Han": "쓰임",
+          "id": "600476",
+          "nghia_id": "1",
+          "nghia_Han": "재료나 도구, 수단이 실제로 사용되는 곳. 또는 그 용도.",
+          "nghia_Viet": "Sự sử dụng, công dụng của vật liệu/công cụ/phương tiện",
+          "trinh_do_KRDICT": "없음",
+          "cau": "35–36",
+          "nghia_trong_de": "vật liệu cũ có công dụng mới",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=600476"
+        },
+        {
+          "tu_tieng_Han": "들판",
+          "id": "49969",
+          "nghia_id": "1",
+          "nghia_Han": "넓게 펼쳐진 들.",
+          "nghia_Viet": "Đồng ruộng, cánh đồng trải rộng",
+          "trinh_do_KRDICT": "고급",
+          "cau": "37–38",
+          "nghia_trong_de": "cây ngoài cánh đồng có nhiều gió",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=49969"
+        },
+        {
+          "tu_tieng_Han": "줄기",
+          "id": "79400",
+          "nghia_id": "1",
+          "nghia_Han": "식물을 받치고 뿌리에서 빨아들인 수분이나 양분을 나르며, 잎이나 가지, 열매 등이 붙는 부분.",
+          "nghia_Viet": "Thân cây",
+          "trinh_do_KRDICT": "중급",
+          "cau": "37–38",
+          "nghia_trong_de": "thân cây phát triển dày hơn để chịu gió, không phải nhánh sông hay mạch câu chuyện",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79400"
+        },
+        {
+          "tu_tieng_Han": "울림",
+          "id": "69335",
+          "nghia_id": "1",
+          "nghia_Han": "소리가 무엇에 부딪혀 다시 울려 나오는 현상. 또는 그 소리.",
+          "nghia_Viet": "Sự vang lại, sự dội lại",
+          "trinh_do_KRDICT": "고급",
+          "cau": "39–40",
+          "nghia_trong_de": "âm vang của nhạc cụ gỗ",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69335"
+        },
+        {
+          "tu_tieng_Han": "나란히",
+          "id": "16302",
+          "nghia_id": "1",
+          "nghia_Han": "줄을 선 모양이 나오고 들어간 곳이 없이 고르고 가지런하게.",
+          "nghia_Viet": "Ngay ngắn, ngay hàng thẳng lối",
+          "trinh_do_KRDICT": "중급",
+          "cau": "43–44",
+          "nghia_trong_de": "đặt các sản phẩm thành hàng cạnh nhau để so sánh",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16302"
+        },
+        {
+          "tu_tieng_Han": "되풀이",
+          "id": "48236",
+          "nghia_id": "1",
+          "nghia_Han": "같은 말이나 일을 자꾸 반복함. 또는 같은 일이 자꾸 일어남.",
+          "nghia_Viet": "Sự lặp lại",
+          "trinh_do_KRDICT": "중급",
+          "cau": "47–48",
+          "nghia_trong_de": "lặp lại nguyên hình thức lễ hội cũ",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48236"
+        },
+        {
+          "tu_tieng_Han": "덮다",
+          "id": "67468",
+          "nghia_id": "4",
+          "nghia_Han": "펼쳐져 있는 책 등을 닫다.",
+          "nghia_Viet": "Gập lại, đóng cuốn sách đang mở lại",
+          "trinh_do_KRDICT": "중급",
+          "cau": "49–50",
+          "nghia_trong_de": "gấp tài liệu ghi chép lại rồi tự nhớ nội dung, không phải che giấu sự việc",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468"
+        }
+      ],
+      "tu_tung_bi_bao_nhung_da_thay": [
+        {
+          "tu_tieng_Han": "철회",
+          "id": "77361",
+          "nghia_id": "1",
+          "nghia_Viet": "Sự thu hồi, sự rút lại điều đã chủ trương/đề xuất",
+          "trinh_do_KRDICT": "고급",
+          "thay_bang": "주장을 바꾸다",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=77361"
+        },
+        {
+          "tu_tieng_Han": "출품",
+          "id": "79061",
+          "nghia_id": "1",
+          "nghia_Viet": "Sự đưa tác phẩm/vật phẩm ra triển lãm",
+          "trinh_do_KRDICT": "고급",
+          "thay_bang": "선보일 작품",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79061"
+        },
+        {
+          "tu_tieng_Han": "출품작",
+          "id": null,
+          "nghia_id": null,
+          "trang_thai": "Không có mục từ khớp chính xác trong kho KRDICT cục bộ; chưa xác minh độc lập từ ghép này. Đã bỏ khỏi đề.",
+          "thay_bang": "작품"
+        },
+        {
+          "tu_tieng_Han": "굵기",
+          "id": "33703",
+          "nghia_id": "1",
+          "nghia_Viet": "Độ lớn của chiều rộng/chu vi vật, không phải độ cao thấp của giọng nói",
+          "trinh_do_KRDICT": "고급",
+          "thay_bang": "đổi cả phương án thành nhận định chỉ dựa vào 높이",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=33703"
+        },
+        {
+          "tu_tieng_Han": "충당",
+          "id": "79103",
+          "nghia_id": "1",
+          "nghia_Viet": "Sự bổ sung phần còn thiếu",
+          "trinh_do_KRDICT": "고급",
+          "thay_bang": "마련한다",
+          "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=79103"
+        }
+      ],
+      "tu_con_giu_chua_xac_minh": []
+    }
+  },
+  "nghi_ngo_j1": {
+    "so_cap": 0,
+    "nguong": 0.45,
+    "so_de_doi_chieu": 88,
+    "so_de_dang_soan_song_song_duoc_cong_cu_nap": 0,
+    "ghi_chu": "Không có cặp nghi ngờ cần phân xử trùng ý/bề mặt. Chưa coi kết quả này là giải mù hay duyệt bản ngữ."
+  },
+  "chu_de": {
+    "31–32": "Tranh luận về cách vận hành chương trình đọc sách ở công viên sau thông báo; cho người tham gia tự chọn cách đọc/thảo luận",
+    "33–34": "Lịch sử thay đổi kỹ thuật làm giấy từ thủ công sang cơ giới hóa",
+    "35–36": "Phát biểu khai mạc triển lãm thủ công từ vật liệu đời sống",
+    "37–38": "Cây điều chỉnh cách sinh trưởng để thích nghi với gió",
+    "39–40": "Nghệ nhân làm nhạc cụ gỗ giải thích xử lý vật liệu, chuyển sang chủ đề bảo quản",
+    "41–42": "Nhiệt độ ảnh hưởng đến cảm nhận vị và mùi thực phẩm",
+    "43–44": "Quan sát, ghi kết quả nung và tích lũy kỹ thuật trong nghề gốm",
+    "45–46": "Lực ma sát cần thay đổi tùy động tác thể thao",
+    "47–48": "Phục hồi lễ hội địa phương: giữ ý nghĩa, điều chỉnh hình thức theo thực tế",
+    "49–50": "Ghi chép hỗ trợ trí nhớ tùy cách lựa ý, diễn đạt và tự nhớ lại"
+  },
+  "limitations": [
+    "Nhóm 31–32 chuyển chủ đề thông báo thành tranh luận về cách thực hiện chương trình vì design-guide bắt buộc một cuộc tranh luận nam/nữ, không được viết độc thoại thông báo.",
+    "Chỉ soạn và tự kiểm phần nghe-b; chưa giải mù, duyệt bản ngữ, evals hay kiểm toàn đề.",
+    "Không tạo media, không nghe audio, không upload, không Telegram.",
+    "Các mức khó bám khung và chức năng nhóm; không phải độ khó đã đo bằng dữ liệu thí sinh.",
+    "Mục từ 출품작 không có kết quả chính xác trong KRDICT cục bộ và đã được thay bằng 작품; không còn từ ngoài kho chưa xác minh trong bản hiện tại."
+  ]
+}

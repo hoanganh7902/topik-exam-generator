@@ -38,14 +38,10 @@ Các tiêu chí dưới đây rút ra từ số đo đề thật **một lần**
 
 | Loại | rate |
 |---|---|
-| TOPIK I, mọi câu 1–30 | **−35%** (từ PBT-T1-0088; người dùng chốt 2026-12-23 sau khi đo audio đề thật; đề trước: 0%) |
-| TOPIK II, mọi câu 1–50 | **−15%** (từ PBT-T2-0089; người dùng chốt 2026-12-23; đề trước: 0%) |
+| TOPIK I, mọi câu 1–30 | **+0%** (giữ tốc độ bình thường, người dùng đính chính 2026-12-24) |
+| TOPIK II, mọi câu 1–50 | **+0%** (giữ tốc độ bình thường, người dùng đính chính 2026-12-24) |
 
-**Căn cứ đo (2026-12-23, ffmpeg silencedetect −40 dB, quãng nghỉ ≥ 0,4 s; audio thật kỳ 83 T1 và kỳ 96 T2 trong `exams/pbt/TOPIK_De_thi/*/Ky_NN/Audio_*.zip`):**
-- TOPIK I: đề thật nói 3,1–3,3 âm tiết/giây; giọng ở rate 0% là 5,6–5,7 (nhanh gấp 1,75). Thời gian có tiếng mỗi câu của đề thật gấp 1,4–1,5 lần của mình; tổng có tiếng 16,5–16,9 phút so với 11,4–12,3.
-- TOPIK II: thời gian có tiếng thật 34,9 phút so với 28,5 (gấp 1,22–1,25). −20% cho tổng ước lượng 64,5 phút, vượt trần 62 của chuẩn T2, nên chọn −15%.
-- Chọn bằng cách tạo thử audio thật rồi so từng câu với đề thật: T1 −35% cho thời lượng mỗi câu bằng 0,97–1,12 lần đề thật ở câu 8–20 và 25; câu 21–24 và 29 dài hơn 18–35% vì lời thoại của mình dài hơn đề thật.
-- **Tiền lệ ngược:** 2026-12-04 người dùng chốt rate 0% vì −30%/−35% bị phản hồi là chậm quá. Số đo cho thấy đề thật còn chậm hơn thế, nên 2026-12-23 đổi lại theo đề thật. Đổi một hằng số `RATE_MOI` ở `skill/scripts/b4_gen_scripts.py`.
+**Đính chính 2026-12-24:** người dùng yêu cầu giữ nguyên tốc độ. Feedback là nội dung phần Nghe khó hơn đề thật, đặc biệt câu 1–2 TOPIK I; xử lý bằng khuôn câu hỏi, từ vựng và ngữ pháp. Hủy thay đổi rate −35%/−15% ngày 23/12. Số đo tốc độ trước đó không phải lý do để tự thay đổi rate. `RATE_MOI` trong `skill/scripts/b4_gen_scripts.py` đều là `+0%`.
 
 ### 1.4 Số lần đọc
 
@@ -183,9 +179,8 @@ Cấu trúc bộ tệp:
 
 - Có đủ số tệp (TOPIK I: 31, TOPIK II: 51).
 - Đúng định dạng và thông số ở mục 1.8.
-- Tổng thời lượng chênh không quá khoảng 2 phút so với thời gian làm bài (TOPIK I: 40 đến 42 phút). TOPIK II: chấp nhận khoảng 50 đến 62 phút (đề thật 62,0 phút); với chuẩn âm thanh mới (rate −15%, nghỉ 11/10 giây, từ PBT-T2-0089) ước lượng khoảng 61–62 phút. TOPIK I: đề thật 39,8 phút; với chuẩn mới (rate −35%) ước lượng khoảng 45 phút nếu lời thoại giữ độ dài cũ (dài hơn đề thật 2–39% ở câu 17–30); từ 2026-12-24 luật độ dài lời thoại (`design-guide/pbt/topik1-nghe-loi-thoai.md`) đưa tổng lời thoại về mức đề thật, ước tính còn khoảng 41–42 phút nếu bám trung bình của bảng, tối đa khoảng 44 phút nếu tổng lời thoại sát trần 1250 (tiết kiệm khoảng 3,4 phút khi về trung bình = 200 chữ × 2 lần đọc × 0,5 giây/chữ ở −35%; ước tính, chưa đo trên đề thật của mình); không có chuẩn thời lượng bắt buộc cho T1.
+- TOPIK II: chấp nhận khoảng 50–62 phút. TOPIK I không có chuẩn thời lượng bắt buộc. Ước lượng lại từ kịch bản ở rate +0% và đo audio sau khi dựng; các ước lượng 41–45 phút T1 / 61–62 phút T2 ở rate giảm ngày 23/12 đã hết hiệu lực.
 - Nghe lại các từ khó phát âm.
-- **Ghi chú đo TOPIK II (2026-12-03, PBT-T2-0001):** rate −20%/−35% ở mục 1.3 cho tổng thời lượng ước 67–70 phút với đề có tổng chữ Nghe nằm trong khoảng đề thật, vượt chuẩn 60–62 phút; chưa rõ do rate hay độ dài nội dung (mới tổng hợp thử 7 tệp, xem `skill/evals/evals-topik2.md` mục 5). **Cập nhật 2026-12-23:** đã chọn rate −15% cho T2 cùng nghỉ đáp án 11/10 giây (mục 1.3, 1.5), ước lượng 61–62 phút.
 
 ## Phần 2. Hình ảnh (ảnh)
 

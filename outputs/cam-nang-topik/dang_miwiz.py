@@ -20,7 +20,7 @@ sys.path.insert(0, HERE)
 from miwiz_api import Client, ApiError  # noqa: E402
 import dung_html  # noqa: E402
 
-CHU_DE = {"TOPIK I": (36535, "Cẩm nang ôn thi TOPIK I"), "TOPIK II": (36537, "Cẩm nang ôn thi TOPIK II")}
+CHU_DE = {"TOPIK I": (36535, "Sổ tay ôn thi TOPIK I"), "TOPIK II": (36537, "Sổ tay ôn thi TOPIK II")}
 
 
 def kiem_may(paths):

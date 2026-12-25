@@ -1,0 +1,631 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn nội dung giống (Đọc 9–12) · TOPIK II cấp 5",
+  "nhan": "CẨM NANG TOPIK II · CẤP 5 · ĐỌC",
+  "ten": "Câu 9–12: Chọn nội dung giống (văn bản, biểu đồ)",
+  "thong_ke": "<b>4 câu</b> · <b>8 điểm</b> · thông báo, biểu đồ, <b>2 bài báo ngắn</b>",
+  "tran_tu_vung": 6
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 5. Đọc bản đồ, học cách đối chiếu từng chi tiết và cách đọc biểu đồ, làm 3 câu mẫu (thông báo, biểu đồ, bài báo) rồi mới luyện đề."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng câu",
+     "Câu 9 thông báo · câu 10 bảng hoặc biểu đồ · câu 11–12 bài báo ngắn. 4 phương án là câu kể, đúng một câu khớp"
+    ],
+    [
+     "Công thức 3 bước",
+     "Gạch chi tiết trong phương án → tìm đúng dòng trong văn bản → chỉ chọn khi khớp cả người, số, nơi, thời gian, nhân quả và chiều có, không"
+    ],
+    [
+     "Biểu đồ",
+     "So từng cặp số mà phương án nhắc, kể cả phép tính nhỏ: gấp đôi, tăng bao nhiêu điểm phần trăm, đứng thứ mấy. Cấp 5: phương án nói lại số bằng lời (\"gần gấp đôi\") nên phải tự tính"
+    ],
+    [
+     "Bẫy phương án",
+     "Đảo thứ hạng hoặc chiều tăng giảm · đổi số, giờ, nơi · trái nội dung · không được nhắc · tuyệt đối hóa · đảo nhân quả, hoặc kể kế hoạch như việc đã xong"
+    ],
+    [
+     "Luyện 10 phút",
+     "Mỗi phương án đánh ✓ ✗ kèm số dòng làm căn cứ"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 5"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 9–12: mỗi câu 2 điểm · cộng <b>8 điểm</b>"
+    ],
+    [
+     "Cấp 5 cần",
+     "190/300 tổng. Chia đều ba phần: Đọc khoảng 64/100, tức 32 câu đúng trên 50. Cấp tính theo tổng điểm, bảng chia đều chỉ để ước lượng; vì Viết khó lấy điểm, Đọc thường phải gánh nhiều hơn"
+    ],
+    [
+     "Vùng cần chắc",
+     "Câu 1–41 phần lớn (cách Miwiz suy từ bảng độ dài và độ khó, không phải quy định). Câu 9–12 có căn cứ nằm ngay trong văn bản, đối chiếu từng chi tiết là lấy được điểm, nên cấp 5 cần đúng ít nhất ba trong bốn câu và nên làm xong trong khoảng 4–5 phút để dành giờ cho câu 19–41"
+    ],
+    [
+     "Chia giờ",
+     "Câu 1–18 (văn bản ngắn) khoảng 15 phút, tức chưa tới 1 phút một câu. Đây là gợi ý của Miwiz theo độ dài văn bản, không phải quy định"
+    ],
+    [
+     "Năng lực cần có",
+     "Đọc được bài về chính trị, kinh tế, xã hội, khoa học; phần lớn bài báo; thơ, truyện tương đối dễ; tùy bút, truyện: suy luận, nắm thái độ tác giả (mô tả cấp 5 của NIIED)"
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn tô một phương án rồi đi tiếp, đánh dấu để quay lại nếu còn giờ."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음 글 또는 그래프의 내용과 같은 것을 고르십시오."
+    ],
+    [
+     "Văn bản",
+     "Bốn loại cố định: thông báo (9), bảng hoặc biểu đồ (10), bài báo (11, 12). Thông báo và biểu đồ in dạng hình"
+    ],
+    [
+     "Độ dài",
+     "Bài báo đến khoảng 141 chữ Hàn. Thông báo, biểu đồ tính theo số mục và số liệu"
+    ],
+    [
+     "Phương án",
+     "4 câu kể, mỗi câu khoảng 13–23 chữ, đuôi -다. Đúng một câu khớp"
+    ],
+    [
+     "Từ vựng",
+     "44–96% từ nội dung là từ cấp 1–2; bài báo có thể có từ cấp cao hơn, tối đa khoảng 25% là từ cấp 5–6"
+    ],
+    [
+     "Cấp 5 khác cấp 4 ở đâu",
+     "Bài báo về kinh tế, xã hội có bối cảnh và kế hoạch, không chỉ nêu việc đã làm. Đáp án nói lại bằng từ khác hoặc phải tính (gần gấp đôi, tăng bao nhiêu); nhiễu đảo nhân quả hoặc nói kế hoạch như việc đã xong"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    30,
+    58
+   ],
+   "dong": [
+    [
+     "1",
+     "4 phương án trước",
+     "Gạch từ khóa: người, số, giờ, nơi, phủ định. Phương án có 모든, 항상, 반드시 hoặc 이미 thì nghi ngờ"
+    ],
+    [
+     "2",
+     "Dòng tương ứng trong văn bản",
+     "Thông báo: dò theo nhãn (대상, 기간, 연습). Biểu đồ: tìm đúng hàng, đúng năm. Bài báo: tìm câu có cùng từ khóa"
+    ],
+    [
+     "3",
+     "So từng chi tiết",
+     "Chỉ chọn khi khớp hết. Lệch một chi tiết là sai, dù phần còn lại giống nguyên văn"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Đáp án hay nói lại bằng từ khác:</b> 매주 화요일, 목요일 → 일주일에 두 번; 10%에서 19%로 → 두 배 가까이 늘었다; 할인해 줄 계획이다 → 더 싸게 낼 수 있게 될 예정이다. Phương án lặp nguyên văn bài thường bị đổi một chi tiết."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: thông báo, biểu đồ, bài báo"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Cấp",
+    "Nghĩa",
+    "Gặp ở đâu"
+   ],
+   "rong": [
+    22,
+    10,
+    30,
+    38
+   ],
+   "dong": [
+    [
+     "<b>모집</b>",
+     "3",
+     "tuyển, chiêu mộ",
+     "Thông báo: 회원 모집, 참가자 모집"
+    ],
+    [
+     "<b>대상</b>",
+     "3",
+     "đối tượng",
+     "Thông báo: 모집 대상, ai được đăng ký"
+    ],
+    [
+     "<b>참가자</b>",
+     "5",
+     "người tham gia",
+     "Thông báo, bài báo: 참가자, 참가 신청"
+    ],
+    [
+     "<b>비율</b>",
+     "4",
+     "tỉ lệ",
+     "Tiêu đề biểu đồ: 출근 방법 비율"
+    ],
+    [
+     "<b>증가</b>",
+     "3",
+     "tăng",
+     "Biểu đồ, bài báo: 늘다, 높아지다"
+    ],
+    [
+     "<b>감소</b>",
+     "4",
+     "giảm",
+     "Biểu đồ, bài báo: 줄다, 낮아지다"
+    ],
+    [
+     "<b>도보</b>",
+     "5",
+     "đi bộ",
+     "Biểu đồ phương tiện đi lại: 자전거·도보"
+    ],
+    [
+     "<b>공유</b>",
+     "5",
+     "dùng chung, chia sẻ",
+     "Bài báo: 공유 자전거"
+    ],
+    [
+     "<b>이용자</b>",
+     "4",
+     "người sử dụng",
+     "Bài báo: số người dùng tăng"
+    ],
+    [
+     "<b>반납</b>",
+     "3",
+     "trả lại",
+     "Bài báo, thông báo: nơi trả, hạn trả"
+    ],
+    [
+     "<b>추가</b>",
+     "4",
+     "thêm vào",
+     "Bài báo: 추가 요금, khoản phải trả thêm"
+    ],
+    [
+     "<b>지정</b>",
+     "4",
+     "chỉ định, quy định sẵn",
+     "Bài báo: 지정된 장소"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 5 cần đọc ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    16,
+    36,
+    28
+   ],
+   "dong": [
+    [
+     "<b>-는 가운데</b> (5급)",
+     "trong lúc, giữa lúc",
+     "Dùng ở bài báo khi nêu bối cảnh đang diễn ra rồi mới nêu quyết định. Không dùng cho hai việc nối tiếp nhau",
+     "이용자가 늘어나는 가운데 요금을 올렸다."
+    ],
+    [
+     "<b>-는 동시에</b> (5급)",
+     "đồng thời",
+     "Dùng khi hai việc hoặc hai tính chất cùng lúc, hay gặp ở kế hoạch. Không dùng cho việc nối tiếp",
+     "장소를 늘리는 동시에 할인도 한다."
+    ],
+    [
+     "<b>-는데도</b> (5급)",
+     "dù ... vẫn",
+     "Dùng khi vế sau trái với điều dự đoán từ vế trước. Không dùng khi vế sau là kết quả thuận",
+     "값이 올랐는데도 손님이 늘었다."
+    ],
+    [
+     "<b>-는 반면</b> (3급, nhắc lại)",
+     "trong khi, ngược lại",
+     "Dùng khi biểu đồ hoặc bài báo so hai mặt trái chiều. Không dùng cho hai điều cùng chiều",
+     "자가용은 줄어든 반면 자전거는 늘었다."
+    ],
+    [
+     "<b>~에 따르면</b> (4급, 에 따라)",
+     "theo ... thì",
+     "Dùng khi dẫn nguồn của số liệu hoặc lời tuyên bố. Không dùng cho ý kiến của chính người viết",
+     "조사에 따르면 이용자가 늘었다."
+    ],
+    [
+     "<b>에 비하여</b> (4급, nhắc lại)",
+     "so với",
+     "Dùng khi so hai mốc hoặc hai nhóm trong biểu đồ. Không dùng để nêu nguyên nhân",
+     "2015년에 비하여 걷는 사람이 늘었다."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Văn bản",
+    "Phương án bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    20,
+    30,
+    26,
+    24
+   ],
+   "dong": [
+    [
+     "Trái nội dung (C3)",
+     "◎ 신청: 3월 4일~15일, 방문 신청만 가능",
+     "<s style=\"color:#A32D2D\">신청은 인터넷으로 할 수 있다.</s>",
+     "Chỉ nhận đăng ký trực tiếp"
+    ],
+    [
+     "Đổi đối tượng (C5)",
+     "◎ 모집 대상: 만 19세 이상 시민",
+     "<s style=\"color:#A32D2D\">초등학생도 신청할 수 있다.</s>",
+     "Đối tượng từ 19 tuổi trở lên"
+    ],
+    [
+     "Không được nhắc (C4)",
+     "Thông báo chỉ nêu đối tượng, thời gian, nơi, phí",
+     "<s style=\"color:#A32D2D\">합창 대회에 나가려고 회원을 모집한다.</s>",
+     "Không có dòng nào nói về cuộc thi"
+    ],
+    [
+     "Tuyệt đối hóa (C6)",
+     "규칙을 지킨 이용자에게는 할인해 줄 계획이다",
+     "<s style=\"color:#A32D2D\">모든 이용자가 요금을 할인받는다.</s>",
+     "Chỉ người giữ quy tắc, và mới là kế hoạch"
+    ],
+    [
+     "Đảo kết quả, kế hoạch (C8)",
+     "반납 장소를 늘리는 동시에 ... 계획이다",
+     "<s style=\"color:#A32D2D\">시는 반납 장소를 이미 늘렸다.</s>",
+     "Mới là kế hoạch, chưa xảy ra"
+    ],
+    [
+     "Đổi thứ hạng (C5)",
+     "2015년 대중교통 52, 자가용 33",
+     "<s style=\"color:#A32D2D\">2015년에는 자가용 이용자가 더 많았다.</s>",
+     "Nhiều hơn là 대중교통 (52)"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1 (kiểu câu 9): thông báo"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+   "chu": "푸른시 시민 합창 모임 회원 모집<br>◎ 모집 대상: 푸른시에 사는 만 19세 이상 시민<br>◎ 신청: 3월 4일(월)~15일(금), 방문 신청만 가능<br>◎ 연습: 매주 화요일, 목요일 저녁 7시~9시<br>◎ 참가 비용: 없음<br>※ 노래를 못 불러도 신청할 수 있습니다.",
+   "pa": [
+    "① 신청은 인터넷으로 할 수 있다.",
+    "② 초등학생도 신청할 수 있다.",
+    "③ 합창 모임 연습은 일주일에 두 번 한다.",
+    "④ 합창 대회에 나가려고 회원을 모집한다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Gạch: 인터넷 + 신청 / 초등학생 / 일주일에 두 번 / 합창 대회"
+    ],
+    [
+     "2",
+     "<b>매주 화요일, 목요일</b> → ③ nói lại thành <b>일주일에 두 번</b>"
+    ],
+    [
+     "① sai",
+     "<b>방문 신청만 가능</b> (trái nội dung, C3)"
+    ],
+    [
+     "② sai",
+     "Đối tượng là <b>만 19세 이상</b> (đổi đối tượng, C5)"
+    ],
+    [
+     "④ sai",
+     "Không có dòng nào nói về cuộc thi hay mục đích tuyển (không được nhắc, C4)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> 합창 모임 연습은 일주일에 두 번 한다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2 (kiểu câu 10): biểu đồ"
+  },
+  {
+   "loai": "p",
+   "chu": "Trong đề, số liệu in thành biểu đồ cột. Ở đây ghi thành bảng, số liệu giữ nguyên; số liệu là ví dụ do Miwiz soạn, không phải thống kê thật."
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "직장인의 출근 방법 비율 (%)",
+    "2015년",
+    "2025년"
+   ],
+   "rong": [
+    50,
+    25,
+    25
+   ],
+   "dong": [
+    [
+     "대중교통",
+     "52",
+     "46"
+    ],
+    [
+     "자가용",
+     "33",
+     "30"
+    ],
+    [
+     "자전거·도보",
+     "10",
+     "19"
+    ],
+    [
+     "기타",
+     "5",
+     "5"
+    ],
+    [
+     "합계",
+     "100",
+     "100"
+    ]
+   ]
+  },
+  {
+   "loai": "doan",
+   "chu": "위 그래프의 내용과 같은 것을 고르십시오.",
+   "pa": [
+    "① 자전거나 걸어서 출근하는 사람의 비율은 십 년 사이에 두 배 가까이 늘었다.",
+    "② 2015년에는 자가용으로 출근하는 사람이 대중교통을 이용하는 사람보다 많았다.",
+    "③ 대중교통을 이용하는 사람의 비율은 십 년 사이에 조금 높아졌다.",
+    "④ 기타를 뺀 모든 출근 방법의 비율이 높아졌다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Gạch: 자전거·도보 hai mốc / 2015 자가용 vs 대중교통 / 대중교통 hai mốc / mọi cách trừ 기타"
+    ],
+    [
+     "2",
+     "자전거·도보: 10% (2015) → 19% (2025), gần gấp đôi → ①"
+    ],
+    [
+     "② sai",
+     "2015: 대중교통 52 > 자가용 33 (đổi thứ hạng, C5)"
+    ],
+    [
+     "③ sai",
+     "대중교통: 52% → 46%, giảm chứ không tăng (trái nội dung, C3)"
+    ],
+    [
+     "④ sai",
+     "대중교통 và 자가용 đều giảm, chỉ 자전거·도보 tăng (tuyệt đối hóa, C6)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> 자전거나 걸어서 출근하는 사람의 비율은 십 년 사이에 두 배 가까이 늘었다."
+  },
+  {
+   "loai": "chuy",
+   "chu": "<b>Phép tính nhỏ trong phương án:</b> \"gần gấp đôi\" phải tự tính 10 → 19. Bảng cho tỉ lệ trong tổng số người đi làm của từng năm; phương án nói số người (사람의 수가 두 배) thì không suy được từ bảng."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3 (kiểu câu 11–12): bài báo ngắn"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+   "chu": "푸른시는 공유 자전거를 지정된 장소가 아닌 곳에 세워 두면 추가 요금을 받기로 했다. 이용자가 지난해보다 40퍼센트 늘어난 가운데, 길가에 아무렇게나 세워 둔 자전거 때문에 불편하다는 불만도 함께 늘었기 때문이다. 시는 반납 장소를 늘리는 동시에, 규칙을 지킨 이용자는 다음 달 이용 요금을 더 싸게 낼 수 있게 해 줄 계획이다.",
+   "pa": [
+    "① 지정된 장소에 반납해도 추가 요금을 내야 한다.",
+    "② 푸른시는 이용자가 늘어서 반납 장소를 이미 늘렸다.",
+    "③ 불편하다는 불만이 줄어서 추가 요금을 받기로 했다.",
+    "④ 규칙을 지킨 이용자는 다음 달 이용 요금을 더 싸게 낼 수 있게 될 예정이다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Gạch: 지정된 장소 + 추가 요금 / 이미 늘렸다 / 불만이 줄어서 / 규칙을 지킨 이용자"
+    ],
+    [
+     "2",
+     "<b>규칙을 지킨 이용자는 ... 더 싸게 낼 수 있게 해 줄 계획이다</b> → ④ nói lại thành <b>더 싸게 낼 수 있게 될 예정이다</b>"
+    ],
+    [
+     "① sai",
+     "Phụ phí là với xe để <b>지정된 장소가 아닌 곳</b> (trái nội dung, C3)"
+    ],
+    [
+     "② sai",
+     "<b>늘리는 동시에 ... 계획이다</b>: mới là kế hoạch, chưa làm xong (kể kế hoạch như việc đã xong, C8)"
+    ],
+    [
+     "③ sai",
+     "Bài nói <b>불만도 함께 늘었기 때문</b>; đảo nhân quả và đảo chiều tăng giảm (đảo nhân quả, C8)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> 규칙을 지킨 이용자는 다음 달 이용 요금을 더 싸게 낼 수 있게 될 예정이다."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 15 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Làm câu 9–12 của 1 đề, khoảng 1 phút mỗi câu"
+    ],
+    [
+     "2",
+     "Mỗi phương án: đánh ✓ hoặc ✗ và ghi số dòng làm căn cứ"
+    ],
+    [
+     "3",
+     "Mỗi phương án sai: ghi nó thuộc bẫy C3, C4, C5, C6 hay C8"
+    ],
+    [
+     "4",
+     "Với biểu đồ: viết lại hai mốc số liệu của từng phương án, tính nhẩm (gấp đôi, tăng mấy điểm phần trăm), so bằng tiếng Việt trước"
+    ],
+    [
+     "5",
+     "Đưa các từ bài báo và cách nói lại (일주일에 두 번, 두 배 가까이...) vào thẻ, ôn sau 1 ngày, 3 ngày, 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 5:</b> dạng này nằm ở tuần 2, học dồn cùng cả nhóm câu 1–24, và quay lại ở tuần 4–5 khi luyện câu 32–41. Lộ trình là gợi ý của Miwiz cho người đã học xong nội dung cấp 5. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Văn bản và câu ví dụ do Miwiz soạn, tên người và địa danh là tên hư cấu.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 5 · Câu 9–12 (đề xuất 20 thẻ: 12 thẻ từ, 5 thẻ ngữ pháp, 3 thẻ trắc nghiệm theo câu mẫu; chưa tạo)."
+  }
+ ]
+}

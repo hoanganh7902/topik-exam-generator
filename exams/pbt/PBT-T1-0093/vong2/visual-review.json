@@ -1,0 +1,51 @@
+{
+  "exam": "PBT-T1-0093",
+  "reviewer": "assistant visual inspection",
+  "images_reviewed": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40_menu.png",
+    "41_note.png",
+    "42_hours.png",
+    "63_message.png"
+  ],
+  "pdf_pages_reviewed": 21,
+  "final_render": {
+    "unchanged_pages": 19,
+    "changed_pages_reviewed": [
+      "de-thi-03.png",
+      "de-thi-04.png"
+    ]
+  },
+  "scene_unique_answers": {
+    "15": 3,
+    "16": 1
+  },
+  "repairs": "Five imagegen edits kept approved actions, matched clothing within each group and the same small red ball across question15 options.",
+  "asset_hashes": {
+    "16_1.png": "089eaa9f185ec2380a528625d83d3bec380fa885690b3b404fad77f7558ab69f",
+    "16_3.png": "c39b8076baa1bd581e296db23404fae9d4db4e9d19d1d333d236f61ff7c928b8",
+    "16_2.png": "6b2d625350a4bdf84132cddac3da495b95ea1b8f6a240102a651fcfb29d506a2",
+    "16_4.png": "1ee7903fb2952d11efb5cb6b5652aa8d82f313face64211fc331e8e17a129df5",
+    "15_1.png": "354a7f3dee7bf6ed876488099457311045458a6f501e4f1fedea83af97da7054",
+    "15_2.png": "dcfaa988bd22bece6cb620bdf85b6c220926937fa8a2d84d9441f2b53f783cb5",
+    "41_note.png": "59f6346940bad3dc45cb400c50c071b69696a6ccd2c32053a2d978daf92ca252",
+    "15_3.png": "b50ec4f2059b86495739d8bf1c0c63458beeefee8f2382d6c95d7a51eca37f4b",
+    "15_4.png": "624082c290c285b8640cc014b38e9eba81388399eb38f3e274a2e00a462dfdf5",
+    "63_message.png": "546bd76b1049cc37c366341859b255a7e7466e10c1a76301f7a80eb2e996eab2",
+    "42_hours.png": "58ae9ad1d7d0a361176d4579506681c289f373e8b088970991c643384950d962",
+    "40_menu.png": "94032245378b97a53be18b72dba6d21cfbf5dd92a059fecbbca7bdb884432282"
+  },
+  "result": "pass",
+  "not_reviewed": [
+    "M5 human listening",
+    "U2 human instructional review",
+    "U3 candidate statistics"
+  ]
+}

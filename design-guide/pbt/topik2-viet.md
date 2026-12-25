@@ -1,5 +1,7 @@
 # Design-guide TOPIK II PBT: Viết (câu 51–54)
 
+**Phân bổ độ khó TOPIK II (2026-12-24):** Nghe và Đọc dùng số câu thật 1–50: câu 1–12 dễ/vừa, 13–36 dễ/vừa/khó, 37–50 vừa/khó. Chỉ xáo trong cùng nhóm dạng, không chia đều 1/3 rồi xáo toàn phần. Nhãn là mục tiêu biên soạn, không phải độ khó thống kê của NIIED; dạng câu, tỷ lệ từ và giới hạn độ dài trong guide luôn ưu tiên. Không bắt từng câu khó hơn câu đứng trước. Viết giữ khuôn 51–54, không gán nhãn ngẫu nhiên. Căn cứ và giới hạn: `topik2-phan-bo-do-kho.md`.
+
 Cấu trúc đề (số câu, điểm, thời gian) xem `standard/pbt/PBT-standard.md`. Phần Viết là câu tự luận: thay phương án nhiễu bằng **đáp án mẫu và barem**. Quy tắc chung ở `chung.md`.
 
 ## Câu 51–52: hoàn thành câu theo văn cảnh

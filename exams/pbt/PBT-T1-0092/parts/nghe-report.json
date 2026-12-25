@@ -1,0 +1,213 @@
+{
+  "part": "nghe",
+  "da_soan": "1-30",
+  "checks": {
+    "cau": "1-30",
+    "cau_truc": "0 lỗi",
+    "D10": "Đạt, 0 ghi chú",
+    "ngu_phap": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+    "dinh_dang": "Đã qua bước kiểm định dạng VOICE/HÌNH và 보기 trong runner",
+    "J1": "3 cặp nghi ngờ chỉ trùng tên tệp ảnh, đã phân tích từng cặp; runner exit 1 tại J1, không tuyên bố toàn lệnh đạt",
+    "tu_giai_va_thu_nhieu": "Đã thử đủ bốn phương án từng câu, ghi lý do nhiễu trong bản soạn",
+    "do_dai_loi_thoai": {
+      "17": 42,
+      "18": 55,
+      "19": 73,
+      "20": 68,
+      "21": 75,
+      "22": 77,
+      "23": 76,
+      "24": 92,
+      "25": 97,
+      "27": 127,
+      "29": 215
+    },
+    "tong_11_doan": 997
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 15,
+      "doi_chieu": "PBT-T1-0070 câu 15",
+      "xu_ly": "Đã thay toàn bộ tình huống đặt hộp dưới bàn bằng tưới hoa bằng cốc nhỏ; viết lại bốn tranh."
+    },
+    {
+      "cau": 20,
+      "doi_chieu": "PBT-T1-0073 câu 21",
+      "xu_ly": "Đã bỏ đổi giày sang mua hai khăn xanh; thay toàn bộ hội thoại và phương án."
+    },
+    {
+      "cau": 16,
+      "doi_chieu": "PBT-T1-0067 câu 16",
+      "xu_ly": "Chỉ trùng tên tệp 16_4.png. Đề cũ xếp hộp lớn lên hộp nhỏ; đề này nam thử mũ xanh. Không cùng tình huống, thông tin hoặc hình đúng."
+    },
+    {
+      "cau": 16,
+      "doi_chieu": "PBT-T1-0089 câu 16",
+      "xu_ly": "Chỉ trùng tên tệp 16_4.png. Đề cũ nam giúp bỏ túi vào taxi; đề này nam đội thử mũ. Không cùng ý."
+    },
+    {
+      "cau": 15,
+      "doi_chieu": "PBT-T1-0091 câu 15",
+      "xu_ly": "Chỉ trùng tên tài nguyên 15_1.png; đề 0091 nam mở cửa, đề này nam tưới hoa bằng cốc trắng. Không cùng hành động, thông tin hay tranh đáp án."
+    }
+  ],
+  "chu_de": {
+    "1-4": "Xác nhận quà tặng; đi làm; thời điểm đi ngân hàng; phương tiện đến công ty.",
+    "5-6": "Chúc mừng sinh nhật; điện thoại xin gặp người.",
+    "7-10": "Gửi tiền; chờ giám đốc; mua hoa; chụp ảnh hộ chiếu.",
+    "11-14": "Nghề nghiệp; quần áo; giá đồng hồ; thời tiết.",
+    "15-16": "Tưới hoa ở ban công; thử mũ ở cửa hàng.",
+    "17-21": "Mượn điện thoại; cắt tóc trước ngày đi làm; học từ trên xe buýt; mua khăn; đổi đồ uống buổi sáng.",
+    "22-24": "Chọn nhà yên tĩnh; nghỉ ngủ cuối tuần; mua túi trực tiếp.",
+    "25-26": "Thông báo phòng nghỉ mới cho nhân viên.",
+    "27-28": "Chọn radio làm quà cho bố.",
+    "29-30": "Gửi tiền xu tiết kiệm bằng máy tại ngân hàng."
+  },
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [
+    {
+      "cau": 16,
+      "ly_do": "Đáp án là tên tài nguyên 16_4.png bắt buộc theo mã câu và vị trí ④ của khung; nội dung tranh nam thử mũ hoàn toàn khác những đề có cùng tên tệp. Không đổi nhãn tệp để lách kiểm."
+    },
+    {
+      "cau": 15,
+      "ly_do": "Tên ảnh 15_1.png tuân theo câu 15 và đáp án ① trong khung, giống tên tệp ở đề 0091 nhưng tranh tưới hoa bằng cốc khác hoàn toàn tranh mở cửa; không đổi nhãn để lách kiểm."
+    }
+  ],
+  "tu_ngoai_kho": {
+    "con_lai": [],
+    "da_bi_kiem_may_neu_va_da_thay": [
+      "이쪽",
+      "저쪽",
+      "큰길"
+    ],
+    "chua_xac_minh": [],
+    "ghi_chu": "Cấp 초급/중급 của KRDICT chỉ là tham khảo, không suy ra cấp TOPIK 1-6 chính xác. Các mục đồng âm được chọn bằng cả từ và id, chỉ lưu nghĩa, cấp và link, không lưu ví dụ."
+  },
+  "limitations": [
+    "Chưa giải mù độc lập, duyệt bản ngữ, evals, tạo media hay upload; thuộc bước điều phối sau bàn giao.",
+    "part-check --final dừng ở J1 do trùng nhãn tệp ảnh; không thay quy tắc hoặc tên tài nguyên để né. Bộ kiểm cuối các bước sau J1 cần điều phối tiếp tục."
+  ],
+  "bang_dan_chung_krdict": [
+    {
+      "tu_tieng_Han": "금액",
+      "id": "37207",
+      "nghia_id": "1",
+      "nghia_tieng_Han": "돈의 액수.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "số tiền",
+          "giai_nghia": "Số tiền."
+        }
+      ],
+      "cap_krdict_tham_khao": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37207",
+      "xu_ly": "giữ trong lời thoại câu 29-30; không ở phương án"
+    },
+    {
+      "tu_tieng_Han": "동전",
+      "id": "48655",
+      "nghia_id": "1",
+      "nghia_tieng_Han": "구리 등으로 동그랗게 만든 돈.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "tiền xu, đồng xu",
+          "giai_nghia": "Tiền được làm tròn bằng đồng..."
+        }
+      ],
+      "cap_krdict_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48655",
+      "xu_ly": "giữ trong lời thoại câu 29-30; không ở phương án"
+    },
+    {
+      "tu_tieng_Han": "들리다",
+      "id": "70783",
+      "nghia_id": "1",
+      "nghia_tieng_Han": "소리가 귀를 통해 알아차려지다.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "được nghe, bị nghe",
+          "giai_nghia": "Âm thanh được nhận biết qua tai."
+        }
+      ],
+      "cap_krdict_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70783",
+      "xu_ly": "giữ ở lời thoại câu 22; 1/3 từ vượt trần, không ở đáp án"
+    },
+    {
+      "tu_tieng_Han": "여러분",
+      "id": "28028",
+      "nghia_id": "1",
+      "nghia_tieng_Han": "듣는 사람이 여러 명일 때 그 사람들을 높여 이르는 말.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "các bạn, các quí vị",
+          "giai_nghia": "Cách gọi trân trọng cho ngôi thứ hai số nhiều."
+        }
+      ],
+      "cap_krdict_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28028",
+      "xu_ly": "giữ trong thông báo câu 25-26; 1/5 từ vượt trần"
+    },
+    {
+      "tu_tieng_Han": "이쪽",
+      "id": "71694",
+      "nghia_id": "1",
+      "nghia_tieng_Han": "말하는 사람에게 가까운 곳이나 방향을 가리키는 말.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "bên này, phía này",
+          "giai_nghia": "Từ chỉ nơi chốn hay phương hướng gần với người nói."
+        }
+      ],
+      "cap_krdict_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71694",
+      "xu_ly": "đã bỏ, thay bằng 저에게"
+    },
+    {
+      "tu_tieng_Han": "저쪽",
+      "id": "75761",
+      "nghia_id": "1",
+      "nghia_tieng_Han": "말하는 사람과 듣는 사람으로부터 멀리 있는 곳이나 방향을 가리키는 말.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "đằng kia, chỗ ấy, phía đó ",
+          "giai_nghia": "Từ chỉ phương hướng hay nơi chốn xa với người đang nói và nghe. "
+        }
+      ],
+      "cap_krdict_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75761",
+      "xu_ly": "đã bỏ, thay bằng 은행 안에"
+    },
+    {
+      "tu_tieng_Han": "큰길",
+      "id": "72173",
+      "nghia_id": "2",
+      "nghia_tieng_Han": "사람과 자동차 등이 많이 다니는 큰 도로.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "đại lộ",
+          "giai_nghia": "Con đường lớn mà người và xe cộ qua lại nhiều."
+        }
+      ],
+      "cap_krdict_tham_khao": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=72173",
+      "xu_ly": "đã bỏ, thay bằng 길"
+    },
+    {
+      "tu_tieng_Han": "화면",
+      "id": "91689",
+      "nghia_id": "2",
+      "nghia_tieng_Han": "영화가 비치는 막이나 텔레비전 따위에 나타나는 영상, 또는 그 영상이 나타나는 면.",
+      "nghia_tieng_Viet": [
+        {
+          "tu_tuong_duong": "màn hình, màn ảnh",
+          "giai_nghia": "Video thể hiện trên ti vi hay màn hình chiếu phim. Hoặc mặt thể hiện hình ảnh trình chiếu đó."
+        }
+      ],
+      "cap_krdict_tham_khao": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91689",
+      "xu_ly": "giữ nghĩa màn hình máy ở câu 29-30; không ở phương án"
+    }
+  ]
+}

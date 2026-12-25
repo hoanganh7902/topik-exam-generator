@@ -212,7 +212,18 @@ def render(b, out):
         ax.axis("off")
         head = [f"({unit})" if unit else ""] + b["chuoi"]
         cells = [[r[0]] + r[1:] for r in b["rows"]]
-        tb = ax.table(cellText=cells, colLabels=head, cellLoc="center", bbox=[0.02, max(0.1, 0.72 - 0.17 * len(cells)), 0.96, min(0.8, 0.17 * (len(cells) + 1))])
+        # Keep descriptive table columns wide enough for Korean text.  Equal
+        # widths caused the last column to touch or cross the right border in
+        # dense tables (for example câu 64), which is a visual defect in the
+        # exported exam image.  Wrap only the presentation; source wording is
+        # unchanged.
+        if len(head) == 3:
+            cells = [[r[0], r[1], textwrap.fill(r[2], width=13, break_long_words=False)] for r in b["rows"]]
+            col_widths = [0.20, 0.16, 0.64]
+        else:
+            col_widths = None
+        tb = ax.table(cellText=cells, colLabels=head, cellLoc="center", colWidths=col_widths,
+                      bbox=[0.02, max(0.1, 0.72 - 0.17 * len(cells)), 0.96, min(0.8, 0.17 * (len(cells) + 1))])
         tb.auto_set_font_size(False)
         tb.set_fontsize(fs)
         for (i, j), c in tb.get_celld().items():

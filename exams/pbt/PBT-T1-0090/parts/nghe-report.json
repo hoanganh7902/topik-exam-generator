@@ -1,0 +1,76 @@
+{
+  "part": "nghe",
+  "da_soan": "1-30",
+  "checks": {
+    "doc_goi": "Đã đọc đủ 4 tệp và dấu HẾT TỆP/HẾT GÓI; đầu ra lớn bị rút gọn nên đã đọc lại các đoạn bị khuất.",
+    "nhip_ghi": ["1-14: 4 nhóm", "15-24: 3 nhóm", "25-30: 3 nhóm"],
+    "part_check_final": "Đã chạy; cấu trúc 0 lỗi, D10 đạt, ngữ pháp 0 CHẶN/0 CẢNH BÁO. Lệnh trả mã 1 do ba nghi ngờ J1 ở câu 15; đã phân tích riêng bên dưới. Chưa tuyên bố toàn runner đạt.",
+    "tu_vung": "Không còn từ vượt trần trong phương án. Giữ 2 mục lời thoại bị kho xếp cấp cao: 종이 và đại từ 우리, có bằng chứng nghĩa KRDICT bên dưới. Không suy ra cấp TOPIK chính xác từ grade KRDICT.",
+    "tu_giai": "Đã thử từng nhiễu, ghi lý do loại tại từng câu. Đây chỉ là tự kiểm của người soạn, không thay giải mù hoặc duyệt bản ngữ.",
+    "dinh_dang": "30 câu đúng điểm, nhãn khó và vị trí đáp án của khung; 27 đoạn VOICE bao phủ 30 câu; 8 khối HÌNH A riêng, 715x475 px, đều có Phần AI vẽ; 4 phương án mỗi dòng.",
+    "so_chu_Han_loi_thoai": {"17":42,"18":61,"19":66,"20":70,"21":74,"22":86,"23":84,"24":99,"25":110,"27":145,"29":215},
+    "tong_11_doan": 1052,
+    "so_con_so_cau_29_30": "Một mốc số: 세 시; không tính thứ trong tuần là con số.",
+    "luu_y_cac_khoang_dau": "Kiểm định dạng không giới hạn theo --cau nên các lượt đầu dừng vì VOICE câu chưa soạn. Không sửa script; sau khi đủ câu kiểm đã qua định dạng."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 15,
+      "de_doi_chieu": "PBT-T1-0067",
+      "cau_doi_chieu": 15,
+      "diem": 0.59,
+      "ket_luan_nguoi_soan": "trùng bề mặt, không cùng ý",
+      "ly_do": "Máy cho phần đáp án 1.00 do cùng tên ảnh 15_3.png. Câu cũ đo người nữ đang che mưa bằng ô mở; câu này đo người nam đưa chiếc ô thứ hai cho nữ mượn, phân biệt đưa ô với dùng chung ô. Bối cảnh trời mưa giống nhau nhưng thông tin và hành động đúng khác nhau."
+    },
+    {
+      "cau": 15,
+      "de_doi_chieu": "PBT-T1-0085",
+      "cau_doi_chieu": 15,
+      "diem": 0.58,
+      "ket_luan_nguoi_soan": "trùng bề mặt, không cùng ý",
+      "ly_do": "Tên ảnh 15_3.png trùng theo khuôn kỹ thuật. Câu cũ đặt trống trước người nữ trong phòng nhạc; câu này cho mượn ô ngoài đường. Đồ vật, địa điểm và hành động cần nghe khác nhau."
+    },
+    {
+      "cau": 15,
+      "de_doi_chieu": "PBT-T1-0087",
+      "cau_doi_chieu": 15,
+      "diem": 0.59,
+      "ket_luan_nguoi_soan": "trùng bề mặt, không cùng ý",
+      "ly_do": "Tên ảnh 15_3.png trùng theo khuôn kỹ thuật. Câu cũ đo người nam đứng ghế dán tranh trên tường; câu này đo người nam đưa ô cho người nữ, không có thao tác dán tranh hay đứng ghế."
+    }
+  ],
+  "ngoai_le_da_dung": [
+    {"cau": 15, "ly_do": "Tên 15_3.png bắt buộc khớp số câu và vị trí đáp án ③ của khung, không phải đáp án nội dung lặp. Hành động đúng là đưa chiếc ô thứ hai cho nữ mượn; ba cặp J1 đã phân tích riêng."},
+    {"cau": 16, "ly_do": "Tên 16_3.png chỉ là địa chỉ ảnh theo khung đáp án ③. Nội dung đúng là nữ đứng trên ghế lau phần trên bảng; không dùng việc trùng tên file làm bằng chứng nội dung đã dùng."}
+  ],
+  "ngoai_le_ngu_phap": [],
+  "bang_dan_chung_tu_vung": [
+    {"tu_tieng_Han": "종이", "id": "75802", "nghia_id": "1", "nghia": "giấy", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802", "cau": [20], "xu_ly": "Giữ trong lời thoại, không nằm trong đáp án; đồ vật đời sống rõ nghĩa. Kho dự án xếp cấp 3, KRDICT sơ cấp chỉ là bằng chứng tham khảo."},
+    {"tu_tieng_Han": "우리", "id": "17182", "nghia_id": "3", "nghia": "(của) chúng tôi", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17182", "cau": [27,28], "xu_ly": "Giữ đại từ chỉ nhóm người nói trong 우리 발표/우리 학교; không dùng danh từ đồng âm 우리 id70398 nghĩa chuồng/cũi."},
+    {"tu_tieng_Han": "이쪽", "id": "71694", "nghia_id": "1", "nghia": "bên này, phía này", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71694", "xu_ly": "Máy từng báo ngoài kho; đã bỏ, thay 여기로."},
+    {"tu_tieng_Han": "자신", "id": "62096", "nghia_id": "1", "nghia": "tự thân, chính mình", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62096", "xu_ly": "Đã bỏ khỏi phương án; không dùng đồng âm id71197 nghĩa sự tự tin."},
+    {"tu_tieng_Han": "외우다", "id": "67856", "nghia_id": "1", "nghia": "học thuộc", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67856", "xu_ly": "Đã bỏ, viết lại bằng 공부하다/기억하다."},
+    {"tu_tieng_Han": "줄이다", "id": "62102", "nghia_id": "2", "nghia": "giảm bớt số lượng", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62102", "xu_ly": "Đã bỏ, viết lại nhiễu."},
+    {"tu_tieng_Han": "가져다주다", "id": "62369", "nghia_id": "1", "nghia": "mang cho, đem cho", "grade_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62369", "xu_ly": "Đã bỏ, thay 친구에게 주다."},
+    {"tu_tieng_Han": "반대", "id": "69484", "nghia_id": "1", "nghia": "sự trái ngược về phương hướng", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69484", "xu_ly": "Đã bỏ, nói trực tiếp xe không đi đến 시청."},
+    {"tu_tieng_Han": "가까이", "id": "62493", "nghia_id": "1", "nghia": "chỗ gần", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62493", "xu_ly": "Đã bỏ dạng danh từ 가까이에; thay 옆에."},
+    {"tu_tieng_Han": "나머지", "id": "59230", "nghia_id": "1", "nghia": "phần còn lại", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59230", "xu_ly": "Đã bỏ, thay 다른 것."},
+    {"tu_tieng_Han": "맡기다", "id": "64685", "nghia_id": "1", "nghia": "giao, giao phó", "grade_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64685", "xu_ly": "Đã bỏ khỏi cả lời thoại và phương án; dùng 놓다 hoặc đổi nội dung."},
+    {"tu_tieng_Han": "이미", "id": "71159", "nghia_id": "1", "nghia": "trước, rồi", "grade_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71159", "xu_ly": "Đã bỏ khỏi phương án."},
+    {"tu_tieng_Han": "주무", "id": "75172", "nghia_id": "1", "nghia": "sự quản lý chính", "grade_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75172", "xu_ly": "Đồng âm không đúng nghĩa trong 안녕히 주무세요; không dùng làm bằng chứng. Đã bỏ toàn bộ lời chào đó khỏi đề.", "xac_minh_nghia_trong_de": false}
+  ],
+  "chu_de": {
+    "1": "mang từ điển", "2": "chủ sở hữu vở", "3": "người đi bảo tàng cùng", "4": "ngày bắt đầu lớp học",
+    "5": "gọi điện xin gặp người", "6": "chúc cuối tuần", "7": "mượn sách", "8": "chụp ảnh hộ chiếu", "9": "tìm vở ở văn phòng phẩm", "10": "đổi tàu điện ngầm",
+    "11": "mưa và ô", "12": "tuổi", "13": "anh chị em", "14": "giá giày", "15": "cho mượn chiếc ô thứ hai", "16": "lau phần cao của bảng",
+    "17": "mua vé tàu qua điện thoại", "18": "đợi túi của bạn ở sân bay", "19": "đợi bạn ngoài cửa quán", "20": "gắn tên lên ô ở bảo tàng", "21": "qua đường đón xe",
+    "22": "học từ bằng viết tay", "23": "chọn chỗ đọc cạnh cửa sổ", "24": "quyết định điểm tham quan khi đến nơi", "25-26": "nơi nhận bản đồ làng miễn phí", "27-28": "ảnh và lời giải thích cho thuyết trình giới thiệu trường", "29-30": "đổi ngày đặt phòng khách sạn"
+  },
+  "limitations": [
+    "Chưa giải mù, chưa duyệt bản ngữ, chưa evals, chưa media/upload/Telegram.",
+    "Ba cặp J1 vẫn làm runner trả mã 1 dù người soạn đánh giá là trùng tên ảnh/bề mặt; cần người duyệt độc lập xét.",
+    "Lời thoại cơ bản đã đủ; lời dẫn thu âm đầy đủ chưa được sinh vì việc đó thuộc điều phối sau gộp.",
+    "Gói guide chỉ nói có <보기> nhưng không cung cấp nguyên văn mẫu cụ thể; đã dùng mẫu cơ bản theo đúng dạng và ❶.",
+    "Các chủ đề lớn trường học/du lịch/thư viện xuất hiện ở nhiều dạng theo phạm vi giao; các tình huống và thông tin cần nghe được tách riêng."
+  ]
+}

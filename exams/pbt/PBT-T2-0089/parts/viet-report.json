@@ -1,0 +1,33 @@
+{
+  "part": "viet",
+  "da_soan": [51, 52, 53, 54],
+  "checks": {
+    "goi_doc": {"files": ["doc-het-1.md", "doc-het-2.md"], "da_doc_du_dong_ket_thuc": true},
+    "part_check_51_54": {"exit_code": 0, "loi": 0, "ghi_chu": 0},
+    "part_check_final": {"exit_code": 0, "cau": "51-54", "loi": 0, "ghi_chu": 0, "ngu_phap_chan": 0, "ngu_phap_canh_bao": 0, "j1_cap_nghi_ngo": 0, "j1_so_de_doi_chieu": 88},
+    "do_dai_dap_an_mau": {"cau_53": 264, "cau_54": 642, "don_vi": "ký tự, gồm dấu cách và dấu câu; nối đoạn theo cùng quy tắc của b5_check_structure.py"},
+    "tu_kiem_noi_dung": {"cau_51_52": "Mỗi chỗ có một câu mẫu và hai biến thể. Kiểm quan hệ trước-sau: hỏi cách đăng ký; xin nộp danh sách ảnh sau; chia mục tiêu lớn; giảm hoặc điều chỉnh lượng học theo khả năng thực tế.", "cau_53": "Đủ sáu mốc số liệu 2021-2026, giảm riêng 2024 và tăng trở lại; hai nguyên nhân tăng và một nguyên nhân giảm đều có trong hình. Không suy đoán số liệu hay ý kiến cá nhân.", "cau_54": "Đáp ứng cả ba gợi ý: ưu điểm cho người lao động và doanh nghiệp; khó khăn; giải pháp có căn cứ. Văn xuôi, ba phần mở-thân-kết, không chép đề."},
+    "quet_hinh_thai_toan_van": {
+      "runtime": "CPython 3.9.6 /usr/bin/python3, Kiwi từ .runtime/topik-macos-py39/lib",
+      "pham_vi": "Toàn bộ nội dung tiếng Hàn trong parts/viet.md, gồm câu lệnh, hình, đề, đáp án mẫu, biến thể và ý chính; không chỉ từ chuyên biệt.",
+      "kho_doi_chieu": "vocab/vocab_final.tsv",
+      "tags_noi_dung": ["NNG", "NNP", "NP", "VV", "VA", "VX", "MAG", "MAJ", "NR", "MM", "XR"],
+      "so_token_noi_dung": 672,
+      "ngoai_kho_tho": ["김민수", "정중", "따라서", "다온", "구간", "운영비"],
+      "quy_tac": "Động/tính từ và VX thêm 다 để đối chiếu; bỏ trợ từ, đuôi và danh từ phụ thuộc khỏi phép đếm từ nội dung. 정중 là căn tố XR của 정중하다, đã có trong kho cấp nội bộ 4. 김민수 và 다온 là tên hư cấu, được miễn trần từ vựng.",
+      "tu_thuong_ngoai_kho_con_giu": ["따라서", "구간", "운영비"],
+      "tu_da_thay": [{"tu": "누리집", "thay_bang": "홈페이지", "ly_do": "Tra mục từ chính xác trong KRDICT cục bộ không có kết quả; 홈페이지 có trong vocab_final cấp nội bộ 2."}, {"tu": "학습량", "thay_bang": "공부할 양", "ly_do": "Tra mục từ chính xác trong KRDICT cục bộ không có kết quả; thay bằng các từ có trong kho."}]
+    },
+    "bang_dan_chung_krdict": [
+      {"tu_tieng_Han": "따라서", "id": "15075", "nghia_id": "1", "nghia_tieng_Han": "앞의 내용이 뒤의 내용의 원인이나 근거, 조건 등이 될 때 쓰는 말.", "nghia_viet": "theo đó, do đó; từ dùng khi nội dung trước là nguyên nhân, căn cứ hoặc điều kiện của nội dung sau", "trinh_do": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15075", "ngu_canh": "Liên kết lập luận ở câu 52 và mẫu 54; dùng nghĩa liên từ kết quả, không suy diễn exact TOPIK."},
+      {"tu_tieng_Han": "구간", "id": "37649", "nghia_id": "1", "nghia_tieng_Han": "어떤 지점과 다른 지점과의 사이.", "nghia_viet": "đoạn đường, khoảng giữa hai địa điểm", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37649", "ngu_canh": "일부 구간 이용 제한: hạn chế sử dụng một số đoạn đường trong tài liệu và mẫu 53", "dong_am_da_loai": {"id": "37650", "nghia": "sách đã phát hành trước đây", "ly_do": "Không khớp ngữ cảnh đường xe đạp."}},
+      {"tu_tieng_Han": "운영비", "id": "69247", "nghia_id": "1", "nghia_tieng_Han": "조직이나 기구, 사업체 등을 관리하고 이끌어 나가는 데 드는 돈.", "nghia_viet": "chi phí vận hành, chi phí hoạt động", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69247", "ngu_canh": "사무실 운영비 trong mẫu 54 và 운영비 trong ý chính: chi phí hoạt động của văn phòng."},
+      {"tu_tieng_Han": "정중하다", "token_kiwi": "정중/XR", "id": "75916", "nghia_id": "1", "nghia_tieng_Han": "태도나 분위기가 위엄 있고 점잖다.", "nghia_viet": "trịnh trọng; thái độ trang trọng", "trinh_do": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75916", "ngu_canh": "정중하게 묻는다 trong ý chính 51", "trong_kho": "정중하다, cấp nội bộ 4; định danh căn tố, không phải từ ngoài kho độc lập."}
+    ],
+    "muc_khong_co_krdict": [{"tu": "김민수", "trang_thai": "Không có mục từ chính xác trong kho KRDICT; tên người hư cấu, không yêu cầu nghĩa hay cấp."}, {"tu": "다온", "trang_thai": "Không có mục từ chính xác trong kho KRDICT; tên thành phố hư cấu 다온시, không yêu cầu nghĩa hay cấp."}],
+    "ghi_chu_cap_tu": "Trình độ 초급/중급/고급 KRDICT chỉ tham khảo; cấp nội bộ vocab_final và trần câu không được coi là chứng nhận exact TOPIK 1-6. Chỉ lấy mục từ, nghĩa, cấp và link, không đọc hoặc sao chép ví dụ KRDICT."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {"51": "Thư điện tử hỏi cách đăng ký mượn phòng triển lãm và xin nộp danh sách ảnh sau.", "52": "Lợi ích của việc đặt mục tiêu học tập: chia nhỏ mục tiêu và điều chỉnh lượng học theo ghi chép thực tế.", "53": "Biểu đồ cột số người dùng xe đạp công cộng 2021-2026, hạ tầng cho thuê và gián đoạn vì sửa đường.", "54": "Ưu nhược điểm của làm việc từ xa và giải pháp tổ chức phối hợp."},
+  "limitations": ["Chưa giải mù hoặc duyệt bản ngữ; không tự ghi kết quả evals.", "Chưa tạo hoặc xem media, PDF; chưa upload hay gửi Telegram.", "Kiwi và đối chiếu kho là kiểm tự động hỗ trợ, không thay thế thẩm định ngôn ngữ; hai tên hư cấu không có mục từ KRDICT."]
+}

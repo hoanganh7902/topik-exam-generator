@@ -1,0 +1,620 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn nội dung giống (Đọc 32–34) · TOPIK II cấp 6",
+  "nhan": "CẨM NANG TOPIK II · CẤP 6 · ĐỌC",
+  "ten": "Câu 32–34: Đọc đoạn văn, chọn nội dung giống",
+  "thong_ke": "<b>3 câu</b> · <b>6 điểm</b> · mỗi câu <b>một đoạn 4–6 câu</b>, 4 phương án là mệnh đề",
+  "tran_tu_vung": 6
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 6. Đọc bản đồ và bảng bẫy, học từ trong câu mẫu, làm 3 câu mẫu (bảo tồn di vật, thời tiết, nông nghiệp) rồi mới luyện đề. Người đã học bài cấp 5 cùng dạng đọc lướt phần công thức, dừng ở phần đoạn văn dài hơn và phương án sai chỉ lệch một chữ."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng câu",
+     "Một đoạn 4–6 câu, khoảng 141–182 chữ Hàn, thông tin về khoa học, đời sống, lịch sử hoặc nghệ thuật. 4 phương án là mệnh đề, đúng một câu khớp với đoạn"
+    ],
+    [
+     "Công thức 3 bước",
+     "Đọc 4 phương án, gạch từ khóa → tìm câu chứa từ khóa trong đoạn → so từng chi tiết: số, chiều tăng giảm, thứ tự, điều kiện"
+    ],
+    [
+     "Cách đáp án nói",
+     "Đáp án diễn đạt lại một câu của đoạn bằng từ khác (줄어들면 ↔ 점점 짧아진다면). Không tìm câu giống y chữ"
+    ],
+    [
+     "Khác cấp 5",
+     "Đoạn nằm ở cận trên độ dài, có số liệu và quan hệ nhân quả. Phương án sai thường đúng toàn bộ trừ một chữ: đổi số (1 ↔ 3), đổi chiều (낮으면 ↔ 높으면), hoặc đổi một vế trong cặp \"điều kiện - kết quả\""
+    ],
+    [
+     "Bẫy phương án",
+     "Đổi số hoặc đơn vị · đảo chiều · đảo nhân quả · điều đoạn không nhắc · tuyệt đối hóa (항상, 모두, 반드시) · hoán đổi hai chi tiết"
+    ],
+    [
+     "Luyện 15 phút",
+     "Mỗi ngày 2 đoạn, đánh số câu căn cứ cạnh mỗi phương án trước khi chọn"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 6"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 32–34: mỗi câu 2 điểm · cộng <b>6 điểm</b>"
+    ],
+    [
+     "Cấp 6 cần",
+     "230/300 tổng. Chia đều ba phần: Đọc khoảng 78/100, tức 39 câu đúng trên 50. Cấp tính theo tổng điểm, bảng chia đều chỉ để ước lượng; vì Viết khó lấy điểm, Đọc thường phải gánh nhiều hơn"
+    ],
+    [
+     "Vùng cần chắc",
+     "Với cấp 6, gần như cả đề, chỉ được sai khoảng 11 câu. Câu 32–34 là dạng đối chiếu chi tiết nên không có lý do để sai: nhắm đúng cả ba câu. Nhóm cấp 6 chưa cần chắc hết là câu 42–50 (văn học và đoạn nghị luận dài), vì đây là chỗ khó nhất đề (cách Miwiz suy từ độ dài và độ khó, không phải quy định)"
+    ],
+    [
+     "Cách lấy thêm điểm",
+     "Làm xong ba câu này trong khoảng 4 phút để dành giờ cho câu 39–41 và 44–50. Với đoạn có số, gạch mọi con số và đơn vị rồi so lại với phương án trước khi loại. Câu còn hai phương án thì tìm chữ nào khác nhau giữa hai phương án và đối chiếu đúng chữ đó. Đây là gợi ý của Miwiz, không phải quy định"
+    ],
+    [
+     "Chia giờ",
+     "Chia 70 phút theo mục F1 của cẩm nang tổng: câu 1–18 khoảng 15 phút, câu 19–41 khoảng 30 phút, câu 42–50 khoảng 20 phút, kiểm phiếu 5 phút. Gợi ý của Miwiz theo độ dài văn bản, không phải quy định"
+    ],
+    [
+     "Năng lực cần có",
+     "Cấp 6 của NIIED: đọc được bài giải thích, nghị luận chuyên môn, trừu tượng; văn học Hàn tiêu biểu; suy luận ý đồ người viết; bài nghiên cứu chuyên ngành (mô tả cấp 6 của NIIED)"
+    ]
+   ]
+  },
+  {
+   "loai": "chuy",
+   "chu": "<b>Nói thật về mục tiêu:</b> cấp 6 cần khoảng 39 câu đúng trên 50, nên mỗi câu dạng chi tiết mà sai là lấy mất phần dự trữ ít ỏi. Đoạn ở cấp này dài và chứa thuật ngữ, nhưng câu hỏi vẫn chỉ kiểm tra đối chiếu chi tiết. Mục tiêu là cách ước tính của Miwiz, không hứa trước kết quả thi."
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn tô một phương án rồi đi tiếp, đánh dấu để quay lại nếu còn giờ."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음 글의 내용과 같은 것을 고르십시오."
+    ],
+    [
+     "Văn bản",
+     "Một đoạn 4–6 câu, khoảng 141–182 chữ Hàn. Ba câu trong đề thuộc ba chủ đề khác nhau: khoa học, nghệ thuật, lịch sử, đời sống"
+    ],
+    [
+     "Cách trình bày",
+     "Định nghĩa, so sánh hoặc quá trình"
+    ],
+    [
+     "Phương án",
+     "4 mệnh đề, mỗi phương án trung bình khoảng 18–24 chữ"
+    ],
+    [
+     "Từ vựng",
+     "Từ cấp 1–2 chiếm 47–74%; phần còn lại có từ cấp 3–6 (tối đa 19% là cấp 5–6) và vài từ ngoài danh mục"
+    ],
+    [
+     "Câu khó hơn ở đâu",
+     "Đoạn dài; chi tiết cần đối chiếu qua cách diễn đạt lại, so sánh hai câu trong đoạn, hoặc tính từ con số"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    30,
+    58
+   ],
+   "dong": [
+    [
+     "1",
+     "4 phương án",
+     "Gạch từ khóa của mỗi phương án (chủ thể, hành động, số, từ phủ định) trước khi đọc đoạn"
+    ],
+    [
+     "2",
+     "Đoạn văn",
+     "Với mỗi từ khóa, tìm câu có từ đó hoặc từ cùng nghĩa. Ghi ra câu căn cứ"
+    ],
+    [
+     "3",
+     "So từng chi tiết",
+     "Phương án đúng khi mọi chi tiết khớp. Một chi tiết lệch (đổi số, đổi chiều, đảo nhân quả, thêm điều đoạn không nói) là sai"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Một chữ lệch là sai:</b> ở câu mẫu 2, đoạn nói 3초 ứng với 약 1킬로미터. Phương án ③ giữ nguyên cả câu, chỉ đổi 1 thành 3, nên chỉ phát hiện được khi so lại con số với câu căn cứ. Với cấp 6, hãy so từng con số và đơn vị trước khi kết luận."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: từ trong câu mẫu"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ trong câu mẫu",
+    "Cấp",
+    "Nghĩa"
+   ],
+   "rong": [
+    30,
+    14,
+    56
+   ],
+   "dong": [
+    [
+     "<b>전시실</b>",
+     "ngoài DM",
+     "phòng trưng bày (전시 + 실)"
+    ],
+    [
+     "<b>조명</b>",
+     "4",
+     "ánh sáng đèn, hệ thống chiếu sáng"
+    ],
+    [
+     "<b>습도</b>",
+     "3",
+     "độ ẩm"
+    ],
+    [
+     "<b>곰팡이</b>",
+     "6",
+     "nấm mốc"
+    ],
+    [
+     "<b>갈라지다</b>",
+     "4",
+     "nứt, nẻ"
+    ],
+    [
+     "<b>유물</b>",
+     "3",
+     "di vật, cổ vật"
+    ],
+    [
+     "<b>수장고</b>",
+     "ngoài DM",
+     "kho lưu giữ hiện vật của bảo tàng (수장 + 고)"
+    ],
+    [
+     "<b>관람객</b>",
+     "3",
+     "khách tham quan"
+    ],
+    [
+     "<b>세대</b>",
+     "4",
+     "thế hệ"
+    ],
+    [
+     "<b>번개</b>",
+     "3",
+     "tia chớp"
+    ],
+    [
+     "<b>천둥</b>",
+     "3",
+     "sấm"
+    ],
+    [
+     "<b>일정하다</b>",
+     "ngoài DM",
+     "đều đặn, cố định (đã học dạng 일정, nhưng 일정하다 chưa có trong danh mục)"
+    ],
+    [
+     "<b>빨아들이다</b>",
+     "ngoài DM",
+     "hút vào"
+    ],
+    [
+     "<b>밀</b>",
+     "ngoài DM",
+     "lúa mì"
+    ],
+    [
+     "<b>짐작하다</b>",
+     "ngoài DM",
+     "đoán chừng"
+    ],
+    [
+     "<b>킬로미터</b>",
+     "2",
+     "ki-lô-mét"
+    ],
+    [
+     "<b>윤작</b>",
+     "ngoài DM",
+     "luân canh (trồng luân phiên các loại cây trên cùng một mảnh đất)"
+    ],
+    [
+     "<b>작물</b>",
+     "ngoài DM",
+     "cây trồng"
+    ],
+    [
+     "<b>밭</b>",
+     "5",
+     "ruộng cạn, nương"
+    ],
+    [
+     "<b>질소</b>",
+     "ngoài DM",
+     "nitơ"
+    ],
+    [
+     "<b>메마르다</b>",
+     "5",
+     "khô cằn"
+    ],
+    [
+     "<b>미생물</b>",
+     "5",
+     "vi sinh vật"
+    ],
+    [
+     "<b>보태다</b>",
+     "6",
+     "thêm vào, bổ sung"
+    ],
+    [
+     "<b>비료</b>",
+     "5",
+     "phân bón"
+    ],
+    [
+     "<b>병충해</b>",
+     "ngoài DM",
+     "sâu bệnh hại cây"
+    ]
+   ]
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:13px;color:#6B7A90\">\"Ngoài DM\": không có trong danh mục từ vựng của Viện Quốc ngữ, nhưng là từ nội dung của đoạn. Nghĩa các từ này do Miwiz soạn theo cách hiểu chung, cần giáo viên bản ngữ duyệt.</span>"
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 6 cần đọc ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    16,
+    36,
+    28
+   ],
+   "dong": [
+    [
+     "<b>-는 반면</b> (3급, nhắc lại)",
+     "trong khi, ngược lại",
+     "Dùng khi đặt hai điều trái nhau cạnh nhau. Không dùng khi hai vế cùng hướng",
+     "빛은 빠른 반면 소리는 느리다."
+    ],
+    [
+     "<b>-더라도</b> (4급)",
+     "dù ... cũng",
+     "Dùng khi vế sau không đổi dù giả định ở vế trước. Phương án sai hay biến thành \"vì ... nên\"",
+     "조금 불편하더라도 관리해야 한다."
+    ],
+    [
+     "<b>-을 수밖에 없다 / 밖에 + phủ định</b> (2급)",
+     "chỉ ... thôi, chỉ có thể",
+     "Dùng khi nhấn mạnh mức rất nhỏ. Không dùng với vế khẳng định",
+     "340미터밖에 가지 못한다."
+    ],
+    [
+     "<b>-는다면 / -ㄴ다면</b> (4급)",
+     "nếu, giả sử",
+     "Dùng khi nêu giả định rồi rút ra kết luận. Không dùng khi việc đã xảy ra chắc chắn",
+     "짧아진다면 가까워진 것이다."
+    ],
+    [
+     "<b>-기 위한</b> (3급)",
+     "để, nhằm",
+     "Dùng khi nêu mục đích của việc làm. Phương án sai hay đổi mục đích thành kết quả ngoài ý",
+     "전하기 위한 관리이다."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Phương án sai",
+    "Vì sao sai"
+   ],
+   "rong": [
+    30,
+    36,
+    34
+   ],
+   "dong": [
+    [
+     "Đổi số, giữ nguyên câu (C2)",
+     "<s style=\"color:#A32D2D\">번개가 친 뒤 3초 만에 소리가 들리면 약 3킬로미터 거리이다.</s>",
+     "Đoạn: 3 giây ứng với khoảng 1 ki-lô-mét"
+    ],
+    [
+     "Đảo chiều (C8)",
+     "<s style=\"color:#A32D2D\">습도가 낮을수록 곰팡이가 생기기 쉬워서 높게 유지한다.</s>",
+     "Đoạn: độ ẩm cao thì mốc, độ ẩm thấp thì nứt"
+    ],
+    [
+     "Đảo nhân quả (C5)",
+     "<s style=\"color:#A32D2D\">소리가 빛보다 빨라서 천둥을 먼저 듣게 된다.</s>",
+     "Đoạn: ánh sáng nhanh hơn nên thấy chớp trước"
+    ],
+    [
+     "Thêm điều đoạn không nói (C3)",
+     "<s style=\"color:#A32D2D\">콩을 심은 다음 해에는 비료를 많이 써야 다른 작물이 자란다.</s>",
+     "Đoạn nói bón ít vẫn tốt, ngược với phương án"
+    ],
+    [
+     "Tuyệt đối hóa (C3)",
+     "<s style=\"color:#A32D2D\">모든 유물은 일정 기간만 전시한 뒤 수장고에 보관해야 한다.</s>",
+     "Đoạn: chỉ nói vật dễ hỏng, \"một số\" chứ không phải mọi di vật"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1 (bảo tồn di vật): đảo chiều và tuyệt đối hóa"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음 글의 내용과 같은 것을 고르십시오.",
+   "chu": "32. 박물관 전시실은 일반 건물보다 조명이 어둡고 온도와 습도가 일정하게 관리된다. 오래된 그림이나 옷감은 빛을 오래 받으면 색이 바래기 때문에 밝은 조명 아래 두지 않는다. 습도가 너무 높으면 곰팡이가 생기고 너무 낮으면 나무나 종이가 갈라지므로 알맞은 습도를 유지해야 한다. 그래서 약한 유물은 계속 전시하지 않고 일정 기간 보여 준 뒤 수장고에서 쉬게 하기도 한다. 관람객이 조금 불편하더라도 이런 관리는 유물을 다음 세대에 전하기 위한 것이다.",
+   "pa": [
+    "① 조명을 밝게 할수록 유물의 색이 더 오래 보존된다.",
+    "② 습도가 낮을수록 곰팡이가 생기기 쉬워 높게 둔다.",
+    "③ 약한 유물은 계속 전시하지 않고 수장고에서 쉬게 하기도 한다.",
+    "④ 관람객이 불편해하면 관리 방식을 바꾸는 것이 원칙이다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Phương án",
+    "Giải"
+   ],
+   "rong": [
+    20,
+    80
+   ],
+   "dong": [
+    [
+     "① sai",
+     "Câu 2: đồ cũ gặp ánh sáng lâu thì <b>색이 바래기</b>, nên không để dưới đèn sáng. Đảo chiều (C8)"
+    ],
+    [
+     "② sai",
+     "Câu 3: <b>높으면 곰팡이</b>, thấp thì nứt; mốc không do độ ẩm thấp. Đảo chiều (C8)"
+    ],
+    [
+     "③ đúng",
+     "Câu 4: <b>약한 유물은 ... 수장고에서 쉬게 하기도 한다</b>. Phương án giữ \"하기도 한다\" (có khi), không tuyệt đối"
+    ],
+    [
+     "④ sai",
+     "Câu 5: <b>관람객이 조금 불편하더라도</b> vẫn quản lý như vậy. Trái nội dung (C3)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> 약한 유물은 계속 전시하지 않고 수장고에서 쉬게 하기도 한다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2 (thời tiết): con số và quan hệ nhân quả"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음 글의 내용과 같은 것을 고르십시오.",
+   "chu": "33. 번개와 천둥은 구름 속에서 같은 순간에 생기지만 우리는 번개를 먼저 보고 천둥소리를 나중에 듣는다. 빛은 1초에 약 30만 킬로미터를 가서 거의 곧바로 눈에 닿는 반면 소리는 1초에 약 340미터밖에 가지 못하기 때문이다. 따라서 번개가 친 뒤 천둥이 들릴 때까지 걸린 시간을 재면 번개가 친 곳까지의 거리를 짐작할 수 있다. 3초 뒤에 소리가 들렸다면 약 1킬로미터 떨어진 곳이다. 이 시간이 점점 짧아진다면 천둥 번개가 가까이 다가오고 있다는 뜻이다.",
+   "pa": [
+    "① 천둥이 들릴 때까지의 시간이 줄어들면 번개가 가까워진다.",
+    "② 번개와 천둥은 구름 속에서 다른 순간에 생긴다.",
+    "③ 번개가 친 뒤 3초 만에 소리가 들리면 약 3킬로미터 거리이다.",
+    "④ 소리가 빛보다 빨라서 천둥을 번개보다 먼저 듣는다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Phương án",
+    "Giải"
+   ],
+   "rong": [
+    20,
+    80
+   ],
+   "dong": [
+    [
+     "① đúng",
+     "Câu 5: <b>시간이 점점 짧아진다면 ... 가까이 다가오고 있다</b>. Phương án diễn đạt lại bằng 줄어들면"
+    ],
+    [
+     "② sai",
+     "Câu 1: hai hiện tượng xảy ra <b>같은 순간에</b>; khác nhau là lúc ta nghe thấy. Trái nội dung (C3)"
+    ],
+    [
+     "③ sai",
+     "Câu 4: <b>3초 ... 약 1킬로미터</b>. Chỉ đổi con số 1 thành 3 (C2)"
+    ],
+    [
+     "④ sai",
+     "Câu 2: ánh sáng nhanh hơn, tốc độ âm chỉ 340 m/giây. Đảo nhân quả (C5)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> 천둥이 들릴 때까지의 시간이 줄어들면 번개가 가까워진다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3 (nông nghiệp): so sánh hai loại cây"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음 글의 내용과 같은 것을 고르십시오.",
+   "chu": "34. 농부들은 오래전부터 같은 밭에 같은 작물만 심지 않고 해마다 다른 작물을 번갈아 심어 왔다. 이를 윤작이라고 한다. 밀이나 옥수수 같은 작물은 흙 속의 질소를 많이 빨아들여 땅이 점차 메말라 간다. 반면 콩은 뿌리에 사는 작은 미생물의 도움으로 공기 중의 질소를 흙에 보태 준다. 그래서 콩을 심은 다음 해에 다른 작물을 심으면 비료를 적게 써도 잘 자란다. 다만 콩만 계속 심으면 특정한 병충해가 늘어날 수 있으므로 윤작이 필요하다.",
+   "pa": [
+    "① 윤작은 해마다 같은 작물을 같은 밭에 계속 심는 방법이다.",
+    "② 콩은 흙 속의 질소를 가장 많이 빨아들여 땅을 메마르게 한다.",
+    "③ 콩을 심은 다음 해에는 비료를 많이 써야 다른 작물이 자란다.",
+    "④ 콩만 계속 심는 밭에서는 특정한 병충해가 늘어날 수 있다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Phương án",
+    "Giải"
+   ],
+   "rong": [
+    20,
+    80
+   ],
+   "dong": [
+    [
+     "① sai",
+     "Câu 1–2: 윤작 là trồng <b>번갈아</b> loại khác nhau. Đảo nghĩa (C3)"
+    ],
+    [
+     "② sai",
+     "Câu 3–4: lấy nhiều nitơ là <b>밀, 옥수수</b>; đậu thì <b>질소를 보태 준다</b>. Hoán đổi hai loại cây (C2)"
+    ],
+    [
+     "③ sai",
+     "Câu 5: sau đậu bón <b>적게 써도</b> vẫn tốt. Đảo chiều (C8)"
+    ],
+    [
+     "④ đúng",
+     "Câu 6: <b>콩만 계속 심으면 특정한 병충해가 늘어날 수 있다</b>"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> 콩만 계속 심는 밭에서는 특정한 병충해가 늘어날 수 있다."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 15 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Chọn 2 đoạn câu 32–34 trong một đề, bấm giờ 1,5 phút mỗi đoạn"
+    ],
+    [
+     "2",
+     "Gạch từ khóa và con số mỗi phương án, tìm câu căn cứ trong đoạn và đánh số câu đó cạnh phương án"
+    ],
+    [
+     "3",
+     "Chọn, chấm. Câu sai: ghi bẫy đã mắc (đổi số, đảo chiều, đảo nhân quả, tuyệt đối hóa) vào sổ lỗi"
+    ],
+    [
+     "4",
+     "Gạch chân từ lạ, đoán nghĩa theo văn cảnh rồi tra 한국어기초사전"
+    ],
+    [
+     "5",
+     "Đưa từ mới vào thẻ, ôn sau 1 ngày, 3 ngày, 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 6:</b> lộ trình của cấp 6 dành tuần đầu cho câu 32–41, rồi làm đề đầy đủ mỗi tuần, ưu tiên chữa kỹ câu 42–50. Với câu 32–34, mục tiêu là đúng cả ba câu trong các đề luyện. Lộ trình là gợi ý của Miwiz cho người đã học xong nội dung cấp 6. Đề để luyện: các đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz. Giáo trình miễn phí: 누리-세종학당 (nuri.iksi.or.kr). Dùng AI khi luyện chỉ để soát lỗi sau khi tự làm; mang thiết bị AI vào phòng thi bị cấm thi."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Đoạn văn và câu ví dụ do Miwiz soạn; nội dung về bảo quản di vật (ánh sáng, độ ẩm), vận tốc ánh sáng và âm thanh (khoảng 300.000 km/giây và 340 m/giây) và luân canh với cây họ đậu là kiến thức phổ thông, cần giáo viên bản ngữ duyệt.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 6 · Câu 32–34 (đề xuất 22 thẻ: 5 thẻ bẫy, 12 thẻ từ trong câu mẫu, 3 thẻ ngữ pháp, 2 thẻ trắc nghiệm theo đoạn; chưa tạo)."
+  }
+ ]
+}

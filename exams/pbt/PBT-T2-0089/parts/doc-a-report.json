@@ -1,0 +1,465 @@
+{
+  "part": "doc-a",
+  "da_soan": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "checks": {
+    "runner": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py",
+    "khoang_da_kiem": [
+      "55-66",
+      "67-69",
+      "70-72",
+      "73-79"
+    ],
+    "part_check_final": {
+      "exit_code": 0,
+      "cau": "55-79",
+      "loi_cau_truc": 0,
+      "ghi_chu_ngoai_kho": 10,
+      "ngu_phap_chan": 0,
+      "ngu_phap_canh_bao": 0,
+      "mo_ho_may": "khong co loi chac chan",
+      "j1_cap_nghi_ngo": 0,
+      "j1_so_de": 88
+    },
+    "do_dai_chu_han_may_dem": {
+      "55": 13,
+      "56": 11,
+      "57": 15,
+      "58": 19,
+      "59": 53,
+      "60": 41,
+      "61": 35,
+      "62": 52,
+      "63": 44,
+      "64": 60,
+      "65": 87,
+      "66": 42,
+      "67": 113,
+      "68": 97,
+      "69": 106,
+      "70": 110,
+      "71": 135,
+      "72": 101,
+      "73": 145,
+      "74": 145,
+      "75": 162,
+      "76": 162,
+      "77": 299,
+      "78": 299,
+      "79": 13
+    },
+    "tu_giai_sap_xep": {
+      "67": "나-라-가-다; da thu ca bon phuong an: nep gap -> bon goc -> dung mep -> cai dau mep",
+      "68": "나-다-가-라; danh dau -> dong dinh -> treo/kiem -> chinh tranh nghieng",
+      "69": "나-가-라-다; su co -> nguyen nhan -> siet vit -> ket qua; da loai cac phuong an cat tien ngu"
+    },
+    "media_format": "moi HINH mot fence rieng; E bang theo khuon so lieu, khong lap lop chu; B code-only deu co literal Phan AI ve"
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 58,
+      "doi_chieu": "PBT-T2-0024 cau 57",
+      "ket_luan": "cung y o ban dau; da viet lai toan bo",
+      "sua": "doi tu xu huong day som sang lo ngai that le khi goi dien dem; cau truc -을까 봐, thong tin va dap an khac"
+    },
+    {
+      "cau": 59,
+      "doi_chieu": "PBT-T2-0086 cau 60",
+      "ket_luan": "ban dau cung manh moi giu am buoi chieu va khong ro nuoc; da viet lai",
+      "sua": "giu san pham theo loi giao viec, doi toan bo tap thong tin sang hai vach rong, cua rong cho da va nap lam coc; J1 cuoi 0 cap"
+    }
+  ],
+  "chu_de": {
+    "55": "muc dich muon sach de doc cuoi tuan",
+    "56": "nhuong bo uong nuoc van khat",
+    "57": "quyet dinh nghi ngoi",
+    "58": "lo ngai that le khi goi dien dem",
+    "59": "quang cao binh giu nhiet hai vach",
+    "60": "dich vu sua got va de giay",
+    "61": "ve vao trien lam sinh vat bien",
+    "62": "dang ky lop lam sach",
+    "63": "lich cham soc cay khu dan cu",
+    "64": "bang vat lieu sua ban",
+    "65": "tin bao ve lop nau an buoi toi",
+    "66": "tin bao ve diem nghi co mai che",
+    "67": "gap hop giay",
+    "68": "treo tranh",
+    "69": "lap gia: loi do vit long",
+    "70": "lo thong khi o nap am",
+    "71": "nhip deu va thoi diem van dong",
+    "72": "mui va ky uc trai nghiem",
+    "73-74": "thuc hanh thu cong giup hieu cong suc",
+    "75-76": "quan sat chim doi cho ngu theo gio mua",
+    "77-78": "tho sua dong ho nguong truoc loi khen cua hoc sinh",
+    "79": "do hong cung duoc ua chuong o cho tai su dung"
+  },
+  "tra_tu_ngoai_kho": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "doi_chieu": "tu_tieng_Han + id + nghia_id; khong lay vi du",
+    "luu_y": "Cap so/trung/cao KRDICT chi tham khao, khong suy ra exact TOPIK 1-6. Dang may tach 느슨 duoc tra o 느슨하다 nghia 2.",
+    "bang_dan_chung": [
+      {
+        "tu_tieng_Han": "정사각형",
+        "id": "76411",
+        "nghia_id": "1",
+        "nghia_han": "네 변의 길이와 네 각의 크기가 모두 같은 사각형.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "hình vuông ",
+            "giai_nghia": "Hình tứ giác có chiều dài bốn cạnh và chiều rộng bốn góc bằng nhau."
+          }
+        ],
+        "cap_krdict_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=76411",
+        "cau": [
+          67
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "수평",
+        "id": "64958",
+        "nghia_id": "1",
+        "nghia_han": "표면이 기울지 않고 평평한 상태.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "sự nằm ngang ",
+            "giai_nghia": "Trạng thái bề mặt không nghiêng mà bằng phẳng.  "
+          }
+        ],
+        "cap_krdict_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64958",
+        "cau": [
+          68
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "내려놓다",
+        "id": "59468",
+        "nghia_id": "1",
+        "nghia_han": "들고 있던 것을 아래에 놓다.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "đặt xuống, để xuống, bỏ xuống",
+            "giai_nghia": "Đặt các đang cầm xuống dưới."
+          }
+        ],
+        "cap_krdict_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=59468",
+        "cau": [
+          69
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "느슨하다",
+        "id": "40430",
+        "nghia_id": "2",
+        "nghia_han": "나사가 꽉 죄어져 있지 않아 헐겁다.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "vặn lỏng",
+            "giai_nghia": "Đinh ốc không vặn chặt nên dễ tháo."
+          }
+        ],
+        "cap_krdict_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40430",
+        "cau": [
+          69
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "단단히",
+        "id": "42162",
+        "nghia_id": "3",
+        "nghia_han": "느슨하지 않고 튼튼하게.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "một cách chặt chẽ, một cách chặt khít",
+            "giai_nghia": "Một cách không lỏng lẻo mà rắn chắc."
+          }
+        ],
+        "cap_krdict_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42162",
+        "cau": [
+          69
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "그곳",
+        "id": "17207",
+        "nghia_id": "2",
+        "nghia_han": "앞에서 이미 이야기한 곳을 가리키는 말.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "nơi đó, chỗ đó",
+            "giai_nghia": "Từ chỉ nơi đã nói đến ở phía trước."
+          }
+        ],
+        "cap_krdict_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207",
+        "cau": [
+          70
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "뚜껑",
+        "id": "54161",
+        "nghia_id": "1",
+        "nghia_han": "그릇이나 상자, 펜 등의 열린 윗부분을 덮거나 막는 물건.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "nắp, vung",
+            "giai_nghia": "Vật che chắn hay đậy phần trên được mở ra của đồ đựng, hộp hay bút viết..."
+          }
+        ],
+        "cap_krdict_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161",
+        "cau": [
+          59,
+          70
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "압력",
+        "id": "16159",
+        "nghia_id": "1",
+        "nghia_han": "누르는 힘.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "áp lực",
+            "giai_nghia": "Lực ép xuống."
+          }
+        ],
+        "cap_krdict_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=16159",
+        "cau": [
+          70
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "조금씩",
+        "id": "91751",
+        "nghia_id": "1",
+        "nghia_han": "적은 정도로 계속해서.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "từng chút một, từng tý một, chút xíu một",
+            "giai_nghia": "Liên tục với mức độ ít."
+          }
+        ],
+        "cap_krdict_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91751",
+        "cau": [
+          70
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "흐트러뜨리다",
+        "id": "89201",
+        "nghia_id": "2",
+        "nghia_han": "겉모습, 자세, 태도 등을 단정하지 않게 하다.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "làm cho bừa bãi, làm cho ngổn ngang, làm cho bừa bộn",
+            "giai_nghia": "Làm cho vẻ ngoài, tư thế, thái độ… không chỉnh tề."
+          }
+        ],
+        "cap_krdict_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89201",
+        "cau": [
+          71
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "꿰매다",
+        "id": "37785",
+        "nghia_id": "1",
+        "nghia_han": "해지거나 벌어진 데를 바느질하여 깁다.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "khâu lại, may lại, vá lại",
+            "giai_nghia": "May vá lại chỗ bị rách hay bị hỏng."
+          }
+        ],
+        "cap_krdict_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37785",
+        "cau": [
+          73,
+          74
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "반나절",
+        "id": "56762",
+        "nghia_id": "1",
+        "nghia_han": "하루 낮의 반의 반.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "nửa buổi",
+            "giai_nghia": "Một nửa của một phần hai ngày trong một ngày."
+          }
+        ],
+        "cap_krdict_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56762",
+        "cau": [
+          73,
+          74
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "더러워지다",
+        "id": "14367",
+        "nghia_id": "1",
+        "nghia_han": "깨끗하던 것이 때가 생기고 지저분해지다.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "trở nên bẩn, trở nên dơ",
+            "giai_nghia": "Thứ vốn sạch sẽ có vết và trở nên dơ bẩn."
+          }
+        ],
+        "cap_krdict_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14367",
+        "cau": [
+          77,
+          78
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "뜸하다",
+        "id": "54144",
+        "nghia_id": "1",
+        "nghia_han": "자주 오가거나 많이 있던 것이 한동안 드물거나 별로 없다.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "vắng bặt (tin tức), thưa thớt đi (sự qua lại, thăm viếng), hiếm đi",
+            "giai_nghia": "Sự thường xuyên qua lại hay cái vốn có nhiều nay trở nên hiếm hoặc không có trong một thời gian."
+          }
+        ],
+        "cap_krdict_tham_khao": "고급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54144",
+        "cau": [
+          77,
+          78
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "이곳",
+        "id": "71130",
+        "nghia_id": "2",
+        "nghia_han": "바로 앞에서 이야기한 곳을 가리키는 말.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "nơi này",
+            "giai_nghia": "Từ chỉ nơi vừa nói đến phía trước."
+          }
+        ],
+        "cap_krdict_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130",
+        "cau": [
+          77,
+          78
+        ],
+        "xu_ly": "giu trong gioi han ngoai kho"
+      },
+      {
+        "tu_tieng_Han": "물통",
+        "id": "56148",
+        "nghia_id": "1",
+        "nghia_han": "물을 담아 두는 통.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "bình nước",
+            "giai_nghia": "Bình đựng nước."
+          }
+        ],
+        "cap_krdict_tham_khao": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56148",
+        "cau": [],
+        "xu_ly": "da thay bang tu trong kho, khong con trong ban nop"
+      },
+      {
+        "tu_tieng_Han": "찻잔",
+        "id": "71798",
+        "nghia_id": "1",
+        "nghia_han": "차를 따라 마시는 잔.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "tách trà, chén trà",
+            "giai_nghia": "Tách để rót trà vào và uống."
+          }
+        ],
+        "cap_krdict_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71798",
+        "cau": [],
+        "xu_ly": "da thay bang tu trong kho, khong con trong ban nop"
+      },
+      {
+        "tu_tieng_Han": "억울하다",
+        "id": "15095",
+        "nghia_id": "1",
+        "nghia_han": "잘못한 것도 없이 피해를 입어 속이 상하고 답답하다.",
+        "nghia_viet": [
+          {
+            "tu_tuong_duong": "uất ức, oan ức",
+            "giai_nghia": "Đau lòng và bực bội vì không có gì sai mà phải chịu thiệt hại."
+          }
+        ],
+        "cap_krdict_tham_khao": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15095",
+        "cau": [],
+        "xu_ly": "da thay bang tu trong kho, khong con trong ban nop"
+      }
+    ],
+    "chua_xac_minh_giu_lai": [],
+    "ten_hu_cau_da_bo": [
+      {
+        "tu": "새봄",
+        "xu_ly": "da thay bang 우리 동네; ten hu cau khong coi la muc tu da xac minh"
+      }
+    ]
+  },
+  "limitations": [
+    "Chua giai mu, duyet ban ngu hay evals; day la tu kiem cua vai soan.",
+    "Chua tao media/PDF, upload hoac Telegram.",
+    "Cau 65-66 giu loai bai bao co dinh theo guide; chu de tin nhan trong loi giao viec duoc dien dat thanh tin ngan, khong dung giao dien tin nhan.",
+    "Cau 77-78 va chu de dong ho cua doc-b trung nghe nghiep theo phan chu de da giao; tinh huong o day la loi khen va niem tin vao nghe, khong phai tho quay ve lang bien."
+  ]
+}

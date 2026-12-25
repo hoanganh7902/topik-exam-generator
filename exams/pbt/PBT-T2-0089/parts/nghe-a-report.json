@@ -1,0 +1,85 @@
+{
+  "part": "nghe-a",
+  "da_soan": "1–30",
+  "checks": {
+    "doc_goi": "Đã đọc đủ doc-het-1.md tới doc-het-4.md, có HẾT TỆP và HẾT GÓI.",
+    "cac_khoang": [
+      {"cau": "1–12", "cau_truc": "0 lỗi; 3 ghi chú từ ngoài kho", "runner": "Lần kiểm sớm exit 1 do kiểm media đòi VOICE 13–50 khi các phần đó chưa được soạn; không sửa script."},
+      {"cau": "13–22", "cau_truc": "Đã sửa độ dài 14,16,18,21; kiểm lại 0 lỗi; 2 ghi chú từ ngoài kho", "runner": "Lần kiểm sớm exit 1 do đòi VOICE 23–50 còn thiếu."},
+      {"cau": "23–30", "cau_truc": "Đã sửa độ dài theo khung ở 23,25,27,29; kiểm lại 0 lỗi; exit 0"}
+    ],
+    "final": {
+      "lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0089 nghe-a --final",
+      "cau_truc": "30 câu, 0 lỗi, 11 ghi chú (6 mục từ ngoài kho khác nhau; xem bảng dẫn chứng)",
+      "ngu_phap": "0 CHẶN, 0 CẢNH BÁO, 0 ghi chú",
+      "j1": "1 cặp nghi ngờ bề mặt đã phân tích dưới đây; runner exit 1 vì b5_check_part trả lỗi khi còn nghi ngờ, không phải chứng nhận final đạt toàn bộ.",
+      "log_ngu_phap": ".runtime/part-checks/PBT-T2-0089/nghe-a/PBT-T2-0089/bao-cao-ngu-phap.md"
+    },
+    "chu_han_voice_khong_nhan_nguoi_noi": {
+      "1": 78, "2": 52, "3": 92, "4": 34, "5": 51, "6": 52, "7": 35, "8": 33,
+      "9": 93, "10": 95, "11": 69, "12": 73, "13": 124, "14": 171, "15": 96, "16": 166,
+      "17": 128, "18": 162, "19": 128, "20": 114, "21–22": 190, "23–24": 187,
+      "25–26": 216, "27–28": 236, "29–30": 258
+    },
+    "do_dai_khung": "Đếm bằng máy, mọi VOICE nằm đúng khoảng do_dai_muc_tieu của khung.",
+    "tu_kiem_phuong_an": "Đã thử từng phương án; ba nhiễu mỗi câu có lý do ngay trong bản soạn. Đây là tự kiểm của vai soạn, không thay giải mù hoặc duyệt bản ngữ.",
+    "media": "8 tranh A dùng 715x475 px theo lời giao việc; cùng cảnh/người/quần áo trong từng câu. 4 đồ thị E ghi đủ bốn chương trình, số liệu, chuỗi và hai trục. Không tạo media."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 3,
+      "doi_chieu": "PBT-T2-0074 câu 3",
+      "diem": 0.58,
+      "diem_noi_dung": 0.17,
+      "diem_dap_an": 1.0,
+      "cung_y": false,
+      "ly_do": "Chỉ trùng tên tệp đáp án đồ thị 3_3.png và khuôn đọc thống kê. Đề này đo số người ở bốn chương trình cuối tuần (đi bộ/chụp ảnh/nấu ăn/ca hát, 40/30/20/10 người). Cặp máy đưa ra nói lượng ba loại ngũ cốc tiêu thụ trong một năm (40/20/10 kg). Khác tình huống, đại lượng, đơn vị, số đối tượng và thông tin cần khớp. Không phải đổi danh từ trên cùng bảng: đề mới thêm chiều phân biệt thứ hạng bốn đối tượng, số 30 không có ở đáp án bảng cũ. Cùng ý được xác định 0/30; giữ câu và ghi rõ nghi ngờ, không tự ghi pass cho J1."
+    }
+  ],
+  "tu_ngoai_kho": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "nguyen_tac": "Tra theo cả tu_tieng_Han và id, chọn nghĩa phù hợp; chỉ trích mục từ, nghĩa, cấp KRDICT, link; không dùng ví dụ. Sơ/trung/cao chỉ là cấp KRDICT tham khảo, không quy đổi thành exact TOPIK 1–6.",
+    "bang_dan_chung": [
+      {"may_bao": "그거", "cau": [9,20], "tu_tieng_Han": "그거", "id": "62251", "nghia_id": "2", "nghia_han": "앞에서 이미 이야기한 대상을 가리키는 말.", "nghia_viet": "cái đó, việc đó, điều đó; chỉ đối tượng đã nói phía trước", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62251", "ap_dung": "그걸 ở 9 chỉ ghế gấp vừa nhắc, 그걸 ở 20 chỉ con vít vừa nhắc; giữ đại từ tự nhiên, trong hạn mức."},
+      {"may_bao": "이거", "cau": [10], "tu_tieng_Han": "이거", "id": "71128", "nghia_id": "1", "nghia_han": "말하는 사람에게 가까이 있거나 말하는 사람이 생각하고 있는 것을 가리키는 말.", "nghia_viet": "cái này; vật gần hoặc người nói đang nghĩ đến", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71128", "ap_dung": "Nữ chỉ chiếc máy nhỏ trước mặt; không phải cách gọi người mang nghĩa xem thường."},
+      {"may_bao": "저거", "cau": [11], "tu_tieng_Han": "저거", "id": "29739", "nghia_id": "1", "nghia_han": "말하는 사람과 듣는 사람으로부터 멀리 있는 것을 가리키는 말.", "nghia_viet": "cái kia, cái nọ; vật xa cả người nói và người nghe", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=29739", "ap_dung": "저건 chỉ chiếc máy trong lớp; không phải nghĩa chỉ người."},
+      {"may_bao": "너비", "cau": [19], "tu_tieng_Han": "너비", "id": "42368", "nghia_id": "1", "nghia_han": "평면이나 넓은 물체의 가로 길이.", "nghia_viet": "bề rộng; chiều ngang của mặt phẳng hoặc vật thể rộng", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42368", "ap_dung": "Đi cùng 길이 khi đo không gian kê ghế; không đặt ở phương án đáp án. Câu 19 có đúng 1 từ ngoài kho trong hạn mức 1."},
+      {"may_bao": "저희", "cau": [25,26,27,28], "tu_tieng_Han": "저희", "id": "71231", "nghia_id": "1", "nghia_han": "말하는 사람이 자기보다 높은 사람에게 자기를 포함한 여러 사람들을 가리키는 말.", "nghia_viet": "chúng tôi, chúng em, chúng con; người nói khiêm xưng về nhóm có mình", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71231", "ap_dung": "Công ty nhận hàng/giặt đồ khiêm xưng với khách; không phải nghĩa bọn họ trong lời thuật lại."},
+      {"may_bao": "단단", "cau": [29,30], "tu_tieng_Han": "단단하다", "id": "28370", "nghia_id": "4", "nghia_han": "상태가 느슨하지 않고 튼튼하다.", "nghia_viet": "chặt, cứng; trạng thái không lỏng lẻo mà chắc chắn", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28370", "ap_dung": "Máy tách 단단 từ 단단하게 싸다. Tra đúng tính từ và nghĩa gói chặt, không chọn nghĩa cứng vật liệu hoặc kiên định ý chí."},
+      {"may_bao": "그곳", "cau": [14], "tu_tieng_Han": "그곳", "id": "17207", "nghia_id": "2", "nghia_han": "앞에서 이미 이야기한 곳을 가리키는 말.", "nghia_viet": "nơi đó, chỗ đó; nơi đã nhắc ở phía trước", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207", "ap_dung": "Từ xuất hiện ở kiểm sớm, đã bỏ khi rút ngắn câu 14; không còn trong bản cuối."}
+    ],
+    "chua_xac_minh": []
+  },
+  "chu_de": {
+    "1": "Cân va li lớn trước khi gửi ở quầy giữ hành lý",
+    "2": "Đo chiều dài quần khi khách mặc tại cửa hàng sửa quần áo",
+    "3": "Thống kê số người tham gia bốn chương trình cuối tuần",
+    "4": "Nhờ chuyển thùng nặng tới cửa",
+    "5": "Xác nhận giờ họp sau tin nhắn đổi giờ",
+    "6": "Đổi ngày gặp do lịch làm việc",
+    "7": "Xin lỗi và xác nhận sách bị ướt còn đọc được",
+    "8": "Vay tiền ăn trưa và hẹn trả",
+    "9": "Dùng ghế gấp có sẵn trong phòng học",
+    "10": "Bật màn hình bằng máy điều khiển nhỏ trên bàn",
+    "11": "Hỏi phép giáo viên dùng thiết bị trong lớp",
+    "12": "Viết thử kiểm tra bút chì trước giờ học",
+    "13": "Mượn máy ảnh cho thành viên mới đi chụp cảnh đêm",
+    "14": "Đổi đường đi bộ của câu lạc bộ vì công trình ven sông",
+    "15": "Tin nhóm thanh thiếu niên lau dọn trạm xe buýt",
+    "16": "Nhóm cư dân luân phiên dạy nhau nấu món ăn",
+    "17": "Lập danh sách rồi mới đóng hành lý đi du lịch",
+    "18": "Chọn nhà hàng thuận tiện di chuyển cho người lớn tuổi",
+    "19": "Đo không gian trước khi chọn kích cỡ sofa",
+    "20": "Mua dụng cụ theo công việc sửa đồ cần làm",
+    "21–22": "Đặt chỗ liên hoan công ty theo thời gian được sử dụng",
+    "23–24": "Hỏi tiến độ sửa quạt và hẹn ngày nhận",
+    "25–26": "Xếp lịch nhận hàng trả dựa trên giờ khách có thể ở nhà",
+    "27–28": "Thuyết phục dùng hộp khóa khi đổi giờ nhận đồ giặt",
+    "29–30": "Nghề đóng gói đồ chuyển nhà theo vật liệu và thứ tự tháo gói"
+  },
+  "limitations": [
+    "part-check --final vẫn exit 1 do nghi ngờ J1 bề mặt đã phân tích; không tuyên bố mọi kiểm đều đạt.",
+    "Chưa giải mù, duyệt bản ngữ, evals, tạo voice/ảnh/PDF, nghe audio, xem ảnh hay upload; không tự điền các vai đó.",
+    "Tra cứu KRDICT xác minh nghĩa và cấp tham khảo, không xác nhận chính thức cấp TOPIK của từng từ."
+  ]
+}

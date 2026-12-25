@@ -1,0 +1,134 @@
+{
+  "part": "nghe",
+  "da_soan": "1-30",
+  "checks": {
+    "goi_doc": "Đã đọc đủ doc-het-1..4, xác nhận các dấu kết thúc.",
+    "part_check_1_14": "0 lỗi cấu trúc; bộ định dạng toàn phần chặn vì câu 15-30 chưa được viết ở thời điểm kiểm.",
+    "part_check_15_24": "0 lỗi cấu trúc; bộ định dạng toàn phần chặn vì câu 25-30 chưa được viết ở thời điểm kiểm.",
+    "part_check_25_30": "0 lỗi cấu trúc, 0 ghi chú; khuôn D10 đạt. J1 có 1 cặp cần phân loại, đã đối chiếu dưới đây.",
+    "tu_giai": "Đã thử cả bốn phương án từng câu, ghi lý do loại từng nhiễu; chưa thay thế giải mù hoặc duyệt bản ngữ độc lập.",
+    "part_check_final": {
+      "lenh": "scheduled_runner.py part-check PBT-T1-0088 nghe --final",
+      "exit_code": 1,
+      "cau_truc": "0 lỗi, 2 ghi chú mềm về nhãn độ khó câu 6 và 16",
+      "dinh_dang": "đủ VOICE, HÌNH và code fence; qua kiểm định dạng toàn phần",
+      "D10": "đạt, 0 ghi chú",
+      "ngu_phap": {
+        "chan": 0,
+        "canh_bao": 0,
+        "ghi_chu": 0
+      },
+      "J1": "còn 1 cặp nghi ngờ câu 15; đã ghi bằng chứng, chờ người duyệt độc lập quyết định",
+      "chua_chay_sau_J1": [
+        "chan_da_dung",
+        "chu_de"
+      ],
+      "ghi_chu_mem": {
+        "6": "Tình huống chuyển máy điện thoại, tương đối vừa trong nhóm xã giao; lời thoại ngắn 14 chữ.",
+        "16": "Lời thoại 22 chữ, thấp hơn bậc vừa 1 chữ; tranh đo hành động và đối tượng trong cùng cảnh. Cần người duyệt xét nhãn, không tăng độ khó bằng từ hiếm."
+      }
+    },
+    "do_dai_loi_thoai_17_29": {
+      "17": 40,
+      "18": 58,
+      "19": 57,
+      "20": 62,
+      "21": 65,
+      "22": 74,
+      "23": 79,
+      "24": 85,
+      "25": 116,
+      "27": 161,
+      "29": 212,
+      "tong": 1009,
+      "gioi_han_tong": 1250
+    },
+    "tu_vung_ban_cuoi": "Kiểm cấu trúc toàn 30 câu không còn báo từ vượt trần/ngoài kho. Các từ cấp 3 trở lên từng bị báo đã được thay; không xin ngoại lệ. KRDICT chỉ tham khảo, không quy đổi thành exact TOPIK 1–6."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 15,
+      "doi_chieu": "PBT-T1-0069 câu 15",
+      "diem": 0.63,
+      "cung_y": false,
+      "ly_do": "Chỉ trùng nhãn ảnh [15_4.png] và từ mô tả hình chung. Đề này hai người nâng một ghế tới cạnh cửa; đề cũ một nam đặt hai đĩa lên bàn. Khác đồ vật, số người cùng thực hiện, hành động cần đo và căn cứ chọn tranh; không cùng tình huống/thông tin.",
+      "diem_noi_dung": 0.27,
+      "diem_dap_an": 1,
+      "nguoi_duyet_doc_lap": "chưa quyết định"
+    }
+  ],
+  "chu_de": {
+    "1": "sách tiếng Hàn",
+    "2": "gặp bạn buổi tối",
+    "3": "giờ tan lớp",
+    "4": "người ăn trưa cùng",
+    "5": "đáp lời mời ăn",
+    "6": "điện thoại chuyển máy",
+    "7": "rút tiền ngân hàng",
+    "8": "cắt tóc",
+    "9": "mua thuốc cảm",
+    "10": "chụp ảnh hộ chiếu",
+    "11": "trái cây",
+    "12": "nghề nghiệp",
+    "13": "giá tiền",
+    "14": "vị món canh",
+    "15": "cùng nâng ghế tới cửa",
+    "16": "đặt bóng vào thùng",
+    "17": "đã ăn sáng ở nhà",
+    "18": "học phát âm bằng bài hát",
+    "19": "mua cốc dùng ở công ty",
+    "20": "nghỉ vận động sau khi đau chân",
+    "21": "địa điểm hẹn trước công ty",
+    "22": "chọn chỗ uống trà yên tĩnh",
+    "23": "thích bơi buổi sáng",
+    "24": "muốn ăn cơm nóng tại quán",
+    "25-26": "chuẩn bị vật dụng chuyến đi biển ngắn",
+    "27-28": "mượn máy ảnh",
+    "29-30": "đăng ký lớp nhảy tại trung tâm cộng đồng"
+  },
+  "tu_ngoai_kho": [
+    {
+      "may_neu": "주무",
+      "cau": 6,
+      "tu_tieng_Han": "주무시다",
+      "id": "62597",
+      "nghia_id": "1",
+      "nghia": "ngủ (kính ngữ)",
+      "cap_KRDICT_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62597",
+      "xu_ly": "Đã bỏ, đổi nhiễu thành 실례합니다. Không dùng đồng âm 주무 id 75172: sự quản lý chính."
+    },
+    {
+      "may_neu": "이쪽",
+      "cau": 8,
+      "tu_tieng_Han": "이쪽",
+      "id": "71694",
+      "nghia_id": "1",
+      "nghia": "bên này, phía này; nơi hoặc hướng gần người nói",
+      "cap_KRDICT_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71694",
+      "xu_ly": "Đã thay bằng 여기에 trong kho."
+    },
+    {
+      "may_neu": "그거",
+      "cau": [
+        29,
+        30
+      ],
+      "tu_tieng_Han": "그거",
+      "id": "62251",
+      "nghia_id": "2",
+      "nghia": "cái đó, việc đó, điều đó; đối tượng đã nói trước",
+      "cap_KRDICT_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62251",
+      "xu_ly": "Đã thay 그걸 bằng 그 운동화를 để nêu rõ đối tượng và bỏ mục ngoài kho."
+    }
+  ],
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [],
+  "limitations": [
+    "Chưa giải mù, duyệt bản ngữ, evals, media hoặc upload; không tuyên bố đạt evals.",
+    "part-check --final dừng exit 1 tại J1; runner chưa chạy chan_da_dung và thông tin chủ đề phía sau J1. Cần điều phối kiểm toàn đề sau gộp.",
+    "Không có runner kiểm đáp án đã dùng riêng cho parts; extra/topics dùng de-nhap toàn đề nên không gọi khi chỉ được giao hai file Nghe."
+  ]
+}

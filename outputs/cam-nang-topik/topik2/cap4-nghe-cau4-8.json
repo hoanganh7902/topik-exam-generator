@@ -1,0 +1,658 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn câu nói tiếp theo (Nghe 4–8) · TOPIK II cấp 4",
+  "nhan": "CẨM NANG TOPIK II · CẤP 4 · NGHE",
+  "ten": "Câu 4–8: Chọn câu nói tiếp theo",
+  "thong_ke": "<b>5 câu</b> · <b>10 điểm</b> · mỗi câu nghe <b>1 lần</b>",
+  "tran_tu_vung": 4
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 4. Đọc bản đồ, học bảng chức năng lượt nói (có cả lời nói gián tiếp), từ vựng và 7 ngữ pháp văn nói cấp 3–4, làm 3 câu mẫu rồi mới luyện đề."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận chức năng",
+     "Lượt cuối nghe được đang làm gì: than phiền, từ chối, nói vòng về tin xấu, khen, rủ, xin lỗi. Cấp 4 thêm lời nói gián tiếp: người nói không nói thẳng ý của mình"
+    ],
+    [
+     "Đáp đúng chức năng",
+     "Câu đáp phải hợp chức năng, đúng thì, đúng vai và đưa hội thoại đi tiếp"
+    ],
+    [
+     "Từ vựng",
+     "11 từ mở câu và từ cảm xúc hay gặp trong câu đáp, có nghĩa"
+    ],
+    [
+     "Ngữ pháp cấp 4",
+     "-는 바람에 · -는 줄 알다 · -는대요 · -던데요 · -을걸요, cùng -거든요 · -잖아요 (cấp 3 nhắc lại)"
+    ],
+    [
+     "Bẫy phương án",
+     "Lặp ý đã nói · bỏ qua ngụ ý, đáp theo nghĩa đen · sai thì · lặp từ đổi chủ thể · lạc đề"
+    ],
+    [
+     "Luyện 15 phút",
+     "Nghe đến chỗ trống → tự nói câu đáp → mở phương án → chọn → chép lượt nghe sai"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 4"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 4–8: mỗi câu 2 điểm · cộng <b>10 điểm</b>, nhóm nhiều câu nhất trong câu 1–20"
+    ],
+    [
+     "Cấp 4 cần",
+     "150/300 tổng. Chia đều ba phần: Nghe khoảng 50/100, tức 25 câu đúng trên 50"
+    ],
+    [
+     "Vùng cần chắc",
+     "Câu 1–20 cộng tối đa 40 điểm và chỉ phát 1 lần. Nếu đúng gần hết 20 câu này thì chỉ cần thêm khoảng 5 câu trong 21–36 để đủ 25 câu. Nhóm 37–50 cấp 4 chưa cần chắc hết (cách chia vùng là Miwiz suy từ bảng điểm, không phải quy định)"
+    ],
+    [
+     "Cách lấy thêm điểm",
+     "Câu sai ở 1–20 bù trước bằng nhóm 21–36, rồi mới tới 37–50. Cấp tính theo tổng ba phần nên Đọc, Viết cũng bù được. Người viết yếu cần nhiều câu Nghe hơn bảng chia đều"
+    ],
+    [
+     "Kết quả cần có",
+     "Tuần 2 của lộ trình cấp 4 (câu 1–12 dồn một lượt): nhận ra chức năng của lượt cuối, kể cả khi người nói chỉ ngụ ý, và chỉ nghe một lần"
+    ],
+    [
+     "Năng lực cần có",
+     "Nghe được hội thoại về chủ đề quen thuộc và nghĩa hàm ẩn trong bài nói có ngữ cảnh phức tạp (mô tả cấp 4 của NIIED). Câu 4–8 là nơi nghĩa hàm ẩn xuất hiện nhiều nhất trong nửa đầu đề"
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn chọn ngay một phương án rồi chuyển sang đọc phương án câu sau."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오."
+    ],
+    [
+     "Hội thoại",
+     "Người nam và người nữ, thường 2 lượt nghe được rồi lượt thứ ba để trống"
+    ],
+    [
+     "Độ dài",
+     "32–75 chữ Hàn"
+    ],
+    [
+     "Số lần nghe",
+     "1 lần"
+    ],
+    [
+     "Phương án",
+     "4 câu nói, mỗi câu khoảng 9–15 chữ Hàn, in trên đề"
+    ],
+    [
+     "Câu khó hơn ở đâu",
+     "Cấp 4: lời nói gián tiếp (từ chối bằng cách kể lịch bận, báo tin xấu bằng cách nói vòng). 4 phương án cùng chủ đề, chỉ khác ở chỗ có hiểu ngụ ý hay không"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc, nghe gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    38,
+    50
+   ],
+   "dong": [
+    [
+     "1",
+     "4 phương án, trước khi nghe",
+     "Đoán tình huống chung. Gạch từ chỉ thời gian, vai (ai làm cho ai), động từ cuối"
+    ],
+    [
+     "2",
+     "Lượt cuối nghe được",
+     "Xác định chức năng, rồi hỏi: người này nói thẳng hay nói vòng. Kể lịch bận = từ chối. 글쎄요, -던데요 = không tin chắc, có điều muốn nói tế nhị"
+    ],
+    [
+     "3",
+     "4 phương án",
+     "Loại câu sai thì, sai vai, lặp điều vừa nói, đáp theo nghĩa đen. Chọn câu mà người nghe thật sự có thể nói tiếp sau khi hiểu ngụ ý"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Kinh nghiệm của người thi:</b> đọc 4 phương án của câu sau trong lúc máy đọc số câu. Câu đáp đúng thường thêm ý mới và đi theo ngụ ý, không nhắc lại lời vừa nghe."
+  },
+  {
+   "loai": "h3",
+   "chu": "🔁 Chức năng lượt nói → câu đáp hợp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Lượt cuối",
+    "Câu đáp hợp",
+    "Ví dụ"
+   ],
+   "rong": [
+    26,
+    34,
+    40
+   ],
+   "dong": [
+    [
+     "Báo chuyện xấu đã xảy ra",
+     "Hỏi thăm, hỏi cách xử lý",
+     "저런, 많이 아팠겠어요. 병원에는 가 봤어요?"
+    ],
+    [
+     "Từ chối bằng cách kể lịch bận",
+     "Hiểu là từ chối, nói sẽ tìm cách khác",
+     "그럼 어렵겠네요. 다른 사람한테 부탁해 볼게요."
+    ],
+    [
+     "Nói vòng về kết quả xấu (글쎄요, -던데요)",
+     "Tế nhị, đổi chuyện hoặc không hỏi thêm",
+     "그럼 시험 이야기는 하지 않는 게 좋겠네요."
+    ],
+    [
+     "Khen",
+     "Khiêm tốn, cảm ơn",
+     "잘하기는요. 아직 부족해요."
+    ],
+    [
+     "Nhắc điều đã hẹn (-잖아요)",
+     "Nhớ ra, xin lỗi hoặc hẹn lại",
+     "아, 맞다. 깜빡했어요. 다음에 가요."
+    ],
+    [
+     "Xin lỗi",
+     "Bỏ qua, nói không sao",
+     "괜찮아요. 저도 방금 왔어요."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: từ mở câu và từ cảm xúc"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Nghĩa",
+    "Câu đáp dùng thế nào"
+   ],
+   "rong": [
+    22,
+    32,
+    46
+   ],
+   "dong": [
+    [
+     "<b>글쎄요</b>",
+     "hừm, chưa chắc (né tránh)",
+     "Mở lời đáp không chắc: báo hiệu ngụ ý phía sau"
+    ],
+    [
+     "<b>괜히</b>",
+     "vô ích, tự dưng",
+     "괜히 말했나 봐요: hối hận vì đã nói"
+    ],
+    [
+     "<b>서운하다</b>",
+     "buồn (vì người khác không như mong)",
+     "Đáp khi bị từ chối: 서운하지 않아요"
+    ],
+    [
+     "<b>신경</b>",
+     "sự quan tâm, bận tâm",
+     "신경 쓰지 마세요: đừng bận tâm"
+    ],
+    [
+     "<b>눈치</b>",
+     "sự tinh ý, nhìn sắc mặt",
+     "눈치가 없다: không để ý ngụ ý"
+    ],
+    [
+     "<b>미루다</b>",
+     "hoãn, để lại sau",
+     "다음으로 미루다: hẹn lần khác"
+    ],
+    [
+     "<b>승진</b>",
+     "sự thăng chức",
+     "Chủ đề trong lời nói vòng ở công ty"
+    ],
+    [
+     "<b>합격</b>",
+     "sự đỗ, trúng tuyển",
+     "Kết quả thi, tuyển dụng"
+    ],
+    [
+     "<b>넘어지다</b>",
+     "ngã",
+     "Báo tai nạn nhỏ"
+    ],
+    [
+     "<b>미끄럽다</b>",
+     "trơn",
+     "Đường mưa, sàn ướt"
+    ],
+    [
+     "<b>약국</b>",
+     "hiệu thuốc",
+     "Nơi mua thuốc, băng cho vết thương"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 4 cần nghe ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    15,
+    35,
+    30
+   ],
+   "dong": [
+    [
+     "<b>-는 바람에</b> (4급)",
+     "vì ... nên (kết quả xấu ngoài ý muốn)",
+     "Dùng khi một việc bất ngờ gây ra kết quả xấu. Không dùng khi vế sau là đề nghị hay rủ rê",
+     "비가 오는 바람에 넘어졌어요."
+    ],
+    [
+     "<b>-는 줄 알다</b> (-는 줄, 4급)",
+     "tưởng là",
+     "Dùng khi nói mình đã nghĩ như vậy nhưng thực tế khác. Không dùng khi suy nghĩ đó đúng",
+     "합격한 줄 알았는데 아니었어요."
+    ],
+    [
+     "<b>-는대요</b> (-는대2, 4급)",
+     "nghe nói là",
+     "Dùng khi nói lại lời người khác một cách ngắn gọn. Không dùng cho việc chính mình biết chắc",
+     "부모님이 올라오신대요."
+    ],
+    [
+     "<b>-던데요</b> (4급)",
+     "(tôi) thấy ... đấy",
+     "Dùng khi kể điều mình đã thấy, thường để ngụ ý điều khác. Không dùng cho việc của chính mình",
+     "얼굴이 별로 안 좋던데요."
+    ],
+    [
+     "<b>-을걸요</b> (4급)",
+     "chắc là ... đấy",
+     "Dùng khi đoán và nhẹ nhàng nói ngược với người kia. Không dùng cho việc đã biết chắc",
+     "지금 가면 사람이 많을걸요."
+    ],
+    [
+     "<b>-거든요</b> (3급, nhắc lại)",
+     "vì (giải thích)",
+     "Dùng khi đưa lý do người nghe chưa biết. Không dùng để mở đầu câu chuyện",
+     "길이 미끄러워서 넘어졌거든요."
+    ],
+    [
+     "<b>-잖아요</b> (3급, nhắc lại)",
+     "... mà (nhắc điều đã biết)",
+     "Dùng khi nhắc điều người nghe cũng biết. Không dùng cho tin người nghe chưa biết",
+     "내일은 쉬는 날이잖아요."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Nghe",
+    "Phương án bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    18,
+    32,
+    26,
+    24
+   ],
+   "dong": [
+    [
+     "Lặp ý đã nói (A7)",
+     "남자: 비가 오는 바람에 길이 미끄러워서 넘어졌거든요.",
+     "<s style=\"color:#A32D2D\">네, 어제 비가 오는 바람에 길이 미끄러웠어요.</s>",
+     "Nhắc lại lý do vừa nghe, hội thoại không đi tiếp"
+    ],
+    [
+     "Bỏ qua ngụ ý, sai chức năng (A4)",
+     "여자: 토요일에는 결혼식, 일요일에는 부모님이 오신대요.",
+     "<s style=\"color:#A32D2D\">그럼 토요일 아침에 일찍 오세요.</s>",
+     "Kể lịch bận là từ chối, câu này coi như đã đồng ý"
+    ],
+    [
+     "Sai thì (A5)",
+     "친구 결혼식에 가야 하고",
+     "<s style=\"color:#A32D2D\">친구 결혼식은 정말 즐거웠겠어요.</s>",
+     "Đám cưới chưa diễn ra, câu này nói như đã qua"
+    ],
+    [
+     "Lặp từ, đổi chủ thể (A1)",
+     "남자: 어제 보니까 얼굴이 별로 안 좋던데요.",
+     "<s style=\"color:#A32D2D\">저도 어제 얼굴이 안 좋았어요.</s>",
+     "Lặp 어제, 얼굴 nhưng nói về người đáp, không phải người được nhắc tới"
+    ],
+    [
+     "Lạc đề (A6)",
+     "남자: 어제 넘어졌거든요.",
+     "<s style=\"color:#A32D2D\">약은 약국에서 사면 돼요.</s>",
+     "Không ai hỏi chỗ mua thuốc"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: báo chuyện xấu"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "여자",
+     "민수 씨, 팔은 왜 그래요? 어디 다쳤어요?"
+    ],
+    [
+     "남자",
+     "어제 비가 오는 바람에 길이 미끄러워서 넘어졌거든요."
+    ],
+    [
+     "여자",
+     "________"
+    ]
+   ],
+   "pa": [
+    "① 네, 어제 비가 오는 바람에 길이 미끄러웠어요.",
+    "② 저런, 많이 아팠겠어요. 병원에는 가 봤어요?",
+    "③ 저도 어제 비를 맞고 집에 갔어요.",
+    "④ 약은 약국에서 사면 돼요."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Lượt cuối <b>넘어졌거든요</b>: người nam báo chuyện xấu và giải thích lý do → câu đáp hợp là hỏi thăm, hỏi cách xử lý"
+    ],
+    [
+     "2",
+     "② <b>많이 아팠겠어요</b> thông cảm, <b>병원에는 가 봤어요?</b> hỏi tiếp về việc điều trị, đưa hội thoại đi tiếp"
+    ],
+    [
+     "① sai",
+     "Nhắc lại lý do người nam vừa nói (lặp ý đã nói)"
+    ],
+    [
+     "③ sai",
+     "Lặp 어제, 비 nhưng kể chuyện của mình, không đáp lời người nam (lặp từ, lạc đề)"
+    ],
+    [
+     "④ sai",
+     "Không ai hỏi chỗ mua thuốc (lạc đề)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ②</b> 저런, 많이 아팠겠어요. 병원에는 가 봤어요?"
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: từ chối bằng cách kể lịch bận"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "남자",
+     "수미 씨, 이번 주말에 이사하는데 혹시 시간 되면 좀 도와줄 수 있어요?"
+    ],
+    [
+     "여자",
+     "이번 주말요? 토요일에는 친구 결혼식에 가야 하고 일요일에는 부모님이 올라오신대요."
+    ],
+    [
+     "남자",
+     "________"
+    ]
+   ],
+   "pa": [
+    "① 그럼 토요일 아침에 일찍 오세요.",
+    "② 친구 결혼식은 즐거웠겠어요.",
+    "③ 일요일에는 제가 이사를 도와 드릴게요.",
+    "④ 그럼 힘들겠네요. 다른 분께 부탁할게요."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Lượt cuối: người nữ không nói \"không\" mà kể hai ngày đều bận → từ chối gián tiếp. Người nam phải đáp như đã hiểu là bị từ chối"
+    ],
+    [
+     "2",
+     "④ <b>그럼 힘들겠네요</b>: hiểu ngụ ý; <b>다른 분께 부탁할게요</b>: nối tiếp bằng cách tìm người khác"
+    ],
+    [
+     "① sai",
+     "Người nữ vừa kể hai ngày đều bận, câu này coi như cô ấy nhận lời (bỏ qua ngụ ý, sai chức năng)"
+    ],
+    [
+     "② sai",
+     "Đám cưới là việc sắp tới (<b>가야 하고</b>), câu này nói như đã xong (sai thì)"
+    ],
+    [
+     "③ sai",
+     "Người nam là người cần giúp, không phải người giúp (sai vai)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> 그럼 힘들겠네요. 다른 분께 부탁할게요."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3: nói vòng về kết quả"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "여자",
+     "김 대리님은 이번 승진 시험에 합격하셨겠지요?"
+    ],
+    [
+     "남자",
+     "글쎄요. 어제 보니까 얼굴이 별로 안 좋던데요."
+    ],
+    [
+     "여자",
+     "________"
+    ]
+   ],
+   "pa": [
+    "① 그럼 시험 이야기는 하지 않는 게 좋겠네요.",
+    "② 정말 잘됐네요. 축하해야겠어요.",
+    "③ 저도 어제 얼굴이 안 좋았어요.",
+    "④ 시험은 다음 달에 볼 거래요."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Lượt cuối <b>글쎄요 ... 얼굴이 별로 안 좋던데요</b>: người nam không nói kết quả, chỉ ngụ ý là không tốt"
+    ],
+    [
+     "2",
+     "① <b>그럼 ... 하지 않는 게 좋겠네요</b>: người nữ hiểu ngụ ý và quyết định ý tứ"
+    ],
+    [
+     "② sai",
+     "Hiểu ngược ngụ ý: <b>얼굴이 별로 안 좋던데요</b> báo tin không vui (sai chiều khẳng định)"
+    ],
+    [
+     "③ sai",
+     "Lặp 어제, 얼굴 nhưng nói về mình (lặp từ, đổi chủ thể)"
+    ],
+    [
+     "④ sai",
+     "Câu hỏi nói về kết quả, tức thi đã xong; câu này nói thi chưa diễn ra (sai thì)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> 그럼 시험 이야기는 하지 않는 게 좋겠네요."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 15 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Nghe câu 4–8 của một đề, dừng ở chỗ trống, chưa xem phương án"
+    ],
+    [
+     "2",
+     "Nói to chức năng của lượt cuối và hỏi: nói thẳng hay nói vòng. Tự nói một câu đáp"
+    ],
+    [
+     "3",
+     "Mở 4 phương án, chọn, đối chiếu đáp án"
+    ],
+    [
+     "4",
+     "Câu sai: chép chính tả lượt cuối, ghi chức năng, ngụ ý và loại bẫy vào sổ lỗi"
+    ],
+    [
+     "5",
+     "Đọc đuổi cả hội thoại cùng câu đáp đúng. Ôn sổ lỗi sau 1 ngày và sau 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 4:</b> dạng này nằm ở tuần 2 cùng câu 1–3 và 9–12 (dồn một lượt câu 1–12). Tuần 6–7 làm 2 đề mỗi tuần và chữa. Lộ trình là gợi ý của Miwiz, khoảng 45–60 phút mỗi ngày cho phần Nghe. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 4 · Câu 4–8 (đề xuất 21 thẻ, chưa tạo)."
+  }
+ ]
+}

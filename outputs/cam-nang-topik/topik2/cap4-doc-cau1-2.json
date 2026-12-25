@@ -1,0 +1,554 @@
+{
+ "hero": {
+  "ten_miwiz": "Điền ngữ pháp (Đọc 1–2) · TOPIK II cấp 4",
+  "nhan": "CẨM NANG TOPIK II · CẤP 4 · ĐỌC",
+  "ten": "Câu 1–2: Điền ngữ pháp vào chỗ trống",
+  "thong_ke": "<b>2 câu</b> · <b>4 điểm</b> · mỗi câu <b>một câu văn</b> có một chỗ trống",
+  "tran_tu_vung": 4
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 4. Đọc bản đồ, học bảng 7 ngữ pháp cấp 4 và cách đọc vế sau, làm 3 câu mẫu rồi mới luyện đề."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng câu",
+     "Một câu hai vế, chỗ ( ) nằm cuối vế trước. 4 phương án cùng một gốc từ, chỉ khác đuôi nối hoặc cấu trúc. Ở cấp 4 đuôi nối thuộc nhóm ngữ pháp cấp 4 theo danh mục Viện Quốc ngữ"
+    ],
+    [
+     "Công thức 3 bước",
+     "Đọc vế sau trước → gọi tên quan hệ hai vế → thay phương án, kiểm chủ ngữ, thì và đuôi câu"
+    ],
+    [
+     "Ngữ pháp cấp 4",
+     "-는 바람에 · -는 김에 · -더니 · -을수록 · -더라도 · -고자 · -는 대로"
+    ],
+    [
+     "Bẫy phương án",
+     "Sai quan hệ hai vế · đúng nghĩa nhưng sai ràng buộc đuôi câu · cùng gốc khác nghĩa · gần nghĩa khác sắc thái (-더니 / -었더니)"
+    ],
+    [
+     "Luyện 10 phút",
+     "Che phương án → đọc vế sau → đoán quan hệ → mở phương án → viết câu cho đuôi nhầm"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 4"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 1–2: mỗi câu 2 điểm · cộng <b>4 điểm</b>"
+    ],
+    [
+     "Cấp 4 cần",
+     "150/300 tổng. Chia đều ba phần: Đọc khoảng 50/100, tức 25 câu đúng trên 50. Cấp tính theo tổng điểm, bảng chia đều chỉ để ước lượng; vì Viết khó lấy điểm, Đọc thường phải gánh nhiều hơn"
+    ],
+    [
+     "Vùng cần chắc",
+     "Câu 1–24, thêm câu 32–38 (cách Miwiz suy từ bảng độ dài và độ khó, không phải quy định). Câu 1–2 là câu ngắn nhất đề, nên cấp 4 cần làm chắc cả hai và làm nhanh để dành giờ cho đoạn dài 19–24"
+    ],
+    [
+     "Chia giờ",
+     "Câu 1–18 (văn bản ngắn) khoảng 15 phút, tức chưa tới 1 phút một câu. Đây là gợi ý của Miwiz theo độ dài văn bản, không phải quy định"
+    ],
+    [
+     "Năng lực cần có",
+     "Đọc được bài giải thích, nghị luận về kinh tế, xã hội, văn hóa; hợp đồng, hướng dẫn sử dụng, quảng cáo (thông tin cụ thể); báo, thư kiến nghị (thông tin chính); tùy bút, truyện đồng thoại (mô tả cấp 4 của NIIED)"
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn tô một phương án rồi đi tiếp, đánh dấu để quay lại nếu còn giờ."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "( )에 들어갈 말로 가장 알맞은 것을 고르십시오."
+    ],
+    [
+     "Câu đề",
+     "Một câu, hai vế, đúng một chỗ ( ). Khoảng 11–17 chữ Hàn"
+    ],
+    [
+     "Phương án",
+     "4 phương án cùng một gốc từ với đuôi nối hoặc cấu trúc khác nhau, mỗi phương án khoảng 3–5 chữ"
+    ],
+    [
+     "Từ vựng",
+     "80–100% từ nội dung là từ cấp 1–2. Cái khó nằm ở ngữ pháp, không nằm ở từ"
+    ],
+    [
+     "Hai câu trong đề",
+     "Câu 1 và câu 2 kiểm hai quan hệ khác nhau: nguyên nhân, điều kiện, nhượng bộ, mục đích, thời gian, đối lập..."
+    ],
+    [
+     "Cấp 4 khác cấp 3 ở đâu",
+     "Đuôi nối là ngữ pháp cấp 4, ít gặp hơn. Nhiễu là đuôi cùng nhóm nghĩa với đáp án, nên chỉ gọi tên nghĩa chung chưa đủ, phải kiểm cả ràng buộc đuôi câu"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    30,
+    58
+   ],
+   "dong": [
+    [
+     "1",
+     "Vế sau chỗ ( )",
+     "Xem đuôi câu: mệnh lệnh (-세요), rủ rê (-읍시다), nghĩa vụ (-어야 하다), quá khứ (-었다), kết quả xấu (못 ...). Đuôi câu khóa đáp án"
+    ],
+    [
+     "2",
+     "Quan hệ hai vế",
+     "Gọi tên quan hệ bằng tiếng Việt: \"vì lỡ ... nên\", \"nhân tiện\", \"càng ... càng\", \"dù ... cũng\". Chưa gọi được tên thì chưa nhìn phương án"
+    ],
+    [
+     "3",
+     "Thay từng phương án",
+     "Chọn đuôi đúng quan hệ, rồi kiểm ràng buộc: chủ ngữ hai vế, thì của vế trước, vế sau có phải mệnh lệnh không"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Ràng buộc loại nhanh:</b> -는 바람에 chỉ đi với kết quả xấu đã xảy ra, không đứng trước mệnh lệnh, rủ rê. -으므로 và -더니 cũng không đứng trước lời nhờ, mệnh lệnh. -고자 cùng chủ ngữ hai vế, không đứng trước rủ rê. -더니 kể điều người nói đã thấy, vế trước thường không phải việc của \"tôi\"."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: từ báo trước quan hệ hai vế"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Cấp",
+    "Nghĩa",
+    "Hay đi với"
+   ],
+   "rong": [
+    20,
+    10,
+    30,
+    40
+   ],
+   "dong": [
+    [
+     "<b>그만</b>",
+     "2",
+     "lỡ, đành (việc không mong muốn)",
+     "Kết quả xấu bất ngờ: -는 바람에 ... 그만 + động từ quá khứ"
+    ],
+    [
+     "<b>하도</b>",
+     "4",
+     "quá, quá mức",
+     "Lý do rất mạnh: 하도 -는 바람에, 하도 -어서"
+    ],
+    [
+     "<b>점점</b>",
+     "2",
+     "dần dần",
+     "Thay đổi theo thời gian: -더니, -어지다"
+    ],
+    [
+     "<b>갈수록</b>",
+     "4",
+     "càng về sau, càng ngày càng",
+     "-을수록 hoặc chỉ một mình: 갈수록 어려워지다"
+    ],
+    [
+     "<b>아무리</b>",
+     "2",
+     "dù ... đến đâu",
+     "-더라도, -어도: 아무리 바쁘더라도"
+    ],
+    [
+     "<b>모처럼</b>",
+     "4",
+     "hiếm hoi lắm mới, lâu lắm mới",
+     "Dịp hiếm: 모처럼 쉬는 날, hay đi với -는 김에"
+    ],
+    [
+     "<b>곧바로</b>",
+     "4",
+     "ngay lập tức, thẳng",
+     "-는 대로: 도착하는 대로 곧바로"
+    ],
+    [
+     "<b>지키다</b>",
+     "2",
+     "giữ gìn, bảo vệ",
+     "건강을 지키다, vế trước của -고자"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 4 cần đọc ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    18,
+    16,
+    38,
+    28
+   ],
+   "dong": [
+    [
+     "<b>-는 바람에</b> (4급)",
+     "vì ... nên (kết quả xấu)",
+     "Dùng khi việc ở vế trước gây ra kết quả xấu ở vế sau, vế sau đã xảy ra. Không dùng trước mệnh lệnh, rủ rê hay kết quả tốt",
+     "길이 막히는 바람에 늦었다."
+    ],
+    [
+     "<b>-는 김에</b> (4급)",
+     "nhân tiện ... thì",
+     "Dùng khi đang làm việc ở vế trước thì làm thêm việc ở vế sau. Không dùng khi vế sau là sự cố ngoài ý muốn",
+     "시장에 가는 김에 과일을 샀다."
+    ],
+    [
+     "<b>-더니</b> (4급)",
+     "đã thấy ... thì",
+     "Dùng khi người nói tự thấy một việc rồi thấy kết quả hay sự thay đổi. Không dùng khi vế trước là việc của chính mình",
+     "아침에는 맑더니 오후에는 비가 왔다."
+    ],
+    [
+     "<b>-을수록</b> (4급)",
+     "càng ... càng",
+     "Dùng khi mức độ của vế sau tăng theo vế trước, hay có 더 hoặc 더욱 ở vế sau. Không dùng cho một việc đơn lẻ",
+     "나이가 들수록 시간이 빨리 간다."
+    ],
+    [
+     "<b>-더라도</b> (4급)",
+     "dù cho ... cũng",
+     "Dùng khi giả định vế trước nhưng vế sau không đổi. Không dùng khi vế sau là kết quả của vế trước",
+     "힘들더라도 끝까지 하겠다."
+    ],
+    [
+     "<b>-고자</b> (4급)",
+     "để, nhằm",
+     "Dùng khi nêu mục đích của việc làm ở vế sau, văn viết hoặc lời trang trọng, hai vế cùng chủ ngữ. Không dùng trước mệnh lệnh, rủ rê",
+     "건강을 지키고자 매일 걷는다."
+    ],
+    [
+     "<b>-는 대로</b> (4급)",
+     "ngay khi",
+     "Dùng khi việc sau xảy ra liền sau việc trước, vế sau thường là dự định. Không dùng với kết quả xấu ngoài ý muốn",
+     "도착하는 대로 전화하겠다."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Câu",
+    "Phương án bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    20,
+    32,
+    20,
+    28
+   ],
+   "dong": [
+    [
+     "Sai quan hệ hai vế (F3)",
+     "비가 많이 ( ) 경기는 예정대로 한다.",
+     "<s style=\"color:#A32D2D\">오는 바람에</s>",
+     "-는 바람에 kể kết quả xấu đã xảy ra; vế sau là kế hoạch, cần nhượng bộ → 오더라도"
+    ],
+    [
+     "Đúng nghĩa, sai ràng buộc (F2)",
+     "건강을 ( ) 같이 운동합시다.",
+     "<s style=\"color:#A32D2D\">지키고자</s>",
+     "-고자 cũng là mục đích nhưng không đứng trước rủ rê -읍시다 → 지키기 위해"
+    ],
+    [
+     "Cùng gốc, sai nghĩa (F1)",
+     "아침에는 맑( ) 오후에는 비가 왔다.",
+     "<s style=\"color:#A32D2D\">맑을수록</s>",
+     "Không có quan hệ \"càng ... càng\" giữa hai vế; hai vế đối nhau → 맑더니"
+    ],
+    [
+     "Gần nghĩa, khác sắc thái (F4)",
+     "동생이 열심히 연습( ) 대회에서 1등을 했다.",
+     "<s style=\"color:#A32D2D\">했더니</s>",
+     "-었더니 chỉ dùng khi \"tôi\" làm việc ở vế trước; ở đây là em → 하더니"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: nguyên nhân dẫn tới kết quả xấu"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "chu": "휴대 전화를 보는 ( ) 내릴 역을 지나쳤다.",
+   "pa": [
+    "① 보는 김에",
+    "② 보더라도",
+    "③ 보는 바람에",
+    "④ 보고자"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Vế sau: <b>지나쳤다</b>, quá khứ, việc xảy ra ngoài ý muốn (lỡ ga)"
+    ],
+    [
+     "2",
+     "\"Vì mải xem điện thoại nên lỡ ga\": nguyên nhân dẫn tới kết quả xấu → <b>-는 바람에</b>"
+    ],
+    [
+     "① sai",
+     "-는 김에 nêu việc làm thêm có chủ ý; lỡ ga là sự cố, không phải việc làm thêm (sai quan hệ, F3)"
+    ],
+    [
+     "② sai",
+     "-더라도 là nhượng bộ \"dù xem điện thoại\", ngược chiều với quan hệ nguyên nhân (sai quan hệ, F3)"
+    ],
+    [
+     "④ sai",
+     "-고자 là mục đích \"để xem điện thoại nên lỡ ga\" vô lý (cùng gốc, sai nghĩa, F1)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> 보는 바람에"
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: việc làm thêm khi đang làm việc khác"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "chu": "마트에 ( ) 휴지도 사다 주세요.",
+   "pa": [
+    "① 가는 김에",
+    "② 가므로",
+    "③ 가더니",
+    "④ 갈수록"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Vế sau: <b>사다 주세요</b>, lời nhờ (mệnh lệnh lịch sự)"
+    ],
+    [
+     "2",
+     "\"Nhân tiện đi siêu thị thì mua giúp giấy vệ sinh\": việc làm thêm → <b>-는 김에</b>"
+    ],
+    [
+     "② sai",
+     "-으므로 là nguyên nhân trang trọng, không đứng trước lời nhờ (sai ràng buộc, F2)"
+    ],
+    [
+     "③ sai",
+     "-더니 kể điều đã thấy, không đứng trước lời nhờ (sai ràng buộc, F2)"
+    ],
+    [
+     "④ sai",
+     "-을수록 là \"càng ... càng\", hai vế không có quan hệ mức độ (cùng gốc, sai nghĩa, F1)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> 가는 김에"
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3: mức độ tăng theo vế trước"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "chu": "나이가 ( ) 건강에 더 신경을 쓰게 된다.",
+   "pa": [
+    "① 들더라도",
+    "② 들자마자",
+    "③ 들고자",
+    "④ 들수록"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Vế sau: <b>더 신경을 쓰게 된다</b>, có 더 báo mức độ tăng"
+    ],
+    [
+     "2",
+     "\"Tuổi càng cao thì càng quan tâm đến sức khỏe\": mức độ tăng theo vế trước → <b>-을수록</b>"
+    ],
+    [
+     "① sai",
+     "-더라도 nêu \"dù\", mâu thuẫn với 더 ở vế sau (sai quan hệ, F3)"
+    ],
+    [
+     "② sai",
+     "-자마자 là \"vừa ... liền\", không có thời điểm tức thì khi tuổi tăng (cùng gốc, sai nghĩa, F1)"
+    ],
+    [
+     "③ sai",
+     "-고자 là mục đích \"để già đi\" vô lý (cùng gốc, sai nghĩa, F1)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> 들수록"
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 10 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Lấy câu 1–2 của 2 đề (4 câu). Che phương án, đọc vế sau, ghi tên quan hệ bằng tiếng Việt"
+    ],
+    [
+     "2",
+     "Mở phương án, chọn trong khoảng 30 giây mỗi câu, chấm"
+    ],
+    [
+     "3",
+     "Mỗi phương án sai: ghi nó sai vì quan hệ (F3), ràng buộc đuôi câu (F2), nghĩa (F1) hay sắc thái (F4)"
+    ],
+    [
+     "4",
+     "Viết một câu ngắn của riêng mình cho mỗi đuôi đã nhầm, đối chiếu bảng ngữ pháp ở trên"
+    ],
+    [
+     "5",
+     "Đưa đuôi nhầm vào thẻ, ôn sau 1 ngày, 3 ngày, 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 4:</b> dạng này nằm ở tuần 2, học cùng câu 3–4 (gần nghĩa), vì nhiều đuôi ở bảng trên xuất hiện lại ở đó. Lộ trình là gợi ý của Miwiz cho người đã học xong nội dung cấp 4. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Văn bản và câu ví dụ do Miwiz soạn, tên người và địa danh là tên hư cấu.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 4 · Câu 1–2 (đề xuất 18 thẻ: 7 thẻ ngữ pháp, 8 thẻ từ báo quan hệ, 3 thẻ trắc nghiệm theo câu mẫu; chưa tạo)."
+  }
+ ]
+}

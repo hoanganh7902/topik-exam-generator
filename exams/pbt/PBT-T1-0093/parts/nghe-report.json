@@ -1,0 +1,45 @@
+{
+  "part": "nghe",
+  "da_soan": "1–30",
+  "checks": {
+    "cau_1_14": "Cấu trúc 0 lỗi; lượt kiểm sớm dừng vì yêu cầu VOICE các câu chưa soạn.",
+    "cau_15_24": "Cấu trúc 0 lỗi sau sửa từ vượt trần; lượt kiểm sớm dừng vì thiếu VOICE 25–30 chưa soạn.",
+    "final": "Đã chạy runner part-check --final: 30 câu, cấu trúc 0 lỗi, D10 đạt, ngữ pháp 0 CHẶN và 0 CẢNH BÁO. Runner dừng ở 3 cặp nghi ngờ J1; không tuyên bố final đạt.",
+    "tu_giai": "Đã thử bốn phương án từng câu và giải thích từng nhiễu trong bản nháp.",
+    "tu_vung": "Các từ còn ngoài kho đều trong số lượng cho phép của câu; đã chọn mục từ/nghĩa KRDICT theo id. Cấp sơ/trung/cao của KRDICT chỉ tham khảo, không đồng nhất TOPIK 1–6."
+  },
+  "nghi_ngo_j1": [
+    {"cau": 16, "de_doi_chieu": "PBT-T1-0066", "cau_doi_chieu": 16, "diem": 0.63, "ket_luan_soan": "trùng bề mặt", "ly_do": "Trùng tên tệp 16_1.png và khuôn đặt đồ. Đề này dựng ghi-ta thẳng đứng cạnh ghế trong phòng nhạc, phân biệt dựng/nằm/chơi; đề cũ đặt túi cạnh cửa căn hộ, phân biệt vị trí và đồ vật. Khác bối cảnh, vật và chi tiết then chốt."},
+    {"cau": 15, "de_doi_chieu": "PBT-T1-0085", "cau_doi_chieu": 15, "diem": 0.58, "ket_luan_soan": "trùng bề mặt", "ly_do": "Trùng tên tệp 15_3.png; đề này nữ đưa bóng cho nam nhận bằng hai tay ở sân, đề cũ nam đặt trống trước nữ trong phòng nhạc. Khác hành động, người nhận và thông tin đúng."},
+    {"cau": 15, "de_doi_chieu": "PBT-T1-0090", "cau_doi_chieu": 15, "diem": 0.59, "ket_luan_soan": "trùng bề mặt", "ly_do": "Trùng tên tệp 15_3.png; đề này đưa bóng tận tay, đề cũ nam cho quần áo vào hộp. Khác tình huống, vật và động tác; không phải cùng đáp án nội dung."}
+  ],
+  "chu_de": {
+    "1": "Số học sinh", "2": "Có tiết học buổi chiều", "3": "Giờ xuất phát", "4": "Nơi hẹn", "5": "Chúc sinh nhật", "6": "Gọi điện xin gặp giáo viên", "7": "Dán tem gửi thư", "8": "Mua từ điển", "9": "Giao bài tập", "10": "Nghỉ khi đi dạo", "11": "Thích đọc sách", "12": "Giờ hiện tại", "13": "Phương tiện đến trường", "14": "Màu bút chì", "15": "Đưa và nhận bóng", "16": "Cất ghi-ta", "17": "Luyện đọc theo giọng bạn", "18": "Làm việc tại nhà", "19": "Đổi xe đi biển", "20": "Treo tranh bạn tặng", "21": "Tự mua vé máy bay trực tuyến", "22": "Nghe chim khi đi núi", "23": "Làm sách ảnh du lịch", "24": "Ở lớp ôn từ", "25–26": "Chọn bài hát phát thanh trường", "27–28": "Sưu tập tem từ thư", "29–30": "Mua vé thuyền ngắm sông"
+  },
+  "bang_dan_chung_krdict": [
+    {"tu_tieng_Han": "저쪽", "id": "75761", "nghia_id": "1", "nghia": "Đằng kia, phía đó; hướng xa người nói và người nghe.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75761", "cau": [8], "xu_ly": "Giữ; nằm trong 1 từ cho phép."},
+    {"tu_tieng_Han": "목소리", "id": "69464", "nghia_id": "1", "nghia": "Giọng nói; âm thanh từ cổ họng con người.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=69464", "cau": [17], "xu_ly": "Giữ; 1/3 từ cho phép."},
+    {"tu_tieng_Han": "들리다", "id": "49875", "nghia_id": "1", "nghia": "Cho nghe, làm cho nghe; 듣게 하다, dùng trong 들려 드리다.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=49875", "cau": [25, 26], "xu_ly": "Giữ; không nhầm 들리다 70783 được nghe hay 49872 mắc bệnh."},
+    {"tu_tieng_Han": "여러분", "id": "28028", "nghia_id": "1", "nghia": "Các bạn, quý vị; cách gọi kính trọng nhiều người nghe.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28028", "cau": [25, 26], "xu_ly": "Giữ; cách mở thông báo quen thuộc."},
+    {"tu_tieng_Han": "점심시간", "id": "26896", "nghia_id": "1", "nghia": "Giờ ăn trưa.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26896", "cau": [25, 26], "xu_ly": "Giữ; cùng 들리다 và 여러분 là 3/5 từ cho phép; cấp 6 của kho không phải cấp KRDICT."},
+    {"tu_tieng_Han": "떼다", "id": "66563", "nghia_id": "1", "nghia": "Tháo, gỡ thứ đang được dán hay nối vào vật khác.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66563", "cau": [27, 28], "xu_ly": "Giữ trong lời thoại, 1/3 từ cho phép; bỏ khỏi phương án."},
+    {"tu_tieng_Han": "두다", "id": "48279", "nghia_id": "1", "nghia": "Trợ động từ duy trì kết quả hành động trước đó.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=48279", "cau": [23, 29, 30], "xu_ly": "Đã bỏ kết cấu -어 두다, không nhầm động từ hai âm tiết đồng dạng id 67470."},
+    {"tu_tieng_Han": "주무시다", "id": "62597", "nghia_id": "1", "nghia": "Ngủ, kính ngữ của 자다; máy tách 주무.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62597", "cau": [6], "xu_ly": "Đã thay phương án bằng 잘 먹겠습니다."},
+    {"tu_tieng_Han": "종이", "id": "75802", "nghia_id": "1", "nghia": "Giấy, vật liệu mỏng để viết, vẽ, in.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802", "cau": [15, 23], "xu_ly": "Đã đổi tình huống 15 và đổi 23 sang sách ảnh."},
+    {"tu_tieng_Han": "문장", "id": "57177", "nghia_id": "2", "nghia": "Câu, đơn vị lời nói hay văn bản có nghĩa hoàn chỉnh; không phải biểu tượng id 56910.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177", "cau": [17], "xu_ly": "Đã thay bằng 글."},
+    {"tu_tieng_Han": "이미", "id": "71159", "nghia_id": "1", "nghia": "Đã, rồi; sự việc có trước thời điểm hiện tại.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71159", "cau": [21], "xu_ly": "Đã thay bằng 벌써."},
+    {"tu_tieng_Han": "산길", "id": "15674", "nghia_id": "1", "nghia": "Đường trong núi.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15674", "cau": [22], "xu_ly": "Đã dùng 산에서 ... 걷다."},
+    {"tu_tieng_Han": "지우다", "id": "17802", "nghia_id": "1", "nghia": "Xóa, lau cho hình hay dấu vết không nhìn thấy; không phải gây gánh nặng id 27934.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17802", "cau": [23], "xu_ly": "Đã bỏ phương án xóa ảnh."},
+    {"tu_tieng_Han": "복습", "id": "14544", "nghia_id": "1", "nghia": "Ôn tập, học lại điều đã học.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14544", "cau": [24], "xu_ly": "Đã thay bằng 다시 공부하다."},
+    {"tu_tieng_Han": "던지다", "id": "66324", "nghia_id": "1", "nghia": "Ném đồ vật đang cầm bằng chuyển động cánh tay vào không trung.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66324", "cau": [15], "xu_ly": "Đã đổi thành đưa bóng bằng tay để không vượt trần của nhóm tranh."}
+  ],
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [
+    {"cau": 15, "ly_do": "Tên tranh 15_3.png là ký hiệu tệp cố định theo số câu và vị trí đáp án trong khung, không phải đáp án nội dung. Đã đổi cảnh thành nữ đưa bóng cho nam, khác mọi nội dung trong các cặp J1 nêu; không thể đổi vị trí đáp án khung để tránh trùng tên tệp."}
+  ],
+  "limitations": [
+    "Runner --final còn exit 1 tại J1 vì ba cặp nghi ngờ bề mặt nêu trên; cần người duyệt độc lập xét kết luận, không tự ghi J1 đạt.",
+    "Chưa có giải mù hoặc duyệt bản ngữ; chưa media, evals, upload hay Telegram.",
+    "Có các bối cảnh trường học và hoạt động ngoài trời lặp ở cấp khái quát theo phân công, nhưng từng nhóm kiểm thông tin và hành động khác nhau."
+  ]
+}

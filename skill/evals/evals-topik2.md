@@ -40,7 +40,7 @@
 ## 2b. Hằng số T2 đã chốt (2026-12-03, giả định, hiệu chỉnh khi có đề và audio thật)
 
 - **D1:** Nghe 100, Đọc 100, Viết 100, tổng 300. **Phân bố đáp án:** mỗi phương án 11–14 lần trên mỗi phần 50 câu.
-- **D4, xác suất làm đúng của thí sinh ngưỡng (dễ / vừa / khó):** cấp 3 (120): 0,75 / 0,40 / 0,10; cấp 4 (150): 0,85 / 0,50 / 0,15; cấp 5 (190): 0,90 / 0,70 / 0,30; cấp 6 (230): 0,95 / 0,85 / 0,50. Chọn để khung dễ/vừa/khó chia 1/3 cho kỳ vọng đúng bằng tỷ lệ ngưỡng (40%, 50%, 63%, 77%). D4 chỉ tính Nghe và Đọc; Viết giả định đạt cùng tỷ lệ.
+- **D4, xác suất làm đúng của thí sinh ngưỡng (dễ / vừa / khó):** cấp 3 (120): 0,75 / 0,40 / 0,10; cấp 4 (150): 0,85 / 0,50 / 0,15; cấp 5 (190): 0,90 / 0,70 / 0,30; cấp 6 (230): 0,95 / 0,85 / 0,50. Đây là ma trận giả định cũ dựng theo quota 1/3, không phải số liệu thí sinh. Từ 2026-12-24 bỏ quota 1/3 để bám nhóm dạng đề thật (`design-guide/pbt/topik2-phan-bo-do-kho.md`); ma trận chưa được hiệu chuẩn lại nên không dùng điểm kỳ vọng để ép cân tỷ lệ dễ/vừa/khó. D4 chỉ tính Nghe và Đọc; Viết giả định đạt cùng tỷ lệ.
 - **G6:** CẢNH BÁO nếu thời lượng audio ước lượng ngoài 50–64 phút (hạ ngày 2026-12-03, trước đó 52–66) (đề thật 62,0; thời gian làm bài 60). Hằng số đọc `SYL_PER_SEC_BASE` đo riêng cho T2 khi có audio thật.
 - **B5 ngữ pháp:** không có danh sách chặn tay. Mọi mẫu có trong `vocab/grammar_patterns.tsv` (quyển 1–6) hợp lệ; mẫu ngoài bảng chỉ CẢNH BÁO để người duyệt bản ngữ quyết (trần T2 là cấp 6 nên không có mẫu "vượt cấp" để chặn cứng).
 - **Viết:** khuôn khối `[VIẾT]` ở `skill/SKILL.md` (mục "Phần Viết TOPIK II"); số ký tự tính cả dấu cách và dấu câu. Số hóa Miwiz: thẻ type 1 kèm "Ý chính" gạch đầu dòng.

@@ -1,0 +1,51 @@
+{
+  "exam": "PBT-T1-0091",
+  "reviewer": "assistant visual inspection",
+  "images_reviewed": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40_ticket.png",
+    "41_note.png",
+    "42_hours.png",
+    "63_notice.png"
+  ],
+  "pdf_pages_reviewed": 21,
+  "final_render": {
+    "unchanged_pages": 19,
+    "changed_pages_reviewed": [
+      "de-thi-03.png",
+      "de-thi-04.png"
+    ]
+  },
+  "scene_unique_answers": {
+    "15": 1,
+    "16": 3
+  },
+  "repairs": "Six wardrobe-only imagegen edits preserved approved actions, matched clothes to first image in each group.",
+  "asset_hashes": {
+    "63_notice.png": "92c2cc6938946b0ec59615689c8f9682980d400569dc7c966d1c7a0c95bc277e",
+    "16_1.png": "6d3076f608f0e9f7492375048df8141134c980e591c18778f2ed4dacbd46105a",
+    "16_3.png": "4dcbb41b62c4bfbd654bbdff85068045ba04b799bcfac327a76296d1261e2c7b",
+    "16_2.png": "9363b2b856f1a33379d38145c072ac72c175921d663affb19400efa0fcd4c6d4",
+    "16_4.png": "4bd6748ff9d2eafff64cdadb36c19dbd7893817a02f110158fcfd4e0a3d3889b",
+    "15_1.png": "e5e277fcbd917bb7b6a32641e1d056e81666b0c4f28f4eab4ea434193050301b",
+    "15_2.png": "089c743e5785805b78ad3c9564f087505492025cd162eed40e84d3df5b53bcb3",
+    "41_note.png": "4ef4c0af9dd407d8ff787b04d70c1a7e9154750289bbeb29fe3e66be9619119b",
+    "15_3.png": "eee76c3287cf10b036fd34607129e9eb1b7eb655d482d0127a8977b5e8c5711b",
+    "15_4.png": "561cda230700bab7f9eeeb1a881778ae1dba7f665a5a0d049be9503e5f7b477f",
+    "42_hours.png": "7e7d2206e2ecbde7a9fc89251de198b413cf775f2a971fbc2984b9cbe5dbeeab",
+    "40_ticket.png": "18f9537be6c920b239287dd2be4b43a0d4e5bca529aa91ff826803f0b8d47d1a"
+  },
+  "result": "pass",
+  "not_reviewed": [
+    "M5 human listening",
+    "U2 human instructional review",
+    "U3 candidate statistics"
+  ]
+}

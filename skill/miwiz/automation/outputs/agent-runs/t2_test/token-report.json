@@ -2,7 +2,7 @@
   "schema_version": 1,
   "report_type": "token_usage",
   "run_id": "t2_test",
-  "generated_at": "2026-12-18T16:23:33+07:00",
+  "generated_at": "2026-12-24T10:44:57+07:00",
   "usage_access": "unavailable",
   "usage": {
     "input_tokens": null,
@@ -16,7 +16,7 @@
   "events": [
     {
       "id": "agent-task:PBT-T2-0099:giai-mu:None",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-task",
       "exam": "PBT-T2-0099",
       "role": "giai-mu",
@@ -25,7 +25,7 @@
     },
     {
       "id": "agent-task:PBT-T2-0099:soan:nghe-a",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-task",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -34,7 +34,7 @@
     },
     {
       "id": "agent-task:PBT-T2-0099:soan:nghe-b",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-task",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -43,7 +43,7 @@
     },
     {
       "id": "agent-task:PBT-T2-0099:soan:viet",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-task",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -52,7 +52,7 @@
     },
     {
       "id": "agent-task:PBT-T2-0099:soan:doc-a",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-task",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -61,7 +61,7 @@
     },
     {
       "id": "agent-task:PBT-T2-0099:soan:doc-b",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-task",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -70,7 +70,7 @@
     },
     {
       "id": "agent-dispatch:PBT-T2-0099:soan:nghe-a",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-dispatch",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -79,7 +79,7 @@
     },
     {
       "id": "agent-dispatch:PBT-T2-0099:soan:nghe-b",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-dispatch",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -88,7 +88,7 @@
     },
     {
       "id": "agent-dispatch:PBT-T2-0099:soan:viet",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-dispatch",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -97,7 +97,7 @@
     },
     {
       "id": "agent-dispatch:PBT-T2-0099:soan:doc-a",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-dispatch",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -106,7 +106,7 @@
     },
     {
       "id": "agent-dispatch:PBT-T2-0099:soan:doc-b",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-dispatch",
       "exam": "PBT-T2-0099",
       "role": "soan",
@@ -115,7 +115,7 @@
     },
     {
       "id": "agent-task:PBT-T1-0099:soan:nghe",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-task",
       "exam": "PBT-T1-0099",
       "role": "soan",
@@ -124,7 +124,7 @@
     },
     {
       "id": "agent-task:PBT-T1-0099:soan:doc",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-task",
       "exam": "PBT-T1-0099",
       "role": "soan",
@@ -135,7 +135,7 @@
   "non_token_metrics": {
     "agent_requests": 13,
     "json_files_scanned": 2,
-    "bytes_scanned": 7958,
+    "bytes_scanned": 23886,
     "current_files": [
       "plan.json",
       "tasks/PBT-T2-0099-soan-nghe.json"

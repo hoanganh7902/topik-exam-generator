@@ -1,0 +1,719 @@
+{
+ "hero": {
+  "ten_miwiz": "Đọc đoạn văn, trả lời hai câu hỏi (Đọc 19–24) · TOPIK II cấp 6",
+  "nhan": "CẨM NANG TOPIK II · CẤP 6 · ĐỌC",
+  "ten": "Câu 19–24: Đọc đoạn văn, trả lời hai câu hỏi",
+  "thong_ke": "<b>3 đoạn, 6 câu</b> · <b>12 điểm</b> · mỗi đoạn <b>2 câu hỏi</b>",
+  "tran_tu_vung": 6
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 6. Đọc bản đồ và bảng ba cặp câu, học liên từ, quán ngữ và từ chỉ cảm xúc, làm 3 câu mẫu (mỗi cặp một đoạn) rồi mới luyện đề. Nhóm này khó hơn câu 1–15: đoạn dài, mỗi đoạn có hai câu hỏi."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng nhóm",
+     "Ba đoạn, mỗi đoạn hai câu hỏi: 19–20 (điền liên từ hoặc phó từ + chủ đề), 21–22 (điền quán ngữ + nội dung giống), 23–24 (tùy bút: tâm trạng \"나\" + nội dung giống)"
+    ],
+    [
+     "Công thức 3 bước",
+     "Đọc câu hỏi và phương án trước → đọc đoạn một lượt, đánh dấu chỗ trống hoặc chỗ gạch chân → trả lời câu nội dung (22, 24) bằng cách đối chiếu, rồi mới làm câu điền, chủ đề, tâm trạng"
+    ],
+    [
+     "Từ cần có",
+     "Liên từ và phó từ đi với đuôi cố định (설령 ... -더라도, 물론 ... 그러나, 도무지 ... 없다) · quán ngữ bộ phận cơ thể (팔을 걷어붙이다, 팔짱을 끼다) · từ chỉ cảm xúc (뭉클하다, 홀가분하다)"
+    ],
+    [
+     "Bẫy phương án",
+     "Điền: sai ràng buộc, sai nghĩa · chủ đề: chi tiết, ý suy diễn từ từ khóa · nội dung: trái, đổi số hay đối tượng, không nhắc · tâm trạng: cảm xúc trái ngược hoặc đúng cho đoạn khác"
+    ],
+    [
+     "Luyện 20 phút",
+     "Một đoạn mỗi ngày, tính giờ 3 phút, rồi ghi câu làm căn cứ cho từng đáp án"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 6"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 19–24: mỗi câu 2 điểm · cộng <b>12 điểm</b>"
+    ],
+    [
+     "Cấp 6 cần",
+     "230/300 tổng. Chia đều ba phần: Đọc khoảng 78/100, tức 39 câu đúng trên 50, nghĩa là cả đề chỉ còn khoảng 11 câu được phép sai. Cấp tính theo tổng điểm, bảng chia đều chỉ để ước lượng; vì Viết khó lấy điểm, Đọc thường phải gánh nhiều hơn"
+    ],
+    [
+     "Vùng cần chắc",
+     "Cả đề, gồm đoạn dài 42–50 (cách Miwiz suy từ bảng độ dài và độ khó, không phải quy định). Ở cấp 6, nhóm 19–24 là nhóm không được bỏ: sáu câu là 12 điểm, nên nhắm đúng ít nhất 5 câu; hai câu nội dung (22, 24) có căn cứ ngay trong đoạn nên là hai câu dễ lấy nhất, còn câu tâm trạng 23 phải suy từ hành động"
+    ],
+    [
+     "Chia giờ",
+     "Câu 19–41 khoảng 30 phút, tức hơn 1 phút một câu; còn câu 1–18 khoảng 15 phút, đoạn dài 42–50 khoảng 20 phút, kiểm phiếu 5 phút. Đây là gợi ý của Miwiz theo độ dài văn bản, không phải quy định"
+    ],
+    [
+     "Năng lực cần có",
+     "Đọc được bài giải thích, nghị luận chuyên môn, trừu tượng; tác phẩm văn học Hàn tiêu biểu (tình huống, tâm lý nhân vật); suy luận ý đồ người viết; bài nghiên cứu chuyên ngành (mô tả cấp 6 của NIIED)"
+    ]
+   ]
+  },
+  {
+   "loai": "chuy",
+   "chu": "<b>Nói thật về mục tiêu:</b> cấp 6 cần khoảng 39 câu đúng trên 50. Nếu câu 1–15 đúng 14–15 câu thì còn cần khoảng 24–25 câu từ câu 16–50, nghĩa là cả đề chỉ cho phép sai khoảng 11 câu. Sáu câu 19–24 là một phần lớn của con số đó, nên cấp 6 không thể để cả nhóm cho may rủi, và vẫn phải còn giờ cho đoạn dài 42–50."
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn tô một phương án rồi đi tiếp, đánh dấu để quay lại nếu còn giờ."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Câu",
+    "Văn bản, độ dài (chữ Hàn)",
+    "Hai câu hỏi"
+   ],
+   "rong": [
+    14,
+    40,
+    46
+   ],
+   "dong": [
+    [
+     "19–20",
+     "Đoạn giải thích, 5–7 câu, khoảng 136–162",
+     "19: điền phó từ, liên từ hoặc cụm · 20: chủ đề"
+    ],
+    [
+     "21–22",
+     "Đoạn giải thích, 5–6 câu, khoảng 130–172",
+     "21: điền quán ngữ, thành ngữ hoặc cụm vị ngữ · 22: nội dung giống"
+    ],
+    [
+     "23–24",
+     "Tùy bút người xưng \"나\", 12–15 câu, khoảng 256–329, có một phần gạch chân",
+     "23: tâm trạng của \"나\" ở phần gạch chân · 24: nội dung giống"
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Câu lệnh",
+    "Nguyên văn"
+   ],
+   "rong": [
+    30,
+    70
+   ],
+   "dong": [
+    [
+     "Chung cho cả nhóm",
+     "다음을 읽고 물음에 답하십시오."
+    ],
+    [
+     "19, 21",
+     "( )에 들어갈 말로 가장 알맞은 것을 고르십시오."
+    ],
+    [
+     "20",
+     "윗글의 주제로 가장 알맞은 것을 고르십시오."
+    ],
+    [
+     "22, 24",
+     "윗글의 내용과 같은 것을 고르십시오."
+    ],
+    [
+     "23",
+     "밑줄 친 부분에 나타난 ‘나’의 심정으로 가장 알맞은 것을 고르십시오."
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Cấp 6 khác cấp 5 ở đâu:</b> đoạn nói về khoa học, văn hóa, xã hội với từ trừu tượng (훼손, 복원, 보조); chủ đề phải khái quát từ cả đoạn, trong đó một vế nêu hạn chế; quán ngữ có nghĩa bóng xa nghĩa đen; tâm trạng suy từ hành động và từ lời kể sau chỗ gạch chân, không có từ cảm xúc gọi thẳng. Nhiễu gần hơn: đúng một vế, lấy từ khóa của đoạn rồi suy ra ý sai."
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    30,
+    58
+   ],
+   "dong": [
+    [
+     "1",
+     "Hai câu hỏi và phương án",
+     "Biết đoạn này hỏi gì: phương án câu 19 là phó từ thì xem đuôi câu chứa ( ); phương án câu 23 là 4 từ cảm xúc thì để ý chỗ gạch chân"
+    ],
+    [
+     "2",
+     "Cả đoạn, một lượt",
+     "Đánh dấu ( ) hoặc chỗ gạch chân, câu sau 그러나, 그래서, 따라서, câu cuối (hay chứa chủ đề)"
+    ],
+    [
+     "3",
+     "Trả lời",
+     "Câu nội dung: đối chiếu từng phương án như câu 9–12. Câu điền: xét câu chứa ( ) và câu liền trước. Câu tâm trạng: đọc cả việc xảy ra trước và sau chỗ gạch chân"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Thứ tự làm gợi ý:</b> câu 22, 24 (nội dung) trước, vì mỗi phương án đối chiếu được với một dòng trong đoạn; câu điền và chủ đề sau; câu tâm trạng cuối, vì cần đọc kỹ hành động quanh chỗ gạch chân. Đây là gợi ý của Miwiz, không phải quy định."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: liên từ, quán ngữ, từ chỉ cảm xúc"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Cấp",
+    "Nghĩa",
+    "Cho biết gì"
+   ],
+   "rong": [
+    24,
+    10,
+    26,
+    40
+   ],
+   "dong": [
+    [
+     "<b>설령</b>",
+     "6",
+     "giả sử, cho dù",
+     "Đi với -더라도, -을지라도: 설령 ... -더라도"
+    ],
+    [
+     "<b>물론</b>",
+     "–",
+     "tất nhiên, đương nhiên",
+     "Nhận một điều rồi chuyển hướng: 물론 ... 그러나"
+    ],
+    [
+     "<b>하물며</b>",
+     "6",
+     "huống hồ, nói gì đến",
+     "Đi sau một vế đã nêu: A도 ... 하물며 B는"
+    ],
+    [
+     "<b>도무지</b>",
+     "4",
+     "hoàn toàn (không), thật là không",
+     "Đi với phủ định: 도무지 ... 없다"
+    ],
+    [
+     "<b>팔을 걷어붙이다</b>",
+     "–",
+     "xắn tay áo, hăng hái bắt tay vào việc",
+     "Nhiều người cùng làm một việc cần sức"
+    ],
+    [
+     "<b>팔짱을 끼다</b>",
+     "5 (팔짱)",
+     "khoanh tay đứng nhìn, không động tay",
+     "Thấy việc mà không làm"
+    ],
+    [
+     "<b>손을 놓다</b>",
+     "–",
+     "buông việc đang làm, bỏ dở",
+     "Ngừng một việc đang làm"
+    ],
+    [
+     "<b>눈을 감다</b>",
+     "–",
+     "nhắm mắt làm ngơ",
+     "Cố ý không nhìn, không quan tâm"
+    ],
+    [
+     "<b>뭉클하다</b>",
+     "5",
+     "nghẹn ngào, xúc động mạnh",
+     "Cảm xúc dâng lên trước một việc nhớ thương"
+    ],
+    [
+     "<b>홀가분하다</b>",
+     "6",
+     "nhẹ nhõm, thoải mái",
+     "Cảm giác khi một gánh nặng được gỡ"
+    ],
+    [
+     "<b>못마땅하다</b>",
+     "6",
+     "không vừa ý",
+     "Cảm giác khi việc không hợp ý mình"
+    ],
+    [
+     "<b>어색하다</b>",
+     "4",
+     "gượng gạo, ngượng nghịu",
+     "Cảm giác khi chưa quen với tình huống"
+    ],
+    [
+     "<b>훼손</b>",
+     "5",
+     "làm hư hại, làm tổn hại",
+     "Câu mẫu 1: 훼손되면"
+    ],
+    [
+     "<b>복원</b>",
+     "5",
+     "phục dựng, khôi phục",
+     "Câu mẫu 1: 복원 방법"
+    ],
+    [
+     "<b>부품</b>",
+     "4",
+     "linh kiện, bộ phận",
+     "Câu mẫu 3: 부품이 오래돼서"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 6 cần đọc ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    16,
+    36,
+    28
+   ],
+   "dong": [
+    [
+     "<b>-건만</b> (6급)",
+     "dù ... mà vẫn",
+     "Dùng khi kết quả trái mong đợi, hay có cảm giác tiếc. Không dùng cho nghĩa vụ hay lời khuyên",
+     "애썼건만 소용이 없었다."
+    ],
+    [
+     "<b>-더니</b> (4급, nhắc lại)",
+     "thấy ... rồi ...",
+     "Dùng khi người nói tận mắt thấy việc ở vế trước rồi thấy việc sau. Không dùng với chủ ngữ là người nói ở vế trước",
+     "살펴보더니 고칠 수 있다고 했다."
+    ],
+    [
+     "<b>-는 데</b> (không có mục riêng)",
+     "việc ...",
+     "Dùng khi biến một động từ thành danh từ chỉ việc đang bàn. Không dùng để nêu nguyên nhân",
+     "고치는 데 시간이 걸린다."
+    ],
+    [
+     "<b>-던</b> (3급, nhắc lại)",
+     "đã từng, vốn",
+     "Dùng khi tả việc từng xảy ra lâu dài trong quá khứ. Không dùng cho việc đang diễn ra",
+     "옆에서 달리던 사람이다."
+    ],
+    [
+     "<b>-은 채(로)</b> (5급)",
+     "trong tình trạng nguyên như thế",
+     "Dùng khi vế sau diễn ra trong lúc trạng thái ở vế trước vẫn còn. Không dùng cho hai việc xen kẽ",
+     "말하지 못한 채 서 있었다."
+    ],
+    [
+     "<b>-어 주다</b> (2급, nhắc lại)",
+     "làm cho (người khác)",
+     "Dùng khi việc làm vì người khác. Không dùng cho việc làm cho bản thân",
+     "시계를 채워 주었다."
+    ],
+    [
+     "<b>-어야 하다</b> (không có mục riêng)",
+     "phải ...",
+     "Dùng khi nêu quy tắc hay nghĩa vụ trong quy định. Không dùng để kể việc đã xong",
+     "날짜를 적어야 한다."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Câu",
+    "Bẫy",
+    "Ví dụ",
+    "Vì sao sai"
+   ],
+   "rong": [
+    10,
+    26,
+    34,
+    30
+   ],
+   "dong": [
+    [
+     "19",
+     "Sai ràng buộc (F2)",
+     "( <s style=\"color:#A32D2D\">설령</s> ) 이 방법에도 한계는 있다",
+     "설령 phải đi với -더라도, -을지라도 ở cuối vế; ở đây câu kết thúc bằng -다"
+    ],
+    [
+     "19",
+     "Sai ràng buộc (F2)",
+     "( <s style=\"color:#A32D2D\">도무지</s> ) 이 방법에도 한계는 있다",
+     "도무지 phải đi với phủ định; câu này khẳng định"
+    ],
+    [
+     "20",
+     "Chi tiết, không phải ý chính (D1)",
+     "<s style=\"color:#A32D2D\">문화재는 한번 훼손되면 원래대로 되돌리기 어렵다.</s>",
+     "Chỉ là câu mở đầu, ý chính là hạn chế và vai trò phụ của kỹ thuật"
+    ],
+    [
+     "21",
+     "Cùng loại, sai nghĩa (F1)",
+     "회원들은 ( <s style=\"color:#A32D2D\">팔짱을 끼고</s> ) 주말마다 하천에 나가 ...",
+     "팔짱을 끼다 là đứng nhìn không làm, trái với việc ra nhặt rác"
+    ],
+    [
+     "22",
+     "Trái nội dung (C3)",
+     "<s style=\"color:#A32D2D\">하천은 모임을 만들기 전부터 물이 맑았다.</s>",
+     "Đoạn nói trước đó là nơi có rác và mùi hôi"
+    ],
+    [
+     "22",
+     "Đổi thời gian (C5)",
+     "<s style=\"color:#A32D2D\">회원들은 평일 저녁마다 하천에서 쓰레기를 주웠다.</s>",
+     "Đoạn nói 주말마다 (mỗi cuối tuần)"
+    ],
+    [
+     "23",
+     "Cảm xúc trái ngược (K1)",
+     "<s style=\"color:#A32D2D\">홀가분하다</s>",
+     "Người nghẹn lời, mắt mờ đi vì nhớ cha không thể thấy nhẹ nhõm"
+    ],
+    [
+     "23",
+     "Cảm xúc chung chung, không khớp ngữ cảnh (K4)",
+     "<s style=\"color:#A32D2D\">어색하다</s>",
+     "Gượng gạo hợp lúc chủ tiệm lặng lẽ đeo đồng hồ, không hợp chỗ gạch chân là lúc đã nghe đồng hồ chạy"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1 (kiểu câu 19–20): điền phó từ và chủ đề"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음을 읽고 물음에 답하십시오.",
+   "chu": "문화재는 한번 훼손되면 되돌리기가 매우 어렵다. 그래서 요즘에는 실물에 손을 대지 않고 3차원 스캔 기술로 모양을 기록한 뒤, 이를 바탕으로 복원 방법을 찾는다. ( ) 이 방법에도 한계는 있다. 화면 속 모습이 실물과 완전히 같다고 보기는 어렵고, 낡은 흔적이나 재료의 느낌까지 나타내지는 못하기 때문이다. 따라서 이런 기술은 어디까지나 실물을 지키기 위한 보조 수단일 뿐이다.",
+   "hoi": "19. ( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "pa": [
+    "① 설령",
+    "② 물론",
+    "③ 하물며",
+    "④ 도무지"
+   ]
+  },
+  {
+   "loai": "doan",
+   "chu": "20. 윗글의 주제로 가장 알맞은 것을 고르십시오.",
+   "pa": [
+    "① 문화재는 한번 훼손되면 되돌리기 어렵다.",
+    "② 3차원 스캔으로 실물과 같은 모습을 복원할 수 있다.",
+    "③ 복원할 때는 실물에 손을 대지 않는 것이 가장 중요하다.",
+    "④ 복원 기술에는 한계가 있어서 보조 수단으로 써야 한다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "19 · bước 1",
+     "4 phương án là phó từ. Sau ( ) là <b>이 방법에도 한계는 있다</b>, câu khẳng định kết thúc bằng -다. Câu trước nêu ưu điểm của kỹ thuật"
+    ],
+    [
+     "19 · bước 2",
+     "Nhận ưu điểm rồi nêu hạn chế → <b>물론</b>"
+    ],
+    [
+     "19 · ① sai",
+     "설령 phải đi với -더라도, -을지라도 ở cuối vế; câu này kết thúc bằng -다 (sai ràng buộc, F2)"
+    ],
+    [
+     "19 · ③ sai",
+     "하물며 phải theo sau một vế đã nêu để so sánh, đoạn không có vế đó (sai ràng buộc, F2)"
+    ],
+    [
+     "19 · ④ sai",
+     "도무지 đi với phủ định, câu này khẳng định (sai ràng buộc, F2)"
+    ],
+    [
+     "20",
+     "Cuối đoạn: <b>이 방법에도 한계는 있다 ... 이런 기술은 어디까지나 ... 보조 수단일 뿐이다</b>. Ý chính gồm hạn chế và vai trò phụ → ④"
+    ],
+    [
+     "20 · ① sai",
+     "Chỉ là câu mở đầu, không phải ý chính (chi tiết, không phải ý chính, D1)"
+    ],
+    [
+     "20 · ② sai",
+     "Đoạn nói hình dựng trên màn hình khó giống hệt thật, ngược với ý này (trái quan điểm của người viết, D3)"
+    ],
+    [
+     "20 · ③ sai",
+     "Đoạn nêu cách làm hiện nay là không chạm vào vật thật, không nói đó là điều quan trọng nhất (dùng từ khóa, suy ra ý sai, D5)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: câu 19 ②</b> 물론 · <b>câu 20 ④</b> 복원 기술에는 한계가 있어서 보조 수단으로 써야 한다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2 (kiểu câu 21–22): điền quán ngữ và nội dung giống"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음을 읽고 물음에 답하십시오.",
+   "chu": "한때 이 마을의 하천은 쓰레기와 악취 때문에 아무도 가까이 가지 않는 곳이었다. 주민들은 하천을 되살리기 위해 모임을 만들기로 했다. 처음에는 쓰레기를 치우는 것만으로 달라질까 하는 의심의 눈길도 많았다. 그래서 회원들은 ( ) 주말마다 하천에 나가 쓰레기를 줍고 물길이 막힌 곳을 뚫었다. 두 해가 지나자 맑아진 물에 물고기가 돌아왔다. 지금은 저녁마다 하천을 따라 걷는 주민이 늘었다.",
+   "hoi": "21. ( )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+   "pa": [
+    "① 팔을 걷어붙이고",
+    "② 팔짱을 끼고",
+    "③ 손을 놓고",
+    "④ 눈을 감고"
+   ]
+  },
+  {
+   "loai": "doan",
+   "chu": "22. 윗글의 내용과 같은 것을 고르십시오.",
+   "pa": [
+    "① 주민들은 쓰레기를 치우기 전부터 효과를 믿었다.",
+    "② 하천은 모임을 만들기 전부터 물이 맑았다.",
+    "③ 두 해가 지나자 맑아진 하천에 물고기가 돌아왔다.",
+    "④ 회원들은 평일 저녁마다 하천에서 쓰레기를 주웠다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "21 · bước 1",
+     "4 phương án là quán ngữ bộ phận cơ thể. Quanh ( ): <b>의심의 눈길도 많았다. 그래서 회원들은 ( ) 주말마다 하천에 나가 쓰레기를 줍고</b>"
+    ],
+    [
+     "21 · bước 2",
+     "Hội viên hăng hái bắt tay vào làm, không bị nghi ngờ làm chùn bước → <b>팔을 걷어붙이고</b>"
+    ],
+    [
+     "21 · ② sai",
+     "팔짱을 끼다 là đứng nhìn không làm, trái với việc đi nhặt rác mỗi cuối tuần (cùng loại, sai nghĩa, F1)"
+    ],
+    [
+     "21 · ③ sai",
+     "손을 놓다 là bỏ dở việc đang làm, trái với việc vừa bắt đầu (cùng loại, sai nghĩa, F1)"
+    ],
+    [
+     "21 · ④ sai",
+     "눈을 감다 là làm ngơ, trái với việc ra tận nơi làm (đối nghĩa, F6)"
+    ],
+    [
+     "22",
+     "<b>두 해가 지나자 맑아진 물에 물고기가 돌아왔다</b> → ③ nói lại thành <b>두 해가 지나자 맑아진 하천에 물고기가 돌아왔다</b>"
+    ],
+    [
+     "22 · ① ② ④ sai",
+     "① đoạn nói <b>의심의 눈길도 많았다</b> (trái nội dung, C3). ② đoạn nói <b>쓰레기와 악취 때문에 아무도 가까이 가지 않는 곳</b> trước đó (trái nội dung, C3). ④ đoạn nói <b>주말마다</b> (đổi thời gian, C5)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: câu 21 ①</b> 팔을 걷어붙이고 · <b>câu 22 ③</b> 두 해가 지나자 맑아진 하천에 물고기가 돌아왔다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3 (kiểu câu 23–24): tùy bút, tâm trạng và nội dung giống"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음을 읽고 물음에 답하십시오.",
+   "chu": "얼마 전 이사를 하다가 책상 서랍 깊은 곳에서 아버지의 낡은 손목시계를 발견했다. 아버지가 돌아가신 뒤로 한 번도 꺼내 본 적이 없는 물건이었다. 시곗바늘은 오래전에 멈춰 있었다. 나는 한참을 망설이다가 집 근처 시계 가게에 시계를 맡겼다. 가게 주인은 돋보기로 시계를 이리저리 살펴보더니 부품이 오래돼서 고치는 데 시간이 걸린다고 했다. 새 시계를 사는 것이 훨씬 싸다는 말도 덧붙였다. 하지만 나는 그냥 고쳐 달라고 부탁했다. 일주일 뒤 가게에서 연락이 왔다. 가게에 들어서자 주인이 말없이 시계를 내 손목에 채워 주었다. 시계는 조금 느렸지만 똑딱똑딱 소리를 내며 움직이고 있었다. <u>나는 시곗바늘이 움직이는 것을 한참 동안 내려다보다가 아무 말도 하지 못한 채 시계를 손으로 감쌌다.</u> 가게를 나서는데 눈앞이 흐려졌다. 집으로 돌아오는 길에도 손목에서 느껴지는 작은 소리가 아버지의 발소리처럼 들렸다.",
+   "hoi": "23. 밑줄 친 부분에 나타난 ‘나’의 심정으로 가장 알맞은 것을 고르십시오.",
+   "pa": [
+    "① 홀가분하다",
+    "② 뭉클하다",
+    "③ 어색하다",
+    "④ 못마땅하다"
+   ]
+  },
+  {
+   "loai": "doan",
+   "chu": "24. 윗글의 내용과 같은 것을 고르십시오.",
+   "pa": [
+    "① 나는 가게 주인의 말을 듣고 수리를 포기했다.",
+    "② 나는 그 시계를 평소에 자주 꺼내 보았다.",
+    "③ 나는 시계를 맡긴 지 일주일 뒤에 연락을 받았다.",
+    "④ 고친 시계는 전혀 움직이지 않았다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "23 · bước 1",
+     "Phần gạch chân: nhìn kim đồng hồ chạy rất lâu, <b>아무 말도 하지 못한 채</b> nắm lấy chiếc đồng hồ. Câu sau: <b>눈앞이 흐려졌다</b>; cuối đoạn: tiếng nhỏ nơi cổ tay giống tiếng bước chân của cha"
+    ],
+    [
+     "23 · bước 2",
+     "Nhớ cha, nghẹn lời, mắt mờ đi → <b>뭉클하다</b> → ②"
+    ],
+    [
+     "23 · ① sai",
+     "홀가분하다 là nhẹ nhõm, ngược với nghẹn lời và mắt mờ (cảm xúc trái ngược, K1)"
+    ],
+    [
+     "23 · ③ sai",
+     "어색하다 là gượng gạo, không khớp với việc nhìn đồng hồ chạy và ôm lấy nó (cảm xúc chung chung, không khớp ngữ cảnh, K4)"
+    ],
+    [
+     "23 · ④ sai",
+     "못마땅하다 là không vừa ý, trái với việc muốn sửa cho bằng được (cảm xúc trái ngược, K1)"
+    ],
+    [
+     "24",
+     "<b>일주일 뒤 가게에서 연락이 왔다</b> → ③ nói lại thành <b>맡긴 지 일주일 뒤에 연락을 받았다</b>"
+    ],
+    [
+     "24 · ① ② ④ sai",
+     "① <b>그냥 고쳐 달라고 부탁했다</b> nên không bỏ (trái nội dung, C3). ② <b>한 번도 꺼내 본 적이 없는</b> (trái nội dung, C3). ④ <b>조금 느렸지만 ... 움직이고 있었다</b> (trái nội dung, C3)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: câu 23 ②</b> 뭉클하다 · <b>câu 24 ③</b> 나는 시계를 맡긴 지 일주일 뒤에 연락을 받았다."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 20 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Làm một đoạn (hai câu hỏi) mỗi ngày, tính giờ 3 phút; ba đoạn thì làm lần lượt trong ba ngày"
+    ],
+    [
+     "2",
+     "Làm câu nội dung (22, 24) trước: ghi số dòng làm căn cứ cho từng phương án"
+    ],
+    [
+     "3",
+     "Làm câu điền, chủ đề: viết ý chỗ trống hay ý chính bằng tiếng Việt trước khi nhìn phương án"
+    ],
+    [
+     "4",
+     "Làm câu tâm trạng: viết hành động trước và sau chỗ gạch chân, rồi gọi tên cảm xúc"
+    ],
+    [
+     "5",
+     "Mỗi phương án sai: ghi nó thuộc bẫy F1, F2, D1, D3, D5, K1, K4, C3, C4 hay C5; đưa liên từ, quán ngữ, từ cảm xúc vào thẻ, ôn sau 1 ngày, 3 ngày, 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 6:</b> dạng này nằm ở tuần 2, học dồn cùng cả nhóm câu 1–31, và quay lại ở tuần 6 khi chữa đề. Lộ trình là gợi ý của Miwiz cho người đã học xong nội dung cấp 6. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Văn bản và câu ví dụ do Miwiz soạn, tên người và địa danh là tên hư cấu.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 6 · Câu 19–24 (đề xuất 25 thẻ: 15 thẻ từ, 7 thẻ ngữ pháp, 3 thẻ trắc nghiệm theo câu mẫu; chưa tạo)."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "part": "doc",
+  "da_soan": "31–70 (40 câu)",
+  "checks": {
+    "part_check_structure": "part-check PBT-T1-0092 doc --final: exit 0, 40 câu, 0 lỗi cấu trúc, 17 ghi chú từ vựng trong hạn cho phép.",
+    "D11": "Đạt; 7 chỗ trống cụm, 1 liên từ; kiểm máy giới hạn độ dài và khuôn 31–48 đạt.",
+    "J1": "0 cặp nghi ngờ, so với 91 đề T1; đã viết lại nội dung 51 và 58 để bỏ những cặp bề mặt từng bị máy nêu.",
+    "ngu_phap": "0 CHẶN; 2 cảnh báo ở câu lệnh chuẩn 52/63 có ngoại lệ đúng mẫu kèm lý do.",
+    "dap_an_da_dung": "Không có đáp án đúng nào đã dùng ở từ 2 đề cùng nhóm; không dùng ngoại lệ.",
+    "chu_de": "4 cảnh báo thông tin do danh từ chung; các tình huống cụ thể khác nhau, không có CHẶN.",
+    "tu_giai_lai": "Đã thử 4 lựa chọn từng câu; đặc biệt thứ tự 57: 나-라-가-다, 58: 라-나-가-다; 58 là đến trả sách, thấy thiếu sách, nhớ nơi để, quay về lấy. Câu chèn 59 dùng cụm cùng đặt những viên đá, chỉ khớp sau câu đặt đá cạnh nhau, trước giải pháp ghi tên."
+  },
+  "nghi_ngo_j1": [],
+  "ngoai_le_ngu_phap": [
+    {"cau": 52, "mau": "ᆫ지", "ly_do": "Nằm duy nhất trong câu lệnh chuẩn bắt buộc 무엇에 대한 내용인지 맞는 것을 고르십시오 của design-guide; không phải ngữ pháp nội dung tự soạn."},
+    {"cau": 63, "mau": "었+는지", "ly_do": "Nằm duy nhất trong câu lệnh chuẩn bắt buộc 왜 윗글을 썼는지 맞는 것을 고르십시오 của design-guide; không được tự đổi câu lệnh."}
+  ],
+  "ngoai_le_da_dung": [],
+  "chu_de": {
+    "31": "giày da và giày thể thao", "32": "trái cây", "33": "tuổi",
+    "34": "cốc trống", "35": "bật đèn", "36": "nhật ký", "37": "đến nhanh", "38": "nhảy múa", "39": "rời lớp",
+    "40": "vé tàu", "41": "giờ thư viện", "42": "cuộc thi chạy trẻ em",
+    "43": "bạn dạy bơi", "44": "không có rong biển làm cơm cuộn", "45": "đi bảo tàng bằng xe buýt",
+    "46": "vui gặp lại bạn cũ", "47": "muốn gặp người viết sách", "48": "mong thấy biển Jeju",
+    "49–50": "bạn thích bức tự họa", "51–52": "hai cách người lớn giúp trẻ chọn sách", "53–54": "bạn khích lệ tập bóng rổ",
+    "55–56": "nêm muối sau khi nấu canh", "57": "chọn đường lên núi", "58": "đến thư viện trả sách nhưng để quên sách",
+    "59–60": "ghi tên biển lên đá kỷ niệm", "61–62": "gửi bưu thiếp cho bạn", "63–64": "bình chọn món trong lớp nấu ăn",
+    "65–66": "phân biệt áo hai đội bóng", "67–68": "báo lỗi sách trước khi mượn", "69–70": "bản đồ những nơi mình thích cho bạn"
+  },
+  "doi_chieu_krdict": {
+    "nguon": "vocab/krdict_han_viet.jsonl",
+    "luu_y": "Cấp sơ/trung/cao KRDICT chỉ tham khảo, không quy đổi thành cấp TOPIK chính xác. Chọn mục bằng đồng thời từ và id, kèm id nghĩa.",
+    "bang_dan_chung": [
+      {"tu_tieng_Han":"휴관","id":"601787","nghia_id":"1","nghia":"đóng cửa thư viện hoặc bảo tàng một ngày hay một thời gian","cap":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=601787","xu_ly":"giữ trong biển giờ thư viện, trong hạn từ ngoài trần"},
+      {"tu_tieng_Han":"달리기","id":"28388","nghia_id":"2","nghia":"cuộc chạy đua","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28388","xu_ly":"giữ trong áp phích, không dùng ở phương án"},
+      {"tu_tieng_Han":"우리","id":"17182","nghia_id":"1,3","nghia":"chúng ta; của chúng tôi","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17182","xu_ly":"đại từ, không phải đồng âm cái chuồng id 70398"},
+      {"tu_tieng_Han":"문장","id":"57177","nghia_id":"2","nghia":"câu","cap":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177","xu_ly":"câu lệnh chuẩn 59, không phải biểu tượng id 56910"},
+      {"tu_tieng_Han":"멀리","id":"93620","nghia_id":"1","nghia":"nơi xa","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=93620","xu_ly":"멀리서: từ nơi xa"},
+      {"tu_tieng_Han":"선수","id":"62050","nghia_id":"1","nghia":"cầu thủ, vận động viên","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62050","xu_ly":"không chọn đồng âm ra tay trước id 62948"},
+      {"tu_tieng_Han":"팀","id":"20274","nghia_id":"2","nghia":"đội trong thi đấu thể thao","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=20274","xu_ly":"giữ trong văn bản áo bóng đá, không dùng trong phương án"},
+      {"tu_tieng_Han":"돌려주다","id":"66267","nghia_id":"1","nghia":"trả lại vật đã mượn","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66267","xu_ly":"nghĩa trả sách, không phải cho vay ở nghĩa 2"},
+      {"tu_tieng_Han":"생각나다","id":"62323","nghia_id":"2","nghia":"nhớ ra sự việc đã qua","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62323","xu_ly":"câu 58 nhớ đã để sách ở bàn, trong hạn cho phép"},
+      {"tu_tieng_Han":"쓰이다","id":"66568","nghia_id":"1","nghia":"chữ được viết ra trên giấy","cap":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=66568","xu_ly":"không chọn nghĩa được dùng id 16700 hoặc đội mũ id 600475"},
+      {"tu_tieng_Han":"찢어지다","id":"37225","nghia_id":"1","nghia":"bị rách","cap":"중급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37225","xu_ly":"rách sách, không phải nghĩa bóng đau lòng"},
+      {"tu_tieng_Han":"동네","id":"62417","nghia_id":"2","nghia":"khu phố","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62417","xu_ly":"giữ trong đoạn bản đồ khu phố, trong hạn cho phép"},
+      {"tu_tieng_Han":"별빛","id":"58252","nghia_id":"1","nghia":"ánh sao","cap":"고급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=58252","xu_ly":"đã bỏ tên riêng này; thay bằng 어린이 도서관 trong kho"},
+      {"tu_tieng_Han":"너","id":"64390","nghia_id":"1","nghia":"bạn, cậu","cap":"초급","link":"https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=64390","xu_ly":"đã bỏ cả 너 và dạng 네 để phương án không còn từ ngoài kho; không chọn đồng âm số bốn id 92077"}
+    ],
+    "chua_xac_minh": [
+      {"tu":"윗글","ket_qua":"Không có mục từ khớp chính xác trong JSONL KRDICT; chưa xác minh độc lập bằng mục từ.","xu_ly":"Chỉ xuất hiện trong câu lệnh chuẩn bắt buộc của design-guide; giữ nguyên câu lệnh, không dùng từ này trong đoạn tự soạn."},
+      {"tu":"윗","ket_qua":"Không có mục từ khớp chính xác trong JSONL KRDICT; máy tách từ từ câu lệnh/định dạng chung.","xu_ly":"Không tự gán cấp hay nghĩa từ điển; giữ câu lệnh chuẩn 63–64."}
+    ]
+  },
+  "limitations": ["Chưa giải mù, chưa duyệt bản ngữ/evals.","Chưa tạo hoặc xem media/PDF, chưa upload hay gửi thông báo.","Cấp kho và cấp KRDICT khác nhau; không coi cấp KRDICT là xác nhận exact TOPIK."]
+}

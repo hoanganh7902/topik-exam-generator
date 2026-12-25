@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "probes": [
+    {
+      "session_id": "/root/probe_61",
+      "model": "gpt-6.1-sol",
+      "result": "pwd and CLAUDE.md read successful"
+    },
+    {
+      "session_id": "/root/probe_56",
+      "model": "gpt-5.6-sol",
+      "result": "pwd and CLAUDE.md read successful"
+    }
+  ],
+  "scope": "availability and local file/check capability; no exam content supplied"
+}

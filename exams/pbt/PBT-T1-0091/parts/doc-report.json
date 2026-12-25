@@ -1,0 +1,81 @@
+{
+  "part": "doc",
+  "da_soan": {"tu_cau": 31, "den_cau": 70, "so_cau": 40},
+  "checks": {
+    "khung": "Giữ số câu, điểm, nhãn mức khó và vị trí đáp án theo khung.tsv.",
+    "part_check_cac_khoang": ["31-42 đạt", "43-52 đạt", "53-58 đạt", "59-60 đạt trong kiểm cuối sau khi tăng liên kết số 3", "61-66 đạt", "67-70 đạt"],
+    "final": {"lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T1-0091 doc --final", "exit_code": 0, "so_cau": 40, "loi_cau_truc": 0, "d11": "đạt, 0 ghi chú", "ngu_phap_chan": 0, "canh_bao_ngu_phap": 2, "ngoai_le": "Hai câu lệnh chuẩn đã ghi đúng mẫu ở dưới.", "dap_an_da_dung": "Không có đáp án nào trùng nhiều đề.", "ghi_chu_cau_truc": 20},
+    "j1": "Lần --final cuối: 0 cặp nghi ngờ với 90 đề, không có đề khác đang soạn song song. Lịch sử một cặp chỉ chung liên từ được giải thích trong nghi_ngo_j1.",
+    "chu_de_may": {"so_canh_bao": 4, "danh_gia": "Thông tin không chặn: 31–33/34–39 chung danh từ cơ bản trong các câu độc lập; 31–33/55–56 chung từ ngày giờ nhưng chọn phạm trù và lập lịch khác nhiệm vụ; 40–42/63–64 chung thứ trong tuần nhưng thư viện khác đăng ký nghỉ; 63–64/65–66 chung từ câu lệnh/hướng dẫn nhưng đăng ký nghỉ khác nhắc điểm xuống xe."},
+    "tu_giai": "Đã thử bốn phương án từng câu. Câu 57 khóa thứ tự đi mua/thấy/mang đi/tặng; câu 58 khóa khó chịu/nguyên nhân/điều chỉnh/kết quả. Câu 59 dùng số 3 mới giới thiệu làm tiền ngữ bắt buộc cho '그 숫자', không chỉ dựa vào trình tự chung.",
+    "dinh_dang": "Bắt đầu bằng ## Nhóm; các hình C có code fence riêng, cấu trúc và lớp chữ đầy đủ; đoạn chung chỉ ghi một lần."
+  },
+  "nghi_ngo_j1": [{"cau": 51, "de_doi_chieu": "PBT-T1-0057", "cau_doi_chieu": 51, "diem": 0.57, "noi_dung": 0.15, "dap_an": 1.0, "cung_y": false, "ly_do": "Bản hiện tại giải thích màn hình giờ xe buýt và thời gian chờ; đoạn máy trích của đề 0057 giải thích ánh sáng phản chiếu qua gương. Khác tình huống và thông tin cần đọc, chỉ cùng liên từ tương phản. Không mở đề cũ, chỉ đối chiếu trích đoạn máy trả. Đã chọn 그렇지만 cho vị trí ③ để giảm va chạm đáp án ngắn; không đổi vai trò ngữ nghĩa của chỗ trống."}],
+  "chu_de": {
+    "31": "Phương tiện đi học và đi làm",
+    "32": "Ngày tháng liên tiếp",
+    "33": "Màu túi xách",
+    "34": "Sức chứa của túi",
+    "35": "Chỗ ngồi khi đông khách",
+    "36": "Mua sách tiếng Hàn",
+    "37": "Nơi làm việc",
+    "38": "Đóng cửa hàng ngày nghỉ",
+    "39": "Tặng hoa sinh nhật",
+    "40": "Vé xe buýt liên thành phố",
+    "41": "Ghi chú nhận ảnh tại ảnh viện",
+    "42": "Giờ thư viện và số sách được mượn",
+    "43": "Viết thư bằng máy tính mới ở văn phòng",
+    "44": "Đổi phương tiện vào trung tâm vì xe buýt đông",
+    "45": "Đổi quần không vừa",
+    "46": "Mong đợi chuyến đi biển đầu tiên",
+    "47": "Buồn vì chia tay giáo viên",
+    "48": "Nhẹ nhõm sau lần thuyết trình đầu tiên",
+    "49-50": "Đánh dấu trang đầu cuốn vở có hai mặt giống nhau",
+    "51-52": "Đọc giờ xe đến trên màn hình trạm xe buýt",
+    "53-54": "Trò chơi gọi tên đồ vật bằng cách sờ trong lớp tiếng Hàn",
+    "55-56": "Đối chiếu lịch rảnh để chọn ngày đi chung",
+    "57": "Mua giày làm quà cho em",
+    "58": "Chỉnh ghế khi ngồi làm việc không thoải mái",
+    "59-60": "Nhân viên mới tìm phòng họp bằng sơ đồ các phòng",
+    "61-62": "Rút kinh nghiệm thử áo sau khi mua qua mạng không vừa",
+    "63-64": "Đăng ký ngày nghỉ hè tại công ty",
+    "65-66": "Nhờ tài xế nhắc điểm xuống khi không nghe rõ thông báo",
+    "67-68": "Nghe lại bản đọc của mình để sửa tiếng Hàn",
+    "69-70": "Dùng sách trên điện thoại để giảm hành lý chuyến đi dài"
+  },
+  "ngoai_le_ngu_phap": [
+    {"cau": 52, "mau": "ᆫ지", "ly_do": "Chỉ nằm trong câu lệnh TOPIK I bắt buộc nguyên văn của design-guide: 무엇에 대한 내용인지 맞는 것을 고르십시오. Không phải mẫu đưa thêm vào đoạn soạn; thay câu lệnh sẽ trái khuôn đề đã chốt."},
+    {"cau": 63, "mau": "었+는지", "ly_do": "Chỉ nằm trong câu lệnh TOPIK I bắt buộc nguyên văn của design-guide: 왜 윗글을 썼는지 맞는 것을 고르십시오. Không thêm cấu trúc này vào nội dung; giữ câu lệnh chuẩn thay vì sửa luật hay tự đổi câu hỏi."}
+  ],
+  "ngoai_le_da_dung": [],
+  "tu_vung_dan_chung": {
+    "nguon": "vocab/krdict_han_viet.jsonl; chỉ lấy mục từ, id, nghĩa, cấp KRDICT và link, không lấy ví dụ",
+    "quy_uoc": "Cấp KRDICT 초급/중급/고급 chỉ tham khảo, không tương đương exact TOPIK 1–6. Các cấp vượt trần được máy báo vẫn tính theo kho dự án và nằm trong hạn mức đoạn; không dùng các từ này làm đáp án hay phương án.",
+    "bang": [
+      {"tu_tieng_Han": "덕분", "id": "47410", "nghia_id": "1", "nghia": "nhờ vào; lợi ích do một việc mang lại", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=47410", "cau": [49, 50]},
+      {"tu_tieng_Han": "나타나다", "id": "62286", "nghia_id": "1", "nghia": "xuất hiện, hình ảnh của đối tượng vốn không thấy lộ ra", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62286", "cau": [51, 52]},
+      {"tu_tieng_Han": "숫자", "id": "65425", "nghia_id": "1", "nghia": "chữ số", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=65425", "cau": [51, 52, 59, 60]},
+      {"tu_tieng_Han": "화면", "id": "91689", "nghia_id": "2", "nghia": "mặt hiển thị hình ảnh, màn hình", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91689", "cau": [51, 52]},
+      {"tu_tieng_Han": "자기", "id": "57310", "nghia_id": "1", "nghia": "đại từ chỉ lại người đã nói đến: chính mình", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57310", "cau": [55, 56], "phan_biet": "Dùng đại từ phản thân, không phải đồ sứ id 73935."},
+      {"tu_tieng_Han": "종이", "id": "75802", "nghia_id": "1", "nghia": "giấy dùng viết, vẽ, in", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802", "cau": [55, 56]},
+      {"tu_tieng_Han": "높이", "id": "45290", "nghia_id": "1", "nghia": "danh từ: độ cao", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=45290", "cau": [58], "phan_biet": "Dùng danh từ, không phải phó từ id 48746."},
+      {"tu_tieng_Han": "문장", "id": "57177", "nghia_id": "2", "nghia": "câu, đơn vị lời nói và chữ viết có ý nghĩa hoàn chỉnh", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177", "cau": [59], "phan_biet": "Nghĩa 2, không phải người văn hay nghĩa 1, cũng không phải biểu tượng id 56910; từ nằm trong câu lệnh chuẩn."},
+      {"tu_tieng_Han": "참석", "id": "24855", "nghia_id": "1", "nghia": "sự tham dự cuộc họp hoặc cuộc gặp", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24855", "cau": [59, 60]},
+      {"tu_tieng_Han": "평소", "id": "71341", "nghia_id": "1", "nghia": "thường ngày, lúc bình thường", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71341", "cau": [61, 62]},
+      {"tu_tieng_Han": "들리다", "id": "70783", "nghia_id": "1", "nghia": "âm thanh được nghe qua tai", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=70783", "cau": [65, 66], "phan_biet": "Không chọn các mục đồng âm mắc bệnh/bị ám id 49872, nâng/cầm id 49874 hay cho nghe id 49875."},
+      {"tu_tieng_Han": "녹음", "id": "40704", "nghia_id": "1", "nghia": "sự ghi âm hoặc âm thanh đã ghi", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=40704", "cau": [67, 68], "phan_biet": "Không phải cây xanh/tán cây rậm lá id 24244. Chỉ xuất hiện trong đoạn, không làm phương án."},
+      {"tu_tieng_Han": "그곳", "id": "17207", "nghia_id": "2", "nghia": "nơi đã nói đến trước đó", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17207", "trang_thai": "Đã bỏ khỏi bản cuối, thay bằng danh từ địa điểm cụ thể."}
+    ],
+    "chua_xac_minh": [
+      {"tu_tieng_Han": "윗", "ket_qua_tra": "Không có mục từ khớp chính xác trong JSONL.", "xu_ly": "Máy tách từ 윗글 của câu lệnh chuẩn thành 윗; giữ nguyên câu lệnh chuẩn, không suy đoán cấp từ."},
+      {"tu_tieng_Han": "윗글", "ket_qua_tra": "Không có mục từ khớp chính xác trong JSONL.", "xu_ly": "Chỉ nằm trong câu lệnh chuẩn yêu cầu nguyên văn. Không thay bằng từ khác vì sẽ trái design-guide; cần người duyệt xác nhận cách tính từ của máy."}
+    ]
+  },
+  "limitations": [
+    "Chưa giải mù độc lập, chưa duyệt bản ngữ và chưa làm evals toàn đề; không tự điền các kết quả đó.",
+    "Câu 59 còn ghi chú nhãn độ dài của kiểm cấu trúc. Ưu tiên trần độ dài D11 theo đề thật; độ khó đặt ở việc khóa tiền ngữ của số tầng.",
+    "Các từ vượt trần còn lại chỉ ở văn bản trong hạn mức hoặc câu lệnh bắt buộc; cấp KRDICT không được dùng để đổi phân cấp kho.",
+    "Hai mục ngoài kho 윗/윗글 chưa có chứng cứ từ điển chính xác; đã ghi rõ từng mục, không nhận là đã xác minh.",
+    "Không tạo media, không evals, không upload và không gửi Telegram."
+  ]
+}

@@ -12,8 +12,8 @@ TẦNG NGẪU NHIÊN (nguồn: design-guide/pbt/chung.md mục 2, 5, 6, 7; ngư�
 - KHÔNG gán chủ đề hay bối cảnh cụ thể cho từng câu (đề thật mỗi câu ở nhóm độc lập một địa điểm/phạm trù/bối cảnh
   riêng; chủ đề cụ thể do bước 4 chọn khi soạn, từ kho ứng viên của b4_vocab_hint.py). Cột huong_dan_chu_de chỉ ghi
   QUY TẮC của nhóm ("mỗi câu một ... khác nhau" hoặc "cả nhóm một chủ đề").
-- muc_kho: dễ/vừa/khó chia đều 1/3 mỗi phần (số câu chia đều, phần dư rút ngẫu nhiên), xáo ngẫu nhiên,
-  KHÔNG gán theo vị trí câu. Phần Viết không gán mức khó.
+- muc_kho: Nghe T1 và Nghe/Đọc T2 theo dải nhóm câu, không chia đều/xáo toàn bài.
+  Đọc T1 giữ chia đều 1/3. Phần Viết không gán mức khó.
 - dap_an_dung: ①②③④ xáo ngẫu nhiên đến khi phân bố đúng mức yêu cầu (TOPIK I: Nghe mỗi đáp án 7-8 lần, Đọc 10 lần;
   TOPIK II: mỗi phần 11-14 lần) và không quá 3 câu liên tiếp cùng đáp án.
 Cùng --seed thì ra cùng kết quả. Mặc định seed ngẫu nhiên, được in ra để chạy lại.
@@ -185,6 +185,56 @@ def balanced_choice(rng, items, n):
     return out
 
 
+def muc_nghe_t1(n):
+    """Dải mục tiêu biên soạn, không phải thống kê độ khó của đề thật.
+    Câu 1–4 cơ bản; 5–14 giữ các phản hồi/địa điểm/phạm trù quen thuộc.
+    Từ câu 15, nhãn chỉ là biến thể tương đối TRONG cùng dạng câu.
+    Khuôn và giới hạn của guide ưu tiên hơn nhãn; không ép quota toàn bài.
+    """
+    if n <= 4:
+        return ["dễ"]
+    if n <= 14:
+        return ["dễ", "vừa"]
+    return BAC
+
+
+def muc_t2(sk, n):
+    """Số câu thật 1–50; dải biên soạn, không phải độ khó đo từ thí sinh.
+    Cả Nghe/Đọc: đầu bài cơ bản, giữa đa dạng, cuối tăng yêu cầu xử lý.
+    Không tăng từ hiếm/ngữ pháp ngoài giới hạn để đạt nhãn khó.
+    """
+    if sk not in ("Nghe", "Đọc") or not 1 <= n <= 50:
+        raise ValueError("muc_t2 cần Nghe/Đọc và số câu thật 1–50")
+    if n <= 12:
+        return ["dễ", "vừa"]
+    if n <= 36:
+        return BAC
+    return ["vừa", "khó"]
+
+
+def draw_muc_theo_nhom(rng, part, allowed_for, shared_target=False):
+    out = []
+    start = 0
+    while start < len(part):
+        allowed = allowed_for(part[start])
+        end = start + 1
+        while (end < len(part) and part[end][2] == part[start][2]
+               and allowed_for(part[end]) == allowed):
+            end += 1
+        if shared_target and part[start][4]:
+            # Một đoạn chung có một mức nền. Không ép cặp vừa/khó rồi lấy max,
+            # khiến mọi đoạn cuối bài đều bị đẩy vào bậc dài nhất.
+            out.extend([rng.choice(allowed)] * (end - start))
+        else:
+            out.extend(balanced_choice(rng, allowed, end - start))
+        start = end
+    return out
+
+
+def draw_muc_nghe_t1(rng, part):
+    return draw_muc_theo_nhom(rng, part, lambda r: muc_nghe_t1(r[0]))
+
+
 def answers_ok(seq, lo, hi):
     if any(seq.count(a) < lo or seq.count(a) > hi for a in ANSWERS):
         return False
@@ -272,7 +322,13 @@ def add_random_tier(level, rows, rng, keep=None):
         for sk, part in by.items():
             if sk == "Viết":
                 continue
-            muc[sk] = iter(balanced_choice(rng, BAC, len(part)))
+            if level == "2":
+                levels = draw_muc_theo_nhom(rng, part, lambda r: muc_t2(r[1], r[0]), shared_target=True)
+            elif sk == "Nghe":
+                levels = draw_muc_nghe_t1(rng, part)
+            else:
+                levels = balanced_choice(rng, BAC, len(part))
+            muc[sk] = iter(levels)
             lo, hi = ANS_RANGE[(level, sk)]
             dap[sk] = iter(draw_answers(rng, len(part), lo, hi))
     chia = load_chia(level)
@@ -283,8 +339,10 @@ def add_random_tier(level, rows, rng, keep=None):
         if sk == "Viết":
             out.append(r + ["", hd, "", ""])
         elif keep is not None:
-            m = keep[r[0]][0]
-            out.append(r + [m, hd, keep[r[0]][1], do_dai_muc_tieu(chia, sk, r[0], m)])
+            # Khung T2 lưu Đọc bằng số phẳng 55–104, còn rows_for dùng số thật.
+            key = r[0] + 54 if level == "2" and sk == "Đọc" else r[0]
+            m, answer = keep[key]
+            out.append(r + [m, hd, answer, do_dai_muc_tieu(chia, sk, r[0], m)])
         else:
             m = next(muc[sk])
             out.append(r + [m, hd, next(dap[sk]), do_dai_muc_tieu(chia, sk, r[0], m)])
@@ -302,7 +360,7 @@ def add_random_tier(level, rows, rng, keep=None):
     return out
 
 
-def check_random(level, rows):
+def check_random(level, rows, keep_existing=False):
     errs = []
     i_sk, i_dap, i_mk = 1, 10, 8
     for sk in ("Nghe", "Đọc"):
@@ -312,7 +370,13 @@ def check_random(level, rows):
         if not answers_ok(seq, lo, hi):
             errs.append(f"{sk}: phân bố đáp án không đạt {lo}-{hi} hoặc có hơn 3 câu liên tiếp cùng đáp án")
         cnt = [sum(1 for r in part if r[i_mk] == b) for b in BAC]
-        if max(cnt) - min(cnt) > 1:
+        if level == "2" or sk == "Nghe":
+            if not keep_existing:
+                for r in part:
+                    allowed = muc_t2(sk, r[0]) if level == "2" else muc_nghe_t1(r[0])
+                    if r[i_mk] not in allowed:
+                        errs.append(f"{sk} câu {r[0]}: mức khó {r[i_mk]} ngoài dải mục tiêu của nhóm")
+        elif max(cnt) - min(cnt) > 1:
             errs.append(f"{sk}: mức khó không chia đều ({cnt})")
     return errs
 
@@ -355,7 +419,7 @@ def main(argv):
     if seed is None:
         seed = random.SystemRandom().randrange(1, 10**9)
     rows = add_random_tier(level, rows, random.Random(seed), keep)
-    errs = check_random(level, rows)
+    errs = check_random(level, rows, keep_existing=keep is not None)
     if errs:
         print("KHÔNG ĐẠT, tầng ngẫu nhiên không thỏa quy tắc (seed %d):" % seed)
         for e in errs:

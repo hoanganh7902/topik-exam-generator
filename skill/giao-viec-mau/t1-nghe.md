@@ -6,3 +6,5 @@ KHUÔN ĐỀ THẬT câu 1–14 (người dùng duyệt 2026-12-18, mục D10, p
 Bắt buộc trước bàn giao: tra TỪNG từ ngoài kho bị kiểm máy nêu trong vocab/krdict_han_viet.jsonl, chỉ lấy mục từ/nghĩa/cấp/link, không ví dụ. Chọn đúng nghĩa bằng cả tu_tieng_Han và id (id có thể trùng thành ngữ); không nhầm đồng âm. Ghi bảng dẫn chứng trong report; grade KRDICT sơ/trung/cao chỉ là tham khảo, không tự nhận exactTOPIK1–6. Không có bằng chứng ghi rõ từng mục chưa xác minh, tìm từ thay thế trong kho nếu phù hợp.
 
 Lưu ý định dạng media: mỗi khối HÌNH AI loại A/B phải có dòng đúng literal `Phần AI vẽ:` trước cảnh, không chỉ ghi Cảnh trực tiếp; kích thước ảnh theo standard/media-standard.md.
+
+Độ khó: nhãn trong khung chỉ điều chỉnh tương đối trong cùng dạng. Câu 1–4 phải cơ bản; 1–2 hỏi có/không. Không tăng ngữ pháp, từ hiếm hay suy luận để bù quota câu khó. Khuôn đề thật trong guide ưu tiên hơn nhãn.

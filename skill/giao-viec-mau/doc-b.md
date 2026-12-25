@@ -13,3 +13,5 @@ Nhóm96–97: **Câu lệnh:** 42. 밑줄 친 부분에 나타난 ‘그’의 �
 Nhóm98–99: **Câu lệnh:** 44. ( )에 들어갈 말로 가장 알맞은 것을 고르십시오. / 45. 윗글의 주제로 가장 알맞은 것을 고르십시오.
 Nhóm100–101: **Câu lệnh:** 46. 윗글에 나타난 필자의 태도로 가장 알맞은 것을 고르십시오. / 47. 윗글의 내용과 같은 것을 고르십시오.
 Nhóm102–104: **Câu lệnh:** 48. 윗글을 쓴 목적으로 가장 알맞은 것을 고르십시오. / 49. ( )에 들어갈 말로 가장 알맞은 것을 고르십시오. / 50. 윗글의 내용과 같은 것을 고르십시오.
+
+Độ khó T2: bám tiến trình nhóm dạng trong topik2-phan-bo-do-kho.md. Dùng số câu thật: Đọc = số phẳng trừ 54. Câu 1–12 giữ dễ/vừa, 13–36 đa dạng, 37–50 vừa/khó; không bù quota 1/3 toàn bài. Nhãn không cho phép tăng từ hiếm, ngữ pháp, suy luận hoặc độ dài vượt guide. Giữ đúng dạng và chức năng từng câu trong nhóm; câu chi tiết cuối bài không bắt buộc khó hơn câu suy luận đứng trước.

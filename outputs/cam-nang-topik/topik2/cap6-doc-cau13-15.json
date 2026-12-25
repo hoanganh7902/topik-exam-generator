@@ -1,0 +1,548 @@
+{
+ "hero": {
+  "ten_miwiz": "Sắp xếp câu (Đọc 13–15) · TOPIK II cấp 6",
+  "nhan": "CẨM NANG TOPIK II · CẤP 6 · ĐỌC",
+  "ten": "Câu 13–15: Sắp xếp câu",
+  "thong_ke": "<b>3 câu</b> · <b>6 điểm</b> · mỗi câu <b>4 câu văn</b> (가)(나)(다)(라)",
+  "tran_tu_vung": 6
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 6. Đọc bản đồ, học bảng từ nối và từ chỉ định, làm 3 câu mẫu (ba kiểu mạch khác nhau) rồi mới luyện đề."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Nhận dạng câu",
+     "Bốn câu (가)(나)(다)(라) bị đảo thứ tự. 4 phương án là 4 cách xếp"
+    ],
+    [
+     "Công thức 3 bước",
+     "Chọn câu đầu trong 2 khả năng của phương án → nối cặp câu bằng từ nối, từ chỉ định → kiểm cả chuỗi"
+    ],
+    [
+     "Dấu hiệu nối",
+     "Câu có 그래서, 이렇게, 이처럼, 이 가운데, 반대로, 그렇게 không đứng đầu. Câu mở thường nêu sự thật hoặc đối tượng lần đầu. Cấp 6: dấu hiệu nằm trong cụm có danh từ (이렇게 쌓인 하루, 이 가운데), phải biết cụm đó nhắc lại câu nào"
+    ],
+    [
+     "Bẫy phương án",
+     "Đảo một cặp câu liền kề · đặt câu có từ nối hay từ chỉ định ở đầu · đảo nguyên nhân, kết quả · đảo mạch thời gian"
+    ],
+    [
+     "Luyện 10 phút",
+     "Cắt một đoạn 4 câu ra 4 mảnh, xếp lại, nói to lý do từng chỗ nối"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 6"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 13–15: mỗi câu 2 điểm · cộng <b>6 điểm</b>"
+    ],
+    [
+     "Cấp 6 cần",
+     "230/300 tổng. Chia đều ba phần: Đọc khoảng 78/100, tức 39 câu đúng trên 50, nghĩa là cả đề chỉ còn khoảng 11 câu được phép sai. Cấp tính theo tổng điểm, bảng chia đều chỉ để ước lượng; vì Viết khó lấy điểm, Đọc thường phải gánh nhiều hơn"
+    ],
+    [
+     "Vùng cần chắc",
+     "Cả đề, gồm đoạn dài 42–50 (cách Miwiz suy từ bảng độ dài và độ khó, không phải quy định). Câu 13–15 là đoạn ngắn nhất của nhóm câu 13–24 và chỉ cần xếp theo từ nối, nên cấp 6 cần đúng cả ba hoặc sai nhiều nhất một câu trước khi sang đoạn dài 16–24"
+    ],
+    [
+     "Chia giờ",
+     "Câu 1–18 (văn bản ngắn) khoảng 15 phút, tức chưa tới 1 phút một câu. Đây là gợi ý của Miwiz theo độ dài văn bản, không phải quy định. Cấp 6 còn phải làm cả đoạn dài 42–50, nên nhóm đầu không nên vượt mức này"
+    ],
+    [
+     "Năng lực cần có",
+     "Đọc được bài giải thích, nghị luận chuyên môn, trừu tượng; tác phẩm văn học Hàn tiêu biểu (tình huống, tâm lý nhân vật); suy luận ý đồ người viết; bài nghiên cứu chuyên ngành (mô tả cấp 6 của NIIED)"
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn tô một phương án rồi đi tiếp, đánh dấu để quay lại nếu còn giờ."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음을 순서에 맞게 배열한 것을 고르십시오."
+    ],
+    [
+     "Văn bản",
+     "Bốn câu đánh dấu (가)(나)(다)(라), cộng khoảng 89–116 chữ Hàn. Chủ đề đời sống, xã hội, văn hóa, khoa học thường thức"
+    ],
+    [
+     "Phương án",
+     "4 cách xếp như (나)-(라)-(가)-(다). Thường chỉ có 2 câu khác nhau được đặt ở đầu"
+    ],
+    [
+     "Thứ tự dựa vào",
+     "Từ nối, từ chỉ định (이, 그, 이런, 이렇게, 이처럼), mạch thời gian, nguyên nhân và kết quả"
+    ],
+    [
+     "Ba câu trong đề",
+     "Ba kiểu mạch khác nhau: nguyên nhân và kết quả, thời gian hoặc quy trình, định nghĩa rồi đối lập"
+    ],
+    [
+     "Cấp 6 khác cấp 5 ở đâu",
+     "Chủ đề khoa học, lịch sử thường thức với từ chỉ định nằm trong cụm danh từ dài (이처럼 얼음이 ..., 이렇게 쌓인 하루); câu mở không có từ báo hiệu. Phương án nhiễu chỉ khác đáp án một cặp câu liền kề, nên phải kiểm cả chuỗi"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    30,
+    58
+   ],
+   "dong": [
+    [
+     "1",
+     "Chữ đầu của 4 phương án",
+     "Thường chỉ có 2 câu được đặt ở đầu. Đọc hai câu đó, loại câu bắt đầu bằng từ nối hoặc cần câu trước để hiểu (이 남은 시간, 이 가운데, 그래서...)"
+    ],
+    [
+     "2",
+     "Từ nối, từ chỉ định trong các câu còn lại",
+     "Tìm câu mà nó dựa vào: 이 남은 시간 chỉ vật nào? 반대로 đối lập với câu nào? Nối thành từng cặp"
+    ],
+    [
+     "3",
+     "Cả chuỗi 4 câu",
+     "Đọc lại theo phương án đã chọn. Mạch thời gian và nguyên nhân phải đi một chiều"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Câu có từ chỉ định hoặc từ nối thì cần câu trước:</b> chọn đúng câu đầu là loại được một nửa phương án. Câu kể kết quả (그래서 ...) hoặc câu kết (이처럼 ...) hiếm khi đứng đầu; câu nêu sự thật hoặc đối tượng mới là câu mở."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: từ nối và từ chỉ định"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Cấp",
+    "Nghĩa",
+    "Câu này đứng sau câu nói gì"
+   ],
+   "rong": [
+    20,
+    10,
+    28,
+    42
+   ],
+   "dong": [
+    [
+     "<b>이렇게</b>",
+     "1",
+     "như vậy, theo cách này",
+     "Câu vừa kể một quá trình hay kết quả"
+    ],
+    [
+     "<b>이처럼</b>",
+     "–",
+     "như thế, như vậy",
+     "Câu vừa nêu một sự việc hoàn chỉnh, để rút ra nhận xét"
+    ],
+    [
+     "<b>그렇게</b>",
+     "1",
+     "như thế, như vậy",
+     "Câu vừa kể một việc đã làm"
+    ],
+    [
+     "<b>그래서</b>",
+     "1",
+     "vì vậy",
+     "Câu nêu nguyên nhân hoặc lý do"
+    ],
+    [
+     "<b>반대로</b>",
+     "2",
+     "ngược lại",
+     "Câu nêu mặt thứ nhất, câu này nêu mặt đối lập"
+    ],
+    [
+     "<b>이 가운데</b>",
+     "1",
+     "trong số này",
+     "Câu vừa nêu một tập hợp, câu này chọn một phần"
+    ],
+    [
+     "<b>이곳</b>",
+     "2",
+     "nơi này",
+     "Câu vừa nêu một địa điểm hay vật chứa"
+    ],
+    [
+     "<b>이때</b>",
+     "2",
+     "lúc này",
+     "Câu vừa nêu một thời điểm hay tình huống"
+    ],
+    [
+     "<b>되풀이</b>",
+     "4",
+     "lặp đi lặp lại",
+     "Nói về hiện tượng xảy ra đều đặn"
+    ],
+    [
+     "<b>끌어당기다</b>",
+     "4",
+     "kéo về phía mình",
+     "Lực của vật này lên vật kia"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 6 cần đọc ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    16,
+    36,
+    28
+   ],
+   "dong": [
+    [
+     "<b>-느니만큼</b> (6급)",
+     "vì ... nên (mức nặng)",
+     "Dùng ở câu kết khi nêu lý do rồi dẫn tới việc nên làm. Không dùng để kể kết quả đã xảy ra",
+     "자주 일어나느니만큼 미리 알아 둔다."
+    ],
+    [
+     "<b>-게 마련이다</b> (5급)",
+     "vốn dĩ sẽ, tất nhiên sẽ",
+     "Dùng ở câu kết khi nêu điều tự nhiên xảy ra theo quy luật. Không dùng cho việc chỉ xảy ra một lần",
+     "그냥 두면 어긋나게 마련이다."
+    ],
+    [
+     "<b>-어 두다</b> (3급, nhắc lại)",
+     "làm sẵn, để sẵn",
+     "Dùng khi nêu việc đã làm và kết quả còn đó. Không dùng cho việc chưa làm",
+     "얼음을 옮겨 두었다."
+    ],
+    [
+     "<b>-던</b> (3급, nhắc lại)",
+     "đã từng, vốn",
+     "Dùng khi tả việc từng làm lâu dài trong quá khứ. Không dùng cho việc đang diễn ra",
+     "얼음을 보관하던 건물이다."
+    ],
+    [
+     "<b>-기 때문이다</b> (2급, nhắc lại)",
+     "là vì ...",
+     "Dùng ở cuối câu khi giải thích lý do của câu trước. Không dùng để nêu kết quả",
+     "달이 당기기 때문이다."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Phương án bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    28,
+    30,
+    42
+   ],
+   "dong": [
+    [
+     "Đảo một cặp liền kề (G1)",
+     "<s style=\"color:#A32D2D\">(나)-(가)-(다)-(라)</s>",
+     "Câu mẫu 1: (다) 이렇게 하루가 더해져 chỉ việc ở (라); đặt (다) trước (라) thì chưa có việc nào được thêm"
+    ],
+    [
+     "Câu có từ chỉ định ở đầu (G2)",
+     "<s style=\"color:#A32D2D\">(가)-(나)-(라)-(다)</s>",
+     "Câu mẫu 1: (가) 이 남은 시간 cần câu nêu \"6 giờ\" đứng trước, nên không mở bài được"
+    ],
+    [
+     "Đảo nguyên nhân, kết quả (G3)",
+     "<s style=\"color:#A32D2D\">(나)-(라)-(가)-(다)</s>",
+     "Câu mẫu 1: (라) 이렇게 쌓인 하루 chỉ kết quả của (가); đặt (라) trước (가) thì chưa có \"một ngày\""
+    ],
+    [
+     "Đảo mạch thời gian (G4)",
+     "<s style=\"color:#A32D2D\">(나)-(다)-(가)-(라)</s>",
+     "Câu mẫu 2: (다) 그렇게 옮겨 둔 얼음 chỉ việc chuyển đá ở (가); đá chưa được chuyển thì chưa thể nói nó không tan"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: giải thích hiện tượng theo nguyên nhân và kết quả"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음을 순서에 맞게 배열한 것을 고르십시오.",
+   "chu": "(가) 이 남은 시간이 4년 동안 쌓이면 약 하루가 된다.<br>(나) 지구가 태양을 한 바퀴 도는 데는 365일보다 약 6시간이 더 걸린다.<br>(다) 이렇게 하루가 더해져 2월이 29일까지 있는 해를 윤년이라고 하며, 윤년이 없으면 날짜와 계절이 어긋나게 마련이다.<br>(라) 그래서 달력에서는 이렇게 쌓인 하루를 대체로 4년마다 2월에 더해 준다.",
+   "pa": [
+    "① (나)-(가)-(다)-(라)",
+    "② (나)-(가)-(라)-(다)",
+    "③ (가)-(나)-(라)-(다)",
+    "④ (나)-(라)-(가)-(다)"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "(나) nêu sự thật mở đầu, không có từ chỉ định. (가) <b>이 남은 시간</b> chỉ \"khoảng 6 giờ\" ở (나) → (나)-(가)"
+    ],
+    [
+     "2",
+     "(라) <b>그래서 ... 이렇게 쌓인 하루</b> dựa vào \"một ngày\" ở (가); (다) <b>이렇게 하루가 더해져</b> dựa vào việc thêm ngày ở (라) → (나)-(가)-(라)-(다)"
+    ],
+    [
+     "① sai",
+     "(다) đặt trước (라): chưa có việc thêm ngày thì chưa gọi được là \"하루가 더해져\" (đảo một cặp liền kề, G1)"
+    ],
+    [
+     "③ sai",
+     "(가) mở đầu với 이 남은 시간 nhưng chưa có \"thời gian còn lại\" nào (câu có từ chỉ định ở đầu, G2)"
+    ],
+    [
+     "④ sai",
+     "(라) đứng trước (가): \"이렇게 쌓인 하루\" xuất hiện trước khi \"một ngày\" hình thành (đảo nguyên nhân, kết quả, G3)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ②</b> (나)-(가)-(라)-(다)"
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: kể quá trình theo thời gian rồi giải thích"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음을 순서에 맞게 배열한 것을 고르십시오.",
+   "chu": "(가) 겨울에 강에서 얼음을 잘라 이곳으로 옮겨 두었다.<br>(나) 석빙고는 얼음을 보관하던 옛 건물로, 땅을 파고 돌로 쌓아 만들었다.<br>(다) 그렇게 옮겨 둔 얼음은 여름까지 거의 녹지 않아서 더운 날에 꺼내 쓸 수 있었다.<br>(라) 이처럼 얼음이 남은 것은 바닥에 물이 빠지는 길과 공기가 드나들 구멍을 낸 덕분이다.",
+   "pa": [
+    "① (나)-(가)-(라)-(다)",
+    "② (가)-(나)-(다)-(라)",
+    "③ (나)-(가)-(다)-(라)",
+    "④ (나)-(다)-(가)-(라)"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "(나) nêu đối tượng 석빙고 lần đầu. (가) <b>이곳으로</b> chỉ nơi vừa nêu ở (나) → (나)-(가)"
+    ],
+    [
+     "2",
+     "(다) <b>그렇게 옮겨 둔 얼음</b> chỉ việc chuyển đá ở (가); (라) <b>이처럼 얼음이 여름까지 남은 것은</b> giải thích kết quả vừa nêu ở (다) → (나)-(가)-(다)-(라)"
+    ],
+    [
+     "① sai",
+     "(라) đứng trước (다): \"이처럼 ... 남은 것은\" chưa có sự việc đá còn lại để nhắc (đảo một cặp liền kề, G1)"
+    ],
+    [
+     "② sai",
+     "(가) mở đầu với 이곳 nhưng chưa có nơi nào được nêu (câu có từ chỉ định ở đầu, G2)"
+    ],
+    [
+     "④ sai",
+     "(다) đứng trước (가): nói đá không tan khi nó chưa được chuyển vào (đảo mạch thời gian, G4)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> (나)-(가)-(다)-(라)"
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3: nêu hiện tượng, chia hai mặt đối lập rồi kết luận"
+  },
+  {
+   "loai": "doan",
+   "tieu_de": "다음을 순서에 맞게 배열한 것을 고르십시오.",
+   "chu": "(가) 반대로 바닷물이 먼 바다로 빠져나가는 것을 썰물이라고 한다.<br>(나) 이 가운데 바닷물이 차오르는 것을 밀물이라고 한다.<br>(다) 이처럼 밀물과 썰물이 하루에 두 번쯤 되풀이되느니만큼 어부들은 물때를 확인한다.<br>(라) 바닷물의 높이는 하루 동안 달라지는데, 이는 달이 바닷물을 끌어당기기 때문이다.",
+   "pa": [
+    "① (라)-(가)-(나)-(다)",
+    "② (나)-(라)-(가)-(다)",
+    "③ (라)-(나)-(다)-(가)",
+    "④ (라)-(나)-(가)-(다)"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "(라) nêu hiện tượng chung (độ cao nước biển đổi theo ngày), không có từ chỉ định. (나) <b>이 가운데</b> chọn một phần của sự thay đổi đó → (라)-(나)"
+    ],
+    [
+     "2",
+     "(가) <b>반대로</b> nêu mặt đối lập với 밀물 ở (나); (다) <b>이처럼 밀물과 썰물은</b> cần cả hai khái niệm đã được nêu → (라)-(나)-(가)-(다)"
+    ],
+    [
+     "① sai",
+     "(가) 반대로 đứng trước (나): chưa có mặt thứ nhất để đối lập (đảo một cặp liền kề, G1)"
+    ],
+    [
+     "② sai",
+     "(나) mở đầu với 이 가운데 nhưng chưa có sự thay đổi nào để chọn (câu có từ chỉ định ở đầu, G2)"
+    ],
+    [
+     "③ sai",
+     "(다) đứng trước (가): 이처럼 밀물과 썰물 xuất hiện khi 썰물 chưa được nêu (đảo mạch, G4)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> (라)-(나)-(가)-(다)"
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 10 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Làm câu 13–15 của 1 đề, khoảng 1,5 phút mỗi câu"
+    ],
+    [
+     "2",
+     "Mỗi câu: ghi câu đầu trước khi nhìn phương án, rồi gạch từ nối, từ chỉ định"
+    ],
+    [
+     "3",
+     "Nối thành cặp, viết bằng tiếng Việt \"câu này nhắc lại điều gì ở câu nào\""
+    ],
+    [
+     "4",
+     "Mỗi phương án sai: ghi nó thuộc bẫy G1, G2, G3 hay G4"
+    ],
+    [
+     "5",
+     "Đưa từ nối ở bảng từ vựng vào thẻ, ôn sau 1 ngày, 3 ngày, 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 6:</b> dạng này nằm ở tuần 2, học dồn cùng cả nhóm câu 1–31, và quay lại ở tuần 6 khi chữa đề. Lộ trình là gợi ý của Miwiz cho người đã học xong nội dung cấp 6. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Văn bản và câu ví dụ do Miwiz soạn, tên người và địa danh là tên hư cấu.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 6 · Câu 13–15 (đề xuất 18 thẻ: 10 thẻ từ nối, 5 thẻ ngữ pháp, 3 thẻ trắc nghiệm theo câu mẫu; chưa tạo)."
+  }
+ ]
+}

@@ -549,7 +549,7 @@ def check_diem_t2(khung, I):
         if lech > DO_LECH_NGUONG * 1.5:
             I.add("D4", None, "CẢNH BÁO" if lech > DO_LECH_CANH_BAO * 1.5 else "GHI CHÚ",
                   f"điểm kỳ vọng của thí sinh ngưỡng cấp {lv} = {e:.0f} (ngưỡng {NGUONG_DIEM_T2[lv]}); ước lượng theo giả định (evals-topik2.md 2b)",
-                  "Cân lại phân bố mức khó dễ/vừa/khó nếu lệch quá nhiều.")
+                  "Ma trận giả định cũ chưa hiệu chuẩn theo nhóm câu; không cân lại quota 1/3 để khớp điểm kỳ vọng. Đối chiếu guide và dữ liệu thí sinh khi có.")
     return E
 
 

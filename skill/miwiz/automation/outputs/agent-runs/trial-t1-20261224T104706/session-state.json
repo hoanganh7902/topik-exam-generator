@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "run_id": "trial-t1-20261224T104706",
+  "created_at": "2026-12-24T10:47:42+07:00",
+  "updated_at": "2026-12-24T11:16:35+07:00",
+  "profile": "codex",
+  "phase": "completed",
+  "exams": {
+    "PBT-T1-0088": {
+      "status": "pending",
+      "phase": "bootstrap"
+    }
+  },
+  "context_cache": {
+    "summary": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/trial-t1-20261224T104706/context-cache/rules-summary.md",
+    "hashes": "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/agent-runs/trial-t1-20261224T104706/context-cache/rules-hashes.json",
+    "rules_changed": false
+  },
+  "current_files": [
+    "completion.json",
+    "/Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/automation/outputs/state-api/PBT-T1-0088-verified.json"
+  ],
+  "last_error": null,
+  "history": [
+    {
+      "at": "2026-12-24T10:47:42+07:00",
+      "from": "bootstrap",
+      "to": "agent-task-soan"
+    },
+    {
+      "at": "2026-12-24T10:47:47+07:00",
+      "from": "agent-task-soan",
+      "to": "agent-dispatch-soan"
+    },
+    {
+      "at": "2026-12-24T11:05:25+07:00",
+      "from": "agent-dispatch-soan",
+      "to": "agent-task-giai-mu"
+    },
+    {
+      "at": "2026-12-24T11:05:25+07:00",
+      "from": "agent-task-giai-mu",
+      "to": "agent-task-duyet-A"
+    },
+    {
+      "at": "2026-12-24T11:05:25+07:00",
+      "from": "agent-task-duyet-A",
+      "to": "agent-dispatch-giai-mu"
+    },
+    {
+      "at": "2026-12-24T11:05:25+07:00",
+      "from": "agent-dispatch-giai-mu",
+      "to": "agent-dispatch-duyet-A"
+    },
+    {
+      "at": "2026-12-24T11:16:35+07:00",
+      "from": "agent-dispatch-duyet-A",
+      "to": "completed"
+    }
+  ]
+}

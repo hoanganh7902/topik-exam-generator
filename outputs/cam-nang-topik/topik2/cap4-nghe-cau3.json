@@ -1,0 +1,633 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn đồ thị (Nghe 3) · TOPIK II cấp 4",
+  "nhan": "CẨM NANG TOPIK II · CẤP 4 · NGHE",
+  "ten": "Câu 3: Chọn đồ thị",
+  "thong_ke": "<b>1 câu</b> · <b>2 điểm</b> · nghe <b>1 lần</b>",
+  "tran_tu_vung": 4
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 4. Đọc bản đồ, học bảng từ bản tin số liệu cấp 4, cách đọc số và ngữ pháp, làm 3 câu mẫu rồi mới luyện đề. Bài học không có ảnh: 4 đồ thị được tả bằng chữ và số."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Đọc trước 4 đồ thị",
+     "Tiêu đề, loại đồ thị (đường, cột, tròn, bảng), số mốc, thứ tự cột. Đồ thị cùng tiêu đề thì so số với nhau để thấy chỗ khác"
+    ],
+    [
+     "Nghe một lần",
+     "Câu 3 chỉ phát 1 lần. Ghi nhanh số và mũi tên ↑ ↓ trong lúc nghe"
+    ],
+    [
+     "Từ vựng",
+     "12 từ bản tin số liệu cấp 4: 감소, 비율, 응답, 절반, 순위... có nghĩa; bảng đọc số"
+    ],
+    [
+     "Ngữ pháp cấp 4",
+     "에 따르면 · 에 비해 · -는 반면 · -더니 · -으며, cùng N에서 N으로"
+    ],
+    [
+     "Bẫy phương án",
+     "Sai xu hướng · đảo hai mốc · sai thứ hạng · sai số khi nói 절반, 두 배 · nhóm không đổi bị nói là đổi"
+    ],
+    [
+     "Luyện 10 phút",
+     "Đọc to số bằng tiếng Hàn → nghe bản tin → tự vẽ đồ thị → so với 4 phương án"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 4"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 3: <b>2 điểm</b>"
+    ],
+    [
+     "Cấp 4 cần",
+     "150/300 tổng. Chia đều ba phần: Nghe khoảng 50/100, tức 25 câu đúng trên 50"
+    ],
+    [
+     "Vùng cần chắc",
+     "Câu 1–20 cộng tối đa 40 điểm và chỉ phát 1 lần. Nếu đúng gần hết 20 câu này thì chỉ cần thêm khoảng 5 câu trong 21–36 để đủ 25 câu. Nhóm 37–50 cấp 4 chưa cần chắc hết (cách chia vùng là Miwiz suy từ bảng điểm, không phải quy định)"
+    ],
+    [
+     "Cách lấy thêm điểm",
+     "Câu sai ở 1–20 bù trước bằng nhóm 21–36, rồi mới tới 37–50. Cấp tính theo tổng ba phần nên Đọc, Viết cũng bù được. Người viết yếu cần nhiều câu Nghe hơn bảng chia đều"
+    ],
+    [
+     "Kết quả cần có",
+     "Tuần 2 của lộ trình cấp 4 (câu 1–12 dồn một lượt): nghe một lần và bắt đủ số, chiều tăng giảm, thứ hạng của 3 mốc hoặc 3 hạng"
+    ],
+    [
+     "Năng lực cần có",
+     "NIIED xếp hiểu bản tin đơn giản vào cấp 4 (mô tả cấp 4). Câu 3 là bản tin ngắn về số liệu, nên người nhắm cấp 4 cần nghe ra số, xu hướng và thứ hạng ngay lần đầu"
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn chọn ngay một phương án rồi chuyển sang đọc phương án câu sau."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음을 듣고 가장 알맞은 그림 또는 그래프를 고르십시오. (câu 1–3 dùng chung)"
+    ],
+    [
+     "Bài nghe",
+     "Một người đọc bản tin số liệu: khảo sát, thống kê"
+    ],
+    [
+     "Độ dài",
+     "38–126 chữ Hàn"
+    ],
+    [
+     "Số lần nghe",
+     "1 lần"
+    ],
+    [
+     "Phương án",
+     "4 đồ thị hoặc bảng. Bốn đồ thị có thể nói về một hoặc hai nội dung của bản tin. Chỉ một đồ thị khớp"
+    ],
+    [
+     "Câu khó hơn ở đâu",
+     "Cấp 4: 3 mốc hoặc 3 hạng thay vì 2, có phép so sánh (절반, 두 배) và hai nội dung trong cùng một bản tin. Đồ thị sai đúng tiêu đề, chỉ đổi một con số hoặc một chiều đi"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Nhìn, nghe gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    38,
+    50
+   ],
+   "dong": [
+    [
+     "1",
+     "4 đồ thị, trước khi nghe",
+     "Gạch tiêu đề. Hai đồ thị cùng tiêu đề thì tìm chỗ khác nhau: số, thứ hạng hay chiều đi"
+    ],
+    [
+     "2",
+     "Câu mở đầu",
+     "Nghe chủ đề và nhóm được hỏi (N에게 물어본 결과, N에 따르면). Loại đồ thị sai tiêu đề"
+    ],
+    [
+     "3",
+     "Các câu sau",
+     "Ghi số và ↑ ↓: 증가 ↑ · 감소 ↓ · 가장, 다음으로 → hạng 1, hạng 2 · 절반 → nửa mốc trước. Chọn đồ thị khớp mọi con số"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Một lần nghe:</b> đồ thị sai thường đúng tiêu đề nhưng sai một con số hoặc một chiều đi. Tính ngay phép so sánh (절반, 두 배) khi nghe, không để dành tới lúc chọn."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: bản tin số liệu cấp 4"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Nghĩa",
+    "Trên đồ thị"
+   ],
+   "rong": [
+    24,
+    30,
+    46
+   ],
+   "dong": [
+    [
+     "<b>감소</b>",
+     "sự giảm",
+     "Đồ thị đi xuống: 감소하다 = giảm"
+    ],
+    [
+     "<b>비율</b>",
+     "tỉ lệ",
+     "Phần trăm trên đồ thị tròn, đồ thị cột"
+    ],
+    [
+     "<b>응답</b>",
+     "sự trả lời (phiếu hỏi)",
+     "'...'라는 응답이 많았다: nhiều người chọn mục đó"
+    ],
+    [
+     "<b>절반</b>",
+     "một nửa",
+     "Mốc sau bằng nửa mốc trước: 40 → 20"
+    ],
+    [
+     "<b>순위</b>",
+     "thứ hạng",
+     "Thứ tự cột 1, cột 2, cột 3"
+    ],
+    [
+     "<b>꼽다</b>",
+     "chọn ra, kể ra",
+     "가장 필요한 것으로 꼽다: chọn là cần nhất"
+    ],
+    [
+     "<b>통계</b>",
+     "thống kê",
+     "Mở đầu bản tin: 통계에 따르면"
+    ],
+    [
+     "<b>평균</b>",
+     "trung bình",
+     "하루 평균: số trung bình mỗi ngày"
+    ],
+    [
+     "<b>취업</b>",
+     "việc tìm được việc làm",
+     "Chủ đề khảo sát sinh viên"
+    ],
+    [
+     "<b>자격증</b>",
+     "chứng chỉ",
+     "Một mục trong đồ thị tròn về chuẩn bị xin việc"
+    ],
+    [
+     "<b>결제</b>",
+     "việc thanh toán",
+     "Chủ đề khảo sát cách trả tiền"
+    ],
+    [
+     "<b>차이</b>",
+     "chênh lệch",
+     "So hai nhóm hoặc hai mốc: 차이가 줄다"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔢 Đọc số trong bản tin"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Viết",
+    "Đọc",
+    "Gặp ở đâu"
+   ],
+   "rong": [
+    24,
+    30,
+    46
+   ],
+   "dong": [
+    [
+     "800명",
+     "팔백 명",
+     "Số người được hỏi"
+    ],
+    [
+     "38퍼센트",
+     "삼십팔 퍼센트",
+     "Số trên đồ thị tròn, cột"
+    ],
+    [
+     "2025년",
+     "이천이십오 년",
+     "Mốc năm trên đồ thị đường"
+    ],
+    [
+     "150분",
+     "백오십 분",
+     "Thời gian trung bình mỗi ngày"
+    ],
+    [
+     "절반",
+     "½ của mốc trước",
+     "Mốc trước 40 thì 절반 là 20"
+    ],
+    [
+     "두 배 · 세 배",
+     "gấp đôi · gấp ba",
+     "Mốc trước 20 thì 두 배 là 40, 세 배 là 60"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 4 cần nghe ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    15,
+    35,
+    30
+   ],
+   "dong": [
+    [
+     "<b>에 따르면</b> (cấp 4)",
+     "theo ... thì",
+     "Dùng khi mở đầu bản tin, dẫn nguồn số liệu. Không dùng để nêu ý kiến của chính người nói",
+     "통계에 따르면 현금 사용이 줄었습니다."
+    ],
+    [
+     "<b>에 비해</b> (cấp 4)",
+     "so với",
+     "Dùng khi đặt hai mốc hoặc hai nhóm cạnh nhau. Mốc đứng trước 에 비해 là mốc dùng để so",
+     "10년 전에 비해 집안일 시간이 늘었습니다."
+    ],
+    [
+     "<b>-는 반면(에)</b> (3급, nhắc lại)",
+     "trong khi đó",
+     "Dùng khi hai nhóm có kết quả ngược nhau. Không dùng khi hai vế cùng chiều",
+     "남성은 늘어난 반면 여성은 줄었습니다."
+    ],
+    [
+     "<b>-더니</b> (4급)",
+     "... rồi (lại)",
+     "Dùng khi kể điều đã thấy trước, sau đó có thay đổi. Không dùng để kể việc của chính mình ở ngôi thứ nhất",
+     "꾸준히 줄더니 올해는 절반이 되었습니다."
+    ],
+    [
+     "<b>-으며</b> (4급)",
+     "vừa ... vừa, và",
+     "Dùng khi nối hai xu hướng xảy ra cùng lúc. Văn viết, bản tin hay dùng",
+     "현금은 감소하며 카드는 증가했습니다."
+    ],
+    [
+     "<b>N에서 N으로</b> (trợ từ cấp 1, nhắc lại)",
+     "từ ... thành ...",
+     "Dùng để nối mốc cũ và mốc mới. Không dùng cho hai nhóm khác nhau",
+     "60퍼센트에서 40퍼센트로 줄었습니다."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Nghe",
+    "Đồ thị bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    18,
+    32,
+    24,
+    26
+   ],
+   "dong": [
+    [
+     "Đảo hai mốc cuối (J5)",
+     "2020년 40퍼센트에서 2025년 20퍼센트로 감소했습니다.",
+     "<s style=\"color:#A32D2D\">Đường: 2020 20% → 2025 40%</s>",
+     "감소: mốc cuối thấp hơn"
+    ],
+    [
+     "Đảo hai mốc, thành tăng (J5)",
+     "휴대 전화 결제는 10퍼센트에서 45퍼센트로 증가했습니다.",
+     "<s style=\"color:#A32D2D\">Đường: 2015 45% → 2025 10%</s>",
+     "Bản tin nói tăng, đồ thị đi xuống"
+    ],
+    [
+     "Sai thứ hạng (J5)",
+     "'일해 본 경험'이 가장 많았고 다음으로 '자격증'...",
+     "<s style=\"color:#A32D2D\">Hạng 1 là 자격증</s>",
+     "가장 là hạng 1"
+    ],
+    [
+     "Sai số khi nói 절반 (J5)",
+     "2020년의 절반인 20퍼센트",
+     "<s style=\"color:#A32D2D\">Cột 2025: 30%</s>",
+     "Nửa của 40 là 20"
+    ],
+    [
+     "Nhóm không đổi bị nói là đổi (J5)",
+     "여성은 150분으로 줄었습니다.",
+     "<s style=\"color:#A32D2D\">Cột nữ: 180 → 180</s>",
+     "Bản tin nói nữ giảm còn 150"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1: xu hướng và 절반"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "남자",
+     "현금 대신 휴대 전화나 카드로 결제하는 사람이 늘고 있습니다. 성인 천 명에게 물어본 결과, 현금을 가장 자주 쓴다는 응답은 2015년 60퍼센트에서 2020년 40퍼센트로 감소했고, 2025년에는 2020년의 절반인 20퍼센트였습니다. 반면 휴대 전화 결제는 2015년 10퍼센트에서 2025년 45퍼센트로 증가했습니다."
+    ]
+   ],
+   "pa": [
+    "① Đồ thị đường «현금을 가장 자주 쓰는 사람의 비율»: 2015 60% → 2020 20% → 2025 40%",
+    "② Đồ thị đường «휴대 전화로 결제하는 사람의 비율»: 2015 45% → 2025 10%",
+    "③ Đồ thị đường «현금을 가장 자주 쓰는 사람의 비율»: 2015 60% → 2020 40% → 2025 20%",
+    "④ Đồ thị cột «현금을 가장 자주 쓰는 사람의 비율»: 2015 60% · 2020 40% · 2025 30%"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Hai tiêu đề: tỉ lệ dùng tiền mặt (①③④) và tỉ lệ thanh toán bằng điện thoại (②). ①③④ khác nhau ở mốc 2020 và 2025"
+    ],
+    [
+     "2",
+     "<b>60퍼센트에서 40퍼센트로 감소</b> → 2015 60, 2020 40. <b>2020년의 절반인 20퍼센트</b> → 2025 là 20. <b>반면 휴대 전화 ... 증가</b> là phần phụ, đồ thị của nó đi lên"
+    ],
+    [
+     "① sai",
+     "Hai mốc cuối đổi chỗ, thành giảm rồi tăng (đảo hai mốc cuối)"
+    ],
+    [
+     "② sai",
+     "Bản tin nói 휴대 전화 tăng từ 10 lên 45, đồ thị này đi xuống (đảo hai mốc, thành giảm)"
+    ],
+    [
+     "④ sai",
+     "<b>2020년의 절반</b> là 20%, không phải 30% (sai số khi nói 절반)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> Đồ thị đường 60% → 40% → 20%."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2: thứ hạng và so với trước"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "여자",
+     "취업을 준비하는 대학생 팔백 명에게 가장 필요한 것이 무엇인지 물어본 결과, '일해 본 경험'이라는 응답이 38퍼센트로 가장 많았습니다. 다음으로 '자격증'이 27퍼센트, '외국어 점수'가 20퍼센트 순이었습니다. '일해 본 경험'은 2년 전 조사의 30퍼센트보다 늘어났습니다."
+    ]
+   ],
+   "pa": [
+    "① Đồ thị tròn «취업 준비에 가장 필요한 것»: 일해 본 경험 38% · 자격증 27% · 외국어 점수 20% · 기타 15%",
+    "② Đồ thị tròn «취업 준비에 가장 필요한 것»: 자격증 38% · 일해 본 경험 27% · 외국어 점수 20% · 기타 15%",
+    "③ Đồ thị tròn «취업 준비에 가장 필요한 것»: 일해 본 경험 38% · 외국어 점수 27% · 자격증 20% · 기타 15%",
+    "④ Đồ thị cột «'일해 본 경험'이라고 답한 비율»: 2년 전 38% · 올해 30%"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Hai tiêu đề: thứ hạng cần cho xin việc (①②③) và tỉ lệ chọn '일해 본 경험' qua hai mốc (④). ①②③ khác nhau ở thứ hạng"
+    ],
+    [
+     "2",
+     "<b>38퍼센트로 가장 많았습니다</b>, <b>다음으로 자격증 27퍼센트</b>, <b>외국어 점수 20퍼센트</b> → 38 · 27 · 20. Phần còn lại là 기타 15%"
+    ],
+    [
+     "② sai",
+     "Hạng 1 và hạng 2 đổi chỗ (sai thứ hạng)"
+    ],
+    [
+     "③ sai",
+     "<b>다음으로 '자격증'</b>: hạng 2 là 자격증; hạng 2 và hạng 3 đổi chỗ (sai thứ hạng)"
+    ],
+    [
+     "④ sai",
+     "Bản tin: 2 năm trước 30%, năm nay 38%, đồ thị này đảo hai mốc (đảo hai mốc, thành giảm)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> Đồ thị tròn: 일해 본 경험 38%, 자격증 27%, 외국어 점수 20%."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3: hai nhóm ngược chiều"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "남자",
+     "통계에 따르면 하루 평균 집안일 시간은 10년 전 남성이 40분, 여성이 180분이었습니다. 올해는 남성이 70분으로 늘어난 반면 여성은 150분으로 줄어, 남녀의 차이가 140분에서 80분으로 감소했습니다."
+    ]
+   ],
+   "pa": [
+    "① Đồ thị cột «하루 평균 집안일 시간»: 10년 전 남 40분 · 여 150분 / 올해 남 70분 · 여 180분",
+    "② Đồ thị cột «하루 평균 집안일 시간»: 10년 전 남 70분 · 여 180분 / 올해 남 40분 · 여 150분",
+    "③ Đồ thị cột «하루 평균 집안일 시간»: 10년 전 남 40분 · 여 180분 / 올해 남 70분 · 여 180분",
+    "④ Đồ thị cột «하루 평균 집안일 시간»: 10년 전 남 40분 · 여 180분 / 올해 남 70분 · 여 150분"
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Cả 4 đồ thị cùng tiêu đề, khác nhau ở mốc 10년 전, 올해 của nam và nữ"
+    ],
+    [
+     "2",
+     "<b>남성 40분 → 70분 늘어난 반면 여성 180분 → 150분 줄어</b> → nam tăng, nữ giảm. Kiểm lại: 180 − 40 = 140, 150 − 70 = 80, khớp <b>140분에서 80분</b>"
+    ],
+    [
+     "① sai",
+     "Số của nữ bị đảo, thành tăng; bản tin nói nữ giảm (đảo hai mốc, thành tăng)"
+    ],
+    [
+     "② sai",
+     "Số của nam bị đảo, thành giảm; bản tin nói nam tăng (đảo hai mốc, thành giảm)"
+    ],
+    [
+     "③ sai",
+     "Nữ không đổi, nhưng bản tin nói nữ giảm còn 150 (nhóm không đổi bị nói là đổi)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> Cột nam 40 → 70, cột nữ 180 → 150."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 15 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Đọc to 10 con số bằng tiếng Hàn: năm, phần trăm, 분, 절반, 두 배"
+    ],
+    [
+     "2",
+     "Xem 4 đồ thị câu 3 của một đề, gạch tiêu đề và chỗ khác nhau"
+    ],
+    [
+     "3",
+     "Nghe một lần như thi thật, ghi số và ↑ ↓, tính ngay 절반 hoặc 배, chọn, đối chiếu đáp án"
+    ],
+    [
+     "4",
+     "Câu sai: chép chính tả bản tin, tô các con số và từ 감소, 증가, 순위, 반면, 절반"
+    ],
+    [
+     "5",
+     "Đọc đuổi bản tin theo audio. Ôn sổ lỗi sau 1 ngày và sau 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 4:</b> dạng này nằm ở tuần 2 cùng câu 1–2 (tranh) và câu 4–12 (dồn một lượt). Tuần 6–7 làm 2 đề mỗi tuần và chữa. Lộ trình là gợi ý của Miwiz, khoảng 45–60 phút mỗi ngày cho phần Nghe. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 4 · Câu 3 (đề xuất 27 thẻ, chưa tạo)."
+  }
+ ]
+}

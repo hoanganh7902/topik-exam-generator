@@ -1,0 +1,35 @@
+{
+  "reviewer": "assistant visual inspection",
+  "exam": "PBT-T1-0089",
+  "images_reviewed": [
+    "15_1.png",
+    "15_2.png",
+    "15_3.png",
+    "15_4.png",
+    "16_1.png",
+    "16_2.png",
+    "16_3.png",
+    "16_4.png",
+    "40_menu.png",
+    "41_hours.png",
+    "42_note.png",
+    "63_notice.png"
+  ],
+  "pdf_pages_reviewed": 21,
+  "pdf_pages_after_rebuild": {
+    "unchanged_pixels_already_reviewed": 20,
+    "changed_page_reviewed": "de-thi-03.png"
+  },
+  "scene_unique_answers": {
+    "15": 4,
+    "16": 4
+  },
+  "repair": "Removed AI-added large background frame from 15_3, preserving two small frames and approved action; imagegen tool edit.",
+  "final_image_sha256": "570e435c8dbe11da516e8af452bc94b32491852abb1b76d5b5c0d23ab6085f42",
+  "result": "pass",
+  "not_reviewed": [
+    "M5 human listening",
+    "U2 human instructional review",
+    "U3 candidate response statistics"
+  ]
+}

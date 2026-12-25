@@ -1,0 +1,321 @@
+{
+  "part": "doc",
+  "da_soan": "31–70, đủ 40 câu",
+  "checks": {
+    "31-45": "Cấu trúc, D11, định dạng, J1 đạt; sau đó đơn giản hóa câu 41–42 để giữ tỷ lệ từ quyển 2+ khi đủ 31–48",
+    "46-54": "Cấu trúc và D11 đạt; nhóm 51–52 đã viết lại hoàn toàn để tránh ý ngủ trưa của đề cũ, đáp án liên từ cuối là 그런데 và J1 cuối không còn nghi ngờ.",
+    "55-58": "Cấu trúc và D11 đạt; tự thử cả bốn thứ tự ở 57, 58",
+    "59-60": "Đã kiểm riêng ngay sau nhóm chèn; cấu trúc và D11 đạt",
+    "61-66": "Cấu trúc và D11 đạt",
+    "final": "part-check PBT-T1-0090 doc --final exit 0: đủ 40 câu, cấu trúc 0 lỗi, D11 đạt, định dạng đạt; ngữ pháp 0 CHẶN và 2 cảnh báo câu lệnh bắt buộc có ngoại lệ; J1 0 cặp nghi ngờ so với 90 đề; không đáp án đúng nào trùng từ 2 đề cùng nhóm. Bốn cảnh báo từ khóa chủ đề chỉ là thông tin.",
+    "tu_giai": "Đã thử từng đáp án; sửa riêng câu 53 để kết quả người nhận được thư loại trừ phương án chỉ cho thư vào phong bì; 57 dựa nguyên nhân-kết quả và tiền ngữ, 58 dựa mốc thời gian, 59 dựa mở tủ-phát hiện-đếm-tặng."
+  },
+  "nghi_ngo_j1": [],
+  "ngoai_le_ngu_phap": [
+    {
+      "cau": 52,
+      "mau": "ᆫ지",
+      "ly_do": "Máy bắt trong nguyên văn câu lệnh 무엇에 대한 내용인지 맞는 것을 고르십시오. Đây là câu lệnh bắt buộc của design-guide, không phải ngữ pháp đưa thêm vào đoạn văn; giữ đúng khuôn đề thật để reviewer xét."
+    },
+    {
+      "cau": 63,
+      "mau": "었+는지",
+      "ly_do": "Máy bắt trong nguyên văn câu lệnh 왜 윗글을 썼는지 맞는 것을 고르십시오. Design-guide yêu cầu giữ nguyên câu lệnh này; không tự đổi chuẩn, để reviewer xét ngoại lệ thuộc câu lệnh."
+    }
+  ],
+  "ngoai_le_da_dung": [],
+  "chu_de": {
+    "31": "nghề của anh chị",
+    "32": "giá đồ dùng",
+    "33": "sở thích cuối tuần",
+    "34": "ăn khi đói",
+    "35": "sống một mình",
+    "36": "dùng ô khi mưa",
+    "37": "phòng nhiều cửa sổ",
+    "38": "dụng cụ ăn",
+    "39": "gửi thư",
+    "40": "giờ bưu điện",
+    "41": "phiếu mời sinh nhật tại nhà hàng",
+    "42": "áp phích vẽ ở công viên",
+    "43": "chuẩn bị cơm hộp cho em",
+    "44": "mang kính đến công ty cho bố",
+    "45": "giặt giày",
+    "46": "niềm vui nhìn sông từ nhà mới",
+    "47": "mong tự làm búp bê",
+    "48": "mong ăn với gia đình sau xuất viện",
+    "49-50": "nói chuyện với cây hoa ở nhà",
+    "51-52": "hộp đựng giúp xà phòng khô",
+    "53-54": "chuyển thư của người từng thuê nhà",
+    "55-56": "báo thời gian làm việc ở nhà cho gia đình",
+    "57": "cà phê đổ lên giấy và nhờ đồng nghiệp in lại",
+    "58": "học đính cúc áo",
+    "59-60": "mua thừa sữa do quên xem tủ",
+    "61-62": "đổi lịch tập đàn để hàng xóm nghỉ",
+    "63-64": "dọn cốc không tên ở công ty",
+    "65-66": "thêm công ty cạnh tên liên hệ",
+    "67-68": "phân chỗ khăn lau tay và chân",
+    "69-70": "học tên bánh bằng hình tự vẽ"
+  },
+  "ghi_chu_do_kho": {
+    "43": "Độ dài 47 hơi cao hơn bậc ngắn; đáp án lặp chi tiết trực tiếp nên vẫn dễ",
+    "45": "Độ dài 50 thuộc bậc vừa; câu hỏi chỉ dự định buổi tối nêu trực tiếp",
+    "46": "46 chữ, ý thích nhà có sông nêu trực tiếp",
+    "47": "54 chữ, lấy hai chi tiết chuẩn bị và chờ cuối tuần để suy mong muốn",
+    "59": "Đoạn 104 chữ theo bộ đếm cấu trúc, không kéo dài nhân tạo vì D11 ưu tiên khuôn đề thật; độ khó nằm ở liên kết tiền ngữ và nguyên nhân-kết quả"
+  },
+  "tu_vung_dan_chung": {
+    "nguon": "vocab/krdict_han_viet.jsonl; chỉ đọc mục từ, nghĩa, cấp tham khảo và link, không lấy ví dụ. Cấp KRDICT không phải exact TOPIK 1–6.",
+    "da_tra": [
+      {
+        "tu_tieng_Han": "퇴원",
+        "id": "82873",
+        "nghia_id": "1",
+        "nghia": "sự xuất viện",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=82873",
+        "cau": [
+          48
+        ]
+      },
+      {
+        "tu_tieng_Han": "구멍",
+        "id": "34923",
+        "nghia_id": "1",
+        "nghia": "lỗ; chỗ khoét hoặc đào",
+        "trinh_do": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=34923",
+        "cau": [
+          51,
+          52
+        ]
+      },
+      {
+        "tu_tieng_Han": "말리다",
+        "id": "14630",
+        "nghia_id": "1",
+        "nghia": "làm khô, hong khô; không phải can ngăn hoặc bị cuốn vào",
+        "trinh_do": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=14630",
+        "cau": [
+          51,
+          52
+        ]
+      },
+      {
+        "tu_tieng_Han": "비누",
+        "id": "60409",
+        "nghia_id": "1",
+        "nghia": "xà phòng",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60409",
+        "cau": [
+          51,
+          52
+        ]
+      },
+      {
+        "tu_tieng_Han": "단추",
+        "id": "28375",
+        "nghia_id": "1",
+        "nghia": "cúc áo; không phải nút máy",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28375",
+        "cau": [
+          58
+        ]
+      },
+      {
+        "tu_tieng_Han": "떨어지다",
+        "id": "89796",
+        "nghia_id": "11",
+        "nghia": "tuột, rơi ra khỏi thứ đang gắn vào",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=89796",
+        "cau": [
+          58
+        ]
+      },
+      {
+        "tu_tieng_Han": "문장",
+        "id": "57177",
+        "nghia_id": "2",
+        "nghia": "câu; không phải người văn hay hoặc biểu tượng",
+        "trinh_do": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57177",
+        "cau": [
+          59
+        ]
+      },
+      {
+        "tu_tieng_Han": "아래층",
+        "id": "24489",
+        "nghia_id": "1",
+        "nghia": "tầng dưới",
+        "trinh_do": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24489",
+        "cau": [
+          61,
+          62
+        ]
+      },
+      {
+        "tu_tieng_Han": "이웃",
+        "id": "31487",
+        "nghia_id": "2",
+        "nghia": "người sống ở nhà gần mình; hàng xóm",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=31487",
+        "cau": [
+          61,
+          62
+        ]
+      },
+      {
+        "tu_tieng_Han": "찾아오다",
+        "id": "60322",
+        "nghia_id": "1",
+        "nghia": "tìm đến gặp ai",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60322",
+        "cau": [
+          61,
+          62
+        ]
+      },
+      {
+        "tu_tieng_Han": "구별",
+        "id": "24112",
+        "nghia_id": "1",
+        "nghia": "sự phân biệt, tách biệt",
+        "trinh_do": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=24112",
+        "cau": [
+          65,
+          66
+        ]
+      },
+      {
+        "tu_tieng_Han": "매번",
+        "id": "15974",
+        "nghia_id": "1",
+        "nghia": "mỗi khi, mỗi lần; chọn mục phó từ theo vị trí trong câu",
+        "trinh_do": "중급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=15974",
+        "cau": [
+          67,
+          68
+        ]
+      },
+      {
+        "tu_tieng_Han": "미리",
+        "id": "56292",
+        "nghia_id": "1",
+        "nghia": "trước khi có việc nào đó",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56292",
+        "cau": [
+          67,
+          68
+        ]
+      },
+      {
+        "tu_tieng_Han": "기억나다",
+        "id": "17229",
+        "nghia_id": "1",
+        "nghia": "nhớ ra",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=17229",
+        "cau": [
+          69,
+          70
+        ]
+      },
+      {
+        "tu_tieng_Han": "외우다",
+        "id": "67856",
+        "nghia_id": "1",
+        "nghia": "học thuộc, nhớ mà không quên",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67856",
+        "cau": [
+          69,
+          70
+        ]
+      },
+      {
+        "tu_tieng_Han": "종이",
+        "id": "75802",
+        "nghia_id": "1",
+        "nghia": "giấy",
+        "trinh_do": "초급",
+        "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802",
+        "cau": [
+          69,
+          70
+        ]
+      }
+    ],
+    "chua_xac_minh": [
+      {
+        "tu_tieng_Han": "윗글",
+        "id": null,
+        "cau": [
+          50,
+          54,
+          56,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70
+        ],
+        "ly_do": "Đã tra đúng mục từ nhưng không có bản ghi exact trong JSONL. Đây là từ nguyên văn trong câu lệnh chuẩn bắt buộc, không thay thế hoặc tự gán cấp."
+      },
+      {
+        "tu_tieng_Han": "윗",
+        "id": null,
+        "cau": [
+          63,
+          64
+        ],
+        "ly_do": "Máy tách từ 윗글 ở câu lệnh chuẩn thành 윗; đã tra exact nhưng không có mục từ này trong JSONL. Không lấy nghĩa của từ đồng âm hoặc tự nhận đã xác minh."
+      }
+    ]
+  },
+  "limitations": [
+    "Chưa giải mù hoặc reviewer bản ngữ độc lập; không tự xác nhận evals.",
+    "Không tạo media, không upload, không Telegram.",
+    "Hai mục từ ngoài kho 윗글 và 윗 không có mục từ exact trong bản KRDICT cục bộ; giữ nguyên câu lệnh chuẩn và báo rõ chưa xác minh."
+  ],
+  "chu_de_canh_bao": [
+    {
+      "nhom": [
+        "31-33",
+        "40-42"
+      ],
+      "ly_do": "Chung từ cơ bản trong phương án và biểu mẫu, khác tình huống: chọn phạm trù so với thông tin dịch vụ."
+    },
+    {
+      "nhom": [
+        "40-42",
+        "61-62"
+      ],
+      "ly_do": "Chỉ chung từ thời gian, buổi chiều và thứ Bảy; biểu mẫu bưu điện/sinh nhật/vẽ tranh khác việc đổi lịch tập đàn."
+    },
+    {
+      "nhom": [
+        "40-42",
+        "69-70"
+      ],
+      "ly_do": "Chung từ 그림, 날짜, 시작 ở phương án và đoạn; hoạt động vẽ công viên khác dùng tranh học tên bánh khi mới đi làm."
+    },
+    {
+      "nhom": [
+        "46-48",
+        "49-50"
+      ],
+      "ly_do": "Chung từ suy nghĩ, buổi tối, một mình; cảm xúc việc chuyển nhà/làm búp bê/xuất viện khác việc trò chuyện với hoa."
+    }
+  ]
+}

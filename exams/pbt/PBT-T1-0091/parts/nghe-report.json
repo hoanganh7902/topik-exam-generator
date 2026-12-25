@@ -1,0 +1,163 @@
+{
+  "part": "nghe",
+  "da_soan": "1–30; 10 nhóm, 27 đoạn VOICE và 8 khối HÌNH loại A",
+  "checks": {
+    "tu_giai": "Đã thử từng phương án; lý do sai của ba nhiễu ghi ở từng câu. Chưa thay thế giải mù độc lập hoặc duyệt bản ngữ.",
+    "part_check_1_14": "Đã sửa hết lỗi; cấu trúc 0 lỗi. Lần kiểm sớm dừng ở kiểm định dạng vì câu 15–30 chưa soạn, sau khi đủ bài kiểm định dạng đã qua.",
+    "part_check_15_24": "Đã sửa hết lỗi; cấu trúc 0 lỗi. Lần kiểm sớm dừng vì câu 25–30 chưa soạn; sau khi đủ bài kiểm định dạng đã qua.",
+    "part_check_25_30": "Cấu trúc 0 lỗi, D10 đạt. J1 trả mã 1 vì các cặp nghi ngờ bề mặt ở câu tranh; đã đối chiếu từng cặp bên dưới.",
+    "final": "Đã gọi lại part-check --final trên bản cuối sau sửa câu 12/14/15: cấu trúc 0 lỗi, 8 ghi chú; D10 đạt (0 ghi chú); ngữ pháp 0 CHẶN/0 CẢNH BÁO, 2 ghi chú. J1 trả mã 1 với ba cặp chỉ trùng nhãn tệp ảnh; vì vậy runner chưa chạy bước đáp án đã dùng và thông tin chủ đề ở sau J1. Chưa tuyên bố --final đạt toàn bộ.",
+    "dinh_dang": "Mỗi VOICE và HÌNH có fence riêng không nhãn ngôn ngữ; đủ VOICE 1–30 theo các đoạn dùng chung; đủ Phần AI vẽ: literal và kích thước 715x475 cho tám tranh.",
+    "tu_ngoai_kho": "Đã tra đúng mục từ 뚜껑, id 54161, nghĩa 1: nắp/vung. Chỉ ở lời thoại 29–30, không ở phương án; 1/4 từ cho phép. Đã tra thêm toàn bộ từ vượt trần được giữ. Cấp KRDICT chỉ là tham khảo, không phải exactTOPIK1–6."
+  },
+  "nghi_ngo_j1": [
+    {
+      "cau": 15,
+      "de_doi_chieu": "PBT-T1-0066",
+      "cau_doi_chieu": 15,
+      "diem": 0.58,
+      "ket_luan": "Chỉ trùng bề mặt, không cùng ý",
+      "ly_do": "Đề này nghe yêu cầu người nam mở cửa ra vào ở phòng khách. Đề đối chiếu nghe người nữ vẽ cây nhìn qua cửa sổ trong phòng học vẽ. Hành động, đối tượng, chủ thể và đáp án ngữ nghĩa khác; điểm đáp án 1,00 do cùng nhãn tệp 15_1.png, nội dung chỉ 0,15."
+    },
+    {
+      "cau": 15,
+      "de_doi_chieu": "PBT-T1-0086",
+      "cau_doi_chieu": 15,
+      "diem": 0.62,
+      "ket_luan": "Chỉ trùng bề mặt, không cùng ý",
+      "ly_do": "Đề này nam mở cửa ở phòng khách; đề đối chiếu nữ đứng trên ghế dán tranh lên tường lớp học và nam giữ ghế. Thông tin nghe, hành động và cảnh đều khác. Nhãn ảnh 15_1.png giống nhau khiến điểm đáp án 1,00; nội dung chỉ 0,24."
+    },
+    {
+      "cau": 16,
+      "de_doi_chieu": "PBT-T1-0090",
+      "cau_doi_chieu": 16,
+      "diem": 0.58,
+      "ket_luan": "Chỉ trùng bề mặt, không cùng ý",
+      "ly_do": "Đề này nam tưới hoa trong sân; đề đối chiếu nữ đứng trên ghế lau phần cao của bảng trong lớp. Khác người làm, đồ vật, hành động và địa điểm; chỉ nhãn ảnh 16_3.png trùng. Điểm nội dung 0,17 và đáp án 1,00."
+    }
+  ],
+  "chu_de": {
+    "1": "ăn cơm sáng",
+    "2": "em có ở nhà không",
+    "3": "nơi ăn trưa",
+    "4": "người cùng chơi bóng đá",
+    "5": "nhận chuyển lời",
+    "6": "cảm ơn lời chúc sinh nhật",
+    "7": "gọi 김밥 tại nhà hàng",
+    "8": "khám đau bụng",
+    "9": "học bơi",
+    "10": "chụp ảnh hộ chiếu",
+    "11": "gió và mưa",
+    "12": "chị gái",
+    "13": "vị của canh",
+    "14": "trái cây yêu thích",
+    "15": "nam mở cửa theo lời nhờ",
+    "16": "tưới hoa trong sân",
+    "17": "chọn canh không có thịt ở nhà hàng",
+    "18": "chờ em cùng chạy ở công viên",
+    "19": "hết cảm, không còn uống thuốc tại bệnh viện",
+    "20": "gọi điện cảm ơn bà gửi bánh",
+    "21": "giày mới gây đau chân tại sân tập",
+    "22": "mở hé cửa sổ nghe mưa",
+    "23": "muốn xem bóng chày trên truyền hình tại nhà",
+    "24": "lấy ít cơm mỗi lần để tránh bỏ thừa",
+    "25–26": "mời cư dân đưa chậu hoa vào trong trước tuyết",
+    "27–28": "lịch tự làm cùng con có hình và ảnh gia đình",
+    "29–30": "mượn nồi lớn miễn phí cho bữa ăn gia đình"
+  },
+  "tu_vung_dan_chung": [
+    {
+      "tu_tieng_Han": "감자",
+      "id": "85863",
+      "nghia_id": "1",
+      "nghia": "khoai tây",
+      "cau": [17],
+      "kho_du_an": "cấp 3; 1/3 từ cho phép",
+      "cap_KRDICT_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=85863",
+      "doi_chieu_dong_am": "Chọn danh từ khoai tây 85863; không phải 감자 15198 nghĩa giảm vốn."
+    },
+    {
+      "tu_tieng_Han": "여러분",
+      "id": "28028",
+      "nghia_id": "1",
+      "nghia": "các bạn, các quý vị; cách gọi trân trọng ngôi thứ hai số nhiều",
+      "cau": [25, 26],
+      "kho_du_an": "cấp 3; 1/5 từ cho phép",
+      "cap_KRDICT_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=28028"
+    },
+    {
+      "tu_tieng_Han": "달력",
+      "id": "60489",
+      "nghia_id": "1",
+      "nghia": "lịch ghi thứ, ngày, tháng và các dịp trong năm",
+      "cau": [27, 28],
+      "kho_du_an": "cấp 4; chỉ trong lời thoại, cùng 종이 là 2/3 từ cho phép",
+      "cap_KRDICT_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60489"
+    },
+    {
+      "tu_tieng_Han": "종이",
+      "id": "75802",
+      "nghia_id": "1",
+      "nghia": "giấy để viết, vẽ và in",
+      "cau": [27, 28],
+      "kho_du_an": "cấp 3; chỉ trong lời thoại, cùng 달력 là 2/3 từ cho phép",
+      "cap_KRDICT_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75802"
+    },
+    {
+      "tu_tieng_Han": "뚜껑",
+      "id": "54161",
+      "nghia_id": "1",
+      "nghia": "nắp, vung đậy đồ đựng; ở đây là vung nồi",
+      "cau": [29, 30],
+      "kho_du_an": "ngoài kho; 1/4 từ cho phép, không nằm trong phương án hoặc mang đáp án",
+      "cap_KRDICT_tham_khao": "중급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161",
+      "ly_do_giu": "Vung nồi là vật cụ thể thông dụng trong tình huống mượn nồi; đã có nghĩa xác minh. Chỉ là chi tiết phụ, không phải thông tin để chọn đáp án."
+    }
+  ],
+  "tu_ngoai_kho_da_thay": [
+    {
+      "may_neu": "저쪽",
+      "tu_tieng_Han": "저쪽",
+      "id": "75761",
+      "nghia_id": "1",
+      "nghia": "đằng kia, nơi xa người nói và người nghe",
+      "cap_KRDICT_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=75761",
+      "xu_ly": "Đã thay ở câu 9 bằng 저 선생님 để tránh từ ngoài kho."
+    },
+    {
+      "may_neu": "주무",
+      "tu_tieng_Han": "주무시다",
+      "id": "62597",
+      "nghia_id": "1",
+      "nghia": "ngủ, cách nói kính trọng",
+      "cap_KRDICT_tham_khao": "초급",
+      "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62597",
+      "doi_chieu_dong_am": "Trong 안녕히 주무세요 là 주무시다 62597; không phải danh từ 주무 75172 nghĩa sự quản lý chính.",
+      "xu_ly": "Đã thay nhiễu câu 5 bằng 안녕히 가세요; không giữ lại trong bản cuối."
+    }
+  ],
+  "ngoai_le_ngu_phap": [],
+  "ngoai_le_da_dung": [
+    {
+      "cau": 15,
+      "ly_do": "Tên tệp 15_1.png là nhãn tranh bắt buộc theo số câu/phương án và đáp án cố định của khung; không phải nội dung đáp án ngữ nghĩa. Tranh nam mở cửa khác hoàn toàn vẽ cây hoặc dán tranh của các đề cũ."
+    },
+    {
+      "cau": 16,
+      "ly_do": "Tên tệp 16_3.png là nhãn tranh bắt buộc theo số câu/phương án và đáp án cố định của khung. Nội dung tưới hoa khác lau bảng của đề 0090; không dùng lại thông tin nghe hoặc cảnh tranh."
+    }
+  ],
+  "limitations": [
+    "J1 còn ba cặp nghi ngờ do nhãn tệp ảnh; đã ghi nhận từng cặp và lý do, không đổi tên hay che đáp án để làm máy hết cảnh báo. Cần người duyệt độc lập xác nhận.",
+    "Runner --final dừng trước bước kiểm đáp án đã dùng vì J1 trả mã 1. Hai ngoại lệ nhãn ảnh đã khai báo; chưa tuyên bố bước đó đạt.",
+    "Chưa giải mù độc lập, duyệt bản ngữ, evals, tạo media, kiểm ảnh/PDF hay upload. Chỉ soạn và tự kiểm phần Nghe.",
+    "Các ví dụ <보기> được soạn theo dạng, do gói guide không cung cấp văn bản ví dụ cố định để chép nguyên văn.",
+    "Chủ đề rộng được giao (gia đình, thời tiết, thể thao) xuất hiện ở các tình huống khác nhau; không dùng lại cùng thông tin cần nghe trong đề."
+  ]
+}

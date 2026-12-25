@@ -1,0 +1,13 @@
+{
+  "exam": "PBT-T1-0090",
+  "role": "soan",
+  "model": "gpt-6.1-sol",
+  "model_identity": "openai:gpt-6.1",
+  "instruction_sha256": "b155083278d9b36ff9aaf64eb69ad78869a48fd596faef9798f3845d3e0504a9",
+  "session_id": "/root/soan_pbt_t1_0090_nghe_b712abd0fd78",
+  "session_id_kind": "host_collaboration_task_path",
+  "fresh_context": true,
+  "status": "completed",
+  "output": "exams/pbt/PBT-T1-0090/parts/nghe.md",
+  "limitations": "Three J1 pairs awaiting independent review"
+}

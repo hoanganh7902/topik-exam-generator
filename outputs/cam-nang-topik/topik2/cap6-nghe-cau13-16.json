@@ -1,0 +1,717 @@
+{
+ "hero": {
+  "ten_miwiz": "Chọn nội dung giống (Nghe 13–16) · TOPIK II cấp 6",
+  "nhan": "CẨM NANG TOPIK II · CẤP 6 · NGHE",
+  "ten": "Câu 13–16: Chọn nội dung giống",
+  "thong_ke": "<b>4 câu</b> · <b>8 điểm</b> · mỗi câu nghe <b>1 lần</b>",
+  "tran_tu_vung": 6
+ },
+ "khoi": [
+  {
+   "loai": "meo",
+   "chu": "<b>💡 Cách dùng:</b> Bài dành cho người nhắm cấp 6. Đọc bản đồ, học bảng bốn loại bài nghe và cặp từ nói lại, làm 4 câu mẫu (mỗi loại bài một câu) rồi mới luyện đề. Ở cấp này không được sai câu nào trong nhóm 1–20."
+  },
+  {
+   "loai": "h3",
+   "chu": "🧭 Bản đồ bài học"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Công cụ",
+    "Công thức"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Đọc trước phương án",
+     "Gạch chủ ngữ, số, giờ, nơi, phủ định của 4 phương án trước khi nghe. Cấp 6 chỉ có vài giây, nên gạch ngay trong lúc máy đọc câu lệnh"
+    ],
+    [
+     "Biết loại bài",
+     "Câu 13 hội thoại · 14 thông báo · 15 bản tin · 16 phỏng vấn. Mỗi loại có chỗ hay chứa đáp án"
+    ],
+    [
+     "Nhận ra cách nói lại",
+     "Cấp 6: đáp án gần như không lặp lại chữ của bài. Nó nén một câu dài thành một cụm (오늘 퇴근하시기 전까지 알려 주셔야 해요 → 퇴근 전까지 알려야 한다) hoặc đổi danh từ sang từ đồng nghĩa (가져가다 ↔ 수거하다). Nhiễu ngược lại thường dùng đúng chữ của bài nhưng đổi một chi tiết"
+    ],
+    [
+     "Từ vựng",
+     "12 từ cấp 4–6 về dã ngoại công ty, thu gom đồ điện, bữa ăn ở trường, tiệm sách cũ"
+    ],
+    [
+     "Ngữ pháp cấp 6",
+     "-기 일쑤이다 (6급), cùng -는 데다가, -더라고요 (5급), -는 바람에, -을 뻔하다, -는다면서요 (4급), -는 만큼 (3급) nhắc lại"
+    ],
+    [
+     "Bẫy phương án",
+     "Trái nội dung · đổi thời gian, số · đổi người trả tiền · đổi thì (đã làm ↔ sắp làm) · đảo chiều (tăng thành giảm, gần thành đã)"
+    ],
+    [
+     "Luyện 15 phút",
+     "Đọc phương án → nghe một lần → đánh ✓ ✗ → chép câu chứa đáp án → viết lại bằng từ khác"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🎯 Mục tiêu cấp 6"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Con số"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Điểm nhóm này",
+     "Câu 13–16: mỗi câu 2 điểm · cộng <b>8 điểm</b>"
+    ],
+    [
+     "Cấp 6 cần",
+     "230/300 tổng. Chia đều ba phần: Nghe khoảng 78/100, tức 39 câu đúng trên 50"
+    ],
+    [
+     "Vùng cần chắc",
+     "Cả đề, gồm bài giảng và tài liệu 37–50 (cách chia vùng là Miwiz suy từ bảng điểm, không phải quy định). Câu 1–20 cộng tối đa 40 điểm và chỉ phát 1 lần; lộ trình cấp 6 đặt mục tiêu không sai câu nào ở đây, tức đúng 20 câu. Khi đó cần thêm khoảng 19 câu trong 30 câu của 21–50, tức phải làm được cả nhóm 37–50 chứ không chỉ chắc 21–36. Mọi câu mất ở 1–20 đều phải bù từ nhóm khó hơn"
+    ],
+    [
+     "Cách lấy thêm điểm",
+     "Câu sai ở 1–20 là điểm mất dễ nhất và đắt nhất vì nhóm 37–50 khó hơn nhiều. Cấp tính theo tổng ba phần nên Đọc, Viết cũng bù được. Người viết yếu cần nhiều câu Nghe hơn bảng chia đều"
+    ],
+    [
+     "Kết quả cần có",
+     "Tuần 2 của lộ trình cấp 6 (câu 1–20 dồn một lượt, không sai câu nào): chọn đúng nội dung khớp ở cả bốn loại bài, kể cả khi đáp án được nén hoặc nói lại bằng từ đồng nghĩa và phương án nhiễu chỉ đổi một chi tiết nhỏ"
+    ],
+    [
+     "Năng lực cần có",
+     "Nghe được hội thoại chuyên môn, phần lớn bài giảng, đối thoại, tranh luận về chủ đề trừu tượng và suy luận được nội dung (mô tả cấp 6 của NIIED). Nhóm 13–16 là chi tiết ghép từ bài dài ở cuối khung (khoảng 140–170 chữ), nên người nhắm cấp 6 phải giữ số, người trả tiền và thứ tự sự việc trong trí nhớ mà không có lần nghe thứ hai."
+    ]
+   ]
+  },
+  {
+   "loai": "tranh",
+   "chu": "<b>Không để trống:</b> ô bỏ trống chắc chắn 0 điểm. Câu chưa chắc vẫn chọn ngay một phương án rồi chuyển sang đọc phương án câu sau."
+  },
+  {
+   "loai": "h3",
+   "chu": "📋 Dạng câu trong đề"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "",
+    "Trong đề"
+   ],
+   "rong": [
+    32,
+    68
+   ],
+   "dong": [
+    [
+     "Câu lệnh",
+     "다음을 듣고 들은 내용과 같은 것을 고르십시오."
+    ],
+    [
+     "Bài nghe",
+     "Bốn loại cố định: hội thoại (13), thông báo hoặc lời nhắn (14), bản tin (15), phỏng vấn (16). 1–4 lượt"
+    ],
+    [
+     "Độ dài",
+     "80–171 chữ Hàn"
+    ],
+    [
+     "Số lần nghe",
+     "1 lần"
+    ],
+    [
+     "Phương án",
+     "4 câu kể, mỗi câu khoảng 11–20 chữ Hàn, đuôi -다. Đúng một câu khớp"
+    ],
+    [
+     "Câu khó hơn ở đâu",
+     "Cấp 6: bài ở cận trên của khung (khoảng 140–170 chữ) với nhiều con số, điều kiện và ngoại lệ. Đáp án nén hoặc đổi từ, còn nhiễu là câu đổi đúng một chi tiết (ai trả tiền, mấy ngày trước, đã làm hay mới đang làm). Không câu nào lặp lại nguyên văn người nói"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📻 Bốn loại bài nghe"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Câu",
+    "Loại bài",
+    "Hay hỏi chi tiết gì"
+   ],
+   "rong": [
+    12,
+    38,
+    50
+   ],
+   "dong": [
+    [
+     "13",
+     "Hội thoại nam nữ",
+     "Ai làm gì, ai trả tiền, hạn chót, thay đổi so với kế hoạch đầu"
+    ],
+    [
+     "14",
+     "Thông báo, lời nhắn (안내 방송)",
+     "Thời điểm, đối tượng, hạn đăng ký, việc cần làm trước, ngoại lệ"
+    ],
+    [
+     "15",
+     "Bản tin (뉴스)",
+     "Sự việc, con số, đã làm hay mới tính, phạm vi hiện tại và kế hoạch mở rộng"
+    ],
+    [
+     "16",
+     "Phỏng vấn (인터뷰)",
+     "Khó khăn trước, việc đã đổi, kết quả sau, con số lúc đầu và hiện tại"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "🔑 Công thức 3 bước"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Đọc, nghe gì",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    38,
+    50
+   ],
+   "dong": [
+    [
+     "1",
+     "Trước khi nghe: 4 phương án",
+     "Gạch chủ ngữ, số, giờ, nơi, phủ định. Phương án có 모두, 이미, 따로, 대부분 thì nghi ngờ"
+    ],
+    [
+     "2",
+     "Trong lúc nghe",
+     "Đánh ✓ ✗ theo thứ tự. Ghi cả việc đã làm và việc mới tính: -기로 했다, -을 계획이다, 검토하고 있다 là chưa làm. Ghi số và người chịu tiền"
+    ],
+    [
+     "3",
+     "Hết bài",
+     "Phương án nói khác chữ: đổi ngược về câu đã nghe. Chỉ chọn khi khớp cả người, số, thời gian, thì và chiều khẳng định, phủ định"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Kinh nghiệm của người thi:</b> ở cấp 6 phương án đúng thường ngắn hơn lời nghe, vì nó nén cả một câu thành một ý. Phương án lặp nguyên văn câu nghe thường bị đổi một chi tiết."
+  },
+  {
+   "loai": "h3",
+   "chu": "📚 Từ vựng: dã ngoại, thu gom, bữa ăn ở trường, tiệm sách cũ"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Từ",
+    "Nghĩa",
+    "Đề dùng thế nào"
+   ],
+   "rong": [
+    28,
+    32,
+    40
+   ],
+   "dong": [
+    [
+     "<b>야유회</b>",
+     "buổi dã ngoại (của cơ quan, hội nhóm)",
+     "직원 야유회: dã ngoại của nhân viên"
+    ],
+    [
+     "<b>불어나다</b>",
+     "dâng lên, tăng thêm",
+     "불어난 강물: nước sông dâng"
+    ],
+    [
+     "<b>공방</b>",
+     "phòng thủ công, xưởng nhỏ",
+     "Nơi làm đồ thủ công, thường nhận người đến học"
+    ],
+    [
+     "<b>참석</b>",
+     "sự tham dự",
+     "참석할 수 있다: tham dự được"
+    ],
+    [
+     "<b>폐가전</b>",
+     "đồ điện gia dụng bỏ đi",
+     "냉장고, 세탁기 là 폐가전 cỡ lớn"
+    ],
+    [
+     "<b>수거</b>",
+     "sự thu gom, lấy đi",
+     "수거 대상: đối tượng được thu gom"
+    ],
+    [
+     "<b>전원</b>",
+     "nguồn điện",
+     "전원 코드를 뽑다: rút dây điện"
+    ],
+    [
+     "<b>잔반</b>",
+     "thức ăn thừa",
+     "잔반을 줄이다: giảm đồ ăn thừa"
+    ],
+    [
+     "<b>시범</b>",
+     "sự làm thử, làm mẫu",
+     "시범 사업: dự án làm thử"
+    ],
+    [
+     "<b>도입</b>",
+     "sự đưa vào áp dụng",
+     "새 방식을 도입하다"
+    ],
+    [
+     "<b>헌책방</b>",
+     "tiệm sách cũ",
+     "헌책방 주인: chủ tiệm sách cũ"
+    ],
+    [
+     "<b>단골</b>",
+     "khách quen",
+     "단골이 생기다: có khách quen"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "📐 Ngữ pháp cấp 6 cần nghe ra"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Ngữ pháp",
+    "Nghĩa",
+    "Dùng khi",
+    "Ví dụ"
+   ],
+   "rong": [
+    20,
+    15,
+    35,
+    30
+   ],
+   "dong": [
+    [
+     "<b>-기 일쑤이다</b> (6급)",
+     "thường hay (việc không mong muốn)",
+     "Dùng khi kể việc xấu lặp lại nhiều lần. Không dùng cho việc tốt hay việc chỉ xảy ra một lần",
+     "손님이 없어서 일찍 닫기 일쑤였어요."
+    ],
+    [
+     "<b>-는 데다가</b> (5급)",
+     "đã ... lại còn",
+     "Dùng khi cộng thêm một lý do cùng chiều. Không dùng khi hai vế ngược nhau",
+     "비가 오는 데다가 바람까지 불어요."
+    ],
+    [
+     "<b>-더라고요</b> (5급)",
+     "(tôi thấy) ... đấy",
+     "Dùng khi kể điều mình đã trải qua với người chưa biết. Không dùng cho việc chính mình chưa biết",
+     "단골이 생기더라고요."
+    ],
+    [
+     "<b>-는 바람에</b> (4급, nhắc lại)",
+     "vì ... nên (kết quả xấu)",
+     "Dùng khi một việc bất ngờ gây kết quả không mong muốn. Không dùng cho kết quả tốt hay lời đề nghị",
+     "비가 오는 바람에 취소됐어요."
+    ],
+    [
+     "<b>-을 뻔하다</b> (4급, nhắc lại)",
+     "suýt nữa thì",
+     "Dùng khi việc xấu gần xảy ra nhưng chưa xảy ra. Nhiễu thường biến thành việc đã xảy ra",
+     "문을 닫을 뻔했어요."
+    ],
+    [
+     "<b>-는다면서요</b> (4급, nhắc lại)",
+     "nghe nói là ... đúng không",
+     "Dùng khi hỏi lại điều đã nghe người khác nói. Không dùng cho điều chính mình đã thấy",
+     "바뀐다면서요?"
+    ],
+    [
+     "<b>-는 만큼</b> (3급, nhắc lại)",
+     "vì ... nên, tương ứng với",
+     "Dùng khi vế trước là cơ sở cho vế sau. Không dùng khi hai vế không liên quan",
+     "시작한 만큼 지켜볼 계획이에요."
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "⚠️ Bẫy hay gặp"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bẫy",
+    "Nghe",
+    "Phương án bẫy",
+    "Vì sao sai"
+   ],
+   "rong": [
+    18,
+    30,
+    28,
+    24
+   ],
+   "dong": [
+    [
+     "Trái nội dung (C3)",
+     "재료비는 회사에서 내 주니까",
+     "<s style=\"color:#A32D2D\">재료비는 참석자가 각자 낸다.</s>",
+     "Công ty trả"
+    ],
+    [
+     "Đổi thời gian (C5)",
+     "시작은 오전 열 시예요",
+     "<s style=\"color:#A32D2D\">공방은 오전 열한 시부터 이용할 수 있다.</s>",
+     "10 giờ, không phải 11 giờ"
+    ],
+    [
+     "Đổi số, thời hạn (C5)",
+     "희망하시는 날의 이틀 전까지",
+     "<s style=\"color:#A32D2D\">수거를 원하는 날 하루 전까지 신청하면 된다.</s>",
+     "Hạn là hai ngày trước"
+    ],
+    [
+     "Đổi phạm vi (C4)",
+     "크기가 작은 가전은 수거 대상이 아니니",
+     "<s style=\"color:#A32D2D\">크기와 상관없이 모든 가전을 수거한다.</s>",
+     "Đồ nhỏ bị loại"
+    ],
+    [
+     "Đổi thì (C8)",
+     "열 개 학교에서 먼저 시험해 보기로 했습니다",
+     "<s style=\"color:#A32D2D\">모든 초등학교가 이미 새 방식을 시행하고 있다.</s>",
+     "Mới thử ở 10 trường"
+    ],
+    [
+     "Gần thành đã xảy ra (C8)",
+     "문을 닫을 뻔한 적도 있었어요",
+     "<s style=\"color:#A32D2D\">헌책방은 몇 해 전에 한 번 문을 닫았다.</s>",
+     "-을 뻔하다: suýt, chưa đóng"
+    ],
+    [
+     "Đảo chiều (C3)",
+     "인터넷에서 사는 분이 많아서",
+     "<s style=\"color:#A32D2D\">새 책을 인터넷으로 사는 사람이 줄었다.</s>",
+     "Người mua mạng tăng, không giảm"
+    ]
+   ]
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 1 (câu 13): hội thoại, dã ngoại bị đổi vì mưa dầm"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "여자",
+     "부장님, 다음 주 금요일 야유회가 장마 때문에 바뀐다면서요?"
+    ],
+    [
+     "남자",
+     "네, 강 옆 공원에서 바비큐를 하기로 했는데 비가 계속 내리는 데다가 강물까지 불어나는 바람에 실내 목공 체험으로 바꾸기로 했어요. 장소는 시청 옆 공방이고 시작은 오전 열 시예요."
+    ],
+    [
+     "여자",
+     "그럼 재료비는 따로 내야 하나요?"
+    ],
+    [
+     "남자",
+     "아니요, 재료비는 회사에서 내 주니까 걱정 마세요. 공방 자리가 스무 명뿐이라서 참석할 수 있는 분은 오늘 퇴근하시기 전까지 저한테 알려 주셔야 해요."
+    ]
+   ],
+   "pa": [
+    "① 야유회는 원래 계획대로 강 옆 공원에서 열린다.",
+    "② 목공 체험의 재료비는 참석자가 각자 낸다.",
+    "③ 참석 가능한 직원은 오늘 퇴근 전까지 알려야 한다.",
+    "④ 공방은 오전 열한 시부터 이용할 수 있다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Gạch: giữ kế hoạch cũ / ai trả tiền / hạn báo / giờ bắt đầu"
+    ],
+    [
+     "2",
+     "<b>참석할 수 있는 분은 오늘 퇴근하시기 전까지 ... 알려 주셔야 해요</b> → ③ nén thành <b>오늘 퇴근 전까지 알려야 한다</b>"
+    ],
+    [
+     "① sai",
+     "<b>실내 목공 체험으로 바꾸기로 했어요</b>: đã đổi sang trong nhà (trái nội dung)"
+    ],
+    [
+     "② sai",
+     "<b>재료비는 회사에서 내 주니까</b>: công ty trả (đổi người trả tiền)"
+    ],
+    [
+     "④ sai",
+     "<b>오전 열 시</b>, không phải 11 giờ (đổi thời gian)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ③</b> 참석 가능한 직원은 오늘 퇴근 전까지 알려야 한다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 2 (câu 14): thông báo, thu gom đồ điện cỡ lớn"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "여자",
+     "주민센터에서 알려 드립니다. 다음 달 첫째 주부터 냉장고와 세탁기처럼 크기가 커서 직접 버리기 어려운 폐가전을 집 앞까지 찾아가 무료로 수거해 드립니다. 수거는 신청하신 날 오전에 이루어지며, 신청은 희망하시는 날의 이틀 전까지 전화나 홈페이지로 하셔야 합니다. 크기가 작은 가전은 수거 대상이 아닙니다. 수거 기사가 도착하기 전에 전원 코드를 뽑고 내용물을 비워 두셔야 합니다."
+    ]
+   ],
+   "pa": [
+    "① 신청한 날 오전에 집 앞에서 폐가전을 가져간다.",
+    "② 크기와 상관없이 모든 가전을 수거한다.",
+    "③ 수거를 원하는 날 하루 전까지 신청하면 된다.",
+    "④ 수거 비용은 신청하는 사람이 따로 낸다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Gạch: giờ thu / phạm vi / hạn đăng ký / ai trả phí"
+    ],
+    [
+     "2",
+     "<b>신청하신 날 오전에 ... 집 앞까지 찾아가 ... 수거해 드립니다</b> → ① nói lại thành <b>집 앞에서 폐가전을 가져간다</b>"
+    ],
+    [
+     "② sai",
+     "<b>크기가 작은 가전은 수거 대상이 아니니</b> (đổi phạm vi)"
+    ],
+    [
+     "③ sai",
+     "<b>이틀 전까지</b>, không phải một ngày (đổi số)"
+    ],
+    [
+     "④ sai",
+     "<b>무료로 수거</b>: miễn phí (trái nội dung)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ①</b> 신청한 날 오전에 집 앞에서 폐가전을 가져간다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 3 (câu 15): bản tin, thức ăn thừa ở bữa ăn trường học"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "남자",
+     "급식을 먹고 남기는 잔반을 줄이기 위한 시범 사업이 한 교육청에서 시작됐습니다. 교육청 조사에 따르면 이 지역 초등학교에서는 하루에 학교당 평균 서른 킬로그램의 잔반이 나왔는데, 교육청은 이를 줄이기 위해 학생이 먹을 양을 직접 고르는 방식을 열 개 학교에서 먼저 시험해 보기로 했습니다. 이제 막 시작한 만큼 결과를 지켜본 뒤 내년에 모든 초등학교로 넓힐지 결정할 계획입니다."
+    ]
+   ],
+   "pa": [
+    "① 모든 초등학교가 이미 새 방식을 시행하고 있다.",
+    "② 학교당 하루 평균 잔반은 열 킬로그램이었다.",
+    "③ 시범 사업은 서른 개 학교에서 시작되었다.",
+    "④ 일부 학교에서 먹을 양을 학생이 직접 고르게 하고 있다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Gạch: phạm vi hiện tại / lượng thừa / số trường / cách làm"
+    ],
+    [
+     "2",
+     "<b>학생이 먹을 양을 직접 고르는 방식을 열 개 학교에서 먼저 시험해 보기로</b> → ④ nói lại thành <b>일부 학교에서 ... 직접 고르게 하고 있다</b>"
+    ],
+    [
+     "① sai",
+     "<b>내년에 ... 넓힐지 결정할 계획</b>: mới tính cho sau (đổi thì)"
+    ],
+    [
+     "② sai",
+     "<b>서른 킬로그램</b> (đổi số)"
+    ],
+    [
+     "③ sai",
+     "<b>열 개 학교</b>; số 30 là lượng thức ăn thừa, không phải số trường (gán sai số)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ④</b> 일부 학교에서 먹을 양을 학생이 직접 고르게 하고 있다."
+  },
+  {
+   "loai": "h3",
+   "chu": "✍️ Câu mẫu 4 (câu 16): phỏng vấn chủ tiệm sách cũ"
+  },
+  {
+   "loai": "hoithoai",
+   "luot": [
+    [
+     "여자",
+     "사장님은 이십 년째 헌책방을 운영하고 계신데요. 요즘은 책을 인터넷에서 사는 분이 많아서 쉽지 않으시겠어요."
+    ],
+    [
+     "남자",
+     "맞아요. 한동안은 손님이 한 명도 없이 하루가 끝나기 일쑤였고, 몇 해 전에는 문을 닫을 뻔한 적도 있었어요. 그래서 책을 파는 데만 매달리지 않고 가게 한쪽에 의자를 놓아 책을 읽다 가는 분들도 받았더니 오히려 단골이 생기더라고요. 지금은 하루에 사십 명쯤 오는데 책을 사 가는 분은 그중 열 명 정도예요."
+    ]
+   ],
+   "pa": [
+    "① 헌책방은 몇 해 전에 한 번 문을 닫았다.",
+    "② 책을 읽다 가는 손님을 받은 뒤에 단골이 생겼다.",
+    "③ 하루에 오는 손님의 대부분이 책을 사 간다.",
+    "④ 새 책을 인터넷으로 사는 사람이 줄었다."
+   ]
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Giải"
+   ],
+   "rong": [
+    18,
+    82
+   ],
+   "dong": [
+    [
+     "1",
+     "Gạch: đã đóng cửa chưa / điều gì làm có khách quen / tỉ lệ mua / hướng mua mạng"
+    ],
+    [
+     "2",
+     "<b>책을 읽다 가는 분들도 받았더니 오히려 단골이 생기더라고요</b> → ② nói lại thành <b>책을 읽다 가는 손님을 받은 뒤에 단골이 생겼다</b>"
+    ],
+    [
+     "① sai",
+     "<b>문을 닫을 뻔한</b>: suýt, chưa đóng (suýt thành đã làm)"
+    ],
+    [
+     "③ sai",
+     "40 người đến, 10 người mua: một phần tư, không phải đa số (đổi số)"
+    ],
+    [
+     "④ sai",
+     "Người mua sách trên mạng <b>많아서</b>, tăng chứ không giảm (đảo chiều)"
+    ]
+   ]
+  },
+  {
+   "loai": "nen",
+   "chu": "<b>✅ Đáp án: ②</b> 책을 읽다 가는 손님을 받은 뒤에 단골이 생겼다."
+  },
+  {
+   "loai": "h3",
+   "chu": "🗓️ Luyện mỗi ngày: 15 phút cho dạng này"
+  },
+  {
+   "loai": "bang",
+   "cot": [
+    "Bước",
+    "Làm gì"
+   ],
+   "rong": [
+    12,
+    88
+   ],
+   "dong": [
+    [
+     "1",
+     "Đọc 4 phương án của một câu trong 13–16, gạch số, giờ, nơi, ai trả tiền, thì (đã làm hay mới tính)"
+    ],
+    [
+     "2",
+     "Nghe một lần như thi thật, đánh ✓ ✗, ghi số và người chịu tiền, chọn"
+    ],
+    [
+     "3",
+     "Đối chiếu đáp án. Câu sai: chép chính tả câu chứa đáp án và câu chứa chi tiết bẫy"
+    ],
+    [
+     "4",
+     "Viết lại đáp án đúng bằng từ khác (ví dụ 퇴근하시기 전까지 → 퇴근 전까지), ghi cặp từ vào sổ"
+    ],
+    [
+     "5",
+     "Đọc đuổi bài nghe theo audio. Ôn sổ lỗi sau 1 ngày và sau 1 tuần"
+    ]
+   ]
+  },
+  {
+   "loai": "vidu",
+   "chu": "<b>Lộ trình cấp 6:</b> dạng này nằm ở tuần 2 cùng các nhóm còn lại của câu 1–20 (câu 1–20 dồn một lượt, không sai câu nào). Tuần 6–7 làm 2 đề mỗi tuần và chữa, mục tiêu đúng ổn định 39 câu Nghe; tuần 7 thêm nghe tranh luận, bài giảng có ghi chú. Lộ trình là gợi ý của Miwiz, khoảng 45–60 phút mỗi ngày cho phần Nghe. Đề để luyện: 12 đề đã công bố trên topik.go.kr và đề luyện TOPIK II trên Miwiz. Khi dùng AI để soát lỗi lúc luyện, chỉ dùng ở nhà; mang thiết bị AI vào phòng thi là bị cấm thi."
+  },
+  {
+   "loai": "p",
+   "chu": "<span style=\"font-size:12px;color:#6B7A90\">Nguồn: quy định TOPIK và đề thật do NIIED công bố; giới hạn độ dài và họ phương án nhiễu do Miwiz đo, rút từ đề thật; mô tả năng lực theo tiêu chí đánh giá của NIIED; nghĩa từ theo 한국어기초사전 (Viện Quốc ngữ Quốc gia Hàn Quốc); cấp từ vựng, ngữ pháp theo danh mục của Viện Quốc ngữ. Câu ví dụ do Miwiz soạn.</span>"
+  },
+  {
+   "loai": "meo",
+   "chu": "<b>🎯 Bộ thẻ đính kèm:</b> TOPIK II · Cấp 6 · Câu 13–16 (đề xuất 22 thẻ, chưa tạo)."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+  "part": "doc-b",
+  "da_soan": {"tu_cau": 80, "den_cau": 104, "so_cau": 25, "tep": "parts/doc-b.md"},
+  "checks": {
+    "part_check": [
+      {"cau": "80-88", "ket_qua_cuoi": "0 lỗi, 2 ghi chú", "exit_code": 0},
+      {"cau": "89-95", "ket_qua_cuoi": "0 lỗi, 3 ghi chú", "exit_code": 0},
+      {"cau": "96-104", "ket_qua_cuoi": "0 lỗi, 2 ghi chú", "exit_code": 0},
+      {"cau": "80-104 --final", "ket_qua": "0 lỗi cấu trúc, 7 ghi chú từ ngoài kho; 0 CHẶN ngữ pháp; 0 lỗi chắc chắn về mơ hồ; 0 cặp nghi ngờ J1", "exit_code": 0}
+    ],
+    "lenh_cuoi": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T2-0089 doc-b --final",
+    "do_dai": "Đã sửa theo số chữ Hàn do part-check đo; lần cuối không còn đoạn vượt khoảng hoặc ghi chú lệch bậc độ dài của khung.",
+    "khung": "Đủ 25 câu liên tiếp; điểm, nhãn độ khó và vị trí đáp án theo khung; giữ nguyên bốn câu lệnh nhóm cuối với số Đọc thật 42–50.",
+    "c1_cau_95": "Bài cảm nghĩ ngôi thứ nhất về hai lần sửa một tiểu thuyết, đánh giá giá trị biên tập và khoảng trống diễn giải; không phải đoạn thuần giải thích nghề.",
+    "tu_thu_chen": [
+      {"cau": 93, "vi_tri": "㉠", "lien_ket": "Hai vật khác nhiệt độ → chuyển năng lượng → 이러한 이동. Các vị trí ㉡/㉢/㉣ để 이러한 이동 xuất hiện trước khi được giới thiệu và cắt mạch ví dụ/giải thích/đối chiếu."},
+      {"cau": 94, "vi_tri": "㉠", "lien_ket": "Vật nhỏ tạo 물살 → giới thiệu cảm giác quan bên thân → 이 기관. Cả ba vị trí khác để 이 기관 thiếu tiền ngữ trong đoạn."},
+      {"cau": 95, "vi_tri": "㉠", "lien_ket": "Bỏ lời giải thích → độc giả tham gia qua diễn giải khoảng trống → 이러한 참여. Cả ba vị trí khác để 이러한 참여 xuất hiện trước nội dung định nghĩa sự tham gia."}
+    ],
+    "canh_bao_ngu_phap": [
+      {"cau": [88], "mau": "어+만들", "nhan_dinh": "모아 만드는 là kết hợp 모으다 + -아 và 만들다, diễn tả tạo tác bằng cách gom; cảnh báo không tìm được mẫu ghép không chứng minh sai ngữ pháp."},
+      {"cau": [93], "mau": "ᆫ+쪽; 은+쪽", "nhan_dinh": "따뜻한 쪽 / 차가운 쪽 là định ngữ tính từ + danh từ 쪽, chỉ hai phía đã nêu trong đoạn."},
+      {"cau": [95], "mau": "었+으리라고", "nhan_dinh": "단순해졌으리라고 생각했으나 là dự đoán quá khứ được bác bỏ bằng cảm nhận thực tế; cấu trúc phù hợp văn cảm nghĩ TOPIK II, chưa được người duyệt bản ngữ xác nhận."},
+      {"cau": [96, 97], "mau": "ᆯ까+싶", "nhan_dinh": "기억하기나 할까 싶었다 diễn tả băn khoăn của nhân vật trước khi được người quen nhận ra; 96 và 97 là hai câu dùng chung một đoạn, không phải hai trường hợp độc lập."}
+    ],
+    "tu_ngoai_kho": {
+      "nguon": "vocab/krdict_han_viet.jsonl",
+      "luu_y_cap": "Các nhãn 초급/중급/고급 dưới đây là cấp tham khảo của KRDICT, không quy đổi thành exact TOPIK 1–6. Chỉ lưu mục từ, id, nghĩa, cấp và liên kết; không lưu ví dụ.",
+      "con_dung": [
+        {"cau": [81], "tu_tieng_Han": "공구", "id": "22609", "nghia_id": "1", "nghia": "Công cụ dùng làm hoặc sửa đồ vật; không dùng đồng âm 공구 id 600510 nghĩa mua chung.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22609"},
+        {"cau": [87], "tu_tieng_Han": "단단히", "id": "42162", "nghia_id": "3", "nghia": "Chặt khít, không lỏng lẻo; ngữ cảnh đóng nắp kín.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42162"},
+        {"cau": [87], "tu_tieng_Han": "뚜껑", "id": "54161", "nghia_id": "1", "nghia": "Nắp/vung che phần miệng mở của hộp hoặc vật chứa.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=54161"},
+        {"cau": [91, 93], "tu_tieng_Han": "같아지다", "id": "22770", "nghia_id": "1", "nghia": "Trở nên giống nhau/bằng nhau; câu 91 nói trải nghiệm, câu 93 nói nhiệt độ.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=22770"},
+        {"cau": [94], "tu_tieng_Han": "물살", "id": "56326", "nghia_id": "1", "nghia": "Lực hoặc tốc độ dòng nước chảy; ngữ cảnh chuyển động nước do con vật nhỏ tạo ra.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=56326"},
+        {"cau": [96, 97], "tu_tieng_Han": "그제야", "id": "37145", "nghia_id": "1", "nghia": "Phải đến đúng lúc ấy mới; ngữ cảnh nhận ra người hàng xóm sau lời nói.", "cap_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=37145"},
+        {"cau": [96, 97], "tu_tieng_Han": "손보다", "id": "63972", "nghia_id": "1", "nghia": "Sửa chữa/chỉnh sửa cho hết khiếm khuyết; không dùng nghĩa 2 cho biết tay.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63972"},
+        {"cau": [96, 97], "tu_tieng_Han": "손짓", "id": "63902", "nghia_id": "1", "nghia": "Cử chỉ tay thông báo ý định; ngữ cảnh mời người phụ nữ vào cửa hàng.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=63902"},
+        {"cau": [96, 97], "tu_tieng_Han": "이곳", "id": "71130", "nghia_id": "2", "nghia": "Nơi vừa nói đến ở phía trước; là ngôi làng nhân vật trở lại.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71130"},
+        {"cau": [96, 97], "tu_tieng_Han": "조금씩", "id": "91751", "nghia_id": "1", "nghia": "Từng chút một, liên tục với mức độ nhỏ.", "cap_krdict": "초급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91751"}
+      ],
+      "da_thay_trong_luc_soan": [
+        {"tu_tieng_Han": "윤곽", "id": "71075", "nghia_id": "2", "nghia": "Nét phác họa/hình dáng đại thể của vật.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=71075", "xu_ly": "Thay bằng 구성 ở câu 88, kể cả phương án."},
+        {"tu_tieng_Han": "채취", "id": "78061", "nghia_id": "1", "nghia": "Thu gom/hái lượm thứ sinh ra trong tự nhiên.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=78061", "xu_ly": "Thay 채취한 날짜 bằng 모은 날짜 ở câu 87."},
+        {"tu_tieng_Han": "단서", "id": "42202", "nghia_id": "1", "nghia": "Sự thật làm manh mối giúp giải quyết vấn đề; không phải đồng âm id 90599 về điều khoản văn bản.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=42202", "xu_ly": "Viết lại câu chèn 94 để có cặp liên kết 기관 → 이 기관 rõ hơn; không còn từ này."},
+        {"tu_tieng_Han": "판본", "id": "80786", "nghia_id": "2", "nghia": "Bản in/lần xuất bản khác nhau theo nội dung, nơi hay thời điểm; không phải nghĩa 1 sách khắc gỗ.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=80786", "xu_ly": "Thay bằng 수정 전후 ở câu 95."},
+        {"tu_tieng_Han": "서글프다", "id": "62664", "nghia_id": "1", "nghia": "Buồn và cô đơn.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=62664", "xu_ly": "Thay bằng 슬프다 trong phương án câu 96."},
+        {"tu_tieng_Han": "개수", "id": "26573", "nghia_id": "1", "nghia": "Số lượng vật được đếm từng cái.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=26573", "xu_ly": "Thay bằng 수 trong phương án câu 99."},
+        {"tu_tieng_Han": "신중히", "id": "91266", "nghia_id": "1", "nghia": "Rất cẩn thận, thận trọng.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=91266", "xu_ly": "Thay bằng 신중하게 trong phương án câu 100; part-check không còn báo ngoài kho ở phương án."},
+        {"tu_tieng_Han": "무심코", "id": "55676", "nghia_id": "1", "nghia": "Không có suy nghĩ hay chủ định.", "cap_krdict": "고급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=55676", "xu_ly": "Bỏ khi rút gọn đoạn chung 102–104."}
+      ],
+      "chua_xac_minh": []
+    }
+  },
+  "nghi_ngo_j1": {"nguong": 0.45, "so_de_doi_chieu": 88, "de_dang_soan_song_song_duoc_may_nap": 0, "so_cap": 0, "xu_ly_tung_cap": []},
+  "chu_de": [
+    {"cau": "80", "noi_dung": "Nhà ga cũ phục hồi thành không gian văn hóa"},
+    {"cau": "81", "noi_dung": "Thư viện dụng cụ giảm tiền mua đồ dùng"},
+    {"cau": "82", "noi_dung": "Hiểu nguyên lý qua trải nghiệm trực tiếp"},
+    {"cau": "83", "noi_dung": "Giới hạn của ví dụ/ẩn dụ khi giải thích khái niệm"},
+    {"cau": "84", "noi_dung": "Cân nhắc nhu cầu khác nhau trong không gian chung"},
+    {"cau": "85", "noi_dung": "Thói quen giảm gánh nặng ra quyết định"},
+    {"cau": "86", "noi_dung": "Bộ lọc máy lọc không khí và thông gió"},
+    {"cau": "87", "noi_dung": "Hộp bảo quản hạt giống"},
+    {"cau": "88", "noi_dung": "Hướng và khoảng cách mảnh ghép trong tranh"},
+    {"cau": "89", "noi_dung": "Báo đổi hẹn sớm để giữ sự tin cậy"},
+    {"cau": "90", "noi_dung": "Điều chỉnh cách thực hiện để giữ mục tiêu kế hoạch"},
+    {"cau": "91", "noi_dung": "Tên gọi giúp hiểu hiện tượng nhưng không xóa khác biệt"},
+    {"cau": "92", "noi_dung": "Quy trình điều chỉnh gánh nặng để duy trì hợp tác"},
+    {"cau": "93", "noi_dung": "Truyền nhiệt giữa vật và ví dụ thìa kim loại"},
+    {"cau": "94", "noi_dung": "Cá cảm nhận chuyển động nước để tìm mồi"},
+    {"cau": "95", "noi_dung": "Cảm nghĩ về biên tập tiểu thuyết và sự tham gia của độc giả"},
+    {"cau": "96-97", "noi_dung": "Thợ đồng hồ trở lại làng ven biển, được hàng xóm đón nhận"},
+    {"cau": "98-99", "noi_dung": "Phân bổ thời gian theo hậu quả sai sót để cân bằng tốc độ/chính xác"},
+    {"cau": "100-101", "noi_dung": "Tham khảo có điều kiện lời khuyên thành công trên mạng"},
+    {"cau": "102-104", "noi_dung": "Dùng kinh nghiệm làm dữ liệu đổi mới qua trao đổi giữa người giỏi và người mới"}
+  ],
+  "limitations": [
+    "Chưa giải mù hoặc duyệt bản ngữ; tự thử đáp án không thay thế evals độc lập.",
+    "Sáu cảnh báo ngữ pháp còn được giữ cùng giải trình trong checks; part-check xác nhận 0 CHẶN.",
+    "J1 đã đối chiếu 88 đề trong sổ nhưng máy báo chưa nạp đề khác đang soạn song song; cần điều phối kiểm lại khi các phần/lô khác đã có.",
+    "Chưa gộp toàn đề, tạo media/PDF, evals, upload hoặc gửi thông báo."
+  ]
+}

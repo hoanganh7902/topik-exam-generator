@@ -2,7 +2,7 @@
   "schema_version": 1,
   "report_type": "token_usage",
   "run_id": "probe",
-  "generated_at": "2026-12-18T16:23:33+07:00",
+  "generated_at": "2026-12-24T10:44:57+07:00",
   "usage_access": "unavailable",
   "usage": {
     "input_tokens": null,
@@ -16,7 +16,7 @@
   "events": [
     {
       "id": "agent-task:PBT-T2-0054:giai-mu:None",
-      "at": "2026-12-18T16:23:33+0700",
+      "at": "2026-12-24T10:44:57+0700",
       "action": "agent-task",
       "exam": "PBT-T2-0054",
       "role": "giai-mu",

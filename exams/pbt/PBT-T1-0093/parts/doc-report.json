@@ -1,0 +1,53 @@
+{
+  "part": "doc",
+  "da_soan": "31–70",
+  "checks": {
+    "lenh": "/usr/bin/python3 /Users/jessikaa/MIWIZ/topik-exam-generator/skill/miwiz/scheduled_runner.py part-check PBT-T1-0093 doc --final",
+    "exit_code": 0,
+    "so_cau": 40,
+    "cau_truc": {"loi": 0, "ghi_chu": 19},
+    "khuon_D11": {"loi": 0, "ghi_chu": 0},
+    "ngu_phap": {"chan": 0, "canh_bao": 2, "ghi_chu": 1, "xu_ly": "Hai cảnh báo chỉ nằm trong câu lệnh chuẩn, có ngoại lệ chi tiết bên dưới."},
+    "J1": {"cap_nghi_ngo": 0, "so_de_doi_chieu": 92, "nguong": 0.45},
+    "dap_an_da_dung": "Không có đáp án nào đã dùng ở từ 2 đề cùng nhóm; không xin ngoại lệ.",
+    "chu_de": {"canh_bao_thong_tin": 8, "xu_ly": "Đã xem từng cặp: các từ như thứ/ngày, bữa ăn, phương pháp, giấy và thành viên gia đình dùng chung nhưng tình huống và thông tin đo khác nhau; danh sách chủ đề cụ thể ở khóa chu_de."},
+    "co_cau_cho_trong": "6 cụm, 1 vĩ tố (65), 1 liên từ (69)",
+    "tu_giai": "Đã thử cả bốn phương án từng câu; câu 57–58 kiểm tiền ngữ/liên từ và trình tự, câu 59 kiểm tiền ngữ 그 장갑. Lý do sai từng phương án ghi trong Nhiễu. Đây không phải giải mù độc lập."
+  },
+  "nghi_ngo_j1": [],
+  "chu_de": {
+    "31–33": "Tuổi trong gia đình; gió và mây; các loại quả",
+    "34–39": "Nước uống; bàn ăn; lo cho em; kích thước túi; bố đọc báo; ăn trưa",
+    "40–42": "Thực đơn; phiếu nhận đồ giặt; giờ hiệu thuốc",
+    "43–45": "Bà đến thăm; đau bụng ngày nghỉ; mua bàn thay ghế",
+    "46–48": "Muốn ăn lại canh em nấu; mong mẹ xuất viện; vui vì tủ lạnh mới giúp mẹ",
+    "49–50": "Những lá thư cũ của bố",
+    "51–52": "Chọn đĩa gia dụng",
+    "53–54": "Nhân viên mang nhầm món nhưng khách thích món mới",
+    "55–56": "Hong đồ giặt trong ngày mưa",
+    "57–58": "Giấy hướng dẫn nồi cơm; cửa hàng giảm túi nhựa",
+    "59–60": "Găng tay mẹ đan giúp giữ ấm bàn tay",
+    "61–62": "Giữ lại chiếc đồng hồ có màu khác ảnh",
+    "63–64": "Cùng gia đình chọn món mừng sinh nhật bà",
+    "65–66": "Chọn kích thước bàn ăn và chỗ cho ghế",
+    "67–68": "Đọc hình hướng dẫn giặt trên nhãn quần áo",
+    "69–70": "Trưởng thành rồi lại để bố cắt tóc"
+  },
+  "ngoai_le_ngu_phap": [
+    {"cau": 52, "mau": "ᆫ지", "ly_do": "Chỉ nằm trong câu lệnh bắt buộc nguyên văn design-guide: 무엇에 대한 내용인지 맞는 것을 고르십시오. Không có trong đoạn hoặc phương án; không thể tự sửa câu lệnh chuẩn."},
+    {"cau": 63, "mau": "었+는지", "ly_do": "Chỉ nằm trong câu lệnh bắt buộc nguyên văn design-guide: 왜 윗글을 썼는지 맞는 것을 고르십시오. Không có trong nội dung tin nhắn hoặc phương án; giữ câu lệnh chuẩn để người duyệt xét."}
+  ],
+  "ngoai_le_da_dung": [],
+  "tu_ngoai_kho_krdict": [
+    {"tu_tieng_Han": "밥솥", "id": "57689", "nghia_id": "1", "nghia": "밥을 짓는 솥. — nồi cơm", "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57689", "cau": [57], "xu_ly": "Giữ trong đoạn sắp xếp, không thuộc chỗ trống hay đáp án từ vựng; nằm trong hạn mức ngoài trần của câu."},
+    {"tu_tieng_Han": "비닐봉지", "id": "60418", "nghia_id": "1", "nghia": "비닐로 만든 봉지. — túi ni lông", "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=60418", "cau": [58], "xu_ly": "Giữ trong đoạn sắp xếp, đồ vật đời thường; nằm trong hạn mức ngoài trần."},
+    {"tu_tieng_Han": "지나다니다", "id": "76906", "nghia_id": "1", "nghia": "어디를 거쳐서 오고 가고 하다. — đi qua, qua lại", "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=76906", "cau": [65, 66], "xu_ly": "Giữ nghĩa đi lại trong phòng, không làm đáp án; nằm trong hạn mức ngoài trần."},
+    {"tu_tieng_Han": "덮다", "id": "67468", "nghia_id": "1", "nghia": "무엇이 드러나거나 보이지 않도록 다른 것을 얹어서 씌우다. — trùm, che", "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=67468", "cau": [55], "xu_ly": "Đã bỏ khỏi phương án, thay bằng 빨래 위에 옷을 올리면."},
+    {"tu_tieng_Han": "방석", "id": "57929", "nghia_id": "1", "nghia": "방바닥, 의자, 소파 등에 앉을 때에 엉덩이 아래에 깔고 앉는 네모지거나 둥근 모양의 깔개. — đệm ngồi", "trinh_do_krdict": "중급", "link": "https://krdict.korean.go.kr/vie/dicSearch/SearchView?ParaWordNo=57929", "cau": [61, 62], "xu_ly": "Đã bỏ toàn bộ tình huống đệm ngồi, đổi thành đồng hồ để bàn dùng từ trong kho."},
+    {"tu_tieng_Han": "빠", "id": null, "nghia": null, "trinh_do_krdict": null, "link": null, "cau": [68], "xu_ly": "Không có mục từ đúng chữ trong JSONL. Đây là tách hình thái của 빠는 trong nghĩa giặt; đã thay phương án bằng 세탁 방법, không còn token bị báo."},
+    {"tu_tieng_Han": "윗글", "id": null, "nghia": null, "trinh_do_krdict": null, "link": null, "cau": [50, 54, 56, 60, 62, 64, 66, 68, 70], "xu_ly": "Không có mục từ đúng chữ trong JSONL nên chưa có dẫn chứng KRDICT cục bộ. Chỉ thuộc câu lệnh chuẩn bắt buộc, nghĩa là đoạn trên; không tự thay câu lệnh."},
+    {"tu_tieng_Han": "윗", "id": null, "nghia": null, "trinh_do_krdict": null, "link": null, "cau": [63], "xu_ly": "Không có mục từ đúng chữ trong JSONL; máy tách từ câu lệnh 왜 윗글을 썼는지. Chưa xác minh mục từ độc lập, giữ nguyên câu lệnh bắt buộc."}
+  ],
+  "ghi_chu_cap": "KRDICT sơ/trung/cao chỉ là nhãn tham khảo của từ điển, không phải chứng nhận exact TOPIK 1–6. Không dùng ví dụ của KRDICT trong báo cáo.",
+  "limitations": ["Chưa giải mù độc lập hoặc duyệt bản ngữ; báo cáo này chỉ là tự kiểm của người soạn.", "Chưa tạo hay kiểm ảnh/PDF, chưa media/evals/upload/Telegram."]
+}

@@ -545,7 +545,8 @@ class TestToiUu(unittest.TestCase):
         self.assertFalse(g.chuan_moi("PBT-T2-0088"))
         self.assertTrue(g.chuan_moi("PBT-T2-0089"))
         self.assertFalse(g.chuan_moi("ABC"))
-        self.assertEqual((g.rate_t1(5), g.rate_t1(5, True)), ("+0%", g.RATE_MOI["T1"]))
+        self.assertEqual(g.RATE_MOI, {"T1": "+0%", "T2": "+0%"})
+        self.assertEqual((g.rate_t1(5), g.rate_t1(5, True)), ("+0%", "+0%"))
         # nghỉ chọn đáp án: cũ 24/25/45 và 13/15/17; mới 19/22/40 và 11/10
         self.assertEqual([g.nghi_cuoi("T1", n) for n in (1, 17, 30)], [24, 25, 45])
         self.assertEqual([g.nghi_cuoi("T1", n, True) for n in (1, 16, 17, 29, 30)], [19, 19, 22, 22, 40])
@@ -558,7 +559,7 @@ class TestToiUu(unittest.TestCase):
         cu = {n: (h, b) for n, h, b in g.build_files("T1", groups)}
         moi = {n: (h, b) for n, h, b in g.build_files("T1", groups, True)}
         self.assertIn("rate +0%", cu["1-01"][0])
-        self.assertIn("rate -35%", moi["1-01"][0])
+        self.assertIn("rate +0%", moi["1-01"][0])
         self.assertIn("(nghỉ chọn đáp án 24 s)", cu["1-01"][1])
         self.assertIn("(nghỉ chọn đáp án 19 s)", moi["1-01"][1])
         self.assertIn("rate +0%", moi["1-00"][0])           # tệp mở đầu giữ nguyên
@@ -890,6 +891,30 @@ class TestBuildFrame(unittest.TestCase):
             self.assertEqual(rc, 0, text)
             with open(out, encoding="utf-8") as fh:
                 return list(csv.DictReader(fh, delimiter="\t"))
+
+    def test_nghe_t1_khong_day_quota_kho_len_dau_bai(self):
+        import random
+        import b2_build_frame as g
+        for seed in range(100):
+            rows = g.add_random_tier("1", g.rows_for("1"), random.Random(seed))
+            self.assertEqual(g.check_random("1", rows), [])
+            nghe = [r for r in rows if r[1] == "Nghe"]
+            self.assertTrue(all(r[8] == "dễ" for r in nghe[:4]))
+            self.assertTrue(all(r[8] in ("dễ", "vừa") for r in nghe[4:14]))
+            self.assertLess(sum(r[8] == "khó" for r in nghe), 10)
+            nghe[0][8] = "khó"
+            self.assertTrue(g.check_random("1", rows))
+
+    def test_keep_from_giu_nguyen_nhan_cu(self):
+        import random
+        import b2_build_frame as g
+        rows = g.add_random_tier("1", g.rows_for("1"), random.Random(1))
+        rows[0][8] = "khó"
+        keep = {r[0]: (r[8], r[10]) for r in rows}
+        rebuilt = g.add_random_tier("1", g.rows_for("1"), random.Random(2), keep)
+        self.assertEqual([(r[8], r[10]) for r in rebuilt],
+                         [(r[8], r[10]) for r in rows])
+        self.assertEqual(g.check_random("1", rebuilt, keep_existing=True), [])
 
     def test_co_cot_do_dai_muc_tieu_khop_muc_kho(self):
         rows = self.build()

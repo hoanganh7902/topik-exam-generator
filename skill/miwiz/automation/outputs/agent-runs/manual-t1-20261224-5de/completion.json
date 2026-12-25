@@ -1,0 +1,76 @@
+{
+  "created_at": "2026-12-24T17:29:15.750595+07:00",
+  "result": "PASS",
+  "completed_exams": 5,
+  "cards": 350,
+  "pdfs": 15,
+  "voice": 155,
+  "images": 60,
+  "exams": [
+    {
+      "exam": "PBT-T1-0089",
+      "lesson_url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-89-hangugeoneungryeogsiheom-topik-i--57050",
+      "verified_at": "2026-12-24T16:24:19+0700",
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "pdfs": 3,
+      "voice": 31,
+      "images": 12
+    },
+    {
+      "exam": "PBT-T1-0090",
+      "lesson_url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-90-hangugeoneungryeogsiheom-topik-i--57051",
+      "verified_at": "2026-12-24T16:51:07+0700",
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "pdfs": 3,
+      "voice": 31,
+      "images": 12
+    },
+    {
+      "exam": "PBT-T1-0091",
+      "lesson_url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-91-hangugeoneungryeogsiheom-topik-i--57052",
+      "verified_at": "2026-12-24T17:05:07+0700",
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "pdfs": 3,
+      "voice": 31,
+      "images": 12
+    },
+    {
+      "exam": "PBT-T1-0092",
+      "lesson_url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-92-hangugeoneungryeogsiheom-topik-i--57053",
+      "verified_at": "2026-12-24T17:14:23+0700",
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "pdfs": 3,
+      "voice": 31,
+      "images": 12
+    },
+    {
+      "exam": "PBT-T1-0093",
+      "lesson_url": "https://miwiz.net/lesson/de-luyen-thi-topik-i-so-93-hangugeoneungryeogsiheom-topik-i--57054",
+      "verified_at": "2026-12-24T17:28:38+0700",
+      "cards": {
+        "nghe": 30,
+        "doc": 40
+      },
+      "pdfs": 3,
+      "voice": 31,
+      "images": 12
+    }
+  ],
+  "not_reviewed": [
+    "Nghe kiểm thủ công audio (M5)",
+    "U2 người xem nội dung giảng dạy",
+    "U3 thống kê người làm bài"
+  ]
+}

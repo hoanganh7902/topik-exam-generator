@@ -7,3 +7,5 @@ KiểmJ1 từng nghi ngờ: cùng ý đổi tình huống, chỉ trùng bề m�
 Bắt buộc trước bàn giao: tra TỪNG từ ngoài kho bị kiểm máy nêu trong vocab/krdict_han_viet.jsonl, chỉ lấy mục từ/nghĩa/cấp/link, không ví dụ. Chọn đúng nghĩa bằng cả tu_tieng_Han và id (id có thể trùng thành ngữ); không nhầm đồng âm. Ghi bảng dẫn chứng trong report; grade KRDICT sơ/trung/cao chỉ là tham khảo, không tự nhận exactTOPIK1–6. Không có bằng chứng ghi rõ từng mục chưa xác minh, tìm từ thay thế trong kho nếu phù hợp. Không bỏ qua việc tra từ vì phần Viết chưa quét tự động.
 
 Lưu ý định dạng media: mỗi khối HÌNH AI loại A/B phải có dòng đúng literal `Phần AI vẽ:` trước cảnh, không chỉ ghi Cảnh trực tiếp. Tranh loại A Nghe1–2 dùng 715x475 px theo chuẩn, không dùng 768x512.
+
+Độ khó T2: bám tiến trình nhóm dạng trong topik2-phan-bo-do-kho.md. Dùng số câu thật: Đọc = số phẳng trừ 54. Câu 1–12 giữ dễ/vừa, 13–36 đa dạng, 37–50 vừa/khó; không bù quota 1/3 toàn bài. Nhãn không cho phép tăng từ hiếm, ngữ pháp, suy luận hoặc độ dài vượt guide. Giữ đúng dạng và chức năng từng câu trong nhóm; câu chi tiết cuối bài không bắt buộc khó hơn câu suy luận đứng trước.
